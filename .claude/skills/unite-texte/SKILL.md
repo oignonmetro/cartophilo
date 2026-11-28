@@ -313,9 +313,7 @@ icon: page
 color: coral                      # la couleur de la piste
 group: "<Groupe>"                 # Hors-programme ou La vie seulement
 depth: normale                    # approfondie | normale | allegee, voir § 1
-intro: |-
-  <Présentation : deux ou trois phrases de situation.>
-lessons:
+lessons:                          # pas d'`intro:` sur une unité-texte (voir plus bas)
 - id: <id>-i1
   title: "<Le texte, sa place, le problème>"
   notes: |-
@@ -351,6 +349,11 @@ lessons:
     answer: "<réponse unique>"
     alt: []
 ```
+
+**Pas de `intro:` sur une unité-texte** (demandé le 2026-11-28, retiré des 37
+unités qui en avaient) : la « Présentation » qu'il affiche en tête du premier
+rappel redit ce que la leçon d'introduction explique. La situation du texte va
+dans le rappel de `<id>-i1` (§ 3), ou nulle part.
 
 Toutes les chaînes entre guillemets droits doubles : les phrases contiennent
 des deux-points. En Python, les écrire avec `json.dumps(s, ensure_ascii=False)`

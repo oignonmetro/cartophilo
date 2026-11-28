@@ -13,7 +13,7 @@ leçon vont dans le segment que nomme `x:` ou, à défaut, dans le dernier.
 Plan :
   unit: content/courses/<cours>/units/<id>.yaml
   comment: "ligne ajoutée au commentaire d'en-tête"
-  header: {title: …, depth: normale, intro: …}     # champs remplacés
+  header: {title: …, depth: normale}           # champs remplacés
   lessons:
   - keep: <id>              # ancienne leçon gardée ; title, notes, tables,
     notes: …                # add (cartes ajoutées à la fin), drop (ids), edit

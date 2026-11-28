@@ -22,9 +22,10 @@ la même année ; la compilation refuse un titre sans date. Pour une période,
 
 Chaque unité suit le même schéma :
 
-1. **Une introduction, facultative** (`intro` sur l'unité) : le contexte, les
-   grandes idées. Elle s'affiche avant le premier paragraphe et en tête du texte
-   intégral.
+1. **Pas de présentation** (`intro` sur l'unité) : le champ existe, et
+   s'afficherait en tête du premier rappel et du texte intégral, mais une
+   unité-texte n'en porte pas (retiré le 2026-11-28) : la situation du texte va
+   dans le rappel de la première leçon d'introduction.
 2. **Des leçons d'introduction, dès que le texte est difficile ou que la
    matière fournie le permet** (`<id>-i1`, `<id>-i2`…, `passage` avec
    `label: "Introduction"` et sans `text`) : un rappel qui donne le problème
@@ -119,8 +120,6 @@ en un seul paragraphe.
 id: n1841
 title: Note sur les disciples de Hegel (1841)
 subtitle: Thèse de doctorat, Ire partie, chapitre 4, note 2
-intro: |-
-  Le contexte du texte, ses grandes idées…
 lessons:
 - id: n1841-p1
   title: "Contre l'explication morale du système hégélien"   # intitulé du §
