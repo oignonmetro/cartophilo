@@ -5,7 +5,7 @@ chaque idée, associer une thèse à un endroit, et retrouver l'ordre du raisonn
 n'y explique pas les liens entre les parties (conséquence, nuance, problème,
 etc.) : abandonné le 2026-11-28, ni dans l'arbre, ni dans les tableaux, ni
 dans les rappels et les cartes (voir « Pas de relations »). Elle complète l'unité de texte (`content/textes.md`), qui
-fait savoir citer un passage. Elle va dans une piste de repérage : Repérages
+fait savoir citer un passage. Elle va dans une piste de repérage : Œuvres
 dans le Hors-programme (à la fin, séparée des pistes par domaine, qui ne
 reçoivent pas d'unité-œuvre), ou Repérage chez Marx et Plotin. Même couleur
 que la piste (`color: sky`) ; `group` reste utile pour réunir plusieurs

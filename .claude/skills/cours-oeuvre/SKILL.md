@@ -1,6 +1,6 @@
 ---
 name: cours-oeuvre
-description: Écrit ou refond le cours d'une œuvre d'un autre auteur que Plotin (le De l'âme d'Aristote, la Critique de la faculté de juger téléologique de Kant, un livre de l'Éthique…) avec exactement la méthode des cours de traités de Plotin (skill cours-traite) : un notebook NotebookLM consacré à l'œuvre (découpage en mouvements, explication de chaque argument) et, si possible, le PDF de l'édition de référence (citations, repères, notes), analyse du raisonnement, sans question à l'utilisateur avant sa relecture finale, plan en tableau de structure et sous-repérages, une leçon par mouvement, rappels qui argumentent en homme de fer, cascades de citations et cartes d'argument, passe de clarification, validation, branchement dans la piste (Œuvres de La vie, Repérages du Hors-programme, Repérage de Marx), commit et push. À utiliser dès qu'on demande un « cours » ou une « unité-œuvre » sur une œuvre ou une partie d'œuvre à partir d'un NotebookLM, de « faire comme les traités de Plotin » pour un autre auteur, ou de refondre un tel cours.
+description: Écrit ou refond le cours d'une œuvre d'un autre auteur que Plotin (le De l'âme d'Aristote, la Critique de la faculté de juger téléologique de Kant, un livre de l'Éthique…) avec exactement la méthode des cours de traités de Plotin (skill cours-traite) : un notebook NotebookLM consacré à l'œuvre (découpage en mouvements, explication de chaque argument) et, si possible, le PDF de l'édition de référence (citations, repères, notes), analyse du raisonnement, sans question à l'utilisateur avant sa relecture finale, plan en tableau de structure et sous-repérages, une leçon par mouvement, rappels qui argumentent en homme de fer, cascades de citations et cartes d'argument, passe de clarification, validation, branchement dans la piste (Œuvres de La vie, Œuvres du Hors-programme, Repérage de Marx), commit et push. À utiliser dès qu'on demande un « cours » ou une « unité-œuvre » sur une œuvre ou une partie d'œuvre à partir d'un NotebookLM, de « faire comme les traités de Plotin » pour un autre auteur, ou de refondre un tel cours.
 ---
 
 # Écrire le cours d'une œuvre, à la manière des traités de Plotin
@@ -72,7 +72,7 @@ l'autre).
   avec son plan, ses sous-repérages et ses leçons, réunies par `group`.
 - **La piste** : par défaut celle dont relève l'œuvre ; pour un auteur
   classique sur la vie (Aristote, Kant, Bergson, Canguilhem), Œuvres de La
-  vie (`la-vie`, piste `oeuvres`) ; sinon Repérages du Hors-programme
+  vie (`la-vie`, piste `oeuvres`) ; sinon Œuvres du Hors-programme
   (`hors-programme`, piste `reperages`) ou Repérage de Marx (`marx`).
 
 Un **commentaire** sur un auteur (un livre sur Bichat, pas les
