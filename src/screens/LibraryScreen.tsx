@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
+import { Fragment, useEffect, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import type { LibraryCourse, SubjectGroup, TermEntry, Track, TreatiseEntry, Unit } from '@/content/schema'
@@ -32,25 +32,25 @@ import { ChevronLeftIcon, ClockIcon, FlameIcon, StarIcon, UnitIcon } from '@/com
 
 /**
  * Cartes en pile sur téléphone, en grille sur ordinateur, avec autant de
- * colonnes que la largeur en admet. `dense` : un groupe déplié occupe toute
- * la largeur (voir `Fold`), et les cartes suivantes viennent combler la
- * rangée qu'il quitte.
+ * colonnes que la largeur en admet. Un groupe (voir `Fold`) y occupe toujours
+ * une rangée entière : les unités seules qui se suivent forment une grille, et
+ * chaque groupe vient s'intercaler entre elles, dans l'ordre du contenu.
  */
-const CARD_GRID =
-  'flex flex-col gap-3 lg:grid lg:grid-flow-row-dense lg:grid-cols-[repeat(auto-fill,minmax(min(100%,21rem),1fr))]'
+const CARD_GRID = 'flex flex-col gap-3 lg:grid lg:grid-cols-[repeat(auto-fill,minmax(min(100%,21rem),1fr))]'
 
-/** Contenu d'un groupe déplié : en retrait sur téléphone, en colonnes dans son bloc sur ordinateur. */
+/** Contenu d'un groupe déplié : en retrait sous sa ligne, en grille sur ordinateur. */
 const FOLD_PANEL =
-  'ml-4 flex flex-col gap-2 border-l-2 border-line pl-3 lg:ml-0 lg:grid lg:grid-cols-[repeat(auto-fill,minmax(min(100%,21rem),1fr))] lg:border-l-0 lg:p-3'
+  'ml-4 flex flex-col gap-2 border-l-2 border-line pl-3 lg:grid lg:grid-cols-[repeat(auto-fill,minmax(min(100%,20rem),1fr))] lg:gap-3 lg:pb-2'
 
 /**
- * Repli d'un groupe : un en-tête, puis son contenu quand il est ouvert. Sur
- * ordinateur, le groupe ouvert devient un seul bloc encadré, en-tête compris,
- * sur toute la largeur de la grille : séparés, l'en-tête et son contenu ne se
- * lisaient plus comme un tout.
+ * Repli d'un groupe : une ligne d'en-tête, puis son contenu quand il est
+ * ouvert. Sur ordinateur, un groupe n'est pas une carte parmi les autres mais
+ * une section : sa ligne prend toute la largeur, et son contenu s'ouvre juste
+ * dessous, sans que rien d'autre ne change de place. Une carte de groupe dans
+ * la grille s'étirait à la hauteur de ses voisines et devait en sortir pour
+ * se déplier.
  *
- * Un simple fondu à l'ouverture plutôt qu'une hauteur animée, et rien à la
- * fermeture, qui laisserait un instant le contenu hors de son bloc.
+ * Un simple fondu à l'ouverture plutôt qu'une hauteur animée.
  */
 function Fold({
   open,
@@ -69,33 +69,14 @@ function Fold({
   header: React.ReactNode
   children: React.ReactNode
 }) {
-  const block = useRef<HTMLDivElement>(null)
-  // Le bloc ouvert peut passer à la rangée suivante : on le garde en vue, mais
-  // seulement après un clic, pas quand l'écran revient avec ses replis ouverts.
-  const clicked = useRef(false)
-  useEffect(() => {
-    if (open && clicked.current) block.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
-    clicked.current = false
-  }, [open])
-
   return (
-    <div
-      ref={block}
-      className={`flex flex-col gap-3 ${
-        open ? `lg:col-span-full lg:gap-0 lg:overflow-hidden lg:rounded-blob lg:border-2 lg:bg-ink/[0.02] ${tone.openBorder}` : ''
-      }`}
-    >
+    <div className="flex flex-col gap-3 lg:col-span-full">
       <button
         type="button"
-        onClick={() => {
-          clicked.current = true
-          onToggle()
-        }}
+        onClick={onToggle}
         aria-expanded={open}
         disabled={locked}
-        className={`card-3d flex w-full items-center gap-4 px-4 py-4 text-left ${
-          open ? 'lg:rounded-none lg:border-0 lg:border-b-2 lg:border-line lg:shadow-none' : 'lg:flex-1'
-        }`}
+        className={`card-3d flex w-full items-center gap-4 px-4 py-4 text-left lg:py-2.5 ${open ? tone.openBorder : ''}`}
       >
         {header}
         {!locked && (
