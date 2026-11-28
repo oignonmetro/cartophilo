@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useMemo, useState } from 'react'
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import type { LibraryCourse, SubjectGroup, TermEntry, Track, TreatiseEntry, Unit } from '@/content/schema'
@@ -31,26 +31,38 @@ import { NoteBlocks, TONES, Rich } from '@/components/session/RuleNote'
 import { ChevronLeftIcon, ClockIcon, FlameIcon, StarIcon, UnitIcon } from '@/components/icons'
 
 /**
- * Cartes en pile sur téléphone, en grille sur ordinateur, avec autant de
- * colonnes que la largeur en admet. Un groupe (voir `Fold`) y occupe toujours
- * une rangée entière : les unités seules qui se suivent forment une grille, et
- * chaque groupe vient s'intercaler entre elles, dans l'ordre du contenu.
+ * Sur ordinateur, un groupe ouvert (voir `Fold`) tient lieu de page : le
+ * conteneur qui porte cette classe cache tout ce qui ne le contient pas.
  */
-const CARD_GRID = 'flex flex-col gap-3 lg:grid lg:grid-cols-[repeat(auto-fill,minmax(min(100%,21rem),1fr))]'
-
-/** Contenu d'un groupe déplié : en retrait sous sa ligne, en grille sur ordinateur. */
-const FOLD_PANEL =
-  'ml-4 flex flex-col gap-2 border-l-2 border-line pl-3 lg:grid lg:grid-cols-[repeat(auto-fill,minmax(min(100%,20rem),1fr))] lg:gap-3 lg:pb-2'
+const DRILL_HOST = 'lg:[&:has([data-drill])>:not([data-drill]):not(:has([data-drill]))]:hidden'
 
 /**
- * Repli d'un groupe : une ligne d'en-tête, puis son contenu quand il est
- * ouvert. Sur ordinateur, un groupe n'est pas une carte parmi les autres mais
- * une section : sa ligne prend toute la largeur, et son contenu s'ouvre juste
- * dessous, sans que rien d'autre ne change de place. Une carte de groupe dans
- * la grille s'étirait à la hauteur de ses voisines et devait en sortir pour
- * se déplier.
+ * Cartes en pile sur téléphone, en grille sur ordinateur, avec autant de
+ * colonnes que la largeur en admet. Unités seules et groupes y sont des
+ * cartes de même gabarit.
+ */
+const CARD_GRID = `flex flex-col gap-3 lg:grid lg:grid-cols-[repeat(auto-fill,minmax(min(100%,21rem),1fr))] lg:gap-4 ${DRILL_HOST}`
+
+/** Contenu d'un groupe ouvert : en retrait sous son en-tête sur téléphone, en grille sur ordinateur. */
+const FOLD_PANEL =
+  'ml-4 flex flex-col gap-2 border-l-2 border-line pl-3 lg:ml-0 lg:grid lg:grid-cols-[repeat(auto-fill,minmax(min(100%,21rem),1fr))] lg:gap-4 lg:border-l-0 lg:pl-0'
+
+/** Sur ordinateur, les groupes s'ouvrent un par un, en page (voir `Fold`). */
+function isWide(): boolean {
+  return typeof window !== 'undefined' && window.matchMedia('(min-width: 1024px)').matches
+}
+
+/**
+ * Repli d'un groupe.
  *
- * Un simple fondu à l'ouverture plutôt qu'une hauteur animée.
+ * Sur téléphone, un en-tête qui déroule son contenu en dessous, en retrait.
+ *
+ * Sur ordinateur, une carte comme les autres dans la grille, mais en pile
+ * (une seconde tranche sous la carte), avec les premiers titres qu'elle
+ * contient. L'ouvrir y entre comme dans un dossier : le groupe prend la place
+ * de la liste (voir `DRILL_HOST`), et son en-tête devient un retour. Déplié
+ * sur place, un groupe ne trouvait pas sa forme dans une grille : carte trop
+ * haute à côté des unités, bloc qui quittait sa place, ou ligne pleine largeur.
  */
 function Fold({
   open,
@@ -58,6 +70,7 @@ function Fold({
   locked = false,
   tone,
   header,
+  preview = [],
   children,
 }: {
   open: boolean
@@ -67,21 +80,63 @@ function Fold({
   tone: (typeof TRACK_TONES)[string]
   /** Vignette et titre de l'en-tête ; le chevron s'y ajoute. */
   header: React.ReactNode
+  /** Titres de ce que contient le groupe, montrés sur sa carte fermée (ordinateur). */
+  preview?: string[]
   children: React.ReactNode
 }) {
+  const drill = open && !locked
+  const block = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (drill && isWide()) block.current?.scrollIntoView({ block: 'start' })
+  }, [drill])
+  const shown = preview.slice(0, 3)
+  const more = preview.length - shown.length
+
   return (
-    <div className="flex flex-col gap-3 lg:col-span-full">
+    <div
+      ref={block}
+      data-drill={drill ? '' : undefined}
+      className={drill ? 'flex flex-col gap-3 lg:col-span-full lg:gap-4' : 'flex flex-col gap-3'}
+    >
       <button
         type="button"
         onClick={onToggle}
         aria-expanded={open}
         disabled={locked}
-        className={`card-3d flex w-full items-center gap-4 px-4 py-4 text-left lg:py-2.5 ${open ? tone.openBorder : ''}`}
+        className={`card-3d flex w-full flex-col text-left ${
+          drill
+            ? `${tone.openBorder} lg:rounded-none lg:border-0 lg:bg-transparent lg:shadow-none`
+            : 'lg:h-full lg:shadow-[0_4px_0_0_var(--color-line),0_10px_0_-3px_var(--color-line)]'
+        }`}
       >
-        {header}
-        {!locked && (
-          <span className={`text-ink-faint transition-transform ${open ? 'rotate-90' : '-rotate-90'}`}>
-            <ChevronLeftIcon size={20} />
+        <span className={drill ? 'flex w-full items-center gap-4 px-4 py-4 lg:px-1 lg:py-0' : 'flex w-full items-center gap-4 px-4 py-4'}>
+          {drill && (
+            <span className="hidden shrink-0 rounded-full p-1 text-ink-faint hover:bg-ink/5 hover:text-ink lg:block" title="Revenir à la liste">
+              <ChevronLeftIcon size={24} />
+            </span>
+          )}
+          {header}
+          {!locked && (
+            <span className={`text-ink-faint transition-transform ${drill ? 'rotate-90 lg:hidden' : '-rotate-90 lg:rotate-180'}`}>
+              <ChevronLeftIcon size={20} />
+            </span>
+          )}
+        </span>
+        {!drill && shown.length > 0 && (
+          <span className="mt-auto hidden w-full flex-col gap-1 border-t-2 border-line px-4 py-2.5 text-xs text-ink-soft lg:flex">
+            {shown.map((title, index) => (
+              <span key={index} className="flex items-center gap-2">
+                <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${tone.bg}`} />
+                <span className="truncate">
+                  <Rich text={title} />
+                </span>
+              </span>
+            ))}
+            {more > 0 && (
+              <span className="pl-3.5 font-bold text-ink-faint">
+                et {more} autre{more > 1 ? 's' : ''}
+              </span>
+            )}
           </span>
         )}
       </button>
@@ -281,8 +336,9 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
   }, [groupsKey])
   const toggleGroup = (group: string) => {
     setOpenGroups((current) => {
-      const next = new Set(current)
-      if (next.has(group)) next.delete(group)
+      // Sur ordinateur, un groupe ouvert tient lieu de page : un seul à la fois.
+      const next = new Set(isWide() ? [] : current)
+      if (current.has(group)) next.delete(group)
       else next.add(group)
       openGroupsMemory.set(groupsKey, next)
       return next
@@ -886,6 +942,7 @@ function GroupSection({
       open={open}
       onToggle={onToggle}
       tone={tone}
+      preview={units.map((unit) => unit.title)}
       header={
         <>
           <ProgressRing
@@ -989,6 +1046,7 @@ function TreatiseIndexView({
             open={open}
             onToggle={() => onToggleGroup(key)}
             tone={tone}
+            preview={group.map((entry) => entry.title)}
             header={
               <>
                 {cover ? (
@@ -1098,7 +1156,7 @@ function GlossarySearch({
   }, [units, terms, needle])
 
   return (
-    <div className="flex flex-col gap-3">
+    <div className={`flex flex-col gap-3 ${DRILL_HOST}`}>
       <input
         type="search"
         value={query}
@@ -1162,7 +1220,7 @@ function SubjectsView({
   const found = shown.reduce((sum, group) => sum + group.subjects.length, 0)
 
   return (
-    <div className="flex flex-col gap-3">
+    <div className={`flex flex-col gap-3 ${DRILL_HOST}`}>
       <h3 className="px-1 text-xs font-black tracking-wide text-ink-faint uppercase">Sujets traités</h3>
       {children ?? (
         <p className={`rounded-2xl border-2 border-dashed ${tone.border} px-4 py-4 text-center text-xs text-ink-soft`}>
@@ -1201,6 +1259,7 @@ function SubjectsView({
               onToggle={() => onToggleGroup(key)}
               locked={Boolean(needle)}
               tone={tone}
+              preview={group.subjects.map((subject) => subject.title)}
               header={
                 <>
                   <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full ${tone.soft} text-sm font-black ${tone.text}`}>
