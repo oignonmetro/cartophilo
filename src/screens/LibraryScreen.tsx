@@ -109,7 +109,7 @@ function Fold({
             : 'lg:h-full lg:shadow-[0_4px_0_0_var(--color-line),0_10px_0_-3px_var(--color-line)]'
         }`}
       >
-        <span className={drill ? 'flex w-full items-center gap-4 px-4 py-4 lg:px-1 lg:py-0' : 'flex w-full items-center gap-4 px-4 py-4'}>
+        <span className={drill ? 'flex w-full items-center gap-4 px-4 py-4 lg:px-1 lg:py-0' : 'flex w-full flex-1 items-center gap-4 px-4 py-4'}>
           {drill && (
             <span className="hidden shrink-0 rounded-full p-1 text-ink-faint hover:bg-ink/5 hover:text-ink lg:block" title="Revenir à la liste">
               <ChevronLeftIcon size={24} />
@@ -123,7 +123,7 @@ function Fold({
           )}
         </span>
         {!drill && shown.length > 0 && (
-          <span className="mt-auto hidden w-full flex-col gap-1 border-t-2 border-line px-4 py-2.5 text-xs text-ink-soft lg:flex">
+          <span className="hidden w-full flex-col gap-1.5 border-t-2 border-line px-4 py-3 text-sm text-ink-soft lg:flex">
             {shown.map((title, index) => (
               <span key={index} className="flex items-center gap-2">
                 <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${tone.bg}`} />
@@ -953,7 +953,7 @@ function GroupSection({
           <span className="flex-1">
             <span className="text-base leading-tight font-extrabold">{group}</span>
             <span className="mt-0.5 block text-xs font-bold text-ink-faint">
-              {units.length} unité{units.length > 1 ? 's' : ''}
+              {units.length} unité{units.length > 1 ? 's' : ''} · {countLabel(units[0]!.kind, mastery.total)}
             </span>
           </span>
         </>
