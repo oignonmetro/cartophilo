@@ -123,7 +123,10 @@ l'épreuve :
   l'introduction de Chaintreuil et Rouquayrol (`intro1` à `intro5`), puis
   « Vraie vie et modes de vie dans la philosophie antique » de Chapuis
   (`vies1` à `vies6`), et « De la biologie à l'éthique : Aristote et la
-  vie » de Ribas (`arvie1` à `arvie4`).
+  vie » de Ribas (`arvie1` à `arvie4`), et « Canguilhem : la philosophie à
+  l'épreuve de l'activité normative du vivant » de Depetris (`cang1` à
+  `cang4`, sous « Canguilhem et l'activité normative du vivant » ; les pages
+  378-379 manquent au scan).
 
 ## Décidé : la correspondance technique avec le moteur de contenu
 

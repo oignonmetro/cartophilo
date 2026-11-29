@@ -1,0 +1,684 @@
+# Chapitre sur Canguilhem (voir cang1 pour la source et la méthode), p. 364-368 :
+# la « vitalité du vitalisme », la connaissance de la vie par le vivant, la
+# thérapeutique. NP = Essai de 1943.
+
+id: cang2
+title: "Vitalisme et connaissance par le vivant"
+subtitle: "Remettre le mécanisme à sa place, penser à partir du vivant, et écouter le malade"
+icon: compass
+color: green
+group: "Canguilhem et l'activité normative du vivant"
+lessons:
+- id: cang2-l1
+  title: "La vitalité du vitalisme"
+  notes: |-
+    **Du côté de l'histoire des sciences, la tension entre la vie et sa connaissance prend la forme d'un conflit entre mécanisme et vitalisme**, qu'étudie « Aspects du vitalisme », dans *La connaissance de la vie*. Le {violet}vitalisme{/violet} se définit d'abord comme {teal}« {/teal}toute {teal}biologie soucieuse de son indépendance{/teal} à l'égard des {teal}ambitions annexionnistes{/teal} des sciences de la matière » (OC II, p. 426) : un {amber}antiréductionnisme biologique{/amber}, qui refuse que la physique et la chimie absorbent l'étude du vivant.
+
+    ? Mécanisme : l'explication du vivant comme d'un assemblage matériel soumis aux seules lois de la matière, sur le modèle de la machine.
+
+    **C'est aussi une tradition et un corpus** : {sky}Hippocrate{/sky}, {sky}Aristote{/sky}, {sky}Barthez{/sky}, {sky}Blumenbach{/sky}, {sky}Bichat{/sky}, {sky}Claude Bernard{/sky}, {sky}Stahl{/sky}, {sky}Lamarck{/sky}, {sky}Goldstein{/sky}. On la reconnaît souvent à un retour à l'antique, à une aspiration à la spéculation philosophique, à un vocabulaire ({yellow}principe vital, âme, entéléchie{/yellow}, {blue}*natura medicatrix*{/blue}, la nature qui guérit) et à des principes d'origine médicale : {amber}confiance dans la nature et dans la capacité de guérison du vivant, méfiance envers les remèdes{/amber}.
+
+    **Il ne s'agit pas de défendre tout le vitalisme contre tout le mécanisme, mais d'en comprendre le sens.** Pour un biologiste, le vitalisme n'est peut-être plus qu'une illusion ; mais alors {amber}pourquoi cette illusion persiste-t-elle ?{/amber} N'a-t-il pas opposé au mécanisme des objections assez fortes pour l'obliger à en tenir compte et à déplacer ses positions ? D'où l'enjeu :
+
+    {teal}« {/teal}comprendre {teal}la vitalité du vitalisme{/teal} c'est s'engager dans {teal}une recherche du sens des rapports{/teal} entre la vie et la science en général, la vie et la science de la vie plus spécialement » (OC II, p. 428).
+
+    **Le vitalisme a dès lors une double valeur.**
+    - Il traduit une exigence : celle du vivant humain, qui {coral}refuse le mécanisme{/coral} sous sa forme théorique ({yellow}le corps-machine{/yellow}) mais aussi technologique ({yellow}le geste de travail mécanisé{/yellow}).
+    - Il a une {coral}fécondité scientifique{/coral} : des biologistes vitalistes ont contribué à l'embryologie moderne ({sky}Wolff{/sky}, {sky}von Baer{/sky}), à la théorie cellulaire ({sky}Oken{/sky}, {sky}Müller{/sky}), au concept de {violet}réflexe{/violet} ({sky}Willis{/sky}, {sky}Pflüger{/sky}), auquel Canguilhem consacre sa thèse, *La formation du concept de réflexe aux XVIIe et XVIIIe siècles*.
+
+    ! Comprendre la vitalité du vitalisme n'est pas soutenir que les vitalistes ont raison : c'est chercher ce que dit de la vie la persistance d'une doctrine tenue pour fausse.
+  points:
+  - id: cang2-l1-p1
+    sentence: "__Étudier le vitalisme__, c'est pour Canguilhem comprendre le sens d'une doctrine face au ___, sans défendre l'une **en bloc** contre l'autre."
+    answer: "mécanisme"
+    alt: []
+  - id: cang2-l1-p2
+    sentence: "L'étude de Canguilhem qui affronte ce conflit au **mécanisme**, dans *La connaissance de la vie*, s'intitule « *Aspects du* ___ »."
+    answer: "vitalisme"
+    alt: []
+  - id: cang2-l1-p3
+    sentence: "« Aspects du vitalisme » : le vitalisme est « toute biologie soucieuse de son ___ à l'égard des ambitions annexionnistes des sciences de la matière »"
+    answer: "indépendance"
+    alt: []
+    citation: true
+  - id: cang2-l1-p4
+    sentence: "« Aspects du vitalisme » : le vitalisme est « toute biologie soucieuse de son indépendance à l'égard des ambitions ___ des sciences de la matière »"
+    answer: "annexionnistes"
+    alt: []
+    citation: true
+  - id: cang2-l1-p5
+    sentence: "« Aspects du vitalisme » : le vitalisme est « toute biologie soucieuse de son indépendance à l'égard des ambitions annexionnistes des sciences de la ___ »"
+    answer: "matière"
+    alt: []
+    citation: true
+  - id: cang2-l1-p6
+    sentence: "La définition du **vitalisme** comme « biologie soucieuse de son indépendance » vient d'« *___* »."
+    answer: "Aspects du vitalisme"
+    alt: []
+    citation: true
+  - id: cang2-l1-p7
+    sentence: "Défini comme une biologie jalouse de son indépendance, le **vitalisme** est un ___ biologique."
+    answer: "antiréductionnisme"
+    alt: ["anti-réductionnisme"]
+  - id: cang2-l1-p8
+    sentence: "La tradition vitaliste a pour vocabulaire le principe vital, l'âme, l'___ ou la *natura medicatrix*."
+    answer: "entéléchie"
+    alt: []
+  - id: cang2-l1-p9
+    sentence: "Dans le vocabulaire vitaliste, la formule latine *natura* ___ désigne **la nature qui guérit**."
+    answer: "medicatrix"
+    alt: []
+  - id: cang2-l1-p10
+    sentence: "__Les principes vitalistes sont à l'origine médicaux__ : confiance dans la nature et dans la capacité de ___ du vivant."
+    answer: "guérison"
+    alt: []
+  - id: cang2-l1-p11
+    sentence: "__Les principes vitalistes sont à l'origine médicaux__ : confiance dans la nature, et méfiance vis-à-vis des ___."
+    answer: "remèdes"
+    alt: []
+  - id: cang2-l1-p12
+    sentence: "__Pour un biologiste, le vitalisme n'est peut-être plus qu'une illusion__ ; Canguilhem s'étonne pourtant de la ___ de cette illusion."
+    answer: "persistance"
+    alt: []
+  - id: cang2-l1-p13
+    sentence: "« Aspects du vitalisme » : « comprendre la ___ du vitalisme c'est s'engager dans une recherche du sens des rapports entre la vie et la science en général, la vie et la science de la vie plus spécialement »"
+    answer: "vitalité"
+    alt: []
+    citation: true
+  - id: cang2-l1-p14
+    sentence: "« Aspects du vitalisme » : « comprendre la vitalité du vitalisme c'est s'engager dans une recherche du ___ des rapports entre la vie et la science en général, la vie et la science de la vie plus spécialement »"
+    answer: "sens"
+    alt: []
+    citation: true
+  - id: cang2-l1-p15
+    sentence: "« Aspects du vitalisme » : « comprendre la vitalité du vitalisme c'est s'engager dans une recherche du sens des rapports entre la vie et la science en général, la vie et la ___ plus spécialement »"
+    answer: "science de la vie"
+    alt: []
+    citation: true
+  - id: cang2-l1-p16
+    sentence: "La formule « comprendre la **vitalité du vitalisme** » se lit dans « *___* »."
+    answer: "Aspects du vitalisme"
+    alt: []
+    citation: true
+  - id: cang2-l1-p17
+    sentence: "__Première valeur du vitalisme__ : il traduit une **exigence** du vivant humain, le refus du mécanisme sous sa forme théorique mais aussi ___."
+    answer: "technologique"
+    alt: []
+  - id: cang2-l1-p18
+    sentence: "__Le refus vitaliste du mécanisme vise__ le corps-machine, mais aussi le geste de ___ **mécanisé**."
+    answer: "travail"
+    alt: []
+  - id: cang2-l1-p19
+    sentence: "__Seconde valeur du vitalisme__ : il a une certaine ___ scientifique, en embryologie, en théorie cellulaire, à propos du réflexe."
+    answer: "fécondité"
+    alt: []
+  - id: cang2-l1-p20
+    sentence: "Canguilhem consacre sa **thèse** d'histoire des sciences à la formation du concept de ___ aux XVIIe et XVIIIe siècles."
+    answer: "réflexe"
+    alt: []
+  - id: cang2-l1-p21
+    sentence: "Les vitalistes **Wolff** et **von Baer** ont contribué à l'___ moderne."
+    answer: "embryologie"
+    alt: []
+  - id: cang2-l1-p22
+    sentence: "Les travaux d'**Oken** et de **Müller** ont contribué à la formation de la théorie ___."
+    answer: "cellulaire"
+    alt: []
+- id: cang2-l2
+  title: "Remettre le mécanisme à sa place"
+  notes: |-
+    **Le vitalisme et le mécanisme ne sont pas deux doctrines de même nature** : l'un traduit une exigence, l'autre une méthode.
+
+    {teal}« {/teal}Si le vitalisme traduit {teal}une exigence permanente de la vie dans le vivant{/teal}, le mécanisme traduit {teal}une attitude permanente du vivant humain devant la vie{/teal}. L'homme c'est {teal}le vivant séparé de la vie par la science{/teal} et s'essayant à {teal}rejoindre la vie à travers la science{/teal}. Si le vitalisme est {teal}informulé comme une exigence{/teal}, le mécanisme est {teal}strict et impérieux comme une méthode »{/teal} (« Aspects du vitalisme », OC II, p. 430).
+
+    | | Vitalisme | Mécanisme |
+    | Ce qu'il traduit | une exigence | une attitude |
+    | Sa place | la vie dans le vivant | le vivant devant la vie |
+    | Sa forme | informulée | stricte et impérieuse |
+
+    **Les deux sont permanents** : on ne se débarrasse ni de l'un ni de l'autre. Pour connaître la vie, l'homme doit la mettre à distance, comme un objet ; mais il reste un vivant qui ne se reconnaît pas tout entier dans cet objet.
+
+    **Le mécanisme n'est donc pas rejeté** : {green}sa rigueur fait progresser la science{/green}. Il faut seulement {amber}circonscrire ses prétentions{/amber} :
+
+    {teal}« {/teal}Les {teal}renaissances du vitalisme{/teal} traduisent peut-être de façon discontinue {teal}la méfiance permanente de la vie{/teal} devant {teal}la mécanisation de la vie{/teal}. C'est la vie cherchant à {teal}remettre le mécanisme à sa place dans la vie »{/teal} (OC II, p. 444).
+
+    Ces renaissances ne sont donc pas de simples sursauts réactionnaires, et {coral}n'ont rien d'intrinsèquement contre-révolutionnaire du seul fait que des totalitarismes se sont réclamés de concepts vitalistes{/coral}.
+
+    **En ce sens, Canguilhem est vitaliste.** « Machine et organisme » montre que, {green}si l'organisme peut être théorisé sur le modèle de la machine, c'est parce qu'on a construit les machines sur le modèle des organismes{/green}. L'activité technique retrouve son sens premier : {amber}résoudre des problèmes qui se posent à l'organisme{/amber}. La machine est donc {coral}subordonnée à l'organisme, logiquement et chronologiquement{/coral} : {yellow}la pince{/yellow} prolonge la main qui saisit, et l'on comprend la pince à partir de la main avant de pouvoir expliquer la main par la pince.
+
+    **Il refuse en revanche le vitalisme classique**, celui qui {teal}« {/teal}admet l'insertion du vivant dans un milieu physique aux lois duquel {teal}il constitue une exception »{/teal} (« Aspects du vitalisme », OC II, p. 440), comme {yellow}un empire dans un empire{/yellow}. {red}Les organismes n'échappent pas aux lois de la physique et de la chimie.{/red} Pour {sky}Charles Wolfe{/sky}, ces thèses expriment moins une métaphysique de la vie qu'un {violet}vitalisme d'expérience{/violet}, qui fait droit au point de vue subjectif sans abandonner le rationalisme et la science qui lui servent de garde-fous.
+  points:
+  - id: cang2-l2-p1
+    sentence: "« Aspects du vitalisme » : « Si le vitalisme traduit une ___ permanente de la vie dans le vivant, le mécanisme traduit une attitude permanente du vivant humain devant la vie. »"
+    answer: "exigence"
+    alt: []
+    citation: true
+  - id: cang2-l2-p2
+    sentence: "« Aspects du vitalisme » : « Si le vitalisme traduit une exigence permanente de la vie ___, le mécanisme traduit une attitude permanente du vivant humain devant la vie. »"
+    answer: "dans le vivant"
+    alt: []
+    citation: true
+  - id: cang2-l2-p3
+    sentence: "« Aspects du vitalisme » : « Si le vitalisme traduit une exigence permanente de la vie dans le vivant, le mécanisme traduit une ___ permanente du vivant humain devant la vie. »"
+    answer: "attitude"
+    alt: []
+    citation: true
+  - id: cang2-l2-p4
+    sentence: "« Aspects du vitalisme » : « Si le vitalisme traduit une exigence permanente de la vie dans le vivant, le mécanisme traduit une attitude permanente du vivant humain ___ la vie. »"
+    answer: "devant"
+    alt: []
+    citation: true
+  - id: cang2-l2-p5
+    sentence: "« Aspects du vitalisme » : « L'homme c'est le vivant ___ de la vie par la science et s'essayant à rejoindre la vie à travers la science. »"
+    answer: "séparé"
+    alt: []
+    citation: true
+  - id: cang2-l2-p6
+    sentence: "« Aspects du vitalisme » : « L'homme c'est le vivant séparé de la vie par la ___ et s'essayant à rejoindre la vie à travers la ___. »"
+    answer: "science ; science"
+    alt: []
+    citation: true
+  - id: cang2-l2-p7
+    sentence: "« Aspects du vitalisme » : « L'homme c'est le vivant séparé de la vie par la science et s'essayant à ___ la vie à travers la science. »"
+    answer: "rejoindre"
+    alt: []
+    citation: true
+  - id: cang2-l2-p8
+    sentence: "« Aspects du vitalisme » : « Si le vitalisme est ___ comme une exigence, le mécanisme est strict et impérieux comme une méthode. »"
+    answer: "informulé"
+    alt: []
+    citation: true
+  - id: cang2-l2-p9
+    sentence: "« Aspects du vitalisme » : « Si le vitalisme est informulé comme une exigence, le mécanisme est ___ comme une méthode. »"
+    answer: "strict et impérieux"
+    alt: []
+    citation: true
+  - id: cang2-l2-p10
+    sentence: "« Aspects du vitalisme » : « Si le vitalisme est informulé comme une exigence, le mécanisme est strict et impérieux comme une ___. »"
+    answer: "méthode"
+    alt: []
+    citation: true
+  - id: cang2-l2-p11
+    sentence: "« L'homme c'est **le vivant séparé de la vie** par la science » : la phrase se lit dans « *___* »."
+    answer: "Aspects du vitalisme"
+    alt: []
+    citation: true
+  - id: cang2-l2-p12
+    sentence: "__Le mécanisme n'est pas à rejeter__, car sa ___ fait progresser la science : il faut seulement en circonscrire les **prétentions**."
+    answer: "rigueur"
+    alt: []
+  - id: cang2-l2-p13
+    sentence: "« Aspects du vitalisme » : « Les ___ du vitalisme traduisent peut-être de façon discontinue la méfiance permanente de la vie devant la mécanisation de la vie. »"
+    answer: "renaissances"
+    alt: []
+    citation: true
+  - id: cang2-l2-p14
+    sentence: "« Aspects du vitalisme » : « Les renaissances du vitalisme traduisent peut-être de façon discontinue la ___ permanente de la vie devant la mécanisation de la vie. »"
+    answer: "méfiance"
+    alt: []
+    citation: true
+  - id: cang2-l2-p15
+    sentence: "« Aspects du vitalisme » : « Les renaissances du vitalisme traduisent peut-être de façon discontinue la méfiance permanente de la vie devant la ___ de la vie. »"
+    answer: "mécanisation"
+    alt: []
+    citation: true
+  - id: cang2-l2-p16
+    sentence: "« Aspects du vitalisme » : « C'est la vie cherchant à remettre le mécanisme ___ dans la vie »"
+    answer: "à sa place"
+    alt: []
+    citation: true
+  - id: cang2-l2-p17
+    sentence: "__Les renaissances du vitalisme ne sont pas contre-révolutionnaires par nature__, même si des ___ se sont réclamés de **concepts vitalistes**."
+    answer: "totalitarismes"
+    alt: []
+  - id: cang2-l2-p18
+    sentence: "Dans « *___* », Canguilhem montre que l'on n'a pu penser l'organisme comme une machine que parce que **les machines** sont construites sur le modèle des organismes."
+    answer: "Machine et organisme"
+    alt: []
+  - id: cang2-l2-p19
+    sentence: "__Pourquoi peut-on théoriser l'organisme sur le modèle de la machine ?__ Parce qu'on a construit les **machines** sur le modèle des ___."
+    answer: "organismes"
+    alt: []
+  - id: cang2-l2-p20
+    sentence: "__Replacée dans la vie, l'activité technique retrouve son sens premier__ : la résolution des problèmes qui se posent à l'___."
+    answer: "organisme"
+    alt: []
+  - id: cang2-l2-p21
+    sentence: "La machine est **subordonnée** à l'organisme, à la fois logiquement et ___."
+    answer: "chronologiquement"
+    alt: []
+  - id: cang2-l2-p22
+    sentence: "« Aspects du vitalisme » : le vitalisme classique « admet l'insertion du vivant dans un milieu physique aux lois duquel il constitue une ___ »"
+    answer: "exception"
+    alt: []
+    citation: true
+  - id: cang2-l2-p23
+    sentence: "Le vitalisme qui fait du vivant **un empire dans un empire**, soustrait aux lois physiques, Canguilhem le nomme vitalisme ___, et le refuse."
+    answer: "classique"
+    alt: []
+  - id: cang2-l2-p24
+    sentence: "Canguilhem refuse le **vitalisme classique** : les organismes n'échappent pas aux lois de la physique et de la ___."
+    answer: "chimie"
+    alt: []
+  - id: cang2-l2-p25
+    sentence: "__Selon Charles Wolfe__, les thèses de Canguilhem expriment moins une métaphysique de la vie qu'un **vitalisme d'**___."
+    answer: "expérience"
+    alt: []
+  - id: cang2-l2-p26
+    sentence: "__Le vitalisme d'expérience fait droit au point de vue subjectif__ sans abandonner le ___ et la science, qui lui servent de **garde-fous**."
+    answer: "rationalisme"
+    alt: []
+- id: cang2-l3
+  title: "La pensée surgit du vivant"
+  notes: |-
+    **Le problème a aussi une dimension existentielle : connaître fait partie de notre expérience de la vie.** Le titre *La connaissance de la vie* joue sur les deux sens du génitif : {amber}l'acte de connaître le vivant{/amber}, et {amber}une connaissance qui vient d'un vivant particulier, le vivant humain{/amber}. Il n'y a donc pas à opposer terme à terme {pink}la pensée comme analyse, décomposition{/pink}, et {pink}la vie comme synthèse, organisation{/pink} : {green}la pensée surgit de l'activité du vivant{/green}.
+
+    **La pensée naît d'un obstacle**, et sert à le surmonter :
+
+    {teal}« {/teal}La pensée n'est rien d'autre que {teal}le décollement de l'homme et du monde{/teal} qui permet {teal}le recul, l'interrogation, le doute{/teal} (penser c'est peser, etc.) devant {teal}l'obstacle surgi{/teal}. [...] Elle est donc une méthode générale pour la {teal}résolution directe ou indirecte des tensions{/teal} entre l'homme et le milieu. [...] [I]l n'est pas vrai que {teal}la connaissance détruise la vie{/teal}, mais {teal}elle défait l'expérience de la vie{/teal}, afin d'en abstraire, par {teal}l'analyse des échecs{/teal}, des {teal}raisons de prudence{/teal} (sapience, science, etc.) et des {teal}lois de succès éventuels{/teal}, en vue d'aider l'homme à {teal}refaire ce que la vie a fait sans lui{/teal} en lui ou hors de lui » (« La pensée et le vivant », OC II, p. 340).
+
+    Autrement dit : tant que {yellow}la marche{/yellow} réussit, on ne se demande pas comment on marche ; la jambe qui manque oblige à reculer, à analyser, puis à fabriquer de quoi refaire ce que la vie faisait toute seule. {coral}La science naît des problèmes et des échecs des activités techniques du vivant.{/coral}
+
+    **En retour, connaître les vivants, c'est d'abord connaître des formes vivantes dans un milieu.** Pour comprendre le vivant, il faut {amber}retrouver le vivant en soi et adopter son point de vue{/amber}, à la manière de {sky}Jakob von Uexküll{/sky}, qui décrit les mondes animaux à partir de la perception active et du comportement de chaque espèce, et retrouve ainsi le machiniste derrière des animaux tenus pour des machines. D'où la dernière phrase de la préface :
+
+    {teal}« {/teal}Nous soupçonnons que, {teal}pour faire des mathématiques{/teal}, il nous suffirait {teal}d'être anges{/teal}, mais {teal}pour faire de la biologie{/teal}, même avec l'aide de l'intelligence, nous avons besoin parfois de {teal}nous sentir bêtes »{/teal} (OC II, p. 343).
+
+    Un pur esprit pourrait démontrer des théorèmes ; il ne saurait pas ce que c'est pour un être que d'avoir faim ou de fuir, et {coral}ne comprendrait rien au vivant{/coral}.
+  points:
+  - id: cang2-l3-p1
+    sentence: "__La connaissance de la vie a une dimension existentielle__ : connaître est une partie de notre ___ de la vie."
+    answer: "expérience"
+    alt: []
+  - id: cang2-l3-p2
+    sentence: "Le titre *La connaissance de la vie* joue sur les deux sens du ___ : connaître le vivant, et une connaissance qui vient d'un vivant."
+    answer: "génitif"
+    alt: []
+  - id: cang2-l3-p3
+    sentence: "__Au second sens du titre *La connaissance de la vie*__, il s'agit d'une connaissance qui vient d'un vivant spécifique, le vivant ___."
+    answer: "humain"
+    alt: []
+  - id: cang2-l3-p4
+    sentence: "__Il n'y a pas à opposer__ la pensée comme **analyse** et la vie comme ___, car la pensée surgit de l'activité du vivant."
+    answer: "synthèse"
+    alt: []
+  - id: cang2-l3-p5
+    sentence: "« La pensée et le vivant » : « La pensée n'est rien d'autre que le ___ de l'homme et du monde qui permet le recul, l'interrogation, le doute (penser c'est peser, etc.) devant l'obstacle surgi. »"
+    answer: "décollement"
+    alt: []
+    citation: true
+  - id: cang2-l3-p6
+    sentence: "« La pensée et le vivant » : « La pensée n'est rien d'autre que le décollement de l'homme et du monde qui permet le ___, l'interrogation, le doute (penser c'est peser, etc.) devant l'obstacle surgi. »"
+    answer: "recul"
+    alt: []
+    citation: true
+  - id: cang2-l3-p7
+    sentence: "« La pensée et le vivant » : « le recul, l'interrogation, le doute (penser c'est ___, etc.) devant l'obstacle surgi »"
+    answer: "peser"
+    alt: []
+    citation: true
+  - id: cang2-l3-p8
+    sentence: "« La pensée et le vivant » : « le recul, l'interrogation, le doute (penser c'est peser, etc.) devant ___ surgi »"
+    answer: "l'obstacle"
+    alt: []
+    citation: true
+  - id: cang2-l3-p9
+    sentence: "« La pensée et le vivant » : « Elle est donc une méthode générale pour la résolution directe ou indirecte des ___ entre l'homme et le milieu. »"
+    answer: "tensions"
+    alt: []
+    citation: true
+  - id: cang2-l3-p10
+    sentence: "« La pensée et le vivant » : « [I]l n'est pas vrai que la connaissance ___ la vie, mais elle défait l'expérience de la vie »"
+    answer: "détruise"
+    alt: []
+    citation: true
+  - id: cang2-l3-p11
+    sentence: "« La pensée et le vivant » : « [I]l n'est pas vrai que la connaissance détruise la vie, mais elle ___ l'expérience de la vie »"
+    answer: "défait"
+    alt: []
+    citation: true
+  - id: cang2-l3-p12
+    sentence: "« La pensée et le vivant » : « afin d'en abstraire, par l'analyse des ___, des raisons de prudence (sapience, science, etc.) et des lois de succès éventuels »"
+    answer: "échecs"
+    alt: []
+    citation: true
+  - id: cang2-l3-p13
+    sentence: "« La pensée et le vivant » : « afin d'en abstraire, par l'analyse des échecs, des raisons de ___ (sapience, science, etc.) et des lois de succès éventuels »"
+    answer: "prudence"
+    alt: []
+    citation: true
+  - id: cang2-l3-p14
+    sentence: "« La pensée et le vivant » : « afin d'en abstraire, par l'analyse des échecs, des raisons de prudence (sapience, science, etc.) et des lois de ___ éventuels »"
+    answer: "succès"
+    alt: []
+    citation: true
+  - id: cang2-l3-p15
+    sentence: "« La pensée et le vivant » : « en vue d'aider l'homme à ___ ce que la vie a fait sans lui en lui ou hors de lui »"
+    answer: "refaire"
+    alt: []
+    citation: true
+  - id: cang2-l3-p16
+    sentence: "« La pensée et le vivant » : « en vue d'aider l'homme à refaire ce que la vie a fait ___ en lui ou hors de lui »"
+    answer: "sans lui"
+    alt: []
+    citation: true
+  - id: cang2-l3-p17
+    sentence: "« La **pensée** n'est rien d'autre que le décollement de l'homme et du monde [...] » : le passage vient de « *___* »."
+    answer: "La pensée et le vivant"
+    alt: []
+    citation: true
+  - id: cang2-l3-p18
+    sentence: "__D'où naît la science ?__ Des problèmes et des échecs des ___ **du vivant**."
+    answer: "activités techniques"
+    alt: []
+  - id: cang2-l3-p19
+    sentence: "__Pour comprendre le vivant__, il faut retrouver le vivant en soi et adopter son ___."
+    answer: "point de vue"
+    alt: []
+  - id: cang2-l3-p20
+    sentence: "Le savant qui décrit les **mondes animaux** à partir de la perception active et du comportement de chaque espèce est von ___."
+    answer: "Uexküll"
+    alt: ["Uexkull"]
+  - id: cang2-l3-p21
+    sentence: "Uexküll retrouve ainsi le ___ derrière les animaux **tenus pour des machines**."
+    answer: "machiniste"
+    alt: []
+  - id: cang2-l3-p22
+    sentence: "« La pensée et le vivant » : « Nous soupçonnons que, pour faire des mathématiques, il nous suffirait d'être ___, mais pour faire de la biologie, même avec l'aide de l'intelligence, nous avons besoin parfois de nous sentir bêtes »"
+    answer: "anges"
+    alt: []
+    citation: true
+  - id: cang2-l3-p23
+    sentence: "« La pensée et le vivant » : « Nous soupçonnons que, pour faire des mathématiques, il nous suffirait d'être anges, mais pour faire de la ___, même avec l'aide de l'intelligence, nous avons besoin parfois de nous sentir bêtes »"
+    answer: "biologie"
+    alt: []
+    citation: true
+  - id: cang2-l3-p24
+    sentence: "« La pensée et le vivant » : « Nous soupçonnons que, pour faire des mathématiques, il nous suffirait d'être anges, mais pour faire de la biologie, même avec l'aide de l'intelligence, nous avons besoin parfois de nous sentir ___ »"
+    answer: "bêtes"
+    alt: []
+    citation: true
+  - id: cang2-l3-p25
+    sentence: "« pour faire de la biologie [...] nous avons besoin parfois de nous sentir bêtes » : la phrase clôt la préface de *___*."
+    answer: "La connaissance de la vie"
+    alt: ["Connaissance de la vie"]
+    citation: true
+- id: cang2-l4
+  title: "Le concept dans la vie, et les obstacles à la connaître"
+  notes: |-
+    **La génétique conduit à compléter l'idée d'organisation par celle d'information.** « Le concept et la vie » tente de prendre en compte les avancées de la biologie moléculaire : {amber}la vie n'est pas seulement organisation, mais aussi information{/amber}. La révolution moléculaire rejoindrait ainsi une certaine forme d'{violet}aristotélisme{/violet} : {green}le concept, l'information est déjà dans la vie{/green}, et la connaissance est {coral}l'effort jamais satisfait pour l'approcher, la trouver, la compléter{/coral}. Le savant ne plaque pas un ordre sur le vivant : {yellow}un organisme qui se reproduit{/yellow} transmet déjà quelque chose comme la définition de ce qu'il est.
+
+    **La connaissance reste enracinée dans la vie, mais d'une autre façon** : la différence entre le mathématique et le biologique s'estompe quelque peu, alors qu'il fallait des anges pour l'un et se sentir bête pour l'autre.
+
+    **Cette interprétation de la génétique a ses limites.** {sky}Michel Morange{/sky} souligne la concordance entre certaines études de génétique et les intuitions fondamentales de Canguilhem, mais remarque que celui-ci {red}donne trop de place à la cybernétique et aux modèles formels{/red} dans son interprétation de la biologie moléculaire, et {red}prend trop au sérieux la métaphore du code génétique{/red}, alors que l'ADN ne fonctionne pas vraiment comme un texte.
+
+    **Être vivant est aussi ce qui fait obstacle à la science du vivant.** L'origine vitale de la connaissance n'efface pas la difficulté d'articuler en pratique le point de vue de l'humain comme vivant et le point de vue scientifique. L'article « La vie » relève des {violet}obstacles épistémologiques{/violet} propres aux sciences de la vie :
+    - {yellow}le désir de métamorphose{/yellow} ;
+    - {yellow}le désir de génération spontanée{/yellow} ;
+    - des {yellow}obstacles d'intérêt technique{/yellow}, liés à l'utilisation des êtres vivants.
+
+    ? Obstacle épistémologique : ce qui, dans l'esprit même qui connaît, empêche de bien poser une question de science. Ici, des désirs et des intérêts de vivant.
+  points:
+  - id: cang2-l4-p1
+    sentence: "__Les avancées de la génétique montrent__ que la vie n'est pas seulement organisation, mais aussi ___."
+    answer: "information"
+    alt: []
+  - id: cang2-l4-p2
+    sentence: "En plaçant le concept dans la vie même, la **révolution moléculaire** rejoindrait une certaine forme d'___."
+    answer: "aristotélisme"
+    alt: []
+  - id: cang2-l4-p3
+    sentence: "__La connaissance ne plaque pas un ordre sur le vivant__ : le ___, l'**information**, est déjà dans la vie."
+    answer: "concept"
+    alt: []
+  - id: cang2-l4-p4
+    sentence: "__Si l'information est déjà dans la vie__, la connaissance est l'___ jamais satisfait pour l'approcher, la trouver, la compléter."
+    answer: "effort"
+    alt: []
+  - id: cang2-l4-p5
+    sentence: "__Quand le concept est placé dans la vie__, la distinction entre le ___ et le **biologique** s'estompe quelque peu."
+    answer: "mathématique"
+    alt: []
+  - id: cang2-l4-p6
+    sentence: "Pour ___, Canguilhem prend trop au sérieux la **métaphore du code génétique**, alors que l'ADN ne fonctionne pas vraiment comme un texte."
+    answer: "Morange"
+    alt: ["Michel Morange"]
+  - id: cang2-l4-p7
+    sentence: "__Morange reproche à Canguilhem__ de donner trop de place, dans la biologie moléculaire, à la ___ et aux modèles formels."
+    answer: "cybernétique"
+    alt: []
+  - id: cang2-l4-p8
+    sentence: "__L'ADN ne fonctionne pas vraiment comme un texte__ : la métaphore contestée est celle du ___ génétique."
+    answer: "code"
+    alt: []
+  - id: cang2-l4-p9
+    sentence: "Les désirs de métamorphose et de génération spontanée sont des **obstacles** ___ propres aux sciences de la vie."
+    answer: "épistémologiques"
+    alt: []
+  - id: cang2-l4-p10
+    sentence: "__Parmi les obstacles propres aux sciences de la vie__ : le désir de **métamorphose**, et le désir de génération ___."
+    answer: "spontanée"
+    alt: []
+  - id: cang2-l4-p11
+    sentence: "__Parmi les obstacles propres aux sciences de la vie__ : le désir de ___, celui de génération spontanée, et les intérêts techniques."
+    answer: "métamorphose"
+    alt: []
+  - id: cang2-l4-p12
+    sentence: "__Un troisième genre d'obstacles aux sciences de la vie__ tient à l'intérêt ___ lié à l'utilisation des êtres vivants."
+    answer: "technique"
+    alt: []
+  - id: cang2-l4-p13
+    sentence: "Les **obstacles** propres à la biologie, désir de métamorphose ou de génération spontanée, sont recensés dans l'article « *___* » de l'*Encyclopaedia Universalis*."
+    answer: "La vie"
+    alt: []
+- id: cang2-l5
+  title: "La thérapeutique : le malade juge"
+  notes: |-
+    **Si la science naît de la vie, la clinique et la thérapeutique ont à remettre la science au service de la subjectivité.** Soigner n'est pas appliquer une mesure :
+
+    {teal}« {/teal}La thérapeutique est {teal}une technique d'instauration ou de restauration du normal{/teal} dont la fin, savoir {teal}la satisfaction subjective{/teal} qu'une norme est instaurée, {teal}échappe à la juridiction du savoir objectif »{/teal} (*Essai*, OC II, p. 226).
+
+    **La norme médicale est toujours individuelle**, ce que Canguilhem rappelle à la suite du psychiatre allemand {sky}Kurt Goldstein{/sky}. La situation d'un malade ne s'apprécie qu'en fonction {amber}de ses états précédents{/amber}, {amber}de ce qu'il est normal pour lui de pouvoir faire{/amber}, {amber}du milieu qu'il tient pour normal{/amber}. {yellow}Un essoufflement après trois étages{/yellow} n'a pas le même sens pour un coureur et pour qui n'a jamais couru.
+
+    **Son jugement est donc capital pour dire s'il est guéri** :
+
+    {teal}« {/teal}Ce sont, en fin de compte, {teal}les malades qui jugent{/teal} le plus souvent, et de {teal}points de vue très divers{/teal}, s'ils ne sont plus normaux ou s'ils le sont redevenus. Redevenir normal, pour un homme dont l'avenir est presque toujours imaginé à partir de {teal}l'expérience passée{/teal}, c'est {teal}reprendre une activité interrompue{/teal}, ou du moins {teal}une activité jugée équivalente{/teal} d'après les goûts individuels ou les valeurs sociales du milieu » (*Essai*, OC II, p. 127).
+
+    **Deux points de vue sont à articuler.**
+    - Du point de vue de la science, {amber}le médecin a l'ascendant sur le patient{/amber}.
+    - Du point de vue de la vie, {amber}il doit se mettre à la place du patient{/amber}, pour restaurer sa {violet}capacité normative{/violet} ({sky}Céline Lefève{/sky}) et ménager, même dans la pathologie, {amber}une certaine latitude de décision{/amber} ({sky}A. Camus{/sky}) : une forme d'éthique médicale.
+
+    **La science et ses mesures sont nécessaires, mais ne suffisent pas à accompagner un malade.** La thérapeutique le montre : {coral}entre la science et l'expérience de la vie, le rapport n'est pas de simple opposition, mais d'articulation{/coral}.
+  points:
+  - id: cang2-l5-p1
+    sentence: "__Le travail de la clinique et de la thérapeutique__ est de mettre la science au service de la ___."
+    answer: "subjectivité"
+    alt: []
+  - id: cang2-l5-p2
+    sentence: "*Essai* : « La thérapeutique est une technique ___ ou de restauration du normal »"
+    answer: "d'instauration"
+    alt: []
+    citation: true
+  - id: cang2-l5-p3
+    sentence: "*Essai* : « La thérapeutique est une technique d'instauration ou de ___ du normal »"
+    answer: "restauration"
+    alt: []
+    citation: true
+  - id: cang2-l5-p4
+    sentence: "*Essai* : « dont la fin, savoir la satisfaction ___ qu'une norme est instaurée, échappe à la juridiction du savoir objectif »"
+    answer: "subjective"
+    alt: []
+    citation: true
+  - id: cang2-l5-p5
+    sentence: "*Essai* : « dont la fin, savoir la satisfaction subjective qu'une norme est instaurée, échappe à la ___ du savoir objectif »"
+    answer: "juridiction"
+    alt: []
+    citation: true
+  - id: cang2-l5-p6
+    sentence: "*Essai* : « dont la fin, savoir la satisfaction subjective qu'une norme est instaurée, échappe à la juridiction du ___ »"
+    answer: "savoir objectif"
+    alt: []
+    citation: true
+  - id: cang2-l5-p7
+    sentence: "« La **thérapeutique** est une technique d'instauration ou de restauration du normal [...] » : la définition vient de l'*___*."
+    answer: "Essai"
+    alt: ["Le normal et le pathologique", "Essai sur le normal et le pathologique", "L'Essai"]
+    citation: true
+  - id: cang2-l5-p8
+    sentence: "__À la suite de Kurt Goldstein__, Canguilhem tient que la **norme** en matière médicale est toujours ___."
+    answer: "individuelle"
+    alt: []
+  - id: cang2-l5-p9
+    sentence: "Le psychiatre allemand à la suite duquel Canguilhem rappelle que **la norme médicale est individuelle** est Kurt ___."
+    answer: "Goldstein"
+    alt: []
+  - id: cang2-l5-p10
+    sentence: "__La situation d'un malade s'apprécie en fonction__ de ses états ___, de ce qu'il est normal pour lui de pouvoir faire, du milieu qu'il tient pour normal."
+    answer: "précédents"
+    alt: []
+  - id: cang2-l5-p11
+    sentence: "__La situation d'un malade s'apprécie en fonction__ de ses états précédents, de ce qu'il est normal pour lui de pouvoir faire, et du ___ qu'il tient pour normal."
+    answer: "milieu"
+    alt: []
+  - id: cang2-l5-p12
+    sentence: "*Essai* : « Ce sont, en fin de compte, les ___ qui jugent le plus souvent, et de points de vue très divers, s'ils ne sont plus normaux ou s'ils le sont redevenus. »"
+    answer: "malades"
+    alt: []
+    citation: true
+  - id: cang2-l5-p13
+    sentence: "*Essai* : « Ce sont, en fin de compte, les malades qui ___ le plus souvent, et de points de vue très divers, s'ils ne sont plus normaux ou s'ils le sont redevenus. »"
+    answer: "jugent"
+    alt: []
+    citation: true
+  - id: cang2-l5-p14
+    sentence: "*Essai* : « Redevenir normal, pour un homme dont l'avenir est presque toujours imaginé à partir de l'expérience ___ »"
+    answer: "passée"
+    alt: []
+    citation: true
+  - id: cang2-l5-p15
+    sentence: "*Essai* : « c'est reprendre une activité ___, ou du moins une activité jugée équivalente d'après les goûts individuels ou les valeurs sociales du milieu »"
+    answer: "interrompue"
+    alt: []
+    citation: true
+  - id: cang2-l5-p16
+    sentence: "*Essai* : « c'est reprendre une activité interrompue, ou du moins une activité jugée ___ d'après les goûts individuels ou les valeurs sociales du milieu »"
+    answer: "équivalente"
+    alt: []
+    citation: true
+  - id: cang2-l5-p17
+    sentence: "*Essai* : « c'est reprendre une activité interrompue, ou du moins une activité jugée équivalente d'après les goûts ___ ou les valeurs sociales du milieu »"
+    answer: "individuels"
+    alt: []
+    citation: true
+  - id: cang2-l5-p18
+    sentence: "« **Redevenir normal** [...], c'est reprendre une activité interrompue » : le passage se lit dans l'*___*."
+    answer: "Essai"
+    alt: ["Le normal et le pathologique", "Essai sur le normal et le pathologique", "L'Essai"]
+    citation: true
+  - id: cang2-l5-p19
+    sentence: "__Du point de vue de la science__, le ___ a l'**ascendant** sur le patient."
+    answer: "médecin"
+    alt: []
+  - id: cang2-l5-p20
+    sentence: "__Du point de vue de la vie__, le médecin doit se mettre à la place du patient pour restaurer sa **capacité** ___."
+    answer: "normative"
+    alt: []
+  - id: cang2-l5-p21
+    sentence: "Une éthique médicale aménage pour le malade, **même dans la pathologie**, une certaine ___ de décision."
+    answer: "latitude"
+    alt: []
+  - id: cang2-l5-p22
+    sentence: "__La thérapeutique montre__ que science et expérience de la vie n'ont pas un simple rapport d'opposition, mais d'___."
+    answer: "articulation"
+    alt: []
+- id: cang2-l6
+  title: "Ce que le malade apprend à la science"
+  notes: |-
+    **Le point de vue du malade n'est pas seulement à ménager : il a quelque chose à apprendre à la science médicale.**
+
+    {teal}« {/teal}[...] la pathologie a jusqu'à présent {teal}si peu retenu ce caractère{/teal} qu'a la maladie d'être vraiment pour le malade {teal}*une autre allure de la vie*{/teal}. Certes la pathologie est {teal}en droit de suspecter et de rectifier{/teal} l'opinion du malade qui croit savoir aussi, du fait qu'il {teal}se sent autre{/teal}, {teal}en quoi et comment{/teal} il est autre. Parce que le malade se trompe manifestement {teal}sur ce second point{/teal}, il ne s'ensuit pas qu'il se trompe aussi sur le premier. Peut-être {teal}son sentiment est-il le pressentiment{/teal} de ce que la pathologie contemporaine commence à entrevoir, que l'état pathologique {teal}n'est pas un simple prolongement{/teal}, quantitativement varié, de l'état physiologique, {teal}qu'il est bien autre »{/teal} (*Essai*, OC II, p. 100).
+
+    **La concession est précise**, et sépare deux choses que le malade affirme :
+    - {green}qu'il est autre{/green} : son sentiment peut être juste ;
+    - {red}en quoi et comment il est autre{/red} : il se trompe manifestement, et la science peut le rectifier.
+
+    {yellow}Un malade{/yellow} qui attribue sa fatigue à son foie peut avoir tort sur le foie, et raison de dire qu'il ne vit plus comme avant.
+
+    **La médecine s'égare quand elle fait l'économie du point de vue des malades.** Ce point de vue corrige un {violet}oubli professionnel{/violet} : {coral}la pathologie précède toujours la physiologie{/coral}, on n'étudie le vivant « normal » que parce qu'il y a d'abord eu des malades en souffrance. Il indique aussi la nature de la pathologie : {green}un autre fonctionnement{/green}, {red}pas un excès ou un défaut{/red}.
+
+    ? Physiologie et pathologie : la __physiologie__ étudie les fonctions normales du vivant, la __pathologie__ ses maladies.
+  points:
+  - id: cang2-l6-p1
+    sentence: "*Essai* : « la pathologie a jusqu'à présent si peu retenu ce caractère qu'a la maladie d'être vraiment pour le malade une autre ___ de la vie »"
+    answer: "allure"
+    alt: []
+    citation: true
+  - id: cang2-l6-p2
+    sentence: "*Essai* : « Certes la pathologie est en droit de ___ et de rectifier l'opinion du malade qui croit savoir aussi, du fait qu'il se sent autre, en quoi et comment il est autre. »"
+    answer: "suspecter"
+    alt: []
+    citation: true
+  - id: cang2-l6-p3
+    sentence: "*Essai* : « Certes la pathologie est en droit de suspecter et de ___ l'opinion du malade qui croit savoir aussi, du fait qu'il se sent autre, en quoi et comment il est autre. »"
+    answer: "rectifier"
+    alt: []
+    citation: true
+  - id: cang2-l6-p4
+    sentence: "*Essai* : « l'opinion du malade qui croit savoir aussi, du fait qu'il se ___, en quoi et comment il est autre »"
+    answer: "sent autre"
+    alt: []
+    citation: true
+  - id: cang2-l6-p5
+    sentence: "*Essai* : « l'opinion du malade qui croit savoir aussi, du fait qu'il se sent autre, ___ il est autre »"
+    answer: "en quoi et comment"
+    alt: []
+    citation: true
+  - id: cang2-l6-p6
+    sentence: "*Essai* : « Parce que le malade se trompe manifestement sur ce ___ point, il ne s'ensuit pas qu'il se trompe aussi sur le premier. »"
+    answer: "second"
+    alt: []
+    citation: true
+  - id: cang2-l6-p7
+    sentence: "*Essai* : « Peut-être son sentiment est-il le ___ de ce que la pathologie contemporaine commence à entrevoir »"
+    answer: "pressentiment"
+    alt: []
+    citation: true
+  - id: cang2-l6-p8
+    sentence: "*Essai* : « que l'état pathologique n'est pas un simple ___, quantitativement varié, de l'état physiologique, qu'il est bien autre »"
+    answer: "prolongement"
+    alt: []
+    citation: true
+  - id: cang2-l6-p9
+    sentence: "*Essai* : « que l'état pathologique n'est pas un simple prolongement, quantitativement varié, de l'état ___, qu'il est bien autre »"
+    answer: "physiologique"
+    alt: []
+    citation: true
+  - id: cang2-l6-p10
+    sentence: "*Essai* : « que l'état pathologique n'est pas un simple prolongement, quantitativement varié, de l'état physiologique, qu'il est bien ___ »"
+    answer: "autre"
+    alt: []
+    citation: true
+  - id: cang2-l6-p11
+    sentence: "Le sentiment du malade, **pressentiment** d'une altérité de l'état pathologique : l'idée se lit dans l'*___*."
+    answer: "Essai"
+    alt: ["Le normal et le pathologique", "Essai sur le normal et le pathologique", "L'Essai"]
+    citation: true
+  - id: cang2-l6-p12
+    sentence: "__La médecine s'égare__ quand elle fait l'économie du **point de vue des** ___."
+    answer: "malades"
+    alt: []
+  - id: cang2-l6-p13
+    sentence: "__L'oubli professionnel que corrige le point de vue du malade__ : la ___ précède toujours la physiologie."
+    answer: "pathologie"
+    alt: []
+  - id: cang2-l6-p14
+    sentence: "__La pathologie précède toujours la physiologie__ : on n'étudie le vivant « **normal** » que parce qu'il y a d'abord eu des malades en ___."
+    answer: "souffrance"
+    alt: []
+  - id: cang2-l6-p15
+    sentence: "La **pathologie** n'est ni un excès ni un défaut, mais un autre ___."
+    answer: "fonctionnement"
+    alt: []
+  - id: cang2-l6-p16
+    sentence: "La science des **fonctions normales** du vivant est la ___."
+    answer: "physiologie"
+    alt: []

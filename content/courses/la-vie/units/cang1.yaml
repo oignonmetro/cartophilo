@@ -1,0 +1,596 @@
+# Cours tiré du chapitre du manuel collectif sur la vie : Maxime Depetris,
+# « Canguilhem : la philosophie à l'épreuve de l'activité normative du vivant »,
+# p. 359-381 (scan fourni par l'utilisateur, lu sur l'image). Les pages 378-379
+# (fin de « Régulation, organisation et crises » et début éventuel de la
+# conclusion) manquent au scan. Voir content/philosophie.md, § « Un cours sur un
+# auteur, tiré d'un commentaire » : citations de Canguilhem reprises dans
+# l'édition des Œuvres complètes (Vrin) que donne le chapitre, avec ses pages
+# (NP = Essai sur quelques problèmes concernant le normal et le pathologique,
+# 1943 ; NR = Nouvelles réflexions, 1966). Tirets des citations remplacés par des
+# parenthèses ou des virgules ; « et a ses exigences » (p. 200) lu « à ».
+#
+# Unités cang1 à cang4 : connaître la vie (introduction et médecine) ;
+# vitalisme et connaissance par le vivant ; normes et normativité ; milieu,
+# travail et société.
+
+id: cang1
+title: "Connaître la vie : la médecine et la maladie"
+subtitle: "Une philosophie du vivant instruite par les sciences, contre le principe de Broussais : la maladie est une autre allure de la vie"
+icon: compass
+color: green
+group: "Canguilhem et l'activité normative du vivant"
+lessons:
+- id: cang1-l1
+  title: "Une philosophie du vivant, instruite par les sciences"
+  notes: |-
+    **Les biologistes étudient la vie, mais se réfèrent rarement à une théorie de ce que c'est que vivre.** Canguilhem (1904-1995), ancien élève d'{sky}Alain{/sky} et de l'ENS, professeur de philosophie en lycée, puis docteur en médecine, s'attelle à cette tâche {coral}en s'instruisant auprès des sciences de la vie{/coral}. D'où la question : {amber}__**que peut dire de la vie un philosophe qui part de ce qu'en savent la biologie et la médecine ?**__{/amber}
+
+    **La philosophie se nourrit d'une matière qui n'est pas la sienne.** La formule de l'*Essai sur le normal et le pathologique* le dit :
+
+    {teal}« {/teal}La philosophie est une réflexion pour qui {teal}toute matière étrangère est bonne{/teal}, et nous dirions volontiers pour qui {teal}toute bonne matière doit être étrangère »{/teal} (OC II, p. 43).
+
+    La seconde moitié durcit la première : une matière venue d'ailleurs n'est pas seulement permise, elle est {amber}requise{/amber}. Il n'y a donc pas de philosophie de la vie {coral}sans une information extra-philosophique{/coral} : santé, pathologie, milieu, organisme, individu, régulation, écologie, évolutionnisme, vitalisme sont des {violet}problèmes issus de l'étude du vivant{/violet}.
+
+    **C'est une philosophie du vivant plutôt que de la vie.** Elle porte sur {green}une activité, celle qui caractérise une certaine catégorie d'êtres{/green}, {red}plutôt que sur la vie comme propriété ou comme état{/red}. Une propriété se constate, comme la masse d'une pierre ; une activité se fait, comme {yellow}se nourrir, se défendre, guérir{/yellow}.
+
+    **Mais il faut aussi réfléchir sur ces matières étrangères, et d'abord sur leur histoire.** La confrontation à l'{violet}histoire des sciences{/violet} pose une question plus précise : celle des {amber}rapports entre la vie et la connaissance de la vie{/amber}. Les titres l'annoncent : *La connaissance de la vie*, qui s'ouvre sur « La pensée et le vivant » ; « Le concept et la vie » ; *Idéologie et rationalité dans l'histoire des sciences de la vie*.
+
+    **Sa pensée dialogue enfin avec des philosophes et des savants**, d'{sky}Aristote{/sky}, {sky}Descartes{/sky} et {sky}Kant{/sky} à {sky}Claude Bernard{/sky}, {sky}Uexküll{/sky}, {sky}Nietzsche{/sky} et {sky}Bergson{/sky} ; {sky}Simondon{/sky}, {sky}Foucault{/sky} ou {sky}Yves Schwartz{/sky} ont prolongé les problèmes techniques et politiques qu'on peut poser à partir d'elle.
+  points:
+  - id: cang1-l1-p1
+    sentence: "__Pour penser ce que c'est que vivre__, Canguilhem s'instruit auprès des ___, auxquelles les biologistes eux-mêmes ne joignent que rarement **une théorie de la vie**."
+    answer: "sciences de la vie"
+    alt: []
+  - id: cang1-l1-p2
+    sentence: "Ancien élève d'___ et de l'ENS, **Canguilhem** enseigne la philosophie en lycée avant d'entreprendre des études de médecine."
+    answer: "Alain"
+    alt: []
+  - id: cang1-l1-p3
+    sentence: "Professeur de philosophie en lycée, **Canguilhem** entreprend à la fin des années 1930 des études de ___."
+    answer: "médecine"
+    alt: []
+  - id: cang1-l1-p4
+    sentence: "*Essai sur le normal et le pathologique* : « La **philosophie** est une réflexion pour qui toute matière ___ est bonne, et nous dirions volontiers pour qui toute bonne matière doit être ___ »"
+    answer: "étrangère ; étrangère"
+    alt: []
+    citation: true
+  - id: cang1-l1-p5
+    sentence: "*Essai sur le normal et le pathologique* : « La **philosophie** est une réflexion pour qui toute matière étrangère est ___, et nous dirions volontiers pour qui toute ___ matière doit être étrangère »"
+    answer: "bonne ; bonne"
+    alt: []
+    citation: true
+  - id: cang1-l1-p6
+    sentence: "*Essai sur le normal et le pathologique* : « La **philosophie** est une réflexion pour qui toute matière étrangère est bonne, et nous dirions volontiers pour qui toute bonne matière ___ étrangère »"
+    answer: "doit être"
+    alt: []
+    citation: true
+  - id: cang1-l1-p7
+    sentence: "« La **philosophie** est une réflexion pour qui toute matière étrangère est bonne [...] » : la formule se lit dans l'*___* (1943)."
+    answer: "Essai"
+    alt: ["Le normal et le pathologique", "Essai sur le normal et le pathologique", "L'Essai"]
+    citation: true
+  - id: cang1-l1-p8
+    sentence: "__Puisque toute bonne matière doit être étrangère__, il n'y a pas de **philosophie de la vie** sans une information ___."
+    answer: "extra-philosophique"
+    alt: ["extra philosophique"]
+  - id: cang1-l1-p9
+    sentence: "Les problèmes qu'affronte cette philosophie sont issus de l'étude du vivant : **santé**, **pathologie**, ___, organisme, individu, régulation, vitalisme."
+    answer: "milieu"
+    alt: []
+  - id: cang1-l1-p10
+    sentence: "La philosophie de Canguilhem est une **philosophie du** ___ : elle porte sur une activité, celle d'une certaine catégorie d'êtres."
+    answer: "vivant"
+    alt: []
+  - id: cang1-l1-p11
+    sentence: "Canguilhem pense la **vie** comme une activité vivante, plutôt que comme une ___ ou un état."
+    answer: "propriété"
+    alt: []
+  - id: cang1-l1-p12
+    sentence: "__Pourquoi réfléchir aussi sur l'histoire des sciences ?__ Pour poser la question des **rapports entre la vie et la** ___ de la vie."
+    answer: "connaissance"
+    alt: []
+  - id: cang1-l1-p13
+    sentence: "Le recueil de Canguilhem qui s'ouvre sur « La pensée et le vivant » s'intitule *___*."
+    answer: "La connaissance de la vie"
+    alt: ["Connaissance de la vie"]
+  - id: cang1-l1-p14
+    sentence: "L'article des *Études d'histoire et de philosophie des sciences* qui met la **connaissance** au cœur de son titre est « *___ et la vie* »."
+    answer: "Le concept"
+    alt: ["Concept"]
+  - id: cang1-l1-p15
+    sentence: "Canguilhem étudie l'**histoire des sciences de la vie** dans *___ et rationalité dans l'histoire des sciences de la vie*."
+    answer: "Idéologie"
+    alt: []
+- id: cang1-l2
+  title: "Le vivant et le vécu : pourquoi la médecine"
+  notes: |-
+    **Chez Canguilhem, une question de savoir sur le vivant est aussi une question de conduite.** Les sciences de la vie, et les sciences humaines qui s'intéressent à elle, sont, {amber}plus ou moins légitimement{/amber}, à l'origine de {violet}techniques de régulation des corps et des milieux{/violet} : l'épistémologie du vivant touche donc à l'éthique et à la politique.
+
+    **La vie se dit de deux façons**, que « Le concept et la vie » distingue :
+
+    {teal}« {/teal}Par vie, on peut entendre {teal}le participe présent ou le participe passé{/teal} du verbe vivre, {teal}le vivant et le vécu{/teal}. La deuxième acception est, selon moi, {teal}commandée par la première, qui est plus fondamentale »{/teal} (OC III, p. 712).
+
+    ? Le vivant et le vécu : le __vivant__ (participe présent) est l'être qui est en train de vivre, qu'étudient les sciences ; le __vécu__ (participe passé) est la vie telle qu'elle est éprouvée par quelqu'un.
+
+    **Étudier le vivant, c'est donc encore traiter des problèmes vécus.** {yellow}Une maladie{/yellow} est éprouvée parce qu'un organisme réagit : le vécu dépend de ce que fait le vivant. En ce sens {green}le vivant commande au vécu{/green}, et passer par les sciences du vivant sert à poser des problèmes qui sont aussi des problèmes vécus.
+
+    **La médecine est la voie d'accès à des problèmes humains.** Canguilhem le justifie dès 1943 : {teal}« Nous attendions précisément de la médecine{/teal} une introduction à des {teal}problèmes humains concrets »{/teal} (*Essai*, OC II, p. 43).
+
+    **Le projet a un horizon politique.** Au début des années 1940, il s'agit de {amber}remettre en question le mécanisme comme forme de domination{/amber}, et de se réapproprier, {coral}contre le fascisme{/coral}, une pensée de la vie développée jusque-là en Allemagne plutôt qu'en France, à une époque où {pink}le rationalisme et le marxisme l'ignorent{/pink} et où la mécanisation du vivant et de l'humain semble s'imposer. D'où ces mots de 1947 :
+
+    {teal}« {/teal}Remettre {teal}le mécanisme à sa place{/teal} dans la vie et pour la vie, c'est peut-être là ce qui est en cause sous {teal}les aspects tragiques des conflits{/teal} du passé récent (et faut-il le dire ?) de l'avenir proche » (« Note sur la situation faite en France à la philosophie biologique », OC IV, p. 320).
+
+    **Choisir le vivant contre le vécu, c'est choisir une conception de la vie** : {green}la vie comme activité{/green}, {red}plutôt que comme passivité affective{/red} ou {red}comme effet mécanique{/red}.
+
+    **La vie est ainsi un objet philosophique, et pas seulement scientifique.** Elle ne se laisse saisir {coral}que par un détour axiologique{/coral}, par des questions de normes, donc de valeurs ; et elle n'existe {coral}qu'à travers des vivants singuliers{/coral}, avec le point de vue desquels le philosophe, contrairement au scientifique, doit composer. Parler de « la vie » oblige aussi à confronter des discours de nature différente (biologie, médecine, bioéthique, biopolitique, poésie) : selon {sky}Guillaume Le Blanc{/sky}, la pluralité des normes qui s'y expriment éloigne la vie de tout {red}modèle normatif transcendant{/red}.
+
+    ? Axiologique : qui concerne les __valeurs__. « Bon » et « mauvais », « préférable » et « à éviter » sont des qualifications axiologiques ; « pèse trois kilos » n'en est pas une.
+
+    Trois questions s'ensuivent : {amber}cela a-t-il un sens de vouloir connaître la vie ?{/amber} {amber}qu'est-ce qui caractérise en propre les vivants ?{/amber} {amber}la vie sociale garde-t-elle quelque chose de la vie biologique ?{/amber}
+  points:
+  - id: cang1-l2-p1
+    sentence: "__Les questions de savoir sur le vivant touchent à la politique__, car les sciences de la vie sont à l'origine de **techniques de** ___ des corps et des milieux."
+    answer: "régulation"
+    alt: []
+  - id: cang1-l2-p2
+    sentence: "« Le concept et la vie » : « Par vie, on peut entendre ___ ou le participe passé du verbe vivre, le vivant et le vécu. La deuxième acception est, selon moi, commandée par la première, qui est plus fondamentale »"
+    answer: "le participe présent"
+    alt: []
+    citation: true
+  - id: cang1-l2-p3
+    sentence: "« Le concept et la vie » : « Par vie, on peut entendre le participe présent ou ___ du verbe vivre, le vivant et le vécu. La deuxième acception est, selon moi, commandée par la première, qui est plus fondamentale »"
+    answer: "le participe passé"
+    alt: []
+    citation: true
+  - id: cang1-l2-p4
+    sentence: "« Le concept et la vie » : « Par vie, on peut entendre le participe présent ou le participe passé du verbe vivre, ___. La deuxième acception est, selon moi, commandée par la première, qui est plus fondamentale »"
+    answer: "le vivant et le vécu"
+    alt: []
+    citation: true
+  - id: cang1-l2-p5
+    sentence: "« Le concept et la vie » : « Par vie, on peut entendre le participe présent ou le participe passé du verbe vivre, le vivant et le vécu. La deuxième acception est, selon moi, ___ par la première, qui est plus fondamentale »"
+    answer: "commandée"
+    alt: []
+    citation: true
+  - id: cang1-l2-p6
+    sentence: "« Le concept et la vie » : « Par vie, on peut entendre le participe présent ou le participe passé du verbe vivre, le vivant et le vécu. La deuxième acception est, selon moi, commandée par la première, qui est plus ___ »"
+    answer: "fondamentale"
+    alt: []
+    citation: true
+  - id: cang1-l2-p7
+    sentence: "La distinction du **vivant** et du **vécu**, participes présent et passé du verbe vivre, se lit dans « *___* »."
+    answer: "Le concept et la vie"
+    alt: ["Concept et vie"]
+    citation: true
+  - id: cang1-l2-p8
+    sentence: "__Entre les deux acceptions du mot vie__, Canguilhem tient que le ___ commande au vécu."
+    answer: "vivant"
+    alt: []
+  - id: cang1-l2-p9
+    sentence: "__La vie se dit de deux façons__ : le vivant, et le ___, qui est la **vie telle qu'elle est éprouvée** par quelqu'un."
+    answer: "vécu"
+    alt: []
+  - id: cang1-l2-p10
+    sentence: "*Essai sur le normal et le pathologique* : « Nous attendions précisément de la médecine une introduction à des ___ »"
+    answer: "problèmes humains concrets"
+    alt: []
+    citation: true
+  - id: cang1-l2-p11
+    sentence: "« Nous attendions précisément de la **médecine** une introduction à des problèmes humains concrets » : la phrase se lit dans l'*___* (1943)."
+    answer: "Essai"
+    alt: ["Le normal et le pathologique", "Essai sur le normal et le pathologique", "L'Essai"]
+    citation: true
+  - id: cang1-l2-p12
+    sentence: "__L'intérêt de Canguilhem pour les sciences de la vie a un horizon politique__ : remettre en question le **mécanisme** comme forme de ___."
+    answer: "domination"
+    alt: []
+  - id: cang1-l2-p13
+    sentence: "__Au début des années 1940__, Canguilhem veut se réapproprier, **contre le** ___, une pensée de la vie."
+    answer: "fascisme"
+    alt: []
+  - id: cang1-l2-p14
+    sentence: "La **pensée de la vie** que Canguilhem veut se réapproprier s'était jusqu'alors développée en ___ plutôt qu'en France."
+    answer: "Allemagne"
+    alt: []
+  - id: cang1-l2-p15
+    sentence: "Au début des années 1940, la **pensée de la vie** est ignorée en France par le rationalisme et par le ___."
+    answer: "marxisme"
+    alt: []
+  - id: cang1-l2-p16
+    sentence: "Canguilhem, 1947 : « Remettre le mécanisme ___ dans la vie et pour la vie, c'est peut-être là ce qui est en cause sous les aspects tragiques des conflits du passé récent (et faut-il le dire ?) de l'avenir proche »"
+    answer: "à sa place"
+    alt: []
+    citation: true
+  - id: cang1-l2-p17
+    sentence: "Canguilhem, 1947 : « Remettre le mécanisme à sa place dans la vie et ___, c'est peut-être là ce qui est en cause sous les aspects tragiques des conflits du passé récent (et faut-il le dire ?) de l'avenir proche »"
+    answer: "pour la vie"
+    alt: []
+    citation: true
+  - id: cang1-l2-p18
+    sentence: "Canguilhem, 1947 : « Remettre le mécanisme à sa place dans la vie et pour la vie, c'est peut-être là ce qui est en cause sous les aspects ___ des conflits du passé récent (et faut-il le dire ?) de l'avenir proche »"
+    answer: "tragiques"
+    alt: []
+    citation: true
+  - id: cang1-l2-p19
+    sentence: "« Remettre le **mécanisme** à sa place dans la vie et pour la vie [...] » : ces mots viennent de la « *Note sur la situation faite en France à la philosophie* ___ » (1947)."
+    answer: "biologique"
+    alt: []
+    citation: true
+  - id: cang1-l2-p20
+    sentence: "__En choisissant le vivant contre le vécu__, Canguilhem conçoit la vie comme **activité**, plutôt que comme **passivité** ___ ou effet mécanique."
+    answer: "affective"
+    alt: []
+  - id: cang1-l2-p21
+    sentence: "__La vie est un objet philosophique__, car elle ne se saisit pas sans un détour par des questions ___, de **normes** et donc de valeurs."
+    answer: "axiologiques"
+    alt: []
+  - id: cang1-l2-p22
+    sentence: "__La vie est un objet philosophique__ aussi parce qu'elle n'existe jamais qu'à travers des **vivants** ___, avec le point de vue desquels le philosophe doit composer."
+    answer: "singuliers"
+    alt: []
+  - id: cang1-l2-p23
+    sentence: "Selon ___, la **pluralité des normes** qui s'expriment à propos de la vie l'éloigne de tout modèle normatif transcendant."
+    answer: "Le Blanc"
+    alt: ["Guillaume Le Blanc"]
+  - id: cang1-l2-p24
+    sentence: "__Première des trois questions posées à la définition de la vie__ : cela a-t-il un sens de vouloir ___ la vie ?"
+    answer: "connaître"
+    alt: []
+  - id: cang1-l2-p25
+    sentence: "__Deuxième des trois questions posées à la définition de la vie__ : qu'est-ce qui caractérise en propre les ___ ?"
+    answer: "vivants"
+    alt: ["êtres vivants"]
+  - id: cang1-l2-p26
+    sentence: "__Troisième des trois questions posées à la définition de la vie__ : la vie ___ garde-t-elle quelque chose de la **vie biologique** ?"
+    answer: "sociale"
+    alt: []
+- id: cang1-l3
+  title: "Le principe de Broussais : la maladie comme variation de quantité"
+  notes: |-
+    **C'est par la maladie que Canguilhem rencontre la vie.** Ses études de médecine, à la fin des années 1930, aboutissent en 1943 à sa thèse, l'*Essai sur quelques problèmes concernant le normal et le pathologique*. Elle pose successivement deux questions :
+    - {amber}l'état pathologique n'est-il qu'une modification quantitative de l'état normal ?{/amber}
+    - {amber}y a-t-il des sciences du normal et du pathologique ?{/amber}
+
+    **La première question vise un principe encore souvent invoqué.** Canguilhem fait l'histoire critique {teal}« du principe de pathologie, si souvent encore invoqué, selon lequel{/teal} l'état morbide n'est, chez l'être vivant, {teal}qu'une simple variation quantitative{/teal} des phénomènes physiologiques qui {teal}définissent l'état normal{/teal} de la fonction correspondante » (OC II, p. 227). C'est le {violet}principe de Broussais{/violet}, du nom d'un médecin français du début du XIXe siècle. Canguilhem en étudie les sources, mais aussi l'influence sur {sky}Auguste Comte{/sky}, {sky}Claude Bernard{/sky} et toute une génération de médecins.
+
+    **Le normal et le pathologique seraient identiques, aux variations quantitatives près.** La maladie ne serait qu'un {amber}excès ou un défaut{/amber} par rapport à la norme : {yellow}trop ou trop peu{/yellow} d'une même chose. Le sang du diabétique contient {yellow}plus de sucre{/yellow} que celui de l'homme sain : il suffirait de mesurer l'écart.
+
+    **Ce principe porte un espoir de guérison.** Il exprime, à un moment de l'histoire de la médecine, une {violet}exigence pratique{/violet}, portée par un {coral}optimisme rationaliste{/coral} : si le malade ne diffère du sain que par la quantité, il suffit de ramener la quantité à sa valeur pour guérir. Mais, poussée à bout, l'exigence supprime son propre objet :
+
+    {teal}« {/teal}Le besoin de {teal}rétablir la continuité{/teal}, pour mieux connaître afin de mieux agir, est tel qu'à la limite {teal}le concept de maladie s'évanouirait{/teal}. La conviction de pouvoir scientifiquement {teal}restaurer le normal{/teal} est telle qu'elle {teal}finit par annuler le pathologique{/teal}. La maladie n'est plus {teal}objet d'angoisse pour l'homme sain{/teal}, elle est devenue {teal}objet d'étude pour le théoricien de la santé »{/teal} (*Essai*, OC II, p. 53).
+
+    Autrement dit : à force de vouloir agir sur la maladie, on ne voit plus en elle qu'un cas de l'état normal. {red}Elle cesse d'être ce qu'un homme redoute et subit{/red}, pour devenir ce qu'un savant mesure.
+
+    ! Canguilhem ne reproche pas à ce principe de vouloir guérir : il montre que l'exigence pratique de guérison a conduit à nier la différence propre de la maladie.
+  points:
+  - id: cang1-l3-p1
+    sentence: "__La première question de l'*Essai* de 1943__ : l'état pathologique n'est-il qu'une **modification** ___ de l'état normal ?"
+    answer: "quantitative"
+    alt: []
+  - id: cang1-l3-p2
+    sentence: "__La seconde question de l'*Essai* de 1943__ : y a-t-il des ___ du **normal et du pathologique** ?"
+    answer: "sciences"
+    alt: []
+  - id: cang1-l3-p3
+    sentence: "La **thèse de médecine** que Canguilhem publie en 1943 est l'*Essai sur quelques problèmes concernant le* ___."
+    answer: "normal et le pathologique"
+    alt: []
+  - id: cang1-l3-p4
+    sentence: "*Essai* : le principe de pathologie « selon lequel l'état morbide n'est, chez l'être vivant, qu'une simple variation ___ des phénomènes physiologiques qui définissent l'état normal de la fonction correspondante »"
+    answer: "quantitative"
+    alt: []
+    citation: true
+  - id: cang1-l3-p5
+    sentence: "*Essai* : le principe de pathologie « selon lequel l'état morbide n'est, chez l'être vivant, qu'une simple variation quantitative des phénomènes ___ qui définissent l'état normal de la fonction correspondante »"
+    answer: "physiologiques"
+    alt: []
+    citation: true
+  - id: cang1-l3-p6
+    sentence: "*Essai* : le principe de pathologie « selon lequel l'état morbide n'est, chez l'être vivant, qu'une simple variation quantitative des phénomènes physiologiques qui définissent l'état ___ de la fonction correspondante »"
+    answer: "normal"
+    alt: []
+    citation: true
+  - id: cang1-l3-p7
+    sentence: "Le principe selon lequel **l'état morbide n'est qu'une variation quantitative** de l'état normal est cité et critiqué dans l'*___* (1943)."
+    answer: "Essai"
+    alt: ["Le normal et le pathologique", "Essai sur le normal et le pathologique", "L'Essai"]
+    citation: true
+  - id: cang1-l3-p8
+    sentence: "Le principe qui fait de la **maladie** une simple variation de quantité de l'état normal porte le nom du médecin français ___."
+    answer: "Broussais"
+    alt: []
+  - id: cang1-l3-p9
+    sentence: "__Canguilhem étudie l'influence du principe de Broussais__ sur Auguste Comte et sur le physiologiste Claude ___."
+    answer: "Bernard"
+    alt: []
+  - id: cang1-l3-p10
+    sentence: "__Selon le principe de Broussais__, le normal et le pathologique sont ___, aux variations quantitatives près."
+    answer: "identiques"
+    alt: []
+  - id: cang1-l3-p11
+    sentence: "__Si la maladie n'est qu'une variation de quantité__, elle se ramène à un excès ou à un ___ par rapport à la norme."
+    answer: "défaut"
+    alt: []
+  - id: cang1-l3-p12
+    sentence: "Le principe de Broussais exprime une **exigence pratique**, l'espoir de ___, porté par un optimisme rationaliste."
+    answer: "guérison"
+    alt: []
+  - id: cang1-l3-p13
+    sentence: "Les médecins qui adoptent le principe de Broussais partagent une forme d'**optimisme** ___."
+    answer: "rationaliste"
+    alt: []
+  - id: cang1-l3-p14
+    sentence: "*Essai* : « Le besoin de rétablir la ___, pour mieux connaître afin de mieux agir, est tel qu'à la limite le concept de maladie s'évanouirait. »"
+    answer: "continuité"
+    alt: []
+    citation: true
+  - id: cang1-l3-p15
+    sentence: "*Essai* : « Le besoin de rétablir la continuité, pour mieux connaître afin de mieux ___, est tel qu'à la limite le concept de maladie s'évanouirait. »"
+    answer: "agir"
+    alt: []
+    citation: true
+  - id: cang1-l3-p16
+    sentence: "*Essai* : « Le besoin de rétablir la continuité, pour mieux connaître afin de mieux agir, est tel qu'à la limite le concept de maladie ___. »"
+    answer: "s'évanouirait"
+    alt: []
+    citation: true
+  - id: cang1-l3-p17
+    sentence: "*Essai* : « La conviction de pouvoir scientifiquement ___ le normal est telle qu'elle finit par annuler le pathologique. »"
+    answer: "restaurer"
+    alt: []
+    citation: true
+  - id: cang1-l3-p18
+    sentence: "*Essai* : « La conviction de pouvoir scientifiquement restaurer le normal est telle qu'elle finit par ___ le pathologique. »"
+    answer: "annuler"
+    alt: []
+    citation: true
+  - id: cang1-l3-p19
+    sentence: "*Essai* : « La maladie n'est plus objet ___ pour l'homme sain, elle est devenue objet d'étude pour le théoricien de la santé. »"
+    answer: "d'angoisse"
+    alt: []
+    citation: true
+  - id: cang1-l3-p20
+    sentence: "*Essai* : « La maladie n'est plus objet d'angoisse pour l'homme sain, elle est devenue objet ___ pour le théoricien de la santé. »"
+    answer: "d'étude"
+    alt: []
+    citation: true
+  - id: cang1-l3-p21
+    sentence: "« La **maladie** n'est plus objet d'angoisse pour l'homme sain, elle est devenue objet d'étude pour le théoricien de la santé » : la phrase vient de l'*___*."
+    answer: "Essai"
+    alt: ["Le normal et le pathologique", "Essai sur le normal et le pathologique", "L'Essai"]
+    citation: true
+- id: cang1-l4
+  title: "La maladie, une autre allure de la vie"
+  notes: |-
+    **Contre le principe de Broussais, la maladie est qualitativement autre.** Le principe confond deux choses.
+
+    ? Homogénéité et continuité : deux états sont __homogènes__ quand ils ont une même nature ; ils sont __continus__ quand une série d'intermédiaires mène de l'un à l'autre, même entre deux extrêmes irréductibles.
+
+    **Une série d'intermédiaires ne prouve pas une même nature.** {yellow}Sur un dégradé{/yellow}, on passe du bleu au rouge par nuances insensibles, sans que le rouge soit un bleu en moindre quantité. Confondre l'homogénéité et la continuité, c'est risquer de {pink}réduire des phénomènes qualitatifs à des écarts quantitatifs{/pink}. Or la maladie est avant tout {violet}une allure de vie{/violet}, une expérience pour le malade :
+
+    {teal}« {/teal}Être malade c'est vraiment pour l'homme {teal}vivre d'une autre vie, même au sens biologique du mot »{/teal} (*Essai*, OC II, p. 99).
+
+    ? Allure de vie : la manière dont un vivant mène sa vie, avec ce qu'il peut faire et ce qu'il doit éviter. La maladie ne retire pas la vie : elle lui donne une autre allure.
+
+    **Le principe réduit aussi une valeur à un fait.** Le {violet}normal{/violet} est un concept {amber}axiologique{/amber} : le traiter comme une réalité objective, qu'on lirait sur un appareil de mesure, c'est en manquer le sens.
+
+    **La pathologie aussi est normée.** Elle est « normale » en ce sens qu'{green}elle existe selon des normes{/green} : {red}elle n'est pas un pur désordre{/red}. {yellow}Le diabète{/yellow} est {amber}un autre fonctionnement de l'organisme, non une absence de fonctionnement{/amber}.
+
+    **Mais toutes les normes ne se valent pas** : le vivant {coral}préfère la santé à la maladie{/coral}. La réponse à la seconde question de l'*Essai* en découle : {green}il n'y a pas à proprement parler de science biologique du normal et du pathologique{/green}, parce que {coral}santé et maladie sont des valeurs et non des faits{/coral}. La science décrit ce qui est ; elle ne dit pas par elle-même quel état est préférable. Ce n'est pas pour autant le savant ou le médecin qui l'invente : cette {violet}polarité de valeurs{/violet} caractérise la vie elle-même.
+
+    {teal}« {/teal}Nous pensons [...] que le fait pour un vivant de {teal}réagir par une maladie{/teal} à une lésion, à une infestation, à une anarchie fonctionnelle traduit le fait fondamental que {teal}la vie n'est pas indifférente aux conditions{/teal} dans lesquelles elle est possible, que {teal}la vie est polarité{/teal} et par là-même {teal}position inconsciente de valeur{/teal}, bref que {teal}la vie est en fait une activité normative »{/teal} (*Essai*, OC II, p. 132).
+
+    ? Activité normative : une activité qui pose et préfère des normes. Tomber malade, c'est déjà réagir, donc ne pas être indifférent : {yellow}une pierre fendue{/yellow} n'en est pas malade, {yellow}un organisme blessé{/yellow} s'enflamme, cicatrise, se défend.
+
+    ! « La pathologie est normale » ne veut pas dire que la maladie vaut la santé : elle veut dire que la maladie a ses règles propres.
+  points:
+  - id: cang1-l4-p1
+    sentence: "__Contre le principe de Broussais__, Canguilhem tient que l'état pathologique n'est pas un écart de quantité : il est **qualitativement** ___."
+    answer: "autre"
+    alt: ["différent"]
+  - id: cang1-l4-p2
+    sentence: "__Le principe de Broussais confond__ l'___, une même nature, et la continuité, une série d'intermédiaires entre deux extrêmes."
+    answer: "homogénéité"
+    alt: []
+  - id: cang1-l4-p3
+    sentence: "__Le principe de Broussais confond__ l'homogénéité, une même nature, et la ___, une série d'intermédiaires entre deux extrêmes."
+    answer: "continuité"
+    alt: []
+  - id: cang1-l4-p4
+    sentence: "__En confondant homogénéité et continuité__, on réduit des phénomènes ___ à des écarts **quantitatifs**."
+    answer: "qualitatifs"
+    alt: []
+  - id: cang1-l4-p5
+    sentence: "La **pathologie** est avant tout une ___ de vie, une expérience pour le malade."
+    answer: "allure"
+    alt: []
+  - id: cang1-l4-p6
+    sentence: "*Essai* : « Être malade c'est vraiment pour l'homme vivre d'une ___, même au sens biologique du mot »"
+    answer: "autre vie"
+    alt: []
+    citation: true
+  - id: cang1-l4-p7
+    sentence: "*Essai* : « Être malade c'est vraiment pour l'homme vivre d'une autre vie, même au sens ___ du mot »"
+    answer: "biologique"
+    alt: []
+    citation: true
+  - id: cang1-l4-p8
+    sentence: "« **Être malade** c'est vraiment pour l'homme vivre d'une autre vie [...] » : la phrase se lit dans l'*___*."
+    answer: "Essai"
+    alt: ["Le normal et le pathologique", "Essai sur le normal et le pathologique", "L'Essai"]
+    citation: true
+  - id: cang1-l4-p9
+    sentence: "__Le principe de Broussais réduit aussi__ un concept axiologique, le **normal**, à une ___."
+    answer: "réalité objective"
+    alt: []
+  - id: cang1-l4-p10
+    sentence: "Le **diabète** n'est pas une absence de fonctionnement, mais un ___ de l'organisme."
+    answer: "autre fonctionnement"
+    alt: []
+  - id: cang1-l4-p11
+    sentence: "__En quel sens la pathologie est-elle « normale » ?__ Elle existe selon des **normes** : elle n'est pas un pur ___."
+    answer: "désordre"
+    alt: []
+  - id: cang1-l4-p12
+    sentence: "__Santé et maladie sont l'une et l'autre normées__, mais le vivant ___ la santé à la maladie."
+    answer: "préfère"
+    alt: []
+  - id: cang1-l4-p13
+    sentence: "__Il n'y a pas à proprement parler de science biologique du normal et du pathologique__, car santé et maladie sont des ___ et non des faits."
+    answer: "valeurs"
+    alt: []
+  - id: cang1-l4-p14
+    sentence: "__La polarité de valeurs entre santé et maladie__ n'est pas ajoutée de l'extérieur : elle caractérise la ___ elle-même."
+    answer: "vie"
+    alt: []
+  - id: cang1-l4-p15
+    sentence: "*Essai* : « le fait pour un vivant de réagir par une ___ à une lésion, à une infestation, à une anarchie fonctionnelle traduit le fait fondamental que la vie n'est pas indifférente aux conditions dans lesquelles elle est possible »"
+    answer: "maladie"
+    alt: []
+    citation: true
+  - id: cang1-l4-p16
+    sentence: "*Essai* : « le fait pour un vivant de réagir par une maladie à une lésion, à une infestation, à une anarchie ___ traduit le fait fondamental que la vie n'est pas indifférente aux conditions dans lesquelles elle est possible »"
+    answer: "fonctionnelle"
+    alt: []
+    citation: true
+  - id: cang1-l4-p17
+    sentence: "*Essai* : « traduit le fait fondamental que la vie n'est pas ___ aux conditions dans lesquelles elle est possible »"
+    answer: "indifférente"
+    alt: []
+    citation: true
+  - id: cang1-l4-p18
+    sentence: "*Essai* : « traduit le fait fondamental que la vie n'est pas indifférente aux ___ dans lesquelles elle est possible »"
+    answer: "conditions"
+    alt: []
+    citation: true
+  - id: cang1-l4-p19
+    sentence: "*Essai* : « que la vie est ___ et par là-même position inconsciente de valeur, bref que la vie est en fait une activité normative »"
+    answer: "polarité"
+    alt: []
+    citation: true
+  - id: cang1-l4-p20
+    sentence: "*Essai* : « que la vie est polarité et par là-même position ___ de valeur, bref que la vie est en fait une activité normative »"
+    answer: "inconsciente"
+    alt: []
+    citation: true
+  - id: cang1-l4-p21
+    sentence: "*Essai* : « que la vie est polarité et par là-même position inconsciente de ___, bref que la vie est en fait une activité normative »"
+    answer: "valeur"
+    alt: []
+    citation: true
+  - id: cang1-l4-p22
+    sentence: "*Essai* : « que la vie est polarité et par là-même position inconsciente de valeur, bref que la vie est en fait une ___ »"
+    answer: "activité normative"
+    alt: []
+    citation: true
+  - id: cang1-l4-p23
+    sentence: "« bref que **la vie est en fait une activité normative** » : la formule vient de l'*___* (1943)."
+    answer: "Essai"
+    alt: ["Le normal et le pathologique", "Essai sur le normal et le pathologique", "L'Essai"]
+    citation: true
+- id: cang1-l5
+  title: "La connaissance contre la vie"
+  notes: |-
+    **La critique du principe de Broussais révèle une tension qui traverse toute connaissance de la vie**, par ses deux oppositions : {amber}fait et valeur{/amber}, {amber}quantité et qualité{/amber}. Canguilhem l'énonce plus tard dans l'article « La vie » de l'*Encyclopaedia Universalis* :
+
+    {teal}« {/teal}[...] même si {teal}la connaissance objective{/teal}, étant entreprise humaine, est en fin de compte {teal}un travail de vivant{/teal}, son postulat, ou sa condition première de possibilité, consiste dans {teal}la négation systématique{/teal}, en tout objet auquel elle s'applique, {teal}de la réalité des qualités{/teal} que le vivant humain identifie avec la vie, d'après la conscience qu'il a de {teal}ce qu'est, pour lui, vivre »{/teal} (OC V, p. 581).
+
+    Autrement dit : c'est un vivant qui connaît, mais il ne connaît objectivement qu'en {coral}mettant de côté ce qui, à ses yeux, fait la vie{/coral} : préférer, souffrir, tenir quelque chose pour bon ou mauvais.
+
+    **D'un côté, la vie n'est jamais indifférente.** La vie, {teal}« {/teal}c'est {teal}le contraire d'une relation d'indifférence avec le milieu »{/teal} (« La vie », OC V, p. 582) : l'expérience qu'un vivant fait d'être {amber}au centre d'un milieu qu'il réfère à lui-même{/amber}, et dans lequel tout lui arrive {amber}sous la forme d'un événement{/amber}. Pour {yellow}l'animal affamé{/yellow}, une proie n'est pas un objet parmi d'autres : c'est ce qui lui arrive.
+
+    **De l'autre côté, la connaissance égalise.** Elle {teal}« {/teal}nie {teal}les inégalités axiologiques{/teal} que la vie introduit dans les relations des objets entre eux, {teal}elle mesure{/teal}, c'est-à-dire elle détermine, ses objets {teal}par relation des uns aux autres{/teal}, {teal}sans privilège de référence et de référé »{/teal} (*ibid.*). {yellow}Pour le physicien{/yellow}, la proie, la pierre et le prédateur se rapportent les uns aux autres par des distances et des masses : aucun n'est le centre.
+
+    | La vie | La connaissance objective |
+    | éprouve un centre | n'accorde aucun privilège |
+    | qualifie ce qui arrive | mesure ses objets |
+    | n'est pas indifférente | nie les inégalités de valeur |
+
+    **Faut-il choisir entre les deux ?** L'alternative serait :
+    - {pink}une véritable connaissance qui ne respecte pas le caractère original du vivant{/pink}, alors que la biologie existe et progresse ;
+    - {pink}s'en tenir à l'expérience immédiate de la vie{/pink}, et renoncer alors à expliquer comment la capacité d'abstraction est apparue dans l'évolution des espèces.
+
+    **Voilà le problème de la connaissance de la vie** : {coral}analyser une activité qui est synthétique, quantifier et mesurer des expériences qualitatives{/coral}. Il se pose de deux côtés : dans {violet}l'histoire des sciences{/violet}, et dans {violet}l'expérience humaine de la vie{/violet}, dont la connaissance fait partie.
+  points:
+  - id: cang1-l5-p1
+    sentence: "__La critique du principe de Broussais révèle une tension__ de toute connaissance de la vie, par deux oppositions : **fait et valeur**, quantité et ___."
+    answer: "qualité"
+    alt: []
+  - id: cang1-l5-p2
+    sentence: "« La vie » : « même si la connaissance objective, étant entreprise humaine, est en fin de compte un travail de ___ »"
+    answer: "vivant"
+    alt: []
+    citation: true
+  - id: cang1-l5-p3
+    sentence: "« La vie » : « son ___, ou sa condition première de possibilité, consiste dans la négation systématique, en tout objet auquel elle s'applique, de la réalité des qualités que le vivant humain identifie avec la vie »"
+    answer: "postulat"
+    alt: []
+    citation: true
+  - id: cang1-l5-p4
+    sentence: "« La vie » : « son postulat, ou sa condition première de possibilité, consiste dans la ___ systématique, en tout objet auquel elle s'applique, de la réalité des qualités que le vivant humain identifie avec la vie »"
+    answer: "négation"
+    alt: []
+    citation: true
+  - id: cang1-l5-p5
+    sentence: "« La vie » : « son postulat, ou sa condition première de possibilité, consiste dans la négation systématique, en tout objet auquel elle s'applique, de la réalité des ___ que le vivant humain identifie avec la vie »"
+    answer: "qualités"
+    alt: []
+    citation: true
+  - id: cang1-l5-p6
+    sentence: "« La vie » : « la réalité des qualités que le vivant humain identifie avec la vie, d'après la ___ qu'il a de ce qu'est, pour lui, vivre »"
+    answer: "conscience"
+    alt: []
+    citation: true
+  - id: cang1-l5-p7
+    sentence: "« la connaissance objective [...] est en fin de compte un travail de vivant » : le passage vient de l'article « *___* » de l'*Encyclopaedia Universalis*."
+    answer: "La vie"
+    alt: []
+    citation: true
+  - id: cang1-l5-p8
+    sentence: "__C'est un vivant qui connaît__, mais il ne connaît **objectivement** qu'en mettant de côté ce qui, à ses yeux, fait la ___."
+    answer: "vie"
+    alt: []
+  - id: cang1-l5-p9
+    sentence: "« La vie » : la vie, « c'est le contraire d'une relation ___ avec le milieu »"
+    answer: "d'indifférence"
+    alt: []
+    citation: true
+  - id: cang1-l5-p10
+    sentence: "__Pour le vivant__, vivre est faire l'expérience d'être **au** ___ d'un milieu qu'il réfère à lui-même."
+    answer: "centre"
+    alt: []
+  - id: cang1-l5-p11
+    sentence: "__Dans le milieu qu'un vivant réfère à lui-même__, tout lui arrive sous la forme d'___."
+    answer: "événement"
+    alt: ["évènement"]
+  - id: cang1-l5-p12
+    sentence: "« La vie » : la connaissance « nie les inégalités ___ que la vie introduit dans les relations des objets entre eux »"
+    answer: "axiologiques"
+    alt: []
+    citation: true
+  - id: cang1-l5-p13
+    sentence: "« La vie » : la connaissance « elle ___, c'est-à-dire elle détermine, ses objets par relation des uns aux autres, sans privilège de référence et de référé »"
+    answer: "mesure"
+    alt: []
+    citation: true
+  - id: cang1-l5-p14
+    sentence: "« La vie » : la connaissance « elle mesure, c'est-à-dire elle détermine, ses objets par relation des uns aux autres, sans ___ de référence et de référé »"
+    answer: "privilège"
+    alt: []
+    citation: true
+  - id: cang1-l5-p15
+    sentence: "__Première branche d'une alternative ruineuse__ : une connaissance véritable qui ne respecte pas le caractère ___ du vivant, alors que la biologie progresse."
+    answer: "original"
+    alt: []
+  - id: cang1-l5-p16
+    sentence: "__Seconde branche d'une alternative ruineuse__ : s'en tenir à l'expérience immédiate de la vie, et renoncer à expliquer l'apparition de la capacité d'___ dans l'évolution."
+    answer: "abstraction"
+    alt: []
+  - id: cang1-l5-p17
+    sentence: "Le **problème de la connaissance de la vie** est d'analyser une activité ___, de mesurer des expériences qualitatives."
+    answer: "synthétique"
+    alt: []
+  - id: cang1-l5-p18
+    sentence: "__La tension entre le vivre et le savoir se pose de deux côtés__ : dans l'**histoire des sciences** et dans l'expérience humaine de la vie, dont la ___ fait partie."
+    answer: "connaissance"
+    alt: []
