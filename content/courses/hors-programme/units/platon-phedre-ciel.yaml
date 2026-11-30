@@ -1,5 +1,7 @@
 # Unité de texte (voir content/textes.md) : Platon, Phèdre, 246d-248c,
-# traduction L. Brisson (GF). Découpage seul : rappels et cartes à écrire.
+# traduction L. Brisson (GF). Rappels écrits d'après l'analyse du texte et le
+# notebook NotebookLM « Platon, le Phédon et le Phèdre » (Hackforth, Nicholson,
+# Trabattoni, Price), recoupé ; les rappels sont à relire.
 # Deux coquilles de l'édition corrigées dans le passage (245c-250c) : « excède
 # pas » (246a), point-virgule avant « à la septième » (248e).
 
@@ -11,9 +13,59 @@ color: "green"
 group: "Platon : le Phèdre"
 depth: "normale"
 lessons:
+- id: "platon-phedre-ciel-i1"
+  title: "Le passage, sa place et son plan"
+  notes: |-
+    **L'image de** {violet}**l'attelage ailé**{/violet} **est posée ; il reste à raconter** {amber}**pourquoi l'âme perd ses ailes**{/amber} (246d). Le récit ne répond pas tout de suite : il dit d'abord ce qu'est l'aile, puis montre {coral}ce que les âmes cherchent là-haut et pourquoi les nôtres n'y parviennent qu'à peine{/coral}. La chute elle-même sera réglée par la loi d'Adrastée (248c).
+
+    | Mouvement | Lieu | Ce qui s'y joue |
+    | dire ce que peut l'aile et ce qui la nourrit | 246d-e | L'aile élève vers le divin, que nourrissent le beau, le sage et le bon et que détruisent leurs contraires. |
+    | décrire la procession des dieux | 246e-247b | Les dieux montent sans peine à la suite de Zeus, les autres attelages sont alourdis par leur mauvais cheval. |
+    | dire ce qui est contemplé hors du ciel | 247b-e | La pensée se nourrit des réalités sans couleur ni figure, que seul l'intellect voit. |
+    | raconter l'effort des autres âmes | 247e-248c | Les meilleures n'entrevoient les réalités qu'avec peine, les autres s'estropient et se contentent de l'opinion. |
+
+    **Pourquoi commencer par les dieux ?** __Ils donnent le cas parfait__ : même structure que nous, mais sans discorde. {coral}Ce que le cocher humain manque se mesure à ce que le dieu obtient sans effort.{/coral}
+
+    ! Le ciel de ce récit n'est {red}pas une carte d'astronomie{/red} : ses hauteurs ordonnent {green}des manières de connaître{/green}, de l'opinion à la science.
+  passage:
+    label: "Introduction"
+  points:
+  - id: "platon-phedre-ciel-i1-1"
+    sentence: "Le récit de 246d annonce qu'il va dire pourquoi l'âme a perdu ses ___."
+    answer: "ailes"
+    alt: []
+  - id: "platon-phedre-ciel-i1-2"
+    sentence: "Avant de raconter la chute des âmes humaines, le *Phèdre* décrit la procession des ___, __cas parfait de l'attelage__."
+    answer: "dieux"
+    alt: []
+  - id: "platon-phedre-ciel-i1-3"
+    sentence: "La chute des âmes n'est réglée qu'en 248c, par la loi d'___."
+    answer: "Adrastée"
+    alt: []
+  - id: "platon-phedre-ciel-i1-4"
+    sentence: "Dans le récit céleste, les hauteurs ordonnent des manières de ___, __de l'opinion à la science__."
+    answer: "connaître"
+    alt: []
 - id: "platon-phedre-ciel-p6"
-  title: "Le pouvoir de l'aile"
-  notes: ""
+  title: "Le pouvoir de l'aile, ce qui la nourrit et la détruit"
+  notes: |-
+    {coral}**L'aile élève ce qui pèse vers le séjour des dieux : ce qui la rapproche du divin la nourrit, ce qui l'en éloigne la détruit.**{/coral}
+
+    **Pourquoi définir l'aile avant d'expliquer sa chute ?** On ne comprend {red}la perte{/red} d'un pouvoir qu'en sachant {green}ce qu'il fait et de quoi il vit{/green}. D'où le ton : « voici quelle peut être cette raison », une explication vraisemblable.
+
+    **Quel est ce pouvoir ?** __Entraîner vers le haut ce qui est pesant__. L'aile suppose donc {violet}un poids{/violet} à vaincre, et {amber}la chute n'est que la victoire de ce poids{/amber}. Ce pouvoir lui est donné par « la nature » : l'âme ne l'acquiert pas, elle peut seulement le perdre.
+
+    **Pourquoi l'aile est-elle « la réalité corporelle » qui participe le plus au divin ?** Parmi les choses du corps, que l'image oblige à employer, c'est elle qui conduit là où les dieux demeurent. {sky}Nicholson{/sky} et {sky}Hackforth{/sky} y reconnaissent {amber}l'élan du désir{/amber}, que la suite du dialogue attache à l'amour.
+
+    **Pourquoi ces qualités nourrissent-elles l'aile ?** Le divin est {green}beau, sage, bon{/green}. Si l'aile est ce qui participe au divin, {coral}__elle croît par ce qui fait le divin__{/coral}, et s'abîme au contact de {red}la laideur, du mal et de leurs contraires{/red}. Le semblable nourrit le semblable.
+
+    | Ce qui agit sur l'aile | Effet |
+    | le beau, le sage, le bon | la nourrissent et la développent |
+    | le laid, le mal, les qualités contraires | la dégradent et la détruisent |
+
+    ? participer : tenir quelque chose d'une réalité sans se confondre avec elle.
+
+    ! L'aile ne se perd {red}pas par un accident extérieur{/red} seulement : ce que l'âme fréquente et ce qu'elle fait {green}l'entretiennent ou l'usent{/green}.
   passage:
     label: "246d-e"
     part: "La chute des ailes"
@@ -21,121 +73,1176 @@ lessons:
       Et maintenant, comprenons pourquoi l'âme a perdu ses ailes, pourquoi elles sont tombées. Voici quelle peut être cette raison.
 
       La nature a donné à l'aile le pouvoir d'entraîner vers le haut ce qui est pesant, en l'élevant dans les hauteurs où la race des dieux a établi sa demeure ; l'aile est, d'une certaine manière, la réalité corporelle, qui participe le plus au divin.
-  points: []
-- id: "platon-phedre-ciel-p6b"
-  title: "Ce qui nourrit et ce qui détruit l'aile"
-  notes: ""
-  passage:
-    label: "246d-e"
-    part: "La chute des ailes"
-    text: |-
+
       Or, le divin est beau, sage, bon et possède toutes les qualités de cet ordre : en tout cas, rien ne contribue davantage que ces qualités à nourrir et à développer ce que l'âme a d'ailé, tandis que la laideur, le mal et ce qui est le contraire des qualités précédentes dégrade et détruit ce qu'en elle il y a d'ailé.
-  points: []
+  points:
+  - id: "platon-phedre-ciel-p6-1"
+    fragment: "1/2"
+    sentence: "« Et maintenant, comprenons pourquoi l'âme a perdu ses ailes, ___. Voici quelle peut être cette raison. La nature a donné à l'aile le pouvoir d'entraîner vers le haut ce qui est pesant, en l'élevant dans les hauteurs où la race des dieux a établi sa demeure ; l'aile est, d'une certaine manière, la réalité corporelle, qui participe le plus au divin. »"
+    answer: "pourquoi elles sont tombées"
+    alt: []
+  - id: "platon-phedre-ciel-p6-2"
+    fragment: "1/2"
+    sentence: "« Et maintenant, comprenons pourquoi l'âme a perdu ses ailes, pourquoi elles sont tombées. Voici quelle peut être cette raison. La nature a donné à l'aile le pouvoir ___, en l'élevant dans les hauteurs où la race des dieux a établi sa demeure ; l'aile est, d'une certaine manière, la réalité corporelle, qui participe le plus au divin. »"
+    answer: "d'entraîner vers le haut ce qui est pesant"
+    alt: []
+  - id: "platon-phedre-ciel-p6-3"
+    fragment: "1/2"
+    sentence: "« Et maintenant, comprenons pourquoi l'âme a perdu ses ailes, pourquoi elles sont tombées. Voici quelle peut être cette raison. La nature a donné à l'aile le pouvoir d'entraîner vers le haut ce qui est pesant, en l'élevant dans les hauteurs où ___ ; l'aile est, d'une certaine manière, la réalité corporelle, qui participe le plus au divin. »"
+    answer: "la race des dieux a établi sa demeure"
+    alt: []
+  - id: "platon-phedre-ciel-p6-4"
+    fragment: "1/2"
+    sentence: "« Et maintenant, comprenons pourquoi l'âme a perdu ses ailes, pourquoi elles sont tombées. Voici quelle peut être cette raison. La nature a donné à l'aile le pouvoir d'entraîner vers le haut ce qui est pesant, en l'élevant dans les hauteurs où la race des dieux a établi sa demeure ; l'aile est, d'une certaine manière, la réalité corporelle, ___. »"
+    answer: "qui participe le plus au divin"
+    alt: []
+  - id: "platon-phedre-ciel-p6-5"
+    fragment: "1/2"
+    sentence: "« Et maintenant, comprenons pourquoi l'âme a perdu ses ailes, pourquoi elles sont tombées. Voici quelle peut être cette raison. La nature a donné à l'aile le pouvoir d'entraîner vers le haut ce qui est pesant, en l'élevant dans les hauteurs où la race des dieux a établi sa demeure ; l'aile est, d'une certaine manière, ___, qui participe le plus au divin. »"
+    answer: "la réalité corporelle"
+    alt: []
+  - id: "platon-phedre-ciel-p6-6"
+    fragment: "1/2"
+    sentence: "« Et maintenant, comprenons pourquoi l'âme a perdu ses ailes, pourquoi elles sont tombées. Voici quelle peut être cette raison. ___, en l'élevant dans les hauteurs où la race des dieux a établi sa demeure ; l'aile est, d'une certaine manière, la réalité corporelle, qui participe le plus au divin. »"
+    answer: "La nature a donné à l'aile le pouvoir d'entraîner vers le haut ce qui est pesant"
+    alt: []
+  - id: "platon-phedre-ciel-p6-7"
+    fragment: "1/2"
+    sentence: "« Et maintenant, comprenons pourquoi l'âme a perdu ses ailes, pourquoi elles sont tombées. Voici quelle peut être cette raison. La nature a donné à l'aile le pouvoir d'entraîner vers le haut ce qui est pesant, en l'élevant dans les hauteurs où la race des dieux a établi sa demeure ; ___. »"
+    answer: "l'aile est, d'une certaine manière, la réalité corporelle, qui participe le plus au divin"
+    alt: []
+  - id: "platon-phedre-ciel-p6-8"
+    fragment: "2/2"
+    sentence: "« Or, le divin est ___ et possède toutes les qualités de cet ordre : en tout cas, rien ne contribue davantage que ces qualités à nourrir et à développer ce que l'âme a d'ailé, tandis que la laideur, le mal et ce qui est le contraire des qualités précédentes dégrade et détruit ce qu'en elle il y a d'ailé. »"
+    answer: "beau, sage, bon"
+    alt: []
+  - id: "platon-phedre-ciel-p6-9"
+    fragment: "2/2"
+    sentence: "« Or, le divin est beau, sage, bon et possède toutes les qualités de cet ordre : en tout cas, rien ne contribue davantage que ces qualités à ___ ce que l'âme a d'ailé, tandis que la laideur, le mal et ce qui est le contraire des qualités précédentes dégrade et détruit ce qu'en elle il y a d'ailé. »"
+    answer: "nourrir et à développer"
+    alt: []
+  - id: "platon-phedre-ciel-p6-10"
+    fragment: "2/2"
+    sentence: "« Or, le divin est beau, sage, bon et possède toutes les qualités de cet ordre : en tout cas, rien ne contribue davantage que ces qualités à nourrir et à développer ___ que la laideur, le mal et ce qui est le contraire des qualités précédentes dégrade et détruit ce qu'en elle il y a d'ailé. »"
+    answer: "ce que l'âme a d'ailé, tandis"
+    alt: []
+  - id: "platon-phedre-ciel-p6-11"
+    fragment: "2/2"
+    sentence: "« Or, le divin est beau, sage, bon et possède toutes les qualités de cet ordre : en tout cas, rien ne contribue davantage que ces qualités à nourrir et à développer ce que l'âme a d'ailé, tandis que ___ et ce qui est le contraire des qualités précédentes dégrade et détruit ce qu'en elle il y a d'ailé. »"
+    answer: "la laideur, le mal"
+    alt: []
+  - id: "platon-phedre-ciel-p6-12"
+    fragment: "2/2"
+    sentence: "« Or, le divin est beau, sage, bon et possède toutes les qualités de cet ordre : en tout cas, rien ne contribue davantage que ces qualités à nourrir et à développer ce que l'âme a d'ailé, tandis que la laideur, le mal et ce qui est le contraire des qualités précédentes ___ ce qu'en elle il y a d'ailé. »"
+    answer: "dégrade et détruit"
+    alt: []
+  - id: "platon-phedre-ciel-p6-13"
+    fragment: "2/2"
+    sentence: "« Or, ___ et possède toutes les qualités de cet ordre : en tout cas, rien ne contribue davantage que ces qualités à nourrir et à développer ce que l'âme a d'ailé, tandis que la laideur, le mal et ce qui est le contraire des qualités précédentes dégrade et détruit ce qu'en elle il y a d'ailé. »"
+    answer: "le divin est beau, sage, bon"
+    alt: []
+  - id: "platon-phedre-ciel-p6-14"
+    fragment: "2/2"
+    sentence: "« Or, le divin est beau, sage, bon et possède toutes les qualités de cet ordre : en tout cas, ___, tandis que la laideur, le mal et ce qui est le contraire des qualités précédentes dégrade et détruit ce qu'en elle il y a d'ailé. »"
+    answer: "rien ne contribue davantage que ces qualités à nourrir et à développer ce que l'âme a d'ailé"
+    alt: []
+  - id: "platon-phedre-ciel-p6-15"
+    sentence: "Le **pouvoir** de l'aile est d'entraîner vers le haut ce qui est ___."
+    answer: "pesant"
+    alt: ["lourd"]
+  - id: "platon-phedre-ciel-p6-16"
+    sentence: "L'aile élève ce qui pèse vers les hauteurs où demeure la race ___."
+    answer: "des dieux"
+    alt: ["divine"]
+  - id: "platon-phedre-ciel-p6-17"
+    sentence: "L'**aile** est la réalité corporelle qui participe le plus au ___."
+    answer: "divin"
+    alt: []
+  - id: "platon-phedre-ciel-p6-18"
+    sentence: "Le **divin** est caractérisé comme ___, sage et bon."
+    answer: "beau"
+    alt: []
+  - id: "platon-phedre-ciel-p6-19"
+    sentence: "Le **divin** est caractérisé comme beau, ___ et bon."
+    answer: "sage"
+    alt: []
+  - id: "platon-phedre-ciel-p6-20"
+    sentence: "Le **divin** est caractérisé comme beau, sage et ___."
+    answer: "bon"
+    alt: []
+  - id: "platon-phedre-ciel-p6-21"
+    sentence: "L'aile de l'âme est détruite par la ___, le mal et les contraires des qualités divines."
+    answer: "laideur"
+    alt: []
+  - id: "platon-phedre-ciel-p6-22"
+    sentence: "L'aile de l'âme est détruite par la laideur, le ___ et les contraires des qualités divines."
+    answer: "mal"
+    alt: []
+  - id: "platon-phedre-ciel-p6-23"
+    sentence: "L'aile croît au contact du beau, du sage et du bon parce qu'elle participe au ___, __dont ces qualités sont les marques__."
+    answer: "divin"
+    alt: []
 - id: "platon-phedre-ciel-p7"
-  title: "Zeus et l'armée des dieux"
-  notes: ""
+  title: "Zeus et le chœur des dieux"
+  notes: |-
+    {coral}**Le ciel est un cortège ordonné : un chef, des rangs, des tâches, et aucune jalousie.**{/coral}
+
+    **Pourquoi Zeus ?** Il conduit le premier son attelage, {violet}ordonnant toutes choses dans le détail et pourvoyant à tout{/violet}. L'âme parfaite « administre le monde entier » (246c) : Zeus en est la figure souveraine. {sky}Hackforth{/sky} rapproche ce gouvernement de l'intelligence qui ordonne le monde dans le {sky}*Timée*{/sky} et les {sky}*Lois*{/sky}.
+
+    **Pourquoi douze chefs et onze sections ?** Les chefs de file sont douze, mais {yellow}Hestia, déesse du foyer, reste seule dans la demeure des dieux{/yellow}. Un foyer ne se déplace pas ; {sky}Hackforth{/sky} y lit le centre immobile du monde autour duquel tourne la ronde.
+
+    **Pourquoi insister sur le rang et la tâche ?** __Chacun tient la place assignée et accomplit la tâche qui est la sienne__. La formule rappelle la justice de la {sky}*République*{/sky} (IV), où chaque partie fait ce qui lui revient : {coral}l'ordre céleste est un ordre juste{/coral}. Il en résulte un spectacle {green}varié et béatifique{/green}.
+
+    **Qui peut suivre ?** « celui qui toujours le souhaite et le peut ». Deux conditions : {amber}vouloir{/amber} et {amber}pouvoir{/amber}. Les âmes qui échoueront ne seront donc exclues par personne, « car {teal}la jalousie n'a pas sa place dans le chœur des dieux{/teal} » : les dieux ne gardent pas pour eux leur bien. Le {sky}*Timée*{/sky} (29e) dit de même que le démiurge était exempt de jalousie.
+
+    ! La jalousie divine, familière à la tradition poétique, est ici {red}niée{/red} : l'inégalité des âmes ne vient {green}pas d'un refus des dieux{/green}.
   passage:
     label: "246e-247b"
     part: "Le cortège des dieux"
     text: |-
       Voici donc celui qui, dans le ciel, est l'illustre chef de file, Zeus ; conduisant son attelage ailé, il s'avance le premier, ordonnant toutes choses dans le détail et pourvoyant à tout. Le suit l'armée des dieux et des démons, rangée en onze sections car Hestia reste dans la demeure des dieux, toute seule. Quant aux autres, tous ceux qui, dans ce nombre de douze, ont été établis au rang de chefs de file, chacun tient le rang qui lui a été assigné.
-  points: []
-- id: "platon-phedre-ciel-p7b"
-  title: "Le chœur des dieux"
-  notes: ""
-  passage:
-    label: "246e-247b"
-    part: "Le cortège des dieux"
-    text: |-
+
       Cela étant, c'est un spectacle varié et béatifique qu'offrent les évolutions circulaires auxquelles se livre, dans le ciel, la race des dieux bienheureux, chacun accomplissant la tâche qui est la sienne, suivi par celui qui toujours le souhaite et le peut, car la jalousie n'a pas sa place dans le chœur des dieux.
-  points: []
+  points:
+  - id: "platon-phedre-ciel-p7-1"
+    fragment: "1/2"
+    sentence: "« Voici donc celui qui, dans le ciel, est l'illustre chef de file, ___ ; conduisant son attelage ailé, il s'avance le premier, ordonnant toutes choses dans le détail et pourvoyant à tout. Le suit l'armée des dieux et des démons, rangée en onze sections car Hestia reste dans la demeure des dieux, toute seule. Quant aux autres, tous ceux qui, dans ce nombre de douze, ont été établis au rang de chefs de file, chacun tient le rang qui lui a été assigné. »"
+    answer: "Zeus"
+    alt: []
+  - id: "platon-phedre-ciel-p7-2"
+    fragment: "1/2"
+    sentence: "« Voici donc celui qui, dans le ciel, est l'illustre chef de file, Zeus ; conduisant son attelage ailé, il s'avance le premier, ___. Le suit l'armée des dieux et des démons, rangée en onze sections car Hestia reste dans la demeure des dieux, toute seule. Quant aux autres, tous ceux qui, dans ce nombre de douze, ont été établis au rang de chefs de file, chacun tient le rang qui lui a été assigné. »"
+    answer: "ordonnant toutes choses dans le détail et pourvoyant à tout"
+    alt: []
+  - id: "platon-phedre-ciel-p7-3"
+    fragment: "1/2"
+    sentence: "« Voici donc celui qui, dans le ciel, est l'illustre chef de file, Zeus ; conduisant son attelage ailé, il s'avance le premier, ordonnant toutes choses dans le détail et pourvoyant à tout. Le suit l'armée ___, rangée en onze sections car Hestia reste dans la demeure des dieux, toute seule. Quant aux autres, tous ceux qui, dans ce nombre de douze, ont été établis au rang de chefs de file, chacun tient le rang qui lui a été assigné. »"
+    answer: "des dieux et des démons"
+    alt: []
+  - id: "platon-phedre-ciel-p7-4"
+    fragment: "1/2"
+    sentence: "« Voici donc celui qui, dans le ciel, est l'illustre chef de file, Zeus ; conduisant son attelage ailé, il s'avance le premier, ordonnant toutes choses dans le détail et pourvoyant à tout. Le suit l'armée des dieux et des démons, ___ car Hestia reste dans la demeure des dieux, toute seule. Quant aux autres, tous ceux qui, dans ce nombre de douze, ont été établis au rang de chefs de file, chacun tient le rang qui lui a été assigné. »"
+    answer: "rangée en onze sections"
+    alt: []
+  - id: "platon-phedre-ciel-p7-5"
+    fragment: "1/2"
+    sentence: "« Voici donc celui qui, dans le ciel, est l'illustre chef de file, Zeus ; conduisant son attelage ailé, il s'avance le premier, ordonnant toutes choses dans le détail et pourvoyant à tout. Le suit l'armée des dieux et des démons, rangée en onze sections car ___ reste dans la demeure des dieux, toute seule. Quant aux autres, tous ceux qui, dans ce nombre de douze, ont été établis au rang de chefs de file, chacun tient le rang qui lui a été assigné. »"
+    answer: "Hestia"
+    alt: []
+  - id: "platon-phedre-ciel-p7-6"
+    fragment: "1/2"
+    sentence: "« Voici donc celui qui, dans le ciel, est l'illustre chef de file, Zeus ; conduisant son attelage ailé, il s'avance le premier, ordonnant toutes choses dans le détail et pourvoyant à tout. Le suit l'armée des dieux et des démons, rangée en onze sections car Hestia ___. Quant aux autres, tous ceux qui, dans ce nombre de douze, ont été établis au rang de chefs de file, chacun tient le rang qui lui a été assigné. »"
+    answer: "reste dans la demeure des dieux, toute seule"
+    alt: []
+  - id: "platon-phedre-ciel-p7-7"
+    fragment: "1/2"
+    sentence: "« Voici donc celui qui, dans le ciel, est l'illustre chef de file, Zeus ; conduisant son attelage ailé, il s'avance le premier, ordonnant toutes choses dans le détail et pourvoyant à tout. Le suit l'armée des dieux et des démons, rangée en onze sections car Hestia reste dans la demeure des dieux, toute seule. Quant aux autres, tous ceux qui, dans ce nombre de douze, ont été établis au rang de chefs de file, chacun tient ___. »"
+    answer: "le rang qui lui a été assigné"
+    alt: []
+  - id: "platon-phedre-ciel-p7-8"
+    fragment: "1/2"
+    sentence: "« Voici donc celui qui, dans le ciel, est l'illustre chef de file, Zeus ; ___. Le suit l'armée des dieux et des démons, rangée en onze sections car Hestia reste dans la demeure des dieux, toute seule. Quant aux autres, tous ceux qui, dans ce nombre de douze, ont été établis au rang de chefs de file, chacun tient le rang qui lui a été assigné. »"
+    answer: "conduisant son attelage ailé, il s'avance le premier, ordonnant toutes choses dans le détail et pourvoyant à tout"
+    alt: []
+  - id: "platon-phedre-ciel-p7-9"
+    fragment: "1/2"
+    sentence: "« Voici donc celui qui, dans le ciel, est l'illustre chef de file, Zeus ; conduisant son attelage ailé, il s'avance le premier, ordonnant toutes choses dans le détail et pourvoyant à tout. Le suit l'armée des dieux et des démons, ___. Quant aux autres, tous ceux qui, dans ce nombre de douze, ont été établis au rang de chefs de file, chacun tient le rang qui lui a été assigné. »"
+    answer: "rangée en onze sections car Hestia reste dans la demeure des dieux, toute seule"
+    alt: []
+  - id: "platon-phedre-ciel-p7-10"
+    fragment: "2/2"
+    sentence: "« Cela étant, c'est un spectacle ___ qu'offrent les évolutions circulaires auxquelles se livre, dans le ciel, la race des dieux bienheureux, chacun accomplissant la tâche qui est la sienne, suivi par celui qui toujours le souhaite et le peut, car la jalousie n'a pas sa place dans le chœur des dieux. »"
+    answer: "varié et béatifique"
+    alt: []
+  - id: "platon-phedre-ciel-p7-11"
+    fragment: "2/2"
+    sentence: "« Cela étant, c'est un spectacle varié et béatifique qu'offrent les ___ auxquelles se livre, dans le ciel, la race des dieux bienheureux, chacun accomplissant la tâche qui est la sienne, suivi par celui qui toujours le souhaite et le peut, car la jalousie n'a pas sa place dans le chœur des dieux. »"
+    answer: "évolutions circulaires"
+    alt: []
+  - id: "platon-phedre-ciel-p7-12"
+    fragment: "2/2"
+    sentence: "« Cela étant, c'est un spectacle varié et béatifique qu'offrent les évolutions circulaires auxquelles se livre, dans le ciel, la race des dieux bienheureux, chacun accomplissant ___, suivi par celui qui toujours le souhaite et le peut, car la jalousie n'a pas sa place dans le chœur des dieux. »"
+    answer: "la tâche qui est la sienne"
+    alt: []
+  - id: "platon-phedre-ciel-p7-13"
+    fragment: "2/2"
+    sentence: "« Cela étant, c'est un spectacle varié et béatifique qu'offrent les évolutions circulaires auxquelles se livre, dans le ciel, la race des dieux bienheureux, chacun accomplissant la tâche qui est la sienne, suivi par celui qui toujours ___, car la jalousie n'a pas sa place dans le chœur des dieux. »"
+    answer: "le souhaite et le peut"
+    alt: []
+  - id: "platon-phedre-ciel-p7-14"
+    fragment: "2/2"
+    sentence: "« Cela étant, c'est un spectacle varié et béatifique qu'offrent les évolutions circulaires auxquelles se livre, dans le ciel, la race des dieux bienheureux, chacun accomplissant la tâche qui est la sienne, suivi par celui qui toujours le souhaite et le peut, car ___ n'a pas sa place dans le chœur des dieux. »"
+    answer: "la jalousie"
+    alt: []
+  - id: "platon-phedre-ciel-p7-15"
+    fragment: "2/2"
+    sentence: "« Cela étant, c'est un spectacle varié et béatifique qu'offrent les évolutions circulaires auxquelles se livre, dans le ciel, la race des dieux bienheureux, chacun accomplissant la tâche qui est la sienne, suivi par celui qui toujours le souhaite et le peut, car ___. »"
+    answer: "la jalousie n'a pas sa place dans le chœur des dieux"
+    alt: []
+  - id: "platon-phedre-ciel-p7-16"
+    fragment: "2/2"
+    sentence: "« Cela étant, c'est un spectacle varié et béatifique qu'offrent les évolutions circulaires auxquelles se livre, dans le ciel, la race des dieux bienheureux, ___, car la jalousie n'a pas sa place dans le chœur des dieux. »"
+    answer: "chacun accomplissant la tâche qui est la sienne, suivi par celui qui toujours le souhaite et le peut"
+    alt: []
+  - id: "platon-phedre-ciel-p7-17"
+    sentence: "Le **chef de file** des dieux dans le ciel est ___."
+    answer: "Zeus"
+    alt: []
+  - id: "platon-phedre-ciel-p7-18"
+    sentence: "Zeus s'avance le premier, **ordonnant** toutes choses et ___ __à tout__."
+    answer: "pourvoyant"
+    alt: []
+  - id: "platon-phedre-ciel-p7-19"
+    sentence: "L'armée des dieux et des démons est rangée en ___ **sections**."
+    answer: "onze"
+    alt: ["11"]
+  - id: "platon-phedre-ciel-p7-20"
+    sentence: "Les sections sont onze et non douze parce qu'___ __reste seule dans la demeure des dieux__."
+    answer: "Hestia"
+    alt: []
+  - id: "platon-phedre-ciel-p7-21"
+    sentence: "Hestia, qui ne suit pas le cortège, est la déesse du ___."
+    answer: "foyer"
+    alt: []
+  - id: "platon-phedre-ciel-p7-22"
+    sentence: "La règle selon laquelle chaque dieu accomplit **sa propre tâche** rappelle la définition de la ___ dans la *République*."
+    answer: "justice"
+    alt: []
+  - id: "platon-phedre-ciel-p7-23"
+    sentence: "Pour suivre le cortège des dieux, il faut à la fois le ___ et le pouvoir."
+    answer: "souhaiter"
+    alt: ["vouloir"]
+  - id: "platon-phedre-ciel-p7-24"
+    sentence: "Pour suivre le cortège des dieux, il faut à la fois le souhaiter et le ___."
+    answer: "pouvoir"
+    alt: []
+  - id: "platon-phedre-ciel-p7-25"
+    sentence: "Aucune âme n'est écartée par les dieux, car la ___ __n'a pas sa place dans leur chœur__."
+    answer: "jalousie"
+    alt: []
+  - id: "platon-phedre-ciel-p7-26"
+    sentence: "Le ___ (29e) dit de même que le démiurge était **exempt de jalousie**."
+    answer: "*Timée*"
+    alt: ["Timée"]
 - id: "platon-phedre-ciel-p7c"
   title: "La montée vers la voûte du ciel"
-  notes: ""
+  notes: |-
+    {coral}**La montée sépare les attelages : faciles pour les dieux, pénible pour les autres, que leur mauvais cheval tire vers la terre.**{/coral}
+
+    **Pourquoi un banquet ?** Les dieux montent « à un festin » : ce qu'ils vont chercher là-haut {violet}les nourrit{/violet}. L'image annonce la suite, où la pensée se repaît de la réalité (247d).
+
+    **Où vont-ils ?** Vers {violet}la voûte qui constitue la limite intérieure du ciel{/violet} : le sommet du monde, d'où l'on peut encore passer au-delà.
+
+    **Pourquoi les attelages des dieux progressent-ils facilement ?** Ils sont {green}équilibrés et faciles à conduire{/green} : leurs deux chevaux tirent dans le même sens.
+
+    **Pourquoi les autres peinent-ils ?** __Le cheval en qui il y a de la malignité rend l'équipage pesant__. Trois effets s'enchaînent : {red}le poids{/red}, la traction {red}vers la terre{/red}, la {red}main du cocher alourdie{/red}. Or l'aile avait pour fonction de soulever ce qui pèse : le mauvais cheval travaille exactement contre elle.
+
+    **La faute est-elle celle du cheval seul ?** Non : il alourdit la main de {amber}celui des cochers qui n'a pas su bien le dresser{/amber}. Le désir contraire est donné, mais son indocilité dépend aussi {coral}de l'éducation que lui impose la partie qui commande{/coral}. La responsabilité de l'âme est engagée dans ce qui la tire vers le bas.
+
+    ! Le mauvais cheval n'est {red}pas à abattre{/red} : il faut le {green}dresser{/green}, puisqu'il appartient à l'attelage.
   passage:
     label: "246e-247b"
     part: "Le cortège des dieux"
     text: |-
       Or, chaque fois qu'ils se rendent à un festin, c'est-à-dire à un banquet, ils se mettent à monter vers la voûte qui constitue la limite intérieure du ciel ; dans cette montée, dès lors, les attelages des dieux, qui sont équilibrés et faciles à conduire, progressent facilement, alors que les autres ont de la peine à avancer, car le cheval en qui il y a de la malignité rend l'équipage pesant, le tirant vers la terre, et alourdissant la main de celui des cochers qui n'a pas su bien le dresser.
-  points: []
+  points:
+  - id: "platon-phedre-ciel-p7c-1"
+    fragment: "1/2"
+    sentence: "« Or, chaque fois qu'ils se rendent à ___, ils se mettent à monter vers la voûte qui constitue la limite intérieure du ciel ; »"
+    answer: "un festin, c'est-à-dire à un banquet"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-2"
+    fragment: "1/2"
+    sentence: "« Or, chaque fois qu'ils se rendent à un festin, c'est-à-dire à un banquet, ils se mettent à monter vers ___ qui constitue la limite intérieure du ciel ; »"
+    answer: "la voûte"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-3"
+    fragment: "1/2"
+    sentence: "« Or, chaque fois qu'ils se rendent à un festin, c'est-à-dire à un banquet, ils se mettent à monter vers la voûte qui constitue ___ ; »"
+    answer: "la limite intérieure du ciel"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-4"
+    fragment: "1/2"
+    sentence: "« Or, chaque fois qu'ils se rendent à un festin, c'est-à-dire à un banquet, ___ ; »"
+    answer: "ils se mettent à monter vers la voûte qui constitue la limite intérieure du ciel"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-5"
+    fragment: "2/2"
+    sentence: "« dans cette montée, dès lors, les attelages des dieux, qui sont ___, progressent facilement, alors que les autres ont de la peine à avancer, car le cheval en qui il y a de la malignité rend l'équipage pesant, le tirant vers la terre, et alourdissant la main de celui des cochers qui n'a pas su bien le dresser. »"
+    answer: "équilibrés et faciles à conduire"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-6"
+    fragment: "2/2"
+    sentence: "« dans cette montée, dès lors, les attelages des dieux, qui sont équilibrés et faciles à conduire, progressent facilement, alors que les autres ___, car le cheval en qui il y a de la malignité rend l'équipage pesant, le tirant vers la terre, et alourdissant la main de celui des cochers qui n'a pas su bien le dresser. »"
+    answer: "ont de la peine à avancer"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-7"
+    fragment: "2/2"
+    sentence: "« dans cette montée, dès lors, les attelages des dieux, qui sont équilibrés et faciles à conduire, progressent facilement, alors que les autres ont de la peine à avancer, car le cheval en qui il y a ___ rend l'équipage pesant, le tirant vers la terre, et alourdissant la main de celui des cochers qui n'a pas su bien le dresser. »"
+    answer: "de la malignité"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-8"
+    fragment: "2/2"
+    sentence: "« dans cette montée, dès lors, les attelages des dieux, qui sont équilibrés et faciles à conduire, progressent facilement, alors que les autres ont de la peine à avancer, car le cheval en qui il y a de la malignité rend l'équipage pesant, ___, et alourdissant la main de celui des cochers qui n'a pas su bien le dresser. »"
+    answer: "le tirant vers la terre"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-9"
+    fragment: "2/2"
+    sentence: "« dans cette montée, dès lors, les attelages des dieux, qui sont équilibrés et faciles à conduire, progressent facilement, alors que les autres ont de la peine à avancer, car le cheval en qui il y a de la malignité rend l'équipage pesant, le tirant vers la terre, et alourdissant la main de celui des cochers qui ___. »"
+    answer: "n'a pas su bien le dresser"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-10"
+    fragment: "2/2"
+    sentence: "« dans cette montée, dès lors, ___, alors que les autres ont de la peine à avancer, car le cheval en qui il y a de la malignité rend l'équipage pesant, le tirant vers la terre, et alourdissant la main de celui des cochers qui n'a pas su bien le dresser. »"
+    answer: "les attelages des dieux, qui sont équilibrés et faciles à conduire, progressent facilement"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-11"
+    fragment: "2/2"
+    sentence: "« dans cette montée, dès lors, les attelages des dieux, qui sont équilibrés et faciles à conduire, progressent facilement, alors que les autres ont de la peine à avancer, car ___, le tirant vers la terre, et alourdissant la main de celui des cochers qui n'a pas su bien le dresser. »"
+    answer: "le cheval en qui il y a de la malignité rend l'équipage pesant"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-12"
+    fragment: "2/2"
+    sentence: "« dans cette montée, dès lors, les attelages des dieux, qui sont équilibrés et faciles à conduire, progressent facilement, alors que les autres ont de la peine à avancer, car le cheval en qui il y a de la malignité rend l'équipage pesant, le tirant vers la terre, et ___. »"
+    answer: "alourdissant la main de celui des cochers qui n'a pas su bien le dresser"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-13"
+    sentence: "Les dieux montent vers la voûte du ciel pour se rendre à un ___, __image de la nourriture de leur pensée__."
+    answer: "banquet"
+    alt: ["festin"]
+  - id: "platon-phedre-ciel-p7c-14"
+    sentence: "La **voûte** vers laquelle montent les dieux constitue la limite ___ du ciel."
+    answer: "intérieure"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-15"
+    sentence: "Les attelages des dieux progressent facilement parce qu'ils sont ___ et faciles à conduire."
+    answer: "équilibrés"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-16"
+    sentence: "Les autres attelages sont alourdis par le cheval en qui il y a de la ___."
+    answer: "malignité"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-17"
+    sentence: "Le mauvais cheval alourdit la main du cocher qui n'a pas su bien le ___."
+    answer: "dresser"
+    alt: []
+  - id: "platon-phedre-ciel-p7c-18"
+    sentence: "Le mauvais cheval contrarie la fonction de l'___, __qui est de soulever ce qui pèse__."
+    answer: "aile"
+    alt: []
 - id: "platon-phedre-ciel-p8"
   title: "L'épreuve suprême"
-  notes: ""
+  notes: |-
+    {coral}**Le sommet du ciel est le lieu d'une épreuve : les immortels passent au-dehors et contemplent, les autres âmes y jouent leur sort.**{/coral}
+
+    **Pourquoi une « épreuve », un « combat » ?** __La dernière pente est celle qui départage les âmes__ : ce que les attelages équilibrés franchissent sans lutte demande aux autres tout leur effort. « sache-le bien » arrête l'auditeur, le jeune Phèdre, à l'endroit décisif.
+
+    **Qui sont « ces âmes qu'on dit immortelles » ?** Celles des {violet}dieux{/violet}. La formule les distingue de la nôtre, dite mortelle à cause du corps qu'elle prend (246b-c), quoique toute âme soit immortelle.
+
+    **Que font-elles ?** Quatre actes s'enchaînent :
+
+    | Acte | Ce qu'il marque |
+    | passer à l'extérieur | le franchissement de la limite du monde |
+    | s'établir sur le dos du ciel | un repos stable |
+    | se laisser emporter par la révolution | un mouvement qu'on n'a plus à produire |
+    | contempler les réalités hors du ciel | le but de toute la montée |
+
+    **Pourquoi « se laisser emporter » ?** Parvenu au but, {amber}on ne lutte plus{/amber} : la rotation porte l'âme, qui n'a plus qu'à {green}regarder{/green}. Le mouvement du ciel donne à la contemplation sa durée : elle cessera quand le tour sera achevé.
+
+    ! Les réalités sont dites « hors du ciel » : elles ne sont {red}pas des corps célestes{/red}, plus hauts que les autres, mais {green}ce qui n'appartient plus au monde visible{/green}.
   passage:
     label: "247b-c"
     part: "Le lieu au-dessus du ciel"
     text: |-
       C'est là, sache-le bien, que l'épreuve et le combat suprêmes attendent l'âme. En effet, lorsqu'elles ont atteint la voûte du ciel, ces âmes qu'on dit immortelles passent à l'extérieur, s'établissent sur le dos du ciel, se laissent emporter par leur révolution circulaire et contemplent les réalités qui se trouvent hors du ciel.
-  points: []
+  points:
+  - id: "platon-phedre-ciel-p8-1"
+    sentence: "« C'est là, sache-le bien, que ___ attendent l'âme. En effet, lorsqu'elles ont atteint la voûte du ciel, ces âmes qu'on dit immortelles passent à l'extérieur, s'établissent sur le dos du ciel, se laissent emporter par leur révolution circulaire et contemplent les réalités qui se trouvent hors du ciel. »"
+    answer: "l'épreuve et le combat suprêmes"
+    alt: []
+  - id: "platon-phedre-ciel-p8-2"
+    sentence: "« C'est là, sache-le bien, que l'épreuve et le combat suprêmes attendent l'âme. En effet, lorsqu'elles ont atteint la voûte du ciel, ces âmes qu'on dit immortelles ___, s'établissent sur le dos du ciel, se laissent emporter par leur révolution circulaire et contemplent les réalités qui se trouvent hors du ciel. »"
+    answer: "passent à l'extérieur"
+    alt: []
+  - id: "platon-phedre-ciel-p8-3"
+    sentence: "« C'est là, sache-le bien, que l'épreuve et le combat suprêmes attendent l'âme. En effet, lorsqu'elles ont atteint la voûte du ciel, ces âmes qu'on dit immortelles passent à l'extérieur, s'établissent ___, se laissent emporter par leur révolution circulaire et contemplent les réalités qui se trouvent hors du ciel. »"
+    answer: "sur le dos du ciel"
+    alt: []
+  - id: "platon-phedre-ciel-p8-4"
+    sentence: "« C'est là, sache-le bien, que l'épreuve et le combat suprêmes attendent l'âme. En effet, lorsqu'elles ont atteint la voûte du ciel, ces âmes qu'on dit immortelles passent à l'extérieur, s'établissent sur le dos du ciel, se laissent emporter par ___ et contemplent les réalités qui se trouvent hors du ciel. »"
+    answer: "leur révolution circulaire"
+    alt: []
+  - id: "platon-phedre-ciel-p8-5"
+    sentence: "« C'est là, sache-le bien, que l'épreuve et le combat suprêmes attendent l'âme. En effet, lorsqu'elles ont atteint la voûte du ciel, ces âmes qu'on dit immortelles passent à l'extérieur, s'établissent sur le dos du ciel, se laissent emporter par leur révolution circulaire et ___. »"
+    answer: "contemplent les réalités qui se trouvent hors du ciel"
+    alt: []
+  - id: "platon-phedre-ciel-p8-6"
+    sentence: "« C'est là, sache-le bien, que l'épreuve et le combat suprêmes attendent l'âme. En effet, lorsqu'elles ont atteint la voûte du ciel, ___ passent à l'extérieur, s'établissent sur le dos du ciel, se laissent emporter par leur révolution circulaire et contemplent les réalités qui se trouvent hors du ciel. »"
+    answer: "ces âmes qu'on dit immortelles"
+    alt: []
+  - id: "platon-phedre-ciel-p8-7"
+    sentence: "« C'est là, sache-le bien, que ___. En effet, lorsqu'elles ont atteint la voûte du ciel, ces âmes qu'on dit immortelles passent à l'extérieur, s'établissent sur le dos du ciel, se laissent emporter par leur révolution circulaire et contemplent les réalités qui se trouvent hors du ciel. »"
+    answer: "l'épreuve et le combat suprêmes attendent l'âme"
+    alt: []
+  - id: "platon-phedre-ciel-p8-8"
+    sentence: "« C'est là, sache-le bien, que l'épreuve et le combat suprêmes attendent l'âme. En effet, lorsqu'elles ont atteint la voûte du ciel, ces âmes qu'on dit immortelles passent à l'extérieur, s'établissent sur le dos du ciel, ___. »"
+    answer: "se laissent emporter par leur révolution circulaire et contemplent les réalités qui se trouvent hors du ciel"
+    alt: []
+  - id: "platon-phedre-ciel-p8-9"
+    sentence: "L'**épreuve** et le combat suprêmes attendent l'âme à la ___."
+    answer: "voûte du ciel"
+    alt: ["voûte"]
+  - id: "platon-phedre-ciel-p8-10"
+    sentence: "Les âmes « qu'on dit immortelles », qui passent sans peine à l'extérieur, sont celles des ___."
+    answer: "dieux"
+    alt: []
+  - id: "platon-phedre-ciel-p8-11"
+    sentence: "Parvenues au-dehors, les âmes divines s'établissent sur ___."
+    answer: "le dos du ciel"
+    alt: ["le dos"]
+  - id: "platon-phedre-ciel-p8-12"
+    sentence: "Les âmes divines contemplent les réalités en se laissant emporter par la ___ __circulaire__."
+    answer: "révolution"
+    alt: []
+  - id: "platon-phedre-ciel-p8-13"
+    sentence: "Les réalités contemplées se trouvent ___ du ciel, __donc hors du monde visible__."
+    answer: "hors"
+    alt: []
 - id: "platon-phedre-ciel-p9"
-  title: "Le lieu qu'aucun poète n'a chanté"
-  notes: ""
+  title: "Le lieu qu'aucun poète n'a chanté : l'être qui est réellement"
+  notes: |-
+    {coral}**Au-dessus du ciel se tient l'être qui est réellement : sans qualité sensible, et visible au seul intellect.**{/coral}
+
+    **Pourquoi aucun poète ne l'a-t-il chanté dignement ?** La poésie chante ce qui se voit et se figure ; {amber}ce lieu n'offre rien à voir ni à figurer{/amber}. Le philosophe prend pourtant la parole, et se donne un devoir : {teal}« s'il se présente une occasion où l'on doive dire la vérité, c'est bien lorsqu'on parle de la vérité »{/teal}. L'objet du discours oblige le discours.
+
+    ? lieu au-dessus du ciel (*hyperouranios topos*) : image spatiale pour ce qui n'est dans aucun espace.
+
+    **Est-ce un endroit ?** __Un lieu sans couleur ni figure ne peut pas être un lieu au sens ordinaire__. {sky}Hackforth{/sky} y voit une métaphore, comme le dehors de la caverne dans la {sky}*République*{/sky} : elle dit que ces réalités sont {green}séparées du monde sensible{/green}.
+
+    **Pourquoi trois négations ?** {violet}Sans couleur, sans figure, intangible{/violet} : elles retirent l'être {coral}à la vue et au toucher{/coral}, les sens qui nous font croire à la réalité des corps. Puis une affirmation : {violet}qui est réellement{/violet} (*ousia ontôs ousa*). Ce que nous appelons être n'est pas pleinement : il devient et change.
+
+    **Qui peut le voir ?** __Le seul intellect, « le pilote de l'âme »__ : c'est le cocher sous un autre nom, la partie qui dirige. Un seul genre de connaissance lui répond : {violet}la connaissance vraie{/violet}.
+
+    | Trait de l'être | Ce qu'il exclut |
+    | sans couleur, sans figure | la vue |
+    | intangible | le toucher |
+    | qui est réellement | le devenir |
+    | contemplé par l'intellect | la saisie par les sens |
+
+    ! L'être « occupe » ce lieu sans y avoir {red}ni forme ni étendue{/red} : le vocabulaire de l'espace reste celui du {amber}mythe{/amber}.
   passage:
-    label: "247c-e"
+    label: "247c"
     part: "Le lieu au-dessus du ciel"
     text: |-
       Ce lieu qui se trouve au-dessus du ciel, aucun poète, parmi ceux d'ici-bas, n'a encore chanté d'hymne en son honneur, et aucun ne chantera en son honneur un hymne qui en soit digne. Or, voici ce qui en est : car, s'il se présente une occasion où l'on doive dire la vérité, c'est bien lorsqu'on parle de la vérité.
-  points: []
-- id: "platon-phedre-ciel-p9b"
-  title: "L'être qui est réellement"
-  notes: ""
-  passage:
-    label: "247c-e"
-    part: "Le lieu au-dessus du ciel"
-    text: |-
+
       Eh bien ! l'être qui est sans couleur, sans figure, intangible, qui est réellement, l'être qui ne peut être contemplé que par l'intellect – le pilote de l'âme –, l'être qui est l'objet de la connaissance vraie, c'est lui qui occupe ce lieu.
-  points: []
+  points:
+  - id: "platon-phedre-ciel-p9-1"
+    fragment: "1/2"
+    sentence: "« Ce lieu qui se trouve ___, aucun poète, parmi ceux d'ici-bas, n'a encore chanté d'hymne en son honneur, et aucun ne chantera en son honneur un hymne qui en soit digne. Or, voici ce qui en est : car, s'il se présente une occasion où l'on doive dire la vérité, c'est bien lorsqu'on parle de la vérité. »"
+    answer: "au-dessus du ciel"
+    alt: []
+  - id: "platon-phedre-ciel-p9-2"
+    fragment: "1/2"
+    sentence: "« Ce lieu qui se trouve au-dessus du ciel, ___, parmi ceux d'ici-bas, n'a encore chanté d'hymne en son honneur, et aucun ne chantera en son honneur un hymne qui en soit digne. Or, voici ce qui en est : car, s'il se présente une occasion où l'on doive dire la vérité, c'est bien lorsqu'on parle de la vérité. »"
+    answer: "aucun poète"
+    alt: []
+  - id: "platon-phedre-ciel-p9-3"
+    fragment: "1/2"
+    sentence: "« Ce lieu qui se trouve au-dessus du ciel, aucun poète, parmi ceux d'ici-bas, n'a encore chanté d'hymne en son honneur, et aucun ne chantera en son honneur ___. Or, voici ce qui en est : car, s'il se présente une occasion où l'on doive dire la vérité, c'est bien lorsqu'on parle de la vérité. »"
+    answer: "un hymne qui en soit digne"
+    alt: []
+  - id: "platon-phedre-ciel-p9-4"
+    fragment: "1/2"
+    sentence: "« Ce lieu qui se trouve au-dessus du ciel, aucun poète, parmi ceux d'ici-bas, n'a encore chanté d'hymne en son honneur, et aucun ne chantera en son honneur un hymne qui en soit digne. Or, voici ce qui en est : car, s'il se présente une occasion où l'on doive ___, c'est bien lorsqu'on parle de la vérité. »"
+    answer: "dire la vérité"
+    alt: []
+  - id: "platon-phedre-ciel-p9-5"
+    fragment: "1/2"
+    sentence: "« Ce lieu qui se trouve au-dessus du ciel, aucun poète, parmi ceux d'ici-bas, n'a encore chanté d'hymne en son honneur, et aucun ne chantera en son honneur un hymne qui en soit digne. Or, voici ce qui en est : car, ___. »"
+    answer: "s'il se présente une occasion où l'on doive dire la vérité, c'est bien lorsqu'on parle de la vérité"
+    alt: []
+  - id: "platon-phedre-ciel-p9-6"
+    fragment: "1/2"
+    sentence: "« Ce lieu qui se trouve au-dessus du ciel, ___, et aucun ne chantera en son honneur un hymne qui en soit digne. Or, voici ce qui en est : car, s'il se présente une occasion où l'on doive dire la vérité, c'est bien lorsqu'on parle de la vérité. »"
+    answer: "aucun poète, parmi ceux d'ici-bas, n'a encore chanté d'hymne en son honneur"
+    alt: []
+  - id: "platon-phedre-ciel-p9-7"
+    fragment: "2/2"
+    sentence: "« Eh bien ! l'être qui est ___, qui est réellement, l'être qui ne peut être contemplé que par l'intellect – le pilote de l'âme –, l'être qui est l'objet de la connaissance vraie, c'est lui qui occupe ce lieu. »"
+    answer: "sans couleur, sans figure, intangible"
+    alt: []
+  - id: "platon-phedre-ciel-p9-8"
+    fragment: "2/2"
+    sentence: "« Eh bien ! l'être qui est sans couleur, sans figure, intangible, ___, l'être qui ne peut être contemplé que par l'intellect – le pilote de l'âme –, l'être qui est l'objet de la connaissance vraie, c'est lui qui occupe ce lieu. »"
+    answer: "qui est réellement"
+    alt: []
+  - id: "platon-phedre-ciel-p9-9"
+    fragment: "2/2"
+    sentence: "« Eh bien ! l'être qui est sans couleur, sans figure, intangible, qui est réellement, l'être qui ne peut être contemplé que ___ – le pilote de l'âme –, l'être qui est l'objet de la connaissance vraie, c'est lui qui occupe ce lieu. »"
+    answer: "par l'intellect"
+    alt: []
+  - id: "platon-phedre-ciel-p9-10"
+    fragment: "2/2"
+    sentence: "« Eh bien ! l'être qui est sans couleur, sans figure, intangible, qui est réellement, l'être qui ne peut être contemplé que par l'intellect – ___ –, l'être qui est l'objet de la connaissance vraie, c'est lui qui occupe ce lieu. »"
+    answer: "le pilote de l'âme"
+    alt: []
+  - id: "platon-phedre-ciel-p9-11"
+    fragment: "2/2"
+    sentence: "« Eh bien ! l'être qui est sans couleur, sans figure, intangible, qui est réellement, l'être qui ne peut être contemplé que par l'intellect – le pilote de l'âme –, l'être qui est l'objet de ___, c'est lui qui occupe ce lieu. »"
+    answer: "la connaissance vraie"
+    alt: []
+  - id: "platon-phedre-ciel-p9-12"
+    fragment: "2/2"
+    sentence: "« Eh bien ! ___, l'être qui ne peut être contemplé que par l'intellect – le pilote de l'âme –, l'être qui est l'objet de la connaissance vraie, c'est lui qui occupe ce lieu. »"
+    answer: "l'être qui est sans couleur, sans figure, intangible, qui est réellement"
+    alt: []
+  - id: "platon-phedre-ciel-p9-13"
+    fragment: "2/2"
+    sentence: "« Eh bien ! l'être qui est sans couleur, sans figure, intangible, qui est réellement, ___, l'être qui est l'objet de la connaissance vraie, c'est lui qui occupe ce lieu. »"
+    answer: "l'être qui ne peut être contemplé que par l'intellect – le pilote de l'âme –"
+    alt: []
+  - id: "platon-phedre-ciel-p9-14"
+    sentence: "Le lieu **au-dessus du ciel** n'a été dignement chanté par aucun ___ __d'ici-bas__."
+    answer: "poète"
+    alt: []
+  - id: "platon-phedre-ciel-p9-15"
+    sentence: "S'il faut dire la vérité quelque part, c'est quand on parle de la ___."
+    answer: "vérité"
+    alt: []
+  - id: "platon-phedre-ciel-p9-16"
+    sentence: "Le lieu au-dessus du ciel se dit en grec ___."
+    answer: "*hyperouranios topos*"
+    alt: ["hyperouranios topos", "hyperouranios"]
+  - id: "platon-phedre-ciel-p9-17"
+    sentence: "L'être qui occupe le lieu supracéleste est sans ___, sans figure et intangible."
+    answer: "couleur"
+    alt: []
+  - id: "platon-phedre-ciel-p9-18"
+    sentence: "L'être qui occupe le lieu supracéleste est sans couleur, sans ___ et intangible."
+    answer: "figure"
+    alt: []
+  - id: "platon-phedre-ciel-p9-19"
+    sentence: "L'être qui occupe le lieu supracéleste est sans couleur, sans figure et ___."
+    answer: "intangible"
+    alt: []
+  - id: "platon-phedre-ciel-p9-20"
+    sentence: "Les trois négations soustraient l'être à la ___ et au toucher."
+    answer: "vue"
+    alt: []
+  - id: "platon-phedre-ciel-p9-21"
+    sentence: "Les trois négations soustraient l'être à la vue et au ___."
+    answer: "toucher"
+    alt: []
+  - id: "platon-phedre-ciel-p9-22"
+    sentence: "L'être du lieu supracéleste est dit être **réellement**, ce qui l'oppose au ___."
+    answer: "devenir"
+    alt: []
+  - id: "platon-phedre-ciel-p9-23"
+    sentence: "La seule faculté qui contemple l'être véritable est l'___."
+    answer: "intellect"
+    alt: []
+  - id: "platon-phedre-ciel-p9-24"
+    sentence: "L'intellect est appelé le ___ __de l'âme__."
+    answer: "pilote"
+    alt: []
+  - id: "platon-phedre-ciel-p9-25"
+    sentence: "L'être contemplé au-delà du ciel est l'objet de la connaissance ___."
+    answer: "vraie"
+    alt: []
+  - id: "platon-phedre-ciel-p9-26"
+    sentence: "___ lit le lieu supracéleste comme une **métaphore** __de la séparation des réalités d'avec le sensible__."
+    answer: "Hackforth"
+    alt: []
 - id: "platon-phedre-ciel-p9c"
   title: "La nourriture de la pensée"
-  notes: ""
+  notes: |-
+    {coral}**La pensée vit de ce qu'elle contemple : la vérité est sa nourriture et son délice.**{/coral}
+
+    **Pourquoi « il s'ensuit » ?** Puisque ce lieu est occupé par l'objet de la connaissance vraie, une pensée faite pour connaître y trouve {violet}ce qui lui convient{/violet}. La conséquence vaut pour {amber}la pensée d'un dieu{/amber} et pour {amber}toute âme qui se soucie de recevoir l'aliment qui lui convient{/amber}. __La pensée divine n'est donc pas d'une autre espèce que la nôtre__ : même aliment, accès inégal.
+
+    **Pourquoi une nourriture ?** Ce qui se nourrit {coral}__dépend d'autre chose que soi pour subsister et croître__{/coral}. La pensée ne produit pas la vérité : elle la reçoit, et l'aile qui porte l'âme en vit (248c). L'image lie ainsi la connaissance à la vie de l'âme.
+
+    **Pourquoi « sans mélange » ?** L'intellection et la connaissance qui nourrissent la pensée ne sont {red}mêlées ni de sensation ni d'opinion{/red}.
+
+    **Pourquoi « après un long moment » ?** La contemplation n'est pas permanente, même pour un dieu : elle a lieu au sommet d'un {violet}cycle{/violet}, « jusqu'au moment où la révolution circulaire la ramène au point de départ ». L'âme {green}se réjouit{/green} de retrouver ce qu'elle avait quitté.
+
+    ! Le plaisir n'est {red}pas le but{/red} de la contemplation : il accompagne la {green}réception de l'aliment propre{/green} à la pensée.
   passage:
     label: "247c-e"
     part: "Le lieu au-dessus du ciel"
     text: |-
       Il s'ensuit que la pensée d'un dieu, qui se nourrit d'intellection et de connaissance sans mélange – et de même la pensée de toute âme qui se soucie de recevoir l'aliment qui lui convient –, se réjouit, lorsque, après un long moment, elle aperçoit la réalité, et que, dans cette contemplation de la vérité, elle trouve sa nourriture et son délice, jusqu'au moment où la révolution circulaire la ramène au point de départ.
-  points: []
+  points:
+  - id: "platon-phedre-ciel-p9c-1"
+    fragment: "1/2"
+    sentence: "« Il s'ensuit que la pensée d'un dieu, qui se nourrit ___ – et de même la pensée de toute âme qui se soucie de recevoir l'aliment qui lui convient –, »"
+    answer: "d'intellection et de connaissance sans mélange"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-2"
+    fragment: "1/2"
+    sentence: "« Il s'ensuit que la pensée d'un dieu, qui ___ d'intellection et de connaissance sans mélange – et de même la pensée de toute âme qui se soucie de recevoir l'aliment qui lui convient –, »"
+    answer: "se nourrit"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-3"
+    fragment: "1/2"
+    sentence: "« Il s'ensuit que ___, qui se nourrit d'intellection et de connaissance sans mélange – et de même la pensée de toute âme qui se soucie de recevoir l'aliment qui lui convient –, »"
+    answer: "la pensée d'un dieu"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-4"
+    fragment: "1/2"
+    sentence: "« Il s'ensuit que la pensée d'un dieu, qui se nourrit d'intellection et de connaissance sans mélange – et de même la pensée de toute âme qui se soucie de recevoir ___ –, »"
+    answer: "l'aliment qui lui convient"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-5"
+    fragment: "1/2"
+    sentence: "« Il s'ensuit que ___ – et de même la pensée de toute âme qui se soucie de recevoir l'aliment qui lui convient –, »"
+    answer: "la pensée d'un dieu, qui se nourrit d'intellection et de connaissance sans mélange"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-6"
+    fragment: "2/2"
+    sentence: "« ___, lorsque, après un long moment, elle aperçoit la réalité, et que, dans cette contemplation de la vérité, elle trouve sa nourriture et son délice, jusqu'au moment où la révolution circulaire la ramène au point de départ. »"
+    answer: "se réjouit"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-7"
+    fragment: "2/2"
+    sentence: "« se réjouit, lorsque, ___, elle aperçoit la réalité, et que, dans cette contemplation de la vérité, elle trouve sa nourriture et son délice, jusqu'au moment où la révolution circulaire la ramène au point de départ. »"
+    answer: "après un long moment"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-8"
+    fragment: "2/2"
+    sentence: "« se réjouit, lorsque, après un long moment, ___, et que, dans cette contemplation de la vérité, elle trouve sa nourriture et son délice, jusqu'au moment où la révolution circulaire la ramène au point de départ. »"
+    answer: "elle aperçoit la réalité"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-9"
+    fragment: "2/2"
+    sentence: "« se réjouit, lorsque, après un long moment, elle aperçoit la réalité, et que, dans cette contemplation de la vérité, elle trouve ___, jusqu'au moment où la révolution circulaire la ramène au point de départ. »"
+    answer: "sa nourriture et son délice"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-10"
+    fragment: "2/2"
+    sentence: "« se réjouit, lorsque, après un long moment, elle aperçoit la réalité, et que, dans cette contemplation de la vérité, elle trouve sa nourriture et son délice, jusqu'au moment où la révolution circulaire la ramène ___. »"
+    answer: "au point de départ"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-11"
+    fragment: "2/2"
+    sentence: "« se réjouit, lorsque, après un long moment, elle aperçoit la réalité, et que, ___, jusqu'au moment où la révolution circulaire la ramène au point de départ. »"
+    answer: "dans cette contemplation de la vérité, elle trouve sa nourriture et son délice"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-12"
+    fragment: "2/2"
+    sentence: "« se réjouit, lorsque, après un long moment, elle aperçoit la réalité, et que, dans cette contemplation de la vérité, elle trouve sa nourriture et son délice, ___. »"
+    answer: "jusqu'au moment où la révolution circulaire la ramène au point de départ"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-13"
+    sentence: "La pensée d'un **dieu** se nourrit d'intellection et de connaissance ___."
+    answer: "sans mélange"
+    alt: ["pure"]
+  - id: "platon-phedre-ciel-p9c-14"
+    sentence: "Outre la pensée d'un dieu, se nourrit de la réalité toute âme qui se soucie de recevoir l'aliment qui lui ___."
+    answer: "convient"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-15"
+    sentence: "Dans la contemplation de la vérité, la pensée trouve sa ___ et son délice."
+    answer: "nourriture"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-16"
+    sentence: "Dans la contemplation de la vérité, la pensée trouve sa nourriture et son ___."
+    answer: "délice"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-17"
+    sentence: "La contemplation dure jusqu'à ce que la ___ __circulaire__ ramène l'âme au point de départ."
+    answer: "révolution"
+    alt: []
+  - id: "platon-phedre-ciel-p9c-18"
+    sentence: "L'image de la **nourriture** signifie que la pensée ne produit pas la vérité, mais la ___."
+    answer: "reçoit"
+    alt: []
 - id: "platon-phedre-ciel-p9d"
-  title: "La justice, la sagesse et la science"
-  notes: ""
+  title: "La justice, la sagesse, la science, et le retour"
+  notes: |-
+    {coral}**L'âme voit les réalités en elles-mêmes, puis rentre chez elle : le cocher nourrit ensuite les chevaux.**{/coral}
+
+    **Que contemple-t-elle ?** {violet}La justice en soi{/violet}, {violet}la sagesse{/violet} (le grec dit *sôphrosunè*, la modération), {violet}la science{/violet}. {sky}Hackforth{/sky} relève que viennent d'abord des réalités qui règlent la conduite : ce qui nourrit l'intellect est aussi la mesure d'une vie.
+
+    ? réalité en soi (Forme) : ce qu'est la chose elle-même, une et identique, à la différence des choses qui la présentent un temps.
+
+    **Pourquoi préciser quelle science ?** Parce que nous appelons science des savoirs liés à ce qui change. La phrase en écarte deux :
+
+    | Science | Son objet | Verdict |
+    | celle à laquelle s'attache le devenir | ce qui naît | écartée |
+    | celle qui change avec les choses dites réelles ici | des choses variables | écartée |
+    | celle qui s'applique à ce qui est réellement | la réalité véritable | contemplée |
+
+    {coral}__Une science vaut ce que vaut la stabilité de son objet__{/coral}. Les choses que « nous qualifions de réelles » ne le sont donc pas pleinement.
+
+    **Pourquoi se régaler avant de rentrer ?** Le festin annoncé a eu lieu ; l'âme {violet}pénètre de nouveau à l'intérieur du ciel{/violet} et revient à sa demeure.
+
+    **Pourquoi nourrir les chevaux d'ambroisie et de nectar ?** Les chevaux {red}ne se nourrissent pas des réalités{/red} : ils reçoivent à la mangeoire {yellow}les aliments traditionnels des dieux{/yellow}. {sky}Hackforth{/sky} et {sky}Nicholson{/sky} soulignent la différence voulue entre la nourriture de l'intellect et celle des autres parties. Chacune a la sienne, et le cocher pourvoit à celle des chevaux.
+
+    ! La contemplation ne dispense pas du {red}soin des autres parties{/red} : le cocher qui a vu la vérité {green}redescend les nourrir{/green}.
   passage:
-    label: "247c-e"
+    label: "247d-e"
     part: "Le lieu au-dessus du ciel"
     text: |-
       Or, pendant qu'elle accomplit cette révolution, elle contemple la justice en soi, elle contemple la sagesse, elle contemple la science, non celle à laquelle s'attache le devenir, ni non plus sans doute celle qui change quand change une de ces choses que, au cours de notre existence actuelle, nous qualifions de réelles, mais celle qui s'applique à ce qui est réellement la réalité.
-  points: []
-- id: "platon-phedre-ciel-p9e"
-  title: "Le retour à la demeure"
-  notes: ""
-  passage:
-    label: "247c-e"
-    part: "Le lieu au-dessus du ciel"
-    text: |-
+
       Et, quand elle a, de la même façon, contemplé les autres réalités qui sont réellement, quand elle s'en est régalée, elle pénètre de nouveau à l'intérieur du ciel, et revient à sa demeure. Lorsqu'elle est de retour, le cocher installe les chevaux devant leur mangeoire, y verse l'ambroisie, puis leur donne à boire le nectar.
-  points: []
+  points:
+  - id: "platon-phedre-ciel-p9d-1"
+    fragment: "1/2"
+    sentence: "« Or, pendant qu'elle accomplit cette révolution, elle contemple ___, elle contemple la sagesse, elle contemple la science, non celle à laquelle s'attache le devenir, ni non plus sans doute celle qui change quand change une de ces choses que, au cours de notre existence actuelle, nous qualifions de réelles, mais celle qui s'applique à ce qui est réellement la réalité. »"
+    answer: "la justice en soi"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-2"
+    fragment: "1/2"
+    sentence: "« Or, pendant qu'elle accomplit cette révolution, elle contemple la justice en soi, ___, elle contemple la science, non celle à laquelle s'attache le devenir, ni non plus sans doute celle qui change quand change une de ces choses que, au cours de notre existence actuelle, nous qualifions de réelles, mais celle qui s'applique à ce qui est réellement la réalité. »"
+    answer: "elle contemple la sagesse"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-3"
+    fragment: "1/2"
+    sentence: "« Or, pendant qu'elle accomplit cette révolution, elle contemple la justice en soi, elle contemple la sagesse, elle contemple ___, non celle à laquelle s'attache le devenir, ni non plus sans doute celle qui change quand change une de ces choses que, au cours de notre existence actuelle, nous qualifions de réelles, mais celle qui s'applique à ce qui est réellement la réalité. »"
+    answer: "la science"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-4"
+    fragment: "1/2"
+    sentence: "« Or, pendant qu'elle accomplit cette révolution, elle contemple la justice en soi, elle contemple la sagesse, elle contemple la science, non celle ___, ni non plus sans doute celle qui change quand change une de ces choses que, au cours de notre existence actuelle, nous qualifions de réelles, mais celle qui s'applique à ce qui est réellement la réalité. »"
+    answer: "à laquelle s'attache le devenir"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-5"
+    fragment: "1/2"
+    sentence: "« Or, pendant qu'elle accomplit cette révolution, elle contemple la justice en soi, elle contemple la sagesse, elle contemple la science, non celle à laquelle s'attache le devenir, ni non plus sans doute celle qui change quand change une de ces choses que, au cours de notre existence actuelle, nous qualifions de réelles, mais celle qui s'applique à ce ___. »"
+    answer: "qui est réellement la réalité"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-6"
+    fragment: "1/2"
+    sentence: "« Or, pendant qu'elle accomplit cette révolution, ___, non celle à laquelle s'attache le devenir, ni non plus sans doute celle qui change quand change une de ces choses que, au cours de notre existence actuelle, nous qualifions de réelles, mais celle qui s'applique à ce qui est réellement la réalité. »"
+    answer: "elle contemple la justice en soi, elle contemple la sagesse, elle contemple la science"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-7"
+    fragment: "1/2"
+    sentence: "« Or, pendant qu'elle accomplit cette révolution, elle contemple la justice en soi, elle contemple la sagesse, elle contemple la science, ___, ni non plus sans doute celle qui change quand change une de ces choses que, au cours de notre existence actuelle, nous qualifions de réelles, mais celle qui s'applique à ce qui est réellement la réalité. »"
+    answer: "non celle à laquelle s'attache le devenir"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-8"
+    fragment: "1/2"
+    sentence: "« Or, pendant qu'elle accomplit cette révolution, elle contemple la justice en soi, elle contemple la sagesse, elle contemple la science, non celle à laquelle s'attache le devenir, ni non plus sans doute celle qui change quand change une de ces choses que, au cours de notre existence actuelle, nous qualifions de réelles, mais ___. »"
+    answer: "celle qui s'applique à ce qui est réellement la réalité"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-9"
+    fragment: "2/2"
+    sentence: "« Et, quand elle a, de la même façon, contemplé les autres réalités qui sont réellement, quand elle s'en est régalée, elle pénètre de nouveau ___, et revient à sa demeure. Lorsqu'elle est de retour, le cocher installe les chevaux devant leur mangeoire, y verse l'ambroisie, puis leur donne à boire le nectar. »"
+    answer: "à l'intérieur du ciel"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-10"
+    fragment: "2/2"
+    sentence: "« Et, quand elle a, de la même façon, contemplé les autres réalités qui sont réellement, quand elle s'en est régalée, elle pénètre de nouveau à l'intérieur du ciel, et revient ___. Lorsqu'elle est de retour, le cocher installe les chevaux devant leur mangeoire, y verse l'ambroisie, puis leur donne à boire le nectar. »"
+    answer: "à sa demeure"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-11"
+    fragment: "2/2"
+    sentence: "« Et, quand elle a, de la même façon, contemplé les autres réalités qui sont réellement, quand elle s'en est régalée, elle pénètre de nouveau à l'intérieur du ciel, et revient à sa demeure. Lorsqu'elle est de retour, le cocher installe les chevaux ___, y verse l'ambroisie, puis leur donne à boire le nectar. »"
+    answer: "devant leur mangeoire"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-12"
+    fragment: "2/2"
+    sentence: "« Et, quand elle a, de la même façon, contemplé les autres réalités qui sont réellement, quand elle s'en est régalée, elle pénètre de nouveau à l'intérieur du ciel, et revient à sa demeure. Lorsqu'elle est de retour, le cocher installe les chevaux devant leur mangeoire, y verse ___, puis leur donne à boire le nectar. »"
+    answer: "l'ambroisie"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-13"
+    fragment: "2/2"
+    sentence: "« Et, quand elle a, de la même façon, contemplé les autres réalités qui sont réellement, quand elle s'en est régalée, elle pénètre de nouveau à l'intérieur du ciel, et revient à sa demeure. Lorsqu'elle est de retour, le cocher installe les chevaux devant leur mangeoire, y verse l'ambroisie, puis leur donne à boire ___. »"
+    answer: "le nectar"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-14"
+    fragment: "2/2"
+    sentence: "« Et, quand elle a, de la même façon, contemplé les autres réalités qui sont réellement, quand elle ___, elle pénètre de nouveau à l'intérieur du ciel, et revient à sa demeure. Lorsqu'elle est de retour, le cocher installe les chevaux devant leur mangeoire, y verse l'ambroisie, puis leur donne à boire le nectar. »"
+    answer: "s'en est régalée"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-15"
+    fragment: "2/2"
+    sentence: "« Et, quand elle a, de la même façon, contemplé les autres réalités qui sont réellement, quand elle s'en est régalée, elle pénètre de nouveau à l'intérieur du ciel, et revient à sa demeure. Lorsqu'elle est de retour, ___. »"
+    answer: "le cocher installe les chevaux devant leur mangeoire, y verse l'ambroisie, puis leur donne à boire le nectar"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-16"
+    sentence: "Pendant la révolution, l'âme contemple la ___ en soi, la sagesse et la science."
+    answer: "justice"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-17"
+    sentence: "Pendant la révolution, l'âme contemple la justice en soi, la ___ et la science."
+    answer: "sagesse"
+    alt: ["modération"]
+  - id: "platon-phedre-ciel-p9d-18"
+    sentence: "Pendant la révolution, l'âme contemple la justice en soi, la sagesse et la ___."
+    answer: "science"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-19"
+    sentence: "Le mot traduit par « **sagesse** » en 247d est en grec ___, la modération."
+    answer: "*sôphrosunè*"
+    alt: ["sôphrosunè", "sophrosune"]
+  - id: "platon-phedre-ciel-p9d-20"
+    sentence: "La science contemplée n'est pas celle à laquelle s'attache le ___."
+    answer: "devenir"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-21"
+    sentence: "La science contemplée s'applique à ce qui est ___ la réalité."
+    answer: "réellement"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-22"
+    sentence: "Une science vaut ce que vaut la **stabilité** de son ___."
+    answer: "objet"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-23"
+    sentence: "De retour, le cocher donne aux chevaux l'___ à manger et le nectar à boire."
+    answer: "ambroisie"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-24"
+    sentence: "De retour, le cocher donne aux chevaux l'ambroisie à manger et le ___ à boire."
+    answer: "nectar"
+    alt: []
+  - id: "platon-phedre-ciel-p9d-25"
+    sentence: "Les chevaux, à la différence du cocher, ne se nourrissent pas des ___ __contemplées__."
+    answer: "réalités"
+    alt: []
 - id: "platon-phedre-ciel-p10"
   title: "Les âmes qui suivent le dieu"
-  notes: ""
+  notes: |-
+    {coral}**Même les meilleures des autres âmes ne voient les réalités qu'à grand-peine, et en partie.**{/coral}
+
+    **Pourquoi « voilà quelle est la vie des dieux » ?** La description close est celle d'{violet}une vie{/violet} : monter, contempler, se nourrir, rentrer. Elle sert d'étalon aux autres.
+
+    **Deux premiers cas.**
+
+    | Âme | Ce qu'elle fait | Ce qu'elle voit |
+    | la meilleure | dresse la tête de son cocher au dehors et se laisse entraîner | les réalités, mais avec beaucoup de peine |
+    | la suivante | tantôt lève, tantôt baisse la tête | certaines réalités, pas d'autres |
+
+    **Qu'est-ce qui fait la meilleure ?** __Elle suit le dieu et cherche à lui ressembler__. Suivre, c'est avoir un guide ; ressembler, c'est {amber}prendre sa manière de conduire{/amber}. {coral}L'excellence d'une âme se mesure à sa proximité avec le divin.{/coral}
+
+    **Pourquoi seule « la tête de son cocher » passe-t-elle dehors ?** Le dieu s'établit tout entier sur le dos du ciel ; ici, {red}l'attelage reste dedans{/red}, et seul le sommet de la partie qui connaît atteint l'extérieur.
+
+    **D'où vient la gêne ?** Du {red}tumulte des chevaux{/red}. L'obstacle n'est pas dans les réalités, ni dans un refus des dieux : {amber}il est dans l'attelage{/amber}. {sky}Hackforth{/sky} note que la discorde des parties précède ainsi toute incarnation.
+
+    ! La meilleure âme humaine {red}n'égale pas le dieu{/red} : sa vision est {amber}troublée{/amber}, même réussie.
   passage:
     label: "247e-248c"
     part: "Les autres âmes"
     text: |-
       Voilà quelle est la vie des dieux. Passons aux autres âmes. Celle qui est la meilleure, parce qu'elle suit le dieu et qu'elle cherche à lui ressembler, a dressé la tête de son cocher vers ce qui se trouve en dehors du ciel et elle a été entraînée dans le mouvement circulaire ; mais, troublée par le tumulte de ses chevaux, elle a eu beaucoup de peine à porter les yeux sur les réalités. Cette autre a tantôt levé, tantôt baissé la tête, parce que ses chevaux la gênaient ; elle a aperçu certaines réalités, mais pas d'autres.
-  points: []
+  points:
+  - id: "platon-phedre-ciel-p10-1"
+    fragment: "1/2"
+    sentence: "« Voilà quelle est ___. Passons aux autres âmes. Celle qui est la meilleure, parce qu'elle suit le dieu et qu'elle cherche à lui ressembler, a dressé la tête de son cocher vers ce qui se trouve en dehors du ciel et elle a été entraînée dans le mouvement circulaire ; mais, troublée par le tumulte de ses chevaux, elle a eu beaucoup de peine à porter les yeux sur les réalités. »"
+    answer: "la vie des dieux"
+    alt: []
+  - id: "platon-phedre-ciel-p10-2"
+    fragment: "1/2"
+    sentence: "« Voilà quelle est la vie des dieux. Passons aux autres âmes. Celle qui est la meilleure, parce qu'elle ___ et qu'elle cherche à lui ressembler, a dressé la tête de son cocher vers ce qui se trouve en dehors du ciel et elle a été entraînée dans le mouvement circulaire ; mais, troublée par le tumulte de ses chevaux, elle a eu beaucoup de peine à porter les yeux sur les réalités. »"
+    answer: "suit le dieu"
+    alt: []
+  - id: "platon-phedre-ciel-p10-3"
+    fragment: "1/2"
+    sentence: "« Voilà quelle est la vie des dieux. Passons aux autres âmes. Celle qui est la meilleure, parce qu'elle suit le dieu et qu'elle ___, a dressé la tête de son cocher vers ce qui se trouve en dehors du ciel et elle a été entraînée dans le mouvement circulaire ; mais, troublée par le tumulte de ses chevaux, elle a eu beaucoup de peine à porter les yeux sur les réalités. »"
+    answer: "cherche à lui ressembler"
+    alt: []
+  - id: "platon-phedre-ciel-p10-4"
+    fragment: "1/2"
+    sentence: "« Voilà quelle est la vie des dieux. Passons aux autres âmes. Celle qui est la meilleure, parce qu'elle suit le dieu et qu'elle cherche à lui ressembler, ___ vers ce qui se trouve en dehors du ciel et elle a été entraînée dans le mouvement circulaire ; mais, troublée par le tumulte de ses chevaux, elle a eu beaucoup de peine à porter les yeux sur les réalités. »"
+    answer: "a dressé la tête de son cocher"
+    alt: []
+  - id: "platon-phedre-ciel-p10-5"
+    fragment: "1/2"
+    sentence: "« Voilà quelle est la vie des dieux. Passons aux autres âmes. Celle qui est la meilleure, parce qu'elle suit le dieu et qu'elle cherche à lui ressembler, a dressé la tête de son cocher vers ce qui se trouve en dehors du ciel et elle a été entraînée dans le mouvement circulaire ; mais, ___, elle a eu beaucoup de peine à porter les yeux sur les réalités. »"
+    answer: "troublée par le tumulte de ses chevaux"
+    alt: []
+  - id: "platon-phedre-ciel-p10-6"
+    fragment: "1/2"
+    sentence: "« Voilà quelle est la vie des dieux. Passons aux autres âmes. Celle qui est la meilleure, ___, a dressé la tête de son cocher vers ce qui se trouve en dehors du ciel et elle a été entraînée dans le mouvement circulaire ; mais, troublée par le tumulte de ses chevaux, elle a eu beaucoup de peine à porter les yeux sur les réalités. »"
+    answer: "parce qu'elle suit le dieu et qu'elle cherche à lui ressembler"
+    alt: []
+  - id: "platon-phedre-ciel-p10-7"
+    fragment: "1/2"
+    sentence: "« Voilà quelle est la vie des dieux. Passons aux autres âmes. Celle qui est la meilleure, parce qu'elle suit le dieu et qu'elle cherche à lui ressembler, a dressé la tête de son cocher vers ce qui se trouve en dehors du ciel et elle a été entraînée dans le mouvement circulaire ; mais, troublée par le tumulte de ses chevaux, ___. »"
+    answer: "elle a eu beaucoup de peine à porter les yeux sur les réalités"
+    alt: []
+  - id: "platon-phedre-ciel-p10-8"
+    fragment: "2/2"
+    sentence: "« Cette autre a ___, parce que ses chevaux la gênaient ; elle a aperçu certaines réalités, mais pas d'autres. »"
+    answer: "tantôt levé, tantôt baissé la tête"
+    alt: []
+  - id: "platon-phedre-ciel-p10-9"
+    fragment: "2/2"
+    sentence: "« Cette autre a tantôt levé, tantôt baissé la tête, parce que ___ ; elle a aperçu certaines réalités, mais pas d'autres. »"
+    answer: "ses chevaux la gênaient"
+    alt: []
+  - id: "platon-phedre-ciel-p10-10"
+    fragment: "2/2"
+    sentence: "« Cette autre a tantôt levé, tantôt baissé la tête, parce que ses chevaux la gênaient ; elle a aperçu ___. »"
+    answer: "certaines réalités, mais pas d'autres"
+    alt: []
+  - id: "platon-phedre-ciel-p10-11"
+    fragment: "2/2"
+    sentence: "« Cette autre a tantôt levé, tantôt baissé la tête, parce que ses chevaux la gênaient ; ___. »"
+    answer: "elle a aperçu certaines réalités, mais pas d'autres"
+    alt: []
+  - id: "platon-phedre-ciel-p10-12"
+    sentence: "La **meilleure** des autres âmes l'est parce qu'elle ___ le dieu et cherche à lui ressembler."
+    answer: "suit"
+    alt: []
+  - id: "platon-phedre-ciel-p10-13"
+    sentence: "La **meilleure** des autres âmes l'est parce qu'elle suit le dieu et cherche à lui ___."
+    answer: "ressembler"
+    alt: []
+  - id: "platon-phedre-ciel-p10-14"
+    sentence: "La meilleure âme humaine ne fait passer au-dehors que la tête de son ___."
+    answer: "cocher"
+    alt: []
+  - id: "platon-phedre-ciel-p10-15"
+    sentence: "La meilleure âme a peine à voir les réalités parce qu'elle est troublée par le tumulte de ses ___."
+    answer: "chevaux"
+    alt: []
+  - id: "platon-phedre-ciel-p10-16"
+    sentence: "La **deuxième** sorte d'âme tantôt lève, tantôt ___ la tête."
+    answer: "baisse"
+    alt: []
+  - id: "platon-phedre-ciel-p10-17"
+    sentence: "La deuxième sorte d'âme aperçoit certaines réalités, mais pas ___."
+    answer: "d'autres"
+    alt: []
 - id: "platon-phedre-ciel-p10b"
   title: "Le tumulte et la rivalité"
-  notes: ""
+  notes: |-
+    {coral}**Les autres âmes veulent monter, mais n'y parviennent pas : leur effort se retourne en mêlée, où les ailes se brisent.**{/coral}
+
+    **Manquent-elles de désir ?** Non : {teal}« elles aspirent toutes à s'élever »{/teal}. L'aspiration est {green}commune à toutes les âmes{/green} ; ce qui les départage est la {red}puissance{/red}. « impuissantes, elles s'enfoncent » : la révolution continue sans les porter au sommet.
+
+    **Pourquoi se piétiner ?** __Chacune essaie de devancer l'autre__. Le mouvement qui devait aller vers le haut se change en {red}lutte de côté{/red} : on regarde le concurrent au lieu des réalités. {sky}Price{/sky} insiste sur ce ressort : l'échec de la connaissance suit un désordre qui est d'abord de {amber}conduite{/amber}.
+
+    **La gradation.** {red}Tumulte, rivalité, effort violent{/red} « à leur comble », puis les dégâts : {red}beaucoup d'âmes estropiées, beaucoup de plumages endommagés{/red}.
+
+    **À qui la faute ?** __« à cause de l'impéritie des cochers »__. Comme à la montée (247b), la responsabilité remonte à {violet}ce qui commande{/violet} : un cocher inexpert ne maîtrise ni ses chevaux ni sa place dans la mêlée.
+
+    ? impéritie : le manque d'habileté dans l'art qu'on exerce.
+
+    ! La chute {red}n'est pas décidée{/red} par un juge à ce moment : le dommage se produit {amber}dans la course même{/amber}.
   passage:
     label: "247e-248c"
     part: "Les autres âmes"
     text: |-
       Quant au reste des âmes, comme elles aspirent toutes à s'élever, elles cherchent à suivre, mais impuissantes elles s'enfoncent au cours de leur révolution ; elles se piétinent, se bousculent, chacune essayant de devancer l'autre. Alors le tumulte, la rivalité et l'effort violent sont à leur comble ; et là, à cause de l'impéritie des cochers, beaucoup d'âmes sont estropiées, beaucoup voient leur plumage gravement endommagé.
-  points: []
+  points:
+  - id: "platon-phedre-ciel-p10b-1"
+    sentence: "« Quant au reste des âmes, comme ___, elles cherchent à suivre, mais impuissantes elles s'enfoncent au cours de leur révolution ; elles se piétinent, se bousculent, chacune essayant de devancer l'autre. Alors le tumulte, la rivalité et l'effort violent sont à leur comble ; et là, à cause de l'impéritie des cochers, beaucoup d'âmes sont estropiées, beaucoup voient leur plumage gravement endommagé. »"
+    answer: "elles aspirent toutes à s'élever"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-2"
+    sentence: "« Quant au reste des âmes, comme elles aspirent toutes à s'élever, elles cherchent à suivre, mais ___ elles s'enfoncent au cours de leur révolution ; elles se piétinent, se bousculent, chacune essayant de devancer l'autre. Alors le tumulte, la rivalité et l'effort violent sont à leur comble ; et là, à cause de l'impéritie des cochers, beaucoup d'âmes sont estropiées, beaucoup voient leur plumage gravement endommagé. »"
+    answer: "impuissantes"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-3"
+    sentence: "« Quant au reste des âmes, comme elles aspirent toutes à s'élever, elles cherchent à suivre, mais impuissantes elles s'enfoncent au cours de leur révolution ; ___, chacune essayant de devancer l'autre. Alors le tumulte, la rivalité et l'effort violent sont à leur comble ; et là, à cause de l'impéritie des cochers, beaucoup d'âmes sont estropiées, beaucoup voient leur plumage gravement endommagé. »"
+    answer: "elles se piétinent, se bousculent"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-4"
+    sentence: "« Quant au reste des âmes, comme elles aspirent toutes à s'élever, elles cherchent à suivre, mais impuissantes elles s'enfoncent au cours de leur révolution ; elles se piétinent, se bousculent, chacune essayant de ___. Alors le tumulte, la rivalité et l'effort violent sont à leur comble ; et là, à cause de l'impéritie des cochers, beaucoup d'âmes sont estropiées, beaucoup voient leur plumage gravement endommagé. »"
+    answer: "devancer l'autre"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-5"
+    sentence: "« Quant au reste des âmes, comme elles aspirent toutes à s'élever, elles cherchent à suivre, mais impuissantes elles s'enfoncent au cours de leur révolution ; elles se piétinent, se bousculent, chacune essayant de devancer l'autre. Alors ___ sont à leur comble ; et là, à cause de l'impéritie des cochers, beaucoup d'âmes sont estropiées, beaucoup voient leur plumage gravement endommagé. »"
+    answer: "le tumulte, la rivalité et l'effort violent"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-6"
+    sentence: "« Quant au reste des âmes, comme elles aspirent toutes à s'élever, elles cherchent à suivre, mais impuissantes elles s'enfoncent au cours de leur révolution ; elles se piétinent, se bousculent, chacune essayant de devancer l'autre. Alors le tumulte, la rivalité et l'effort violent sont à leur comble ; et là, à cause de ___, beaucoup d'âmes sont estropiées, beaucoup voient leur plumage gravement endommagé. »"
+    answer: "l'impéritie des cochers"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-7"
+    sentence: "« Quant au reste des âmes, comme elles aspirent toutes à s'élever, elles cherchent à suivre, mais impuissantes elles s'enfoncent au cours de leur révolution ; elles se piétinent, se bousculent, chacune essayant de devancer l'autre. Alors le tumulte, la rivalité et l'effort violent sont à leur comble ; et là, à cause de l'impéritie des cochers, beaucoup d'âmes sont ___, beaucoup voient leur plumage gravement endommagé. »"
+    answer: "estropiées"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-8"
+    sentence: "« Quant au reste des âmes, comme elles aspirent toutes à s'élever, elles cherchent à suivre, mais impuissantes elles s'enfoncent au cours de leur révolution ; elles se piétinent, se bousculent, chacune essayant de devancer l'autre. Alors le tumulte, la rivalité et l'effort violent sont à leur comble ; et là, à cause de l'impéritie des cochers, beaucoup d'âmes sont estropiées, beaucoup voient ___ gravement endommagé. »"
+    answer: "leur plumage"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-9"
+    sentence: "« Quant au reste des âmes, comme elles aspirent toutes à s'élever, elles cherchent à suivre, mais impuissantes elles s'enfoncent au cours de leur révolution ; elles se piétinent, se bousculent, chacune essayant de devancer l'autre. Alors le tumulte, la rivalité et l'effort violent sont à leur comble ; et là, ___, beaucoup voient leur plumage gravement endommagé. »"
+    answer: "à cause de l'impéritie des cochers, beaucoup d'âmes sont estropiées"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-10"
+    sentence: "« Quant au reste des âmes, ___ au cours de leur révolution ; elles se piétinent, se bousculent, chacune essayant de devancer l'autre. Alors le tumulte, la rivalité et l'effort violent sont à leur comble ; et là, à cause de l'impéritie des cochers, beaucoup d'âmes sont estropiées, beaucoup voient leur plumage gravement endommagé. »"
+    answer: "comme elles aspirent toutes à s'élever, elles cherchent à suivre, mais impuissantes elles s'enfoncent"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-11"
+    sentence: "Le reste des âmes échoue, non par manque de ___ de s'élever, mais par impuissance."
+    answer: "désir"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-12"
+    sentence: "Dans la mêlée, chaque âme essaie de ___ __l'autre__."
+    answer: "devancer"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-13"
+    sentence: "Dans la mêlée des âmes, sont à leur comble le tumulte, la ___ et l'effort violent."
+    answer: "rivalité"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-14"
+    sentence: "Si tant d'âmes sont estropiées, c'est à cause de l'___ __des cochers__."
+    answer: "impéritie"
+    alt: []
+  - id: "platon-phedre-ciel-p10b-15"
+    sentence: "La mêlée endommage le ___ des âmes."
+    answer: "plumage"
+    alt: []
 - id: "platon-phedre-ciel-p10c"
   title: "La plaine de la vérité"
-  notes: ""
+  notes: |-
+    {coral}**Qui n'a pas vu la réalité se nourrit d'opinion, alors que le meilleur de l'âme et son aile ne vivent que de la vérité.**{/coral}
+
+    **Pourquoi « recrues de fatigues » et « sans avoir été initiées » ?** L'effort n'a pas suffi : ces âmes {red}s'éloignent{/red} sans la contemplation. Le mot {violet}initiées{/violet} fait de la vision un rite : on n'y accède pas par ouï-dire, il faut avoir vu.
+
+    **Que reste-t-il ?** {pink}L'opinion pour nourriture{/pink} (*trophè doxastè*). L'âme ne cesse pas de se nourrir, elle change d'aliment. {sky}Hackforth{/sky} y reconnaît, en mythe, l'opposition de l'opinion et de la science de la {sky}*République*{/sky} (V-VII).
+
+    ? opinion (*doxa*) : un jugement qui peut tomber juste ou faux, sans la saisie de ce qui est réellement.
+
+    **Pourquoi tant d'efforts ?** La question est posée par le récit, qui répond par la nourriture :
+
+    1. ce qu'il y a {violet}de meilleur dans l'âme{/violet}, l'intellect, a son aliment propre ;
+    2. cet aliment se tire de la {yellow}prairie{/yellow} située dans la {yellow}« plaine de la vérité »{/yellow} ;
+    3. l'{violet}aile{/violet}, qui rend l'âme légère, y prend aussi ce qui la nourrit.
+
+    {coral}__Connaître et rester en haut sont donc une seule chose__{/coral} : privée de vérité, l'aile dépérit, et l'âme alourdie tombera. La connaissance n'est pas un ornement de l'âme, elle conditionne {amber}sa manière de vivre{/amber}.
+
+    **La postérité.** {sky}Plotin{/sky} reprendra la « plaine de la vérité » pour désigner l'intelligible, où la dialectique nourrit l'âme (traité 20, chap. 4).
+
+    ! L'opinion n'est {red}pas une absence de nourriture{/red} : c'est une nourriture {pink}qui ne fait pas pousser les ailes{/pink}.
   passage:
     label: "247e-248c"
     part: "Les autres âmes"
     text: |-
       Mais toutes, recrues de fatigues, s'éloignent sans avoir été initiées à la contemplation de la réalité, et, lorsqu'elles se sont éloignées, elles ont l'opinion pour nourriture. Pourquoi faire un si grand effort pour voir où est la “plaine de la vérité” ? Parce que la nourriture qui convient à ce qu'il y a de meilleur dans l'âme se tire de la prairie qui s'y trouve, et que l'aile, à quoi l'âme doit sa légèreté, y prend ce qui la nourrit.
-  points: []
+  points:
+  - id: "platon-phedre-ciel-p10c-1"
+    fragment: "1/2"
+    sentence: "« Mais toutes, ___, s'éloignent sans avoir été initiées à la contemplation de la réalité, et, lorsqu'elles se sont éloignées, elles ont l'opinion pour nourriture. »"
+    answer: "recrues de fatigues"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-2"
+    fragment: "1/2"
+    sentence: "« Mais toutes, recrues de fatigues, s'éloignent ___ à la contemplation de la réalité, et, lorsqu'elles se sont éloignées, elles ont l'opinion pour nourriture. »"
+    answer: "sans avoir été initiées"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-3"
+    fragment: "1/2"
+    sentence: "« Mais toutes, recrues de fatigues, s'éloignent sans avoir été initiées à ___, et, lorsqu'elles se sont éloignées, elles ont l'opinion pour nourriture. »"
+    answer: "la contemplation de la réalité"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-4"
+    fragment: "1/2"
+    sentence: "« Mais toutes, recrues de fatigues, s'éloignent sans avoir été initiées à la contemplation de la réalité, et, lorsqu'elles se sont éloignées, elles ont ___. »"
+    answer: "l'opinion pour nourriture"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-5"
+    fragment: "1/2"
+    sentence: "« Mais toutes, recrues de fatigues, ___, et, lorsqu'elles se sont éloignées, elles ont l'opinion pour nourriture. »"
+    answer: "s'éloignent sans avoir été initiées à la contemplation de la réalité"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-6"
+    fragment: "2/2"
+    sentence: "« Pourquoi faire un si grand effort pour voir où est la “___” ? Parce que la nourriture qui convient à ce qu'il y a de meilleur dans l'âme se tire de la prairie qui s'y trouve, et que l'aile, à quoi l'âme doit sa légèreté, y prend ce qui la nourrit. »"
+    answer: "plaine de la vérité"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-7"
+    fragment: "2/2"
+    sentence: "« Pourquoi faire un si grand effort pour voir où est la “plaine de la vérité” ? Parce que la nourriture qui convient à ___ se tire de la prairie qui s'y trouve, et que l'aile, à quoi l'âme doit sa légèreté, y prend ce qui la nourrit. »"
+    answer: "ce qu'il y a de meilleur dans l'âme"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-8"
+    fragment: "2/2"
+    sentence: "« Pourquoi faire un si grand effort pour voir où est la “plaine de la vérité” ? Parce que la nourriture qui convient à ce qu'il y a de meilleur dans l'âme se tire de ___ qui s'y trouve, et que l'aile, à quoi l'âme doit sa légèreté, y prend ce qui la nourrit. »"
+    answer: "la prairie"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-9"
+    fragment: "2/2"
+    sentence: "« Pourquoi faire un si grand effort pour voir où est la “plaine de la vérité” ? Parce que la nourriture qui convient à ce qu'il y a de meilleur dans l'âme se tire de la prairie qui s'y trouve, et que ___, à quoi l'âme doit sa légèreté, y prend ce qui la nourrit. »"
+    answer: "l'aile"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-10"
+    fragment: "2/2"
+    sentence: "« Pourquoi faire un si grand effort pour voir où est la “plaine de la vérité” ? Parce que la nourriture qui convient à ce qu'il y a de meilleur dans l'âme se tire de la prairie qui s'y trouve, et que l'aile, ___, y prend ce qui la nourrit. »"
+    answer: "à quoi l'âme doit sa légèreté"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-11"
+    fragment: "2/2"
+    sentence: "« Pourquoi faire un si grand effort pour voir où est la “plaine de la vérité” ? Parce que ___, et que l'aile, à quoi l'âme doit sa légèreté, y prend ce qui la nourrit. »"
+    answer: "la nourriture qui convient à ce qu'il y a de meilleur dans l'âme se tire de la prairie qui s'y trouve"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-12"
+    fragment: "2/2"
+    sentence: "« Pourquoi faire un si grand effort pour voir où est la “plaine de la vérité” ? Parce que la nourriture qui convient à ce qu'il y a de meilleur dans l'âme se tire de la prairie qui s'y trouve, et que ___. »"
+    answer: "l'aile, à quoi l'âme doit sa légèreté, y prend ce qui la nourrit"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-13"
+    sentence: "Les âmes épuisées s'éloignent sans avoir été ___ à la contemplation de la réalité."
+    answer: "initiées"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-14"
+    sentence: "Les âmes qui n'ont pas contemplé la réalité ont pour nourriture l'___."
+    answer: "opinion"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-15"
+    sentence: "Les âmes font tant d'efforts pour voir où est la ___."
+    answer: "plaine de la vérité"
+    alt: ["plaine de vérité"]
+  - id: "platon-phedre-ciel-p10c-16"
+    sentence: "La nourriture de ce qu'il y a de meilleur dans l'âme se tire de la ___ __de la plaine de la vérité__."
+    answer: "prairie"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-17"
+    sentence: "Ce qu'il y a de **meilleur** dans l'âme, que nourrit la vérité, est l'___."
+    answer: "intellect"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-18"
+    sentence: "Dans la plaine de la vérité se nourrit aussi l'___, __à quoi l'âme doit sa légèreté__."
+    answer: "aile"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-19"
+    sentence: "Dans le traité ___, Plotin place dans la « plaine de la vérité » la nourriture que la dialectique donne à l'âme."
+    answer: "20"
+    alt: []
+  - id: "platon-phedre-ciel-p10c-20"
+    sentence: "Dans le traité 20, ___ place dans la « plaine de la vérité » la nourriture que la dialectique donne à l'âme."
+    answer: "Plotin"
+    alt: []
+- id: "platon-phedre-ciel-o1"
+  title: "Une vie qui se nourrit de vérité"
+  notes: |-
+    **Le passage ajoute à la définition de la vie par le mouvement un second trait** : {coral}une âme vit bien ou mal selon ce dont elle se nourrit{/coral}. La preuve disait que l'âme ne meurt pas ; le mythe dit qu'elle peut {amber}dépérir{/amber} sans mourir.
+
+    | Texte | Thème commun | Différence |
+    | *Phédon*, 79a-d | l'âme apparentée à l'invisible et à l'immuable | l'âme y est présentée comme simple |
+    | *République*, VI-VII | la sortie vers l'intelligible, l'opinion et la science | une ascension par l'éducation, sans cortège céleste |
+    | *Métaphysique*, Λ, 7 | la contemplation comme vie divine | le dieu d'Aristote pense sans monter ni redescendre |
+
+    **Chez Aristote**, {violet}l'activité de l'intellect est une vie{/violet} (1072b), et le dieu est un vivant éternel et excellent. Le *Phèdre* donne au contraire à ses dieux une contemplation {amber}périodique{/amber}, suivie d'un retour à la demeure.
+
+    **La hiérarchie des dieux et des Formes.** Les dieux ne créent pas ce qu'ils voient : {coral}__ils en vivent__{/coral}. Le texte le dira plus loin : ces réalités font qu'un dieu est un dieu (249c).
+
+    ! Parler d'une « nourriture » {red}ne réduit pas la connaissance à un besoin du corps{/red} : l'image sert à dire qu'une âme {green}dépend de ce qu'elle connaît{/green}.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "platon-phedre-ciel-o1-1"
+    sentence: "La **preuve** dit que l'âme ne meurt pas ; le **mythe** dit qu'elle peut ___ __selon ce dont elle se nourrit__."
+    answer: "dépérir"
+    alt: []
+  - id: "platon-phedre-ciel-o1-2"
+    sentence: "Au livre Λ de la *Métaphysique*, Aristote tient que l'activité de l'___ est une **vie**."
+    answer: "intellect"
+    alt: []
+  - id: "platon-phedre-ciel-o1-3"
+    sentence: "À la différence du dieu d'Aristote, les dieux du *Phèdre* ont une contemplation ___."
+    answer: "périodique"
+    alt: ["cyclique"]
+  - id: "platon-phedre-ciel-o1-4"
+    sentence: "Les dieux du *Phèdre* ne créent pas les réalités qu'ils contemplent : ils s'en ___."
+    answer: "nourrissent"
+    alt: ["nourrir"]
