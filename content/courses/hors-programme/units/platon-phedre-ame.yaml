@@ -1,5 +1,7 @@
 # Unité de texte (voir content/textes.md) : Platon, Phèdre, 245c-246d,
-# traduction L. Brisson (GF). Découpage seul : rappels et cartes à écrire.
+# traduction L. Brisson (GF). Rappels écrits d'après l'analyse du texte et le
+# notebook NotebookLM « Platon, le Phédon et le Phèdre » (Hackforth, Nicholson,
+# Trabattoni, Price), recoupé ; les rappels sont à relire.
 # Deux coquilles de l'édition corrigées dans le passage (245c-250c) : « excède
 # pas » (246a), point-virgule avant « à la septième » (248e).
 
@@ -11,84 +13,1097 @@ color: "green"
 group: "Platon : le Phèdre"
 depth: "normale"
 lessons:
+- id: "platon-phedre-ame-i1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le passage ouvre le grand mythe de la** {violet}**palinodie**{/violet}, le second discours de Socrate dans le {sky}*Phèdre*{/sky} (243e-257b).
+
+    ? palinodie : un discours par lequel on revient sur ce qu'on a dit pour le rétracter.
+
+    **Que faut-il rétracter ?** Le discours de {sky}Lysias{/sky} puis le premier discours de Socrate avaient présenté l'amour comme {red}une folie qui nuit{/red}, de sorte qu'il vaudrait mieux céder à {red}celui qui n'aime pas{/red}. Or Éros est un dieu, et un dieu ne peut être cause d'un mal. La palinodie soutient donc qu'{green}il existe une folie divine, qui est un bienfait{/green} (244a), et que l'amour en est une.
+
+    Socrate en distingue quatre formes : {yellow}la divination{/yellow} (Apollon), {yellow}les rites de purification{/yellow} (Dionysos), {yellow}la poésie{/yellow} (les Muses) et {yellow}l'amour{/yellow} (Aphrodite et Éros).
+
+    **Pourquoi parler de l'âme ?** parce que, pour prouver que la quatrième folie est un bonheur pour celui qui aime, {coral}__il faut d'abord savoir la vérité sur la nature de l'âme__, divine et humaine{/coral} (245c). Notre extrait répond à cette exigence, et revient à la quatrième folie en 249d.
+
+    **Le plan de l'extrait.**
+
+    | Mouvement | Lieu | Ce qui s'y joue |
+    | démontrer que l'âme est immortelle | 245c-246a | Ce qui se meut soi-même ne peut ni naître ni périr, et l'âme n'est autre chose que ce qui se meut soi-même. |
+    | donner une image de ce qu'est l'âme | 246a-246d | L'âme ressemble à un attelage ailé et à son cocher, et sa chute dans un corps fait le vivant mortel. |
+    | suivre les âmes dans le ciel | 246d-248c | Les ailes se nourrissent de la contemplation des réalités, que les âmes humaines n'atteignent qu'avec peine. |
+    | fixer la destinée des âmes déchues | 248c-249d | La loi d'Adrastée classe les vies d'après la vérité entrevue, et la pensée humaine est un ressouvenir. |
+    | revenir à la folie amoureuse | 249d-250c | La beauté d'ici-bas réveille le souvenir de la beauté vraie, d'où la quatrième folie. |
+
+    ! La palinodie n'est {red}ni un traité ni une simple fable{/red} : elle commence par {green}une démonstration{/green}, puis passe à {green}une image{/green}, et dit elle-même le moment où elle change de régime (246a).
+  passage:
+    label: "Introduction"
+  points:
+  - id: "platon-phedre-ame-i1-1"
+    sentence: "Le passage appartient à la ___ de Socrate, **second discours** __par lequel il rétracte ce qu'il a dit contre l'amour__."
+    answer: "palinodie"
+    alt: []
+  - id: "platon-phedre-ame-i1-2"
+    sentence: "La **palinodie** de Socrate occupe, dans le ___, __les pages 243e-257b__."
+    answer: "*Phèdre*"
+    alt: []
+  - id: "platon-phedre-ame-i1-3"
+    sentence: "Avant la palinodie, le discours de ___ et le premier discours de Socrate __conseillaient de céder à celui qui **n'aime pas**__."
+    answer: "Lysias"
+    alt: []
+  - id: "platon-phedre-ame-i1-4"
+    sentence: "La palinodie soutient qu'il existe une ___, __qui est **un bienfait** pour les hommes__ (244a)."
+    answer: "folie divine"
+    alt: []
+  - id: "platon-phedre-ame-i1-5"
+    sentence: "Des quatre folies divines, la **divination** vient d'___."
+    answer: "Apollon"
+    alt: []
+  - id: "platon-phedre-ame-i1-6"
+    sentence: "Des quatre folies divines, les **rites de purification** viennent de ___."
+    answer: "Dionysos"
+    alt: []
+  - id: "platon-phedre-ame-i1-7"
+    sentence: "Des quatre folies divines, la **poésie** vient des ___."
+    answer: "Muses"
+    alt: []
+  - id: "platon-phedre-ame-i1-8"
+    sentence: "Les quatre **folies divines** sont la divination, les rites de purification, ___ et l'amour."
+    answer: "la poésie"
+    alt: []
+  - id: "platon-phedre-ame-i1-9"
+    sentence: "Les quatre **folies divines** sont la divination, les rites de purification, la poésie et ___."
+    answer: "l'amour"
+    alt: ["amour"]
+  - id: "platon-phedre-ame-i1-10"
+    sentence: "Pour prouver que la folie amoureuse est un bonheur, Socrate doit __d'abord connaître la vérité sur la **nature**__ ___ (245c)."
+    answer: "de l'âme"
+    alt: ["l'âme"]
+  - id: "platon-phedre-ame-i1-11"
+    sentence: "L'extrait **démontre** d'abord __que l'âme est__ ___, puis en donne **une image**."
+    answer: "immortelle"
+    alt: []
+  - id: "platon-phedre-ame-i1-12"
+    sentence: "Après la démonstration, Socrate ne définit pas la forme de l'âme, il en donne une ___ : __un attelage ailé et son cocher__."
+    answer: "image"
+    alt: []
+- id: "platon-phedre-ame-i2"
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **Le texte se demande** {amber}**quelle est la nature de l'âme**{/amber}, telle qu'elle puisse à la fois ne jamais mourir et se trouver aujourd'hui prisonnière d'un corps. La difficulté est là : __ce que nous voyons, ce sont des vivants qui meurent__, et qui ne se souviennent d'aucune autre existence.
+
+    {coral}**L'âme est un principe de mouvement immortel, qui a contemplé les réalités véritables avant de tomber dans un corps, et qui peut les retrouver par le souvenir.**{/coral}
+
+    __Dès lors, comment une âme immortelle peut-elle déchoir, et comment une âme déchue peut-elle encore atteindre ce qu'elle a perdu ?__
+
+    | Difficulté | Où elle se trouve | Réponse du texte |
+    | Prouver l'immortalité sans s'appuyer sur un mythe | 245c-246a | Une démonstration part du mouvement et n'identifie l'âme au moteur de soi qu'à la fin. |
+    | Dire la forme de l'âme, qui dépasse l'homme | 246a | On dira non ce qu'elle est, mais à quoi elle ressemble. |
+    | Expliquer la chute | 246a-248c | Les chevaux humains sont mêlés, et le cocher peine à les conduire. |
+    | Expliquer que l'homme connaisse encore | 249b-250c | Penser, c'est se ressouvenir, et la beauté donne à ce souvenir son occasion. |
+
+    **Quel statut ont ces réponses ?** La première partie argumente : chaque phrase s'enchaîne par un « en effet » ou un « donc ». La suite parle en images, parce qu'{amber}__un exposé exact de la forme de l'âme serait divin__{/amber}. Il faut donc lire différemment {violet}la preuve{/violet}, qui prétend contraindre, et {violet}le mythe{/violet}, qui donne à voir ce que la preuve ne dit pas : les parties de l'âme, sa chute, son retour.
+
+    ! L'immortalité démontrée n'est {red}pas encore celle de ma personne{/red}, avec sa mémoire et son caractère : l'argument établit qu'{green}un principe qui se meut soi-même ne périt pas{/green}, et c'est le mythe qui raconte la destinée de chaque âme.
+  passage:
+    label: "Introduction"
+  points:
+  - id: "platon-phedre-ame-i2-1"
+    sentence: "Le texte se demande quelle est la ___, __telle qu'elle puisse ne jamais mourir et se trouver pourtant dans un corps__."
+    answer: "nature de l'âme"
+    alt: []
+  - id: "platon-phedre-ame-i2-2"
+    sentence: "La **thèse** du passage est que l'âme est un __principe de mouvement__ ___, qui a contemplé les réalités avant de tomber dans un corps."
+    answer: "immortel"
+    alt: []
+  - id: "platon-phedre-ame-i2-3"
+    sentence: "Selon la thèse du passage, l'âme déchue peut retrouver les réalités contemplées __par__ ___."
+    answer: "le souvenir"
+    alt: ["la réminiscence"]
+  - id: "platon-phedre-ame-i2-4"
+    sentence: "La **problématique** du passage demande comment une âme __immortelle__ peut ___, et comment elle peut ensuite retrouver ce qu'elle a perdu."
+    answer: "déchoir"
+    alt: []
+  - id: "platon-phedre-ame-i2-5"
+    sentence: "La **première partie** du passage procède par ___, __la suite par images__."
+    answer: "démonstration"
+    alt: []
+  - id: "platon-phedre-ame-i2-6"
+    sentence: "Si la suite du texte parle en **images**, c'est qu'un exposé exact de la forme de l'âme serait ___."
+    answer: "divin"
+    alt: []
+  - id: "platon-phedre-ame-i2-7"
+    sentence: "La **chute** de l'âme humaine s'explique par le caractère ___ __de ses chevaux__, que le cocher peine à conduire."
+    answer: "mêlé"
+    alt: ["mélangé"]
 - id: "platon-phedre-ame-p1"
   title: "Ce qui se meut toujours est immortel"
-  notes: ""
+  notes: |-
+    **La démonstration part du** {amber}**mouvement**{/amber} : {coral}**ce qui se meut toujours est immortel**{/coral}, et seul {violet}ce qui se meut soi-même{/violet} se meut toujours.
+
+    **Pourquoi commencer par « toute âme est immortelle » ?** La phrase pose d'avance la conclusion à prouver. L'expression grecque, *psuchè pâsa*, peut se lire de deux façons : __toute l'âme__, prise en bloc (déjà {sky}Posidonius{/sky} y voyait l'âme du monde), ou __chaque âme__, divine comme humaine ({sky}Hackforth{/sky}). La suite, qui raconte le destin de chaque attelage, favorise la seconde lecture.
+
+    **Pourquoi ce qui se meut toujours serait-il immortel ?** parce que {coral}__vivre, c'est ici se mouvoir__{/coral} : la phrase suivante le dit en tenant « cessation du mouvement » et « cessation de la vie » pour équivalentes. Un mouvement qui ne s'arrête jamais est donc une vie qui ne finit jamais.
+
+    ! La traduction suit la leçon grecque *aeikinèton*, « ce qui se meut toujours ». {sky}Léon Robin{/sky} lisait *autokinèton*, « ce qui se meut soi-même » : la première leçon donne un argument plus rigoureux, car {green}elle laisse à démontrer que seul le moteur de soi se meut toujours{/green}.
+
+    **Pourquoi ce qui reçoit son mouvement d'autre chose peut-il mourir ?** Prenons {yellow}une boule poussée{/yellow} : elle en meut une autre, mais ne roule que tant qu'on la pousse. {coral}La cause de son mouvement lui est extérieure{/coral}, elle peut donc {red}s'en séparer{/red} ; le mouvement cesse alors, et avec lui la vie.
+
+    **Pourquoi le moteur de soi fait-il exception ?** « puisqu'il {teal}ne fait pas défaut à lui-même{/teal} » : {amber}__ce qui meut et ce qui est mû sont le même être__{/amber}. Nul ne peut lui retirer sa cause de mouvement sans le retirer à lui-même, et il ne s'abandonne pas. L'argument suppose que ce mouvement soit {green}sa nature{/green}, et non {red}un acte qu'il pourrait interrompre{/red}.
+
+    **Pourquoi ajouter « mieux encore » ?** Le moteur de soi ne fait pas que se mouvoir toujours : il est {violet}**source et principe**{/violet} du mouvement de tout ce qui est mû. Une chaîne de choses qui se poussent l'une l'autre ne rend raison d'aucun mouvement si rien ne commence ; ce nouveau titre porte les deux étapes suivantes.
+
+    ? principe (*archè*) : ce d'où part une chose, sans que ce point de départ vienne lui-même d'ailleurs.
   passage:
     label: "245c-d"
     part: "La démonstration de l'immortalité"
     text: |-
       Toute âme est immortelle. En effet, ce qui se meut toujours est immortel. Or, pour l'être qui en meut un autre et qui est mû par autre chose, la cessation du mouvement équivaut à la cessation de la vie. Seul l'être qui se meut lui-même, puisqu'il ne fait pas défaut à lui-même, ne cesse jamais d'être mû ; mieux encore, il est source et principe de mouvement pour tout ce qui est mû.
-  points: []
+  points:
+  - id: "platon-phedre-ame-p1-1"
+    fragment: "1/2"
+    sentence: "« ___. En effet, ce qui se meut toujours est immortel. Or, pour l'être qui en meut un autre et qui est mû par autre chose, la cessation du mouvement équivaut à la cessation de la vie. »"
+    answer: "Toute âme est immortelle"
+    alt: []
+  - id: "platon-phedre-ame-p1-2"
+    fragment: "1/2"
+    sentence: "« Toute âme est immortelle. En effet, ___. Or, pour l'être qui en meut un autre et qui est mû par autre chose, la cessation du mouvement équivaut à la cessation de la vie. »"
+    answer: "ce qui se meut toujours est immortel"
+    alt: []
+  - id: "platon-phedre-ame-p1-3"
+    fragment: "1/2"
+    sentence: "« Toute âme est immortelle. En effet, ce qui se meut toujours est immortel. Or, pour l'être qui ___, la cessation du mouvement équivaut à la cessation de la vie. »"
+    answer: "en meut un autre et qui est mû par autre chose"
+    alt: []
+  - id: "platon-phedre-ame-p1-4"
+    fragment: "1/2"
+    sentence: "« Toute âme est immortelle. En effet, ce qui se meut toujours est immortel. Or, pour l'être qui en meut un autre et qui est mû par autre chose, la cessation du mouvement équivaut à ___. »"
+    answer: "la cessation de la vie"
+    alt: []
+  - id: "platon-phedre-ame-p1-5"
+    fragment: "1/2"
+    sentence: "« Toute âme est immortelle. En effet, ce qui se meut toujours est immortel. Or, pour l'être qui en meut un autre et qui est mû par autre chose, ___ équivaut à ___. »"
+    answer: "la cessation du mouvement ; la cessation de la vie"
+    alt: []
+  - id: "platon-phedre-ame-p1-6"
+    fragment: "1/2"
+    sentence: "« Toute âme est immortelle. En effet, ce qui se meut toujours est immortel. Or, ___. »"
+    answer: "pour l'être qui en meut un autre et qui est mû par autre chose, la cessation du mouvement équivaut à la cessation de la vie"
+    alt: []
+  - id: "platon-phedre-ame-p1-7"
+    fragment: "2/2"
+    sentence: "« Seul l'être qui ___, puisqu'il ne fait pas défaut à lui-même, ne cesse jamais d'être mû ; mieux encore, il est source et principe de mouvement pour tout ce qui est mû. »"
+    answer: "se meut lui-même"
+    alt: []
+  - id: "platon-phedre-ame-p1-8"
+    fragment: "2/2"
+    sentence: "« Seul l'être qui se meut lui-même, puisqu'il ___, ne cesse jamais d'être mû ; mieux encore, il est source et principe de mouvement pour tout ce qui est mû. »"
+    answer: "ne fait pas défaut à lui-même"
+    alt: []
+  - id: "platon-phedre-ame-p1-9"
+    fragment: "2/2"
+    sentence: "« Seul l'être qui se meut lui-même, puisqu'il ne fait pas défaut à lui-même, ___ ; mieux encore, il est source et principe de mouvement pour tout ce qui est mû. »"
+    answer: "ne cesse jamais d'être mû"
+    alt: []
+  - id: "platon-phedre-ame-p1-10"
+    fragment: "2/2"
+    sentence: "« Seul l'être qui se meut lui-même, puisqu'il ne fait pas défaut à lui-même, ne cesse jamais d'être mû ; mieux encore, il est ___ de mouvement pour tout ce qui est mû. »"
+    answer: "source et principe"
+    alt: []
+  - id: "platon-phedre-ame-p1-11"
+    fragment: "2/2"
+    sentence: "« Seul l'être qui se meut lui-même, puisqu'il ne fait pas défaut à lui-même, ne cesse jamais d'être mû ; mieux encore, ___. »"
+    answer: "il est source et principe de mouvement pour tout ce qui est mû"
+    alt: []
+  - id: "platon-phedre-ame-p1-12"
+    fragment: "2/2"
+    sentence: "« ___ ; mieux encore, il est source et principe de mouvement pour tout ce qui est mû. »"
+    answer: "Seul l'être qui se meut lui-même, puisqu'il ne fait pas défaut à lui-même, ne cesse jamais d'être mû"
+    alt: []
+  - id: "platon-phedre-ame-p1-13"
+    sentence: "L'expression grecque *psuchè pâsa* peut signifier **toute l'âme** prise en bloc ou ___, __divine comme humaine__."
+    answer: "chaque âme"
+    alt: ["toute âme"]
+  - id: "platon-phedre-ame-p1-14"
+    sentence: "___ comprenait *psuchè pâsa* (245c) comme désignant __l'**âme du monde**__."
+    answer: "Posidonius"
+    alt: []
+  - id: "platon-phedre-ame-p1-15"
+    sentence: "La première prémisse de la preuve suppose que **vivre**, c'est ___."
+    answer: "se mouvoir"
+    alt: []
+  - id: "platon-phedre-ame-p1-16"
+    sentence: "La traduction « ce qui se meut toujours » suit la leçon grecque ___, __et non *autokinèton*__."
+    answer: "*aeikinèton*"
+    alt: ["aeikinèton", "aeikineton"]
+  - id: "platon-phedre-ame-p1-17"
+    sentence: "La leçon *autokinèton*, « ce qui se meut **soi-même** », a été adoptée par ___."
+    answer: "Léon Robin"
+    alt: ["Robin"]
+  - id: "platon-phedre-ame-p1-18"
+    sentence: "Ce qui est mû **par autre chose** peut mourir parce que la cause de son mouvement lui est ___, __donc séparable__."
+    answer: "extérieure"
+    alt: []
+  - id: "platon-phedre-ame-p1-19"
+    sentence: "Le moteur de soi ne cesse jamais d'être mû parce qu'en lui __ce qui meut et ce qui est mû__ sont ___."
+    answer: "le même être"
+    alt: []
+  - id: "platon-phedre-ame-p1-20"
+    sentence: "Une **chaîne** de choses qui se poussent l'une l'autre ne rend raison d'aucun mouvement sans un ___ __qui commence__."
+    answer: "principe"
+    alt: ["premier principe"]
+  - id: "platon-phedre-ame-p1-21"
+    sentence: "On appelle ___ (*archè*) __ce d'où part une chose__ sans venir lui-même d'ailleurs."
+    answer: "principe"
+    alt: ["archè"]
 - id: "platon-phedre-ame-p1b"
   title: "Le principe est inengendré"
-  notes: ""
+  notes: |-
+    {coral}**Un principe ne peut pas naître.**{/coral} L'argument tient en une prémisse et en une réduction à l'absurde.
+
+    **Pourquoi « or » ?** Le texte vient de dire que le moteur de soi est {violet}principe{/violet} de mouvement. Il lui suffit maintenant de chercher {amber}ce qui appartient à un principe comme tel{/amber} : tout ce qu'on prouvera du principe vaudra du moteur de soi.
+
+    **La prémisse.** __Tout ce qui vient à l'être vient nécessairement d'un principe__, « tandis que le principe, lui, ne vient de rien ». {violet}Venir à l'être{/violet}, c'est dépendre d'un point de départ ; {violet}être principe{/violet}, c'est être ce point de départ.
+
+    **La réduction à l'absurde.** Supposons que {red}le principe vienne à l'être à partir de quelque chose{/red}. Ce quelque chose serait antérieur à lui et c'est de lui que tout dépendrait : {coral}ce que nous appelions principe n'en serait plus un{/coral}, et sa naissance ne partirait pas d'un principe, contre la prémisse. {yellow}Si la source d'un fleuve était alimentée par un lac en amont, la source véritable serait le lac.{/yellow}
+
+    **Pourquoi l'argument ne régresse-t-il pas à l'infini ?** parce qu'il refuse qu'on remonte sans fin de cause en cause : {amber}s'il y a de la génération, il y a un premier terme qui n'est pas engendré{/amber}. Le mot même de principe interdit qu'on lui cherche une origine.
+
+    ? inengendré (*agénèton*) : qui n'a pas commencé d'être, parce que rien ne le précède dont il pourrait provenir.
+
+    ! « Le principe ne vient de rien » ne signifie {red}pas qu'il surgit du néant{/red}, ce qui serait encore une naissance : il veut dire qu'{green}il n'a pas de naissance du tout{/green}.
   passage:
     label: "245c-d"
     part: "La démonstration de l'immortalité"
     text: |-
       Or, un principe est chose inengendrée. Car c'est d'un principe que vient nécessairement à l'être tout ce qui vient à l'être, tandis que le principe, lui, ne vient de rien. En effet, si le principe venait à l'être à partir de quelque chose, ce ne serait pas à partir d'un principe qu'il viendrait à l'être.
-  points: []
+  points:
+  - id: "platon-phedre-ame-p1b-1"
+    sentence: "« Or, un principe est ___. Car c'est d'un principe que vient nécessairement à l'être tout ce qui vient à l'être, tandis que le principe, lui, ne vient de rien. En effet, si le principe venait à l'être à partir de quelque chose, ce ne serait pas à partir d'un principe qu'il viendrait à l'être. »"
+    answer: "chose inengendrée"
+    alt: []
+  - id: "platon-phedre-ame-p1b-2"
+    sentence: "« Or, ___. Car c'est d'un principe que vient nécessairement à l'être tout ce qui vient à l'être, tandis que le principe, lui, ne vient de rien. En effet, si le principe venait à l'être à partir de quelque chose, ce ne serait pas à partir d'un principe qu'il viendrait à l'être. »"
+    answer: "un principe est chose inengendrée"
+    alt: []
+  - id: "platon-phedre-ame-p1b-3"
+    sentence: "« Or, un principe est chose inengendrée. Car c'est ___ tout ce qui vient à l'être, tandis que le principe, lui, ne vient de rien. En effet, si le principe venait à l'être à partir de quelque chose, ce ne serait pas à partir d'un principe qu'il viendrait à l'être. »"
+    answer: "d'un principe que vient nécessairement à l'être"
+    alt: []
+  - id: "platon-phedre-ame-p1b-4"
+    sentence: "« Or, un principe est chose inengendrée. Car c'est d'un principe que vient nécessairement à l'être tout ce qui vient à l'être, tandis que le principe, lui, ___. En effet, si le principe venait à l'être à partir de quelque chose, ce ne serait pas à partir d'un principe qu'il viendrait à l'être. »"
+    answer: "ne vient de rien"
+    alt: []
+  - id: "platon-phedre-ame-p1b-5"
+    sentence: "« Or, un principe est chose inengendrée. Car c'est d'un principe que vient nécessairement à l'être ___, tandis que le principe, lui, ne vient de rien. En effet, si le principe venait à l'être à partir de quelque chose, ce ne serait pas à partir d'un principe qu'il viendrait à l'être. »"
+    answer: "tout ce qui vient à l'être"
+    alt: []
+  - id: "platon-phedre-ame-p1b-6"
+    sentence: "« Or, un principe est chose inengendrée. Car c'est d'un principe que vient nécessairement à l'être tout ce qui vient à l'être, ___. En effet, si le principe venait à l'être à partir de quelque chose, ce ne serait pas à partir d'un principe qu'il viendrait à l'être. »"
+    answer: "tandis que le principe, lui, ne vient de rien"
+    alt: []
+  - id: "platon-phedre-ame-p1b-7"
+    sentence: "« Or, un principe est chose inengendrée. Car c'est d'un principe que vient nécessairement à l'être tout ce qui vient à l'être, tandis que le principe, lui, ne vient de rien. En effet, si le principe venait à l'être à partir de quelque chose, ___. »"
+    answer: "ce ne serait pas à partir d'un principe qu'il viendrait à l'être"
+    alt: []
+  - id: "platon-phedre-ame-p1b-8"
+    sentence: "« Or, un principe est chose inengendrée. ___, tandis que le principe, lui, ne vient de rien. En effet, si le principe venait à l'être à partir de quelque chose, ce ne serait pas à partir d'un principe qu'il viendrait à l'être. »"
+    answer: "Car c'est d'un principe que vient nécessairement à l'être tout ce qui vient à l'être"
+    alt: []
+  - id: "platon-phedre-ame-p1b-9"
+    sentence: "La prémisse qui établit que le principe est inengendré est que __tout ce qui vient à l'être__ vient nécessairement ___."
+    answer: "d'un principe"
+    alt: ["principe"]
+  - id: "platon-phedre-ame-p1b-10"
+    sentence: "Un principe est ___ (*agénèton*) : __rien ne le précède dont il pourrait provenir__."
+    answer: "inengendré"
+    alt: []
+  - id: "platon-phedre-ame-p1b-11"
+    sentence: "La preuve que le principe ne naît pas procède par réduction à l'___ : __on suppose qu'il vient de quelque chose__."
+    answer: "absurde"
+    alt: []
+  - id: "platon-phedre-ame-p1b-12"
+    sentence: "Si le principe naissait de quelque chose, ce quelque chose serait le véritable ___, __et le premier n'en serait plus un__."
+    answer: "principe"
+    alt: []
+  - id: "platon-phedre-ame-p1b-13"
+    sentence: "« Le principe ne vient de rien » ne signifie pas qu'il surgit du néant, mais qu'il n'a pas de ___ __du tout__."
+    answer: "naissance"
+    alt: ["génération"]
 - id: "platon-phedre-ame-p1c"
   title: "Le principe est incorruptible"
-  notes: ""
+  notes: |-
+    {coral}**Ce qui n'a pas pu naître ne peut pas périr.**{/coral}
+
+    **Pourquoi passer de l'inengendré à l'incorruptible ?** Pour une chose ordinaire, la destruction ne serait pas définitive : d'autres causes pourraient la reproduire, ou produire après elle d'autres choses. Pour le principe, {amber}__les deux issues sont fermées__{/amber}.
+
+    **La réduction à l'absurde.** Supposons {red}le principe anéanti{/red}. Alors :
+
+    | Ce qui ne pourrait plus venir à l'être | Raison |
+    | ce principe, à partir de quelque chose | il est inengendré : rien ne peut le produire |
+    | autre chose, à partir de ce principe | il n'est plus là, et tout vient d'un principe |
+
+    {coral}Tout devenir serait donc perdu sans retour.{/coral}
+
+    **Pourquoi est-ce absurde ?** La phrase s'achève sur une condition : « s'il est vrai que toutes choses viennent à l'être à partir d'un principe ». Elle reprend la prémisse de l'étape précédente, et laisse encore implicite ce qui rend la conséquence inacceptable : {amber}__il ne se peut pas que plus rien ne devienne jamais__{/amber}. La phrase suivante le dira en parlant du ciel entier.
+
+    ? incorruptible : qui ne peut pas se détruire, ni cesser d'être.
+
+    ! L'incorruptibilité n'est {red}pas une résistance plus forte aux chocs{/red}, comme celle d'un métal très dur : elle découle de {green}la place du principe dans l'ordre des causes{/green}.
   passage:
     label: "245c-d"
     part: "La démonstration de l'immortalité"
     text: |-
       Or, comme c'est une chose inengendrée, c'est aussi nécessairement une chose incorruptible. À supposer, en effet, que le principe soit anéanti, jamais ne pourraient venir à l'être ni ce principe à partir de quelque chose ni autre chose à partir de ce principe, s'il est vrai que toutes choses viennent à l'être à partir d'un principe.
-  points: []
+  points:
+  - id: "platon-phedre-ame-p1c-1"
+    sentence: "« Or, comme c'est une chose inengendrée, c'est aussi nécessairement une ___. À supposer, en effet, que le principe soit anéanti, jamais ne pourraient venir à l'être ni ce principe à partir de quelque chose ni autre chose à partir de ce principe, s'il est vrai que toutes choses viennent à l'être à partir d'un principe. »"
+    answer: "chose incorruptible"
+    alt: []
+  - id: "platon-phedre-ame-p1c-2"
+    sentence: "« Or, comme ___, c'est aussi nécessairement une chose incorruptible. À supposer, en effet, que le principe soit anéanti, jamais ne pourraient venir à l'être ni ce principe à partir de quelque chose ni autre chose à partir de ce principe, s'il est vrai que toutes choses viennent à l'être à partir d'un principe. »"
+    answer: "c'est une chose inengendrée"
+    alt: []
+  - id: "platon-phedre-ame-p1c-3"
+    sentence: "« Or, comme c'est une chose inengendrée, c'est aussi nécessairement une chose incorruptible. À supposer, en effet, ___, jamais ne pourraient venir à l'être ni ce principe à partir de quelque chose ni autre chose à partir de ce principe, s'il est vrai que toutes choses viennent à l'être à partir d'un principe. »"
+    answer: "que le principe soit anéanti"
+    alt: []
+  - id: "platon-phedre-ame-p1c-4"
+    sentence: "« Or, comme c'est une chose inengendrée, c'est aussi nécessairement une chose incorruptible. À supposer, en effet, que le principe soit anéanti, jamais ne pourraient venir à l'être ___ ni autre chose à partir de ce principe, s'il est vrai que toutes choses viennent à l'être à partir d'un principe. »"
+    answer: "ni ce principe à partir de quelque chose"
+    alt: []
+  - id: "platon-phedre-ame-p1c-5"
+    sentence: "« Or, comme c'est une chose inengendrée, c'est aussi nécessairement une chose incorruptible. À supposer, en effet, que le principe soit anéanti, jamais ne pourraient venir à l'être ni ce principe à partir de quelque chose ___, s'il est vrai que toutes choses viennent à l'être à partir d'un principe. »"
+    answer: "ni autre chose à partir de ce principe"
+    alt: []
+  - id: "platon-phedre-ame-p1c-6"
+    sentence: "« Or, comme c'est une chose inengendrée, c'est aussi nécessairement une chose incorruptible. À supposer, en effet, que le principe soit anéanti, jamais ne pourraient venir à l'être ni ce principe à partir de quelque chose ni autre chose à partir de ce principe, s'il est vrai que ___. »"
+    answer: "toutes choses viennent à l'être à partir d'un principe"
+    alt: []
+  - id: "platon-phedre-ame-p1c-7"
+    sentence: "« Or, ___. À supposer, en effet, que le principe soit anéanti, jamais ne pourraient venir à l'être ni ce principe à partir de quelque chose ni autre chose à partir de ce principe, s'il est vrai que toutes choses viennent à l'être à partir d'un principe. »"
+    answer: "comme c'est une chose inengendrée, c'est aussi nécessairement une chose incorruptible"
+    alt: []
+  - id: "platon-phedre-ame-p1c-8"
+    sentence: "Du caractère **inengendré** du principe, Socrate déduit qu'il est nécessairement ___."
+    answer: "incorruptible"
+    alt: []
+  - id: "platon-phedre-ame-p1c-9"
+    sentence: "Si le principe était **anéanti**, __lui-même ne pourrait plus renaître__, parce qu'il est ___."
+    answer: "inengendré"
+    alt: []
+  - id: "platon-phedre-ame-p1c-10"
+    sentence: "Si le principe était **anéanti**, plus ___ __ne pourrait venir à l'être à partir de lui__."
+    answer: "rien d'autre"
+    alt: ["autre chose"]
+  - id: "platon-phedre-ame-p1c-11"
+    sentence: "La prémisse que la preuve laisse ici **implicite** est qu'il est impossible que plus rien ne ___ jamais."
+    answer: "devienne"
+    alt: ["vienne à l'être"]
+  - id: "platon-phedre-ame-p1c-12"
+    sentence: "L'incorruptibilité du principe ne tient pas à sa solidité, mais à sa place dans l'ordre des ___."
+    answer: "causes"
+    alt: []
 - id: "platon-phedre-ame-p2"
-  title: "Ce qui se meut soi-même"
-  notes: ""
+  title: "Sans lui, le ciel s'effondrerait"
+  notes: |-
+    {coral}**Le moteur de soi est principe de mouvement, il ne peut donc ni périr ni naître.**{/coral} « Concluons donc » rassemble les trois étapes.
+
+    | Étape | Ce qu'elle établit |
+    | 245c | le moteur de soi se meut toujours et il est principe de mouvement |
+    | 245d, la génération | un principe est inengendré |
+    | 245d, la corruption | un principe inengendré est incorruptible |
+
+    **Pourquoi parler du ciel ?** Pour dire ce que coûterait la négation. Si le moteur de soi pouvait naître ou périr, {red}le ciel tout entier et tout ce qui est soumis à la génération s'effondreraient, s'arrêteraient{/red}, et ne retrouveraient jamais {violet}une source de mouvement{/violet}.
+
+    **Pourquoi l'arrêt serait-il définitif ?** parce que {coral}__rien de ce qui est mû par autre chose ne peut relancer le mouvement__{/coral} : {yellow}des corps immobiles resteraient immobiles, aucun ne pouvant commencer à pousser les autres{/yellow}. Seul un moteur de soi le pourrait, et on a supposé qu'il n'y en avait plus.
+
+    **La prémisse enfin visible.** L'argument tient que {amber}__le monde ne peut pas s'arrêter pour toujours__{/amber}. Un arrêt total n'est pas contradictoire pour la pensée ; {sky}Hackforth{/sky} remarque que Platon le tient néanmoins pour impossible, parce qu'il voit dans le monde un ordre qui dure. C'est ici que la preuve devient {violet}cosmologique{/violet} : elle va du maintien du monde à la permanence de ce qui le meut.
+
+    ! Le texte ne dit {red}pas que le ciel pousse l'âme{/red}, mais l'inverse : {green}tout mouvement du ciel et du devenir dépend d'un principe qui se meut de lui-même{/green}.
   passage:
     label: "245d-246a"
     part: "La démonstration de l'immortalité"
     text: |-
       Concluons donc. L'être qui se meut lui-même est principe de mouvement. Or, cet être ne peut ni être anéanti ni venir à l'être ; autrement le ciel tout entier et tout ce qui est soumis à la génération s'effondreraient, s'arrêteraient et jamais ne retrouveraient une source de mouvement leur permettant de venir de nouveau à l'être.
-  points: []
+  points:
+  - id: "platon-phedre-ame-p2-1"
+    sentence: "« Concluons donc. L'être qui se meut lui-même est ___. Or, cet être ne peut ni être anéanti ni venir à l'être ; autrement le ciel tout entier et tout ce qui est soumis à la génération s'effondreraient, s'arrêteraient et jamais ne retrouveraient une source de mouvement leur permettant de venir de nouveau à l'être. »"
+    answer: "principe de mouvement"
+    alt: []
+  - id: "platon-phedre-ame-p2-2"
+    sentence: "« Concluons donc. ___. Or, cet être ne peut ni être anéanti ni venir à l'être ; autrement le ciel tout entier et tout ce qui est soumis à la génération s'effondreraient, s'arrêteraient et jamais ne retrouveraient une source de mouvement leur permettant de venir de nouveau à l'être. »"
+    answer: "L'être qui se meut lui-même est principe de mouvement"
+    alt: []
+  - id: "platon-phedre-ame-p2-3"
+    sentence: "« Concluons donc. L'être qui se meut lui-même est principe de mouvement. Or, cet être ne peut ___ ; autrement le ciel tout entier et tout ce qui est soumis à la génération s'effondreraient, s'arrêteraient et jamais ne retrouveraient une source de mouvement leur permettant de venir de nouveau à l'être. »"
+    answer: "ni être anéanti ni venir à l'être"
+    alt: []
+  - id: "platon-phedre-ame-p2-4"
+    sentence: "« Concluons donc. L'être qui se meut lui-même est principe de mouvement. Or, cet être ne peut ni être anéanti ni venir à l'être ; autrement ___ et tout ce qui est soumis à la génération s'effondreraient, s'arrêteraient et jamais ne retrouveraient une source de mouvement leur permettant de venir de nouveau à l'être. »"
+    answer: "le ciel tout entier"
+    alt: []
+  - id: "platon-phedre-ame-p2-5"
+    sentence: "« Concluons donc. L'être qui se meut lui-même est principe de mouvement. Or, cet être ne peut ni être anéanti ni venir à l'être ; autrement le ciel tout entier et ___ s'effondreraient, s'arrêteraient et jamais ne retrouveraient une source de mouvement leur permettant de venir de nouveau à l'être. »"
+    answer: "tout ce qui est soumis à la génération"
+    alt: []
+  - id: "platon-phedre-ame-p2-6"
+    sentence: "« Concluons donc. L'être qui se meut lui-même est principe de mouvement. Or, cet être ne peut ni être anéanti ni venir à l'être ; autrement le ciel tout entier et tout ce qui est soumis à la génération ___ et jamais ne retrouveraient une source de mouvement leur permettant de venir de nouveau à l'être. »"
+    answer: "s'effondreraient, s'arrêteraient"
+    alt: []
+  - id: "platon-phedre-ame-p2-7"
+    sentence: "« Concluons donc. L'être qui se meut lui-même est principe de mouvement. Or, cet être ne peut ni être anéanti ni venir à l'être ; autrement le ciel tout entier et tout ce qui est soumis à la génération s'effondreraient, s'arrêteraient et jamais ne retrouveraient ___ leur permettant de venir de nouveau à l'être. »"
+    answer: "une source de mouvement"
+    alt: []
+  - id: "platon-phedre-ame-p2-8"
+    sentence: "« Concluons donc. L'être qui se meut lui-même est principe de mouvement. Or, cet être ne peut ni être anéanti ni venir à l'être ; autrement le ciel tout entier et tout ce qui est soumis à la génération s'effondreraient, s'arrêteraient et ___. »"
+    answer: "jamais ne retrouveraient une source de mouvement leur permettant de venir de nouveau à l'être"
+    alt: []
+  - id: "platon-phedre-ame-p2-9"
+    sentence: "« Concluons donc. L'être qui se meut lui-même est principe de mouvement. Or, cet être ne peut ni être anéanti ni venir à l'être ; ___ et jamais ne retrouveraient une source de mouvement leur permettant de venir de nouveau à l'être. »"
+    answer: "autrement le ciel tout entier et tout ce qui est soumis à la génération s'effondreraient, s'arrêteraient"
+    alt: []
+  - id: "platon-phedre-ame-p2-10"
+    sentence: "La conclusion intermédiaire de la preuve est que __l'être qui se meut lui-même__ est ___."
+    answer: "principe de mouvement"
+    alt: []
+  - id: "platon-phedre-ame-p2-11"
+    sentence: "Si le moteur de soi pouvait périr, ___ tout entier __et tout ce qui est soumis à la génération__ s'effondreraient."
+    answer: "le ciel"
+    alt: []
+  - id: "platon-phedre-ame-p2-12"
+    sentence: "Si le moteur de soi pouvait périr, tout ce qui est soumis à ___ __s'arrêterait avec le ciel__."
+    answer: "la génération"
+    alt: ["génération"]
+  - id: "platon-phedre-ame-p2-13"
+    sentence: "L'arrêt du monde serait **définitif** parce que __rien de ce qui est mû par autre chose__ ne peut ___ le mouvement."
+    answer: "relancer"
+    alt: ["recommencer"]
+  - id: "platon-phedre-ame-p2-14"
+    sentence: "La prémisse **cosmologique** de la preuve est que le monde ne peut pas ___ __pour toujours__."
+    answer: "s'arrêter"
+    alt: []
+  - id: "platon-phedre-ame-p2-15"
+    sentence: "___ remarque qu'un arrêt total du monde est pensable, mais que Platon le tient pour __**impossible** dans un monde ordonné__."
+    answer: "Hackforth"
+    alt: []
 - id: "platon-phedre-ame-p2b"
   title: "L'âme, ni engendrée ni mortelle"
-  notes: ""
+  notes: |-
+    {coral}**L'âme n'est autre chose que ce qui se meut soi-même : elle est donc inengendrée et immortelle.**{/coral}
+
+    **Pourquoi l'âme n'est-elle nommée que maintenant ?** Tout ce qui précède portait sur {violet}le moteur de soi{/violet} et sur {violet}le principe{/violet}. La preuve ne suppose donc pas d'avance ce qu'elle veut établir sur l'âme : {amber}__elle fixe d'abord des propriétés, puis montre à qui elles appartiennent__{/amber}.
+
+    **Comment fait-elle le lien ?** Par un fait de langue et d'expérience. {coral}Tout corps qui reçoit son mouvement de l'extérieur est inanimé{/coral} ; {coral}celui qui le reçoit du dedans, de lui-même, est animé{/coral}. {yellow}Une pierre ne bouge que si on la lance, un animal se met en marche de lui-même.{/yellow} Or {violet}être animé{/violet}, c'est avoir une âme : ce qui donne au corps de se mouvoir de lui-même est donc l'âme.
+
+    **Pourquoi « l'être de l'âme » et « sa définition » ?** Le texte ne dit pas seulement que l'âme se meut, comme une propriété parmi d'autres. __L'automouvement est son essence (*ousia*) et la formule (*logos*) qui dit ce qu'elle est.__ C'est nécessaire à la conclusion : seule une identité complète permet de transporter à l'âme tout ce qui vaut du moteur de soi.
+
+    **Pourquoi « on ne rougira pas » ?** La thèse pourrait paraître hardie ; la démonstration autorise à l'affirmer sans honte.
+
+    **La structure d'ensemble.**
+
+    1. Le moteur de soi est immortel et principe de mouvement.
+    2. Un principe est inengendré et incorruptible.
+    3. L'âme n'est autre chose que le moteur de soi.
+    4. Donc l'âme n'est ni engendrée ni mortelle.
+
+    ! Des {red}difficultés{/red} demeurent. La preuve garantit la permanence d'un principe de mouvement, {amber}pas à elle seule celle d'une conscience et de ses souvenirs{/amber}. Et, au contraire du {sky}*Phédon*{/sky}, qui appuie l'immortalité sur la parenté de l'âme avec le simple, elle va valoir pour une âme que le mythe montre {amber}composée{/amber}.
   passage:
     label: "245d-246a"
     part: "La démonstration de l'immortalité"
     text: |-
       Une fois démontrée l'immortalité de ce qui se meut soi-même, on ne rougira pas d'affirmer que c'est là que réside l'être de l'âme, et que c'est bien ce en quoi consiste sa définition. Car tout corps qui reçoit son mouvement de l'extérieur est inanimé ; mais celui qui le reçoit du dedans, de lui-même, est animé, puisque c'est en cela même que consiste la nature de l'âme. Or, s'il en est bien ainsi, si ce qui se meut soi-même n'est autre chose que l'âme, il s'ensuit nécessairement que l'âme ne peut être ni quelque chose d'engendré ni quelque chose de mortel.
-  points: []
-- id: "platon-phedre-ame-p3"
-  title: "De quoi l'âme a l'air"
-  notes: ""
-  passage:
-    label: "246a"
-    part: "La forme de l'âme : l'attelage ailé"
-    text: |-
-      Aussi bien, sur son immortalité, voilà qui suffit. Pour ce qui est de sa forme, voici ce qu'il faut dire. Pour dire quelle sorte de chose c'est, il faudrait un exposé en tout point divin et fort long ; mais, dire de quoi elle a l'air, voilà qui n'excède pas les possibilités humaines. Aussi notre discours procédera-t-il de cette façon.
-  points: []
+  points:
+  - id: "platon-phedre-ame-p2b-1"
+    fragment: "1/3"
+    sentence: "« Une fois démontrée ___, on ne rougira pas d'affirmer que c'est là que réside l'être de l'âme, et que c'est bien ce en quoi consiste sa définition. »"
+    answer: "l'immortalité de ce qui se meut soi-même"
+    alt: []
+  - id: "platon-phedre-ame-p2b-2"
+    fragment: "1/3"
+    sentence: "« Une fois démontrée l'immortalité de ce qui se meut soi-même, on ne rougira pas d'affirmer que c'est là que réside ___, et que c'est bien ce en quoi consiste sa définition. »"
+    answer: "l'être de l'âme"
+    alt: []
+  - id: "platon-phedre-ame-p2b-3"
+    fragment: "1/3"
+    sentence: "« Une fois démontrée l'immortalité de ce qui se meut soi-même, on ne rougira pas d'affirmer que c'est là que réside l'être de l'âme, et que c'est bien ce en quoi consiste ___. »"
+    answer: "sa définition"
+    alt: []
+  - id: "platon-phedre-ame-p2b-4"
+    fragment: "1/3"
+    sentence: "« Une fois démontrée l'immortalité de ce qui se meut soi-même, ___, et que c'est bien ce en quoi consiste sa définition. »"
+    answer: "on ne rougira pas d'affirmer que c'est là que réside l'être de l'âme"
+    alt: []
+  - id: "platon-phedre-ame-p2b-5"
+    fragment: "2/3"
+    sentence: "« Car tout corps qui reçoit son mouvement ___ est inanimé ; mais celui qui le reçoit du dedans, de lui-même, est animé, puisque c'est en cela même que consiste la nature de l'âme. »"
+    answer: "de l'extérieur"
+    alt: []
+  - id: "platon-phedre-ame-p2b-6"
+    fragment: "2/3"
+    sentence: "« Car tout corps qui reçoit son mouvement de l'extérieur est ___ ; mais celui qui le reçoit du dedans, de lui-même, est animé, puisque c'est en cela même que consiste la nature de l'âme. »"
+    answer: "inanimé"
+    alt: []
+  - id: "platon-phedre-ame-p2b-7"
+    fragment: "2/3"
+    sentence: "« Car tout corps qui reçoit son mouvement de l'extérieur est inanimé ; mais celui qui le reçoit ___, est animé, puisque c'est en cela même que consiste la nature de l'âme. »"
+    answer: "du dedans, de lui-même"
+    alt: []
+  - id: "platon-phedre-ame-p2b-8"
+    fragment: "2/3"
+    sentence: "« Car tout corps qui reçoit son mouvement de l'extérieur est inanimé ; mais celui qui le reçoit du dedans, de lui-même, est ___ c'est en cela même que consiste la nature de l'âme. »"
+    answer: "animé, puisque"
+    alt: []
+  - id: "platon-phedre-ame-p2b-9"
+    fragment: "2/3"
+    sentence: "« Car tout corps qui reçoit son mouvement de l'extérieur est inanimé ; mais celui qui le reçoit du dedans, de lui-même, est animé, puisque c'est en cela même que consiste ___. »"
+    answer: "la nature de l'âme"
+    alt: []
+  - id: "platon-phedre-ame-p2b-10"
+    fragment: "2/3"
+    sentence: "« Car ___ ; mais celui qui le reçoit du dedans, de lui-même, est animé, puisque c'est en cela même que consiste la nature de l'âme. »"
+    answer: "tout corps qui reçoit son mouvement de l'extérieur est inanimé"
+    alt: []
+  - id: "platon-phedre-ame-p2b-11"
+    fragment: "2/3"
+    sentence: "« Car tout corps qui reçoit son mouvement de l'extérieur est inanimé ; mais ___, puisque c'est en cela même que consiste la nature de l'âme. »"
+    answer: "celui qui le reçoit du dedans, de lui-même, est animé"
+    alt: []
+  - id: "platon-phedre-ame-p2b-12"
+    fragment: "3/3"
+    sentence: "« Or, s'il en est bien ainsi, si ce qui se meut soi-même ___, il s'ensuit nécessairement que l'âme ne peut être ni quelque chose d'engendré ni quelque chose de mortel. »"
+    answer: "n'est autre chose que l'âme"
+    alt: []
+  - id: "platon-phedre-ame-p2b-13"
+    fragment: "3/3"
+    sentence: "« Or, s'il en est bien ainsi, si ce qui se meut soi-même n'est autre chose que l'âme, il s'ensuit nécessairement que l'âme ne peut être ___. »"
+    answer: "ni quelque chose d'engendré ni quelque chose de mortel"
+    alt: []
+  - id: "platon-phedre-ame-p2b-14"
+    fragment: "3/3"
+    sentence: "« Or, s'il en est bien ainsi, ___, il s'ensuit nécessairement que l'âme ne peut être ni quelque chose d'engendré ni quelque chose de mortel. »"
+    answer: "si ce qui se meut soi-même n'est autre chose que l'âme"
+    alt: []
+  - id: "platon-phedre-ame-p2b-15"
+    fragment: "3/3"
+    sentence: "« Or, s'il en est bien ainsi, si ce qui se meut soi-même n'est autre chose que l'âme, il s'ensuit nécessairement que ___. »"
+    answer: "l'âme ne peut être ni quelque chose d'engendré ni quelque chose de mortel"
+    alt: []
+  - id: "platon-phedre-ame-p2b-16"
+    sentence: "La preuve ne nomme l'**âme** qu'après avoir établi les propriétés du ___, __ce qui évite de supposer la conclusion__."
+    answer: "moteur de soi"
+    alt: ["ce qui se meut soi-même"]
+  - id: "platon-phedre-ame-p2b-17"
+    sentence: "Un corps qui reçoit son mouvement **de l'extérieur** est dit ___."
+    answer: "inanimé"
+    alt: []
+  - id: "platon-phedre-ame-p2b-18"
+    sentence: "Un corps qui reçoit son mouvement **de lui-même** est dit ___."
+    answer: "animé"
+    alt: []
+  - id: "platon-phedre-ame-p2b-19"
+    sentence: "L'automouvement constitue l'___ (*ousia*) de l'âme __et sa définition__."
+    answer: "essence"
+    alt: ["être"]
+  - id: "platon-phedre-ame-p2b-20"
+    sentence: "L'automouvement constitue l'**être** de l'âme __et sa__ ___ (*logos*)."
+    answer: "définition"
+    alt: []
+  - id: "platon-phedre-ame-p2b-21"
+    sentence: "La conclusion de la preuve est que l'âme n'est ni quelque chose d'___ __ni quelque chose de mortel__."
+    answer: "engendré"
+    alt: []
+  - id: "platon-phedre-ame-p2b-22"
+    sentence: "Pour transporter à l'âme tout ce qui vaut du moteur de soi, il faut une ___ __complète entre les deux__, et non une simple propriété."
+    answer: "identité"
+    alt: []
+  - id: "platon-phedre-ame-p2b-23"
+    sentence: "La preuve garantit la permanence d'un **principe de mouvement**, mais non à elle seule celle d'une ___ __avec ses souvenirs__."
+    answer: "conscience"
+    alt: ["personne"]
 - id: "platon-phedre-ame-p4"
   title: "L'attelage ailé et le cocher"
-  notes: ""
+  notes: |-
+    {coral}**On ne peut pas dire ce qu'est la forme de l'âme, mais on peut dire de quoi elle a l'air : un attelage ailé et son cocher.**{/coral}
+
+    **Pourquoi renoncer à dire ce qu'elle est ?** Un tel exposé serait {red}en tout point divin et fort long{/red}, tandis que dire {violet}de quoi elle a l'air{/violet} {green}n'excède pas les possibilités humaines{/green}. Le discours change de régime : après {violet}la démonstration{/violet}, {violet}l'image{/violet}. Il ne s'excuse pas de mentir, il mesure ce qu'un homme peut dire.
+
+    **Pourquoi « une puissance composée par nature » ?** __Cocher et chevaux ne sont pas ajoutés l'un à l'autre après coup__ : ils forment d'origine une seule force. Et l'image garde l'essentiel de la preuve, puisqu'un attelage est {amber}ce qui avance{/amber}.
+
+    **Que représentent-ils ?** Le texte ne le traduit pas ici. La description des chevaux (253d-e) invite à reconnaître la tripartition de la {sky}*République*{/sky} (IV) :
+
+    | Image | Fonction dans la *République* |
+    | le cocher | la raison, qui commande |
+    | le cheval beau et bon | l'ardeur (*thumos*) |
+    | le cheval contraire | le désir (*épithumia*) |
+
+    **Pourquoi les dieux ont-ils aussi des chevaux ?** {coral}La différence entre eux et nous ne tient pas à la structure mais à la qualité{/coral} : chez eux, chevaux et cochers sont {green}tous bons et de bonne race{/green} ; pour les autres vivants {red}il y a mélange{/red}. Avoir des parties n'est donc pas un mal : le mal commence avec leur {amber}discordance{/amber}.
+
+    **Pourquoi « chez nous » est-il difficile d'être cocher ?** __Le cocher commande un équipage de deux chevaux de races contraires__ : l'un seconde, l'autre résiste. La conduite devient « quelque chose de difficile et d'ingrat ». La chute future est ainsi préparée avant tout corps : {amber}__le conflit est dans l'âme elle-même__{/amber}, alors que le {sky}*Timée*{/sky} (69c-d) fait ajouter les parties inférieures au moment où l'âme reçoit un corps.
+
+    ! Le cocher n'est {red}pas toute l'âme{/red} dont les chevaux seraient le corps : {green}les trois appartiennent à l'âme{/green}.
   passage:
     label: "246a-b"
     part: "La forme de l'âme : l'attelage ailé"
     text: |-
+      Aussi bien, sur son immortalité, voilà qui suffit. Pour ce qui est de sa forme, voici ce qu'il faut dire. Pour dire quelle sorte de chose c'est, il faudrait un exposé en tout point divin et fort long ; mais, dire de quoi elle a l'air, voilà qui n'excède pas les possibilités humaines. Aussi notre discours procédera-t-il de cette façon.
+
       Il faut donc se représenter l'âme comme une puissance composée par nature d'un attelage ailé et d'un cocher. Cela étant, chez les dieux, les chevaux et les cochers sont tous bons et de bonne race, alors que, pour le reste des vivants, il y a mélange. Chez nous – premier point – celui qui commande est le cocher d'un équipage apparié ; de ces deux chevaux – second point –, l'un est beau et bon pour celui qui commande, et d'une race bonne et belle, alors que l'autre est le contraire et d'une race contraire. Dès lors, dans notre cas, c'est quelque chose de difficile et d'ingrat que d'être cocher.
-  points: []
+  points:
+  - id: "platon-phedre-ame-p4-1"
+    fragment: "1/3"
+    sentence: "« Aussi bien, ___, voilà qui suffit. Pour ce qui est de sa forme, voici ce qu'il faut dire. Pour dire quelle sorte de chose c'est, il faudrait un exposé en tout point divin et fort long ; mais, dire de quoi elle a l'air, voilà qui n'excède pas les possibilités humaines. Aussi notre discours procédera-t-il de cette façon. »"
+    answer: "sur son immortalité"
+    alt: []
+  - id: "platon-phedre-ame-p4-2"
+    fragment: "1/3"
+    sentence: "« Aussi bien, sur son immortalité, voilà qui suffit. Pour ce qui est de ___, voici ce qu'il faut dire. Pour dire quelle sorte de chose c'est, il faudrait un exposé en tout point divin et fort long ; mais, dire de quoi elle a l'air, voilà qui n'excède pas les possibilités humaines. Aussi notre discours procédera-t-il de cette façon. »"
+    answer: "sa forme"
+    alt: []
+  - id: "platon-phedre-ame-p4-3"
+    fragment: "1/3"
+    sentence: "« Aussi bien, sur son immortalité, voilà qui suffit. Pour ce qui est de sa forme, voici ce qu'il faut dire. Pour dire quelle sorte de chose c'est, il faudrait ___ ; mais, dire de quoi elle a l'air, voilà qui n'excède pas les possibilités humaines. Aussi notre discours procédera-t-il de cette façon. »"
+    answer: "un exposé en tout point divin et fort long"
+    alt: []
+  - id: "platon-phedre-ame-p4-4"
+    fragment: "1/3"
+    sentence: "« Aussi bien, sur son immortalité, voilà qui suffit. Pour ce qui est de sa forme, voici ce qu'il faut dire. Pour dire quelle sorte de chose c'est, il faudrait un exposé en tout point divin et fort long ; mais, dire ___, voilà qui n'excède pas les possibilités humaines. Aussi notre discours procédera-t-il de cette façon. »"
+    answer: "de quoi elle a l'air"
+    alt: []
+  - id: "platon-phedre-ame-p4-5"
+    fragment: "1/3"
+    sentence: "« Aussi bien, sur son immortalité, voilà qui suffit. Pour ce qui est de sa forme, voici ce qu'il faut dire. Pour dire quelle sorte de chose c'est, il faudrait un exposé en tout point divin et fort long ; mais, dire de quoi elle a l'air, voilà qui n'excède pas ___. Aussi notre discours procédera-t-il de cette façon. »"
+    answer: "les possibilités humaines"
+    alt: []
+  - id: "platon-phedre-ame-p4-6"
+    fragment: "1/3"
+    sentence: "« Aussi bien, sur son immortalité, voilà qui suffit. Pour ce qui est de sa forme, voici ce qu'il faut dire. Pour dire quelle sorte de chose c'est, il faudrait un exposé en tout point divin et fort long ; ___. Aussi notre discours procédera-t-il de cette façon. »"
+    answer: "mais, dire de quoi elle a l'air, voilà qui n'excède pas les possibilités humaines"
+    alt: []
+  - id: "platon-phedre-ame-p4-7"
+    fragment: "1/3"
+    sentence: "« Aussi bien, sur son immortalité, voilà qui suffit. Pour ce qui est de sa forme, voici ce qu'il faut dire. ___ ; mais, dire de quoi elle a l'air, voilà qui n'excède pas les possibilités humaines. Aussi notre discours procédera-t-il de cette façon. »"
+    answer: "Pour dire quelle sorte de chose c'est, il faudrait un exposé en tout point divin et fort long"
+    alt: []
+  - id: "platon-phedre-ame-p4-8"
+    fragment: "2/3"
+    sentence: "« Il faut donc se représenter l'âme comme ___ composée par nature d'un attelage ailé et d'un cocher. Cela étant, chez les dieux, les chevaux et les cochers sont tous bons et de bonne race, alors que, pour le reste des vivants, il y a mélange. »"
+    answer: "une puissance"
+    alt: []
+  - id: "platon-phedre-ame-p4-9"
+    fragment: "2/3"
+    sentence: "« Il faut donc se représenter l'âme comme une puissance composée par nature ___. Cela étant, chez les dieux, les chevaux et les cochers sont tous bons et de bonne race, alors que, pour le reste des vivants, il y a mélange. »"
+    answer: "d'un attelage ailé et d'un cocher"
+    alt: []
+  - id: "platon-phedre-ame-p4-10"
+    fragment: "2/3"
+    sentence: "« Il faut donc se représenter l'âme comme une puissance ___ d'un attelage ailé et d'un cocher. Cela étant, chez les dieux, les chevaux et les cochers sont tous bons et de bonne race, alors que, pour le reste des vivants, il y a mélange. »"
+    answer: "composée par nature"
+    alt: []
+  - id: "platon-phedre-ame-p4-11"
+    fragment: "2/3"
+    sentence: "« Il faut donc se représenter l'âme comme une puissance composée par nature d'un attelage ailé et d'un cocher. Cela étant, chez les dieux, les chevaux et les cochers sont ___, alors que, pour le reste des vivants, il y a mélange. »"
+    answer: "tous bons et de bonne race"
+    alt: []
+  - id: "platon-phedre-ame-p4-12"
+    fragment: "2/3"
+    sentence: "« Il faut donc se représenter l'âme comme une puissance composée par nature d'un attelage ailé et d'un cocher. Cela étant, chez les dieux, les chevaux et les cochers sont tous bons et de bonne race, alors que, pour le reste des vivants, ___. »"
+    answer: "il y a mélange"
+    alt: []
+  - id: "platon-phedre-ame-p4-13"
+    fragment: "2/3"
+    sentence: "« Il faut donc se représenter l'âme comme ___. Cela étant, chez les dieux, les chevaux et les cochers sont tous bons et de bonne race, alors que, pour le reste des vivants, il y a mélange. »"
+    answer: "une puissance composée par nature d'un attelage ailé et d'un cocher"
+    alt: []
+  - id: "platon-phedre-ame-p4-14"
+    fragment: "2/3"
+    sentence: "« Il faut donc se représenter l'âme comme une puissance composée par nature d'un attelage ailé et d'un cocher. Cela étant, ___, alors que, pour le reste des vivants, il y a mélange. »"
+    answer: "chez les dieux, les chevaux et les cochers sont tous bons et de bonne race"
+    alt: []
+  - id: "platon-phedre-ame-p4-15"
+    fragment: "3/3"
+    sentence: "« Chez nous – premier point – celui qui commande est ___ ; de ces deux chevaux – second point –, l'un est beau et bon pour celui qui commande, et d'une race bonne et belle, alors que l'autre est le contraire et d'une race contraire. Dès lors, dans notre cas, c'est quelque chose de difficile et d'ingrat que d'être cocher. »"
+    answer: "le cocher d'un équipage apparié"
+    alt: []
+  - id: "platon-phedre-ame-p4-16"
+    fragment: "3/3"
+    sentence: "« Chez nous – premier point – celui qui commande est le cocher d'un équipage apparié ; de ces deux chevaux – second point –, l'un est ___ pour celui qui commande, et d'une race bonne et belle, alors que l'autre est le contraire et d'une race contraire. Dès lors, dans notre cas, c'est quelque chose de difficile et d'ingrat que d'être cocher. »"
+    answer: "beau et bon"
+    alt: []
+  - id: "platon-phedre-ame-p4-17"
+    fragment: "3/3"
+    sentence: "« Chez nous – premier point – celui qui commande est le cocher d'un équipage apparié ; de ces deux chevaux – second point –, l'un est beau et bon pour celui qui commande, et d'une race bonne et belle, alors que l'autre est ___. Dès lors, dans notre cas, c'est quelque chose de difficile et d'ingrat que d'être cocher. »"
+    answer: "le contraire et d'une race contraire"
+    alt: []
+  - id: "platon-phedre-ame-p4-18"
+    fragment: "3/3"
+    sentence: "« Chez nous – premier point – celui qui commande est le cocher d'un équipage apparié ; de ces deux chevaux – second point –, l'un est beau et bon pour celui qui commande, et d'une race bonne et belle, alors que l'autre est le contraire et d'une race contraire. Dès lors, dans notre cas, c'est quelque chose de ___ que d'être cocher. »"
+    answer: "difficile et d'ingrat"
+    alt: []
+  - id: "platon-phedre-ame-p4-19"
+    fragment: "3/3"
+    sentence: "« Chez nous – premier point – ___ ; de ces deux chevaux – second point –, l'un est beau et bon pour celui qui commande, et d'une race bonne et belle, alors que l'autre est le contraire et d'une race contraire. Dès lors, dans notre cas, c'est quelque chose de difficile et d'ingrat que d'être cocher. »"
+    answer: "celui qui commande est le cocher d'un équipage apparié"
+    alt: []
+  - id: "platon-phedre-ame-p4-20"
+    fragment: "3/3"
+    sentence: "« Chez nous – premier point – celui qui commande est le cocher d'un équipage apparié ; de ces deux chevaux – second point –, l'un est beau et bon pour celui qui commande, et d'une race bonne et belle, alors que l'autre est le contraire et d'une race contraire. ___. »"
+    answer: "Dès lors, dans notre cas, c'est quelque chose de difficile et d'ingrat que d'être cocher"
+    alt: []
+  - id: "platon-phedre-ame-p4-21"
+    sentence: "Dire ce qu'est la **forme** de l'âme exigerait un exposé ___ __et fort long__."
+    answer: "divin"
+    alt: []
+  - id: "platon-phedre-ame-p4-22"
+    sentence: "Faute de dire ce qu'est l'âme, Socrate dit ___, __ce qui reste à la portée d'un homme__."
+    answer: "de quoi elle a l'air"
+    alt: ["à quoi elle ressemble"]
+  - id: "platon-phedre-ame-p4-23"
+    sentence: "En 246a, le discours passe de la ___ à l'**image**."
+    answer: "démonstration"
+    alt: []
+  - id: "platon-phedre-ame-p4-24"
+    sentence: "L'âme se représente comme une **puissance** composée par nature d'un ___ et d'un cocher."
+    answer: "attelage ailé"
+    alt: []
+  - id: "platon-phedre-ame-p4-25"
+    sentence: "L'âme se représente comme une **puissance** composée par nature d'un attelage ailé et d'un ___."
+    answer: "cocher"
+    alt: []
+  - id: "platon-phedre-ame-p4-26"
+    sentence: "Dans la tripartition que l'image rappelle, le **cocher** répond à la ___."
+    answer: "raison"
+    alt: []
+  - id: "platon-phedre-ame-p4-27"
+    sentence: "Dans la tripartition que l'image rappelle, le cheval **beau et bon** répond à l'___ (*thumos*)."
+    answer: "ardeur"
+    alt: ["thumos", "cœur"]
+  - id: "platon-phedre-ame-p4-28"
+    sentence: "Dans la tripartition que l'image rappelle, le **mauvais** cheval répond au ___ (*épithumia*)."
+    answer: "désir"
+    alt: ["appétit"]
+  - id: "platon-phedre-ame-p4-29"
+    sentence: "La tripartition de l'âme que rappelle l'attelage est exposée au livre ___ de la *République*."
+    answer: "IV"
+    alt: ["4"]
+  - id: "platon-phedre-ame-p4-30"
+    sentence: "La tripartition de l'âme que rappelle l'attelage est exposée au livre IV de la ___."
+    answer: "*République*"
+    alt: ["République"]
+  - id: "platon-phedre-ame-p4-31"
+    sentence: "Chez les **dieux**, qui ont eux aussi des chevaux, la différence avec nous ne tient pas à la ___ __de l'âme__ mais à la qualité de ses éléments."
+    answer: "structure"
+    alt: []
+  - id: "platon-phedre-ame-p4-32"
+    sentence: "Chez les **dieux**, la différence avec nous tient à ce que cochers et chevaux sont tous ___."
+    answer: "bons"
+    alt: []
+  - id: "platon-phedre-ame-p4-33"
+    sentence: "Il est **difficile** d'être cocher chez nous parce que les deux chevaux sont de races ___."
+    answer: "contraires"
+    alt: []
+  - id: "platon-phedre-ame-p4-34"
+    sentence: "Dans le *Phèdre*, le conflit des parties est dans l'âme **avant** tout ___, __à la différence du récit du *Timée*__ (69c-d)."
+    answer: "corps"
+    alt: []
 - id: "platon-phedre-ame-p5"
   title: "L'âme parfaite et l'âme qui perd ses ailes"
-  notes: ""
+  notes: |-
+    {coral}**Toute âme prend soin de l'inanimé ; selon qu'elle garde ou perd ses ailes, elle gouverne le monde ou s'attache à un corps.**{/coral}
+
+    **Pourquoi poser maintenant la question du mortel et de l'immortel ?** On vient de prouver que toute âme est immortelle. __D'où vient alors qu'on appelle certains vivants mortels ?__ La preuve rend la mort énigmatique : il faut l'expliquer sans retirer à l'âme son immortalité.
+
+    **Pourquoi l'âme a-t-elle « charge de tout ce qui est inanimé » ?** parce que {amber}__l'inanimé ne se meut pas de lui-même__{/amber} : sans une âme qui le meuve, il resterait inerte. La {violet}priorité de l'âme sur le corps{/violet} est la traduction cosmique de la preuve. L'âme circule ainsi dans tout le ciel « tantôt une forme tantôt une autre » : une même nature, des conditions diverses.
+
+    **Deux conditions.**
+
+    | Condition | Mouvement | Fonction |
+    | parfaite et ailée | chemine dans les hauteurs | administre le monde entier |
+    | privée de ses ailes | est entraînée jusqu'à s'agripper à du solide | habite un corps de terre |
+
+    **Pourquoi des ailes ?** L'aile est ce qui {green}porte vers le haut{/green} ; la perdre, c'est {red}tomber{/red}. L'âme déchue ne s'arrête que lorsqu'elle {amber}rencontre une résistance{/amber}, « quelque chose de solide ».
+
+    **Pourquoi le corps « semble » se mouvoir de sa propre initiative ?** {coral}__Le mouvement qu'on lui voit vient de la puissance de l'âme__{/coral}. L'apparence trompe : un corps animé paraît se mouvoir lui-même, mais le moteur de soi, c'est l'âme en lui.
+
+    ! La chute ne fait {red}pas perdre à l'âme son pouvoir de mouvoir{/red} : même déchue, elle continue de {green}mouvoir le corps{/green} qu'elle habite. Ce qu'elle perd, ce sont ses ailes, avec la hauteur et le gouvernement du tout.
   passage:
     label: "246b-d"
     part: "Mortel et immortel"
     text: |-
       Comment, dans ces conditions, se fait-il que l'être vivant soit qualifié de mortel et d'immortel ? Voilà ce qu'il faut tenter d'expliquer. Tout ce qui est âme a charge de tout ce qui est inanimé ; or, l'âme circule à travers la totalité du ciel, venant à y revêtir tantôt une forme tantôt une autre. C'est ainsi que, quand elle est parfaite et ailée, elle chemine dans les hauteurs et administre le monde entier ; quand, en revanche, elle a perdu ses ailes, elle est entraînée jusqu'à ce qu'elle se soit agrippée à quelque chose de solide ; là, elle établit sa demeure, elle prend un corps de terre qui semble se mouvoir de sa propre initiative grâce à la puissance qui appartient à l'âme.
-  points: []
+  points:
+  - id: "platon-phedre-ame-p5-1"
+    fragment: "1/2"
+    sentence: "« Comment, dans ces conditions, se fait-il que l'être vivant soit qualifié de ___ ? Voilà ce qu'il faut tenter d'expliquer. Tout ce qui est âme a charge de tout ce qui est inanimé ; or, l'âme circule à travers la totalité du ciel, venant à y revêtir tantôt une forme tantôt une autre. »"
+    answer: "mortel et d'immortel"
+    alt: []
+  - id: "platon-phedre-ame-p5-2"
+    fragment: "1/2"
+    sentence: "« Comment, dans ces conditions, se fait-il que l'être vivant soit qualifié de mortel et d'immortel ? Voilà ce qu'il faut tenter d'expliquer. Tout ce qui est âme ___ ; or, l'âme circule à travers la totalité du ciel, venant à y revêtir tantôt une forme tantôt une autre. »"
+    answer: "a charge de tout ce qui est inanimé"
+    alt: []
+  - id: "platon-phedre-ame-p5-3"
+    fragment: "1/2"
+    sentence: "« Comment, dans ces conditions, se fait-il que l'être vivant soit qualifié de mortel et d'immortel ? Voilà ce qu'il faut tenter d'expliquer. Tout ce qui est âme a charge de tout ce qui est inanimé ; or, l'âme circule à travers ___, venant à y revêtir tantôt une forme tantôt une autre. »"
+    answer: "la totalité du ciel"
+    alt: []
+  - id: "platon-phedre-ame-p5-4"
+    fragment: "1/2"
+    sentence: "« Comment, dans ces conditions, se fait-il que l'être vivant soit qualifié de mortel et d'immortel ? Voilà ce qu'il faut tenter d'expliquer. Tout ce qui est âme a charge de tout ce qui est inanimé ; or, l'âme circule à travers la totalité du ciel, venant à y revêtir ___. »"
+    answer: "tantôt une forme tantôt une autre"
+    alt: []
+  - id: "platon-phedre-ame-p5-5"
+    fragment: "1/2"
+    sentence: "« Comment, dans ces conditions, se fait-il que l'être vivant soit qualifié de mortel et d'immortel ? Voilà ce qu'il faut tenter d'expliquer. ___ ; or, l'âme circule à travers la totalité du ciel, venant à y revêtir tantôt une forme tantôt une autre. »"
+    answer: "Tout ce qui est âme a charge de tout ce qui est inanimé"
+    alt: []
+  - id: "platon-phedre-ame-p5-6"
+    fragment: "1/2"
+    sentence: "« Comment, dans ces conditions, se fait-il que l'être vivant soit qualifié de mortel et d'immortel ? Voilà ce qu'il faut tenter d'expliquer. Tout ce qui est âme a charge de tout ce qui est inanimé ; or, ___. »"
+    answer: "l'âme circule à travers la totalité du ciel, venant à y revêtir tantôt une forme tantôt une autre"
+    alt: []
+  - id: "platon-phedre-ame-p5-7"
+    fragment: "2/2"
+    sentence: "« C'est ainsi que, quand elle est ___, elle chemine dans les hauteurs et administre le monde entier ; quand, en revanche, elle a perdu ses ailes, elle est entraînée jusqu'à ce qu'elle se soit agrippée à quelque chose de solide ; là, elle établit sa demeure, elle prend un corps de terre qui semble se mouvoir de sa propre initiative grâce à la puissance qui appartient à l'âme. »"
+    answer: "parfaite et ailée"
+    alt: []
+  - id: "platon-phedre-ame-p5-8"
+    fragment: "2/2"
+    sentence: "« C'est ainsi que, quand elle est parfaite et ailée, ___ ; quand, en revanche, elle a perdu ses ailes, elle est entraînée jusqu'à ce qu'elle se soit agrippée à quelque chose de solide ; là, elle établit sa demeure, elle prend un corps de terre qui semble se mouvoir de sa propre initiative grâce à la puissance qui appartient à l'âme. »"
+    answer: "elle chemine dans les hauteurs et administre le monde entier"
+    alt: []
+  - id: "platon-phedre-ame-p5-9"
+    fragment: "2/2"
+    sentence: "« C'est ainsi que, quand elle est parfaite et ailée, elle chemine dans les hauteurs et administre le monde entier ; quand, en revanche, elle a ___, elle est entraînée jusqu'à ce qu'elle se soit agrippée à quelque chose de solide ; là, elle établit sa demeure, elle prend un corps de terre qui semble se mouvoir de sa propre initiative grâce à la puissance qui appartient à l'âme. »"
+    answer: "perdu ses ailes"
+    alt: []
+  - id: "platon-phedre-ame-p5-10"
+    fragment: "2/2"
+    sentence: "« C'est ainsi que, quand elle est parfaite et ailée, elle chemine dans les hauteurs et administre le monde entier ; quand, en revanche, elle a perdu ses ailes, elle est entraînée jusqu'à ce qu'elle se soit ___ ; là, elle établit sa demeure, elle prend un corps de terre qui semble se mouvoir de sa propre initiative grâce à la puissance qui appartient à l'âme. »"
+    answer: "agrippée à quelque chose de solide"
+    alt: []
+  - id: "platon-phedre-ame-p5-11"
+    fragment: "2/2"
+    sentence: "« C'est ainsi que, quand elle est parfaite et ailée, elle chemine dans les hauteurs et administre le monde entier ; quand, en revanche, elle a perdu ses ailes, elle est entraînée jusqu'à ce qu'elle se soit agrippée à quelque chose de solide ; là, elle établit sa demeure, elle prend ___ qui semble se mouvoir de sa propre initiative grâce à la puissance qui appartient à l'âme. »"
+    answer: "un corps de terre"
+    alt: []
+  - id: "platon-phedre-ame-p5-12"
+    fragment: "2/2"
+    sentence: "« C'est ainsi que, quand elle est parfaite et ailée, elle chemine dans les hauteurs et administre le monde entier ; quand, en revanche, elle a perdu ses ailes, elle est entraînée jusqu'à ce qu'elle se soit agrippée à quelque chose de solide ; là, elle établit sa demeure, elle prend un corps de terre ___ grâce à la puissance qui appartient à l'âme. »"
+    answer: "qui semble se mouvoir de sa propre initiative"
+    alt: []
+  - id: "platon-phedre-ame-p5-13"
+    fragment: "2/2"
+    sentence: "« C'est ainsi que, quand elle est parfaite et ailée, elle chemine dans les hauteurs et administre le monde entier ; quand, en revanche, elle a perdu ses ailes, elle est entraînée jusqu'à ce qu'elle se soit agrippée à quelque chose de solide ; là, elle établit sa demeure, elle prend un corps de terre qui semble se mouvoir de sa propre initiative ___. »"
+    answer: "grâce à la puissance qui appartient à l'âme"
+    alt: []
+  - id: "platon-phedre-ame-p5-14"
+    fragment: "2/2"
+    sentence: "« C'est ainsi que, ___ ; quand, en revanche, elle a perdu ses ailes, elle est entraînée jusqu'à ce qu'elle se soit agrippée à quelque chose de solide ; là, elle établit sa demeure, elle prend un corps de terre qui semble se mouvoir de sa propre initiative grâce à la puissance qui appartient à l'âme. »"
+    answer: "quand elle est parfaite et ailée, elle chemine dans les hauteurs et administre le monde entier"
+    alt: []
+  - id: "platon-phedre-ame-p5-15"
+    fragment: "2/2"
+    sentence: "« C'est ainsi que, quand elle est parfaite et ailée, elle chemine dans les hauteurs et administre le monde entier ; ___ ; là, elle établit sa demeure, elle prend un corps de terre qui semble se mouvoir de sa propre initiative grâce à la puissance qui appartient à l'âme. »"
+    answer: "quand, en revanche, elle a perdu ses ailes, elle est entraînée jusqu'à ce qu'elle se soit agrippée à quelque chose de solide"
+    alt: []
+  - id: "platon-phedre-ame-p5-16"
+    sentence: "La preuve de l'immortalité de l'âme oblige à expliquer pourquoi un vivant est dit ___."
+    answer: "mortel"
+    alt: []
+  - id: "platon-phedre-ame-p5-17"
+    sentence: "Toute âme a la charge de tout ce qui est ___."
+    answer: "inanimé"
+    alt: []
+  - id: "platon-phedre-ame-p5-18"
+    sentence: "L'âme a charge de l'inanimé parce que celui-ci ne ___ pas __de lui-même__."
+    answer: "se meut"
+    alt: []
+  - id: "platon-phedre-ame-p5-19"
+    sentence: "L'âme **parfaite et ailée** chemine dans les hauteurs et ___ __le monde entier__."
+    answer: "administre"
+    alt: []
+  - id: "platon-phedre-ame-p5-20"
+    sentence: "L'âme qui a perdu ses ___ est entraînée __jusqu'à s'agripper à quelque chose de solide__."
+    answer: "ailes"
+    alt: []
+  - id: "platon-phedre-ame-p5-21"
+    sentence: "L'âme déchue établit sa demeure dans un corps ___."
+    answer: "de terre"
+    alt: ["terrestre"]
+  - id: "platon-phedre-ame-p5-22"
+    sentence: "Le corps terrestre **semble** se mouvoir de lui-même, mais son mouvement vient de la puissance de ___."
+    answer: "l'âme"
+    alt: ["âme"]
 - id: "platon-phedre-ame-p5b"
   title: "Le vivant mortel et le vivant immortel"
-  notes: ""
+  notes: |-
+    {coral}**« Mortel » ne qualifie pas l'âme, mais l'ensemble qu'elle forme avec un corps.**{/coral}
+
+    **Pourquoi appeler « vivant » un ensemble ?** __Le vivant, c'est une âme et un corps fixé à elle__. Remarquons l'ordre : {amber}c'est le corps qui est fixé à l'âme{/amber}, principe de l'assemblage. Un assemblage peut se défaire : voilà pourquoi il reçoit le nom de {violet}mortel{/violet}, sans que l'âme, qui n'est pas composée d'âme et de corps, périsse.
+
+    | Vivant | Composition | Statut du discours |
+    | mortel | une âme et un corps fixé à elle, un temps | on peut en rendre compte |
+    | immortel | une âme et un corps unis pour toujours | on se le représente sans le connaître |
+
+    **Pourquoi le dieu « vivant immortel » ne se démontre-t-il pas ?** « il n'est aucun discours argumenté qui permette d'en rendre compte rationnellement » : nous n'en avons {red}ni vision ni connaissance suffisante{/red}. Nous {violet}nous forgeons une représentation{/violet}, sur le modèle du seul vivant que nous voyons, en supposant que son union ne se défait jamais.
+
+    **Pourquoi cette réserve après une preuve si assurée ?** La preuve portait sur {green}l'âme{/green}, dont la définition suffit à établir l'immortalité. Le {amber}corps éternel des dieux{/amber} n'en découle pas. {sky}Hackforth{/sky} et {sky}Nicholson{/sky} lisent ici une mise à distance de l'image que l'on se fait ordinairement des dieux.
+
+    **La clôture.** « qu'il en soit et qu'on en parle comme il plaît à la divinité » : formule de piété, qui renonce à trancher et laisse la voie libre au récit de la chute (246d).
+
+    ! Le texte ne dit {red}pas que les dieux n'existent pas{/red} ni que l'âme humaine meurt avec le corps : il distingue {green}ce qu'on démontre{/green} de {amber}ce qu'on se figure{/amber}.
   passage:
     label: "246b-d"
     part: "Mortel et immortel"
     text: |-
       Ce qu'on appelle “vivant”, c'est cet ensemble, une âme et un corps fixé à elle, ensemble qui a reçu le nom de “mortel”. Quant au qualificatif “immortel”, il n'est aucun discours argumenté qui permette d'en rendre compte rationnellement ; il n'en reste pas moins que, sans en avoir une vision ou une connaissance suffisante, nous nous forgeons une représentation du divin : c'est un vivant immortel, qui a une âme, qui a un corps, tous deux naturellement unis pour toujours. Mais, sur ce point, qu'il en soit et qu'on en parle comme il plaît à la divinité.
-  points: []
+  points:
+  - id: "platon-phedre-ame-p5b-1"
+    fragment: "1/2"
+    sentence: "« Ce qu'on appelle “vivant”, c'est cet ensemble, ___, ensemble qui a reçu le nom de “mortel”. »"
+    answer: "une âme et un corps fixé à elle"
+    alt: []
+  - id: "platon-phedre-ame-p5b-2"
+    fragment: "1/2"
+    sentence: "« Ce qu'on appelle “vivant”, c'est ___, une âme et un corps fixé à elle, ensemble qui a reçu le nom de “mortel”. »"
+    answer: "cet ensemble"
+    alt: []
+  - id: "platon-phedre-ame-p5b-3"
+    fragment: "1/2"
+    sentence: "« Ce qu'on appelle “vivant”, c'est cet ensemble, une âme et un corps fixé à elle, ensemble qui a reçu le nom de “___”. »"
+    answer: "mortel"
+    alt: []
+  - id: "platon-phedre-ame-p5b-4"
+    fragment: "1/2"
+    sentence: "« ___, ensemble qui a reçu le nom de “mortel”. »"
+    answer: "Ce qu'on appelle “vivant”, c'est cet ensemble, une âme et un corps fixé à elle"
+    alt: []
+  - id: "platon-phedre-ame-p5b-5"
+    fragment: "2/2"
+    sentence: "« Quant au qualificatif “immortel”, il n'est ___ qui permette d'en rendre compte rationnellement ; il n'en reste pas moins que, sans en avoir une vision ou une connaissance suffisante, nous nous forgeons une représentation du divin : c'est un vivant immortel, qui a une âme, qui a un corps, tous deux naturellement unis pour toujours. Mais, sur ce point, qu'il en soit et qu'on en parle comme il plaît à la divinité. »"
+    answer: "aucun discours argumenté"
+    alt: []
+  - id: "platon-phedre-ame-p5b-6"
+    fragment: "2/2"
+    sentence: "« Quant au qualificatif “immortel”, il n'est aucun discours argumenté qui permette d'en rendre compte rationnellement ; il n'en reste pas moins que, sans en avoir une vision ou une connaissance suffisante, ___ : c'est un vivant immortel, qui a une âme, qui a un corps, tous deux naturellement unis pour toujours. Mais, sur ce point, qu'il en soit et qu'on en parle comme il plaît à la divinité. »"
+    answer: "nous nous forgeons une représentation du divin"
+    alt: []
+  - id: "platon-phedre-ame-p5b-7"
+    fragment: "2/2"
+    sentence: "« Quant au qualificatif “immortel”, il n'est aucun discours argumenté qui permette d'en rendre compte rationnellement ; il n'en reste pas moins que, sans en avoir une vision ou une connaissance suffisante, nous nous forgeons une représentation du divin : c'est ___, qui a une âme, qui a un corps, tous deux naturellement unis pour toujours. Mais, sur ce point, qu'il en soit et qu'on en parle comme il plaît à la divinité. »"
+    answer: "un vivant immortel"
+    alt: []
+  - id: "platon-phedre-ame-p5b-8"
+    fragment: "2/2"
+    sentence: "« Quant au qualificatif “immortel”, il n'est aucun discours argumenté qui permette d'en rendre compte rationnellement ; il n'en reste pas moins que, sans en avoir une vision ou une connaissance suffisante, nous nous forgeons une représentation du divin : c'est un vivant immortel, qui a une âme, qui a un corps, tous deux ___. Mais, sur ce point, qu'il en soit et qu'on en parle comme il plaît à la divinité. »"
+    answer: "naturellement unis pour toujours"
+    alt: []
+  - id: "platon-phedre-ame-p5b-9"
+    fragment: "2/2"
+    sentence: "« Quant au qualificatif “immortel”, il n'est aucun discours argumenté qui permette d'en rendre compte rationnellement ; il n'en reste pas moins que, sans en avoir une vision ou une connaissance suffisante, nous nous forgeons une représentation du divin : c'est un vivant immortel, qui a une âme, qui a un corps, tous deux naturellement unis pour toujours. Mais, sur ce point, qu'il en soit et qu'on en parle ___. »"
+    answer: "comme il plaît à la divinité"
+    alt: []
+  - id: "platon-phedre-ame-p5b-10"
+    fragment: "2/2"
+    sentence: "« Quant au qualificatif “immortel”, il n'est aucun discours argumenté qui permette d'en rendre compte rationnellement ; il n'en reste pas moins que, ___, nous nous forgeons une représentation du divin : c'est un vivant immortel, qui a une âme, qui a un corps, tous deux naturellement unis pour toujours. Mais, sur ce point, qu'il en soit et qu'on en parle comme il plaît à la divinité. »"
+    answer: "sans en avoir une vision ou une connaissance suffisante"
+    alt: []
+  - id: "platon-phedre-ame-p5b-11"
+    fragment: "2/2"
+    sentence: "« Quant au qualificatif “immortel”, il n'est aucun discours argumenté qui permette d'en rendre compte rationnellement ; il n'en reste pas moins que, sans en avoir une vision ou une connaissance suffisante, nous nous forgeons une représentation du divin : ___. Mais, sur ce point, qu'il en soit et qu'on en parle comme il plaît à la divinité. »"
+    answer: "c'est un vivant immortel, qui a une âme, qui a un corps, tous deux naturellement unis pour toujours"
+    alt: []
+  - id: "platon-phedre-ame-p5b-12"
+    fragment: "2/2"
+    sentence: "« Quant au qualificatif “immortel”, ___ ; il n'en reste pas moins que, sans en avoir une vision ou une connaissance suffisante, nous nous forgeons une représentation du divin : c'est un vivant immortel, qui a une âme, qui a un corps, tous deux naturellement unis pour toujours. Mais, sur ce point, qu'il en soit et qu'on en parle comme il plaît à la divinité. »"
+    answer: "il n'est aucun discours argumenté qui permette d'en rendre compte rationnellement"
+    alt: []
+  - id: "platon-phedre-ame-p5b-13"
+    sentence: "Le **vivant** est l'ensemble formé par une âme et __un__ ___ __fixé à elle__."
+    answer: "corps"
+    alt: []
+  - id: "platon-phedre-ame-p5b-14"
+    sentence: "Le nom de ___ qualifie l'**ensemble** de l'âme et du corps, __non l'âme seule__."
+    answer: "mortel"
+    alt: []
+  - id: "platon-phedre-ame-p5b-15"
+    sentence: "Le qualificatif **immortel**, appliqué au dieu, ne repose sur aucun discours ___."
+    answer: "argumenté"
+    alt: ["rationnel"]
+  - id: "platon-phedre-ame-p5b-16"
+    sentence: "Faute de voir ou de connaître suffisamment le divin, nous nous en forgeons une ___."
+    answer: "représentation"
+    alt: []
+  - id: "platon-phedre-ame-p5b-17"
+    sentence: "Nous nous représentons le dieu comme un ___, __doté d'une âme et d'un corps__."
+    answer: "vivant immortel"
+    alt: []
+  - id: "platon-phedre-ame-p5b-18"
+    sentence: "Dans le dieu tel que nous nous le représentons, âme et corps sont unis ___."
+    answer: "pour toujours"
+    alt: []
+  - id: "platon-phedre-ame-p5b-19"
+    sentence: "La réserve sur le dieu distingue ce qu'on **démontre** de l'âme et ce qu'on ___ des dieux."
+    answer: "se figure"
+    alt: ["se représente"]
+- id: "platon-phedre-ame-o1"
+  title: "La vie comme mouvement de soi, et ses critiques"
+  notes: |-
+    **Le passage donne une définition de la vie** : {coral}vivre, c'est avoir en soi le principe de son mouvement{/coral}. Elle distingue l'inanimé de l'animé, fait de l'âme la source de tout devenir, et rend la mort propre au {violet}composé{/violet} d'âme et de corps.
+
+    **D'où vient l'argument ?** Selon {sky}Aristote{/sky} (*De l'âme*, I, 2), {sky}**Alcméon de Crotone**{/sky} tenait déjà l'âme pour immortelle parce qu'elle se meut toujours, comme les êtres divins.
+
+    | Texte | Ce qu'il dit de l'âme | Rapport au *Phèdre* |
+    | *Phédon*, 105c-107a | elle apporte la vie et ne peut recevoir la mort | autre preuve, par les Formes |
+    | *Timée*, 34b-35a et 41d | le démiurge la fabrique | tension avec une âme inengendrée |
+    | *Lois*, X, 895e-896a | elle est le mouvement capable de se mouvoir lui-même | même définition |
+
+    **La difficulté du *Timée*.** Comment une âme {red}fabriquée{/red} serait-elle {green}sans naissance{/green} ? Une lecture prend le récit de fabrication au sens littéral et conclut à un désaccord ; une autre n'y voit qu'une manière d'exposer, dans le temps, une {amber}dépendance causale{/amber} sans commencement.
+
+    **La critique d'Aristote.** {red}Rien ne peut se mouvoir tout entier par soi.{/red} Dans un prétendu moteur de soi, la *Physique* (VIII, 5) distingue {amber}__une partie qui meut sans être mue et une partie mue__{/amber} : sinon la même chose serait en même temps, sous le même rapport, en acte et en puissance. Le premier moteur sera donc {green}immobile{/green}. Quant à l'âme, le traité *De l'âme* (I) soutient qu'elle n'est mue que {violet}par accident{/violet}, avec le corps, et qu'il vaut mieux dire que {coral}l'homme apprend et pense par son âme{/coral} (I, 4).
+
+    ! Aristote ne nie {red}pas que l'âme soit cause du mouvement du vivant{/red} : il refuse qu'elle le soit {green}en se mouvant elle-même{/green}.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "platon-phedre-ame-o1-1"
+    sentence: "Le *Phèdre* définit la vie par la possession en soi du principe de son ___."
+    answer: "mouvement"
+    alt: []
+  - id: "platon-phedre-ame-o1-2"
+    sentence: "Selon Aristote, ___ tenait déjà l'âme pour __**immortelle** parce qu'elle se meut toujours__."
+    answer: "Alcméon de Crotone"
+    alt: ["Alcméon"]
+  - id: "platon-phedre-ame-o1-3"
+    sentence: "Dans le ___, le dernier argument établit que l'âme __apporte la vie et **ne peut recevoir la mort**__."
+    answer: "*Phédon*"
+    alt: ["Phédon"]
+  - id: "platon-phedre-ame-o1-4"
+    sentence: "La thèse d'une âme **inengendrée** est en tension avec le ___, __où le démiurge fabrique l'âme__."
+    answer: "*Timée*"
+    alt: ["Timée"]
+  - id: "platon-phedre-ame-o1-5"
+    sentence: "La définition de l'âme comme **mouvement capable de se mouvoir lui-même** reparaît au livre X des ___."
+    answer: "*Lois*"
+    alt: ["Lois"]
+  - id: "platon-phedre-ame-o1-6"
+    sentence: "Contre l'automouvement, Aristote distingue dans tout moteur de soi une partie qui meut sans être ___ et une partie mue."
+    answer: "mue"
+    alt: []
+  - id: "platon-phedre-ame-o1-7"
+    sentence: "Pour Aristote, un être qui se mouvrait **tout entier** serait à la fois, sous le même rapport, en ___ et en puissance."
+    answer: "acte"
+    alt: []
+  - id: "platon-phedre-ame-o1-8"
+    sentence: "Pour Aristote, un être qui se mouvrait **tout entier** serait à la fois, sous le même rapport, en acte et en ___."
+    answer: "puissance"
+    alt: []
+  - id: "platon-phedre-ame-o1-9"
+    sentence: "Chez Aristote, le **premier moteur** n'est pas un moteur de soi : il est ___."
+    answer: "immobile"
+    alt: []
+  - id: "platon-phedre-ame-o1-10"
+    sentence: "Pour Aristote, l'âme n'est mue que par ___, __avec le corps__."
+    answer: "accident"
+    alt: []
