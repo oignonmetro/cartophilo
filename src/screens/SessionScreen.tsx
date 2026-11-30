@@ -649,14 +649,6 @@ function SessionRunner({
       <main className="flex min-h-0 flex-1 flex-col overflow-y-auto px-4 pb-6 md:pb-10">
         {(origin || rappel || deferrable || onSkipAside) && (
           <div className="mb-2 flex min-h-6 flex-wrap items-center gap-x-2 gap-y-1">
-            {origin && (
-              <p
-                className="min-w-40 flex-1 truncate text-xs font-bold text-ink-faint"
-                title={`${origin.unit} · ${origin.lesson}`}
-              >
-                {origin.unit !== origin.lesson ? `${origin.unit} · ${origin.lesson}` : origin.lesson}
-              </p>
-            )}
             {rappel && (
               <button
                 type="button"
@@ -668,18 +660,26 @@ function SessionRunner({
                   setRappelFor(current.id)
                 }}
                 title="Rouvrir le rappel de la leçon, au passage d'où sort cette carte"
-                className="ml-auto flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-xs font-extrabold text-ink-faint transition-colors hover:bg-ink/5 hover:text-ink-soft"
+                className="flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-xs font-extrabold text-ink-faint transition-colors hover:bg-ink/5 hover:text-ink-soft"
               >
                 <BookIcon size={14} />
                 Voir le rappel
               </button>
+            )}
+            {origin && (
+              <p
+                className="order-last min-w-0 basis-full truncate sm:order-none sm:basis-0 sm:grow text-xs font-bold text-ink-faint"
+                title={`${origin.unit} · ${origin.lesson}`}
+              >
+                {origin.unit !== origin.lesson ? `${origin.unit} · ${origin.lesson}` : origin.lesson}
+              </p>
             )}
             {deferrable && (
               <button
                 type="button"
                 onClick={() => defer(current)}
                 title="Revoir plus tard : cette carte attendra le rattrapage, à la fin de l'unité"
-                className={`${rappel ? '' : 'ml-auto '}flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-xs font-extrabold text-ink-faint transition-colors hover:bg-ink/5 hover:text-ink-soft`}
+                className={`ml-auto flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-xs font-extrabold text-ink-faint transition-colors hover:bg-ink/5 hover:text-ink-soft`}
               >
                 <ClockIcon size={14} />
                 Revoir plus tard
@@ -690,7 +690,7 @@ function SessionRunner({
                 type="button"
                 onClick={onSkipAside}
                 title="Revoir plus tard toute la parenthèse : ses leçons, de celle-ci à la dernière, attendront le rattrapage, à la fin de l'unité"
-                className={`${rappel || deferrable ? '' : 'ml-auto '}flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-xs font-extrabold text-ink-faint transition-colors hover:bg-ink/5 hover:text-ink-soft`}
+                className={`${deferrable ? '' : 'ml-auto '}flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-xs font-extrabold text-ink-faint transition-colors hover:bg-ink/5 hover:text-ink-soft`}
               >
                 <span className="inline-flex rotate-180">
                   <ChevronLeftIcon size={14} />
