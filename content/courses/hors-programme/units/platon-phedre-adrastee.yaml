@@ -1,5 +1,7 @@
 # Unité de texte (voir content/textes.md) : Platon, Phèdre, 248c-249d,
-# traduction L. Brisson (GF). Découpage seul : rappels et cartes à écrire.
+# traduction L. Brisson (GF). Rappels écrits d'après l'analyse du texte et le
+# notebook NotebookLM « Platon, le Phédon et le Phèdre » (Hackforth, Nicholson,
+# Price, D. Scott), recoupé ; les rappels sont à relire.
 # Deux coquilles de l'édition corrigées dans le passage (245c-250c) : « excède
 # pas » (246a), point-virgule avant « à la septième » (248e).
 
@@ -11,84 +13,1113 @@ color: "green"
 group: "Platon : le Phèdre"
 depth: "normale"
 lessons:
+- id: "platon-phedre-adrastee-i1"
+  title: "Le passage, sa place et son plan"
+  notes: |-
+    **La mêlée céleste a montré des âmes qui s'éloignent sans avoir vu la réalité.** Le passage dit {amber}**ce qu'il advient d'elles**{/amber}, selon quelle loi elles tombent, et comment la vie humaine garde la trace de ce qu'elles ont vu.
+
+    | Mouvement | Lieu | Ce qui s'y joue |
+    | énoncer la loi de la chute et classer les vies | 248c-e | La première incarnation est humaine, et son rang répond à la vérité entrevue. |
+    | régler le cycle des renaissances | 248e-249b | La justice des vies, le jugement et le choix décident des retours, le philosophe s'échappant le premier. |
+    | expliquer la pensée humaine par la réminiscence | 249b-d | Saisir une unité à travers les sensations, c'est se souvenir, et le philosophe qui s'y tient passe pour fou. |
+
+    **La question.** {amber}Si toutes les âmes sont immortelles et ont une même structure, d'où vient l'inégalité des vies humaines, et que reste-t-il en elles de leur origine ?{/amber}
+
+    {coral}**La place d'un homme tient à ce que son âme a vu ; sa destinée tient ensuite à la justice de sa conduite ; et son pouvoir de penser est un souvenir.**{/coral}
+
+    __Comment tenir ensemble une loi à laquelle on n'échappe pas et des vies que chacun choisit ?__
+
+    ! Le récit n'est {red}pas une sociologie des métiers{/red} : il ordonne les vies d'après {green}leur rapport à la vérité{/green}.
+  passage:
+    label: "Introduction"
+  points:
+  - id: "platon-phedre-adrastee-i1-1"
+    sentence: "Le passage de 248c-249d dit ce qu'il advient des âmes qui n'ont pas pu ___ la réalité."
+    answer: "contempler"
+    alt: ["voir"]
+  - id: "platon-phedre-adrastee-i1-2"
+    sentence: "La place d'un homme dans l'échelle des vies tient à la ___ __que son âme a entrevue__."
+    answer: "vérité"
+    alt: []
+  - id: "platon-phedre-adrastee-i1-3"
+    sentence: "Après la première incarnation, la destinée de l'âme tient à la ___ __de sa conduite__."
+    answer: "justice"
+    alt: []
+  - id: "platon-phedre-adrastee-i1-4"
+    sentence: "Le passage fait du pouvoir humain de penser un ___ __des réalités contemplées__."
+    answer: "souvenir"
+    alt: ["ressouvenir", "réminiscence"]
 - id: "platon-phedre-adrastee-p11"
   title: "La chute de l'âme alourdie"
-  notes: ""
+  notes: |-
+    {coral}**Une loi sans échappatoire : qui a vu quelque chose de la vérité est préservé, qui n'a rien vu peut s'alourdir, tomber, et naître homme.**{/coral}
+
+    ? Adrastée : « celle à qui l'on n'échappe pas », figure divine de la nécessité ; son décret est une loi du monde.
+
+    **Pourquoi suffit-il d'avoir vu « quelque chose » de la vérité ?** Aucune âme humaine ne voit tout sans peine (248a). __Une vision partielle, renouvelée, suffit à préserver__ jusqu'à la révolution suivante ; si l'âme en reste toujours capable, elle reste {green}toujours exempte de dommage{/green}. La sécurité n'est pas acquise une fois pour toutes : elle est {amber}à refaire à chaque tour{/amber}.
+
+    **Comment se produit la chute ?** Le texte déroule une chaîne :
+
+    | Moment | Ce qui arrive |
+    | incapacité de suivre | l'âme n'accède pas à la contemplation |
+    | malchance | les heurts de la course s'en mêlent |
+    | oubli et perversion | l'âme s'en gorge |
+    | pesanteur | elle s'alourdit |
+    | perte des ailes | entraînée par le poids, elle tombe sur terre |
+
+    **Pourquoi la malchance ?** L'échec n'est {red}pas tout entier une faute{/red} : dans la mêlée, une âme peut subir ce qu'elle n'a pas voulu. Mais l'{violet}oubli{/violet} (*lèthè*) et la {violet}perversion{/violet} (*kakia*) l'alourdissent elle-même. Privée de nourriture, elle se remplit de ce qui pèse : {coral}la chute suit un manque de connaissance autant qu'un vice{/coral}. {sky}Price{/sky} relève que le récit joint ainsi une cause morale et une cause cognitive.
+
+    **Pourquoi pas dans une bête à la première génération ?** Ces âmes viennent de contempler, au moins un peu. La suite le justifie : seul peut être homme ce qui a vu la vérité, et la première vie est {amber}humaine{/amber} (249b).
+
+    ! La chute n'est {red}pas un choix de l'âme{/red} à ce stade : elle découle de la loi ; le {green}choix{/green} n'intervient qu'aux renaissances.
   passage:
     label: "248c-e"
     part: "Le décret d'Adrastée"
     text: |-
       Voici maintenant le décret d'Adrastée. Toute âme qui, faisant partie du cortège d'un dieu, a contemplé quelque chose de la vérité, reste jusqu'à la révolution suivante exempte d'épreuve, et, si elle en est toujours capable, elle reste toujours exempte de dommage. Mais, quand, incapable de suivre comme il faut, elle n'a pas accédé à cette contemplation, quand, ayant joué de malchance, gorgée d'oubli et de perversion, elle s'est alourdie, et quand, entraînée par ce poids, elle a perdu ses ailes et qu'elle est tombée sur terre, alors une loi interdit qu'elle aille s'implanter dans une bête à la première génération ;
-  points: []
+  points:
+  - id: "platon-phedre-adrastee-p11-1"
+    fragment: "1/2"
+    sentence: "« Voici maintenant ___. Toute âme qui, faisant partie du cortège d'un dieu, a contemplé quelque chose de la vérité, reste jusqu'à la révolution suivante exempte d'épreuve, et, si elle en est toujours capable, elle reste toujours exempte de dommage. »"
+    answer: "le décret d'Adrastée"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-2"
+    fragment: "1/2"
+    sentence: "« Voici maintenant le décret d'Adrastée. Toute âme qui, faisant partie du cortège d'un dieu, ___, reste jusqu'à la révolution suivante exempte d'épreuve, et, si elle en est toujours capable, elle reste toujours exempte de dommage. »"
+    answer: "a contemplé quelque chose de la vérité"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-3"
+    fragment: "1/2"
+    sentence: "« Voici maintenant le décret d'Adrastée. Toute âme qui, faisant partie du cortège d'un dieu, a contemplé quelque chose de la vérité, reste jusqu'à la révolution suivante ___, et, si elle en est toujours capable, elle reste toujours exempte de dommage. »"
+    answer: "exempte d'épreuve"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-4"
+    fragment: "1/2"
+    sentence: "« Voici maintenant le décret d'Adrastée. Toute âme qui, faisant partie du cortège d'un dieu, a contemplé quelque chose de la vérité, reste jusqu'à la révolution suivante exempte d'épreuve, et, si elle en est toujours capable, elle reste toujours ___. »"
+    answer: "exempte de dommage"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-5"
+    fragment: "1/2"
+    sentence: "« Voici maintenant le décret d'Adrastée. Toute âme qui, faisant partie ___, a contemplé quelque chose de la vérité, reste jusqu'à la révolution suivante exempte d'épreuve, et, si elle en est toujours capable, elle reste toujours exempte de dommage. »"
+    answer: "du cortège d'un dieu"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-6"
+    fragment: "1/2"
+    sentence: "« Voici maintenant le décret d'Adrastée. ___, reste jusqu'à la révolution suivante exempte d'épreuve, et, si elle en est toujours capable, elle reste toujours exempte de dommage. »"
+    answer: "Toute âme qui, faisant partie du cortège d'un dieu, a contemplé quelque chose de la vérité"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-7"
+    fragment: "1/2"
+    sentence: "« Voici maintenant le décret d'Adrastée. Toute âme qui, faisant partie du cortège d'un dieu, a contemplé quelque chose de la vérité, ___, et, si elle en est toujours capable, elle reste toujours exempte de dommage. »"
+    answer: "reste jusqu'à la révolution suivante exempte d'épreuve"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-8"
+    fragment: "2/2"
+    sentence: "« Mais, quand, ___ comme il faut, elle n'a pas accédé à cette contemplation, quand, ayant joué de malchance, gorgée d'oubli et de perversion, elle s'est alourdie, et quand, entraînée par ce poids, elle a perdu ses ailes et qu'elle est tombée sur terre, alors une loi interdit qu'elle aille s'implanter dans une bête à la première génération ; »"
+    answer: "incapable de suivre"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-9"
+    fragment: "2/2"
+    sentence: "« Mais, quand, incapable de suivre comme il faut, elle n'a pas accédé à cette contemplation, quand, ___, gorgée d'oubli et de perversion, elle s'est alourdie, et quand, entraînée par ce poids, elle a perdu ses ailes et qu'elle est tombée sur terre, alors une loi interdit qu'elle aille s'implanter dans une bête à la première génération ; »"
+    answer: "ayant joué de malchance"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-10"
+    fragment: "2/2"
+    sentence: "« Mais, quand, incapable de suivre comme il faut, elle n'a pas accédé à cette contemplation, quand, ayant joué de malchance, ___, elle s'est alourdie, et quand, entraînée par ce poids, elle a perdu ses ailes et qu'elle est tombée sur terre, alors une loi interdit qu'elle aille s'implanter dans une bête à la première génération ; »"
+    answer: "gorgée d'oubli et de perversion"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-11"
+    fragment: "2/2"
+    sentence: "« Mais, quand, incapable de suivre comme il faut, elle n'a pas accédé à cette contemplation, quand, ayant joué de malchance, gorgée d'oubli et de perversion, ___, et quand, entraînée par ce poids, elle a perdu ses ailes et qu'elle est tombée sur terre, alors une loi interdit qu'elle aille s'implanter dans une bête à la première génération ; »"
+    answer: "elle s'est alourdie"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-12"
+    fragment: "2/2"
+    sentence: "« Mais, quand, incapable de suivre comme il faut, elle n'a pas accédé à cette contemplation, quand, ayant joué de malchance, gorgée d'oubli et de perversion, elle s'est alourdie, et quand, entraînée par ce poids, ___ et qu'elle est tombée sur terre, alors une loi interdit qu'elle aille s'implanter dans une bête à la première génération ; »"
+    answer: "elle a perdu ses ailes"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-13"
+    fragment: "2/2"
+    sentence: "« Mais, quand, incapable de suivre comme il faut, elle n'a pas accédé à cette contemplation, quand, ayant joué de malchance, gorgée d'oubli et de perversion, elle s'est alourdie, et quand, entraînée par ce poids, elle a perdu ses ailes et qu'elle est tombée sur terre, alors une loi interdit qu'elle aille s'implanter ___ ; »"
+    answer: "dans une bête à la première génération"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-14"
+    fragment: "2/2"
+    sentence: "« Mais, quand, incapable de suivre comme il faut, elle n'a pas accédé à cette contemplation, ___, et quand, entraînée par ce poids, elle a perdu ses ailes et qu'elle est tombée sur terre, alors une loi interdit qu'elle aille s'implanter dans une bête à la première génération ; »"
+    answer: "quand, ayant joué de malchance, gorgée d'oubli et de perversion, elle s'est alourdie"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-15"
+    fragment: "2/2"
+    sentence: "« Mais, quand, incapable de suivre comme il faut, elle n'a pas accédé à cette contemplation, quand, ayant joué de malchance, gorgée d'oubli et de perversion, elle s'est alourdie, et quand, entraînée par ce poids, elle a perdu ses ailes et qu'elle est tombée sur terre, alors ___ ; »"
+    answer: "une loi interdit qu'elle aille s'implanter dans une bête à la première génération"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-16"
+    sentence: "La loi qui règle la chute des âmes est le décret d'___."
+    answer: "Adrastée"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-17"
+    sentence: "Le nom d'**Adrastée** désigne celle à qui l'on ne peut ___."
+    answer: "échapper"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-18"
+    sentence: "Une âme est préservée jusqu'à la révolution suivante si elle a contemplé ___ __de la vérité__."
+    answer: "quelque chose"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-19"
+    sentence: "L'âme qui, à chaque tour, reste capable de contempler demeure toujours exempte de ___."
+    answer: "dommage"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-20"
+    sentence: "Dans la chaîne de la chute, l'âme se gorge d'___ et de perversion avant de s'alourdir."
+    answer: "oubli"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-21"
+    sentence: "Dans la chaîne de la chute, l'âme se gorge d'oubli et de ___ avant de s'alourdir."
+    answer: "perversion"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-22"
+    sentence: "L'**oubli** et la **perversion** alourdissent l'âme, qui perd alors ses ___."
+    answer: "ailes"
+    alt: []
+  - id: "platon-phedre-adrastee-p11-23"
+    sentence: "À la **première** génération, la loi interdit que l'âme s'implante dans une ___."
+    answer: "bête"
+    alt: []
 - id: "platon-phedre-adrastee-p11b"
   title: "Le philosophe, le roi, le politique"
-  notes: ""
+  notes: |-
+    {coral}**L'âme qui a le plus vu donne naissance à l'amant du savoir et du beau ; viennent ensuite le roi soumis à la loi, puis l'homme qui administre et s'enrichit.**{/coral}
+
+    **Quel est le principe du classement ?** Il est donné par le premier rang : {amber}« la vision la plus riche »{/amber}. __Les autres rangs suivent l'ordre décroissant de la vérité entrevue.__ Une vie n'est donc pas d'abord un métier : c'est {violet}la mesure d'une vision{/violet}.
+
+    | Rang | Vie produite |
+    | 1 | celui qui aspire au savoir, au beau, qu'inspirent les Muses et Éros |
+    | 2 | le roi qui obéit à la loi, doué pour la guerre et le commandement |
+    | 3 | l'homme politique, qui gère son domaine et cherche l'argent |
+
+    **Pourquoi quatre traits au premier rang ?** Savoir, beau, Muses, amour : {coral}ils désignent __une seule disposition__{/coral}, non quatre professions. Le philosophe du {sky}*Phèdre*{/sky} est aussi un amoureux : la suite fera de la beauté ce qui réveille son souvenir (249d).
+
+    **Pourquoi le roi n'est-il que second ?** Il commande, mais il {amber}obéit à la loi{/amber}. {sky}Nicholson{/sky} note l'écart avec la {sky}*République*{/sky}, qui unissait le philosophe et le roi : ici la vie du savoir est distinguée du gouvernement, et placée au-dessus.
+
+    **Pourquoi la « semence » ?** L'âme s'implante dans une semence d'où naîtra un homme « destiné à devenir » tel ou tel : {green}le rang précède la naissance{/green}, il oriente une vie sans l'avoir encore faite.
+
+    ! Le « poète » n'est {red}pas absent du premier rang{/red} sous la forme de l'inspiré des Muses ; le poète {amber}imitateur{/amber}, lui, n'arrivera qu'au sixième.
   passage:
     label: "248c-e"
     part: "Le décret d'Adrastée"
     text: |-
       cette loi stipule par ailleurs que l'âme qui a eu la vision la plus riche ira s'implanter dans une semence qui produira un homme destiné à devenir quelqu'un qui aspire au savoir, au beau, quelqu'un qu'inspirent les Muses et Éros ; que la seconde (en ce domaine) ira s'implanter dans une semence qui produira un roi qui obéit à la loi, qui est doué pour la guerre et pour le commandement ; que la troisième ira s'implanter dans une semence qui produira un homme politique, qui gère son domaine, qui cherche à faire de l'argent ;
-  points: []
+  points:
+  - id: "platon-phedre-adrastee-p11b-1"
+    fragment: "1/2"
+    sentence: "« cette loi stipule par ailleurs que l'âme qui a eu ___ ira s'implanter dans une semence qui produira un homme destiné à devenir quelqu'un qui aspire au savoir, au beau, quelqu'un qu'inspirent les Muses et Éros ; »"
+    answer: "la vision la plus riche"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-2"
+    fragment: "1/2"
+    sentence: "« cette loi stipule par ailleurs que l'âme qui a eu la vision la plus riche ira s'implanter dans une semence qui produira un homme destiné à devenir quelqu'un ___, quelqu'un qu'inspirent les Muses et Éros ; »"
+    answer: "qui aspire au savoir, au beau"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-3"
+    fragment: "1/2"
+    sentence: "« cette loi stipule par ailleurs que l'âme qui a eu la vision la plus riche ira s'implanter dans une semence qui produira un homme destiné à devenir quelqu'un qui aspire au savoir, au beau, quelqu'un qu'inspirent ___ ; »"
+    answer: "les Muses et Éros"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-4"
+    fragment: "1/2"
+    sentence: "« cette loi stipule par ailleurs que ___ qui produira un homme destiné à devenir quelqu'un qui aspire au savoir, au beau, quelqu'un qu'inspirent les Muses et Éros ; »"
+    answer: "l'âme qui a eu la vision la plus riche ira s'implanter dans une semence"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-5"
+    fragment: "1/2"
+    sentence: "« cette loi stipule par ailleurs que l'âme qui a eu la vision la plus riche ira s'implanter dans une semence qui produira un homme destiné à devenir ___ ; »"
+    answer: "quelqu'un qui aspire au savoir, au beau, quelqu'un qu'inspirent les Muses et Éros"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-6"
+    fragment: "2/2"
+    sentence: "« que la seconde (en ce domaine) ira s'implanter dans une semence qui produira ___, qui est doué pour la guerre et pour le commandement ; que la troisième ira s'implanter dans une semence qui produira un homme politique, qui gère son domaine, qui cherche à faire de l'argent ; »"
+    answer: "un roi qui obéit à la loi"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-7"
+    fragment: "2/2"
+    sentence: "« que la seconde (en ce domaine) ira s'implanter dans une semence qui produira un roi qui obéit à la loi, qui est doué ___ ; que la troisième ira s'implanter dans une semence qui produira un homme politique, qui gère son domaine, qui cherche à faire de l'argent ; »"
+    answer: "pour la guerre et pour le commandement"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-8"
+    fragment: "2/2"
+    sentence: "« que la seconde (en ce domaine) ira s'implanter dans une semence qui produira un roi qui obéit à la loi, qui est doué pour la guerre et pour le commandement ; que la troisième ira s'implanter dans une semence qui produira ___, qui gère son domaine, qui cherche à faire de l'argent ; »"
+    answer: "un homme politique"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-9"
+    fragment: "2/2"
+    sentence: "« que la seconde (en ce domaine) ira s'implanter dans une semence qui produira un roi qui obéit à la loi, qui est doué pour la guerre et pour le commandement ; que la troisième ira s'implanter dans une semence qui produira un homme politique, ___, qui cherche à faire de l'argent ; »"
+    answer: "qui gère son domaine"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-10"
+    fragment: "2/2"
+    sentence: "« que la seconde (en ce domaine) ira s'implanter dans une semence qui produira un roi qui obéit à la loi, qui est doué pour la guerre et pour le commandement ; que la troisième ira s'implanter dans une semence qui produira un homme politique, qui gère son domaine, qui cherche ___ ; »"
+    answer: "à faire de l'argent"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-11"
+    fragment: "2/2"
+    sentence: "« que la seconde (en ce domaine) ira s'implanter dans une semence qui produira ___ ; que la troisième ira s'implanter dans une semence qui produira un homme politique, qui gère son domaine, qui cherche à faire de l'argent ; »"
+    answer: "un roi qui obéit à la loi, qui est doué pour la guerre et pour le commandement"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-12"
+    fragment: "2/2"
+    sentence: "« que la seconde (en ce domaine) ira s'implanter dans une semence qui produira un roi qui obéit à la loi, qui est doué pour la guerre et pour le commandement ; que la troisième ira s'implanter dans une semence qui produira ___ ; »"
+    answer: "un homme politique, qui gère son domaine, qui cherche à faire de l'argent"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-13"
+    sentence: "Les neuf rangs d'incarnation sont ordonnés selon la richesse de la ___ __de la vérité__."
+    answer: "vision"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-14"
+    sentence: "Au **premier** rang naît l'homme qui aspire au ___ et au beau."
+    answer: "savoir"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-15"
+    sentence: "Au **premier** rang naît l'homme qui aspire au savoir et au ___."
+    answer: "beau"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-16"
+    sentence: "L'homme du **premier** rang est inspiré par les ___ et par Éros."
+    answer: "Muses"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-17"
+    sentence: "L'homme du **premier** rang est inspiré par les Muses et par ___."
+    answer: "Éros"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-18"
+    sentence: "Au **deuxième** rang vient un ___ __qui obéit à la loi__."
+    answer: "roi"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-19"
+    sentence: "Le roi du deuxième rang est doué pour la ___ et pour le commandement."
+    answer: "guerre"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-20"
+    sentence: "Le roi du deuxième rang est doué pour la guerre et pour le ___."
+    answer: "commandement"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-21"
+    sentence: "Au **troisième** rang vient l'homme ___, __qui gère son domaine__."
+    answer: "politique"
+    alt: []
+  - id: "platon-phedre-adrastee-p11b-22"
+    sentence: "Le *Phèdre* place le roi **au-dessous** du philosophe, alors que la ___ les unissait."
+    answer: "*République*"
+    alt: ["République"]
 - id: "platon-phedre-adrastee-p11c"
   title: "De la quatrième à la neuvième destinée"
-  notes: ""
+  notes: |-
+    {coral}**L'échelle descend des soins du corps jusqu'au tyran, à mesure que la vie s'éloigne de la vérité.**{/coral}
+
+    | Rang | Vie | Rapport à la vérité |
+    | 4 | l'ami de l'effort physique, qui entraîne ou soigne le corps | tourné vers le corps |
+    | 5 | le devin, le praticien d'initiation | un savoir du divin exercé comme métier |
+    | 6 | le poète, tout homme adonné à l'imitation | produit des images |
+    | 7 | le démiurge et l'agriculteur | occupés à produire |
+    | 8 | le sophiste, le démagogue | flattent l'opinion |
+    | 9 | le tyran | le plus éloigné |
+
+    **Pourquoi le devin si bas, après l'éloge de la divination inspirée ?** Le texte nomme une {violet}existence de devin ou de praticien{/violet} : {sky}Hackforth{/sky} y voit {amber}les gens de métier{/amber}, à distinguer de ceux que saisit la folie divine.
+
+    **Pourquoi le poète imitateur au sixième rang ?** parce qu'il {red}imite{/red} : il fabrique des images de ce qu'il ne connaît pas, comme au livre X de la {sky}*République*{/sky}. L'homme qu'inspirent les Muses figurait, lui, au premier rang.
+
+    **Pourquoi le sophiste sous l'artisan ?** L'artisan et l'agriculteur produisent des biens réels ; {coral}__le sophiste et le démagogue travaillent l'opinion__{/coral}, la nourriture même des âmes qui n'ont pas vu (248b).
+
+    **Pourquoi le tyran en dernier ?** Celui qui a le moins vu est livré au plus fort de ses désirs. La {sky}*République*{/sky} (IX) en fait de même le plus injuste et le plus malheureux des hommes.
+
+    ? démiurge : ici, au sens ordinaire grec, l'artisan qui fabrique pour autrui.
+
+    ! Le « démiurge » du septième rang n'est {red}pas le dieu fabricateur{/red} du *Timée* : c'est {green}un artisan{/green}.
   passage:
     label: "248c-e"
     part: "Le décret d'Adrastée"
     text: |-
       que la quatrième ira s'implanter dans une semence qui produira un homme qui aime l'effort physique, quelqu'un qui entraîne le corps ou le soigne ; que la cinquième ira s'implanter dans une semence qui produira un homme qui aura une existence de devin ou de praticien d'initiation ; à la sixième, correspondra un poète ou tout autre homme qui s'adonne à l'imitation ; à la septième, le démiurge et l'agriculteur ; à la huitième, le sophiste ou le démagogue ; à la neuvième, le tyran.
-  points: []
+  points:
+  - id: "platon-phedre-adrastee-p11c-1"
+    fragment: "1/2"
+    sentence: "« que la quatrième ira s'implanter dans une semence qui produira un homme qui aime ___, quelqu'un qui entraîne le corps ou le soigne ; que la cinquième ira s'implanter dans une semence qui produira un homme qui aura une existence de devin ou de praticien d'initiation ; »"
+    answer: "l'effort physique"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-2"
+    fragment: "1/2"
+    sentence: "« que la quatrième ira s'implanter dans une semence qui produira un homme qui aime l'effort physique, quelqu'un qui ___ ; que la cinquième ira s'implanter dans une semence qui produira un homme qui aura une existence de devin ou de praticien d'initiation ; »"
+    answer: "entraîne le corps ou le soigne"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-3"
+    fragment: "1/2"
+    sentence: "« que la quatrième ira s'implanter dans une semence qui produira un homme qui aime l'effort physique, quelqu'un qui entraîne le corps ou le soigne ; que la cinquième ira s'implanter dans une semence qui produira un homme qui aura une existence ___ ; »"
+    answer: "de devin ou de praticien d'initiation"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-4"
+    fragment: "1/2"
+    sentence: "« que ___, quelqu'un qui entraîne le corps ou le soigne ; que la cinquième ira s'implanter dans une semence qui produira un homme qui aura une existence de devin ou de praticien d'initiation ; »"
+    answer: "la quatrième ira s'implanter dans une semence qui produira un homme qui aime l'effort physique"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-5"
+    fragment: "1/2"
+    sentence: "« que la quatrième ira s'implanter dans une semence qui produira un homme qui aime l'effort physique, quelqu'un qui entraîne le corps ou le soigne ; que la cinquième ira s'implanter dans une semence qui produira ___ ; »"
+    answer: "un homme qui aura une existence de devin ou de praticien d'initiation"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-6"
+    fragment: "2/2"
+    sentence: "« à la sixième, correspondra ___ ou tout autre homme qui s'adonne à l'imitation ; à la septième, le démiurge et l'agriculteur ; à la huitième, le sophiste ou le démagogue ; à la neuvième, le tyran. »"
+    answer: "un poète"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-7"
+    fragment: "2/2"
+    sentence: "« à la sixième, correspondra un poète ou tout autre homme ___ ; à la septième, le démiurge et l'agriculteur ; à la huitième, le sophiste ou le démagogue ; à la neuvième, le tyran. »"
+    answer: "qui s'adonne à l'imitation"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-8"
+    fragment: "2/2"
+    sentence: "« à la sixième, correspondra un poète ou tout autre homme qui s'adonne à l'imitation ; à la septième, ___ ; à la huitième, le sophiste ou le démagogue ; à la neuvième, le tyran. »"
+    answer: "le démiurge et l'agriculteur"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-9"
+    fragment: "2/2"
+    sentence: "« à la sixième, correspondra un poète ou tout autre homme qui s'adonne à l'imitation ; à la septième, le démiurge et l'agriculteur ; à la huitième, ___ ; à la neuvième, le tyran. »"
+    answer: "le sophiste ou le démagogue"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-10"
+    fragment: "2/2"
+    sentence: "« à la sixième, correspondra un poète ou tout autre homme qui s'adonne à l'imitation ; à la septième, le démiurge et l'agriculteur ; à la huitième, le sophiste ou le démagogue ; à la neuvième, ___. »"
+    answer: "le tyran"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-11"
+    fragment: "2/2"
+    sentence: "« ___ ; à la septième, le démiurge et l'agriculteur ; à la huitième, le sophiste ou le démagogue ; à la neuvième, le tyran. »"
+    answer: "à la sixième, correspondra un poète ou tout autre homme qui s'adonne à l'imitation"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-12"
+    fragment: "2/2"
+    sentence: "« à la sixième, correspondra un poète ou tout autre homme qui s'adonne à l'imitation ; ___ ; à la huitième, le sophiste ou le démagogue ; à la neuvième, le tyran. »"
+    answer: "à la septième, le démiurge et l'agriculteur"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-13"
+    fragment: "2/2"
+    sentence: "« à la sixième, correspondra un poète ou tout autre homme qui s'adonne à l'imitation ; à la septième, le démiurge et l'agriculteur ; ___ ; à la neuvième, le tyran. »"
+    answer: "à la huitième, le sophiste ou le démagogue"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-14"
+    sentence: "Au **quatrième** rang vient l'ami de l'effort physique, qui entraîne ou soigne le ___."
+    answer: "corps"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-15"
+    sentence: "Au **cinquième** rang vient le ___ ou le praticien d'initiation."
+    answer: "devin"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-16"
+    sentence: "Au **cinquième** rang vient le devin ou le praticien d'___."
+    answer: "initiation"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-17"
+    sentence: "Au **sixième** rang vient le ___ __ou tout homme adonné à l'imitation__."
+    answer: "poète"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-18"
+    sentence: "Le poète est placé au sixième rang en tant qu'il s'adonne à l'___."
+    answer: "imitation"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-19"
+    sentence: "Au **septième** rang viennent le ___ et l'agriculteur."
+    answer: "démiurge"
+    alt: ["artisan"]
+  - id: "platon-phedre-adrastee-p11c-20"
+    sentence: "Au **septième** rang viennent le démiurge et l'___."
+    answer: "agriculteur"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-21"
+    sentence: "Au **huitième** rang viennent le ___ et le démagogue."
+    answer: "sophiste"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-22"
+    sentence: "Au **huitième** rang viennent le sophiste et le ___."
+    answer: "démagogue"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-23"
+    sentence: "Au **neuvième** et dernier rang vient le ___."
+    answer: "tyran"
+    alt: []
+  - id: "platon-phedre-adrastee-p11c-24"
+    sentence: "La critique de la poésie imitative est développée au livre ___ de la *République*."
+    answer: "X"
+    alt: ["10"]
 - id: "platon-phedre-adrastee-p12"
   title: "Les dix mille ans"
-  notes: ""
+  notes: |-
+    {coral}**Le rang de naissance ne fixe pas le sort : c'est la justice de la vie qui l'améliore ou l'aggrave, au long d'un cycle de dix mille ans.**{/coral}
+
+    **Que corrige la première phrase ?** On pouvait croire les destinées arrêtées par l'échelle des neuf vies. Or, __dans toutes ces incarnations__, {green}l'homme juste reçoit un meilleur lot{/green}, {red}l'injuste un moins bon{/red}. {coral}Même le dernier rang laisse une conduite à tenir.{/coral} {sky}Price{/sky} et {sky}Hackforth{/sky} voient là des croyances sur la transmigration rapportées à la responsabilité morale.
+
+    **Pourquoi « en effet » ?** Le retour est si long qu'il y a plusieurs vies : {amber}aucune âme ne revient à son point de départ avant dix mille ans{/amber}, parce qu'elle {amber}ne reçoit pas d'ailes{/amber} avant ce terme. Revenir et retrouver ses ailes sont une même chose.
+
+    **Qui fait exception ?** __L'homme qui a aspiré loyalement au savoir, ou qui a aimé les jeunes gens pour les faire aspirer au savoir.__ Les deux formules désignent {coral}la même orientation{/coral} : un amour qui mène au savoir.
+
+    **Pourquoi « loyalement » ?** Il ne suffit pas de se dire philosophe : il y faut une aspiration {red}sans feinte{/red}.
+
+    **Pourquoi l'amour figure-t-il ici ?** La palinodie défend l'amour : l'amoureux qui élève l'aimé partage le privilège du philosophe. La {sky}pédérastie{/sky}, institution grecque, n'est louée que sous cette condition.
+
+    ! La justice d'une seule vie ne rend {red}pas les ailes{/red} : elle améliore le {green}lot{/green} dans le cycle.
   passage:
     label: "248e-249b"
     part: "Le cycle des vies"
     text: |-
       Dans toutes ces incarnations, l'homme qui a mené une vie juste reçoit un meilleur lot, alors que celui qui a mené une vie injuste en reçoit un moins bon. En effet, chaque âme ne revient à son point de départ qu'au bout de dix mille ans. Car l'âme ne reçoit pas d'ailes avant tout ce temps, exception faite pour l'homme qui a aspiré loyalement au savoir ou qui a aimé les jeunes gens pour les faire aspirer au savoir.
-  points: []
+  points:
+  - id: "platon-phedre-adrastee-p12-1"
+    fragment: "1/2"
+    sentence: "« Dans toutes ces incarnations, l'homme qui a mené ___ reçoit un meilleur lot, alors que celui qui a mené une vie injuste en reçoit un moins bon. »"
+    answer: "une vie juste"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-2"
+    fragment: "1/2"
+    sentence: "« Dans toutes ces incarnations, l'homme qui a mené une vie juste reçoit ___, alors que celui qui a mené une vie injuste en reçoit un moins bon. »"
+    answer: "un meilleur lot"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-3"
+    fragment: "1/2"
+    sentence: "« Dans toutes ces incarnations, l'homme qui a mené une vie juste reçoit un meilleur lot, alors que celui qui a mené ___ en reçoit un moins bon. »"
+    answer: "une vie injuste"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-4"
+    fragment: "1/2"
+    sentence: "« Dans toutes ces incarnations, ___, alors que celui qui a mené une vie injuste en reçoit un moins bon. »"
+    answer: "l'homme qui a mené une vie juste reçoit un meilleur lot"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-5"
+    fragment: "2/2"
+    sentence: "« En effet, chaque âme ne revient à son point de départ qu'___. Car l'âme ne reçoit pas d'ailes avant tout ce temps, exception faite pour l'homme qui a aspiré loyalement au savoir ou qui a aimé les jeunes gens pour les faire aspirer au savoir. »"
+    answer: "au bout de dix mille ans"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-6"
+    fragment: "2/2"
+    sentence: "« En effet, chaque âme ne revient ___ qu'au bout de dix mille ans. Car l'âme ne reçoit pas d'ailes avant tout ce temps, exception faite pour l'homme qui a aspiré loyalement au savoir ou qui a aimé les jeunes gens pour les faire aspirer au savoir. »"
+    answer: "à son point de départ"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-7"
+    fragment: "2/2"
+    sentence: "« En effet, chaque âme ne revient à son point de départ qu'au bout de dix mille ans. Car l'âme ___ avant tout ce temps, exception faite pour l'homme qui a aspiré loyalement au savoir ou qui a aimé les jeunes gens pour les faire aspirer au savoir. »"
+    answer: "ne reçoit pas d'ailes"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-8"
+    fragment: "2/2"
+    sentence: "« En effet, chaque âme ne revient à son point de départ qu'au bout de dix mille ans. Car l'âme ne reçoit pas d'ailes avant tout ce temps, exception faite pour l'homme qui a ___ ou qui a aimé les jeunes gens pour les faire aspirer au savoir. »"
+    answer: "aspiré loyalement au savoir"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-9"
+    fragment: "2/2"
+    sentence: "« En effet, chaque âme ne revient à son point de départ qu'au bout de dix mille ans. Car l'âme ne reçoit pas d'ailes avant tout ce temps, exception faite pour l'homme qui a aspiré loyalement au savoir ou qui a ___. »"
+    answer: "aimé les jeunes gens pour les faire aspirer au savoir"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-10"
+    fragment: "2/2"
+    sentence: "« En effet, ___. Car l'âme ne reçoit pas d'ailes avant tout ce temps, exception faite pour l'homme qui a aspiré loyalement au savoir ou qui a aimé les jeunes gens pour les faire aspirer au savoir. »"
+    answer: "chaque âme ne revient à son point de départ qu'au bout de dix mille ans"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-11"
+    fragment: "2/2"
+    sentence: "« En effet, chaque âme ne revient à son point de départ qu'au bout de dix mille ans. Car l'âme ne reçoit pas d'ailes avant tout ce temps, ___. »"
+    answer: "exception faite pour l'homme qui a aspiré loyalement au savoir ou qui a aimé les jeunes gens pour les faire aspirer au savoir"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-12"
+    sentence: "Dans toutes les incarnations, la vie **juste** vaut à l'homme un meilleur ___."
+    answer: "lot"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-13"
+    sentence: "Une âme ne revient à son point de départ qu'au bout de ___ ans."
+    answer: "dix mille"
+    alt: ["10 000", "10000"]
+  - id: "platon-phedre-adrastee-p12-14"
+    sentence: "Avant le terme du cycle, l'âme ne reçoit pas d'___."
+    answer: "ailes"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-15"
+    sentence: "Fait exception au long cycle l'homme qui a aspiré ___ au savoir."
+    answer: "loyalement"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-16"
+    sentence: "Partage ce privilège celui qui a aimé les jeunes gens pour les faire aspirer au ___."
+    answer: "savoir"
+    alt: []
+  - id: "platon-phedre-adrastee-p12-17"
+    sentence: "La justice d'une vie ne rend pas les ailes : elle améliore le ___ __de l'âme__."
+    answer: "lot"
+    alt: []
 - id: "platon-phedre-adrastee-p12b"
   title: "Les trois révolutions et le jugement"
-  notes: ""
+  notes: |-
+    {coral}**Trois vies philosophiques de suite délivrent l'âme en trois mille ans ; les autres sont jugées après leur première vie.**{/coral}
+
+    **Pourquoi trois ?** Le privilège demande la constance : il faut avoir {amber}__choisi trois fois de suite ce genre de vie__{/amber}. Chaque tour dure mille ans ; à la {violet}trois millième année{/violet}, les ailes sont rendues et l'âme {green}s'échappe{/green}. {sky}Hackforth{/sky} rapproche cette triple épreuve de la deuxième *Olympique* de {sky}Pindare{/sky}.
+
+    **Remarquons « choisi ».** La loi d'Adrastée fixait la première naissance ; ensuite le genre de vie relève d'un choix.
+
+    **Que deviennent les autres ?** À la fin de la première vie, elles {violet}passent en jugement{/violet}.
+
+    | Verdict | Lieu | Ce qui s'y passe |
+    | coupable | les prisons sous la terre | elles purgent leur peine |
+    | juste | un lieu céleste | elles y mènent une vie digne de leur vie d'homme |
+
+    **Pourquoi les justes sont-elles « allégées » ?** {coral}__L'arrêt de la justice leur ôte du poids__{/coral} : la justice agit à rebours de la perversion qui alourdissait (248c).
+
+    **Le lieu céleste est-il le lieu au-dessus du ciel ?** Non : {red}ce n'est pas le retour à la contemplation{/red}. {sky}Hackforth{/sky} distingue ce séjour, proportionné à la vie menée, de la plaine de la vérité.
+
+    **Rétribution proportionnée.** Peine ou récompense répondent à la conduite : {amber}le récit ne distribue rien au hasard{/amber}. Le {sky}*Gorgias*{/sky} et le {sky}*Phédon*{/sky} racontent un jugement semblable.
+
+    ! Le jugement ne clôt {red}pas le destin{/red} : il précède une {green}nouvelle vie{/green}.
   passage:
     label: "248e-249b"
     part: "Le cycle des vies"
     text: |-
       Lorsqu'elles ont accompli trois révolutions de mille ans chacune, les âmes de cette sorte, si elles ont choisi trois fois de suite ce genre de vie, se trouvent pour cette raison pourvues d'ailes et, à la trois millième année, elles s'échappent. Les autres, elles, à la fin de leur première vie, passent en jugement. Le jugement rendu, les unes vont purger leur peine dans les prisons qui se trouvent sous la terre, tandis que les autres, allégées par l'arrêt de la justice, vont en un lieu céleste, où elles mènent une vie qui est digne de la vie qu'elles ont menée, lorsqu'elles avaient une forme humaine.
-  points: []
+  points:
+  - id: "platon-phedre-adrastee-p12b-1"
+    fragment: "1/2"
+    sentence: "« Lorsqu'elles ont accompli ___ chacune, les âmes de cette sorte, si elles ont choisi trois fois de suite ce genre de vie, se trouvent pour cette raison pourvues d'ailes et, à la trois millième année, elles s'échappent. »"
+    answer: "trois révolutions de mille ans"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-2"
+    fragment: "1/2"
+    sentence: "« Lorsqu'elles ont accompli trois révolutions de mille ans chacune, les âmes de cette sorte, si elles ont choisi ___ ce genre de vie, se trouvent pour cette raison pourvues d'ailes et, à la trois millième année, elles s'échappent. »"
+    answer: "trois fois de suite"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-3"
+    fragment: "1/2"
+    sentence: "« Lorsqu'elles ont accompli trois révolutions de mille ans chacune, les âmes de cette sorte, si elles ont choisi trois fois de suite ce genre de vie, se trouvent pour cette raison ___ et, à la trois millième année, elles s'échappent. »"
+    answer: "pourvues d'ailes"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-4"
+    fragment: "1/2"
+    sentence: "« Lorsqu'elles ont accompli trois révolutions de mille ans chacune, les âmes de cette sorte, si elles ont choisi trois fois de suite ce genre de vie, se trouvent pour cette raison pourvues d'ailes et, ___, elles s'échappent. »"
+    answer: "à la trois millième année"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-5"
+    fragment: "1/2"
+    sentence: "« Lorsqu'elles ont accompli trois révolutions de mille ans chacune, les âmes de cette sorte, ___, se trouvent pour cette raison pourvues d'ailes et, à la trois millième année, elles s'échappent. »"
+    answer: "si elles ont choisi trois fois de suite ce genre de vie"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-6"
+    fragment: "1/2"
+    sentence: "« Lorsqu'elles ont accompli trois révolutions de mille ans chacune, les âmes de cette sorte, si elles ont choisi trois fois de suite ce genre de vie, se trouvent pour cette raison pourvues d'ailes et, ___. »"
+    answer: "à la trois millième année, elles s'échappent"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-7"
+    fragment: "2/2"
+    sentence: "« Les autres, elles, à la fin de leur première vie, ___. Le jugement rendu, les unes vont purger leur peine dans les prisons qui se trouvent sous la terre, tandis que les autres, allégées par l'arrêt de la justice, vont en un lieu céleste, où elles mènent une vie qui est digne de la vie qu'elles ont menée, lorsqu'elles avaient une forme humaine. »"
+    answer: "passent en jugement"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-8"
+    fragment: "2/2"
+    sentence: "« Les autres, elles, à la fin de leur première vie, passent en jugement. Le jugement rendu, les unes vont ___ dans les prisons qui se trouvent sous la terre, tandis que les autres, allégées par l'arrêt de la justice, vont en un lieu céleste, où elles mènent une vie qui est digne de la vie qu'elles ont menée, lorsqu'elles avaient une forme humaine. »"
+    answer: "purger leur peine"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-9"
+    fragment: "2/2"
+    sentence: "« Les autres, elles, à la fin de leur première vie, passent en jugement. Le jugement rendu, les unes vont purger leur peine dans ___, tandis que les autres, allégées par l'arrêt de la justice, vont en un lieu céleste, où elles mènent une vie qui est digne de la vie qu'elles ont menée, lorsqu'elles avaient une forme humaine. »"
+    answer: "les prisons qui se trouvent sous la terre"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-10"
+    fragment: "2/2"
+    sentence: "« Les autres, elles, à la fin de leur première vie, passent en jugement. Le jugement rendu, les unes vont purger leur peine dans les prisons qui se trouvent sous la terre, tandis que les autres, ___, vont en un lieu céleste, où elles mènent une vie qui est digne de la vie qu'elles ont menée, lorsqu'elles avaient une forme humaine. »"
+    answer: "allégées par l'arrêt de la justice"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-11"
+    fragment: "2/2"
+    sentence: "« Les autres, elles, à la fin de leur première vie, passent en jugement. Le jugement rendu, les unes vont purger leur peine dans les prisons qui se trouvent sous la terre, tandis que les autres, allégées par l'arrêt de la justice, vont en ___, où elles mènent une vie qui est digne de la vie qu'elles ont menée, lorsqu'elles avaient une forme humaine. »"
+    answer: "un lieu céleste"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-12"
+    fragment: "2/2"
+    sentence: "« Les autres, elles, ___. Le jugement rendu, les unes vont purger leur peine dans les prisons qui se trouvent sous la terre, tandis que les autres, allégées par l'arrêt de la justice, vont en un lieu céleste, où elles mènent une vie qui est digne de la vie qu'elles ont menée, lorsqu'elles avaient une forme humaine. »"
+    answer: "à la fin de leur première vie, passent en jugement"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-13"
+    fragment: "2/2"
+    sentence: "« Les autres, elles, à la fin de leur première vie, passent en jugement. Le jugement rendu, ___, tandis que les autres, allégées par l'arrêt de la justice, vont en un lieu céleste, où elles mènent une vie qui est digne de la vie qu'elles ont menée, lorsqu'elles avaient une forme humaine. »"
+    answer: "les unes vont purger leur peine dans les prisons qui se trouvent sous la terre"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-14"
+    fragment: "2/2"
+    sentence: "« Les autres, elles, à la fin de leur première vie, passent en jugement. Le jugement rendu, les unes vont purger leur peine dans les prisons qui se trouvent sous la terre, tandis que les autres, allégées par l'arrêt de la justice, vont en un lieu céleste, où elles mènent ___, lorsqu'elles avaient une forme humaine. »"
+    answer: "une vie qui est digne de la vie qu'elles ont menée"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-15"
+    sentence: "Pour s'échapper plus tôt, l'âme doit avoir choisi ___ fois de suite la vie philosophique."
+    answer: "trois"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-16"
+    sentence: "Chacune des révolutions du cycle dure ___ ans."
+    answer: "mille"
+    alt: ["1000"]
+  - id: "platon-phedre-adrastee-p12b-17"
+    sentence: "L'âme du philosophe constant retrouve ses ailes à la ___ année."
+    answer: "trois millième"
+    alt: ["3000e"]
+  - id: "platon-phedre-adrastee-p12b-18"
+    sentence: "Les autres âmes passent en ___ à la fin de leur première vie."
+    answer: "jugement"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-19"
+    sentence: "Les âmes condamnées purgent leur peine dans des prisons situées ___."
+    answer: "sous la terre"
+    alt: ["sous terre"]
+  - id: "platon-phedre-adrastee-p12b-20"
+    sentence: "Les âmes **allégées** par la justice vont en un lieu ___."
+    answer: "céleste"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-21"
+    sentence: "Le séjour céleste des justes est **proportionné** à la ___ __qu'elles ont menée__."
+    answer: "vie"
+    alt: []
+  - id: "platon-phedre-adrastee-p12b-22"
+    sentence: "___, dans la deuxième *Olympique*, connaît aussi une délivrance après __**trois** épreuves__."
+    answer: "Pindare"
+    alt: []
 - id: "platon-phedre-adrastee-p12c"
   title: "Le choix d'une nouvelle vie"
-  notes: ""
+  notes: |-
+    {coral}**Après mille ans, les âmes tirent au sort et choisissent leur vie ; elles peuvent passer à la bête et revenir, mais seule devient homme celle qui a vu la vérité.**{/coral}
+
+    **Comment se concilient le sort et le choix ?** Le {violet}tirage au sort{/violet} introduit ce qui ne dépend pas de l'âme ; le {violet}choix{/violet}, « à son gré », ce qui en dépend. Le mythe d'Er, au livre X de la {sky}*République*{/sky}, le développe : le sort règle le tour, et {coral}__la responsabilité est à celui qui choisit__{/coral}, le dieu étant hors de cause (617e).
+
+    **Les unes et les autres.** Châtiées et récompensées se retrouvent : {amber}toutes ont à choisir à nouveau{/amber}.
+
+    **Pourquoi la bête ?** Le choix peut mener à une vie animale, et « celui qui fut un jour un homme peut de bête redevenir un homme ». La transmigration reparaît dans le {sky}*Phédon*{/sky} (81e-82b), la {sky}*République*{/sky} (620a-d) et le {sky}*Timée*{/sky} (90e-92c). La frontière entre les vivants est {green}franchissable{/green} : une même sorte d'âme les anime.
+
+    **Pourquoi seulement dans un sens avec condition ?** __L'âme qui n'a jamais vu la vérité ne peut prendre l'aspect qui est le nôtre.__ La bête qui redevient homme est {green}une ancienne âme humaine{/green}. La condition de l'humanité n'est {red}pas un corps{/red}, mais {violet}une vision passée{/violet}.
+
+    ? métempsycose : le passage d'une même âme dans des corps successifs.
+
+    ! La restriction ne dit {red}pas que tout animal fut un homme{/red} : elle dit ce qu'il faut à une âme pour {amber}devenir{/amber} homme.
   passage:
     label: "248e-249b"
     part: "Le cycle des vies"
     text: |-
       Après mille ans, les unes et les autres reviennent tirer au sort et choisir leur deuxième vie : chacune choisit à son gré. À partir de là, l'âme d'un homme peut aussi aller s'implanter dans le corps d'une bête, et inversement celui qui fut un jour un homme peut de bête redevenir un homme. De toute façon, l'âme qui n'a jamais vu la vérité ne peut prendre l'aspect qui est le nôtre.
-  points: []
+  points:
+  - id: "platon-phedre-adrastee-p12c-1"
+    fragment: "1/2"
+    sentence: "« ___, les unes et les autres reviennent tirer au sort et choisir leur deuxième vie : chacune choisit à son gré. »"
+    answer: "Après mille ans"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-2"
+    fragment: "1/2"
+    sentence: "« Après mille ans, les unes et les autres reviennent ___ leur deuxième vie : chacune choisit à son gré. »"
+    answer: "tirer au sort et choisir"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-3"
+    fragment: "1/2"
+    sentence: "« Après mille ans, les unes et les autres reviennent tirer au sort et choisir ___ : chacune choisit à son gré. »"
+    answer: "leur deuxième vie"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-4"
+    fragment: "1/2"
+    sentence: "« Après mille ans, les unes et les autres reviennent tirer au sort et choisir leur deuxième vie : chacune choisit ___. »"
+    answer: "à son gré"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-5"
+    fragment: "1/2"
+    sentence: "« Après mille ans, les unes et les autres reviennent tirer au sort et choisir leur deuxième vie : ___. »"
+    answer: "chacune choisit à son gré"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-6"
+    fragment: "2/2"
+    sentence: "« À partir de là, l'âme d'un homme peut aussi aller s'implanter ___, et inversement celui qui fut un jour un homme peut de bête redevenir un homme. De toute façon, l'âme qui n'a jamais vu la vérité ne peut prendre l'aspect qui est le nôtre. »"
+    answer: "dans le corps d'une bête"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-7"
+    fragment: "2/2"
+    sentence: "« À partir de là, l'âme d'un homme peut aussi aller s'implanter dans le corps d'une bête, et inversement celui qui fut un jour un homme peut de bête ___. De toute façon, l'âme qui n'a jamais vu la vérité ne peut prendre l'aspect qui est le nôtre. »"
+    answer: "redevenir un homme"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-8"
+    fragment: "2/2"
+    sentence: "« À partir de là, l'âme d'un homme peut aussi aller s'implanter dans le corps d'une bête, et inversement celui qui fut un jour un homme peut de bête redevenir un homme. De toute façon, l'âme qui ___ ne peut prendre l'aspect qui est le nôtre. »"
+    answer: "n'a jamais vu la vérité"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-9"
+    fragment: "2/2"
+    sentence: "« À partir de là, l'âme d'un homme peut aussi aller s'implanter dans le corps d'une bête, et inversement celui qui fut un jour un homme peut de bête redevenir un homme. De toute façon, l'âme qui n'a jamais vu la vérité ne peut prendre ___. »"
+    answer: "l'aspect qui est le nôtre"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-10"
+    fragment: "2/2"
+    sentence: "« À partir de là, ___, et inversement celui qui fut un jour un homme peut de bête redevenir un homme. De toute façon, l'âme qui n'a jamais vu la vérité ne peut prendre l'aspect qui est le nôtre. »"
+    answer: "l'âme d'un homme peut aussi aller s'implanter dans le corps d'une bête"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-11"
+    fragment: "2/2"
+    sentence: "« À partir de là, l'âme d'un homme peut aussi aller s'implanter dans le corps d'une bête, et inversement celui qui fut un jour un homme peut de bête redevenir un homme. De toute façon, ___. »"
+    answer: "l'âme qui n'a jamais vu la vérité ne peut prendre l'aspect qui est le nôtre"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-12"
+    sentence: "Après mille ans, les âmes **tirent au sort** puis ___ leur deuxième vie."
+    answer: "choisissent"
+    alt: ["choisir"]
+  - id: "platon-phedre-adrastee-p12c-13"
+    sentence: "Pour sa deuxième vie, chaque âme choisit à son ___."
+    answer: "gré"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-14"
+    sentence: "Au moment du nouveau choix, l'âme d'un homme peut passer dans le corps d'une ___."
+    answer: "bête"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-15"
+    sentence: "La condition pour qu'une âme prenne la forme humaine est qu'elle ait vu la ___."
+    answer: "vérité"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-16"
+    sentence: "Au livre X de la *République*, le mythe d'___ fait porter la **responsabilité** sur celui qui choisit."
+    answer: "Er"
+    alt: []
+  - id: "platon-phedre-adrastee-p12c-17"
+    sentence: "Le passage d'une même âme dans des corps successifs s'appelle la ___."
+    answer: "métempsycose"
+    alt: ["transmigration"]
 - id: "platon-phedre-adrastee-p13"
   title: "Une réminiscence des réalités"
-  notes: ""
+  notes: |-
+    {coral}**Comprendre en homme, c'est aller de plusieurs sensations à une unité ; or cette saisie est un ressouvenir de ce que l'âme a contemplé.**{/coral}
+
+    **Pourquoi « il faut en effet » ?** La phrase justifie la précédente : si l'homme se définit par la saisie de la forme, une âme qui n'a jamais vu la vérité ne peut être humaine.
+
+    ? forme intelligible (*eidos*) : l'unité que la pensée saisit, la même dans les nombreux cas que les sens présentent.
+
+    **Que fait la pensée ?** Elle part d'une {violet}pluralité de sensations{/violet} et arrive à une {violet}unité{/violet}, « au terme d'un raisonnement ». {yellow}Des bâtons, des pierres, des visages se donnent un à un ; l'égalité ou la beauté ne se saisit qu'en les rassemblant.{/yellow} __Aucune sensation ne livre à elle seule cette unité__ : elle doit venir d'ailleurs.
+
+    **D'où ?** {coral}De la {violet}**réminiscence**{/violet} des réalités jadis contemplées{/coral}, quand l'âme accompagnait le dieu. Elle regardait alors {amber}de haut ce que nous appelons « être »{/amber} et levait la tête vers {green}ce qui est réellement{/green} : le renversement des deux regards déclasse ce que nous tenons pour réel.
+
+    ? réminiscence (*anamnèsis*) : le ressouvenir d'un savoir que l'âme avait avant cette vie.
+
+    **Qui se souvient ?** Les lecteurs se divisent.
+
+    | Lecture | Thèse | Appui |
+    | universelle | tout homme se ressouvient dès qu'il pense par concepts | la saisie de la forme conditionne la forme humaine |
+    | restreinte ({sky}D. Scott{/sky}) | seul le philosophe se ressouvient au sens propre | le raisonnement demande un travail, et le souvenir est dit difficile et rare (250a) |
+
+    ! La sensation n'est {red}pas la source{/red} du savoir : elle est l'{green}occasion{/green} du souvenir.
   passage:
     label: "249b-d"
     part: "La réminiscence"
     text: |-
       Il faut en effet que l'homme arrive à saisir ce qu'on appelle “forme intelligible”, en allant d'une pluralité de sensations vers l'unité qu'on embrasse au terme d'un raisonnement. Or, il s'agit là d'une réminiscence des réalités jadis contemplées par notre âme, quand elle accompagnait le dieu dans son périple, quand elle regardait de haut ce que, à présent, nous appelons “être” et qu'elle levait la tête pour contempler ce qui est réellement.
-  points: []
+  points:
+  - id: "platon-phedre-adrastee-p13-1"
+    fragment: "1/2"
+    sentence: "« Il faut en effet que l'homme arrive à saisir ce qu'on appelle “___”, en allant d'une pluralité de sensations vers l'unité qu'on embrasse au terme d'un raisonnement. »"
+    answer: "forme intelligible"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-2"
+    fragment: "1/2"
+    sentence: "« Il faut en effet que l'homme arrive à saisir ce qu'on appelle “forme intelligible”, en allant ___ vers l'unité qu'on embrasse au terme d'un raisonnement. »"
+    answer: "d'une pluralité de sensations"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-3"
+    fragment: "1/2"
+    sentence: "« Il faut en effet que l'homme arrive à saisir ce qu'on appelle “forme intelligible”, en allant d'une pluralité de sensations vers ___ qu'on embrasse au terme d'un raisonnement. »"
+    answer: "l'unité"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-4"
+    fragment: "1/2"
+    sentence: "« Il faut en effet que l'homme arrive à saisir ce qu'on appelle “forme intelligible”, en allant d'une pluralité de sensations vers l'unité qu'on embrasse ___. »"
+    answer: "au terme d'un raisonnement"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-5"
+    fragment: "1/2"
+    sentence: "« Il faut en effet que l'homme arrive à saisir ce qu'on appelle “forme intelligible”, ___. »"
+    answer: "en allant d'une pluralité de sensations vers l'unité qu'on embrasse au terme d'un raisonnement"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-6"
+    fragment: "2/2"
+    sentence: "« Or, il s'agit là d'___ des réalités jadis contemplées par notre âme, quand elle accompagnait le dieu dans son périple, quand elle regardait de haut ce que, à présent, nous appelons “être” et qu'elle levait la tête pour contempler ce qui est réellement. »"
+    answer: "une réminiscence"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-7"
+    fragment: "2/2"
+    sentence: "« Or, il s'agit là d'une réminiscence des réalités ___, quand elle accompagnait le dieu dans son périple, quand elle regardait de haut ce que, à présent, nous appelons “être” et qu'elle levait la tête pour contempler ce qui est réellement. »"
+    answer: "jadis contemplées par notre âme"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-8"
+    fragment: "2/2"
+    sentence: "« Or, il s'agit là d'une réminiscence des réalités jadis contemplées par notre âme, quand ___ dans son périple, quand elle regardait de haut ce que, à présent, nous appelons “être” et qu'elle levait la tête pour contempler ce qui est réellement. »"
+    answer: "elle accompagnait le dieu"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-9"
+    fragment: "2/2"
+    sentence: "« Or, il s'agit là d'une réminiscence des réalités jadis contemplées par notre âme, quand elle accompagnait le dieu dans son périple, quand ___ ce que, à présent, nous appelons “être” et qu'elle levait la tête pour contempler ce qui est réellement. »"
+    answer: "elle regardait de haut"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-10"
+    fragment: "2/2"
+    sentence: "« Or, il s'agit là d'une réminiscence des réalités jadis contemplées par notre âme, quand elle accompagnait le dieu dans son périple, quand elle regardait de haut ce que, à présent, nous appelons “être” et qu'elle levait la tête pour contempler ___. »"
+    answer: "ce qui est réellement"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-11"
+    fragment: "2/2"
+    sentence: "« Or, ___, quand elle accompagnait le dieu dans son périple, quand elle regardait de haut ce que, à présent, nous appelons “être” et qu'elle levait la tête pour contempler ce qui est réellement. »"
+    answer: "il s'agit là d'une réminiscence des réalités jadis contemplées par notre âme"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-12"
+    fragment: "2/2"
+    sentence: "« Or, il s'agit là d'une réminiscence des réalités jadis contemplées par notre âme, quand elle accompagnait le dieu dans son périple, quand elle regardait de haut ce que, à présent, nous appelons “être” et qu'___. »"
+    answer: "elle levait la tête pour contempler ce qui est réellement"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-13"
+    sentence: "L'homme doit saisir la **forme** en allant d'une pluralité de ___ vers l'unité."
+    answer: "sensations"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-14"
+    sentence: "L'homme doit saisir la **forme** en allant d'une pluralité de sensations vers l'___."
+    answer: "unité"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-15"
+    sentence: "L'unité visée s'embrasse au terme d'un ___."
+    answer: "raisonnement"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-16"
+    sentence: "La saisie d'une forme à travers les sensations est une ___."
+    answer: "réminiscence"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-17"
+    sentence: "Les réalités dont on se ressouvient ont été vues quand l'âme accompagnait le ___."
+    answer: "dieu"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-18"
+    sentence: "Le ressouvenir d'un savoir antérieur à cette vie se dit en grec ___."
+    answer: "*anamnèsis*"
+    alt: ["anamnèsis", "anamnesis"]
+  - id: "platon-phedre-adrastee-p13-19"
+    sentence: "L'âme céleste regardait de haut ce que nous appelons à présent ___."
+    answer: "être"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-20"
+    sentence: "Dans la réminiscence, la sensation n'est pas la source du savoir mais son ___."
+    answer: "occasion"
+    alt: []
+  - id: "platon-phedre-adrastee-p13-21"
+    sentence: "___ soutient que la réminiscence au sens propre est __réservée au **philosophe**__."
+    answer: "D. Scott"
+    alt: []
 - id: "platon-phedre-adrastee-p13b"
   title: "Les ailes du philosophe"
-  notes: ""
+  notes: |-
+    {coral}**Seul le philosophe a des ailes, parce qu'il s'attache par le souvenir aux réalités mêmes qui font la divinité des dieux.**{/coral}
+
+    **Pourquoi « aussi est-il juste » ?** La conséquence découle de la réminiscence : si penser vraiment, c'est se souvenir, {amber}__celui qui s'y applique sans cesse retrouve ce que le souvenir rend__{/amber}. C'est la raison de l'exception des trois mille ans (249a) : elle n'était pas une faveur.
+
+    **Pourquoi « la pensée » ?** Les ailes sont attribuées à la {violet}pensée{/violet} : le corps du philosophe reste sur terre, ce qui s'élève est ce qui connaît.
+
+    **Pourquoi « dans la mesure de ses forces » ?** L'homme ne contemple {red}pas comme le dieu{/red}, d'une vue directe : il s'attache {green}par le souvenir{/green}, autant qu'il le peut.
+
+    **La formule décisive.** Ces réalités sont {teal}« celles qui, parce qu'il s'y attache, font qu'un dieu est un dieu »{/teal}.
+
+    | Ordre naïf | Ordre du texte |
+    | les réalités sont vraies parce que les dieux les voient | le dieu est divin parce qu'il s'attache à elles |
+
+    {coral}**La divinité est reçue des réalités**{/coral} : elles précèdent les dieux dans l'ordre des raisons. Dès lors, s'attacher à elles, c'est {amber}devenir semblable au dieu{/amber} autant qu'un homme le peut.
+
+    ! Le texte ne divinise {red}pas le philosophe{/red} : il dit qu'il {green}partage l'objet{/green} qui fait la divinité.
   passage:
     label: "249b-d"
     part: "La réminiscence"
     text: |-
       Aussi est-il juste assurément que seule ait des ailes la pensée du philosophe, car les réalités auxquelles elle ne cesse, dans la mesure de ses forces, de s'attacher par le souvenir, ce sont justement celles qui, parce qu'il s'y attache, font qu'un dieu est un dieu.
-  points: []
+  points:
+  - id: "platon-phedre-adrastee-p13b-1"
+    sentence: "« Aussi est-il juste assurément ___, car les réalités auxquelles elle ne cesse, dans la mesure de ses forces, de s'attacher par le souvenir, ce sont justement celles qui, parce qu'il s'y attache, font qu'un dieu est un dieu. »"
+    answer: "que seule ait des ailes la pensée du philosophe"
+    alt: []
+  - id: "platon-phedre-adrastee-p13b-2"
+    sentence: "« Aussi est-il juste assurément que seule ait des ailes la pensée du philosophe, car les réalités auxquelles elle ne cesse, dans la mesure de ses forces, de s'attacher ___, ce sont justement celles qui, parce qu'il s'y attache, font qu'un dieu est un dieu. »"
+    answer: "par le souvenir"
+    alt: []
+  - id: "platon-phedre-adrastee-p13b-3"
+    sentence: "« Aussi est-il juste assurément que seule ait des ailes la pensée du philosophe, car les réalités auxquelles elle ne cesse, ___, de s'attacher par le souvenir, ce sont justement celles qui, parce qu'il s'y attache, font qu'un dieu est un dieu. »"
+    answer: "dans la mesure de ses forces"
+    alt: []
+  - id: "platon-phedre-adrastee-p13b-4"
+    sentence: "« Aussi est-il juste assurément que seule ait des ailes la pensée du philosophe, car les réalités auxquelles elle ne cesse, dans la mesure de ses forces, de s'attacher par le souvenir, ce sont justement celles qui, parce qu'il s'y attache, ___. »"
+    answer: "font qu'un dieu est un dieu"
+    alt: []
+  - id: "platon-phedre-adrastee-p13b-5"
+    sentence: "« Aussi est-il juste assurément que seule ait des ailes ___, car les réalités auxquelles elle ne cesse, dans la mesure de ses forces, de s'attacher par le souvenir, ce sont justement celles qui, parce qu'il s'y attache, font qu'un dieu est un dieu. »"
+    answer: "la pensée du philosophe"
+    alt: []
+  - id: "platon-phedre-adrastee-p13b-6"
+    sentence: "« Aussi est-il juste assurément que seule ait des ailes la pensée du philosophe, car ___, dans la mesure de ses forces, de s'attacher par le souvenir, ce sont justement celles qui, parce qu'il s'y attache, font qu'un dieu est un dieu. »"
+    answer: "les réalités auxquelles elle ne cesse"
+    alt: []
+  - id: "platon-phedre-adrastee-p13b-7"
+    sentence: "« Aussi est-il juste assurément que seule ait des ailes la pensée du philosophe, car les réalités auxquelles elle ne cesse, dans la mesure de ses forces, de s'attacher par le souvenir, ___. »"
+    answer: "ce sont justement celles qui, parce qu'il s'y attache, font qu'un dieu est un dieu"
+    alt: []
+  - id: "platon-phedre-adrastee-p13b-8"
+    sentence: "« Aussi ___, car les réalités auxquelles elle ne cesse, dans la mesure de ses forces, de s'attacher par le souvenir, ce sont justement celles qui, parce qu'il s'y attache, font qu'un dieu est un dieu. »"
+    answer: "est-il juste assurément que seule ait des ailes la pensée du philosophe"
+    alt: []
+  - id: "platon-phedre-adrastee-p13b-9"
+    sentence: "Il est juste que seule ait des **ailes** la pensée du ___."
+    answer: "philosophe"
+    alt: []
+  - id: "platon-phedre-adrastee-p13b-10"
+    sentence: "La pensée du philosophe s'attache aux réalités par le ___."
+    answer: "souvenir"
+    alt: []
+  - id: "platon-phedre-adrastee-p13b-11"
+    sentence: "Les réalités auxquelles s'attache le philosophe sont celles qui font qu'un dieu est un ___."
+    answer: "dieu"
+    alt: []
+  - id: "platon-phedre-adrastee-p13b-12"
+    sentence: "Dans le *Phèdre*, le dieu reçoit sa divinité des ___ __auxquelles il s'attache__."
+    answer: "réalités"
+    alt: ["Formes"]
+  - id: "platon-phedre-adrastee-p13b-13"
+    sentence: "Le philosophe s'attache aux réalités autant que ses ___ le lui permettent."
+    answer: "forces"
+    alt: []
 - id: "platon-phedre-adrastee-p13c"
   title: "L'initié que la foule croit fou"
-  notes: ""
+  notes: |-
+    {coral}**Le bon usage du souvenir rend parfait, mais cette perfection passe pour un dérangement.**{/coral}
+
+    **Pourquoi « un usage correct » ?** Avoir des réminiscences ne suffit pas : {amber}__il faut s'en servir__{/amber}, remonter de la ressemblance à la réalité.
+
+    **Pourquoi les « mystères parfaits » ?** Le texte joue en grec sur *teleos*, parfait, et *teletè*, initiation : celui qui est {violet}toujours initié{/violet} devient {violet}vraiment parfait{/violet}. L'initiation véritable n'est {red}pas un rite accompli une fois{/red} : c'est {green}le retour continu de la pensée aux réalités{/green}. Il en est « le seul » capable.
+
+    **Pourquoi la foule se trompe-t-elle ?** Deux gestes inséparables :
+
+    | Geste | Ce qu'en voit la foule |
+    | se détacher de ce à quoi tiennent les hommes | il néglige l'argent, les honneurs |
+    | s'attacher au divin | rien : elle ne le voit pas |
+
+    Elle ne perçoit que {pink}le détachement{/pink} et conclut qu'il {red}a perdu la tête{/red}, alors qu'il {green}est possédé par un dieu{/green}.
+
+    ? possession divine (enthousiasme) : l'état de celui qu'un dieu habite et met hors de ses conduites ordinaires.
+
+    **Où mène la phrase ?** Elle ramène au sujet de la palinodie : {coral}la philosophie ainsi décrite est une folie divine{/coral}. Le paragraphe suivant la nommera la quatrième.
+
+    ! La « folie » du philosophe n'est {red}pas une absence de raison{/red} : c'est le nom que lui donne {pink}qui ignore ce qu'il regarde{/pink}.
   passage:
     label: "249b-d"
     part: "La réminiscence"
     text: |-
       Et, bien sûr, l'homme qui fait un usage correct de ce genre de remémoration, est le seul qui puisse, parce qu'il est toujours initié aux mystères parfaits, devenir vraiment parfait. Mais, comme il s'est détaché de ce à quoi tiennent les hommes et qu'il s'attache à ce qui est divin, la foule le prend à partie en disant qu'il a perdu la tête, alors qu'il est possédé par un dieu, ce dont ne se rend pas compte la foule.
-  points: []
+  points:
+  - id: "platon-phedre-adrastee-p13c-1"
+    fragment: "1/2"
+    sentence: "« Et, bien sûr, l'homme qui fait ___ de ce genre de remémoration, est le seul qui puisse, parce qu'il est toujours initié aux mystères parfaits, devenir vraiment parfait. »"
+    answer: "un usage correct"
+    alt: []
+  - id: "platon-phedre-adrastee-p13c-2"
+    fragment: "1/2"
+    sentence: "« Et, bien sûr, l'homme qui fait un usage correct de ce genre de remémoration, est le seul qui puisse, parce qu'il est toujours initié ___, devenir vraiment parfait. »"
+    answer: "aux mystères parfaits"
+    alt: []
+  - id: "platon-phedre-adrastee-p13c-3"
+    fragment: "1/2"
+    sentence: "« Et, bien sûr, l'homme qui fait un usage correct de ce genre de remémoration, est le seul qui puisse, parce qu'il est toujours initié aux mystères parfaits, devenir ___. »"
+    answer: "vraiment parfait"
+    alt: []
+  - id: "platon-phedre-adrastee-p13c-4"
+    fragment: "1/2"
+    sentence: "« Et, bien sûr, ___, parce qu'il est toujours initié aux mystères parfaits, devenir vraiment parfait. »"
+    answer: "l'homme qui fait un usage correct de ce genre de remémoration, est le seul qui puisse"
+    alt: []
+  - id: "platon-phedre-adrastee-p13c-5"
+    fragment: "2/2"
+    sentence: "« Mais, comme il ___ et qu'il s'attache à ce qui est divin, la foule le prend à partie en disant qu'il a perdu la tête, alors qu'il est possédé par un dieu, ce dont ne se rend pas compte la foule. »"
+    answer: "s'est détaché de ce à quoi tiennent les hommes"
+    alt: []
+  - id: "platon-phedre-adrastee-p13c-6"
+    fragment: "2/2"
+    sentence: "« Mais, comme il s'est détaché de ce à quoi tiennent les hommes et qu'il s'attache ___, la foule le prend à partie en disant qu'il a perdu la tête, alors qu'il est possédé par un dieu, ce dont ne se rend pas compte la foule. »"
+    answer: "à ce qui est divin"
+    alt: []
+  - id: "platon-phedre-adrastee-p13c-7"
+    fragment: "2/2"
+    sentence: "« Mais, comme il s'est détaché de ce à quoi tiennent les hommes et qu'il s'attache à ce qui est divin, la foule le prend à partie en disant ___, alors qu'il est possédé par un dieu, ce dont ne se rend pas compte la foule. »"
+    answer: "qu'il a perdu la tête"
+    alt: []
+  - id: "platon-phedre-adrastee-p13c-8"
+    fragment: "2/2"
+    sentence: "« Mais, comme il s'est détaché de ce à quoi tiennent les hommes et qu'il s'attache à ce qui est divin, la foule le prend à partie en disant qu'il a perdu la tête, alors qu'il est ___, ce dont ne se rend pas compte la foule. »"
+    answer: "possédé par un dieu"
+    alt: []
+  - id: "platon-phedre-adrastee-p13c-9"
+    fragment: "2/2"
+    sentence: "« Mais, comme il s'est détaché de ce à quoi tiennent les hommes et qu'il s'attache à ce qui est divin, la foule le prend à partie en disant qu'il a perdu la tête, ___. »"
+    answer: "alors qu'il est possédé par un dieu, ce dont ne se rend pas compte la foule"
+    alt: []
+  - id: "platon-phedre-adrastee-p13c-10"
+    fragment: "2/2"
+    sentence: "« Mais, comme il s'est détaché de ce à quoi tiennent les hommes et qu'il s'attache à ce qui est divin, ___, alors qu'il est possédé par un dieu, ce dont ne se rend pas compte la foule. »"
+    answer: "la foule le prend à partie en disant qu'il a perdu la tête"
+    alt: []
+  - id: "platon-phedre-adrastee-p13c-11"
+    sentence: "Seul devient vraiment parfait l'homme qui fait un usage ___ de la remémoration."
+    answer: "correct"
+    alt: ["droit"]
+  - id: "platon-phedre-adrastee-p13c-12"
+    sentence: "Celui qui use bien du souvenir est toujours initié aux ___ __parfaits__."
+    answer: "mystères"
+    alt: []
+  - id: "platon-phedre-adrastee-p13c-13"
+    sentence: "La **foule** dit du philosophe qu'il a ___."
+    answer: "perdu la tête"
+    alt: []
+  - id: "platon-phedre-adrastee-p13c-14"
+    sentence: "En vérité, le philosophe que la foule croit fou est ___."
+    answer: "possédé par un dieu"
+    alt: ["possédé"]
+  - id: "platon-phedre-adrastee-p13c-15"
+    sentence: "Le philosophe s'est détaché de ce à quoi tiennent les hommes pour s'attacher à ce qui est ___."
+    answer: "divin"
+    alt: []
+- id: "platon-phedre-adrastee-o1"
+  title: "La réminiscence et le destin des âmes"
+  notes: |-
+    **La réminiscence revient dans trois dialogues**, avec un accent différent chaque fois.
+
+    | Dialogue | Occasion du souvenir | Ce qu'elle sert à établir |
+    | *Ménon*, 81c-86b | l'interrogation d'un jeune esclave | qu'on peut chercher ce qu'on ne sait pas |
+    | *Phédon*, 72e-77a | des choses égales perçues | que l'âme existait avant la naissance |
+    | *Phèdre*, 249b-250c | des sensations multiples, puis la beauté | ce qui fait l'homme et la folie du philosophe |
+
+    **Le destin des âmes**, de même, se raconte ailleurs.
+
+    | Mythe | Trait propre |
+    | {sky}*Gorgias*{/sky}, 523a-526d | des juges examinent les âmes nues |
+    | {sky}*Phédon*{/sky}, 107d-114c | des séjours distincts selon la souillure ou la pureté |
+    | {sky}*République*{/sky}, 614b-621d | un voyage de mille ans, des peines au décuple, un choix de vie |
+
+    **Ce que le passage apporte au concept de vie.** __Une même âme traverse plusieurs vies__ : {coral}« vie » désigne à la fois le mouvement sans fin de l'âme et chacun des genres de vie qu'elle mène{/coral}. La seconde peut être dite meilleure ou pire, et elle se choisit.
+
+    ! Ces récits ne se laissent {red}pas fondre en un seul système{/red} : ils s'accordent sur {green}la responsabilité de l'âme{/green} et varient sur les détails.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "platon-phedre-adrastee-o1-1"
+    sentence: "Dans le ___, la réminiscence s'illustre par l'interrogation d'un jeune **esclave**."
+    answer: "*Ménon*"
+    alt: ["Ménon"]
+  - id: "platon-phedre-adrastee-o1-2"
+    sentence: "Dans le ___, la perception de choses **égales** donne l'occasion de la réminiscence."
+    answer: "*Phédon*"
+    alt: ["Phédon"]
+  - id: "platon-phedre-adrastee-o1-3"
+    sentence: "Dans le *Phédon*, la réminiscence sert à établir que l'âme existait avant la ___."
+    answer: "naissance"
+    alt: []
+  - id: "platon-phedre-adrastee-o1-4"
+    sentence: "Le ___ raconte un jugement où les juges examinent les âmes **nues**."
+    answer: "*Gorgias*"
+    alt: ["Gorgias"]
+  - id: "platon-phedre-adrastee-o1-5"
+    sentence: "Au livre X de la *République*, le voyage des âmes dure ___ ans, avec des peines au décuple."
+    answer: "mille"
+    alt: ["1000"]
