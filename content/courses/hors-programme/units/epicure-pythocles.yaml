@@ -1,8 +1,12 @@
 # Unité de texte (voir content/textes.md) : Épicure, Lettre à Pythoclès,
 # § 85-88, traduction P.-M. Morel (GF, 2011), telle que la donne le chapitre du
 # manuel « Connaître la nature pour vivre heureux » d'Anne-Claire Joncheray,
-# p. 139-159 (scan fourni par l'utilisateur, lu sur l'image). Découpage seul :
-# rappels et cartes à écrire.
+# p. 139-159 (scan fourni par l'utilisateur, lu sur l'image), qui est aussi la
+# source des rappels.
+#
+# Deux phrases du § 85-86 sont coupées à une virgule, leur commentaire étant
+# long : « comme c'est aussi le cas… » et « comme quand nous disons… » ouvrent
+# une leçon à part, sous le même repère.
 #
 # « Préambule » : les deux phrases qui précèdent « En premier lieu » ne sont pas
 # dans l'extrait imprimé en tête du chapitre ; elles sont reprises des deux
@@ -13,6 +17,13 @@
 # avec des écarts : « ou bien pour elle-même » (p. 147) pour « par elle-même » ;
 # « de la même manière que lorsque », « genres de vies », « qui n'ont qu'une
 # façon » (p. 150). « Certains des choses apparentes » (§ 87) est ainsi imprimé.
+#
+# Citations d'auteurs : la page 149 renvoie « Si nous n'étions troublés… » à un
+# « Ibid. » qui suit Lucrèce ; c'est la Maxime capitale XI (vérifié). La page
+# 155 imprime deux fois « ceux qui se consacrent à l'étude de ces faits »
+# (Lettre à Hérodote, §79) : la répétition est retirée. Les barres de fin de
+# vers de Lucrèce et les tirets de la Maxime XI sont remplacés (espaces,
+# virgules).
 
 id: "epicure-pythocles"
 title: "Connaître le ciel pour vivre sans trouble"
@@ -22,84 +33,1626 @@ color: "blue"
 group: "Épicure : la nature"
 depth: "normale"
 lessons:
+- id: "epicure-pythocles-i1"
+  title: "La lettre, sa place et son plan"
+  notes: |-
+    **Le texte ouvre la** {sky}*Lettre à Pythoclès*{/sky} **d'Épicure**, {coral}l'un des trois abrégés de sa philosophie laissés à ses disciples{/coral}.
+
+    | Lettre | Ce qu'elle expose |
+    | *Lettre à Hérodote* | la physique et la théorie de la connaissance |
+    | *Lettre à Ménécée* | l'éthique |
+    | *Lettre à Pythoclès* | les météores et la cosmologie |
+
+    **Pourquoi cette lettre ne se suffit-elle pas ?** parce qu'elle {amber}__s'appuie sur les acquis__{/amber} de physique et de théorie de la connaissance de la *Lettre à Hérodote*, et qu'elle {amber}__déborde les développements éthiques__{/amber} de la *Lettre à Ménécée*. Elle donne {coral}les fondements de la science des phénomènes célestes et cosmologiques{/coral} : elle dit {amber}ce que sont ces phénomènes{/amber} et {amber}par quelle méthode on les connaît{/amber}.
+
+    **Pourquoi ce savoir a-t-il des limites ?** parce que ces phénomènes {amber}échappent en partie à notre perception{/amber} et surtout parce qu'{amber}ils sont d'une très grande diversité{/amber} : il est difficile de leur trouver des causes uniques et d'en donner des {red}explications dogmatiques{/red}. Mais rester dans l'ignorance expose à ses pièges, {red}la superstition{/red} et {red}les croyances aveugles{/red}. Il faut donc une méthode viable et raisonnable : {green}**la méthode des explications multiples**{/green}.
+
+    **Le plan.**
+
+    | Mouvement | Lieu | Ce qui s'y joue |
+    | répondre à la demande du disciple et rappeler la physique | Préambule | Les arguments sur la nature sont utiles à tous et doivent être gardés en mémoire avec ceux de la lettre à Hérodote. |
+    | fixer la fin de la connaissance du ciel et séparer sa méthode | §85-86 | Elle ne vise que l'absence de trouble, et ses objets, à la différence de ceux de l'éthique et de la physique, ont plusieurs causes. |
+    | défendre la pluralité des causes contre le mythe | §86-87 | Notre vie demande qu'on suive les apparences, et choisir une explication parmi d'autres égales fait sortir de la science. |
+    | donner le moyen de juger les explications | §87-88 | Les phénomènes proches de nous fournissent des signes de ce qui s'accomplit dans le ciel. |
+
+    ! La méthode des explications multiples {red}n'est pas un renoncement au savoir{/red} ni à la recherche des causes : c'est {green}le refus d'affirmer une supposition sans avoir considéré toutes les explications possibles{/green}.
+  passage:
+    label: "Introduction"
+  tables:
+  - table: "mouvement-lieu-ce-qui-s-y-joue"
+    exercises:
+    - {kind: bank, column: "Ce qui s'y joue"}
+  points:
+  - id: "epicure-pythocles-i1-1"
+    sentence: "L'extrait étudié ouvre la *___* d'Épicure, __qui traite des **météores** et de la **cosmologie**__."
+    answer: "Lettre à Pythoclès"
+    alt: []
+  - id: "epicure-pythocles-i1-2"
+    sentence: "La *Lettre à Pythoclès* est __l'un des ___ **abrégés** de sa philosophie__ qu'Épicure a laissés à ses disciples."
+    answer: "trois"
+    alt: ["3"]
+  - id: "epicure-pythocles-i1-3"
+    sentence: "__La **physique** et la **théorie de la connaissance** sur lesquelles s'appuie la *Lettre à Pythoclès* sont exposées dans la__ *___*."
+    answer: "Lettre à Hérodote"
+    alt: []
+  - id: "epicure-pythocles-i1-4"
+    sentence: "__Les développements **éthiques** que déborde la *Lettre à Pythoclès* sont ceux de la__ *___*."
+    answer: "Lettre à Ménécée"
+    alt: []
+  - id: "epicure-pythocles-i1-5"
+    sentence: "La *Lettre à Pythoclès* dit **ce que sont les phénomènes célestes** et __par quelle ___ on les connaît__."
+    answer: "méthode"
+    alt: []
+  - id: "epicure-pythocles-i1-6"
+    sentence: "__La connaissance des phénomènes célestes est limitée__ d'abord parce qu'ils échappent en partie à notre ___."
+    answer: "perception"
+    alt: []
+  - id: "epicure-pythocles-i1-7"
+    sentence: "__La connaissance des phénomènes célestes est limitée__ surtout parce qu'ils sont d'une très grande ___, ce qui rend difficile de leur trouver des causes uniques."
+    answer: "diversité"
+    alt: []
+  - id: "epicure-pythocles-i1-8"
+    sentence: "__Les **pièges de l'ignorance** qu'il faut éviter en matière de météores sont les croyances aveugles et__ la ___."
+    answer: "superstition"
+    alt: []
+  - id: "epicure-pythocles-i1-9"
+    sentence: "Face à la diversité des météores, __Épicure expose la **méthode**__ des ___."
+    answer: "explications multiples"
+    alt: []
+- id: "epicure-pythocles-i2"
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **Le texte se demande {amber}comment connaître des phénomènes aussi divers que ceux du ciel sans cesser d'en faire une science{/amber}**, et à quoi cette science sert.
+
+    De fait, on ne peut ni les ignorer, car {red}l'ignorance trouble l'âme{/red}, ni leur imposer une explication unique, car {red}rien ne permet de la choisir{/red}.
+
+    {coral}**La connaissance des météores n'a pas d'autre fin que la paix de l'âme, et cette fin commande sa méthode : garder toutes les explications qui s'accordent avec les apparences.**{/coral}
+
+    **Pourquoi cette méthode est-elle permise ici et non partout ?** parce qu'Épicure distingue d'abord {amber}deux champs de la science de la nature{/amber}.
+
+    | Champ | Ce qu'il étudie | Ce qu'il peut atteindre |
+    | la {violet}**physique**{/violet} | les principes de la nature, les atomes et le vide | la vérité |
+    | la {violet}**météorologie**{/violet} | les phénomènes cosmologiques, astronomiques et météorologiques | le vraisemblable |
+
+    La météorologie {amber}applique la physique{/amber} à la compréhension rationnelle et matérielle de ces phénomènes : celui qui l'étudie doit donc maîtriser des principes tenus pour vrais.
+
+    **Pourquoi l'étude des météores est-elle seconde ?** en deux sens. __Elle n'intervient qu'après la physique__, qui doit {coral}la fonder et l'encadrer{/coral} ; __elle n'est pas la plus importante__, puisqu'elle est {coral}subordonnée à l'éthique{/coral}. Si on ne peut s'en passer, {red}ce n'est pas qu'elle vaille pour elle-même{/red} : c'est qu'{green}en éradiquant les croyances superstitieuses elle libère l'âme de la peur et de l'erreur{/green}.
+
+    __Dès lors, comment concilier la diversité des météores avec la connaissance que réclame la paix de l'âme, sans tomber dans un__ {red}__dogmatisme aveugle__{/red} __?__ Et un sage voué à l'étude de la nature peut-il se contenter du vraisemblable sans {red}**renoncer**{/red} et verser dans le {violet}scepticisme{/violet} ?
+
+    | Difficulté | Lieu | Réponse du texte |
+    | à quoi bon connaître le ciel | §85 | à ôter le trouble |
+    | faut-il l'étudier comme le reste | §86 | non, il suppose plusieurs causes |
+    | le vraisemblable est-il un abandon | §87 | non, c'est choisir qui mène au mythe |
+    | comment juger une explication | §87-88 | par des signes pris près de nous |
+
+    ! Le vraisemblable {red}ne vaut pas pour toute la science de la nature{/red} : les principes de la physique, eux, relèvent de {green}la vérité{/green}.
+  passage:
+    label: "Introduction"
+  tables:
+  - table: "difficulte-lieu-reponse-du-texte"
+    exercises:
+    - {kind: bank, column: "Réponse du texte"}
+  points:
+  - id: "epicure-pythocles-i2-1"
+    sentence: "__La **thèse** du texte :__ la connaissance des météores n'a pas d'autre fin que ___, et cette fin commande sa méthode."
+    answer: "la paix de l'âme"
+    alt: ["l'absence de trouble", "l'ataraxie"]
+  - id: "epicure-pythocles-i2-2"
+    sentence: "La connaissance des météores n'a pas d'autre fin que la paix de l'âme, __et cette fin commande sa **méthode** : garder toutes les explications__ qui ___."
+    answer: "s'accordent avec les apparences"
+    alt: ["s'accordent aux apparences"]
+  - id: "epicure-pythocles-i2-3"
+    sentence: "__La **physique** épicurienne étudie les principes de la nature__ que sont ___."
+    answer: "les atomes et le vide"
+    alt: []
+  - id: "epicure-pythocles-i2-4"
+    sentence: "__La **météorologie** applique la physique à la compréhension__ ___ des phénomènes cosmologiques, astronomiques et météorologiques."
+    answer: "rationnelle et matérielle"
+    alt: []
+  - id: "epicure-pythocles-i2-5"
+    sentence: "__Des deux champs de la science de la nature, celui où l'on recherche **la vérité** est__ ___."
+    answer: "la physique"
+    alt: []
+  - id: "epicure-pythocles-i2-6"
+    sentence: "__La **météorologie**, à la différence de la physique, peut se contenter__ ___."
+    answer: "du vraisemblable"
+    alt: []
+  - id: "epicure-pythocles-i2-7"
+    sentence: "__L'étude des météores est **seconde** d'abord parce qu'elle__ n'intervient qu'après ___, qui doit la fonder et l'encadrer."
+    answer: "la physique"
+    alt: []
+  - id: "epicure-pythocles-i2-8"
+    sentence: "__L'étude des météores est **seconde** aussi parce qu'elle n'est pas la plus importante__ et doit être subordonnée à ___."
+    answer: "l'éthique"
+    alt: []
+  - id: "epicure-pythocles-i2-9"
+    sentence: "__Si on ne peut se passer de l'étude des météores__, c'est qu'en éradiquant ___ elle libère l'âme de la peur et de l'erreur."
+    answer: "les croyances superstitieuses"
+    alt: ["les superstitions"]
+  - id: "epicure-pythocles-i2-10"
+    sentence: "__Le texte demande comment concilier la diversité des météores avec la connaissance que réclame la paix de l'âme__ sans tomber dans un ___."
+    answer: "dogmatisme aveugle"
+    alt: []
+  - id: "epicure-pythocles-i2-11"
+    sentence: "__La difficulté que soulève le **vraisemblable** :__ s'en contenter, n'est-ce pas renoncer et verser dans le ___ ?"
+    answer: "scepticisme"
+    alt: []
 - id: "epicure-pythocles-p1"
-  title: "Un abrégé à garder en mémoire"
-  notes: ""
+  title: "Un abrégé utile à tous"
+  notes: |-
+    **La lettre se présente comme {amber}la réponse à une demande{/amber}** : {teal}« {/teal}j'achève par {teal}ce que tu m'as précisément demandé »{/teal}. Épicure se pose ainsi en {violet}guide{/violet} et en maître : il communique à son élève les fondamentaux de la science des phénomènes célestes pour qu'il puisse s'y consacrer.
+
+    **Pourquoi élargir aussitôt le public ?** la demande est personnelle, mais les arguments {teal}seront utiles à {coral}beaucoup d'autres{/coral}{/teal} : {amber}aux débutants{/amber} qui {teal}n'ont goûté que récemment{/teal} à cette science, et {amber}aux hommes occupés{/amber}, {teal}accaparés par des occupations plus prenantes{/teal} que les autres. Le néophyte comme le savant, le spécialiste comme l'homme pris par ses affaires.
+
+    **Pourquoi un lectorat aussi large ?** à cause de l'{violet}**utilité**{/violet} ({blue}*chrêsima*{/blue}) de ces arguments, et leur effet est d'ordre éthique : {coral}procurer la paix de l'âme en libérant l'esprit des croyances aveugles, des illusions et des superstitions{/coral}. Aux savants perdus dans des théories erronées, la lettre apporte {green}la vérité{/green} ; aux néophytes enfermés dans l'ignorance, {green}le savoir{/green}. Son utilité est celle de la philosophie même, {violet}**le soin de l'âme**{/violet}, dont nul n'est trop jeune ni trop vieux pour avoir besoin :
+
+    {sky}*Lettre à Ménécée*, §122{/sky} : {teal}« {/teal}Qu'on ne {teal}remette pas la philosophie à plus tard parce qu'on est jeune{/teal}, et qu'on ne se {teal}lasse pas de philosopher parce qu'on est âgé{/teal}. Il n'est en effet, pour personne, {teal}ni trop tôt ni trop tard{/teal} lorsqu'il s'agit d'assurer {teal}la santé de son âme »{/teal}.
+
+    **Pourquoi dire « l'authentique » science de la nature ?** Épicure reprend la tradition des philosophies de la nature ({blue}*phusiologia*{/blue}) pour s'en distinguer deux fois : __son savoir ne s'adresse pas aux seuls spécialistes__, et __sa doctrine est seule authentique__. Pourquoi cette exclusivité ? étudier la nature sans en connaître les vrais principes, c'est {red}s'égarer{/red}. La nature est composée {amber}d'atomes et de vide{/amber} ; expliquer les phénomènes, c'est comprendre comment ces éléments s'assemblent et se manifestent. Seul l'épicurisme admet les principes de la physique atomiste, ceux de la *Lettre à Hérodote*.
+
+    **Contre qui ?** contre {sky}Platon{/sky}, {sky}Aristote{/sky} et les physiciens d'avant eux qui ne sont pas atomistes : à ses yeux, leur science repose sur des {red}principes faux{/red}. La lettre a donc deux visées complémentaires :
+
+    | Visée | Public | Ce qu'elle fait |
+    | pédagogique | les néophytes | les sortir de l'ignorance |
+    | polémique | les savants dogmatiques | les corriger |
+
+    On réfute ces écoles {red}parce que leurs théories expliquent mal les phénomènes{/red}, et surtout {red}parce qu'elles entretiennent illusions et peurs{/red} au lieu de libérer l'âme. Seule une science véritable produit l'effet attendu, la paix de l'âme.
+
+    ! « Utiles » ne veut pas dire {red}pratiques pour agir sur la nature{/red} : ces arguments sont utiles {green}à l'âme de qui les comprend{/green}.
   passage:
     label: "Préambule"
     part: "L'envoi de la lettre"
     text: |-
-      Ainsi, après avoir écrit tout le reste, j'achève par ce que tu m'as précisément demandé : ces arguments qui seront utiles à beaucoup d'autres, notamment à ceux qui n'ont goûté que récemment à l'authentique science de la nature et à ceux qui sont accaparés par des occupations plus prenantes qu'aucune autre des occupations courantes. Saisis bien, donc, ces arguments et, les gardant en mémoire, parcours-les avec acuité en y associant les autres points, que j'ai adressés à Hérodote dans le Petit Abrégé.
-  points: []
+      Ainsi, après avoir écrit tout le reste, j'achève par ce que tu m'as précisément demandé : ces arguments qui seront utiles à beaucoup d'autres, notamment à ceux qui n'ont goûté que récemment à l'authentique science de la nature et à ceux qui sont accaparés par des occupations plus prenantes qu'aucune autre des occupations courantes.
+  points:
+  - id: "epicure-pythocles-p1-1"
+    sentence: "« Ainsi, après avoir écrit tout le reste, j'achève par ___ : ces arguments qui seront utiles à beaucoup d'autres, notamment à ceux qui n'ont goûté que récemment à l'authentique science de la nature et à ceux qui sont accaparés par des occupations plus prenantes qu'aucune autre des occupations courantes. »"
+    answer: "ce que tu m'as précisément demandé"
+    alt: []
+  - id: "epicure-pythocles-p1-2"
+    sentence: "« Ainsi, après avoir écrit tout le reste, j'achève par ce que tu m'as précisément demandé : ces arguments qui seront ___, notamment à ceux qui n'ont goûté que récemment à l'authentique science de la nature et à ceux qui sont accaparés par des occupations plus prenantes qu'aucune autre des occupations courantes. »"
+    answer: "utiles à beaucoup d'autres"
+    alt: []
+  - id: "epicure-pythocles-p1-3"
+    sentence: "« Ainsi, après avoir écrit tout le reste, j'achève par ce que tu m'as précisément demandé : ces arguments qui seront utiles à beaucoup d'autres, notamment ___ à l'authentique science de la nature et à ceux qui sont accaparés par des occupations plus prenantes qu'aucune autre des occupations courantes. »"
+    answer: "à ceux qui n'ont goûté que récemment"
+    alt: []
+  - id: "epicure-pythocles-p1-4"
+    sentence: "« Ainsi, après avoir écrit tout le reste, j'achève par ce que tu m'as précisément demandé : ces arguments qui seront utiles à beaucoup d'autres, notamment à ceux qui n'ont goûté que récemment à ___ et à ceux qui sont accaparés par des occupations plus prenantes qu'aucune autre des occupations courantes. »"
+    answer: "l'authentique science de la nature"
+    alt: []
+  - id: "epicure-pythocles-p1-5"
+    sentence: "« Ainsi, après avoir écrit tout le reste, j'achève par ce que tu m'as précisément demandé : ces arguments qui seront utiles à beaucoup d'autres, notamment à ceux qui n'ont goûté que récemment à l'authentique science de la nature et à ceux qui sont ___ qu'aucune autre des occupations courantes. »"
+    answer: "accaparés par des occupations plus prenantes"
+    alt: []
+  - id: "epicure-pythocles-p1-6"
+    sentence: "« Ainsi, après avoir écrit tout le reste, j'achève par ce que tu m'as précisément demandé : ces arguments qui seront utiles à beaucoup d'autres, notamment à ceux qui n'ont goûté que récemment à l'authentique science de la nature et à ceux qui sont accaparés par des occupations plus prenantes ___. »"
+    answer: "qu'aucune autre des occupations courantes"
+    alt: []
+  - id: "epicure-pythocles-p1-7"
+    sentence: "« Ainsi, après avoir écrit tout le reste, j'achève par ce que tu m'as précisément demandé : ces arguments qui seront utiles à beaucoup d'autres, notamment à ___ et à ceux qui sont accaparés par des occupations plus prenantes qu'aucune autre des occupations courantes. »"
+    answer: "ceux qui n'ont goûté que récemment à l'authentique science de la nature"
+    alt: []
+  - id: "epicure-pythocles-p1-8"
+    sentence: "__En ouvrant sa lettre par « ce que tu m'as précisément demandé », Épicure se pose **en face de son élève**__ comme un ___."
+    answer: "guide"
+    alt: ["maître", "enseignant"]
+  - id: "epicure-pythocles-p1-9"
+    sentence: "__La demande est personnelle, mais le public s'élargit__ aux hommes occupés et aux ___, qui découvrent à peine la science de la nature."
+    answer: "néophytes"
+    alt: ["débutants"]
+  - id: "epicure-pythocles-p1-10"
+    sentence: "__Le lectorat de la lettre est large à cause de l'**utilité**__ de ses arguments, en grec *___*."
+    answer: "chrêsima"
+    alt: ["chresima"]
+  - id: "epicure-pythocles-p1-11"
+    sentence: "__L'utilité de ces arguments tient à leur effet, la paix de l'âme__, qui est d'ordre ___."
+    answer: "éthique"
+    alt: []
+  - id: "epicure-pythocles-p1-12"
+    sentence: "__La lettre apporte aux savants perdus dans des théories erronées__ **la** ___, et aux néophytes le savoir."
+    answer: "vérité"
+    alt: []
+  - id: "epicure-pythocles-p1-13"
+    sentence: "__L'utilité des principes de la science de la nature est la même que celle de la philosophie__ : le ___."
+    answer: "soin de l'âme"
+    alt: []
+  - id: "epicure-pythocles-p1-14"
+    sentence: "*Lettre à Ménécée*, §122 : « Qu'on ne ___ parce qu'on est jeune, et qu'on ne se lasse pas de philosopher parce qu'on est âgé. Il n'est en effet, pour personne, ni trop tôt ni trop tard lorsqu'il s'agit d'assurer la santé de son âme »"
+    answer: "remette pas la philosophie à plus tard"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p1-15"
+    sentence: "*Lettre à Ménécée*, §122 : « Qu'on ne remette pas la philosophie à plus tard ___, et qu'on ne se lasse pas de philosopher parce qu'on est âgé. Il n'est en effet, pour personne, ni trop tôt ni trop tard lorsqu'il s'agit d'assurer la santé de son âme »"
+    answer: "parce qu'on est jeune"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p1-16"
+    sentence: "*Lettre à Ménécée*, §122 : « Qu'on ne remette pas la philosophie à plus tard parce qu'on est jeune, et ___ parce qu'on est âgé. Il n'est en effet, pour personne, ni trop tôt ni trop tard lorsqu'il s'agit d'assurer la santé de son âme »"
+    answer: "qu'on ne se lasse pas de philosopher"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p1-17"
+    sentence: "*Lettre à Ménécée*, §122 : « Qu'on ne remette pas la philosophie à plus tard parce qu'on est jeune, et qu'on ne se lasse pas de philosopher parce qu'on est âgé. Il n'est en effet, pour personne, ___ lorsqu'il s'agit d'assurer la santé de son âme »"
+    answer: "ni trop tôt ni trop tard"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p1-18"
+    sentence: "*Lettre à Ménécée*, §122 : « Qu'on ne remette pas la philosophie à plus tard parce qu'on est jeune, et qu'on ne se lasse pas de philosopher parce qu'on est âgé. Il n'est en effet, pour personne, ni trop tôt ni trop tard lorsqu'il s'agit d'assurer ___ »"
+    answer: "la santé de son âme"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p1-19"
+    sentence: "**« Il n'est en effet, pour personne, ni trop tôt ni trop tard lorsqu'il s'agit d'assurer la santé de son âme »** : __la phrase ouvre la__ *___*."
+    answer: "Lettre à Ménécée"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p1-20"
+    sentence: "__La tradition des **philosophies de la nature** dont Épicure se démarque se dit__ *___*."
+    answer: "phusiologia"
+    alt: ["physiologia"]
+  - id: "epicure-pythocles-p1-21"
+    sentence: "__Étudier la nature **sans en connaître les vrais principes**__, c'est pour Épicure ___."
+    answer: "s'égarer"
+    alt: []
+  - id: "epicure-pythocles-p1-22"
+    sentence: "__« L'authentique science de la nature » est celle qui comprend la nature en termes__ ___."
+    answer: "atomistes"
+    alt: []
+  - id: "epicure-pythocles-p1-23"
+    sentence: "__Aux yeux d'Épicure, la science de la nature de Platon et d'Aristote repose sur des principes faux__ parce qu'ils ne sont pas ___."
+    answer: "atomistes"
+    alt: []
+  - id: "epicure-pythocles-p1-24"
+    sentence: "__La visée de la lettre qui s'adresse aux **néophytes**__ pour les sortir de l'ignorance est la visée ___."
+    answer: "pédagogique"
+    alt: []
+  - id: "epicure-pythocles-p1-25"
+    sentence: "__La visée de la lettre qui corrige les **savants dogmatiques**__ est la visée ___."
+    answer: "polémique"
+    alt: []
+  - id: "epicure-pythocles-p1-26"
+    sentence: "__Les écoles adverses sont à réfuter surtout parce qu'elles__ entretiennent ___ au lieu de libérer l'âme."
+    answer: "les illusions et les peurs"
+    alt: []
+- id: "epicure-pythocles-p1b"
+  title: "Garder les principes en mémoire"
+  notes: |-
+    **La science des météores suppose la physique, et la physique doit être sue de mémoire.** {teal}« {/teal}Saisis bien, donc{teal} »{/teal} tire la conséquence de la phrase précédente : des arguments utiles ne servent qu'à qui les possède.
+
+    **Pourquoi faut-il les « autres points » adressés à Hérodote ?** les phénomènes célestes rassemblent une grande diversité de faits ({yellow}la nature des astres, la formation des mondes, les phénomènes atmosphériques et terrestres{/yellow}), mais leur étude s'unifie par {amber}ses principes{/amber}, {amber}sa méthode{/amber} et surtout {amber}le type de causalité{/amber} qu'elle met en œuvre : tout phénomène doit, en dernière instance, être rapporté à {coral}la causalité atomique{/coral}, aux mouvements et aux propriétés des atomes. Il est donc {red}impossible de chercher sans avoir à l'esprit les principes de la physique{/red}.
+
+    **Que demande Épicure ?**
+
+    | Formule | Ce qu'elle demande |
+    | « Saisis bien » | assimiler les arguments |
+    | « les gardant en mémoire » | les retenir |
+    | « parcours-les avec acuité » | les repasser activement |
+    | « en y associant les autres points » | les appliquer |
+
+    Le {violet}**Petit Abrégé**{/violet}, c'est la *Lettre à Hérodote* : sa brièveté permet de mémoriser vite et de se donner ce que {sky}Morel{/sky} appelle un « schème intériorisé » des connaissances essentielles.
+
+    **Pourquoi la mémoire ne remplace-t-elle pas la recherche ?** parce qu'elle {red}n'est pas une récitation irréfléchie{/red} : les arguments du maître sont vrais et fiables, mais le disciple doit {green}pouvoir les vérifier en les appliquant lui-même{/green}. La mémoire guide la recherche :
+
+    {sky}*Lettre à Hérodote*, §36{/sky} : {teal}« {/teal}Il faut donc {teal}progresser dans cette direction-là continuellement{/teal}, {teal}faire entrer dans notre mémoire{/teal} ce qui nous permettra d'appréhender {teal}ce qu'il y a de vraiment fondamental{/teal} dans la réalité des choses et, tout à la fois, d'accéder à {teal}la connaissance précise et complète du détail{/teal}, dès lors que {teal}les schémas plus généraux auront été saisis et mémorisés »{/teal}.
+
+    **Pourquoi le général avant le détail ?** la mémoire fournit {amber}un socle de schémas généraux{/amber} sur lequel le raisonnement s'appuie. Qui commencerait par le détail, c'est-à-dire par la diversité des phénomènes, serait {red}dépassé et perdu, faute de savoir à quoi le rapporter{/red}. La maîtrise de ce que la physique établit sur les êtres permet seule une authentique recherche des causes.
+
+    ? étiologie : la recherche des causes.
+
+    **La lettre suit la même logique** : elle fournit au lecteur un socle d'{violet}« arguments »{/violet} à partir desquels juger et former des hypothèses. La science des phénomènes célestes {coral}suppose les acquis de la physique{/coral}, mais s'en distingue par {amber}la méthode qu'elle exige{/amber}, adaptée à la complexité des causes et réglée par la fin éthique de la recherche.
+
+    ! Mémoriser {red}ne dispense pas d'étudier les phénomènes{/red} : c'est {green}ce qui permet de les étudier sans s'y perdre{/green}.
+  passage:
+    label: "Préambule"
+    part: "L'envoi de la lettre"
+    text: |-
+      Saisis bien, donc, ces arguments et, les gardant en mémoire, parcours-les avec acuité en y associant les autres points, que j'ai adressés à Hérodote dans le Petit Abrégé.
+  points:
+  - id: "epicure-pythocles-p1b-1"
+    sentence: "« Saisis bien, donc, ces arguments et, ___, parcours-les avec acuité en y associant les autres points, que j'ai adressés à Hérodote dans le Petit Abrégé. »"
+    answer: "les gardant en mémoire"
+    alt: []
+  - id: "epicure-pythocles-p1b-2"
+    sentence: "« Saisis bien, donc, ces arguments et, les gardant en mémoire, ___ en y associant les autres points, que j'ai adressés à Hérodote dans le Petit Abrégé. »"
+    answer: "parcours-les avec acuité"
+    alt: []
+  - id: "epicure-pythocles-p1b-3"
+    sentence: "« Saisis bien, donc, ces arguments et, les gardant en mémoire, parcours-les avec acuité ___, que j'ai adressés à Hérodote dans le Petit Abrégé. »"
+    answer: "en y associant les autres points"
+    alt: []
+  - id: "epicure-pythocles-p1b-4"
+    sentence: "« Saisis bien, donc, ces arguments et, les gardant en mémoire, parcours-les avec acuité en y associant les autres points, que j'ai adressés ___. »"
+    answer: "à Hérodote dans le Petit Abrégé"
+    alt: []
+  - id: "epicure-pythocles-p1b-5"
+    sentence: "« ___ et, les gardant en mémoire, parcours-les avec acuité en y associant les autres points, que j'ai adressés à Hérodote dans le Petit Abrégé. »"
+    answer: "Saisis bien, donc, ces arguments"
+    alt: []
+  - id: "epicure-pythocles-p1b-6"
+    sentence: "__L'étude des phénomènes célestes, malgré la diversité de ses faits, **s'unifie**__ par ses principes, sa méthode et le type de ___ qu'elle met en œuvre."
+    answer: "causalité"
+    alt: []
+  - id: "epicure-pythocles-p1b-7"
+    sentence: "__Dans le ciel d'Épicure, tout phénomène doit en dernière instance être rapporté__ à la ___."
+    answer: "causalité atomique"
+    alt: []
+  - id: "epicure-pythocles-p1b-8"
+    sentence: "__« Les autres points » qu'il faut associer aux arguments sur le ciel sont les principes__ de la ___."
+    answer: "physique"
+    alt: ["physique atomiste"]
+  - id: "epicure-pythocles-p1b-9"
+    sentence: "__Le « **Petit Abrégé** » auquel renvoie Épicure est la__ *___*."
+    answer: "Lettre à Hérodote"
+    alt: []
+  - id: "epicure-pythocles-p1b-10"
+    sentence: "__Selon Morel, le Petit Abrégé produit chez le disciple un **schème**__ ___ des connaissances essentielles."
+    answer: "intériorisé"
+    alt: []
+  - id: "epicure-pythocles-p1b-11"
+    sentence: "__La mémorisation que demande Épicure n'est pas irréfléchie mais **active**__ : le disciple doit pouvoir ___ les arguments en les appliquant lui-même."
+    answer: "vérifier"
+    alt: []
+  - id: "epicure-pythocles-p1b-12"
+    sentence: "__La mémoire ne se substitue pas à la recherche__ : elle doit la ___."
+    answer: "guider"
+    alt: []
+  - id: "epicure-pythocles-p1b-13"
+    sentence: "*Lettre à Hérodote*, §36 : « Il faut donc ___, faire entrer dans notre mémoire ce qui nous permettra d'appréhender ce qu'il y a de vraiment fondamental dans la réalité des choses et, tout à la fois, d'accéder à la connaissance précise et complète du détail, dès lors que les schémas plus généraux auront été saisis et mémorisés »"
+    answer: "progresser dans cette direction-là continuellement"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p1b-14"
+    sentence: "*Lettre à Hérodote*, §36 : « Il faut donc progresser dans cette direction-là continuellement, ___ ce qui nous permettra d'appréhender ce qu'il y a de vraiment fondamental dans la réalité des choses et, tout à la fois, d'accéder à la connaissance précise et complète du détail, dès lors que les schémas plus généraux auront été saisis et mémorisés »"
+    answer: "faire entrer dans notre mémoire"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p1b-15"
+    sentence: "*Lettre à Hérodote*, §36 : « Il faut donc progresser dans cette direction-là continuellement, faire entrer dans notre mémoire ce qui nous permettra d'appréhender ce qu'il y a ___ et, tout à la fois, d'accéder à la connaissance précise et complète du détail, dès lors que les schémas plus généraux auront été saisis et mémorisés »"
+    answer: "de vraiment fondamental dans la réalité des choses"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p1b-16"
+    sentence: "*Lettre à Hérodote*, §36 : « Il faut donc progresser dans cette direction-là continuellement, faire entrer dans notre mémoire ce qui nous permettra d'appréhender ce qu'il y a de vraiment fondamental dans la réalité des choses et, tout à la fois, d'accéder à ___, dès lors que les schémas plus généraux auront été saisis et mémorisés »"
+    answer: "la connaissance précise et complète du détail"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p1b-17"
+    sentence: "*Lettre à Hérodote*, §36 : « Il faut donc progresser dans cette direction-là continuellement, faire entrer dans notre mémoire ce qui nous permettra d'appréhender ce qu'il y a de vraiment fondamental dans la réalité des choses et, tout à la fois, d'accéder à la connaissance précise et complète du détail, dès lors que ___ »"
+    answer: "les schémas plus généraux auront été saisis et mémorisés"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p1b-18"
+    sentence: "**« Il faut donc progresser dans cette direction-là continuellement, faire entrer dans notre mémoire ce qui nous permettra d'appréhender ce qu'il y a de vraiment fondamental [...] »** : __la phrase vient de la__ *___*."
+    answer: "Lettre à Hérodote"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p1b-19"
+    sentence: "__Le rôle de la mémoire dans la science__ est de fournir un socle de ___ sur lequel le raisonnement s'appuie."
+    answer: "schémas généraux"
+    alt: ["schèmes généraux"]
+  - id: "epicure-pythocles-p1b-20"
+    sentence: "__Celui qui commencerait par l'étude du détail serait perdu__ parce qu'il ne saurait à quoi le ___."
+    answer: "rapporter"
+    alt: []
+  - id: "epicure-pythocles-p1b-21"
+    sentence: "__La recherche des causes__ se nomme l'___."
+    answer: "étiologie"
+    alt: []
+  - id: "epicure-pythocles-p1b-22"
+    sentence: "__La science des phénomènes célestes suppose les acquis de la physique, mais s'en distingue__ par la ___ qu'elle exige."
+    answer: "méthode"
+    alt: []
 - id: "epicure-pythocles-p2"
   title: "Une seule fin : l'absence de trouble"
-  notes: ""
+  notes: |-
+    **Avant tout contenu, il faut admettre à quoi sert cette connaissance** : {coral}**elle n'a pas d'autre fin que l'absence de trouble et une ferme conviction.**{/coral}
+
+    ? météores : les phénomènes célestes, en grec {blue}*meteôra*{/blue}, « les choses qui sont au-dessus, qui se tiennent en haut » : la nature des astres, la formation des mondes, les phénomènes atmosphériques et terrestres.
+
+    **Pourquoi distinguer deux manières d'en traiter ?** Épicure envisage deux attitudes envers la météorologie, pour n'en excepter aucune.
+
+    | Formule | Approche visée |
+    | « en relation avec d'autres points » | intéressée, subordonnée à d'autres recherches |
+    | « ou bien par elle-même » | approfondie, méthodique et scientifique |
+
+    **Pourquoi « n'a pas d'autre fin que » ?** la tournure restrictive dit que {amber}l'horizon éthique est exclusif{/amber} : __la recherche des causes n'a de sens et de légitimité qu'en tant qu'elle contribue à libérer l'âme__. La connaissance {red}n'est jamais une fin en soi{/red} ; elle est {green}un moyen d'accès au bonheur{/green}, qui est la fin ({blue}*telos*{/blue}) de la philosophie.
+
+    **Quel état vise-t-on ?** deux traits le caractérisent, qui sont les deux buts de cette connaissance.
+
+    ? ataraxie : {blue}*ataraxia*{/blue}, l'absence de trouble, la paix de l'âme.
+
+    ? ferme conviction : {blue}*pistis*{/blue}, la conviction qu'entretient un savoir rigoureux et stable.
+
+    | Trait | Ce qu'il accomplit |
+    | l'absence de trouble | supprimer les croyances fausses et superstitieuses en rétablissant la vérité |
+    | la ferme conviction | tenir l'esprit dans son savoir sans qu'il retombe dans ses anciennes croyances |
+
+    **Pourquoi commencer par ce rappel ?** pour deux raisons.
+
+    __Épicure entend englober toute forme de météorologie__ : les premiers physiciens, ceux qu'on appelle {sky}présocratiques{/sky}, ont traité des météores dans leurs cosmologies de façon souvent {amber}éclectique et fragmentaire{/amber}, tandis qu'{sky}Aristote{/sky}, dans ses {sky}*Météorologiques*{/sky}, en a fait {amber}une science systématique{/amber}.
+
+    __Il entend surtout soumettre cette science au cadre éthique__, pour écarter les dérives habituelles de ce domaine, {red}les interprétations superstitieuses, divinatoires ou mythiques{/red}. Observer le ciel, ce n'est pas {red}y chercher des signes ou des manifestations des dieux{/red} ; c'est {green}constituer un savoir utile, capable de débarrasser l'esprit de ses troubles{/green}.
+
+    ! « Par elle-même » ne désigne pas {red}un savoir cherché pour lui-même{/red} : même étudiée à part, la connaissance du ciel a pour fin {green}la paix de l'âme{/green}.
   passage:
     label: "§85-86"
     part: "La fin de la connaissance du ciel, et sa méthode propre"
     text: |-
-      En premier lieu, donc, il faut admettre que la connaissance des phénomènes célestes, qu'on en traite en relation avec d'autres points ou bien par elle-même, n'a pas d'autre fin que l'absence de trouble et une ferme conviction, comme c'est aussi le cas dans les autres domaines.
-  points: []
+      En premier lieu, donc, il faut admettre que la connaissance des phénomènes célestes, qu'on en traite en relation avec d'autres points ou bien par elle-même, n'a pas d'autre fin que l'absence de trouble et une ferme conviction,
+  points:
+  - id: "epicure-pythocles-p2-1"
+    sentence: "« En premier lieu, donc, il faut admettre que ___, qu'on en traite en relation avec d'autres points ou bien par elle-même, n'a pas d'autre fin que l'absence de trouble et une ferme conviction, »"
+    answer: "la connaissance des phénomènes célestes"
+    alt: []
+  - id: "epicure-pythocles-p2-2"
+    sentence: "« En premier lieu, donc, il faut admettre que la connaissance des phénomènes célestes, qu'on en traite ___, n'a pas d'autre fin que l'absence de trouble et une ferme conviction, »"
+    answer: "en relation avec d'autres points ou bien par elle-même"
+    alt: []
+  - id: "epicure-pythocles-p2-3"
+    sentence: "« En premier lieu, donc, il faut admettre que la connaissance des phénomènes célestes, qu'on en traite en relation avec d'autres points ou bien par elle-même, ___ l'absence de trouble et une ferme conviction, »"
+    answer: "n'a pas d'autre fin que"
+    alt: []
+  - id: "epicure-pythocles-p2-4"
+    sentence: "« En premier lieu, donc, il faut admettre que la connaissance des phénomènes célestes, qu'on en traite en relation avec d'autres points ou bien par elle-même, n'a pas d'autre fin que ___ et une ferme conviction, »"
+    answer: "l'absence de trouble"
+    alt: []
+  - id: "epicure-pythocles-p2-5"
+    sentence: "« En premier lieu, donc, il faut admettre que la connaissance des phénomènes célestes, qu'on en traite en relation avec d'autres points ou bien par elle-même, n'a pas d'autre fin que l'absence de trouble et ___, »"
+    answer: "une ferme conviction"
+    alt: []
+  - id: "epicure-pythocles-p2-6"
+    sentence: "« En premier lieu, donc, il faut admettre que la connaissance des phénomènes célestes, qu'on en traite en relation avec d'autres points ou bien par elle-même, n'a pas d'autre fin que ___, »"
+    answer: "l'absence de trouble et une ferme conviction"
+    alt: []
+  - id: "epicure-pythocles-p2-7"
+    sentence: "__Les **phénomènes célestes**, « les choses qui sont au-dessus », se disent en grec__ *___*."
+    answer: "meteôra"
+    alt: ["meteora"]
+  - id: "epicure-pythocles-p2-8"
+    sentence: "__Traiter des météores « en relation avec d'autres points »__, c'est les aborder de façon intéressée, ___ à d'autres recherches."
+    answer: "subordonnée"
+    alt: []
+  - id: "epicure-pythocles-p2-9"
+    sentence: "__La tournure restrictive « n'a pas d'autre fin que » marque l'**exclusivité** de l'horizon__ ___."
+    answer: "éthique"
+    alt: []
+  - id: "epicure-pythocles-p2-10"
+    sentence: "__La recherche des causes n'a de légitimité__ qu'en tant qu'elle contribue à ___."
+    answer: "libérer l'âme"
+    alt: ["la libération de l'âme"]
+  - id: "epicure-pythocles-p2-11"
+    sentence: "__La connaissance n'est jamais une fin en soi__ mais un moyen d'accès au ___."
+    answer: "bonheur"
+    alt: []
+  - id: "epicure-pythocles-p2-12"
+    sentence: "__La **fin** de la philosophie, que la connaissance sert comme un moyen, se dit en grec__ *___*."
+    answer: "telos"
+    alt: []
+  - id: "epicure-pythocles-p2-13"
+    sentence: "__L'**absence de trouble**, la paix de l'âme, se dit en grec__ *___*."
+    answer: "ataraxia"
+    alt: []
+  - id: "epicure-pythocles-p2-14"
+    sentence: "__La **conviction** qu'entretient un savoir rigoureux et stable se dit en grec__ *___*."
+    answer: "pistis"
+    alt: []
+  - id: "epicure-pythocles-p2-15"
+    sentence: "__L'**absence de trouble** s'obtient en supprimant__ les croyances ___ par le rétablissement de la vérité."
+    answer: "fausses et superstitieuses"
+    alt: []
+  - id: "epicure-pythocles-p2-16"
+    sentence: "__La **ferme conviction** est la certitude d'un esprit capable de se maintenir dans son savoir__ sans ___."
+    answer: "retomber dans ses anciennes croyances"
+    alt: ["retomber dans ses croyances antérieures"]
+  - id: "epicure-pythocles-p2-17"
+    sentence: "__Les premiers physiciens ont traité des météores de façon éclectique et fragmentaire ; celui qui en a fait une **science systématique** est__ ___."
+    answer: "Aristote"
+    alt: []
+  - id: "epicure-pythocles-p2-18"
+    sentence: "Aristote a élevé l'étude des météores au rang de science systématique __dans ses__ *___*."
+    answer: "Météorologiques"
+    alt: []
+  - id: "epicure-pythocles-p2-19"
+    sentence: "__Pour Épicure, observer le ciel n'est pas y chercher des signes__ ou des manifestations ___."
+    answer: "des dieux"
+    alt: ["divines"]
+- id: "epicure-pythocles-p2a"
+  title: "L'ignorance, source du trouble"
+  notes: |-
+    **Pourquoi « comme c'est aussi le cas dans les autres domaines » ?** la météorologie n'est pas une exception : le même cadre éthique {coral}structure et oriente toute la philosophie{/coral} d'Épicure, et toute étude de la nature a la même fin.
+
+    **La connaissance des météores libère l'âme parce qu'elle combat {amber}l'ignorance, terreau de l'angoisse{/amber}.** L'idée est partout chez les épicuriens :
+
+    {sky}*Maximes capitales*, XII{/sky} : {teal}« {/teal}On ne saurait {teal}dissiper ses craintes{/teal} à l'égard des questions vraiment fondamentales si l'on n'a pas {teal}une véritable connaissance de la nature de l'univers{/teal}, mais que l'on continue de s'inquiéter de {teal}ce que racontent les mythes{/teal}. Aussi n'est-il pas possible, {teal}sans l'étude de la nature{/teal}, de goûter {teal}les plaisirs purs »{/teal}.
+
+    En se défaisant de l'ignorance, des mythes et des superstitions, le sage parvient à l'état que décrit {sky}Lucrèce, *De rerum natura*, II, 7-8{/sky} : {teal}« {/teal}{teal}habiter les hauts lieux{/teal} fortifiés solidement par {teal}le savoir des sages »{/teal}. La sûreté du savoir est un instrument du bonheur, et {red}un moyen seulement{/red} : {green}nous philosophons pour atteindre le bonheur en libérant notre âme par le savoir{/green}.
+
+    **Comment l'ignorance produit-elle le trouble ?** __l'esprit humain cherche naturellement à comprendre les phénomènes et à leur donner un sens.__ S'il s'appuie sur de mauvaises hypothèses, cette inclination conduit à des interprétations erronées qui entretiennent {red}insatisfaction, doute et terreur{/red} :
+
+    {sky}Lucrèce, *De rerum natura*, VI, 50-55{/sky} : {teal}« {/teal}tout ce que les mortels voient sur la terre et dans le ciel, ces phénomènes qui les tiennent {teal}suspendus d'effroi{/teal} humilient leur âme par {teal}la crainte des dieux{/teal}, les écrasent et les ploient au sol, parce que {teal}l'ignorance des causes{/teal} les force à tout rapporter à {teal}l'empire des dieux{/teal} pour leur donner {teal}la royauté »{/teal}.
+
+    **L'ignorance n'est-elle pas un bonheur naïf ?** {red}non, ce n'est pas un état neutre{/red} : elle est {coral}un moteur de superstition et d'errance{/coral}, parce qu'elle pousse à des réponses faciles mais fausses. Elle enferme dans un cercle vicieux, {sky}VI, 67{/sky} : {teal}« {/teal}leur {teal}raison aveuglée{/teal}, ils {teal}errent plus encore »{/teal}.
+
+    **Que vise donc la science ?** {violet}**la rectitude de la raison**{/violet}, qui guide l'enquête sur la nature et aussi les choix de vie.
+
+    | Raison | Où elle conduit |
+    | viciée | à la vie de l'insensé, pleine de trouble et de souffrances |
+    | droite | au plaisir véritable, l'absence de trouble |
+
+    La science des météores, comme toute science de la nature, vient ainsi {amber}rectifier un état initial de trouble{/amber} :
+
+    {sky}*Maximes capitales*, XI{/sky} : {teal}« {/teal}Si nous n'étions troublés ni par nos inquiétudes relatives aux {teal}phénomènes célestes{/teal}, ni par celles concernant {teal}la mort{/teal}, à savoir qu'elle puisse être quelque chose pour nous, ni par notre incapacité à apprécier {teal}les limites des douleurs et des désirs{/teal}, nous n'aurions {teal}nul besoin de l'étude de la nature »{/teal}.
+
+    Seul le rétablissement de la vérité libère ; et par cette raison redressée le sage est conduit à un comportement {amber}prudent et réfléchi{/amber}, qui évite les excès et choisit les plaisirs véritablement utiles à la paix de l'âme.
+
+    ! La *Maxime* XI ne dit pas que la science vaut {red}par elle-même{/red} : elle dit qu'on n'en aurait {green}aucun besoin sans le trouble qu'elle guérit{/green}.
+  passage:
+    label: "§85-86"
+    part: "La fin de la connaissance du ciel, et sa méthode propre"
+    text: |-
+      comme c'est aussi le cas dans les autres domaines.
+  points:
+  - id: "epicure-pythocles-p2a-1"
+    sentence: "« comme c'est aussi le cas ___. »"
+    answer: "dans les autres domaines"
+    alt: []
+  - id: "epicure-pythocles-p2a-2"
+    sentence: "__Le cadre éthique que rappelle « comme c'est aussi le cas dans les autres domaines »__ structure et oriente ___ d'Épicure."
+    answer: "toute la philosophie"
+    alt: ["l'ensemble de la philosophie"]
+  - id: "epicure-pythocles-p2a-3"
+    sentence: "__La connaissance des météores libère l'âme d'abord parce qu'elle combat__ ___, terreau de l'angoisse."
+    answer: "l'ignorance"
+    alt: []
+  - id: "epicure-pythocles-p2a-4"
+    sentence: "*Maximes capitales*, XII : « On ne saurait ___ à l'égard des questions vraiment fondamentales si l'on n'a pas une véritable connaissance de la nature de l'univers, mais que l'on continue de s'inquiéter de ce que racontent les mythes. Aussi n'est-il pas possible, sans l'étude de la nature, de goûter les plaisirs purs »"
+    answer: "dissiper ses craintes"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-5"
+    sentence: "*Maximes capitales*, XII : « On ne saurait dissiper ses craintes à l'égard des questions vraiment fondamentales si l'on n'a pas ___, mais que l'on continue de s'inquiéter de ce que racontent les mythes. Aussi n'est-il pas possible, sans l'étude de la nature, de goûter les plaisirs purs »"
+    answer: "une véritable connaissance de la nature de l'univers"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-6"
+    sentence: "*Maximes capitales*, XII : « On ne saurait dissiper ses craintes à l'égard des questions vraiment fondamentales si l'on n'a pas une véritable connaissance de la nature de l'univers, mais que l'on continue de s'inquiéter de ___. Aussi n'est-il pas possible, sans l'étude de la nature, de goûter les plaisirs purs »"
+    answer: "ce que racontent les mythes"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-7"
+    sentence: "*Maximes capitales*, XII : « On ne saurait dissiper ses craintes à l'égard des questions vraiment fondamentales si l'on n'a pas une véritable connaissance de la nature de l'univers, mais que l'on continue de s'inquiéter de ce que racontent les mythes. Aussi n'est-il pas possible, ___, de goûter les plaisirs purs »"
+    answer: "sans l'étude de la nature"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-8"
+    sentence: "*Maximes capitales*, XII : « On ne saurait dissiper ses craintes à l'égard des questions vraiment fondamentales si l'on n'a pas une véritable connaissance de la nature de l'univers, mais que l'on continue de s'inquiéter de ce que racontent les mythes. Aussi n'est-il pas possible, sans l'étude de la nature, de goûter ___ »"
+    answer: "les plaisirs purs"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-9"
+    sentence: "**« On ne saurait dissiper ses craintes à l'égard des questions vraiment fondamentales [...] »** : __la formule est tirée des__ *___*, XII."
+    answer: "Maximes capitales"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-10"
+    sentence: "Lucrèce, *De rerum natura*, II, 7-8 : « ___ fortifiés solidement par le savoir des sages »"
+    answer: "habiter les hauts lieux"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-11"
+    sentence: "Lucrèce, *De rerum natura*, II, 7-8 : « habiter les hauts lieux fortifiés solidement par ___ »"
+    answer: "le savoir des sages"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-12"
+    sentence: "**« habiter les hauts lieux fortifiés solidement par le savoir des sages »** : __l'image est de__ ___, au chant II du *De rerum natura*."
+    answer: "Lucrèce"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-13"
+    sentence: "__L'ignorance conduit au trouble parce que l'esprit humain cherche **naturellement**__ à ___ et à leur donner un sens."
+    answer: "comprendre les phénomènes"
+    alt: []
+  - id: "epicure-pythocles-p2a-14"
+    sentence: "Lucrèce, *De rerum natura*, VI, 50-55 : « tout ce que les mortels voient sur la terre et dans le ciel, ces phénomènes qui les tiennent ___ humilient leur âme par la crainte des dieux, les écrasent et les ploient au sol, parce que l'ignorance des causes les force à tout rapporter à l'empire des dieux pour leur donner la royauté »"
+    answer: "suspendus d'effroi"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-15"
+    sentence: "Lucrèce, *De rerum natura*, VI, 50-55 : « tout ce que les mortels voient sur la terre et dans le ciel, ces phénomènes qui les tiennent suspendus d'effroi humilient leur âme par ___, les écrasent et les ploient au sol, parce que l'ignorance des causes les force à tout rapporter à l'empire des dieux pour leur donner la royauté »"
+    answer: "la crainte des dieux"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-16"
+    sentence: "Lucrèce, *De rerum natura*, VI, 50-55 : « tout ce que les mortels voient sur la terre et dans le ciel, ces phénomènes qui les tiennent suspendus d'effroi humilient leur âme par la crainte des dieux, ___, parce que l'ignorance des causes les force à tout rapporter à l'empire des dieux pour leur donner la royauté »"
+    answer: "les écrasent et les ploient au sol"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-17"
+    sentence: "Lucrèce, *De rerum natura*, VI, 50-55 : « tout ce que les mortels voient sur la terre et dans le ciel, ces phénomènes qui les tiennent suspendus d'effroi humilient leur âme par la crainte des dieux, les écrasent et les ploient au sol, parce que ___ les force à tout rapporter à l'empire des dieux pour leur donner la royauté »"
+    answer: "l'ignorance des causes"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-18"
+    sentence: "Lucrèce, *De rerum natura*, VI, 50-55 : « tout ce que les mortels voient sur la terre et dans le ciel, ces phénomènes qui les tiennent suspendus d'effroi humilient leur âme par la crainte des dieux, les écrasent et les ploient au sol, parce que l'ignorance des causes les force à tout rapporter à ___ pour leur donner la royauté »"
+    answer: "l'empire des dieux"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-19"
+    sentence: "Lucrèce, *De rerum natura*, VI, 50-55 : « tout ce que les mortels voient sur la terre et dans le ciel, ces phénomènes qui les tiennent suspendus d'effroi humilient leur âme par la crainte des dieux, les écrasent et les ploient au sol, parce que l'ignorance des causes les force à tout rapporter à l'empire des dieux pour ___ »"
+    answer: "leur donner la royauté"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-20"
+    sentence: "**« l'ignorance des causes les force à tout rapporter à l'empire des dieux »** : __Lucrèce l'écrit au début de la météorologie du chant__ ___."
+    answer: "VI"
+    alt: ["6"]
+    citation: true
+  - id: "epicure-pythocles-p2a-21"
+    sentence: "__L'ignorance n'est pas un état neutre de bonheur naïf__ mais un moteur de superstition et d'___."
+    answer: "errance"
+    alt: []
+  - id: "epicure-pythocles-p2a-22"
+    sentence: "Lucrèce, *De rerum natura*, VI, 67 : « leur ___, ils errent plus encore »"
+    answer: "raison aveuglée"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-23"
+    sentence: "Lucrèce, *De rerum natura*, VI, 67 : « leur raison aveuglée, ils ___ »"
+    answer: "errent plus encore"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-24"
+    sentence: "**« leur raison aveuglée, ils errent plus encore »** : __Lucrèce, *De rerum natura*, chant VI, vers__ ___."
+    answer: "67"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-25"
+    sentence: "__L'objectif de la science est la **rectitude de la raison**__, qui guide l'enquête sur la nature et aussi ___."
+    answer: "les choix de vie"
+    alt: []
+  - id: "epicure-pythocles-p2a-26"
+    sentence: "__Une raison **viciée** mène à la vie de__ l'___, pleine de trouble et de souffrances."
+    answer: "insensé"
+    alt: []
+  - id: "epicure-pythocles-p2a-27"
+    sentence: "__Une raison **droite** conduit au plaisir véritable__, c'est-à-dire à ___."
+    answer: "l'absence de trouble"
+    alt: ["l'ataraxie"]
+  - id: "epicure-pythocles-p2a-28"
+    sentence: "*Maximes capitales*, XI : « Si nous n'étions troublés ni par nos inquiétudes relatives ___, ni par celles concernant la mort, à savoir qu'elle puisse être quelque chose pour nous, ni par notre incapacité à apprécier les limites des douleurs et des désirs, nous n'aurions nul besoin de l'étude de la nature »"
+    answer: "aux phénomènes célestes"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-29"
+    sentence: "*Maximes capitales*, XI : « Si nous n'étions troublés ni par nos inquiétudes relatives aux phénomènes célestes, ni par celles ___, à savoir qu'elle puisse être quelque chose pour nous, ni par notre incapacité à apprécier les limites des douleurs et des désirs, nous n'aurions nul besoin de l'étude de la nature »"
+    answer: "concernant la mort"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-30"
+    sentence: "*Maximes capitales*, XI : « Si nous n'étions troublés ni par nos inquiétudes relatives aux phénomènes célestes, ni par celles concernant la mort, à savoir ___, ni par notre incapacité à apprécier les limites des douleurs et des désirs, nous n'aurions nul besoin de l'étude de la nature »"
+    answer: "qu'elle puisse être quelque chose pour nous"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-31"
+    sentence: "*Maximes capitales*, XI : « Si nous n'étions troublés ni par nos inquiétudes relatives aux phénomènes célestes, ni par celles concernant la mort, à savoir qu'elle puisse être quelque chose pour nous, ni par notre incapacité à apprécier ___, nous n'aurions nul besoin de l'étude de la nature »"
+    answer: "les limites des douleurs et des désirs"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-32"
+    sentence: "*Maximes capitales*, XI : « Si nous n'étions troublés ni par nos inquiétudes relatives aux phénomènes célestes, ni par celles concernant la mort, à savoir qu'elle puisse être quelque chose pour nous, ni par notre incapacité à apprécier les limites des douleurs et des désirs, nous n'aurions ___ »"
+    answer: "nul besoin de l'étude de la nature"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-33"
+    sentence: "**« Si nous n'étions troublés [...], nous n'aurions nul besoin de l'étude de la nature »** : __Épicure le dit dans les__ *___*, XI."
+    answer: "Maximes capitales"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2a-34"
+    sentence: "__Par la rectitude de sa raison, le sage est conduit à un comportement__ ___ dans sa vie quotidienne, qui évite les excès."
+    answer: "prudent et réfléchi"
+    alt: []
 - id: "epicure-pythocles-p2b"
   title: "Ne pas tout étudier de la même manière"
-  notes: ""
+  notes: |-
+    **L'utilité du savoir règle l'attitude à prendre envers lui** : {coral}devant les phénomènes célestes, la prudence.{/coral}
+
+    **Pourquoi « ni vouloir forcer l'impossible » ?** celui qui cherche les causes de ces phénomènes doit faire preuve d'{amber}humilité et d'une grande prudence{/amber}, parce que son objet est complexe : {amber}leur diversité{/amber}, {amber}leur éloignement{/amber}, et surtout {amber}la pluralité des causes{/amber} à l'œuvre forment une difficulté réelle, dont le choix de la méthode doit tenir compte.
+
+    **Pourquoi « ni mener l'étude en toutes choses de la même manière » ?** le savant qui étudie les météores doit être {amber}souple{/amber} et {green}se distinguer de la méthode du physicien et du moraliste{/green} : {red}ce serait une erreur d'appliquer au ciel les méthodes de la physique et de l'éthique{/red}.
+
+    **Quelle hiérarchie cette séparation dessine-t-elle ?**
+
+    | Domaine | Ce que le texte en nomme | Ce qu'on y vise |
+    | l'éthique | les « genres de vie » | la certitude et la vérité |
+    | la physique | les « autres problèmes physiques » | la certitude et la confiance |
+    | la météorologie | les « phénomènes célestes » | un savoir moins fondamental, avec retenue |
+
+    **Pourquoi la retenue, et même un certain relativisme, pour le ciel seul ?** pour deux raisons : __l'éthique doit toujours rester l'horizon__ de la météorologie, et __la physique doit en constituer le fondement__. Ce qui fonde et ce qui oriente demande plus de fermeté que ce qui en dépend.
+
+    ! La prudence demandée {red}n'est pas un abandon de la recherche{/red} : elle consiste à {green}ne pas exiger d'un objet plus qu'il ne permet{/green}.
   passage:
     label: "§85-86"
     part: "La fin de la connaissance du ciel, et sa méthode propre"
     text: |-
-      Il ne faut ni vouloir forcer l'impossible, ni mener l'étude en toutes choses, de la même manière lorsque l'on traite des genres de vie, ou de l'élucidation des autres problèmes physiques, comme quand nous disons que le tout est corps et nature intangible, ou bien que les éléments sont insécables et toutes les choses du même ordre, qui n'ont qu'une seule manière de s'accorder avec les choses apparentes.
-  points: []
+      Il ne faut ni vouloir forcer l'impossible, ni mener l'étude en toutes choses, de la même manière lorsque l'on traite des genres de vie, ou de l'élucidation des autres problèmes physiques,
+  points:
+  - id: "epicure-pythocles-p2b-1"
+    sentence: "« Il ne faut ni vouloir ___, ni mener l'étude en toutes choses, de la même manière lorsque l'on traite des genres de vie, ou de l'élucidation des autres problèmes physiques, »"
+    answer: "forcer l'impossible"
+    alt: []
+  - id: "epicure-pythocles-p2b-2"
+    sentence: "« Il ne faut ni vouloir forcer l'impossible, ni ___, de la même manière lorsque l'on traite des genres de vie, ou de l'élucidation des autres problèmes physiques, »"
+    answer: "mener l'étude en toutes choses"
+    alt: []
+  - id: "epicure-pythocles-p2b-3"
+    sentence: "« Il ne faut ni vouloir forcer l'impossible, ni mener l'étude en toutes choses, de la même manière lorsque l'on traite ___, ou de l'élucidation des autres problèmes physiques, »"
+    answer: "des genres de vie"
+    alt: []
+  - id: "epicure-pythocles-p2b-4"
+    sentence: "« Il ne faut ni vouloir forcer l'impossible, ni mener l'étude en toutes choses, de la même manière lorsque l'on traite des genres de vie, ou de ___, »"
+    answer: "l'élucidation des autres problèmes physiques"
+    alt: []
+  - id: "epicure-pythocles-p2b-5"
+    sentence: "« ___, de la même manière lorsque l'on traite des genres de vie, ou de l'élucidation des autres problèmes physiques, »"
+    answer: "Il ne faut ni vouloir forcer l'impossible, ni mener l'étude en toutes choses"
+    alt: []
+  - id: "epicure-pythocles-p2b-6"
+    sentence: "__Devant les causes des phénomènes célestes, le savant doit faire preuve d'**humilité**__ et d'une grande ___."
+    answer: "prudence"
+    alt: []
+  - id: "epicure-pythocles-p2b-7"
+    sentence: "__L'objet de la météorologie est difficile par la diversité des phénomènes, leur ___,__ et surtout la pluralité de leurs causes."
+    answer: "éloignement"
+    alt: []
+  - id: "epicure-pythocles-p2b-8"
+    sentence: "__L'objet de la météorologie est difficile par la diversité des phénomènes, leur éloignement et surtout__ la ___."
+    answer: "pluralité des causes"
+    alt: ["pluralité de leurs causes"]
+  - id: "epicure-pythocles-p2b-9"
+    sentence: "__Le savant qui étudie les météores doit se distinguer de la méthode suivie par le physicien__ et par le ___."
+    answer: "moraliste"
+    alt: []
+  - id: "epicure-pythocles-p2b-10"
+    sentence: "__Dans le texte, l'**éthique** est désignée par les mots__ « les ___ »."
+    answer: "genres de vie"
+    alt: []
+  - id: "epicure-pythocles-p2b-11"
+    sentence: "__Les domaines où la certitude et la recherche de la vérité sont des objectifs essentiels sont__ la physique et ___."
+    answer: "l'éthique"
+    alt: []
+  - id: "epicure-pythocles-p2b-12"
+    sentence: "__La météorologie appelle une retenue d'abord parce que **l'éthique** doit toujours être son__ ___."
+    answer: "horizon"
+    alt: []
+  - id: "epicure-pythocles-p2b-13"
+    sentence: "__La météorologie appelle une retenue aussi parce que **la physique** doit en constituer__ le ___."
+    answer: "fondement"
+    alt: []
+- id: "epicure-pythocles-p2d"
+  title: "Le tout est corps, les éléments sont insécables"
+  notes: |-
+    **Les deux exemples de physique certaine sont les fondements de l'atomisme.**
+
+    **Que signifie « le tout est corps et nature intangible » ?** le tout, c'est-à-dire la totalité des choses, est fait {amber}de corps et de vide{/amber}, la {violet}« nature intangible »{/violet} : la nature prise comme tout se résume à ces deux éléments.
+
+    {sky}Lucrèce, *De rerum natura*, I, 419-420{/sky} : {teal}« {/teal}{teal}la nature entière{/teal}, donc, telle qu'en soi-même, est formée de {teal}ces deux choses : le corps et le vide{/teal} où ils sont placés et {teal}se meuvent diversement »{/teal}.
+
+    Ce principe définit le concept de nature sur le plan de l'être, et prend le contre-pied de trois approches.
+
+    | Approche écartée | Exemple |
+    | idéaliste | le *Timée* de Platon |
+    | finaliste | Aristote |
+    | providentialiste | les stoïciens et certains présocratiques |
+
+    **Pourquoi rappeler la physique au moment d'en séparer la météorologie ?** parce que la météorologie, {amber}distincte par sa méthode{/amber}, doit {green}s'appuyer sur les acquis de la physique{/green} : l'explication du ciel doit se conformer à la conception épicurienne de la causalité naturelle.
+
+    {sky}Lucrèce, *De rerum natura*, I, 440-444{/sky} : {teal}« {/teal}En outre, tout ce qui {teal}existera par soi-même agira{/teal} et devra {teal}subir l'action d'autres agents{/teal} ou {teal}laissera en soi les choses exister{/teal} et se faire. Mais {teal}rien ne peut être actif ou passif sans corps{/teal}, ni {teal}fournir un lieu{/teal} à moins d'{teal}être vacant et vide »{/teal}.
+
+    Toute recherche de causes, en météorologie aussi, se rapporte à cette causalité matérialiste : {coral}tout phénomène est un effet de la nature des atomes, de leurs configurations, de leurs mouvements et de leurs associations{/coral}. Les corps visibles sont des composés de vide et d'atomes ; les expliquer, c'est les ramener à cette structure élémentaire.
+
+    **Pourquoi « éléments » et « insécables » ?** les atomes sont {amber}les seules réalités autonomes dans leur être et suffisantes comme causes{/amber}.
+
+    | Mot | En grec | Ce qu'il dit |
+    | insécables | {blue}*atomos*{/blue} | la limite de la division de la matière, donc de l'être |
+    | éléments | {blue}*stoicheia*{/blue} | aussi les lettres de l'alphabet, qui composent un tout |
+
+    Le second mot marque {coral}un rapport de composition et de génération{/coral} entre les principes atomiques et les réalités visibles, donc les phénomènes célestes. Ceux-ci {red}ne sont pas d'un autre ordre que leurs causes{/red} : ils en sont {green}des combinaisons et des effets{/green}. Il y a continuité, dans l'être et dans la causalité, entre le visible et l'invisible.
+
+    **Qu'ont en commun les objets fermement connus ?** qu'il s'agisse des genres de vie, de {teal}« {/teal}le tout est {teal}corps et nature intangible »{/teal} ou de {teal}« {/teal}les {teal}éléments sont insécables »{/teal}, ils {teal}« {/teal}n'ont qu'{teal}une seule manière{/teal} de s'accorder avec {teal}les choses apparentes »{/teal} : une seule explication convient à ce qui apparaît.
+
+    **D'où la double subordination** : les objets de la météorologie ne sont que les effets sensibles des réalités qu'étudie la physique. C'est ce rapport entre leurs objets qui soumet la météorologie à la physique, puis à l'éthique.
+
+    ! Distinguer les méthodes {red}ne sépare pas les objets{/red} : le ciel est fait {green}des mêmes atomes et du même vide{/green} que le reste.
+  passage:
+    label: "§85-86"
+    part: "La fin de la connaissance du ciel, et sa méthode propre"
+    text: |-
+      comme quand nous disons que le tout est corps et nature intangible, ou bien que les éléments sont insécables et toutes les choses du même ordre, qui n'ont qu'une seule manière de s'accorder avec les choses apparentes.
+  points:
+  - id: "epicure-pythocles-p2d-1"
+    sentence: "« comme quand nous disons que ___, ou bien que les éléments sont insécables et toutes les choses du même ordre, qui n'ont qu'une seule manière de s'accorder avec les choses apparentes. »"
+    answer: "le tout est corps et nature intangible"
+    alt: []
+  - id: "epicure-pythocles-p2d-2"
+    sentence: "« comme quand nous disons que le tout est corps et nature intangible, ou bien que ___ et toutes les choses du même ordre, qui n'ont qu'une seule manière de s'accorder avec les choses apparentes. »"
+    answer: "les éléments sont insécables"
+    alt: []
+  - id: "epicure-pythocles-p2d-3"
+    sentence: "« comme quand nous disons que le tout est corps et nature intangible, ou bien que les éléments sont insécables et toutes les choses du même ordre, qui n'ont qu'___. »"
+    answer: "une seule manière de s'accorder avec les choses apparentes"
+    alt: []
+  - id: "epicure-pythocles-p2d-4"
+    sentence: "« comme quand nous disons que le tout est corps et nature intangible, ou bien ___, qui n'ont qu'une seule manière de s'accorder avec les choses apparentes. »"
+    answer: "que les éléments sont insécables et toutes les choses du même ordre"
+    alt: []
+  - id: "epicure-pythocles-p2d-5"
+    sentence: "__« Le tout est corps et nature intangible » : la **nature intangible** désigne__ le ___."
+    answer: "vide"
+    alt: []
+  - id: "epicure-pythocles-p2d-6"
+    sentence: "__Le principe selon lequel le tout est corps et vide fonde l'atomisme__ et prend le contre-pied des approches idéalistes, finalistes et ___ de la nature."
+    answer: "providentialistes"
+    alt: []
+  - id: "epicure-pythocles-p2d-7"
+    sentence: "__L'approche **idéaliste** de la nature qu'écarte l'atomisme a pour exemple le__ *___* de Platon."
+    answer: "Timée"
+    alt: []
+  - id: "epicure-pythocles-p2d-8"
+    sentence: "Lucrèce, *De rerum natura*, I, 419-420 : « ___, donc, telle qu'en soi-même, est formée de ces deux choses : le corps et le vide où ils sont placés et se meuvent diversement »"
+    answer: "la nature entière"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2d-9"
+    sentence: "Lucrèce, *De rerum natura*, I, 419-420 : « la nature entière, donc, telle qu'en soi-même, est formée de ___ : le corps et le vide où ils sont placés et se meuvent diversement »"
+    answer: "ces deux choses"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2d-10"
+    sentence: "Lucrèce, *De rerum natura*, I, 419-420 : « la nature entière, donc, telle qu'en soi-même, est formée de ces deux choses : ___ où ils sont placés et se meuvent diversement »"
+    answer: "le corps et le vide"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2d-11"
+    sentence: "Lucrèce, *De rerum natura*, I, 419-420 : « la nature entière, donc, telle qu'en soi-même, est formée de ces deux choses : le corps et le vide où ils sont placés et ___ »"
+    answer: "se meuvent diversement"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2d-12"
+    sentence: "**« la nature entière [...] est formée de ces deux choses : le corps et le vide »** : __Lucrèce, *De rerum natura*, chant__ ___."
+    answer: "I"
+    alt: ["1"]
+    citation: true
+  - id: "epicure-pythocles-p2d-13"
+    sentence: "__Distincte de la physique par sa méthode, la météorologie doit néanmoins__ ___ ses acquis."
+    answer: "s'appuyer sur"
+    alt: []
+  - id: "epicure-pythocles-p2d-14"
+    sentence: "Lucrèce, *De rerum natura*, I, 440-444 : « En outre, tout ce qui ___ agira et devra subir l'action d'autres agents ou laissera en soi les choses exister et se faire. Mais rien ne peut être actif ou passif sans corps, ni fournir un lieu à moins d'être vacant et vide »"
+    answer: "existera par soi-même"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2d-15"
+    sentence: "Lucrèce, *De rerum natura*, I, 440-444 : « En outre, tout ce qui existera par soi-même agira et devra ___ ou laissera en soi les choses exister et se faire. Mais rien ne peut être actif ou passif sans corps, ni fournir un lieu à moins d'être vacant et vide »"
+    answer: "subir l'action d'autres agents"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2d-16"
+    sentence: "Lucrèce, *De rerum natura*, I, 440-444 : « En outre, tout ce qui existera par soi-même agira et devra subir l'action d'autres agents ou laissera en soi ___. Mais rien ne peut être actif ou passif sans corps, ni fournir un lieu à moins d'être vacant et vide »"
+    answer: "les choses exister et se faire"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2d-17"
+    sentence: "Lucrèce, *De rerum natura*, I, 440-444 : « En outre, tout ce qui existera par soi-même agira et devra subir l'action d'autres agents ou laissera en soi les choses exister et se faire. Mais rien ne peut être ___, ni fournir un lieu à moins d'être vacant et vide »"
+    answer: "actif ou passif sans corps"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2d-18"
+    sentence: "Lucrèce, *De rerum natura*, I, 440-444 : « En outre, tout ce qui existera par soi-même agira et devra subir l'action d'autres agents ou laissera en soi les choses exister et se faire. Mais rien ne peut être actif ou passif sans corps, ni fournir un lieu à moins ___ »"
+    answer: "d'être vacant et vide"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p2d-19"
+    sentence: "**« rien ne peut être actif ou passif sans corps »** : __Lucrèce, *De rerum natura*, chant__ ___."
+    answer: "I"
+    alt: ["1"]
+    citation: true
+  - id: "epicure-pythocles-p2d-20"
+    sentence: "__Tout phénomène est un effet de la nature des atomes, de leurs configurations, de leurs ___ et de leurs associations__."
+    answer: "mouvements"
+    alt: []
+  - id: "epicure-pythocles-p2d-21"
+    sentence: "__Expliquer les corps visibles, composés de vide et d'atomes__, c'est les ramener à leur structure ___."
+    answer: "élémentaire"
+    alt: []
+  - id: "epicure-pythocles-p2d-22"
+    sentence: "__Les seules réalités autonomes dans leur être et suffisantes comme causes sont__ les ___."
+    answer: "atomes"
+    alt: []
+  - id: "epicure-pythocles-p2d-23"
+    sentence: "__« **Insécables** » traduit le grec__ *___*."
+    answer: "atomos"
+    alt: []
+  - id: "epicure-pythocles-p2d-24"
+    sentence: "__Dire les atomes insécables, c'est en faire la **limite**__ de la ___ de la matière, donc la limite de l'être."
+    answer: "division"
+    alt: []
+  - id: "epicure-pythocles-p2d-25"
+    sentence: "__« **Éléments** » traduit le grec__ *___*."
+    answer: "stoicheia"
+    alt: []
+  - id: "epicure-pythocles-p2d-26"
+    sentence: "__Le grec *stoicheion* désigne l'élément mais aussi__ les ___."
+    answer: "lettres de l'alphabet"
+    alt: []
+  - id: "epicure-pythocles-p2d-27"
+    sentence: "__Le nom d'« éléments » souligne le rapport de ___ et de génération__ qui lie les principes atomiques aux réalités visibles."
+    answer: "composition"
+    alt: []
+  - id: "epicure-pythocles-p2d-28"
+    sentence: "__Les phénomènes célestes ne sont pas d'un autre ordre que leurs causes__ : ils en sont des ___ et des effets."
+    answer: "combinaisons"
+    alt: []
+  - id: "epicure-pythocles-p2d-29"
+    sentence: "__Les principes de la physique donnés en exemple n'ont qu'**une seule manière** de s'accorder avec__ les ___."
+    answer: "choses apparentes"
+    alt: ["apparences"]
+  - id: "epicure-pythocles-p2d-30"
+    sentence: "__La subordination de la météorologie à la physique repose sur le rapport de leurs objets__ : les phénomènes célestes sont les ___ des corps et du vide."
+    answer: "effets sensibles"
+    alt: []
 - id: "epicure-pythocles-p2c"
   title: "Les phénomènes célestes ont plusieurs causes"
-  notes: ""
+  notes: |-
+    **Ce qui sépare les phénomènes célestes des autres objets, c'est leur rapport aux apparences** ({blue}*phainomena*{/blue}) : {coral}ils supposent une pluralité de causes.{/coral}
+
+    | Objets | Accord avec les apparences |
+    | principes de l'éthique et de la physique | une seule explication convient |
+    | phénomènes célestes | plusieurs causes sont possibles |
+
+    **Qu'est-ce que s'accorder avec les apparences ?** c'est {amber}la concordance entre les théories qui expliquent et les données de la sensation{/amber}.
+
+    **Pourquoi l'apparence a-t-elle ce pouvoir de juger ?** parce que pour Épicure __la sensation est le critère premier de la vérité__. Dans cet empirisme, l'apparence est {amber}la seule voie d'accès au réel{/amber} et le point de départ de toute élaboration de concepts. Toute théorie doit s'y accorder.
+
+    ? prénotion : {blue}*prolepsis*{/blue}, notion élaborée à partir de la sensation, qui sert à son tour de critère de vérité dérivé.
+
+    **Une théorie s'accorde-t-elle toujours de la même façon ?** non : elle est confirmée par la sensation ou, à défaut, n'est pas contredite par elle.
+
+    | Procédure | Objets | Ce qu'elle permet |
+    | confirmation | les choses évidentes et manifestes | retenir une explication qui s'impose comme unique |
+    | non-infirmation | les météores | tenir pour acceptables les hypothèses non contredites |
+
+    ? non-infirmation : la règle qui rend une hypothèse acceptable tant qu'elle n'est contredite ni par l'expérience, donc par la sensation, ni par les principes de la physique.
+
+    **Pourquoi plusieurs causes ?** les phénomènes célestes peuvent {amber}résulter de processus divers{/amber}, d'où la difficulté d'{teal}« {/teal}expliquer {teal}leur genèse »{/teal}, ou {amber}être de natures différentes{/amber}, d'où celle d'{teal}« {/teal}en {teal}qualifier l'essence »{/teal}. __Plusieurs causes peuvent produire un même effet sensible__ : plusieurs hypothèses résistent alors à l'infirmation, et {red}l'apparence ne peut les départager entièrement{/red}. Plutôt que de trancher au risque de s'enfermer dans l'erreur, il faut {green}une méthode adaptée, celle des explications multiples{/green}.
+
+    **La difficulté naît ici** : refuser de désigner une cause unique, n'est-ce pas {red}renoncer à la vérité et au savoir{/red}, et verser dans le relativisme, voire dans un scepticisme scientifique ?
+
+    ! La pluralité des causes {red}ne vient pas d'abord d'une faiblesse de notre esprit{/red} : elle tient {green}à ces phénomènes eux-mêmes{/green}.
   passage:
     label: "§85-86"
     part: "La fin de la connaissance du ciel, et sa méthode propre"
     text: |-
       Ce n'est précisément pas le cas des phénomènes célestes ; au contraire, ils supposent une pluralité de causes, qu'il s'agisse d'expliquer leur genèse ou d'en qualifier l'essence en accord avec les sensations.
-  points: []
+  points:
+  - id: "epicure-pythocles-p2c-1"
+    sentence: "« Ce n'est ___ ; au contraire, ils supposent une pluralité de causes, qu'il s'agisse d'expliquer leur genèse ou d'en qualifier l'essence en accord avec les sensations. »"
+    answer: "précisément pas le cas des phénomènes célestes"
+    alt: []
+  - id: "epicure-pythocles-p2c-2"
+    sentence: "« Ce n'est précisément pas le cas des phénomènes célestes ; au contraire, ___, qu'il s'agisse d'expliquer leur genèse ou d'en qualifier l'essence en accord avec les sensations. »"
+    answer: "ils supposent une pluralité de causes"
+    alt: []
+  - id: "epicure-pythocles-p2c-3"
+    sentence: "« Ce n'est précisément pas le cas des phénomènes célestes ; au contraire, ils supposent une pluralité de causes, qu'il s'agisse ___ ou d'en qualifier l'essence en accord avec les sensations. »"
+    answer: "d'expliquer leur genèse"
+    alt: []
+  - id: "epicure-pythocles-p2c-4"
+    sentence: "« Ce n'est précisément pas le cas des phénomènes célestes ; au contraire, ils supposent une pluralité de causes, qu'il s'agisse d'expliquer leur genèse ou ___ en accord avec les sensations. »"
+    answer: "d'en qualifier l'essence"
+    alt: []
+  - id: "epicure-pythocles-p2c-5"
+    sentence: "« Ce n'est précisément pas le cas des phénomènes célestes ; au contraire, ils supposent une pluralité de causes, qu'il s'agisse d'expliquer leur genèse ou d'en qualifier l'essence ___. »"
+    answer: "en accord avec les sensations"
+    alt: []
+  - id: "epicure-pythocles-p2c-6"
+    sentence: "__Les phénomènes célestes se séparent des autres objets de la connaissance par leur rapport aux__ ___, en grec *phainomena*."
+    answer: "apparences"
+    alt: ["choses apparentes"]
+  - id: "epicure-pythocles-p2c-7"
+    sentence: "__L'**accord aux apparences** est la concordance entre les théories explicatives__ et les données de la ___."
+    answer: "sensation"
+    alt: []
+  - id: "epicure-pythocles-p2c-8"
+    sentence: "__Pour Épicure, le **critère premier de la vérité**__ est ___."
+    answer: "la sensation"
+    alt: []
+  - id: "epicure-pythocles-p2c-9"
+    sentence: "__En faisant de l'apparence la seule voie d'accès au réel, Épicure défend__ une forme d'___."
+    answer: "empirisme"
+    alt: []
+  - id: "epicure-pythocles-p2c-10"
+    sentence: "__La **prénotion**, critère de vérité dérivé de la sensation, se dit en grec__ *___*."
+    answer: "prolepsis"
+    alt: []
+  - id: "epicure-pythocles-p2c-11"
+    sentence: "__Pour les choses évidentes et manifestes, la procédure de vérification est__ la ___ : l'observation valide une explication qui s'impose comme unique."
+    answer: "confirmation"
+    alt: []
+  - id: "epicure-pythocles-p2c-12"
+    sentence: "__Pour les météores, la procédure de vérification qui s'applique est__ la ___."
+    answer: "non-infirmation"
+    alt: []
+  - id: "epicure-pythocles-p2c-13"
+    sentence: "__Une hypothèse sur les météores est acceptable tant qu'elle n'est contredite ni par l'expérience__ ni par ___."
+    answer: "les principes de la physique"
+    alt: []
+  - id: "epicure-pythocles-p2c-14"
+    sentence: "__« Expliquer leur genèse » : les phénomènes célestes peuvent résulter__ de ___."
+    answer: "processus divers"
+    alt: []
+  - id: "epicure-pythocles-p2c-15"
+    sentence: "__« En qualifier l'essence » : les phénomènes célestes peuvent être__ de ___."
+    answer: "natures différentes"
+    alt: []
+  - id: "epicure-pythocles-p2c-16"
+    sentence: "__La pluralité des hypothèses tient à ce que plusieurs causes peuvent produire__ un même ___."
+    answer: "effet sensible"
+    alt: []
+  - id: "epicure-pythocles-p2c-17"
+    sentence: "__Là où plusieurs hypothèses résistent à l'infirmation, le critère qu'est l'apparence__ ne peut les ___ entièrement."
+    answer: "départager"
+    alt: ["discriminer"]
 - id: "epicure-pythocles-p3"
-  title: "Suivre les apparences pour vivre sans trouble"
-  notes: ""
+  title: "Suivre les apparences, non des décrets"
+  notes: |-
+    **La méthode des explications multiples n'est pas un renoncement : c'est un choix** {amber}stratégique et thérapeutique{/amber}.
+
+    **Pourquoi « car » ?** la phrase justifie la pluralité des causes : si l'étude de la nature doit se régler sur {teal}les choses apparentes{/teal}, elle doit garder plusieurs causes quand les apparences en permettent plusieurs. __Subordonnée à l'éthique__, l'étude de la nature {red}ne peut ni ne doit s'enfermer dans l'erreur{/red}.
+
+    **Qu'est-ce qui est interdit, qu'est-ce qui guide ?**
+
+    | Formule | Ce qu'elle désigne |
+    | « des propositions vides » | des hypothèses sans fondement rationnel ni sensible |
+    | « des décrets arbitraires » | des croyances dogmatiques, illusoires et superstitieuses |
+    | « les choses apparentes » | la sensation, que suit le philosophe de la nature |
+
+    **À quoi sert cet encadrement ?** à éradiquer {red}les théories de l'esprit sans lien avec l'expérience{/red}, donc toute position idéaliste, et {red}toute croyance infondée{/red} : superstition religieuse, opinion mythologique, théorie théologique.
+
+    **Contre qui Épicure écrit-il ?**
+
+    | Adversaire | Sa méthode |
+    | les astrologues et certains astronomes | mobiliser une causalité divine |
+    | Platon | une explication commune par les réalités intelligibles |
+    | Aristote | rapporter les phénomènes divers à une cause unique |
+
+    ! « Suivre les apparences » ne signifie pas {red}s'en tenir à ce que l'on voit{/red} : c'est {green}régler sur elles l'explication de ce qui nous échappe{/green}.
   passage:
     label: "§86-87"
     part: "La pluralité des causes contre le mythe"
     text: |-
-      Car il faut pratiquer l'étude de la nature non pas en se référant à des propositions vides ou à des décrets arbitraires, mais à la manière dont nous y invitent les choses apparentes. Car notre vie, en réalité, n'a pas besoin que l'on ait une opinion irraisonnée et vide, mais que nous menions une existence exempte de troubles.
-  points: []
+      Car il faut pratiquer l'étude de la nature non pas en se référant à des propositions vides ou à des décrets arbitraires, mais à la manière dont nous y invitent les choses apparentes.
+  points:
+  - id: "epicure-pythocles-p3-1"
+    sentence: "« Car il faut ___ non pas en se référant à des propositions vides ou à des décrets arbitraires, mais à la manière dont nous y invitent les choses apparentes. »"
+    answer: "pratiquer l'étude de la nature"
+    alt: []
+  - id: "epicure-pythocles-p3-2"
+    sentence: "« Car il faut pratiquer l'étude de la nature non pas en se référant à ___ ou à des décrets arbitraires, mais à la manière dont nous y invitent les choses apparentes. »"
+    answer: "des propositions vides"
+    alt: []
+  - id: "epicure-pythocles-p3-3"
+    sentence: "« Car il faut pratiquer l'étude de la nature non pas en se référant à des propositions vides ou à ___, mais à la manière dont nous y invitent les choses apparentes. »"
+    answer: "des décrets arbitraires"
+    alt: []
+  - id: "epicure-pythocles-p3-4"
+    sentence: "« Car il faut pratiquer l'étude de la nature non pas en se référant à des propositions vides ou à des décrets arbitraires, mais ___. »"
+    answer: "à la manière dont nous y invitent les choses apparentes"
+    alt: []
+  - id: "epicure-pythocles-p3-5"
+    sentence: "« Car il faut pratiquer l'étude de la nature non pas en se référant ___, mais à la manière dont nous y invitent les choses apparentes. »"
+    answer: "à des propositions vides ou à des décrets arbitraires"
+    alt: []
+  - id: "epicure-pythocles-p3-6"
+    sentence: "__La méthode des explications multiples n'est pas un renoncement mais un choix__ stratégique et ___."
+    answer: "thérapeutique"
+    alt: []
+  - id: "epicure-pythocles-p3-7"
+    sentence: "__Les « **propositions vides** » sont des hypothèses__ sans fondement ___ ni sensible."
+    answer: "rationnel"
+    alt: []
+  - id: "epicure-pythocles-p3-8"
+    sentence: "__Les « **décrets arbitraires** » sont des croyances__ ___, illusoires et superstitieuses."
+    answer: "dogmatiques"
+    alt: []
+  - id: "epicure-pythocles-p3-9"
+    sentence: "__Ce que doit suivre le philosophe de la nature, les « choses apparentes », c'est__ la ___."
+    answer: "sensation"
+    alt: []
+  - id: "epicure-pythocles-p3-10"
+    sentence: "__L'encadrement par les apparences écarte les théories de l'esprit sans lien avec l'expérience__, donc toute position ___."
+    answer: "idéaliste"
+    alt: []
+  - id: "epicure-pythocles-p3-11"
+    sentence: "__Les adversaires d'Épicure qui étudient les météores en mobilisant une causalité divine sont__ les ___ et certains astronomes."
+    answer: "astrologues"
+    alt: []
+  - id: "epicure-pythocles-p3-12"
+    sentence: "__L'adversaire qui prétend expliquer en commun tous les phénomènes célestes par les **réalités intelligibles** est__ ___."
+    answer: "Platon"
+    alt: []
+  - id: "epicure-pythocles-p3-13"
+    sentence: "__L'adversaire qui s'attache à rapporter les divers phénomènes à une **cause unique** est__ ___."
+    answer: "Aristote"
+    alt: []
+- id: "epicure-pythocles-p3a"
+  title: "Notre vie n'a pas besoin d'opinions vides"
+  notes: |-
+    **Le second « car » donne la dernière raison** : {coral}c'est notre vie qui commande la méthode.{/coral}
+
+    **Pourquoi rejeter les méthodes adverses ?** en prétendant découvrir la vérité sur ces phénomènes, elles ne produisent qu'{teal}« {/teal}une {teal}opinion irraisonnée et vide »{/teal}, {amber}une conviction infondée parce que contraire aux apparences{/amber}. Une telle opinion ne permet pas de mener {teal}« {/teal}une existence {teal}exempte de troubles »{/teal} : seul le peut un savoir fondé sur l'expérience et sur les principes de la physique épicurienne. Un savoir mal fondé peut même {red}accroître le trouble et la peur{/red} :
+
+    {sky}*Lettre à Hérodote*, §79{/sky} : {teal}« {/teal}Au contraire, ceux qui se consacrent à l'étude de ces faits tout en {teal}ignorant leurs natures et les causes vraiment fondamentales{/teal}, éprouvent {teal}les mêmes peurs{/teal} que s'ils n'avaient pas {teal}ce supplément de connaissance{/teal}. Peut-être même en éprouvent-ils {teal}plus encore{/teal}, quand {teal}la stupeur{/teal} que suscitent les considérations supplémentaires sur ces objets ne peut être dissipée par {teal}la compréhension ordonnée des faits vraiment fondamentaux »{/teal}.
+
+    **Faut-il alors chercher la cause exacte de chaque phénomène ?** non : s'attacher à des causes secondes exactes, c'est manquer que {coral}la connaissance des causes fondamentales suffit{/coral}.
+
+    ? causes fondamentales : les atomes, leurs propriétés, leurs mouvements et leurs associations.
+
+    Cette physique de base chasse les peurs et suffit à libérer des superstitions et de l'ignorance.
+
+    **Toute science de la nature mène-t-elle à la paix de l'âme ?** {red}non{/red} : {green}seule la science épicurienne{/green}, fondée sur {amber}l'atomisme{/amber} et {amber}l'empirisme{/amber}. Une météorologie qui refuse ces acquis et préfère contredire l'expérience plutôt que recourir aux explications multiples en est incapable :
+
+    {sky}*Lettre à Pythoclès*, §96{/sky} : {teal}« {/teal}Si en effet l'on {teal}rentre en conflit avec les faits évidents{/teal}, on ne sera {teal}jamais en mesure de participer à une authentique absence de trouble »{/teal}.
+
+    **Qu'est-ce qui est donc premier ?** {amber}l'accord avec les principes de la physique et de la théorie épicurienne de la connaissance{/amber}. La météorologie, elle, est rangée parmi les recherches {violet}utiles mais non essentielles{/violet}, {violet}importantes mais non fondamentales{/violet} : c'est ce statut qui permet pour elle une méthode particulière.
+
+    ! La suffisance des causes fondamentales {red}n'interdit pas d'expliquer les phénomènes{/red} : elle dispense seulement d'{green}en arrêter une cause unique{/green} pour être sans trouble.
+  passage:
+    label: "§86-87"
+    part: "La pluralité des causes contre le mythe"
+    text: |-
+      Car notre vie, en réalité, n'a pas besoin que l'on ait une opinion irraisonnée et vide, mais que nous menions une existence exempte de troubles.
+  points:
+  - id: "epicure-pythocles-p3a-1"
+    sentence: "« Car ___ que l'on ait une opinion irraisonnée et vide, mais que nous menions une existence exempte de troubles. »"
+    answer: "notre vie, en réalité, n'a pas besoin"
+    alt: []
+  - id: "epicure-pythocles-p3a-2"
+    sentence: "« Car notre vie, en réalité, n'a pas besoin que l'on ait ___, mais que nous menions une existence exempte de troubles. »"
+    answer: "une opinion irraisonnée et vide"
+    alt: []
+  - id: "epicure-pythocles-p3a-3"
+    sentence: "« Car notre vie, en réalité, n'a pas besoin que l'on ait une opinion irraisonnée et vide, mais que nous menions ___. »"
+    answer: "une existence exempte de troubles"
+    alt: []
+  - id: "epicure-pythocles-p3a-4"
+    sentence: "« Car notre vie, en réalité, n'a pas besoin ___, mais que nous menions une existence exempte de troubles. »"
+    answer: "que l'on ait une opinion irraisonnée et vide"
+    alt: []
+  - id: "epicure-pythocles-p3a-5"
+    sentence: "__Une « opinion irraisonnée et vide » est une conviction infondée__ parce que contraire aux ___."
+    answer: "apparences"
+    alt: []
+  - id: "epicure-pythocles-p3a-6"
+    sentence: "*Lettre à Hérodote*, §79 : « Au contraire, ceux qui se consacrent à l'étude de ces faits tout en ___, éprouvent les mêmes peurs que s'ils n'avaient pas ce supplément de connaissance. Peut-être même en éprouvent-ils plus encore, quand la stupeur que suscitent les considérations supplémentaires sur ces objets ne peut être dissipée par la compréhension ordonnée des faits vraiment fondamentaux »"
+    answer: "ignorant leurs natures et les causes vraiment fondamentales"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p3a-7"
+    sentence: "*Lettre à Hérodote*, §79 : « Au contraire, ceux qui se consacrent à l'étude de ces faits tout en ignorant leurs natures et les causes vraiment fondamentales, éprouvent ___ que s'ils n'avaient pas ce supplément de connaissance. Peut-être même en éprouvent-ils plus encore, quand la stupeur que suscitent les considérations supplémentaires sur ces objets ne peut être dissipée par la compréhension ordonnée des faits vraiment fondamentaux »"
+    answer: "les mêmes peurs"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p3a-8"
+    sentence: "*Lettre à Hérodote*, §79 : « Au contraire, ceux qui se consacrent à l'étude de ces faits tout en ignorant leurs natures et les causes vraiment fondamentales, éprouvent les mêmes peurs que s'ils n'avaient pas ___. Peut-être même en éprouvent-ils plus encore, quand la stupeur que suscitent les considérations supplémentaires sur ces objets ne peut être dissipée par la compréhension ordonnée des faits vraiment fondamentaux »"
+    answer: "ce supplément de connaissance"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p3a-9"
+    sentence: "*Lettre à Hérodote*, §79 : « Au contraire, ceux qui se consacrent à l'étude de ces faits tout en ignorant leurs natures et les causes vraiment fondamentales, éprouvent les mêmes peurs que s'ils n'avaient pas ce supplément de connaissance. Peut-être même en éprouvent-ils plus encore, quand ___ que suscitent les considérations supplémentaires sur ces objets ne peut être dissipée par la compréhension ordonnée des faits vraiment fondamentaux »"
+    answer: "la stupeur"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p3a-10"
+    sentence: "*Lettre à Hérodote*, §79 : « Au contraire, ceux qui se consacrent à l'étude de ces faits tout en ignorant leurs natures et les causes vraiment fondamentales, éprouvent les mêmes peurs que s'ils n'avaient pas ce supplément de connaissance. Peut-être même en éprouvent-ils plus encore, quand la stupeur que suscitent les considérations supplémentaires sur ces objets ne peut être dissipée par ___ »"
+    answer: "la compréhension ordonnée des faits vraiment fondamentaux"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p3a-11"
+    sentence: "**« ceux qui se consacrent à l'étude de ces faits tout en ignorant leurs natures et les causes vraiment fondamentales, éprouvent les mêmes peurs [...] »** : __Épicure l'écrit dans la__ *___*."
+    answer: "Lettre à Hérodote"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p3a-12"
+    sentence: "__Les **causes fondamentales** dont la connaissance suffit sont les atomes, leurs ___,__ leurs mouvements et leurs associations."
+    answer: "propriétés"
+    alt: []
+  - id: "epicure-pythocles-p3a-13"
+    sentence: "__La connaissance qui suffit à libérer des superstitions et de l'ignorance__ est celle des causes ___."
+    answer: "fondamentales"
+    alt: []
+  - id: "epicure-pythocles-p3a-14"
+    sentence: "__La seule science de la nature qui mène à l'ataraxie est la science épicurienne, fondée sur l'atomisme__ et l'___."
+    answer: "empirisme"
+    alt: []
+  - id: "epicure-pythocles-p3a-15"
+    sentence: "*Lettre à Pythoclès*, §96 : « Si en effet l'on ___, on ne sera jamais en mesure de participer à une authentique absence de trouble »"
+    answer: "rentre en conflit avec les faits évidents"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p3a-16"
+    sentence: "*Lettre à Pythoclès*, §96 : « Si en effet l'on rentre en conflit avec les faits évidents, on ne sera jamais en mesure de ___ »"
+    answer: "participer à une authentique absence de trouble"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p3a-17"
+    sentence: "**« Si en effet l'on rentre en conflit avec les faits évidents [...] »** : __la phrase se lit dans la *Lettre à Pythoclès*, au §__ ___."
+    answer: "96"
+    alt: []
+    citation: true
+  - id: "epicure-pythocles-p3a-18"
+    sentence: "__Ce qui est premier pour guider le savant vers l'ataraxie, c'est l'accord avec les principes__ de la physique et de la ___ épicuriennes."
+    answer: "théorie de la connaissance"
+    alt: ["épistémologie"]
+  - id: "epicure-pythocles-p3a-19"
+    sentence: "__La météorologie est rangée parmi les recherches utiles mais non ___,__ importantes mais non fondamentales."
+    answer: "essentielles"
+    alt: []
+  - id: "epicure-pythocles-p3a-20"
+    sentence: "__C'est son statut de recherche non fondamentale qui permet à la météorologie__ une ___ particulière."
+    answer: "méthode"
+    alt: []
 - id: "epicure-pythocles-p3b"
-  title: "Laisser subsister le vraisemblable"
-  notes: ""
+  title: "Garder les explications, sinon le mythe"
+  notes: |-
+    **La pluralité des explications ne contredit pas la science : c'est en la refusant que l'on tombe dans le mythe** ({blue}*muthos*{/blue}).
+
+    **Comment tout peut-il être « inébranlable » sans cause unique ?** parce que la fermeté ne tient pas au choix d'une cause : tout est {teal}pleinement élucidé{/teal} dès lors que l'explication s'accorde avec les apparences, {teal}selon le mode de la pluralité des causes{/teal}. C'est la {violet}ferme conviction{/violet} annoncée au §85.
+
+    **Qu'est-ce qui serait contraire à la raison ?** {red}choisir entre des explications de même valeur{/red}, qui s'accordent {teal}de la même manière{/teal} ({blue}*homoiôs*{/blue}) avec ce qui apparaît.
+
+    **Pourquoi ne peut-on trancher ?** {red}ni par faiblesse de notre savoir{/red}, {red}ni parce que les objets seraient inaccessibles{/red}, mais à cause de {green}la diversité réelle des processus qui les produisent{/green}. Qui prend parti le fait toujours de façon {amber}injuste et imprudente{/amber} : il délaisse des explications aussi valables que la sienne.
+
+    **Qu'est-ce qui l'emporte alors ?** {violet}**la vraisemblance**{/violet} ({blue}*to pithanologoumenon*{/blue}) plus que la vérité. Le vraisemblable se reconnaît à {coral}son accord avec les apparences{/coral} ({blue}*sumphônôs tois phainomenois*{/blue}).
+
+    **Le reproche se retourne.** On pouvait objecter qu'en renonçant à désigner l'explication vraie, la méthode manque de rigueur. C'est {red}le dogmatisme aveugle{/red}, qui choisit une explication parmi toutes les possibles, qui est {red}dangereux{/red}, car il mène à l'illusion puis au trouble, et {red}contraire à la science{/red} ; la méthode multiple est {green}la seule attitude vraiment scientifique{/green} devant une réalité marquée par la pluralité des causes.
+
+    | Attitude | Ce qu'elle fait | Ce qui en résulte |
+    | la méthode multiple | laisser subsister le vraisemblable | une science de la nature |
+    | le dogmatisme | maintenir une explication, en rejeter une égale | le mythe et le trouble |
+
+    ! Pluralité ne veut pas dire que {red}tout est recevable{/red} : seules sont admises les hypothèses {green}vraisemblables, d'accord avec les phénomènes et avec les principes de la physique{/green}.
   passage:
     label: "§86-87"
     part: "La pluralité des causes contre le mythe"
     text: |-
-      Tout, donc, est inébranlable, tout en étant pleinement élucidé en accord avec les choses apparentes, selon le mode de la pluralité des causes, quand on laisse subsister comme il convient ce que l'on dit de vraisemblable à propos de ces faits.
-  points: []
-- id: "epicure-pythocles-p3c"
-  title: "Choisir une seule explication, c'est tomber dans le mythe"
-  notes: ""
-  passage:
-    label: "§86-87"
-    part: "La pluralité des causes contre le mythe"
-    text: |-
-      En revanche, quand on maintient une explication et que l'on rejette l'autre alors qu'elle s'accorde de la même manière avec ce qui apparaît, il est clair que l'on tombe du même coup en dehors du champ de la science de la nature pour sombrer dans le mythe.
-  points: []
+      Tout, donc, est inébranlable, tout en étant pleinement élucidé en accord avec les choses apparentes, selon le mode de la pluralité des causes, quand on laisse subsister comme il convient ce que l'on dit de vraisemblable à propos de ces faits. En revanche, quand on maintient une explication et que l'on rejette l'autre alors qu'elle s'accorde de la même manière avec ce qui apparaît, il est clair que l'on tombe du même coup en dehors du champ de la science de la nature pour sombrer dans le mythe.
+  points:
+  - id: "epicure-pythocles-p3b-1"
+    fragment: "1/2"
+    sentence: "« Tout, donc, est ___, tout en étant pleinement élucidé en accord avec les choses apparentes, selon le mode de la pluralité des causes, quand on laisse subsister comme il convient ce que l'on dit de vraisemblable à propos de ces faits. »"
+    answer: "inébranlable"
+    alt: []
+  - id: "epicure-pythocles-p3b-2"
+    fragment: "1/2"
+    sentence: "« Tout, donc, est inébranlable, tout en étant ___, selon le mode de la pluralité des causes, quand on laisse subsister comme il convient ce que l'on dit de vraisemblable à propos de ces faits. »"
+    answer: "pleinement élucidé en accord avec les choses apparentes"
+    alt: []
+  - id: "epicure-pythocles-p3b-3"
+    fragment: "1/2"
+    sentence: "« Tout, donc, est inébranlable, tout en étant pleinement élucidé en accord avec les choses apparentes, ___, quand on laisse subsister comme il convient ce que l'on dit de vraisemblable à propos de ces faits. »"
+    answer: "selon le mode de la pluralité des causes"
+    alt: []
+  - id: "epicure-pythocles-p3b-4"
+    fragment: "1/2"
+    sentence: "« Tout, donc, est inébranlable, tout en étant pleinement élucidé en accord avec les choses apparentes, selon le mode de la pluralité des causes, quand on laisse subsister comme il convient ___ à propos de ces faits. »"
+    answer: "ce que l'on dit de vraisemblable"
+    alt: []
+  - id: "epicure-pythocles-p3b-5"
+    fragment: "1/2"
+    sentence: "« Tout, donc, est inébranlable, tout en étant pleinement élucidé en accord avec les choses apparentes, selon le mode de la pluralité des causes, ___ ce que l'on dit de vraisemblable à propos de ces faits. »"
+    answer: "quand on laisse subsister comme il convient"
+    alt: []
+  - id: "epicure-pythocles-p3b-6"
+    fragment: "2/2"
+    sentence: "« En revanche, quand on ___ alors qu'elle s'accorde de la même manière avec ce qui apparaît, il est clair que l'on tombe du même coup en dehors du champ de la science de la nature pour sombrer dans le mythe. »"
+    answer: "maintient une explication et que l'on rejette l'autre"
+    alt: []
+  - id: "epicure-pythocles-p3b-7"
+    fragment: "2/2"
+    sentence: "« En revanche, quand on maintient une explication et que l'on rejette l'autre alors qu'elle s'accorde ___, il est clair que l'on tombe du même coup en dehors du champ de la science de la nature pour sombrer dans le mythe. »"
+    answer: "de la même manière avec ce qui apparaît"
+    alt: []
+  - id: "epicure-pythocles-p3b-8"
+    fragment: "2/2"
+    sentence: "« En revanche, quand on maintient une explication et que l'on rejette l'autre alors qu'elle s'accorde de la même manière avec ce qui apparaît, il est clair que l'on tombe du même coup ___ pour sombrer dans le mythe. »"
+    answer: "en dehors du champ de la science de la nature"
+    alt: []
+  - id: "epicure-pythocles-p3b-9"
+    fragment: "2/2"
+    sentence: "« En revanche, quand on maintient une explication et que l'on rejette l'autre alors qu'elle s'accorde de la même manière avec ce qui apparaît, il est clair que l'on tombe du même coup en dehors du champ de la science de la nature pour ___. »"
+    answer: "sombrer dans le mythe"
+    alt: []
+  - id: "epicure-pythocles-p3b-10"
+    fragment: "2/2"
+    sentence: "« En revanche, quand on maintient une explication et que l'on rejette l'autre alors qu'elle s'accorde de la même manière avec ce qui apparaît, il est clair que ___. »"
+    answer: "l'on tombe du même coup en dehors du champ de la science de la nature pour sombrer dans le mythe"
+    alt: []
+  - id: "epicure-pythocles-p3b-11"
+    sentence: "__Celui qui refuse la pluralité des explications sort de la science et tombe dans le **mythe**__, en grec *___*."
+    answer: "muthos"
+    alt: ["muthon"]
+  - id: "epicure-pythocles-p3b-12"
+    sentence: "__Ce qui est contraire à la raison, c'est de choisir entre des hypothèses__ de même ___."
+    answer: "valeur"
+    alt: []
+  - id: "epicure-pythocles-p3b-13"
+    sentence: "__« De la même manière », qui dit l'égalité des explications, traduit le grec__ *___*."
+    answer: "homoiôs"
+    alt: ["homoios"]
+  - id: "epicure-pythocles-p3b-14"
+    sentence: "__Ce qui interdit de trancher n'est ni une faiblesse de notre savoir ni l'inaccessibilité des objets__, mais la diversité réelle des ___ qui les produisent."
+    answer: "processus"
+    alt: []
+  - id: "epicure-pythocles-p3b-15"
+    sentence: "__Celui qui prend parti entre des explications égales__ le fait toujours de façon injuste et ___."
+    answer: "imprudente"
+    alt: []
+  - id: "epicure-pythocles-p3b-16"
+    sentence: "__Dans la méthode des explications multiples, ce qui prévaut sur la vérité__, c'est la ___."
+    answer: "vraisemblance"
+    alt: []
+  - id: "epicure-pythocles-p3b-17"
+    sentence: "__Le **vraisemblable**, ce que l'on dit de probable, se dit en grec *to*__ *___*."
+    answer: "pithanologoumenon"
+    alt: []
+  - id: "epicure-pythocles-p3b-18"
+    sentence: "__Le vraisemblable se reconnaît à son **accord**__ avec les ___."
+    answer: "apparences"
+    alt: ["phénomènes"]
+  - id: "epicure-pythocles-p3b-19"
+    sentence: "__Le dogmatisme qui choisit une explication parmi les possibles est dangereux__, car il mène à ___ puis au trouble."
+    answer: "l'illusion"
+    alt: []
+  - id: "epicure-pythocles-p3b-20"
+    sentence: "__Devant une réalité marquée par la pluralité des causes, la méthode multiple est__ la seule attitude véritablement ___."
+    answer: "scientifique"
+    alt: []
+  - id: "epicure-pythocles-p3b-21"
+    sentence: "__Seules sont admises les hypothèses vraisemblables__, d'accord avec les phénomènes et avec les ___."
+    answer: "principes de la physique"
+    alt: []
 - id: "epicure-pythocles-p4"
   title: "Les signes pris près de nous"
-  notes: ""
+  notes: |-
+    **Pour reconnaître le vraisemblable parmi les explications possibles, il faut inférer à partir de signes et recourir à l'analogie.**
+
+    ? inférence par signes : {blue}*sêmeiôsis*{/blue}, la méthode qui conclut de ce que l'on observe à ce que l'on ne peut observer.
+
+    **Que sont ces signes ?** {amber}des phénomènes proches de nous, soumis à notre observation{/amber} : les choses manifestes dont nous avons l'expérience.
+
+    **Pourquoi partir d'eux ?** leur connaissance est facile, parce que {coral}leur manifestation est la révélation de leur nature{/coral} : l'observation les {teal}révèle telles qu'elles sont{/teal}. Il n'en va pas ainsi des phénomènes célestes.
+
+    **Que permet leur ressemblance avec ce qui est loin ?** par les similitudes qu'ils présentent avec les objets éloignés, ils peuvent, et même doivent, servir de {amber}modèles d'explication et de compréhension{/amber} : c'est {violet}**l'analogie**{/violet}.
+
+    **De quel droit passer du proche au céleste ?** l'inférence et les analogies qu'elle suppose sont légitimes en vertu de {coral}la continuité entre les niveaux de la nature{/coral}.
+
+    | Continuité | Sa raison |
+    | dans l'être | tout se rapporte au vide et aux corps premiers |
+    | dans la causalité | tout phénomène a sa cause dans les atomes, leurs propriétés, leurs mouvements et leurs interactions |
+
+    **Pourquoi « en effet, peuvent se produire de plusieurs façons » ?** la fin de la phrase rappelle ce qui distingue le ciel de ce qui est près de nous : son observation ne le donne pas tel qu'il est, parce que sa production peut suivre plusieurs voies.
+
+    ! Le signe {red}ne donne pas la cause unique{/red} du phénomène céleste : il atteste {green}une manière possible de le produire{/green}.
   passage:
     label: "§87-88"
     part: "Raisonner du proche au céleste"
     text: |-
       Par ailleurs, des signes, concernant ce qui s'accomplit dans le ciel, nous sont donnés par certains des choses apparentes qui se produisent près de nous, que l'observation révèle telles qu'elles sont, ce qui n'est pas le cas des phénomènes célestes. Ceux-ci, en effet, peuvent se produire de plusieurs façons.
-  points: []
+  points:
+  - id: "epicure-pythocles-p4-1"
+    sentence: "« Par ailleurs, ___, nous sont donnés par certains des choses apparentes qui se produisent près de nous, que l'observation révèle telles qu'elles sont, ce qui n'est pas le cas des phénomènes célestes. Ceux-ci, en effet, peuvent se produire de plusieurs façons. »"
+    answer: "des signes, concernant ce qui s'accomplit dans le ciel"
+    alt: []
+  - id: "epicure-pythocles-p4-2"
+    sentence: "« Par ailleurs, des signes, concernant ce qui s'accomplit dans le ciel, nous sont donnés par ___, que l'observation révèle telles qu'elles sont, ce qui n'est pas le cas des phénomènes célestes. Ceux-ci, en effet, peuvent se produire de plusieurs façons. »"
+    answer: "certains des choses apparentes qui se produisent près de nous"
+    alt: []
+  - id: "epicure-pythocles-p4-3"
+    sentence: "« Par ailleurs, des signes, concernant ce qui s'accomplit dans le ciel, nous sont donnés par certains des choses apparentes qui se produisent près de nous, ___, ce qui n'est pas le cas des phénomènes célestes. Ceux-ci, en effet, peuvent se produire de plusieurs façons. »"
+    answer: "que l'observation révèle telles qu'elles sont"
+    alt: []
+  - id: "epicure-pythocles-p4-4"
+    sentence: "« Par ailleurs, des signes, concernant ce qui s'accomplit dans le ciel, nous sont donnés par certains des choses apparentes qui se produisent près de nous, que l'observation révèle telles qu'elles sont, ___. Ceux-ci, en effet, peuvent se produire de plusieurs façons. »"
+    answer: "ce qui n'est pas le cas des phénomènes célestes"
+    alt: []
+  - id: "epicure-pythocles-p4-5"
+    sentence: "« Par ailleurs, des signes, concernant ce qui s'accomplit dans le ciel, nous sont donnés par certains des choses apparentes qui se produisent près de nous, que l'observation révèle telles qu'elles sont, ce qui n'est pas le cas des phénomènes célestes. Ceux-ci, en effet, ___. »"
+    answer: "peuvent se produire de plusieurs façons"
+    alt: []
+  - id: "epicure-pythocles-p4-6"
+    sentence: "« Par ailleurs, des signes, concernant ce qui s'accomplit dans le ciel, ___ qui se produisent près de nous, que l'observation révèle telles qu'elles sont, ce qui n'est pas le cas des phénomènes célestes. Ceux-ci, en effet, peuvent se produire de plusieurs façons. »"
+    answer: "nous sont donnés par certains des choses apparentes"
+    alt: []
+  - id: "epicure-pythocles-p4-7"
+    sentence: "__La méthode d'**inférence par signes** se dit en grec__ *___*."
+    answer: "sêmeiôsis"
+    alt: ["semeiosis", "séméiosis"]
+  - id: "epicure-pythocles-p4-8"
+    sentence: "__Les **signes** de ce qui s'accomplit dans le ciel sont des phénomènes proches de nous__, soumis à notre ___."
+    answer: "observation"
+    alt: []
+  - id: "epicure-pythocles-p4-9"
+    sentence: "__La connaissance des choses manifestes est facile__ parce que leur manifestation correspond à la révélation de leur ___."
+    answer: "nature"
+    alt: []
+  - id: "epicure-pythocles-p4-10"
+    sentence: "__Par leurs similitudes avec les objets éloignés, les phénomènes proches servent de modèles d'explication__ : c'est le recours à ___."
+    answer: "l'analogie"
+    alt: []
+  - id: "epicure-pythocles-p4-11"
+    sentence: "__L'inférence par signes est légitime en vertu de la **continuité**__ entre les différents niveaux de ___."
+    answer: "la nature"
+    alt: []
+  - id: "epicure-pythocles-p4-12"
+    sentence: "__La continuité de la nature est d'abord **ontologique**__ : tout se rapporte ___."
+    answer: "au vide et aux corps premiers"
+    alt: []
+  - id: "epicure-pythocles-p4-13"
+    sentence: "__La continuité de la nature est aussi **causale**__ : tout phénomène trouve finalement sa cause dans les ___, leurs propriétés, leurs mouvements et leurs interactions."
+    answer: "atomes"
+    alt: []
 - id: "epicure-pythocles-p4b"
   title: "Conserver la représentation et la préciser"
-  notes: ""
+  notes: |-
+    **L'analogie ne confond pas le ciel avec ce qui est près de nous** : {coral}il faut garder la représentation propre à chaque phénomène céleste.{/coral}
+
+    **Pourquoi « cependant » ?** l'inférence doit établir la vraisemblance des théories, mais {red}elle n'invite pas à réduire les phénomènes célestes aux réalités qui se manifestent à nous{/red} : le rapport d'analogie ne saurait être une confusion.
+
+    ? représentation : {blue}*phantasma*{/blue}, l'image que l'on a d'un phénomène ; l'obtenir cohérente et unifiée est la fin de la méthode.
+
+    **Comment l'obtient-on ?** par un double travail.
+
+    | Travail | Dans le texte |
+    | préciser la représentation à mesure que se présentent des cas nouveaux | « la spécifier en fonction des phénomènes qui lui sont corrélés » |
+    | la vérifier par confrontation avec les phénomènes manifestes | « par ce qui se produit près de nous » |
+
+    **D'où viennent les explications multiples ?** de l'application même de cette inférence : {coral}il y a autant d'hypothèses qu'il y a de cas attestés par l'expérience{/coral}.
+
+    **La météorologie est-elle alors une science à part ?** elle se distingue de la physique et de l'éthique, puisqu'{amber}elle invite à accepter le vraisemblable plutôt qu'à chercher une vérité unique{/amber} ; mais elle les rejoint par les moyens qui préservent de l'illusion et de l'erreur : {green}l'inférence{/green}, {green}l'analogie{/green} et {green}la non-infirmation des hypothèses par les apparences{/green}. Dictée par la nature de ses objets, la méthode des explications multiples reste donc {coral}une méthode scientifique, accordée à la théorie de la connaissance de l'école et à ses fins éthiques{/coral}.
+
+    ! Multiplier les hypothèses {red}n'est pas les inventer{/red} : chacune doit répondre à {green}un cas que l'expérience atteste{/green}.
   passage:
     label: "§87-88"
     part: "Raisonner du proche au céleste"
     text: |-
       Il faut cependant conserver la représentation que l'on a de chacun d'eux et la spécifier en fonction des phénomènes qui lui sont corrélés, et dont il n'est pas contesté, par ce qui se produit près de nous, qu'ils s'accomplissent de plusieurs façons.
-  points: []
+  points:
+  - id: "epicure-pythocles-p4b-1"
+    sentence: "« Il faut cependant ___ et la spécifier en fonction des phénomènes qui lui sont corrélés, et dont il n'est pas contesté, par ce qui se produit près de nous, qu'ils s'accomplissent de plusieurs façons. »"
+    answer: "conserver la représentation que l'on a de chacun d'eux"
+    alt: []
+  - id: "epicure-pythocles-p4b-2"
+    sentence: "« Il faut cependant conserver la représentation que l'on a de chacun d'eux et ___ en fonction des phénomènes qui lui sont corrélés, et dont il n'est pas contesté, par ce qui se produit près de nous, qu'ils s'accomplissent de plusieurs façons. »"
+    answer: "la spécifier"
+    alt: []
+  - id: "epicure-pythocles-p4b-3"
+    sentence: "« Il faut cependant conserver la représentation que l'on a de chacun d'eux et la spécifier ___, et dont il n'est pas contesté, par ce qui se produit près de nous, qu'ils s'accomplissent de plusieurs façons. »"
+    answer: "en fonction des phénomènes qui lui sont corrélés"
+    alt: []
+  - id: "epicure-pythocles-p4b-4"
+    sentence: "« Il faut cependant conserver la représentation que l'on a de chacun d'eux et la spécifier en fonction des phénomènes qui lui sont corrélés, et ___, par ce qui se produit près de nous, qu'ils s'accomplissent de plusieurs façons. »"
+    answer: "dont il n'est pas contesté"
+    alt: []
+  - id: "epicure-pythocles-p4b-5"
+    sentence: "« Il faut cependant conserver la représentation que l'on a de chacun d'eux et la spécifier en fonction des phénomènes qui lui sont corrélés, et dont il n'est pas contesté, ___, qu'ils s'accomplissent de plusieurs façons. »"
+    answer: "par ce qui se produit près de nous"
+    alt: []
+  - id: "epicure-pythocles-p4b-6"
+    sentence: "« Il faut cependant conserver la représentation que l'on a de chacun d'eux et la spécifier en fonction des phénomènes qui lui sont corrélés, et dont il n'est pas contesté, par ce qui se produit près de nous, ___. »"
+    answer: "qu'ils s'accomplissent de plusieurs façons"
+    alt: []
+  - id: "epicure-pythocles-p4b-7"
+    sentence: "__La **représentation** que la méthode cherche à obtenir cohérente et unifiée se dit en grec__ *___*."
+    answer: "phantasma"
+    alt: []
+  - id: "epicure-pythocles-p4b-8"
+    sentence: "__L'analogie n'invite pas à ___ les phénomènes célestes__ aux réalités qui se manifestent à nous."
+    answer: "réduire"
+    alt: []
+  - id: "epicure-pythocles-p4b-9"
+    sentence: "__Premier travail du savant sur sa représentation__ : la ___ à mesure que se présentent de nouveaux cas."
+    answer: "préciser"
+    alt: ["spécifier"]
+  - id: "epicure-pythocles-p4b-10"
+    sentence: "__Second travail du savant sur sa représentation__ : la ___ par confrontation avec les phénomènes manifestes."
+    answer: "vérifier"
+    alt: []
+  - id: "epicure-pythocles-p4b-11"
+    sentence: "__Dans la méthode par inférence, il y a autant d'**hypothèses**__ qu'il y a de cas attestés par ___."
+    answer: "l'expérience"
+    alt: []
+  - id: "epicure-pythocles-p4b-12"
+    sentence: "__La méthode des explications multiples se distingue de celles de la physique et de l'éthique__ en ce qu'elle invite à accepter ___ plutôt qu'à chercher une vérité unique."
+    answer: "le vraisemblable"
+    alt: []
+  - id: "epicure-pythocles-p4b-13"
+    sentence: "__La météorologie rejoint la physique et l'éthique par ses moyens contre l'erreur__ : l'inférence, ___ et la non-infirmation des hypothèses par les apparences."
+    answer: "l'analogie"
+    alt: []
+  - id: "epicure-pythocles-p4b-14"
+    sentence: "__La météorologie rejoint la physique et l'éthique par ses moyens contre l'erreur__ : l'inférence, l'analogie et la ___ des hypothèses par les apparences."
+    answer: "non-infirmation"
+    alt: []
+- id: "epicure-pythocles-o1"
+  title: "Connaître la nature sans la maîtriser"
+  notes: |-
+    **La science épicurienne de la nature engage une idée de la vie heureuse** : l'épicurisme est {violet}**un eudémonisme**{/violet}.
+
+    ? eudémonisme : la doctrine qui fait du bonheur la fin à laquelle tout se rapporte ; l'étude de la nature en est ici la condition et un pilier essentiel.
+
+    **Cette orientation rabaisse-t-elle la science ?** non : l'approche est pratique, mais {red}loin de diminuer le rôle de la science de la nature{/red}, {green}elle l'adapte aux exigences de la vie humaine{/green}. Elle combat les opinions fausses et illusoires où poussent les superstitions et les peurs irrationnelles.
+
+    **En quoi s'oppose-t-elle à la science moderne ?**
+
+    | Attitude envers la nature | Ce qu'elle recherche |
+    | scientifique moderne | la maîtrise de la nature |
+    | épicurienne | le retour à la nature, voie du bonheur véritable |
+
+    **Ce retour est-il un retour à la vie sauvage ?** {red}ni un idéal de vie primitive{/red}, {red}ni une négation de la civilisation{/red} : c'est {green}une injonction thérapeutique{/green}. S'accorder à la nature, c'est {amber}accepter l'universalité de ses lois{/amber} et {amber}comprendre que nous ne sommes qu'une partie de l'ensemble qu'elle forme{/amber}.
+
+    **Quelle image de l'homme cette éthique suppose-t-elle ?** une vue propre à l'Antiquité : l'homme est {yellow}une sorte de microcosme{/yellow}, dont la nature reflète à son échelle les lois de l'univers.
+
+    **Que signifie dès lors connaître la nature ?** {coral}apprendre à l'accepter en s'en formant une représentation adéquate{/coral}, {amber}libérée de tout ajout anthropocentrique{/amber}, de tout ce qui place l'homme au centre, donc de toute croyance mythique ou superstitieuse. La science combat les représentations erronées pour en permettre une, neutre et atomiste ; l'essentiel est de pouvoir en user pour préserver {violet}la tranquillité et la sécurité{/violet} de son âme.
+
+    ! « Retourner à la nature » {red}ne veut pas dire quitter la cité{/red} : cela veut dire {green}se la représenter sans les fables qui la rendent menaçante{/green}.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "epicure-pythocles-o1-1"
+    sentence: "__Parce que l'étude de la nature y est orientée vers le bonheur, l'épicurisme se définit comme un__ ___."
+    answer: "eudémonisme"
+    alt: []
+  - id: "epicure-pythocles-o1-2"
+    sentence: "__Dans l'eudémonisme épicurien, l'étude de la nature est la ___ du bonheur__ et son pilier essentiel."
+    answer: "condition"
+    alt: []
+  - id: "epicure-pythocles-o1-3"
+    sentence: "__L'orientation pratique de la science ne diminue pas sa valeur__ : elle l'adapte aux exigences de ___."
+    answer: "la vie humaine"
+    alt: []
+  - id: "epicure-pythocles-o1-4"
+    sentence: "__À la différence de l'approche scientifique moderne, Épicure ne recherche pas__ une ___ de la nature."
+    answer: "maîtrise"
+    alt: []
+  - id: "epicure-pythocles-o1-5"
+    sentence: "__Le retour à la nature n'est ni un idéal de vie primitive ni une négation de__ ___."
+    answer: "la civilisation"
+    alt: []
+  - id: "epicure-pythocles-o1-6"
+    sentence: "__Le retour à la nature est une injonction__ ___."
+    answer: "thérapeutique"
+    alt: []
+  - id: "epicure-pythocles-o1-7"
+    sentence: "__S'accorder à la nature, c'est accepter l'universalité de ses__ ___ et comprendre que nous sommes une partie du tout."
+    answer: "lois"
+    alt: []
+  - id: "epicure-pythocles-o1-8"
+    sentence: "__S'accorder à la nature, c'est comprendre que nous ne sommes__ qu'une ___ de l'ensemble qu'elle constitue."
+    answer: "partie"
+    alt: []
+  - id: "epicure-pythocles-o1-9"
+    sentence: "__La vision de l'homme que suppose cette éthique en fait une sorte de__ ___, qui reflète à son niveau les lois de l'univers."
+    answer: "microcosme"
+    alt: []
+  - id: "epicure-pythocles-o1-10"
+    sentence: "__La représentation adéquate de la nature est libérée de tout ajout__ ___."
+    answer: "anthropocentrique"
+    alt: []
+  - id: "epicure-pythocles-o1-11"
+    sentence: "__La représentation rectifiée de la nature sert à préserver__ ___ de l'âme et de l'esprit."
+    answer: "la tranquillité et la sécurité"
+    alt: []
