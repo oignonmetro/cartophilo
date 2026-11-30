@@ -17,6 +17,8 @@ import { ClozeSentence } from '@/components/session/ClozeSentence'
 import { TypeAnswer } from '@/components/session/TypeAnswer'
 import { VocabIntro } from '@/components/session/VocabIntro'
 import { RuleNote } from '@/components/session/RuleNote'
+import { RappelSheet } from '@/components/session/RappelSheet'
+import { lessonFiches } from '@/engine/fiches'
 import { GrammarGap } from '@/components/session/GrammarGap'
 import { GrammarSentenceChoice } from '@/components/session/GrammarSentenceChoice'
 import { PassageCard } from '@/components/session/PassageCard'
@@ -331,19 +333,34 @@ function SessionRunner({
 
   // Hors leçon (révision, entraînement…), les exercices se mélangent : le titre
   // de la leçon d'où vient celui-ci dit sur quoi l'on est interrogé.
-  const lessonTitles = useMemo(
-    () => new Map(lessonsOf(course).map(({ lesson, unit }) => [lesson.id, { lesson: lesson.title, unit: unit.title }])),
-    [course],
-  )
+  const lessonsById = useMemo(() => new Map(lessonsOf(course).map((entry) => [entry.lesson.id, entry])), [course])
   const origin = useMemo(() => {
     if (kind === 'lesson' || !current) return null
     for (const itemId of itemIdsOf(current)) {
       const located = itemsById.get(itemId)
-      const titles = located && lessonTitles.get(located.lessonId)
-      if (titles) return titles
+      const entry = located && lessonsById.get(located.lessonId)
+      if (entry) return { lesson: entry.lesson.title, unit: entry.unit.title }
     }
     return null
-  }, [kind, current, itemsById, lessonTitles])
+  }, [kind, current, itemsById, lessonsById])
+
+  // Le rappel de la leçon d'où sort l'exercice, à rouvrir en cours de route
+  // (voir `RappelSheet`). Rien pour un rappel lui-même, ni pour une manche qui
+  // mêle plusieurs leçons.
+  const rappel = useMemo(() => {
+    if (!current || current.kind === 'rule') return null
+    const lessonIds = new Set(itemIdsOf(current).map((id) => itemsById.get(id)?.lessonId))
+    const [lessonId] = lessonIds
+    const entry = lessonIds.size === 1 && lessonId ? lessonsById.get(lessonId) : undefined
+    if (!entry) return null
+    const fiches = lessonFiches(entry.unit, entry.lesson.id)
+    if (fiches.length === 0) return null
+    const card = 'point' in current ? { sentence: current.point.sentence, answer: current.point.answer } : null
+    return { fiches, card }
+  }, [current, itemsById, lessonsById])
+  // Ouvert pour un exercice donné : passer au suivant referme la feuille.
+  const [rappelFor, setRappelFor] = useState<string | null>(null)
+  const closeRappel = useCallback(() => setRappelFor(null), [])
   useEffect(() => {
     if (skipped) setPosition((index) => index + 1)
   }, [skipped, position])
@@ -630,22 +647,39 @@ function SessionRunner({
           plutôt que couper son bouton, même si l'intention reste que rien
           n'ait normalement besoin de défiler ici. */}
       <main className="flex min-h-0 flex-1 flex-col overflow-y-auto px-4 pb-6 md:pb-10">
-        {(origin || deferrable || onSkipAside) && (
-          <div className="mb-2 flex min-h-6 items-center gap-2">
+        {(origin || rappel || deferrable || onSkipAside) && (
+          <div className="mb-2 flex min-h-6 flex-wrap items-center gap-x-2 gap-y-1">
             {origin && (
               <p
-                className="min-w-0 flex-1 truncate text-xs font-bold text-ink-faint"
+                className="min-w-40 flex-1 truncate text-xs font-bold text-ink-faint"
                 title={`${origin.unit} · ${origin.lesson}`}
               >
                 {origin.unit !== origin.lesson ? `${origin.unit} · ${origin.lesson}` : origin.lesson}
               </p>
+            )}
+            {rappel && (
+              <button
+                type="button"
+                // Le champ de saisie garde le focus, que la feuille lui rendra ;
+                // le bouton ne le prend pas, sans quoi Entrée la rouvrirait.
+                onMouseDown={(event) => event.preventDefault()}
+                onClick={(event) => {
+                  event.currentTarget.blur()
+                  setRappelFor(current.id)
+                }}
+                title="Rouvrir le rappel de la leçon, au passage d'où sort cette carte"
+                className="ml-auto flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-xs font-extrabold text-ink-faint transition-colors hover:bg-ink/5 hover:text-ink-soft"
+              >
+                <BookIcon size={14} />
+                Voir le rappel
+              </button>
             )}
             {deferrable && (
               <button
                 type="button"
                 onClick={() => defer(current)}
                 title="Revoir plus tard : cette carte attendra le rattrapage, à la fin de l'unité"
-                className="ml-auto flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-xs font-extrabold text-ink-faint transition-colors hover:bg-ink/5 hover:text-ink-soft"
+                className={`${rappel ? '' : 'ml-auto '}flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-xs font-extrabold text-ink-faint transition-colors hover:bg-ink/5 hover:text-ink-soft`}
               >
                 <ClockIcon size={14} />
                 Revoir plus tard
@@ -656,7 +690,7 @@ function SessionRunner({
                 type="button"
                 onClick={onSkipAside}
                 title="Revoir plus tard toute la parenthèse : ses leçons, de celle-ci à la dernière, attendront le rattrapage, à la fin de l'unité"
-                className={`${deferrable ? '' : 'ml-auto '}flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-xs font-extrabold text-ink-faint transition-colors hover:bg-ink/5 hover:text-ink-soft`}
+                className={`${rappel || deferrable ? '' : 'ml-auto '}flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-xs font-extrabold text-ink-faint transition-colors hover:bg-ink/5 hover:text-ink-soft`}
               >
                 <span className="inline-flex rotate-180">
                   <ChevronLeftIcon size={14} />
@@ -755,6 +789,12 @@ function SessionRunner({
           </motion.div>
         </AnimatePresence>
       </main>
+
+      <AnimatePresence>
+        {rappel && rappelFor === current.id && (
+          <RappelSheet fiches={rappel.fiches} card={rappel.card} onClose={closeRappel} />
+        )}
+      </AnimatePresence>
     </div>
   )
 }

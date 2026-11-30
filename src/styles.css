@@ -319,3 +319,13 @@ table[data-compact] :is(th, td) {
 table[data-squeezed] :is(th, td) {
   overflow-wrap: anywhere;
 }
+
+/*
+ * Dans le rappel rouvert pendant un exercice (voir `RappelSheet`) : le passage
+ * d'où sort la carte.
+ */
+[data-cible] {
+  border-radius: 0.5rem;
+  background-color: color-mix(in srgb, var(--color-amber) 18%, transparent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-amber) 18%, transparent);
+}

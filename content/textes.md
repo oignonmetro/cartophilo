@@ -190,6 +190,12 @@ lessons:
 - **Pas de minimum de trois points** : une ouverture peut n'en avoir qu'un.
 - **Pas de limite de longueur pour `answer`** : une carte-citation peut faire
   retrouver une phrase entière.
+- **Une carte-explication dit à quoi elle sert** : un exemple, une définition
+  ou un terme grec s'ouvre sur ce qu'il montre dans le raisonnement du texte
+  (« Les biens extérieurs sont la matière de l'action, non ce qui fait sa
+  valeur : le vice en a besoin autant que la vertu. Sans argent… »), et le
+  rappel de la leçon le dit aussi. Voir `content/philosophie.md`, « Test de
+  clarté pédagogique de `sentence` ». Modèle : `m8-i2-13`, `m8-i2-14`.
 
 ## Une unité, plusieurs textes
 
