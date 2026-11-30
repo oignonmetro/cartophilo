@@ -668,7 +668,8 @@ function SessionRunner({
             )}
             {origin && (
               <p
-                className="order-last min-w-0 basis-full truncate sm:order-none sm:basis-0 sm:grow text-xs font-bold text-ink-faint"
+                // Sous les boutons, qui gardent ainsi leur place.
+                className="order-last min-w-0 basis-full truncate text-xs font-bold text-ink-faint"
                 title={`${origin.unit} · ${origin.lesson}`}
               >
                 {origin.unit !== origin.lesson ? `${origin.unit} · ${origin.lesson}` : origin.lesson}
