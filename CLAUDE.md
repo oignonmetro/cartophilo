@@ -125,7 +125,9 @@ l'épreuve :
   de `content/philosophie.md` et la conduite de `cours-sep` : d'abord
   l'introduction de Chaintreuil et Rouquayrol (`intro1` à `intro5`), puis
   « Vraie vie et modes de vie dans la philosophie antique » de Chapuis
-  (`vies1` à `vies6`), et « De la biologie à l'éthique : Aristote et la
+  (`vies1` à `vies6`), « Penser la vie à partir de son terme : le *Phédon*
+  de Platon » de Proust (`phmort1` à `phmort5`, sous « Le Phédon : penser
+  la vie à partir de son terme »), puis « De la biologie à l'éthique : Aristote et la
   vie » de Ribas (`arvie1` à `arvie4`), et « Canguilhem : la philosophie à
   l'épreuve de l'activité normative du vivant » de Depetris (`cang1` à
   `cang4`, sous « Canguilhem et l'activité normative du vivant »).
