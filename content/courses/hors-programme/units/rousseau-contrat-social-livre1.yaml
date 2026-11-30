@@ -2,13 +2,14 @@
 # content/philosophie.md) : Rousseau, *Du contrat social*, livre I. Livre II :
 # rousseau-contrat-social.
 #
-# Pour l'instant, la structure seule (2026-11-27) : un plan général, puis un
-# sous-repérage par mouvement, paragraphe par paragraphe ; les relations
-# entre parties (colonne « Lien ») sont abandonnées depuis le 2026-11-28. Rappels et cartes manquantes viendront
-# d'un notebook NotebookLM que fournira l'utilisateur.
+# Un plan général, puis, pour chaque chapitre, un sous-repérage paragraphe
+# par paragraphe (structure, 2026-11-27) suivi d'une ou deux leçons de cours
+# (rappels et cartes, 2026-11-30, leçons « -pN ») ; les relations entre
+# parties (colonne « Lien ») sont abandonnées depuis le 2026-11-28.
 #
-# Plan : commentaire du livre I par B. Bernardi (CNED, Terminale, leçon 32),
-# qui numérote les paragraphes de chaque chapitre (« chap. IV, § 2-5 »).
+# Plan et analyse : commentaire du livre I par B. Bernardi (CNED, Terminale,
+# leçon 32), qui numérote les paragraphes de chaque chapitre (« chap. IV,
+# § 2-5 »), et notes 6 à 62 de son édition GF.
 # Citations : GF Flammarion (éd. Bruno Bernardi, 2001, revue 2012).
 
 id: rousseau-contrat-social-livre1
@@ -107,6 +108,171 @@ lessons:
     sentence: "« Mais **l'ordre social est un droit sacré**, qui sert de base à tous les autres. Cependant ce droit ne vient point de la nature ; __il est donc fondé sur des__ ___. » (I, 1, § 2)"
     answer: "conventions"
     alt: []
+- id: rousseau-contrat-social-livre1-p0
+  title: "Une règle légitime et sûre, du point de vue du citoyen (préambule)"
+  notes: |-
+    Le préambule fixe les termes du problème que le livre I va résoudre : {amber}__**un ordre civil peut-il être à la fois légitime et sûr ?**__{/amber} Il dit aussi d'où Rousseau le pose : non du point de vue de ceux qui gouvernent, mais de celui du {violet}citoyen{/violet}.
+
+    **__Une règle, non un règlement.__** Rousseau cherche {teal}« quelque{/teal} règle d'administration {teal}légitime et sûre »{/teal} (§ 1). L'{violet}administration{/violet}, dans sa langue, c'est le gouvernement : la mise en œuvre et l'exécution des lois. Et une règle n'est pas une procédure technique, c'est ce qui mesure : un étalon qui permet d'évaluer les formes de gouvernement et la façon dont un gouvernement exerce son pouvoir. Cette règle sera la {coral}volonté générale{/coral}, fondement de toute constitution légitime (Bernardi, note 6) : le livre traite des {sky}« principes du droit politique »{/sky}, non de leur application.
+
+    ? **Ordre civil** : l'ordre des sociétés instituées, par opposition à l'état de nature du second *Discours*, où les hommes n'ont entre eux aucun rapport établi. L'état de nature est révolu : on ne peut y revenir.
+
+    **__Légitime et sûre : deux exigences à tenir ensemble.__** Est {amber}légitime{/amber} ce qui est conforme au droit ; est {amber}sûr{/amber} ce sur quoi l'on peut compter, ce qui tient et peut donc se réaliser. D'où la méthode : prendre {teal}« les hommes tels qu'ils sont{/teal}, et {teal}les lois telles qu'elles peuvent être »{/teal}. Contre les {red}conseillers du prince{/red}, qui ne visent que l'efficacité, c'est-à-dire l'obéissance des sujets, il faut faire prévaloir le droit ; contre {pink}ceux qui voudraient déduire la politique de la morale{/pink}, il faut reconnaître que les hommes, dans l'état civil, agissent par intérêt.
+
+    **__Le droit permet, l'intérêt prescrit.__** Les deux instances qu'il faut {teal}« allier »{/teal} n'ont pas le même rôle. {yellow}Le droit permet{/yellow} : il autorise ou interdit, c'est l'instance {violet}régulatrice{/violet}. {yellow}L'intérêt prescrit{/yellow} : il met en mouvement, c'est l'instance {violet}motrice{/violet}, enracinée dans la première loi de l'homme, veiller à sa conservation (note 6). Une société ne tiendra que si l'intérêt de ses membres s'y satisfait, et ne sera légitime que si le droit l'autorise ; il faut donc {teal}« que la justice et l'utilité{/teal} ne se trouvent point {teal}divisées »{/teal}.
+
+    **__Pourquoi écrire sans être prince : le point de vue du citoyen.__** Rousseau n'est {red}ni prince ni législateur{/red}, et c'est pour cela qu'il écrit : prince, il ne perdrait pas son temps à dire ce qu'il faut faire : {teal}« je le ferais{/teal}, ou {teal}je me tairais »{/teal} (§ 2). Il écrit {green}en citoyen de Genève{/green}, {teal}« membre du souverain »{/teal}, et le droit de voter lui impose le devoir de s'instruire (§ 3). Ce point de vue n'est pas anecdotique : le citoyen participe aux décisions et il est soumis aux lois, il est donc à la fois acteur politique et gardien de ses droits. {coral}Le citoyen est celui qui a intérêt au droit{/coral} : c'est de son point de vue qu'on peut à la fois poser et résoudre le problème de la règle légitime et sûre.
+
+    ? **Souverain** : chez Rousseau, le pouvoir de faire la loi, qui appartient au peuple ; à distinguer du gouvernement, qui l'exécute. Le préambule, écrit après coup, emploie le mot par anticipation (I, 6 le définit) ; Rousseau n'est pas législateur au sens de l'instituteur d'une constitution (II, 7), ni prince au sens de celui qui gouverne (III, 1) (note 7).
+
+    ! Une « règle d'administration » n'est pas un règlement administratif : c'est l'étalon qui permet de juger un gouvernement.
+    ! Le droit et l'intérêt ne s'opposent pas : l'un autorise, l'autre meut, et la règle cherchée doit satisfaire les deux.
+  points:
+  - id: rousseau-contrat-social-livre1-p0-q1
+    sentence: "« Je veux chercher si dans l'ordre civil il peut y avoir quelque ___ **légitime et sûre**, en prenant les hommes tels qu'ils sont, et les lois telles qu'elles peuvent être » (I, préambule, § 1)."
+    answer: "règle d'administration"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p0-q2
+    sentence: "« Je veux chercher si dans l'ordre civil il peut y avoir quelque **règle d'administration légitime et sûre**, en prenant les hommes ___, et les lois telles qu'elles peuvent être » (I, préambule, § 1)."
+    answer: "tels qu'ils sont"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p0-q3
+    sentence: "« Je veux chercher si dans l'ordre civil il peut y avoir quelque **règle d'administration légitime et sûre**, en prenant les hommes tels qu'ils sont, et les lois ___ » (I, préambule, § 1)."
+    answer: "telles qu'elles peuvent être"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p0-q4
+    sentence: "« Je tâcherai d'allier toujours dans cette recherche ce que le droit permet avec ce que l'intérêt prescrit, afin que **la justice** et l'___ ne se trouvent point divisées » (I, préambule, § 1)."
+    answer: "utilité"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p0-c1
+    sentence: "__La phrase qui ouvre le livre I et fixe l'objet de la recherche__ : « ___ »."
+    answer: "Je veux chercher si dans l'ordre civil il peut y avoir quelque règle d'administration légitime et sûre, en prenant les hommes tels qu'ils sont, et les lois telles qu'elles peuvent être"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p0-c2
+    sentence: "« Je veux chercher si dans l'ordre civil il peut y avoir quelque règle d'administration légitime et sûre [...] » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "préambule"
+    alt: ["le préambule", "préambule du livre I", "I, préambule"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p0-q5
+    sentence: "Dans la langue de Rousseau, l'___ désigne le gouvernement : la mise en œuvre et l'exécution des lois."
+    answer: "administration"
+  - id: rousseau-contrat-social-livre1-p0-q6
+    sentence: "Selon Bernardi, la **règle d'administration légitime et sûre** que cherche le livre I sera la ___, fondement de toute constitution légitime."
+    answer: "volonté générale"
+  - id: rousseau-contrat-social-livre1-p0-q7
+    sentence: "Le *Contrat social* examine les « principes du ___ », non leur application."
+    answer: "droit politique"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p0-q8
+    sentence: "Est légitime ce qui est conforme au droit ; est ___ ce sur quoi l'on peut compter, ce qui tient et peut donc se réaliser."
+    answer: "sûr"
+    alt: ["sûre"]
+  - id: rousseau-contrat-social-livre1-p0-q8b
+    sentence: "Est ___ ce qui est conforme au droit ; est sûr ce sur quoi l'on peut compter, ce qui tient et peut donc se réaliser."
+    answer: "légitime"
+    alt: ["légitimes"]
+  - id: rousseau-contrat-social-livre1-p0-q9
+    sentence: "Dans le préambule, **le droit**, qui permet, est l'instance __régulatrice__ ; **l'intérêt**, qui prescrit, est l'instance ___."
+    answer: "motrice"
+  - id: rousseau-contrat-social-livre1-p0-q9b
+    sentence: "Dans le préambule, **le droit**, qui permet, est l'instance ___ ; **l'intérêt**, qui prescrit, est l'instance __motrice__."
+    answer: "régulatrice"
+  - id: rousseau-contrat-social-livre1-p0-q10
+    sentence: "« Si j'étais prince ou législateur, je ne perdrais pas mon temps à dire ce qu'il faut faire ; __je le ferais, ou__ ___ » (I, préambule, § 2)."
+    answer: "je me tairais"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p0-q11
+    sentence: "Participant aux décisions et soumis aux lois, le **citoyen**, du point de vue duquel est écrit le *Contrat social*, est celui qui a ___ au droit."
+    answer: "intérêt"
+- id: rousseau-contrat-social-livre1-p1
+  title: "Né libre, partout dans les fers : un problème de droit (I, 1)"
+  notes: |-
+    Le chapitre 1 donne au problème son contenu, la {red}liberté perdue{/red}, et indique la direction de la solution, la {green}convention{/green}. Il dit surtout de quel genre de problème il s'agit : {amber}__non une question de fait, mais une question de droit__{/amber}.
+
+    **__Une thèse et un constat.__** {teal}« L'homme est né libre{/teal}, et partout {teal}il est dans les fers »{/teal} (§ 1). Les deux membres ne sont pas de même nature. Le premier est une **thèse** : le passé composé, calqué sur le parfait latin, ne dit pas que l'homme a été libre autrefois et ne l'est plus, il dit un état acquis, {green}l'homme est constitué libre par la nature{/green} (Bernardi, note 8). Les Constituants l'ont entendu ainsi : {sky}« Les hommes naissent et demeurent libres »{/sky}. Le second est un **constat**, que personne ne conteste de bonne foi : {red}la dépendance est la condition commune{/red}, et elle n'épargne pas les maîtres, car {teal}« Tel se croit le maître{/teal} des autres, qui ne laisse pas d'être {teal}plus esclave qu'eux »{/teal}. La servitude n'affecte pas tels hommes en particulier : elle est la condition de l'homme dans l'état civil tel qu'il est.
+
+    **__Non pas comment, mais ce qui peut rendre légitime.__** {teal}« Comment ce changement s'est-il fait ? Je l'ignore »{/teal} : la question de fait était celle du second *Discours*, qui n'avançait que des hypothèses (note 10). Le *Contrat social* change de terrain : {teal}« Qu'est-ce qui peut le rendre légitime ? »{/teal} Rendre légitime ce changement, {red}ce n'est pas légitimer la servitude{/red} : {green}c'est chercher à quelles conditions un état civil serait conforme au droit{/green}, et rendrait à l'homme la liberté qui est sa condition. Rousseau ne suppose pour cela aucune norme de droit antérieure à la politique : il cherche dans l'ordre politique lui-même ce qui pourrait produire une telle norme.
+
+    **__La force ne fonde rien de stable (§ 2).__** Si l'on ne considérait {red}que la force{/red}, il faudrait dire que le peuple contraint d'obéir {teal}« fait bien »{/teal}, et que celui qui secoue le joug {teal}« fait encore mieux »{/teal} : car il reprend sa liberté {teal}« par le même droit{/teal} qui la lui a {teal}ravie »{/teal}. Raisonner par la force, c'est légitimer la révolte au même titre que la soumission : {coral}la force ne donne aucun titre, elle ne fait que passer de main en main{/coral}.
+
+    **__La direction de la solution : la convention.__** {teal}« Mais l'ordre social est un droit sacré{/teal}, qui sert de {teal}base à tous les autres »{/teal}. L'ordre social n'est pas un fait parmi d'autres : il est ce qui fait qu'il y a des droits. Or ce droit {teal}« ne vient point de la nature »{/teal} ; {teal}« il est donc fondé sur des conventions »{/teal}. Le raisonnement est une alternative : un droit vient soit de la nature, soit d'un accord des volontés ; la première branche écartée, reste la seconde. Restent aussi deux tâches : dire {teal}« quelles sont ces conventions »{/teal}, mais d'abord, {teal}« Avant d'en venir là{/teal}, je dois {teal}établir ce que je viens d'avancer »{/teal}.
+
+    ? **Convention** : un accord libre des volontés. À l'inverse de la contrainte, l'obligation qui en naît est tenue pour un devoir par celui qui obéit.
+
+    ! « Né libre » ne veut pas dire « libre autrefois » : le passé composé dit une condition de nature, non un âge d'or perdu.
+    ! Rendre légitime le passage à l'état civil, ce n'est pas justifier les fers : c'est chercher un état civil qui ne soit plus régi par la servitude.
+  points:
+  - id: rousseau-contrat-social-livre1-p1-q1
+    sentence: "« L'homme est né ___, et partout il est dans les fers » (I, 1, § 1)."
+    answer: "libre"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-q2
+    sentence: "« Tel se croit le ___ des autres, qui ne laisse pas d'être plus esclave qu'eux » (I, 1, § 1)."
+    answer: "maître"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-q3
+    sentence: "« Tel se croit le maître des autres, qui ne laisse pas d'être ___ » (I, 1, § 1)."
+    answer: "plus esclave qu'eux"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-c1
+    sentence: "__La phrase qui pose les données du problème__ : « ___ »."
+    answer: "L'homme est né libre, et partout il est dans les fers"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-c2
+    sentence: "« L'homme est né libre, et partout il est dans les fers » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 1"
+    alt: ["I 1", "livre I, chapitre 1", "livre I chapitre 1", "I, 1, §", "chapitre 1"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-q4
+    sentence: "« Comment ce changement s'est-il fait ? __Je l'__ ___. Qu'est-ce qui peut le rendre légitime ? » (I, 1, § 1)"
+    answer: "ignore"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-q5
+    sentence: "Dans « L'homme est né libre », le passé composé a la valeur du ___ latin : il dit un état acquis par nature, non une liberté perdue."
+    answer: "parfait"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-q6
+    sentence: "La Déclaration des droits de l'homme reprend la thèse de I, 1 : « Les hommes naissent et ___ libres, et égaux en droit »."
+    answer: "demeurent"
+  - id: rousseau-contrat-social-livre1-p1-q7
+    sentence: "La question de fait, comment l'homme est passé à l'état civil, était celle du second ___ de Rousseau, qui n'avançait que des hypothèses."
+    answer: "Discours"
+    alt: ["Discours sur l'origine de l'inégalité"]
+  - id: rousseau-contrat-social-livre1-p1-q8
+    sentence: "Rendre légitime le passage à l'état civil, ce n'est pas légitimer la ___ : c'est chercher à quelles conditions un état civil serait conforme au droit."
+    answer: "servitude"
+  - id: rousseau-contrat-social-livre1-p1-q9
+    sentence: "« tant qu'un Peuple est contraint d'obéir et qu'il obéit, il fait bien ; sitôt qu'il peut **secouer le joug** et qu'il le secoue, __il fait__ ___ » (I, 1, § 2)."
+    answer: "encore mieux"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-q10
+    sentence: "« car, recouvrant sa liberté __par le même droit__ qui la lui a ravie, ou il est fondé à la ___, ou l'on ne l'était point à la lui ôter » (I, 1, § 2)."
+    answer: "reprendre"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-q11
+    sentence: "« Mais **l'ordre social est un droit sacré**, __qui sert de__ ___ __à tous les autres__ » (I, 1, § 2)."
+    answer: "base"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-q12
+    sentence: "« Cependant ce droit __ne vient point de la__ ___ ; il est donc fondé sur des **conventions** » (I, 1, § 2)."
+    answer: "nature"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-c3
+    sentence: "__Ce qui montre que l'ordre social repose sur des conventions__ : « ___ »."
+    answer: "Mais l'ordre social est un droit sacré, qui sert de base à tous les autres. Cependant ce droit ne vient point de la nature ; il est donc fondé sur des conventions"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-c4
+    sentence: "« Mais l'ordre social est un droit sacré, qui sert de base à tous les autres [...] il est donc fondé sur des conventions » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 1"
+    alt: ["I 1", "livre I, chapitre 1", "livre I chapitre 1", "I, 1, §", "chapitre 1"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-q13
+    sentence: "« Il s'agit de savoir quelles sont ces conventions. Avant d'en venir là __je dois__ ___ __ce que je viens d'avancer__ » (I, 1, § 2)."
+    answer: "établir"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p1-q14
+    sentence: "Rousseau ne présuppose aucune norme de droit antérieure à la politique : il cherche dans l'ordre ___ lui-même ce qui peut produire une telle norme."
+    answer: "politique"
 - id: rousseau-contrat-social-livre1-l3
   title: "Repérage : les premières sociétés (I, 2)"
   notes: |-
@@ -142,6 +308,134 @@ lessons:
   - id: rousseau-contrat-social-livre1-l3-q6
     sentence: "La troisième forme de soumission naturelle qu'examine le chapitre 2 du livre I, l'autorité héritée d'___ par succession, n'est réfutée que par l'**ironie** (I, 2, § 9)."
     answer: "Adam"
+- id: rousseau-contrat-social-livre1-p2
+  title: "Pourquoi rien n'oblige par nature : la famille, l'esclave, Adam (I, 2)"
+  notes: |-
+    Le chapitre 2 met à l'épreuve l'hypothèse d'une {red}soumission naturelle{/red} : s'il y avait une subordination de nature, l'ordre politique légitime serait celui qui s'y conforme. Rousseau l'examine sous trois formes, de la plus crédible à la moins crédible, et chaque réfutation lui sert à poser une thèse du droit politique.
+
+    **__La famille : un lien naturel qui ne dure qu'avec le besoin.__** Rousseau commence par accorder : {teal}« La plus ancienne{/teal} de toutes les sociétés {teal}et la seule naturelle est celle de la famille »{/teal} (§ 1). Mais il corrige aussitôt : les enfants ne restent liés au père {teal}« qu'aussi longtemps{/teal} qu'ils ont {teal}besoin de lui pour se conserver »{/teal}. Le lien naturel est un lien de {violet}nécessité{/violet} : comme tout effet, il dure autant que sa cause, le besoin de l'enfant, et se dissout avec elle. Si la famille dure au-delà, {teal}« ce n'est plus naturellement{/teal} c'est {teal}volontairement »{/teal}. L'argument retourne la thèse : {red}ce n'est pas la société qui imite la famille{/red}, {green}c'est la famille humaine, la famille qui dure, qui suppose déjà le lien social{/green}. Ce que nous croyons voir de social dans la famille naturelle, nous l'y projetons depuis la famille instituée. Rousseau va ici plus loin que {sky}Locke{/sky} contre {sky}Filmer{/sky} : il ne dit pas seulement que la famille n'est pas le modèle de la cité, il refond le concept de famille (Bernardi, note 11).
+
+    **__La première loi de l'homme : se conserver, et en juger seul.__** {teal}« Cette liberté commune{/teal} est une conséquence de {teal}la nature de l'homme »{/teal} (§ 2) : {teal}« Sa première loi{/teal} est de {teal}veiller à sa propre conservation »{/teal}, et, dès l'âge de raison, {teal}« lui seul{/teal} étant {teal}juge des moyens propres à se conserver »{/teal}, il devient {teal}« son propre maître »{/teal}. Tout vivant tend à se conserver ; l'homme, lui, *veille* à sa conservation, c'est-à-dire qu'il juge de ce qui lui est utile. Lien naturel et lien social ont donc un facteur commun, l'{violet}utilité{/violet}, mais {coral}le premier est nécessaire, le second voulu{/coral}. Conserver sa vie et préserver sa liberté sont à la fois les droits et les devoirs premiers de l'homme : c'est le présupposé anthropologique sans lequel le livre est inintelligible (note 12).
+
+    ? **Amour de soi** : l'homme, qui éprouve et se représente la loi de sa conservation, se doit des soins ; transformé par l'éveil de la raison, cet amour devient pour le pire l'amour-propre, pour le meilleur le jugement de ce qui nous importe (note 12).
+
+    **__Le modèle familial, retourné par l'ironie.__** {teal}« La famille est donc{/teal} si l'on veut {teal}le premier modèle des sociétés politiques »{/teal} (§ 3) : le « si l'on veut » suspend tout le paragraphe à l'ironie (note 13). Même accordée, l'analogie dessert le chef : le père est payé de ses soins par son amour pour ses enfants, tandis que dans l'État {teal}« le plaisir de commander »{/teal} supplée à l'amour que le chef n'a pas.
+
+    **__L'esclave par nature : le fait accordé, la cause contestée.__** {sky}Grotius{/sky} cite l'esclavage pour nier que tout pouvoir soit établi en faveur des gouvernés ; sa méthode constante est {red}d'établir le droit par le fait{/red} (§ 4). Rousseau range avec lui {sky}Hobbes{/sky}, pour qui le genre humain pourrait appartenir à une centaine d'hommes (§ 5), {sky}Caligula{/sky}, qui concluait de l'analogie du {yellow}pâtre{/yellow} {teal}« que les rois{/teal} étaient {teal}des Dieux{/teal}, ou que les peuples étaient {teal}des bêtes »{/teal} (§ 6), et {sky}Aristote{/sky}, pour qui {teal}« les uns naissent{/teal} pour l'esclavage {teal}et les autres pour la domination »{/teal} (§ 7). L'amalgame est polémique, mais il vise un principe commun : certains seraient faits pour commander, d'autres pour obéir. La réponse : {teal}« Aristote avait raison{/teal}, mais {teal}il prenait l'effet pour la cause »{/teal} (§ 8). Le fait est vrai : l'esclave perd jusqu'au désir de sortir de ses fers, il aime sa servitude comme {yellow}les compagnons d'Ulysse{/yellow}, changés en pourceaux par Circé, aimaient leur abrutissement. Mais ce fait est produit : {teal}« S'il y a donc des esclaves par nature{/teal}, c'est parce qu'il y a eu {teal}des esclaves contre nature »{/teal}. {teal}« La force a fait{/teal} les premiers esclaves, {teal}leur lâcheté les a perpétués »{/teal}.
+
+    **__Ce que cette réponse enseigne.__** Rousseau rejoint {sky}La Boétie{/sky} : la domination tient au consentement des dominés. Seulement ce consentement, la {violet}lâcheté{/violet}, le renoncement à la liberté du vouloir, {red}n'est pas de nature{/red} : {green}c'est la domination qui le fabrique{/green}. La conséquence, que l'*Émile* développe : s'il y a une éducation à la servitude, il peut y avoir une éducation à la liberté, et un ordre politique fondé sur l'autonomie produira des hommes aptes à vouloir librement.
+
+    **__Adam, ou la réfutation par l'ironie.__** La troisième forme, un pouvoir transmis par héritage depuis le premier homme, thèse de la *Patriarcha* de {sky}Filmer{/sky}, ne mérite que quelques lignes. Descendant peut-être de la branche aînée, Rousseau pourrait bien se trouver {teal}« le légitime roi du genre humain »{/teal} ; et Adam fut {teal}« Souverain du monde{/teal} comme {yellow}Robinson de son île{/yellow}, tant qu'il en fut {teal}le seul habitant »{/teal} (§ 9). L'ironie suffit à ruiner deux prétentions de la monarchie de son temps : fonder un pouvoir légitime sur la succession héréditaire, et lui donner une caution divine.
+
+    ! Rousseau ne nie pas que la servitude rende servile : il nie qu'elle soit naturelle.
+    ! La famille n'est pas le modèle naturel de la cité : la famille qui dure repose déjà sur une convention.
+  points:
+  - id: rousseau-contrat-social-livre1-p2-q1
+    sentence: "« Encore les enfants ne restent-ils liés au père qu'aussi longtemps __qu'ils ont__ ___ __de lui pour se conserver__ » (I, 2, § 1)."
+    answer: "besoin"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q2
+    sentence: "« Sitôt que ce besoin cesse, le ___ __se dissout__ » (I, 2, § 1)."
+    answer: "lien naturel"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q3
+    sentence: "« Les enfants, exempts de l'obéissance qu'ils devaient au père, le père exempt des soins qu'il devait aux enfants, __rentrent tous également dans l'__ ___ » (I, 2, § 1)."
+    answer: "indépendance"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q4
+    sentence: "« S'ils continuent de rester unis **ce n'est plus naturellement** __c'est__ ___, et la famille elle-même ne se maintient que par convention » (I, 2, § 1)."
+    answer: "volontairement"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-c1
+    sentence: "__Ce qui montre que la famille qui dure n'est plus naturelle__ : « ___ »."
+    answer: "S'ils continuent de rester unis ce n'est plus naturellement c'est volontairement, et la famille elle-même ne se maintient que par convention"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-c2
+    sentence: "« S'ils continuent de rester unis ce n'est plus naturellement c'est volontairement [...] » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 2"
+    alt: ["I 2", "livre I, chapitre 2", "livre I chapitre 2", "I, 2, §", "chapitre 2"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q5
+    sentence: "Le lien familial naturel est un lien de nécessité : comme tout effet, il ne dure qu'autant que sa ___, le besoin de l'enfant."
+    answer: "cause"
+  - id: rousseau-contrat-social-livre1-p2-q5b
+    sentence: "Le lien familial naturel est un lien de ___ : comme tout effet, il ne dure qu'autant que sa cause, le besoin de l'enfant."
+    answer: "nécessité"
+  - id: rousseau-contrat-social-livre1-p2-q6
+    sentence: "Rousseau retourne la thèse traditionnelle : ce n'est pas la société qui imite la famille, c'est **la famille humaine**, celle qui dure, qui suppose déjà le lien ___."
+    answer: "social"
+  - id: rousseau-contrat-social-livre1-p2-q7
+    sentence: "« Sa première loi est de veiller à sa propre conservation, ses premiers soins sont ceux qu'il se doit à lui-même, et, sitôt qu'il est en âge de raison, __lui seul étant__ ___ __des moyens propres à se conserver__ devient par là son propre maître » (I, 2, § 2)."
+    answer: "juge"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q8
+    sentence: "« et, sitôt qu'il est en âge de raison, lui seul étant **juge des moyens propres à se conserver** __devient par là__ ___ » (I, 2, § 2)."
+    answer: "son propre maître"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q9
+    sentence: "Lien naturel et lien social ont un facteur commun, l'___, ce qui sert à la conservation ; mais le premier est nécessaire, le second voulu."
+    answer: "utilité"
+  - id: rousseau-contrat-social-livre1-p2-q9b
+    sentence: "Lien naturel et lien social ont un facteur commun, l'utilité ; mais __le premier est nécessaire, le second__ ___."
+    answer: "voulu"
+    alt: ["volontaire"]
+  - id: rousseau-contrat-social-livre1-p2-q10
+    sentence: "« La famille est donc ___ le premier modèle des sociétés politiques » (I, 2, § 3) : la réserve suspend tout le paragraphe à l'ironie."
+    answer: "si l'on veut"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q11
+    sentence: "« Toute la différence est que dans la famille l'amour du père pour ses enfants le paye des soins qu'il leur rend, et que dans l'État le ___ supplée à cet amour que le chef n'a pas pour ses peuples » (I, 2, § 3)."
+    answer: "plaisir de commander"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q12
+    sentence: "Rousseau, de **Grotius** : « Sa plus constante manière de raisonner est d'établir toujours le droit __par le__ ___ » (I, 2, § 4)."
+    answer: "fait"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q13
+    sentence: "« Ainsi voilà l'espèce humaine divisée en **troupeaux de bétail**, dont chacun a son chef, __qui le garde pour le__ ___ » (I, 2, § 5)."
+    answer: "dévorer"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q14
+    sentence: "De l'analogie du pâtre, **Caligula** concluait « que les rois étaient des Dieux, ou que les peuples étaient ___ » (I, 2, § 6)."
+    answer: "des bêtes"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q15
+    sentence: "« Les esclaves perdent tout dans leurs fers, __jusqu'au__ ___ __d'en sortir__ » (I, 2, § 8)."
+    answer: "désir"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q16
+    sentence: "Les esclaves « aiment leur servitude comme les compagnons d'___ aimaient leur abrutissement » (I, 2, § 8)."
+    answer: "Ulysse"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q17
+    sentence: "« S'il y a donc **des esclaves par nature**, c'est parce qu'il y a eu des esclaves ___ » (I, 2, § 8)."
+    answer: "contre nature"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-c3
+    sentence: "__La réponse à Aristote sur l'esclavage par nature__ : « ___ »."
+    answer: "S'il y a donc des esclaves par nature, c'est parce qu'il y a eu des esclaves contre nature. La force a fait les premiers esclaves, leur lâcheté les a perpétués"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-c4
+    sentence: "« S'il y a donc des esclaves par nature, c'est parce qu'il y a eu des esclaves contre nature » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 2"
+    alt: ["I 2", "livre I, chapitre 2", "livre I chapitre 2", "I, 2, §", "chapitre 2"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q18
+    sentence: "En accordant qu'« Aristote avait raison », Rousseau rejoint ___ : la domination tient au consentement des dominés ; mais ce consentement est produit par la domination."
+    answer: "La Boétie"
+  - id: rousseau-contrat-social-livre1-p2-q18b
+    sentence: "En accordant qu'« Aristote avait raison », Rousseau rejoint La Boétie : la domination tient au ___ des dominés."
+    answer: "consentement"
+  - id: rousseau-contrat-social-livre1-p2-q19
+    sentence: "« on ne peut disconvenir qu'**Adam** n'ait été Souverain du monde __comme__ ___ __de son île__, tant qu'il en fut le seul habitant » (I, 2, § 9)."
+    answer: "Robinson"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p2-q20
+    sentence: "L'autorité royale héritée d'Adam était la thèse de la *Patriarcha* de ___, déjà réfutée par Locke."
+    answer: "Filmer"
+  - id: rousseau-contrat-social-livre1-p2-q20b
+    sentence: "L'autorité royale héritée d'Adam était la thèse de la *Patriarcha* de Filmer, __déjà réfutée par__ ___."
+    answer: "Locke"
 - id: rousseau-contrat-social-livre1-l4
   title: "Repérage : le droit du plus fort (I, 3)"
   notes: |-
@@ -175,6 +469,141 @@ lessons:
   - id: rousseau-contrat-social-livre1-l4-q5
     sentence: "« Convenons donc que **force ne fait pas droit**, et __qu'on n'est obligé d'obéir qu'aux puissances__ ___. » (I, 3, § 4)"
     answer: "légitimes"
+- id: rousseau-contrat-social-livre1-p3
+  title: "Pourquoi la force ne fait pas droit (I, 3)"
+  notes: |-
+    Le chapitre 3 ne se contente pas de dire que la force ne donne aucun droit : il montre {amber}__ce que doit admettre quiconque appelle la force un droit__{/amber}, et dégage par contraste ce qui définit le droit, sa durée et l'obéissance par devoir.
+
+    **__Pourquoi la force a besoin du droit.__** {teal}« Le plus fort n'est jamais{/teal} assez fort pour être {teal}toujours le maître{/teal}, s'il ne transforme {teal}sa force en droit et l'obéissance en devoir »{/teal} (§ 1). L'ironie sur la raison du plus fort est traditionnelle ({yellow}La Fontaine{/yellow}) ; Rousseau, lui, explique pourquoi le pouvoir se déguise en droit. Une société est un ordre institué, une règle stable. Or {red}la force est impuissante à former une règle{/red}, elle ne produit que des effets, et {red}à durer{/red}, elle n'agit que tant qu'elle s'exerce : sitôt la contrainte relâchée, le pouvoir n'est plus obéi. Le pouvoir qui veut durer doit donc se donner l'apparence du droit ; c'est, chez {sky}Pascal{/sky}, les « cordes d'imagination » qui prennent le relais des « cordes de nécessité » (Bernardi, note 21). Ce simulacre, hommage du vice à la vertu, révèle ce qu'il imite : {green}l'obéissance véritable est voulue{/green}.
+
+    **__Céder n'est pas obéir.__** {teal}« La force est une puissance physique »{/teal} : de ses effets ne résulte aucune {violet}moralité{/violet}. {teal}« Céder à la force{/teal} est {teal}un acte de nécessité, non de volonté »{/teal}, {teal}« tout au plus{/teal} un acte {teal}de prudence »{/teal}. La {violet}prudence{/violet} n'est pas ici une vertu morale (note 23) : c'est un calcul de l'entendement, qui prévoit la répression si je désobéis, simple anticipation de la contrainte. Une ligne de partage passe donc entre {red}la contrainte{/red}, qui relève de la nécessité, l'enchaînement des causes et des effets, et {green}l'obligation{/green}, qui relève des actes de la volonté. D'où la question : {teal}« En quel sens{/teal} pourra-ce être {teal}un devoir ? »{/teal}
+
+    ? **Obligation** : le lien par lequel une volonté se tient tenue d'obéir parce qu'elle s'y est engagée ; elle détermine la volonté de l'intérieur, alors que la contrainte la fait plier de l'extérieur.
+
+    **__Le galimatias : la preuve par l'absurde.__** Supposons ce droit (§ 2). Alors {teal}« l'effet change avec la cause »{/teal} : toute force qui surmonte la première hérite de son droit ; {teal}« Sitôt qu'on peut désobéir impunément{/teal} on le peut {teal}légitimement »{/teal}, et il ne s'agit plus que d'être le plus fort. Le premier vice est le temps : {coral}un droit{/coral} {teal}« qui périt quand la force cesse »{/teal} {coral}n'est pas un droit{/coral}. Le droit dit ce qui doit être, non ce qui est : on peut bafouer mon droit, me déposséder de mon bien, il n'en reste pas moins mon droit. Le second vice est la redondance : {teal}« S'il faut obéir par force{/teal} on n'a pas besoin d'obéir {teal}par devoir »{/teal}, et si l'on n'est plus forcé, on n'est plus obligé. Le mot de droit {teal}« n'ajoute rien à la force »{/teal}. Le rapport attendu se retourne : l'obéissance forcée est aussi précaire que la force dont elle est l'effet, et {coral}c'est le droit, non la force, qui donne à un ordre politique sa sûreté{/coral}.
+
+    **__« Obéissez aux puissances » : une puissance n'est pas une autorité.__** Le précepte de saint {sky}Paul{/sky} (*Romains*, 13), dont {sky}Bossuet{/sky} tirait l'obéissance due au prince (note 24), est {teal}« bon{/teal} mais {teal}superflu »{/teal} s'il veut dire « cédez à la force » : il ne sera jamais violé (§ 3). {teal}« Toute puissance vient de Dieu{/teal}, je l'avoue ; mais {teal}toute maladie en vient aussi »{/teal} : est-il défendu d'appeler {yellow}le médecin{/yellow} ? Et {yellow}le brigand{/yellow} au coin d'un bois : il faut lui donner la bourse, mais si je pouvais la soustraire, serais-je {teal}« en conscience obligé{/teal} de la {teal}donner ? »{/teal} Non, car {teal}« le pistolet{/teal} qu'il tient est {teal}aussi une puissance »{/teal}. La maladie relève de la nécessité, le pistolet de la contrainte : {coral}ce sont des forces, non des autorités{/coral}. Est autorité ce à quoi l'on doit obéir par obligation, par une décision libre de la volonté.
+
+    **__La conclusion : la question revient.__** {teal}« Convenons donc{/teal} que {teal}force ne fait pas droit »{/teal} (§ 4) : il n'y a d'obligation que de droit, d'obéissance que volontaire. Ce n'est pas une norme morale imposée du dehors à la politique, mais un principe tiré de la nature même du lien politique, sans lequel aucun ordre ne tient. {teal}« Ainsi ma question primitive revient toujours »{/teal} : qu'est-ce qui rend une puissance légitime ?
+
+    ! Céder par prudence n'est pas obéir : c'est encore anticiper la contrainte.
+    ! Le chapitre ne dit pas seulement que la force est injuste : il montre qu'un « droit » fondé sur elle ne signifie rien.
+  points:
+  - id: rousseau-contrat-social-livre1-p3-q1
+    sentence: "« **Le plus fort** n'est jamais assez fort pour être ___, s'il ne transforme sa force en droit et l'obéissance en devoir » (I, 3, § 1)."
+    answer: "toujours le maître"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q2
+    sentence: "« Le plus fort n'est jamais assez fort pour être toujours le maître, s'il ne transforme **sa force en droit** __et l'obéissance en__ ___ » (I, 3, § 1)."
+    answer: "devoir"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-c1
+    sentence: "__Pourquoi la force a besoin de se dire droit__ : « ___ »."
+    answer: "Le plus fort n'est jamais assez fort pour être toujours le maître, s'il ne transforme sa force en droit et l'obéissance en devoir"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-c2
+    sentence: "« Le plus fort n'est jamais assez fort pour être toujours le maître [...] » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 3"
+    alt: ["I 3", "livre I, chapitre 3", "livre I chapitre 3", "I, 3, §", "chapitre 3"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q3
+    sentence: "« De là **le droit du plus fort** ; droit pris ___ en apparence, et réellement établi en principe » (I, 3, § 1)."
+    answer: "ironiquement"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q4
+    sentence: "« La force est une puissance ___ ; je ne vois point quelle **moralité** peut résulter de ses effets » (I, 3, § 1)."
+    answer: "physique"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q5
+    sentence: "« **Céder à la force** est un acte de ___, non de volonté » (I, 3, § 1)."
+    answer: "nécessité"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-c3
+    sentence: "__Pourquoi céder n'est pas obéir__ : « ___ »."
+    answer: "Céder à la force est un acte de nécessité, non de volonté ; c'est tout au plus un acte de prudence"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-c4
+    sentence: "« Céder à la force est un acte de nécessité, non de volonté [...] » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 3"
+    alt: ["I 3", "livre I, chapitre 3", "livre I chapitre 3", "I, 3, §", "chapitre 3"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q6
+    sentence: "Dans « un acte de prudence » (I, 3, § 1), la prudence n'est pas une vertu morale : elle relève de l'___, qui calcule les effets d'une désobéissance."
+    answer: "entendement"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q7
+    sentence: "Le pouvoir qui veut durer doit se donner l'apparence du droit : chez Pascal, les « cordes d'___ » prennent le relais des « cordes de nécessité »."
+    answer: "imagination"
+  - id: rousseau-contrat-social-livre1-p3-q8
+    sentence: "« Car sitôt que c'est la force qui fait le droit, l'___ change avec la cause ; toute force qui surmonte la première succède à son droit » (I, 3, § 2)."
+    answer: "effet"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q9
+    sentence: "« Car sitôt que c'est la force qui fait le droit, l'effet change avec la cause ; toute force qui surmonte la première __succède à son__ ___ » (I, 3, § 2)."
+    answer: "droit"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q10
+    sentence: "« Sitôt qu'on peut **désobéir impunément** on le peut ___ » (I, 3, § 2)."
+    answer: "légitimement"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q11
+    sentence: "« et puisque le plus fort a toujours raison, il ne s'agit que de faire en sorte __qu'on soit__ ___ » (I, 3, § 2)."
+    answer: "le plus fort"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q12
+    sentence: "« Or qu'est-ce qu'**un droit** __qui__ ___ __quand la force cesse__ ? » (I, 3, § 2)"
+    answer: "périt"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q13
+    sentence: "« S'il faut obéir par force on n'a pas besoin d'obéir par devoir, et si l'on n'est plus forcé d'obéir __on n'y est plus__ ___ » (I, 3, § 2)."
+    answer: "obligé"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q14
+    sentence: "« On voit donc que ce mot de droit ___ __à la force__ ; il ne signifie ici rien du tout » (I, 3, § 2)."
+    answer: "n'ajoute rien"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q15
+    sentence: "Contre le « droit du plus fort » : le droit dit ce qui doit être, non ce qui est ; on peut le bafouer, il reste un droit. Le droit est ___."
+    answer: "imprescriptible"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q16
+    sentence: "« **Obéissez aux puissances**. Si cela veut dire, cédez à la force, __le précepte est bon mais__ ___, je réponds qu'il ne sera jamais violé » (I, 3, § 3)."
+    answer: "superflu"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q17
+    sentence: "Le précepte « Obéissez aux puissances » vient de l'Épître aux ___ de saint Paul, dont Bossuet tirait l'obéissance due au prince."
+    answer: "Romains"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q17b
+    sentence: "Le précepte « Obéissez aux puissances » vient de l'*Épître aux Romains* de saint Paul, dont ___ tirait l'obéissance due au prince."
+    answer: "Bossuet"
+  - id: rousseau-contrat-social-livre1-p3-q18
+    sentence: "« Qu'**un brigand** me surprenne au coin d'un bois : non seulement il faut par force donner la bourse, mais quand je pourrais la soustraire __suis-je__ ___ __obligé de la donner__ ? » (I, 3, § 3)"
+    answer: "en conscience"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q19
+    sentence: "« car enfin __le__ ___ __qu'il tient__ est aussi **une puissance** » (I, 3, § 3)."
+    answer: "pistolet"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-q20
+    sentence: "La maladie et le brigand de I, 3 montrent qu'une **puissance** n'est pas une ___ : ce à quoi l'on doit obéir par obligation."
+    answer: "autorité"
+  - id: rousseau-contrat-social-livre1-p3-q20b
+    sentence: "Dans les exemples de I, 3, la maladie relève de la nécessité, le pistolet du brigand de la ___ : ce sont des forces, non des autorités."
+    answer: "contrainte"
+  - id: rousseau-contrat-social-livre1-p3-q21
+    sentence: "« Convenons donc que force ne fait pas droit, et qu'on n'est obligé d'obéir qu'aux puissances légitimes. __Ainsi ma question__ ___ __revient toujours__ » (I, 3, § 4)."
+    answer: "primitive"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-c5
+    sentence: "__La conclusion du chapitre sur le droit du plus fort__ : « ___ »."
+    answer: "Convenons donc que force ne fait pas droit, et qu'on n'est obligé d'obéir qu'aux puissances légitimes"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p3-c6
+    sentence: "« Convenons donc que force ne fait pas droit [...] » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 3"
+    alt: ["I 3", "livre I, chapitre 3", "livre I chapitre 3", "I, 3, §", "chapitre 3"]
+    citation: true
 - id: rousseau-contrat-social-livre1-l5
   title: "Repérage : l'esclavage (I, 4)"
   notes: |-
@@ -220,6 +649,304 @@ lessons:
   - id: rousseau-contrat-social-livre1-l5-q8
     sentence: "« Ces mots, **esclavage, et, droit** __sont__ ___ ; ils s'excluent mutuellement. » (I, 4, § 14)"
     answer: "contradictoires"
+- id: rousseau-contrat-social-livre1-p4a
+  title: "Un peuple ne peut se donner : l'aliénation impensable (I, 4, § 1-6)"
+  notes: |-
+    Le chapitre 4 affronte la thèse la plus dangereuse pour Rousseau : {red}une convention par laquelle des hommes renonceraient librement à leur liberté{/red}. Si elle était possible, il y aurait une servitude légitime. Le titre est trompeur : il ne s'agit ni de l'esclavage comme statut social ni de son histoire, mais du {violet}pacte de soumission{/violet} des théoriciens du droit naturel, {sky}Grotius{/sky}, {sky}Hobbes{/sky} et {sky}Pufendorf{/sky} (Bernardi, note 26).
+
+    ? **Pacte de soumission** : la convention par laquelle un peuple se donne à un ou plusieurs chefs, en leur transférant le droit de le gouverner. Rousseau en fait une servitude volontaire, un « droit d'esclavage ».
+
+    **__Restent les conventions.__** {teal}« Puisque aucun homme{/teal} n'a une {teal}autorité naturelle{/teal} sur son semblable, et puisque {teal}la force ne produit aucun droit »{/teal}, il ne reste que les conventions (§ 1). La question n'est donc plus de savoir si l'autorité repose sur une convention, mais sur laquelle : une convention peut-elle avoir pour contenu la soumission ?
+
+    **__L'analogie de Grotius et le mot « aliéner ».__** Si un particulier peut aliéner sa liberté et se rendre esclave, pourquoi un peuple ne pourrait-il pas se rendre sujet d'un roi ? Rousseau ne retient qu'un mot équivoque, et le définit : {teal}« Aliéner c'est donner ou vendre »{/teal} (§ 2). La définition est celle d'{sky}Aristote{/sky} (*Rhétorique*, I, 5), que la traduction de Grotius par Barbeyrac citait en note (note 27) : Rousseau combat Grotius avec les armes de sa propre source. Aliéner suppose posséder ; restent à examiner les deux branches.
+
+    ? **Aliéner** : transférer à autrui ce qui nous appartient, par don ou par vente ; on n'aliène donc que ce qu'on possède.
+
+    **__Vendre : contre quoi ?__** Un homme qui se fait esclave {teal}« se vend{/teal}, tout au moins {teal}pour sa subsistance »{/teal}. Mais un peuple ? {teal}« Bien loin qu'un roi fournisse{/teal} à ses sujets {teal}leur subsistance{/teal} il {teal}ne tire la sienne que d'eux »{/teal}. Une vente suppose un prix (l'argument vient de {sky}Montesquieu{/sky}, note 29) ; ici le peuple livre sa personne et ses biens, et ne reçoit rien. Contre la {yellow}tranquillité{/yellow} que le despote assurerait, argument de Hobbes : elle ne vaut rien si les guerres, l'avidité et les vexations du despote désolent plus que les dissensions, et {teal}« On vit tranquille{/teal} aussi {teal}dans les cachots »{/teal}. {teal}« Les Grecs enfermés{/teal} dans {yellow}l'antre du Cyclope{/yellow} {teal}y vivaient tranquilles »{/teal}, en attendant d'être dévorés (§ 3) : la sécurité payée de la liberté n'est que l'attente du pire.
+
+    **__Donner : la folie ne fait pas droit.__** Se donner gratuitement est {teal}« une chose absurde{/teal} et {teal}inconcevable »{/teal} : l'acte est nul, puisque celui qui le fait {teal}« n'est pas dans son bon sens »{/teal}. Le dire d'un peuple, c'est supposer un peuple de fous (§ 4).
+
+    **__Les enfants : nul n'aliène la liberté d'autrui.__** Quand bien même chacun pourrait s'aliéner, il ne pourrait aliéner ses enfants : {teal}« ils naissent hommes et libres »{/teal} (§ 5). Le père peut stipuler pour leur conservation et leur bien-être, non les donner sans condition. Or un ordre politique doit durer, et un engagement ne vaut que pour celui qui le prend : {coral}un gouvernement arbitraire ne serait légitime que si chaque génération l'acceptait, et il ne serait alors plus arbitraire{/coral}. La paternité n'est pas une possession : c'est une autorité au service de la liberté de l'enfant.
+
+    **__Une aliénation impensable (§ 6).__** C'est le cœur du chapitre. {teal}« Renoncer à sa liberté{/teal} c'est renoncer à {teal}sa qualité d'homme »{/teal}. L'argument tient à la définition : on n'aliène que ce qu'on possède ; {red}or la liberté n'est pas un avoir{/red}. {green}Nous ne l'avons pas, nous la sommes{/green}, comme nous sommes vivants : s'aliéner, c'est confondre être et avoir, se traiter soi-même comme une chose (note 31). D'où aucun dédommagement possible pour qui renonce à tout. La formule {teal}« c'est ôter{/teal} toute {teal}moralité à ses actions{/teal} que d'ôter toute {teal}liberté à sa volonté »{/teal} a deux portées : morale, puisque seules les actions libres nous sont imputables ; politique, puisque celui qui est privé de volonté libre ne peut être obligé, seulement contraint.
+
+    **__Une convention contradictoire.__** Stipuler d'une part une autorité absolue, de l'autre une obéissance sans bornes, c'est se contredire : {teal}« on n'est engagé à rien{/teal} envers {teal}celui dont on a droit de tout exiger »{/teal}. Mon esclave ne peut avoir aucun droit contre moi, puisque {teal}« tout ce qu'il a m'appartient »{/teal} : {teal}« ce droit de moi contre moi-même{/teal} est {teal}un mot qui n'a aucun sens »{/teal}. Une convention est l'accord de deux volontés libres : {coral}toute convention suppose et conserve la liberté de ceux qui la passent{/coral}, et une convention de soumission détruit la condition même sur laquelle elle repose.
+
+    ! L'argument n'est pas que la liberté est un bien trop précieux pour être vendu : c'est qu'elle n'est pas un bien du tout.
+    ! Le père a autorité sur l'enfant, non propriété : il peut stipuler pour lui, non le donner.
+  points:
+  - id: rousseau-contrat-social-livre1-p4a-q1
+    sentence: "« Puisque aucun homme n'a une ___ sur son semblable, et puisque la force ne produit aucun droit, restent donc les conventions pour base de toute autorité légitime parmi les hommes » (I, 4, § 1)."
+    answer: "autorité naturelle"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q2
+    sentence: "Le chapitre « De l'esclavage » ne traite pas de l'esclavage comme statut social, mais du **pacte de** ___ des théoriciens du droit naturel."
+    answer: "soumission"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q3
+    sentence: "« Si un particulier, dit Grotius, peut aliéner sa liberté et se rendre esclave d'un maître, pourquoi tout un peuple ne pourrait-il pas aliéner la sienne et se rendre ___ ? » (I, 4, § 2)"
+    answer: "sujet d'un roi"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q4
+    sentence: "La définition « **Aliéner** c'est donner ou vendre » (I, 4, § 2) est empruntée à ___, *Rhétorique*, I, 5."
+    answer: "Aristote"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q4b
+    sentence: "La définition « Aliéner c'est donner ou vendre » (I, 4, § 2) est empruntée à Aristote, *___*, I, 5."
+    answer: "Rhétorique"
+  - id: rousseau-contrat-social-livre1-p4a-q5
+    sentence: "« Or un homme qui se fait esclave d'un autre ne se donne pas, il se vend, __tout au moins pour sa__ ___ » (I, 4, § 2)."
+    answer: "subsistance"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q6
+    sentence: "« Bien loin qu'**un roi** fournisse à ses sujets leur subsistance il ___, et selon Rabelais un roi ne vit pas de peu » (I, 4, § 2)."
+    answer: "ne tire la sienne que d'eux"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q7
+    sentence: "« Bien loin qu'un roi fournisse à ses sujets leur subsistance il ne tire la sienne que d'eux, et selon ___ __un roi ne vit pas de peu__ » (I, 4, § 2)."
+    answer: "Rabelais"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q8
+    sentence: "« **Les sujets donnent donc leur personne** à condition qu'on prendra aussi ___ ? Je ne vois pas ce qu'il leur reste à conserver » (I, 4, § 2)."
+    answer: "leur bien"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q9
+    sentence: "« On dira que **le despote** assure à ses sujets la ___ » (I, 4, § 3) : c'est l'argument de Hobbes."
+    answer: "tranquillité civile"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q10
+    sentence: "« Les Grecs enfermés dans l'antre du ___ y vivaient tranquilles, en attendant que leur tour vînt d'être dévorés » (I, 4, § 3)."
+    answer: "Cyclope"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q11
+    sentence: "« Dire qu'un homme se donne ___, c'est dire une chose absurde et inconcevable » (I, 4, § 4)."
+    answer: "gratuitement"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q12
+    sentence: "« Dire la même chose de tout un peuple, c'est supposer **un peuple de fous** : __la folie__ ___ » (I, 4, § 4)."
+    answer: "ne fait pas droit"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q13
+    sentence: "« Quand chacun pourrait s'aliéner lui-même **il ne peut aliéner ses enfants** ; __ils naissent__ ___ » (I, 4, § 5)."
+    answer: "hommes et libres"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q14
+    sentence: "Le père peut stipuler pour ses enfants des conditions pour leur conservation, « mais non les donner irrévocablement et sans condition ; car un tel don est contraire aux fins de la nature et __passe les droits de la__ ___ » (I, 4, § 5)."
+    answer: "paternité"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q15
+    sentence: "« Il faudrait donc pour qu'**un gouvernement arbitraire** fût légitime qu'à chaque ___ le peuple fût le maître de l'admettre ou de le rejeter : mais alors ce gouvernement ne serait plus arbitraire » (I, 4, § 5)."
+    answer: "génération"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q16
+    sentence: "« **Renoncer à sa liberté** c'est renoncer à sa qualité d'homme, aux droits de l'humanité, __même à ses__ ___ » (I, 4, § 6)."
+    answer: "devoirs"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q17
+    sentence: "« Il n'y a nul ___ possible pour quiconque **renonce à tout** » (I, 4, § 6)."
+    answer: "dédommagement"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q18
+    sentence: "« Une telle renonciation est incompatible avec ___, et c'est ôter toute moralité à ses actions que d'ôter toute liberté à sa volonté » (I, 4, § 6)."
+    answer: "la nature de l'homme"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-c1
+    sentence: "__Pourquoi la liberté ne peut s'aliéner__ : « ___ »."
+    answer: "Renoncer à sa liberté c'est renoncer à sa qualité d'homme, aux droits de l'humanité, même à ses devoirs"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-c2
+    sentence: "« Renoncer à sa liberté c'est renoncer à sa qualité d'homme [...] » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 4"
+    alt: ["I 4", "livre I, chapitre 4", "livre I chapitre 4", "I, 4, §", "chapitre 4"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-c3
+    sentence: "__Ce que l'on ôte en ôtant la liberté__ : « ___ »."
+    answer: "c'est ôter toute moralité à ses actions que d'ôter toute liberté à sa volonté"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-c4
+    sentence: "« c'est ôter toute moralité à ses actions que d'ôter toute liberté à sa volonté » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 4"
+    alt: ["I 4", "livre I, chapitre 4", "livre I chapitre 4", "I, 4, §", "chapitre 4"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q19
+    sentence: "On n'aliène que ce qu'on possède ; or la liberté n'est pas un avoir : s'aliéner, c'est confondre ___ et avoir, se traiter soi-même comme une chose."
+    answer: "être"
+  - id: rousseau-contrat-social-livre1-p4a-q19b
+    sentence: "On n'aliène que ce qu'on possède ; or la liberté n'est pas un avoir : s'aliéner, c'est confondre être et avoir, __se traiter soi-même comme__ ___."
+    answer: "une chose"
+  - id: rousseau-contrat-social-livre1-p4a-q20
+    sentence: "« Enfin c'est une convention vaine et contradictoire de stipuler d'une part **une autorité absolue** et de l'autre une ___ » (I, 4, § 6)."
+    answer: "obéissance sans bornes"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q21
+    sentence: "« N'est-il pas clair qu'**on n'est engagé à rien** envers celui dont on a droit de ___ » (I, 4, § 6) ?"
+    answer: "tout exiger"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q22
+    sentence: "« Car quel droit mon esclave aurait-il contre moi, puisque tout ce qu'il a m'appartient, et que son droit étant le mien, ce droit de ___ est un mot qui n'a aucun sens ? » (I, 4, § 6)"
+    answer: "moi contre moi-même"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4a-q23
+    sentence: "Ce qu'établit I, 4, § 1-6 : toute **convention** suppose et ___ la liberté de ceux qui la passent ; une convention de soumission est donc impossible."
+    answer: "conserve"
+    alt: ["préserve"]
+- id: rousseau-contrat-social-livre1-p4b
+  title: "Ni droit de tuer ni droit d'esclavage : la guerre, relation d'État à État (I, 4, § 7-14)"
+  notes: |-
+    La seconde partie du chapitre réfute la troisième figure du pacte de soumission : {red}la liberté échangée contre la vie{/red}. Pourquoi ce long développement, quand l'aliénation de la liberté est déjà jugée impensable ? Parce que l'argument est classique, que le projet des *Institutions politiques* devait traiter des rapports entre États, et surtout parce que Rousseau lit derrière le « droit de tuer le vaincu » une thèse générale sur l'origine des sociétés, à laquelle {sky}Hobbes{/sky} a donné sa forme la plus célèbre : {red}la violence est le rapport premier entre les hommes, et l'institution politique a pour fonction d'y mettre fin{/red}.
+
+    **__La thèse adverse (§ 7).__** Selon {sky}Grotius{/sky} {teal}« et les autres »{/teal}, le vainqueur a le droit de tuer le vaincu ; celui-ci peut donc {teal}« racheter sa vie{/teal} aux dépens {teal}de sa liberté »{/teal}, convention {teal}« d'autant plus légitime{/teal} qu'elle tourne {teal}au profit de tous deux »{/teal}. Hobbes dit de même du prisonnier qui promet de servir pour sauver sa vie (Bernardi, note 32).
+
+    **__Il n'y a pas de guerre entre les hommes dans l'état de nature (§ 8-9).__** Rousseau distingue violence et guerre. Dans leur {teal}« primitive indépendance »{/teal}, les hommes n'ont pas entre eux de {teal}« rapport assez constant »{/teal} pour constituer la paix ou la guerre : {coral}ils ne sont point naturellement ennemis{/coral}. Une rencontre violente naît et disparaît d'un coup ; la guerre suppose une durée, des buts, des moyens préparés. Surtout, {teal}« C'est le rapport{/teal} des choses et non des hommes {teal}qui constitue la guerre »{/teal} : la guerre ne vise pas la prise ponctuelle d'un bien, mais un rapport de propriété, qui suppose l'état civil. D'où la double exclusion : pas de guerre privée {red}dans l'état de nature{/red}, {teal}« où il n'y a point{/teal} de {teal}propriété constante »{/teal}, ni {red}dans l'état social{/red}, {teal}« où tout est{/teal} sous {teal}l'autorité des lois »{/teal}. Les duels et les rencontres sont des actes, non un état ; les guerres privées féodales, des abus d'un système {teal}« absurde{/teal} s'il en fut {teal}jamais »{/teal}.
+
+    ? **Réel** : au sens juridique, ce qui concerne les choses (*res*), leur possession et leur propriété, par opposition aux personnes. Les « relations réelles » sont des rapports aux biens.
+
+    **__La guerre, relation d'État à État (§ 10).__** {teal}« La guerre n'est donc point{/teal} une relation {teal}d'homme à homme{/teal}, mais une relation {teal}d'État à État »{/teal}. Les particuliers n'y sont ennemis que comme soldats, non comme hommes ni comme citoyens ; comme défenseurs de la patrie, non comme ses membres. Car {teal}« entre choses de diverses natures{/teal} on ne peut fixer {teal}aucun vrai rapport »{/teal} : un État, être de raison, ne peut avoir pour ennemi qu'un autre État. Contre Hobbes, la guerre de tous contre tous est donc une double erreur, sur l'état de nature et sur la nature de la guerre (note 33).
+
+    **__Le droit de la guerre (§ 11).__** Les conséquences sont ce que nous appelons le droit des conflits armés. Un prince juste {teal}« s'empare{/teal} bien en pays ennemi {teal}de tout ce qui appartient au public{/teal}, mais il {teal}respecte la personne et les biens des particuliers »{/teal}. On a le droit de tuer les défenseurs {teal}« tant qu'ils ont les armes à la main »{/teal} ; sitôt rendus, {teal}« ils redeviennent simplement hommes »{/teal}. Le principe qui commande tout : {coral}la guerre ne donne aucun droit qui ne soit nécessaire à sa fin{/coral}, et sa fin est la destruction de l'État ennemi, non celle des hommes. Ces principes {teal}« dérivent de la nature des choses »{/teal}, et non des {red}« autorités de poètes »{/red} qu'accumulait Grotius (note 35).
+
+    **__Le cercle vicieux (§ 12).__** Le {red}droit de conquête{/red} {teal}« n'a d'autre fondement{/teal} que {teal}la loi du plus fort »{/teal}. Si la guerre ne donne pas le droit de massacrer les vaincus, {teal}« ce droit qu'il n'a pas{/teal} ne peut fonder {teal}celui de les asservir »{/teal}. Bien plus, {teal}« On n'a le droit de tuer l'ennemi{/teal} que quand {teal}on ne peut le faire esclave »{/teal} : le droit d'asservir ne vient donc pas du droit de tuer. Fonder l'un sur l'autre et l'autre sur l'un, c'est tomber dans un {teal}« cercle vicieux »{/teal}. Plus profondément, l'échange supposerait que la liberté et la vie soient deux choses distinctes ; or la liberté est la vie proprement humaine.
+
+    **__Une convention qui prolonge la guerre (§ 13-14).__** Même en accordant {teal}« ce terrible droit{/teal} de tout {teal}tuer »{/teal}, le vaincu n'est tenu qu'à obéir autant qu'il y est forcé : le vainqueur {teal}« ne lui en a point fait grâce »{/teal}, il l'a {teal}« tué utilement »{/teal}. {coral}L'état de guerre subsiste entre eux{/coral}, et leur relation même en est l'effet : une société fondée sur l'aliénation de la liberté vit en guerre avec elle-même. Conclusion : le droit d'esclavage est nul, {teal}« non seulement{/teal} parce qu'il est {teal}illégitime{/teal}, mais parce qu'il est {teal}absurde »{/teal}. Rousseau en donne la formule, qui est celle d'une duperie : une convention {teal}« toute à ta charge{/teal} et {teal}toute à mon profit »{/teal}, que chacun observera {teal}« tant qu'il me plaira »{/teal}. L'obligation politique ne peut naître que de l'acte positif d'une volonté libre.
+
+    ! Rousseau ne nie pas la violence entre les hommes dans l'état de nature : il nie qu'elle soit une guerre.
+    ! Le soldat qui se rend n'est plus un ennemi : il redevient un homme, sur la vie duquel on n'a plus aucun droit.
+  points:
+  - id: rousseau-contrat-social-livre1-p4b-q1
+    sentence: "« **Le vainqueur** ayant, selon eux, le droit de tuer le vaincu, celui-ci peut ___ aux dépens de sa liberté » (I, 4, § 7)."
+    answer: "racheter sa vie"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q2
+    sentence: "Selon Grotius, le rachat de la vie par la liberté est une « convention d'autant plus légitime qu'elle tourne ___ » (I, 4, § 7)."
+    answer: "au profit de tous deux"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q3
+    sentence: "« Par cela seul que les hommes vivant dans leur primitive indépendance n'ont point entre eux de rapport assez ___ pour constituer ni l'état de paix ni l'état de guerre, ils ne sont point naturellement ennemis » (I, 4, § 8)."
+    answer: "constant"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q4
+    sentence: "« Par cela seul que les hommes vivant dans leur **primitive indépendance** n'ont point entre eux de rapport assez constant pour constituer ni l'état de paix ni l'état de guerre, __ils ne sont point__ ___ » (I, 4, § 8)."
+    answer: "naturellement ennemis"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q5
+    sentence: "« C'est le rapport des ___ et non des hommes qui constitue la guerre » (I, 4, § 8)."
+    answer: "choses"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q6
+    sentence: "« et l'état de guerre ne pouvant naître des simples relations personnelles, __mais seulement des relations__ ___ » (I, 4, § 8)."
+    answer: "réelles"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q7
+    sentence: "« la guerre privée ou d'homme à homme ne peut exister, ni dans l'état de nature __où il n'y a point de__ ___, ni dans l'état social où tout est sous l'autorité des lois » (I, 4, § 8)."
+    answer: "propriété constante"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q8
+    sentence: "« la guerre privée ou d'homme à homme ne peut exister, ni dans l'état de nature où il n'y a point de propriété constante, __ni dans l'état social où tout est__ ___ » (I, 4, § 8)."
+    answer: "sous l'autorité des lois"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q9
+    sentence: "« Les combats particuliers, les duels, les rencontres __sont des actes qui ne constituent point un__ ___ » (I, 4, § 9)."
+    answer: "état"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q10
+    sentence: "Les guerres privées sont « des abus du gouvernement ___, système absurde s'il en fut jamais » (I, 4, § 9)."
+    answer: "féodal"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q11
+    sentence: "« La guerre n'est donc point une relation d'homme à homme, __mais une relation__ ___ » (I, 4, § 10)."
+    answer: "d'État à État"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q12
+    sentence: "Dans la guerre, les particuliers ne sont ennemis qu'accidentellement, « non point comme hommes ni même comme citoyens, __mais comme__ ___ » (I, 4, § 10)."
+    answer: "soldats"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q13
+    sentence: "Les particuliers sont ennemis « non point comme membres de la patrie, __mais comme ses__ ___ » (I, 4, § 10)."
+    answer: "défenseurs"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q14
+    sentence: "« Enfin chaque État ne peut avoir pour ennemis que d'autres États et non pas des hommes, attendu qu'__entre choses de__ ___ __on ne peut fixer aucun vrai rapport__ » (I, 4, § 10)."
+    answer: "diverses natures"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-c1
+    sentence: "__Ce qu'est la guerre__ : « ___ »."
+    answer: "La guerre n'est donc point une relation d'homme à homme, mais une relation d'État à État"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-c2
+    sentence: "« La guerre n'est donc point une relation d'homme à homme, mais une relation d'État à État » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 4"
+    alt: ["I 4", "livre I, chapitre 4", "livre I chapitre 4", "I, 4, §", "chapitre 4"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q15
+    sentence: "« L'étranger, soit roi, soit particulier, soit peuple, qui vole tue ou détient les sujets sans déclarer la guerre au prince, __n'est pas un ennemi, c'est un__ ___ » (I, 4, § 11)."
+    answer: "brigand"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q16
+    sentence: "« Même en pleine guerre **un prince juste** s'empare bien en pays ennemi de tout ce qui appartient au public, __mais il respecte la personne et les biens des__ ___ » (I, 4, § 11)."
+    answer: "particuliers"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q17
+    sentence: "Les défenseurs qui posent les armes et se rendent, « cessant d'être ennemis ou instruments de l'ennemi, __ils redeviennent__ ___ et l'on n'a plus de droit sur leur vie » (I, 4, § 11)."
+    answer: "simplement hommes"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q18
+    sentence: "« Quelquefois on peut **tuer l'État** __sans tuer un seul de ses__ ___ » (I, 4, § 11)."
+    answer: "membres"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q19
+    sentence: "« Or **la guerre ne donne aucun droit** __qui ne soit__ ___ » (I, 4, § 11)."
+    answer: "nécessaire à sa fin"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q20
+    sentence: "Les principes du droit de la guerre « ne sont pas fondés sur des autorités de ___, mais ils dérivent de la nature des choses, et sont fondés sur la raison » (I, 4, § 11)."
+    answer: "poètes"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-c3
+    sentence: "__Le principe qui commande le droit de la guerre__ : « ___ »."
+    answer: "la guerre ne donne aucun droit qui ne soit nécessaire à sa fin"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-c4
+    sentence: "« la guerre ne donne aucun droit qui ne soit nécessaire à sa fin » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 4"
+    alt: ["I 4", "livre I, chapitre 4", "livre I chapitre 4", "I, 4, §", "chapitre 4"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q21
+    sentence: "« À l'égard du **droit de conquête**, il n'a d'autre fondement que ___ » (I, 4, § 12)."
+    answer: "la loi du plus fort"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q22
+    sentence: "« **On n'a le droit de tuer l'ennemi** que quand on ne peut le faire ___ ; le droit de le faire esclave ne vient donc pas du droit de le tuer » (I, 4, § 12)."
+    answer: "esclave"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q23
+    sentence: "« C'est donc un échange ___ de lui faire acheter au prix de sa liberté sa vie sur laquelle on n'a aucun droit » (I, 4, § 12)."
+    answer: "inique"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q24
+    sentence: "« En prenant un équivalent à sa vie le vainqueur ne lui en a point fait grâce : __au lieu de le tuer sans fruit il l'a tué__ ___ » (I, 4, § 13)."
+    answer: "utilement"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q25
+    sentence: "« Ils ont fait une convention ; soit : mais cette convention, **loin de détruire l'état de guerre**, __en suppose la__ ___ » (I, 4, § 13)."
+    answer: "continuité"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q26
+    sentence: "« le droit d'esclavage est nul, non seulement parce qu'il est **illégitime**, __mais parce qu'il est__ ___ __et ne signifie rien__ » (I, 4, § 14)."
+    answer: "absurde"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-q27
+    sentence: "« Je fais avec toi une convention toute à ta charge et toute à mon profit, que j'observerai ___, et que tu observeras tant qu'il me plaira » (I, 4, § 14)."
+    answer: "tant qu'il me plaira"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-c5
+    sentence: "__Pourquoi le droit d'esclavage est nul__ : « ___ »."
+    answer: "Ces mots, esclavage, et, droit sont contradictoires ; ils s'excluent mutuellement"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p4b-c6
+    sentence: "« Ces mots, esclavage, et, droit sont contradictoires [...] » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 4"
+    alt: ["I 4", "livre I, chapitre 4", "livre I chapitre 4", "I, 4, §", "chapitre 4"]
+    citation: true
 - id: rousseau-contrat-social-livre1-l6
   title: "Repérage : la première convention (I, 5)"
   notes: |-
@@ -252,6 +979,123 @@ lessons:
   - id: rousseau-contrat-social-livre1-l6-q5
     sentence: "Le chapitre 5 du livre I démontre à nouveaux frais ce que les chapitres 2 à 4 ont établi, __mais par une voie__ ___ : l'analyse du concept même de **société**."
     answer: "directe"
+- id: rousseau-contrat-social-livre1-p5
+  title: "Agrégation et association : l'acte par lequel un peuple est un peuple (I, 5)"
+  notes: |-
+    Le chapitre 5 part d'une concession : {teal}« Quand j'accorderais tout{/teal} ce que j'ai réfuté jusqu'ici, {teal}les fauteurs du despotisme n'en seraient pas plus avancés »{/teal} (§ 1). Même si la nature, la force ou un pacte de soumission pouvaient fonder une domination, ils ne fonderaient pas une **société**. Rousseau le montre en analysant le concept même de société : {amber}__quelle sorte d'unité le lien social produit-il ?__{/amber}
+
+    **__Soumettre une multitude n'est pas régir une société.__** La pensée politique répétait, et {sky}Hobbes{/sky} plus que tout autre, qu'une {violet}multitude{/violet} n'est qu'un amas sans unité, qui ne devient {violet}peuple{/violet} que par l'autorité qui s'exerce sur elle (Bernardi, note 39). Rousseau retourne la distinction contre elle-même. Que des hommes épars soient asservis à un seul, en quelque nombre que ce soit : {teal}« je ne vois là{/teal} qu'{teal}un maître et des esclaves{/teal}, je n'y vois point {teal}un peuple et son chef »{/teal}. Le maître, {teal}« eût-il asservi la moitié du monde{/teal}, n'est toujours {teal}qu'un particulier »{/teal}, et son intérêt, séparé de celui des autres, reste {red}un intérêt privé{/red}. Il n'y a là {teal}« ni bien public{/teal} ni {teal}corps politique »{/teal}. {coral}La seule autorité qui puisse faire d'une multitude un peuple, c'est le peuple{/coral}.
+
+    **__Agrégation et association : deux sortes d'unité.__** C'est {teal}« si l'on veut{/teal} une {teal}agrégation{/teal}, mais non pas {teal}une association »{/teal}. On lit d'ordinaire l'opposition par l'étymologie, *grex*, le troupeau : un regroupement forcé contre un groupement volontaire. Bernardi montre qu'elle va plus loin (note 40). Les chimistes du temps, et Rousseau lui-même dans ses *Institutions chimiques*, opposaient l'{red}agrégation{/red}, unité mécanique où des éléments distincts sont seulement juxtaposés, à la {green}mixtion{/green}, union intime d'où naît un corps nouveau, aux propriétés qu'aucun des composants n'avait. L'opposition ne porte donc pas seulement sur la façon dont l'unité se fait, mais sur {coral}la nature de l'unité produite{/coral} : une somme d'intérêts juxtaposés, ou un {violet}bien public{/violet} qui n'est pas la somme des biens particuliers ; des individus soumis, ou des citoyens. D'où l'image : à la mort du maître, son empire {teal}« reste épars{/teal} et {teal}sans liaison »{/teal}, {yellow}comme un chêne{/yellow} que le feu a consumé tombe en un tas de cendres. Rien ne liait les parties que la force qui les tenait.
+
+    ? **Association** : l'unité d'hommes qui s'unissent par leur volonté et forment un corps nouveau, doté d'un bien public. **Agrégation** : la simple réunion d'hommes tenus ensemble du dehors, qui ne forme qu'une somme.
+
+    **__L'acte par lequel un peuple est un peuple.__** Rousseau prend à nouveau son argument chez l'adversaire. {teal}« Un peuple, dit Grotius, peut se donner à un roi »{/teal} : {teal}« Selon Grotius{/teal} un peuple est donc un peuple {teal}avant de se donner à un roi »{/teal} (§ 2). Pour se donner, il faut une volonté ; pour avoir une volonté commune, il faut être déjà un peuple : {teal}« Ce don même{/teal} est un {teal}acte civil{/teal}, il suppose {teal}une délibération publique »{/teal}. {teal}« Avant donc que d'examiner l'acte{/teal} par lequel un peuple {teal}élit un roi »{/teal}, il faut examiner {teal}« l'acte par lequel un peuple est un peuple »{/teal}, car il est nécessairement antérieur et {coral}il est le vrai fondement de la société{/coral}. Le présent « est » compte (note 41) : l'acte constitue le sujet même qui seul peut le poser. Le peuple ne préexiste pas à sa volonté commune ; il est l'acte de cette volonté.
+
+    ? **Délibération publique** : à la fois le mouvement par lequel la volonté d'un corps se détermine et la décision qui en résulte.
+
+    **__La règle de la majorité suppose l'unanimité (§ 3).__** Sans convention antérieure, et à moins que l'élection ne soit unanime, où serait {teal}« l'obligation{/teal} pour le petit nombre {teal}de se soumettre au choix du grand »{/teal} ? Et {teal}« d'où cent{/teal} qui veulent un maître {teal}ont-ils le droit de voter pour dix{/teal} qui n'en veulent {teal}point ? »{/teal} L'argument est d'abord logique : la majorité n'oblige la minorité que si tous ont d'abord accepté d'être liés par elle. {coral}La loi de la pluralité des suffrages{/coral} est donc {teal}« un établissement de convention »{/teal}, qui {teal}« suppose au moins une fois l'unanimité »{/teal}. Le livre IV le redira : le pacte social est la seule loi qui exige un consentement unanime, car {sky}« l'association civile est l'acte du monde le plus volontaire »{/sky} (IV, 2, note 42).
+
+    ! Agrégation et association ne s'opposent pas seulement comme la force et la volonté : elles désignent deux natures d'unité, une somme ou un corps nouveau.
+    ! L'unanimité n'est requise qu'une fois, pour l'acte qui institue la règle de la majorité, non pour chaque décision.
+  points:
+  - id: rousseau-contrat-social-livre1-p5-q1
+    sentence: "« Quand j'accorderais tout ce que j'ai réfuté jusqu'ici, __les__ ___ __n'en seraient pas plus avancés__ » (I, 5, § 1)."
+    answer: "fauteurs du despotisme"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-q2
+    sentence: "« Que des hommes épars soient successivement asservis à un seul, en quelque nombre qu'ils puissent être, je ne vois là qu'**un maître et des esclaves**, je n'y vois point ___ » (I, 5, § 1)."
+    answer: "un peuple et son chef"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-q3
+    sentence: "« c'est si l'on veut une agrégation, mais non pas une association ; __il n'y a là ni__ ___ __ni corps politique__ » (I, 5, § 1)."
+    answer: "bien public"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-q4
+    sentence: "« Cet homme, **eût-il asservi la moitié du monde**, __n'est toujours qu'un__ ___ » (I, 5, § 1)."
+    answer: "particulier"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-q5
+    sentence: "« son intérêt, séparé de celui des autres, n'est toujours qu'un ___ » (I, 5, § 1)."
+    answer: "intérêt privé"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-q6
+    sentence: "« Si ce même homme vient à périr, son empire après lui reste **épars et sans liaison**, comme un ___ se dissout et tombe en un tas de cendres, après que le feu l'a consumé » (I, 5, § 1)."
+    answer: "chêne"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-c1
+    sentence: "__L'opposition qui ouvre le chapitre de la première convention__ : « ___ »."
+    answer: "Il y aura toujours une grande différence entre soumettre une multitude, et régir une société"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-c2
+    sentence: "« Il y aura toujours une grande différence entre soumettre une multitude, et régir une société » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 5"
+    alt: ["I 5", "livre I, chapitre 5", "livre I chapitre 5", "I, 5, §", "chapitre 5"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-q7
+    sentence: "Hobbes distinguait la ___, amas sans unité, du peuple, qui ne tient son unité que de l'autorité qui s'exerce sur lui."
+    answer: "multitude"
+  - id: rousseau-contrat-social-livre1-p5-q7b
+    sentence: "___ distinguait la multitude, amas sans unité, du peuple, qui ne tient son unité que de l'autorité qui s'exerce sur lui."
+    answer: "Hobbes"
+  - id: rousseau-contrat-social-livre1-p5-q8
+    sentence: "Selon Bernardi, le terme d'**agrégation** vient du vocabulaire de la ___, qui l'oppose à la mixtion."
+    answer: "chimie"
+  - id: rousseau-contrat-social-livre1-p5-q9
+    sentence: "L'agrégation est une unité mécanique, simple somme de parties juxtaposées ; la ___ est une union intime qui produit un corps nouveau, aux propriétés qu'aucun composant n'avait."
+    answer: "mixtion"
+  - id: rousseau-contrat-social-livre1-p5-q9b
+    sentence: "L'___ est une unité mécanique, simple somme de parties juxtaposées ; la mixtion est une union intime qui produit un corps nouveau."
+    answer: "agrégation"
+  - id: rousseau-contrat-social-livre1-p5-q10
+    sentence: "« Un peuple, dit Grotius, peut se donner à un roi. Selon Grotius **un peuple est donc un peuple** ___ » (I, 5, § 2)."
+    answer: "avant de se donner à un roi"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-q11
+    sentence: "« Ce don même est un ___, il suppose une délibération publique » (I, 5, § 2)."
+    answer: "acte civil"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-q12
+    sentence: "« Ce don même est un acte civil, __il suppose une__ ___ » (I, 5, § 2)."
+    answer: "délibération publique"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-q13
+    sentence: "« il serait bon d'examiner l'acte par lequel un peuple est un peuple. Car cet acte étant nécessairement antérieur à l'autre __est le__ ___ __de la société__ » (I, 5, § 2)."
+    answer: "vrai fondement"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-c3
+    sentence: "« il serait bon d'examiner l'acte par lequel un peuple est un peuple » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 5"
+    alt: ["I 5", "livre I, chapitre 5", "livre I chapitre 5", "I, 5, §", "chapitre 5"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-q14
+    sentence: "Dans « l'acte par lequel un peuple **est** un peuple » (I, 5, § 2), le présent dit une coïncidence : l'acte constitue le ___ qui seul peut le poser."
+    answer: "sujet"
+  - id: rousseau-contrat-social-livre1-p5-q15
+    sentence: "« où serait, à moins que l'élection ne fût unanime, **l'obligation pour le petit nombre** __de se soumettre au__ ___, et d'où cent qui veulent un maître ont-ils le droit de voter pour dix qui n'en veulent point ? » (I, 5, § 3)"
+    answer: "choix du grand"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-q16
+    sentence: "« et d'où cent qui veulent un maître ont-ils le droit de voter pour ___ qui n'en veulent point ? » (I, 5, § 3)"
+    answer: "dix"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-q17
+    sentence: "« **La loi de la pluralité des suffrages** est elle-même un ___, et suppose au moins une fois l'unanimité » (I, 5, § 3)."
+    answer: "établissement de convention"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-c4
+    sentence: "__Ce que suppose la règle de la majorité__ : « ___ »."
+    answer: "La loi de la pluralité des suffrages est elle-même un établissement de convention, et suppose au moins une fois l'unanimité"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-c5
+    sentence: "« La loi de la pluralité des suffrages [...] suppose au moins une fois l'unanimité » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 5"
+    alt: ["I 5", "livre I, chapitre 5", "livre I chapitre 5", "I, 5, §", "chapitre 5"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p5-q18
+    sentence: "Une multitude asservie n'a ni bien public ni corps politique : la seule autorité qui puisse faire d'une multitude un peuple, c'est ___."
+    answer: "le peuple"
+    alt: ["le peuple lui-même"]
 - id: rousseau-contrat-social-livre1-l7
   title: "Repérage : le pacte social (I, 6)"
   notes: |-
@@ -294,6 +1138,249 @@ lessons:
   - id: rousseau-contrat-social-livre1-l7-q7
     sentence: "Les **associés** « s'appellent en particulier Citoyens comme participants à l'autorité souveraine, et ___ __comme soumis aux lois de l'État__ » (I, 6, § 10)."
     answer: "Sujets"
+- id: rousseau-contrat-social-livre1-p6a
+  title: "Le problème fondamental : s'unir sans obéir qu'à soi (I, 6, § 1-4)"
+  notes: |-
+    Le début du chapitre 6 rassemble les données du problème, chacune d'une nature différente, puis les ramasse en une formule : {amber}__une nécessité__{/amber} (§ 1), {amber}__une possibilité__{/amber} (§ 2), {amber}__une condition__{/amber} (§ 3), et {amber}__le problème fondamental__{/amber} (§ 4). Le soin mis à le poser n'est pas un luxe : posé dans toute sa précision, le problème va déterminer entièrement sa solution.
+
+    **__Une nécessité : se conserver (§ 1).__** {teal}« Je suppose{/teal} les hommes parvenus à ce point où {teal}les obstacles{/teal} qui nuisent à leur conservation dans l'état de nature, {teal}l'emportent{/teal} par leur résistance {teal}sur les forces{/teal} que chaque individu peut {teal}employer »{/teal}. Alors l'état primitif ne peut plus subsister, et {teal}« le genre humain périrait{/teal} s'il ne {teal}changeait sa manière d'être »{/teal}. Rousseau ne prétend pas savoir comment l'homme est sorti de l'état de nature : il le {violet}suppose{/violet}, et réduit la supposition au strict nécessaire, la loi de la conservation de soi et l'existence d'obstacles. Le modèle est mécanique : des forces contre une résistance. Ces obstacles ne sont pas {red}un état de guerre entre les hommes{/red}, comme l'ont cru Derathé puis Althusser (Bernardi, note 43), mais {green}l'effet du développement des besoins et des passions{/green} : le *Manuscrit de Genève* disait que {sky}« le genre humain périrait si l'art ne venait au cours de la nature »{/sky}. C'est l'intérêt qui prescrit le passage à l'état civil.
+
+    **__Une possibilité : unir les forces (§ 2).__** Les hommes {teal}« ne peuvent engendrer{/teal} de nouvelles forces, mais seulement {teal}unir et diriger celles qui existent »{/teal}. Seule ressource : {teal}« former par agrégation{/teal} une {teal}somme de forces »{/teal}, la mettre en jeu {teal}« par un seul mobile »{/teal} et la faire agir {teal}« de concert »{/teal}. Le mot d'agrégation revient, et ce n'est pas une inconséquence (note 44) : le problème se pose d'abord en termes mécaniques, comme une somme de forces à opposer aux obstacles. On va voir que la nature de ces forces interdit d'en rester là.
+
+    **__Une condition : ne pas se nuire (§ 3).__** Cette somme {teal}« ne peut naître{/teal} que {teal}du concours de plusieurs »{/teal} : {teal}« mais la force et la liberté{/teal} de chaque homme étant {teal}les premiers instruments de sa conservation »{/teal}, comment les engagera-t-il {teal}« sans se nuire »{/teal} ? Voilà la difficulté : {coral}la liberté est de la nature même des forces à unir{/coral}. Une union qui la supprimerait, la soumission à un maître ou la simple agrégation d'hommes asservis, détruirait les forces qu'elle prétend additionner, et contredirait le droit qui veut que chacun conserve sa liberté. Il faut donc une union intime, une association, qui ne soit pas une sujétion.
+
+    **__Le problème fondamental (§ 4).__** {teal}« Trouver une forme d'association{/teal} qui {teal}défende et protège de toute la force commune{/teal} la personne et les biens de chaque associé, et par laquelle {teal}chacun s'unissant à tous{/teal} n'obéisse pourtant {teal}qu'à lui-même{/teal} et reste {teal}aussi libre qu'auparavant ? »{/teal} La formule tient ensemble les deux exigences du préambule. La première moitié dit ce que l'intérêt prescrit : {amber}la protection de toute la force commune{/amber}, ce qui rend l'association sûre. La seconde dit ce que le droit permet : {amber}n'obéir qu'à soi-même{/amber}, ce qui la rend légitime. Le « pourtant » marque le paradoxe : une union sans sujétion, où celui qui s'unit à tous ne perd rien de sa liberté.
+
+    ! Le § 1 ne raconte pas une histoire : Rousseau suppose, sans prétendre savoir, et ses obstacles ne sont pas une guerre de tous contre tous.
+    ! « Aussi libre qu'auparavant » : la solution doit rendre à chacun autant de liberté qu'il en avait, non lui en laisser une part.
+  points:
+  - id: rousseau-contrat-social-livre1-p6a-q1
+    sentence: "« Je suppose les hommes parvenus à ce point où les ___ qui nuisent à leur conservation dans l'état de nature, l'emportent par leur résistance sur les forces que chaque individu peut employer pour se maintenir dans cet état » (I, 6, § 1)."
+    answer: "obstacles"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-q2
+    sentence: "« Je suppose les hommes parvenus à ce point où **les obstacles** qui nuisent à leur conservation dans l'état de nature, __l'emportent par leur__ ___ sur les forces que chaque individu peut employer pour se maintenir dans cet état » (I, 6, § 1)."
+    answer: "résistance"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-q3
+    sentence: "« Alors cet état primitif ne peut plus subsister, et **le genre humain** ___ s'il ne changeait sa manière d'être » (I, 6, § 1)."
+    answer: "périrait"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-q4
+    sentence: "« Alors cet état primitif ne peut plus subsister, et le genre humain périrait __s'il ne changeait sa__ ___ » (I, 6, § 1)."
+    answer: "manière d'être"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-q5
+    sentence: "Selon Bernardi, les obstacles de I, 6, § 1 ne sont pas un ___ entre les hommes, comme le croyaient Derathé et Althusser, mais l'effet du développement des besoins et des passions."
+    answer: "état de guerre"
+  - id: rousseau-contrat-social-livre1-p6a-q5b
+    sentence: "Selon Bernardi, les obstacles de I, 6, § 1 ne sont pas un état de guerre entre les hommes, __mais l'effet du développement__ ___."
+    answer: "des besoins et des passions"
+  - id: rousseau-contrat-social-livre1-p6a-q6
+    sentence: "Le *Manuscrit de Genève* : « le genre humain périrait si l'___ ne venait au cours de la nature »."
+    answer: "art"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-q7
+    sentence: "« Or comme les hommes ne peuvent ___ de nouvelles forces, mais seulement unir et diriger celles qui existent » (I, 6, § 2)."
+    answer: "engendrer"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-q8
+    sentence: "« ils n'ont plus d'autre moyen pour se conserver, que de former par ___ une **somme de forces** qui puisse l'emporter sur la résistance » (I, 6, § 2)."
+    answer: "agrégation"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-q9
+    sentence: "« de les mettre en jeu __par un seul__ ___ __et de les faire agir de concert__ » (I, 6, § 2)."
+    answer: "mobile"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-q10
+    sentence: "« Cette somme de forces ne peut naître que du ___ de plusieurs » (I, 6, § 3)."
+    answer: "concours"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-q11
+    sentence: "« mais **la force et la liberté de chaque homme** étant les premiers ___ de sa conservation, comment les engagera-t-il sans se nuire, et sans négliger les soins qu'il se doit ? » (I, 6, § 3)"
+    answer: "instruments"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-q12
+    sentence: "La liberté étant de la nature même des forces à unir, une union qui la supprimerait ___ les forces qu'elle prétend additionner."
+    answer: "détruirait"
+  - id: rousseau-contrat-social-livre1-p6a-q13
+    sentence: "« Trouver une forme d'association qui défende et protège de toute ___ la personne et les biens de chaque associé » (I, 6, § 4)."
+    answer: "la force commune"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-q14
+    sentence: "« Trouver une forme d'association qui défende et protège de toute la force commune ___ de chaque associé » (I, 6, § 4)."
+    answer: "la personne et les biens"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-q15
+    sentence: "« et par laquelle **chacun s'unissant à tous** n'obéisse pourtant qu'à lui-même et reste ___ » (I, 6, § 4)."
+    answer: "aussi libre qu'auparavant"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-q16
+    sentence: "« Tel est le ___ dont le contrat social donne la solution » (I, 6, § 4)."
+    answer: "problème fondamental"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-c1
+    sentence: "__Le problème fondamental__ : « ___ »."
+    answer: "Trouver une forme d'association qui défende et protège de toute la force commune la personne et les biens de chaque associé, et par laquelle chacun s'unissant à tous n'obéisse pourtant qu'à lui-même et reste aussi libre qu'auparavant"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6a-c2
+    sentence: "« Trouver une forme d'association qui défende et protège de toute la force commune la personne et les biens de chaque associé [...] » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 6"
+    alt: ["I 6", "livre I, chapitre 6", "livre I chapitre 6", "I, 6, §", "chapitre 6"]
+    citation: true
+- id: rousseau-contrat-social-livre1-p6b
+  title: "L'aliénation totale, la volonté générale, le corps politique (I, 6, § 5-10)"
+  notes: |-
+    La suite du chapitre donne la solution, en deux énoncés qui s'éclairent l'un l'autre : la clause unique du contrat, {amber}__l'aliénation totale__{/amber}, puis sa formule, {amber}__la mise en commun sous la volonté générale__{/amber} ; elle nomme enfin le corps que le pacte produit.
+
+    **__Des clauses déterminées par la nature de l'acte (§ 5).__** {teal}« Les clauses{/teal} de ce contrat sont {teal}tellement déterminées par la nature de l'acte{/teal}, que la moindre modification {teal}les rendrait vaines et de nul effet »{/teal}. La solution ne s'invente pas, elle se découvre : le modèle n'est pas l'ingénieur qui trouve une astuce, mais le savant qui découvre les lois de la réalité. C'est pourquoi ces clauses, jamais peut-être énoncées, sont {teal}« partout les mêmes{/teal}, partout {teal}tacitement admises »{/teal}. Si le pacte est violé, chacun {teal}« reprenne sa{/teal} {violet}liberté naturelle{/violet}, en perdant {teal}la{/teal} {violet}liberté conventionnelle{/violet} {teal}pour laquelle il y renonça »{/teal}.
+
+    **__Le paradoxe : l'aliénation totale (§ 6-8).__** Les clauses se réduisent à une seule : {teal}« l'aliénation totale{/teal} de chaque associé {teal}avec tous ses droits à toute la communauté »{/teal}. La formule est volontairement provocante (note 47) : la notion que le chapitre 4 récusait revient au cœur du contrat, et sans réserve. Rousseau la justifie par trois raisons :
+    - {coral}l'égalité{/coral} : {teal}« chacun se donnant tout entier{/teal}, la condition est {teal}égale pour tous »{/teal}, et {teal}« nul n'a intérêt{/teal} de la rendre {teal}onéreuse aux autres »{/teal} ; nul n'imposera une charge qu'il devrait porter lui-même
+    - {coral}la perfection de l'union{/coral} : s'il restait des droits aux particuliers, faute de {teal}« supérieur commun »{/teal} pour juger entre eux et le public, chacun, juge en un point, prétendrait l'être en tous ; {teal}« l'état de nature subsisterait »{/teal}, et l'association deviendrait {teal}« tyrannique ou vaine »{/teal}
+    - {coral}l'absence de maître{/coral} : {teal}« chacun se donnant à tous{/teal} ne se donne {teal}à personne »{/teal}, et comme on acquiert sur chaque associé {teal}« le même droit{/teal} qu'on lui {teal}cède sur soi »{/teal}, {teal}« on gagne l'équivalent{/teal} de tout ce qu'on perd, et {teal}plus de force pour conserver ce qu'on a »{/teal}
+
+    Le paradoxe s'explique par les deux termes du rapport (note 47) : « chacun » et « toute la communauté » sont équivalents, l'un énumérant les éléments, l'autre désignant l'ensemble qu'ils forment. Celui à qui je me donne n'est pas un autre : c'est le tout dont je suis membre. Ce qui rendait l'aliénation impensable au chapitre 4 a disparu : {green}ni maître, ni inégalité, ni perte, ni dépendance{/green}. Le livre II dira qu'au lieu d'une aliénation, les particuliers n'ont fait qu'{sky}« un échange avantageux »{/sky} (II, 4).
+
+    **__La formule du pacte (§ 9).__** Écarté ce qui n'est pas de son essence, le pacte se réduit à ceci : {teal}« Chacun de nous met en commun{/teal} sa personne et toute sa puissance {teal}sous la suprême direction de la volonté générale{/teal} ; et nous recevons en corps chaque membre {teal}comme partie indivisible du tout »{/teal}. Le mot d'aliénation a disparu, et l'écart est criant entre {red}aliéner{/red}, qui suppose un autre, et {green}mettre en commun{/green}, qui forme une communauté. Le sujet de la formule est double, « chacun de nous » et « nous » : l'acte est celui de chaque volonté particulière et celui du corps qu'elles forment. Pour chaque particulier, la communauté pourra toujours prendre l'apparence d'une altérité, et le pacte celle d'une aliénation : faire que la volonté particulière se généralise reste la tâche de toute la suite.
+
+    ? **Volonté générale** : sa première occurrence dans le *Contrat social*. C'est la volonté du corps formé par le pacte, la volonté du tout et non de tous, qui dirige la force commune ; ne pas la charger dès ici de tout ce que le livre II en dira (note 47).
+
+    **__Le corps politique (§ 10).__** {teal}« À l'instant{/teal}, au lieu de la personne particulière de chaque contractant, cet acte d'association {teal}produit un corps moral et collectif »{/teal}, qui reçoit de cet acte {teal}« son unité{/teal}, {teal}son moi commun{/teal}, sa vie et sa {teal}volonté »{/teal}. Ce sont les traits de la {violet}mixtion{/violet} (note 48) : un corps nouveau, doté de propriétés propres, dont les membres acquièrent eux-mêmes des propriétés nouvelles. « À l'instant » ne date pas un événement : la formation du pacte est une {coral}création continue{/coral}, que chaque acte de souveraineté renouvelle. Restent les noms, selon le rapport sous lequel on considère le corps et ses membres :
+
+    | Le corps politique | Nom | Ses membres |
+    | quand il est actif | Souverain | Citoyens, participants à l'autorité souveraine |
+    | quand il est passif | État | Sujets, soumis aux lois de l'État |
+    | comparé à ses semblables | Puissance | défenseurs de la patrie (I, 4) |
+
+    La personne publique s'appelait autrefois {violet}Cité{/violet}, maintenant {violet}République{/violet} ou corps politique ; les associés forment collectivement le {violet}peuple{/violet}.
+
+    ! « Chacun se donnant à tous ne se donne à personne » : la communauté n'est pas un tiers, c'est l'ensemble des associés.
+    ! « À l'instant » ne désigne pas un moment de l'histoire : le pacte n'est pas un événement passé, il est le fondement toujours présent du corps politique.
+  tables:
+  - table: le-corps-politique-nom-ses-membres
+    exercises:
+    - {kind: bank, column: Nom}
+    - {kind: cell, column: Nom}
+  points:
+  - id: rousseau-contrat-social-livre1-p6b-q1
+    sentence: "« **Les clauses de ce contrat** sont tellement déterminées par la nature de l'acte, que la moindre ___ les rendrait vaines et de nul effet » (I, 6, § 5)."
+    answer: "modification"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q2
+    sentence: "« en sorte que, bien qu'elles n'aient peut-être jamais été formellement énoncées, elles sont ___, partout tacitement admises et reconnues » (I, 6, § 5)."
+    answer: "partout les mêmes"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q3
+    sentence: "« jusqu'à ce que, le pacte social étant violé, chacun rentre alors dans ses premiers droits et reprenne sa liberté naturelle, en perdant la liberté ___ pour laquelle il y renonça » (I, 6, § 5)."
+    answer: "conventionnelle"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q4
+    sentence: "Les clauses du pacte ne s'inventent pas, elles se découvrent : le modèle n'est pas l'ingénieur mais le ___ qui découvre les lois de la réalité."
+    answer: "savant"
+  - id: rousseau-contrat-social-livre1-p6b-q4b
+    sentence: "Les clauses du pacte ne s'inventent pas, elles se découvrent : le modèle n'est pas l'___ __qui trouve une astuce__, mais le savant."
+    answer: "ingénieur"
+  - id: rousseau-contrat-social-livre1-p6b-q5
+    sentence: "« Car premièrement, chacun se donnant tout entier, __la condition est__ ___ __pour tous__ » (I, 6, § 6)."
+    answer: "égale"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q6
+    sentence: "« et la condition étant égale pour tous, nul n'a intérêt de la rendre ___ aux autres » (I, 6, § 6)."
+    answer: "onéreuse"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-c1
+    sentence: "__La clause unique du contrat__ : « ___ »."
+    answer: "l'aliénation totale de chaque associé avec tous ses droits à toute la communauté"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-c2
+    sentence: "« l'aliénation totale de chaque associé avec tous ses droits à toute la communauté » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 6"
+    alt: ["I 6", "livre I, chapitre 6", "livre I chapitre 6", "I, 6, §", "chapitre 6"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q7
+    sentence: "« De plus, l'aliénation se faisant ___, l'union est aussi parfaite qu'elle peut l'être et nul associé n'a plus rien à réclamer » (I, 6, § 7)."
+    answer: "sans réserve"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q8
+    sentence: "« Car s'il restait quelques droits aux particuliers, comme il n'y aurait aucun ___ qui pût prononcer entre eux et le public » (I, 6, § 7)."
+    answer: "supérieur commun"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q9
+    sentence: "« chacun étant en quelque point son propre juge prétendrait bientôt l'être en tous, l'état de nature subsisterait et l'association deviendrait nécessairement ___ » (I, 6, § 7)."
+    answer: "tyrannique ou vaine"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q10
+    sentence: "« et comme il n'y a pas un associé sur lequel on n'acquière le même droit qu'on lui cède sur soi, on gagne ___ de tout ce qu'on perd, et plus de force pour conserver ce qu'on a » (I, 6, § 8)."
+    answer: "l'équivalent"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-c3
+    sentence: "__Pourquoi l'aliénation totale ne donne aucun maître__ : « ___ »."
+    answer: "Enfin chacun se donnant à tous ne se donne à personne"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-c4
+    sentence: "« chacun se donnant à tous ne se donne à personne » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 6"
+    alt: ["I 6", "livre I, chapitre 6", "livre I chapitre 6", "I, 6, §", "chapitre 6"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q11
+    sentence: "Dans « l'aliénation totale de chaque associé avec tous ses droits à toute la communauté », les deux termes sont ___ : la communauté n'est rien d'autre que l'ensemble des associés."
+    answer: "équivalents"
+  - id: rousseau-contrat-social-livre1-p6b-q12
+    sentence: "En II, 4, Rousseau dira qu'au lieu d'une aliénation, les particuliers « n'ont fait qu'un ___ »."
+    answer: "échange avantageux"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q13
+    sentence: "« Si donc on écarte du pacte social ce qui n'est pas de son ___, on trouvera qu'il se réduit aux termes suivants » (I, 6, § 9)."
+    answer: "essence"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q14
+    sentence: "« Chacun de nous ___ sa personne et toute sa puissance sous la suprême direction de la volonté générale » (I, 6, § 9)."
+    answer: "met en commun"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q15
+    sentence: "« Chacun de nous met en commun sa personne et toute sa puissance sous la suprême direction de la volonté générale ; et nous recevons en corps chaque membre comme ___ __du tout__ » (I, 6, § 9)."
+    answer: "partie indivisible"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-c5
+    sentence: "__La formule du pacte social__ : « ___ »."
+    answer: "Chacun de nous met en commun sa personne et toute sa puissance sous la suprême direction de la volonté générale ; et nous recevons en corps chaque membre comme partie indivisible du tout"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-c6
+    sentence: "« Chacun de nous met en commun sa personne et toute sa puissance sous la suprême direction de la volonté générale [...] » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 6"
+    alt: ["I 6", "livre I, chapitre 6", "livre I chapitre 6", "I, 6, §", "chapitre 6"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q16
+    sentence: "La formule du pacte (I, 6, § 9) porte la première occurrence, dans le *Contrat social*, de la ___."
+    answer: "volonté générale"
+  - id: rousseau-contrat-social-livre1-p6b-q17
+    sentence: "« À l'instant, au lieu de la personne particulière de chaque contractant, cet acte d'association produit un ___ composé d'autant de membres que l'assemblée a de voix » (I, 6, § 10)."
+    answer: "corps moral et collectif"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q18
+    sentence: "Le corps politique « reçoit de ce même acte son unité, son ___, sa vie et sa volonté » (I, 6, § 10)."
+    answer: "moi commun"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q19
+    sentence: "« Cette personne publique qui se forme ainsi par l'union de toutes les autres prenait autrefois le nom de ___, et prend maintenant celui de République ou de corps politique » (I, 6, § 10)."
+    answer: "Cité"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q20
+    sentence: "Le corps politique « est appelé par ses membres État quand il est ___, Souverain quand il est actif » (I, 6, § 10)."
+    answer: "passif"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q21
+    sentence: "Le corps politique est appelé « ___ en le comparant à ses semblables » (I, 6, § 10)."
+    answer: "Puissance"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q22
+    sentence: "« À l'égard des associés ils prennent collectivement le nom de ___ » (I, 6, § 10)."
+    answer: "peuple"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p6b-q23
+    sentence: "« À l'instant » (I, 6, § 10) ne date pas un événement : selon Bernardi, la formation du pacte est une création ___."
+    answer: "continue"
 - id: rousseau-contrat-social-livre1-l8
   title: "Repérage : le souverain (I, 7)"
   notes: |-
@@ -331,6 +1418,142 @@ lessons:
   - id: rousseau-contrat-social-livre1-l8-q6
     sentence: "« quiconque refusera d'obéir à la volonté générale y sera contraint par tout le corps : __ce qui ne signifie autre chose sinon qu'on le__ **forcera d'être** ___ » (I, 7, § 8)."
     answer: "libre"
+- id: rousseau-contrat-social-livre1-p7
+  title: "Obligé sans garant, forcé d'être libre (I, 7)"
+  notes: |-
+    Le titre est trompeur : la théorie de la souveraineté viendra au livre II. Le chapitre 7 considère le souverain sous un angle précis, celui de l'**obligation** : {amber}__à quoi le souverain est-il obligé ? en quoi oblige-t-il ?__{/amber} Il examine d'abord les obligations du souverain (§ 2-5), puis celles des sujets (§ 6-8). C'est là que se lit la formule la plus mal comprise du livre, « on le forcera d'être libre ».
+
+    **__Un engagement réciproque (§ 1).__** L'acte d'association {teal}« renferme un engagement réciproque{/teal} du public avec les {teal}particuliers »{/teal}, et chacun, {teal}« contractant{/teal}, pour ainsi dire, {teal}avec lui-même »{/teal}, se trouve engagé {teal}« sous un double rapport »{/teal} : {teal}« comme membre du Souverain{/teal} envers les particuliers, et {teal}comme membre de l'État{/teal} envers le {teal}Souverain »{/teal}. La réciprocité n'est pas une symétrie : le public s'engage à protéger chaque membre de toute la force commune, c'est une {violet}obligation d'assistance{/violet} ; les particuliers, comme citoyens, s'engagent à y contribuer, et, comme sujets, à obéir aux lois. On objectera la {sky}maxime du droit civil{/sky} : nul n'est tenu aux engagements pris avec soi-même. Elle ne s'applique pas, car {teal}« il y a bien de la différence{/teal} entre {teal}s'obliger envers soi{/teal}, ou {teal}envers un tout dont on fait partie »{/teal}.
+
+    **__Un souverain sans loi fondamentale (§ 2).__** La délibération publique peut obliger les sujets envers le Souverain, parce que chacun y est considéré sous deux rapports. Elle ne peut obliger le Souverain envers lui-même, puisqu'il ne se considère que sous un seul rapport : il est alors comme un particulier qui contracte avec soi. Il n'y a donc {teal}« nulle espèce de loi fondamentale{/teal} obligatoire {teal}pour le corps du peuple{/teal}, {teal}pas même le contrat social »{/teal}. Ce qu'une loi a fait, une loi peut le défaire : Rousseau est ici, selon Bernardi, {coral}le plus radical des penseurs du pouvoir constituant{/coral} (note 51). Envers l'étranger, en revanche, le corps peut s'engager, car il devient {teal}« un être simple{/teal}, {teal}un individu »{/teal}.
+
+    ? **Pouvoir constituant** : le pouvoir d'établir la constitution elle-même ; chez Rousseau, il appartient au peuple souverain, qu'aucune loi, même constitutionnelle, ne lie.
+
+    **__Mais un souverain borné par la sainteté du contrat (§ 3-4).__** Est-ce un pouvoir sans norme ? Non. Ne tirant son être {teal}« que de la sainteté du contrat »{/teal}, le Souverain ne peut s'obliger à rien qui y déroge, comme {red}aliéner une portion de lui-même{/red} ou {red}se soumettre à un autre Souverain{/red}. La raison est ontologique : {teal}« Violer l'acte{/teal} par lequel il existe {teal}serait s'anéantir{/teal}, et {teal}ce qui n'est rien ne produit rien »{/teal}. La {violet}sainteté{/violet} n'a rien de religieux : c'est l'inviolabilité du pacte, qui soumet la volonté générale à la norme du bien public. De même, {teal}« on ne peut offenser{/teal} un des membres {teal}sans attaquer le corps »{/teal}, ni {teal}« le corps{/teal} sans que {teal}les membres s'en ressentent »{/teal} : le devoir et l'intérêt obligent les deux parties à s'entraider.
+
+    **__Un souverain sans garant (§ 5).__** Le Souverain n'est formé que des particuliers qui le composent : il {teal}« n'a ni ne peut avoir{/teal} d'{teal}intérêt contraire au leur »{/teal}. {teal}« il est impossible{/teal} que le corps {teal}veuille nuire à tous ses membres »{/teal}, et le livre II montrera {teal}« qu'il ne peut nuire{/teal} à aucun {teal}en particulier »{/teal}. D'où la formule : {teal}« Le Souverain, par cela seul qu'il est{/teal}, est {teal}toujours tout ce qu'il doit être »{/teal}. Isolée, elle a nourri la fiction d'un {red}Rousseau totalitaire{/red} ; replacée, elle découle de la définition : {green}le Souverain est le corps des citoyens délibérant sur l'intérêt commun{/green}, et il cesse d'être Souverain dès qu'il viole le pacte.
+
+    **__Les sujets : une volonté particulière qui parle encore (§ 6-7).__** Il n'en va pas de même des sujets. {teal}« chaque individu{/teal} peut comme homme avoir {teal}une volonté particulière{/teal} contraire ou dissemblable {teal}à la volonté générale{/teal} qu'il a comme {teal}Citoyen »{/teal}. Son {teal}« existence absolue{/teal} et {teal}naturellement indépendante »{/teal} peut lui faire regarder ce qu'il doit à la cause commune comme une {teal}« contribution gratuite »{/teal}, et l'État comme un {teal}« être de raison »{/teal}, {teal}« parce que ce n'est pas un homme »{/teal}. Il voudrait alors {red}jouir des droits du citoyen sans remplir les devoirs du sujet{/red}, injustice qui ruinerait le corps politique. L'exemple banal est la fraude fiscale : on a sous les yeux la somme à payer, non les hôpitaux qu'elle financera. L'intérêt particulier ne disparaît pas avec le pacte (note 53) : l'art politique ne doit pas le faire taire, mais le faire parler à l'unisson de l'intérêt commun.
+
+    **__Forcé d'être libre (§ 8).__** Pour que le pacte ne soit pas {teal}« un vain formulaire »{/teal}, il renferme tacitement cet engagement : {teal}« quiconque refusera d'obéir{/teal} à la volonté générale {teal}y sera contraint par tout le corps »{/teal}, {teal}« ce qui ne signifie autre chose{/teal} sinon qu'{teal}on le forcera d'être libre »{/teal}. Deux raisons le rendent intelligible. D'abord, la contrainte vise {amber}le sujet, non le citoyen{/amber} : le forcer à obéir aux lois, c'est lui faire respecter la volonté qu'il a eue comme citoyen. Ensuite, cette condition, {teal}« donnant chaque Citoyen{/teal} à la Patrie, {teal}le garantit de toute dépendance personnelle »{/teal} : si tous sont soumis aux lois, nul ne dépend de personne, alors que là où la loi s'efface règne la loi du plus fort. Elle fait {teal}« l'artifice et le jeu{/teal} de la machine {teal}politique »{/teal}, et rend seule légitimes des engagements qui, sans elle, seraient {teal}« absurdes, tyranniques{/teal}, et {teal}sujets aux plus énormes abus »{/teal}.
+
+    ! Un souverain sans loi fondamentale n'est pas un souverain sans bornes : il est borné par la sainteté du contrat, qu'il ne peut violer sans s'anéantir.
+    ! « On le forcera d'être libre » ne vise pas le citoyen qui délibère : la contrainte porte sur le sujet qui désobéit à la loi qu'il a votée.
+  points:
+  - id: rousseau-contrat-social-livre1-p7-q1
+    sentence: "« On voit par cette formule que l'acte d'association renferme un ___ du public avec les particuliers » (I, 7, § 1)."
+    answer: "engagement réciproque"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q2
+    sentence: "« chaque individu, contractant, pour ainsi dire, avec lui-même, se trouve engagé sous un double rapport ; savoir, comme membre du ___ envers les particuliers, et comme membre de l'État envers le Souverain » (I, 7, § 1)."
+    answer: "Souverain"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q3
+    sentence: "« savoir, comme membre du Souverain envers les particuliers, __et comme membre de l'__ ___ __envers le Souverain__ » (I, 7, § 1)."
+    answer: "État"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q4
+    sentence: "« Mais on ne peut appliquer ici **la maxime du droit civil** que nul n'est tenu aux engagements pris ___ » (I, 7, § 1)."
+    answer: "avec lui-même"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q5
+    sentence: "« car il y a bien de la différence entre s'obliger envers soi, ou envers ___ » (I, 7, § 1)."
+    answer: "un tout dont on fait partie"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q6
+    sentence: "L'engagement du public envers chaque particulier, le protéger de toute la force commune, est une obligation d'___."
+    answer: "assistance"
+  - id: rousseau-contrat-social-livre1-p7-q7
+    sentence: "« il est contre la nature du corps politique que **le Souverain** __s'impose une loi qu'il ne puisse__ ___ » (I, 7, § 2)."
+    answer: "enfreindre"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q8
+    sentence: "En refusant toute loi fondamentale obligatoire pour le corps du peuple, Rousseau est, selon Bernardi, le plus radical des penseurs du ___."
+    answer: "pouvoir constituant"
+  - id: rousseau-contrat-social-livre1-p7-q9
+    sentence: "Le corps du peuple peut s'engager envers autrui, « car à l'égard de l'étranger, il devient __un être simple,__ ___ » (I, 7, § 2)."
+    answer: "un individu"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q10
+    sentence: "Le Souverain ne peut s'obliger à rien qui déroge à l'acte primitif, « comme d'aliéner quelque portion de lui-même __ou de se soumettre à__ ___ » (I, 7, § 3)."
+    answer: "un autre Souverain"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q11
+    sentence: "« **Violer l'acte par lequel il existe** serait s'anéantir, __et ce qui n'est rien__ ___ » (I, 7, § 3)."
+    answer: "ne produit rien"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q12
+    sentence: "« Sitôt que cette multitude est ainsi réunie en un corps, __on ne peut offenser un des membres sans__ ___ » (I, 7, § 4)."
+    answer: "attaquer le corps"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q13
+    sentence: "« Ainsi **le devoir et l'intérêt** obligent également les deux parties contractantes à ___ » (I, 7, § 4)."
+    answer: "s'entraider mutuellement"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q14
+    sentence: "« Or **le Souverain** n'étant formé que des particuliers qui le composent __n'a ni ne peut avoir d'__ ___ __contraire au leur__ » (I, 7, § 5)."
+    answer: "intérêt"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q15
+    sentence: "« par conséquent la puissance Souveraine __n'a nul besoin de__ ___ __envers les sujets__ » (I, 7, § 5)."
+    answer: "garant"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-c1
+    sentence: "__Pourquoi le Souverain n'a nul besoin de garant__ : « ___ »."
+    answer: "Le Souverain, par cela seul qu'il est, est toujours tout ce qu'il doit être"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-c2
+    sentence: "« Le Souverain, par cela seul qu'il est, est toujours tout ce qu'il doit être » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 7"
+    alt: ["I 7", "livre I, chapitre 7", "livre I chapitre 7", "I, 7, §", "chapitre 7"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q16
+    sentence: "« Mais il n'en est pas ainsi **des sujets** envers le Souverain, auquel malgré l'intérêt commun, rien ne répondrait de leurs engagements s'il ne trouvait des moyens de s'assurer de leur ___ » (I, 7, § 6)."
+    answer: "fidélité"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q17
+    sentence: "« son existence absolue et naturellement indépendante peut lui faire envisager ce qu'il doit à la cause commune __comme une__ ___ » (I, 7, § 7)."
+    answer: "contribution gratuite"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q18
+    sentence: "« et regardant **la personne morale qui constitue l'État** __comme un__ ___ __parce que ce n'est pas un homme__ » (I, 7, § 7)."
+    answer: "être de raison"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q19
+    sentence: "« il jouirait **des droits du citoyen** __sans vouloir remplir les__ ___ » (I, 7, § 7)."
+    answer: "devoirs du sujet"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q20
+    sentence: "« Afin donc que le pacte social ne soit pas __un vain__ ___, il renferme tacitement cet engagement qui seul peut donner de la force aux autres » (I, 7, § 8)."
+    answer: "formulaire"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q21
+    sentence: "« car telle est la condition qui donnant chaque Citoyen à la Patrie __le garantit de toute__ ___ » (I, 7, § 8)."
+    answer: "dépendance personnelle"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-c3
+    sentence: "__L'engagement tacite que renferme le pacte__ : « ___ »."
+    answer: "quiconque refusera d'obéir à la volonté générale y sera contraint par tout le corps : ce qui ne signifie autre chose sinon qu'on le forcera d'être libre"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-c4
+    sentence: "« quiconque refusera d'obéir à la volonté générale y sera contraint par tout le corps : ce qui ne signifie autre chose sinon qu'on le forcera d'être libre » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 7"
+    alt: ["I 7", "livre I, chapitre 7", "livre I chapitre 7", "I, 7, §", "chapitre 7"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q22
+    sentence: "« condition qui fait l'___ __et le jeu de la machine politique__ » (I, 7, § 8)."
+    answer: "artifice"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q23
+    sentence: "« et qui seule rend légitimes **les engagements civils**, lesquels sans cela seraient absurdes, ___, et sujets aux plus énormes abus » (I, 7, § 8)."
+    answer: "tyranniques"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p7-q24
+    sentence: "Forcer le sujet à obéir aux lois, c'est lui faire respecter la volonté qu'il a eue comme ___."
+    answer: "citoyen"
+  - id: rousseau-contrat-social-livre1-p7-q24b
+    sentence: "Forcer le ___ à obéir aux lois, c'est lui faire respecter la volonté qu'il a eue comme citoyen."
+    answer: "sujet"
 - id: rousseau-contrat-social-livre1-l9
   title: "Repérage : l'état civil (I, 8)"
   notes: |-
@@ -363,6 +1586,149 @@ lessons:
   - id: rousseau-contrat-social-livre1-l9-q5
     sentence: "« car l'impulsion du seul appétit est esclavage, et **l'obéissance à la loi** __qu'on s'est__ ___ __est liberté__ » (I, 8, § 3)."
     answer: "prescrite"
+- id: rousseau-contrat-social-livre1-p8
+  title: "Ce que l'homme perd, ce qu'il gagne (I, 8)"
+  notes: |-
+    Le chapitre 8, l'un des plus courts et des plus denses du livre, revient un instant au terrain anthropologique des deux *Discours* : {amber}__le passage à l'état civil élève-t-il l'homme ou le dégrade-t-il ?__{/amber} Le balancement des phrases et l'image de la balance donnent l'impression d'une hésitation. Elle se dissipe si l'on voit que Rousseau pense non pas deux états, mais trois.
+
+    **__Le changement de l'homme (§ 1).__** Le passage à l'état civil {teal}« produit dans l'homme{/teal} un changement {teal}très remarquable »{/teal}, {teal}« en substituant{/teal} dans sa conduite {green}la justice{/green} à {red}l'instinct{/red}{teal} »{/teal}, et en donnant à ses actions {teal}« la moralité{/teal} qui leur manquait {teal}auparavant »{/teal}. Viennent trois substitutions : {teal}« la voix du devoir »{/teal} succède à {teal}« l'impulsion physique »{/teal}, {teal}« le droit »{/teal} à {teal}« l'appétit »{/teal}, et l'homme, qui ne regardait que lui-même, doit {teal}« consulter sa raison{/teal} avant d'écouter {teal}ses penchants »{/teal}. L'homme de l'état de nature était {teal}« un animal stupide et borné »{/teal} : ce n'est pas un reniement du second *Discours* (note 54), qui le décrivait déjà mené par l'instinct, et Rousseau le redira à Christophe de Beaumont : {sky}« il est nul, il est bête »{/sky}.
+
+    **__Trois états, et la grammaire d'une phrase.__** La longue phrase du § 1 se lit en trois temps, et ses modes portent l'argument :
+    - la concessive, {teal}« Quoiqu'il se prive{/teal} [...] de plusieurs {teal}avantages »{/teal}, puis le présent, {teal}« il en regagne{/teal} de si {teal}grands »{/teal} : c'est un présent de droit, qui ne vaut que pour l'{green}état civil légitime{/green} que le livre fonde ; l'homme y perd son indépendance naturelle, et y gagne l'exercice de ses facultés, des idées, des sentiments ennoblis
+    - l'irréel, {teal}« si les abus{/teal} de cette nouvelle condition {teal}ne le dégradaient »{/teal}, {teal}« il devrait bénir{/teal} sans cesse l'instant {teal}heureux »{/teal} : la réalité de l'{red}état civil corrompu{/red}, celui du second *Discours* et des « fers », retourne l'échange en aliénation
+    - le passé simple, {teal}« fit un être intelligent{/teal} et {teal}un homme »{/teal} : même dans l'état civil corrompu, quelque chose de cette humanisation s'est réellement accompli
+
+    Si tout avait été écrit à l'irréel, la perte serait sans remède. Rousseau garde au contraire l'état civil légitime comme une possibilité réelle : {coral}le *Contrat social* n'est pas le chant funèbre d'une humanité perdue, il dit les conditions d'une autre humanité possible{/coral}.
+
+    ? **État civil** : chez Rousseau, il se dit en deux sens, l'état civil corrompu de « nos sociétés modernes », fait de servitude et d'inégalité, et l'état civil légitime, fondé sur le pacte. Avec l'état de nature, cela fait trois termes, non deux.
+
+    **__La balance (§ 2).__** {teal}« Réduisons toute cette balance{/teal} à des termes faciles à {teal}comparer »{/teal} :
+
+    | Sur la balance | Ce que l'homme perd | Ce qu'il gagne |
+    | la liberté | la liberté naturelle | la liberté civile |
+    | ses bornes | les forces de l'individu | la volonté générale |
+    | les biens | un droit illimité, la possession | la propriété |
+    | leur fondement | la force ou le premier occupant | un titre positif |
+
+    La balance a deux plateaux, deux sortes de rapports : aux personnes, la liberté, et aux choses, les biens, les deux grandes divisions du droit civil (note 55). Sur chacun, le gain n'est pas un degré de plus de la même chose, mais une autre chose : la {violet}liberté naturelle{/violet} est un pouvoir de fait, borné par la seule force, la {violet}liberté civile{/violet} une liberté de droit, garantie par la loi. La {violet}possession{/violet} ne dure qu'autant que la force qui la tient, la {violet}propriété{/violet} repose sur un {teal}« titre positif »{/teal}, c'est-à-dire juridique : il n'y a de droit que le droit positif.
+
+    **__Une liberté civile limitée, une liberté du citoyen sans autre borne que le contrat.__** La liberté civile est {teal}« limitée par la volonté générale »{/teal} : c'est la liberté du {amber}sujet{/amber}, dans ses rapports aux autres hommes et aux biens. Il serait absurde d'en conclure que la liberté du {amber}citoyen{/amber} est bornée par la volonté générale : elle en est partie constitutive, et n'a d'autre borne que la nature du contrat (note 55).
+
+    **__La liberté morale (§ 3).__** On pourrait ajouter à l'acquis la {violet}liberté morale{/violet}, {teal}« qui seule rend l'homme{/teal} vraiment {teal}maître de lui »{/teal} : {teal}« l'impulsion du seul appétit{/teal} est {teal}esclavage »{/teal}, et {teal}« l'obéissance à la loi{/teal} qu'on s'est {teal}prescrite est liberté »{/teal}. Rousseau s'arrête aussitôt : {teal}« le sens philosophique{/teal} du mot liberté {teal}n'est pas ici de mon sujet »{/teal}. Cette liberté est celle de la conscience éclairée par la raison, que l'*Émile*, et sa *Profession de foi du vicaire savoyard*, étudient (note 56).
+
+    ! L'« animal stupide et borné » ne contredit pas le second *Discours* : l'homme naturel y était déjà mené par l'instinct ; ce qui change, c'est le terme de comparaison, l'état civil légitime au lieu de l'état civil corrompu.
+    ! La liberté naturelle n'est pas une liberté plus grande que la liberté civile : c'est une indépendance de fait, qui ne dure qu'autant que la force.
+  tables:
+  - table: sur-la-balance-ce-que-l-homme-perd-ce-qu-il-gagne
+    exercises:
+    - {kind: bank, column: Ce qu'il gagne}
+    - {kind: cell, column: Ce que l'homme perd}
+  points:
+  - id: rousseau-contrat-social-livre1-p8-q1
+    sentence: "« Ce passage de l'état de nature à l'état civil produit dans l'homme un changement très remarquable, en substituant dans sa conduite la justice à l'instinct, __et donnant à ses actions la__ ___ __qui leur manquait auparavant__ » (I, 8, § 1)."
+    answer: "moralité"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q2
+    sentence: "« C'est alors seulement que la voix du ___ succédant à l'impulsion physique et le droit à l'appétit » (I, 8, § 1)."
+    answer: "devoir"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q3
+    sentence: "« C'est alors seulement que la voix du devoir succédant à l'impulsion physique __et le__ ___ __à l'appétit__ » (I, 8, § 1)."
+    answer: "droit"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q4
+    sentence: "« l'homme, qui jusque-là n'avait regardé que lui-même, se voit forcé d'agir sur d'autres principes, et __de consulter sa__ ___ __avant d'écouter ses penchants__ » (I, 8, § 1)."
+    answer: "raison"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q5
+    sentence: "« il en regagne de si grands, ses facultés s'exercent et se développent, ses idées s'étendent, __ses sentiments__ ___, son âme tout entière s'élève » (I, 8, § 1)."
+    answer: "s'ennoblissent"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q6
+    sentence: "« que si les ___ de cette nouvelle condition ne le dégradaient souvent au-dessous de celle dont il est sorti, il devrait bénir sans cesse l'instant heureux qui l'en arracha pour jamais » (I, 8, § 1)."
+    answer: "abus"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q7
+    sentence: "Le passage à l'état civil devrait faire bénir l'instant « qui, d'un animal ___, fit un être intelligent et un homme » (I, 8, § 1)."
+    answer: "stupide et borné"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q8
+    sentence: "Le chapitre 8 suppose un schéma ternaire : l'état de nature, l'**état civil** ___, que dénonçait le second *Discours*, et l'état civil légitime."
+    answer: "corrompu"
+  - id: rousseau-contrat-social-livre1-p8-q9
+    sentence: "Le chapitre 8 suppose un schéma ternaire : l'état de nature, l'état civil corrompu, et l'**état civil** ___, que le *Contrat social* fonde."
+    answer: "légitime"
+  - id: rousseau-contrat-social-livre1-p8-q10
+    sentence: "Dans « fit un être intelligent et un homme » (I, 8, § 1), le **passé** ___ dit que, même dans l'état civil corrompu, quelque chose de l'humanisation s'est réellement accompli."
+    answer: "simple"
+  - id: rousseau-contrat-social-livre1-p8-q11
+    sentence: "Dans la phrase du § 1 du chapitre 8, l'___ (« si les abus [...] ne le dégradaient ») marque la corruption réelle de l'état civil, qui retourne l'échange en aliénation."
+    answer: "irréel"
+  - id: rousseau-contrat-social-livre1-p8-q12
+    sentence: "« Réduisons toute cette ___ à des termes faciles à comparer » (I, 8, § 2)."
+    answer: "balance"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q13
+    sentence: "« Ce que l'homme perd par le contrat social, c'est sa liberté naturelle __et un__ ___ __à tout ce qui le tente et qu'il peut atteindre__ » (I, 8, § 2)."
+    answer: "droit illimité"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q14
+    sentence: "« il faut bien distinguer **la liberté naturelle** __qui n'a pour bornes que__ ___ » (I, 8, § 2)."
+    answer: "les forces de l'individu"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q15
+    sentence: "« de **la liberté civile** __qui est limitée par la__ ___ » (I, 8, § 2)."
+    answer: "volonté générale"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q16
+    sentence: "« et **la possession** qui n'est que l'effet de la force __ou le droit du__ ___ » (I, 8, § 2)."
+    answer: "premier occupant"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-c1
+    sentence: "__La balance de ce que l'homme perd et gagne par le contrat social__ : « ___ »."
+    answer: "Ce que l'homme perd par le contrat social, c'est sa liberté naturelle et un droit illimité à tout ce qui le tente et qu'il peut atteindre ; ce qu'il gagne, c'est la liberté civile et la propriété de tout ce qu'il possède"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-c2
+    sentence: "« Ce que l'homme perd par le contrat social, c'est sa liberté naturelle [...] ; ce qu'il gagne, c'est la liberté civile et la propriété [...] » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 8"
+    alt: ["I 8", "livre I, chapitre 8", "livre I chapitre 8", "I, 8, §", "chapitre 8"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q17
+    sentence: "La liberté civile de I, 8 est celle du ___, non celle du citoyen, qui n'a d'autre borne que la nature du contrat."
+    answer: "sujet"
+  - id: rousseau-contrat-social-livre1-p8-q17b
+    sentence: "La liberté civile de I, 8 est celle du sujet, __non celle du__ ___, qui n'a d'autre borne que la nature du contrat."
+    answer: "citoyen"
+  - id: rousseau-contrat-social-livre1-p8-q18
+    sentence: "Dans la première rédaction, Rousseau écrivait « titre ___ » pour « titre positif » (I, 8, § 2) : il n'y a de droit que le droit positif."
+    answer: "juridique"
+  - id: rousseau-contrat-social-livre1-p8-q19
+    sentence: "« On pourrait sur ce qui précède ajouter à l'acquis de l'état civil la liberté ___, qui seule rend l'homme vraiment maître de lui » (I, 8, § 3)."
+    answer: "morale"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q20
+    sentence: "« car **l'impulsion du seul appétit** __est__ ___, et l'obéissance à la loi qu'on s'est prescrite est liberté » (I, 8, § 3)."
+    answer: "esclavage"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-c3
+    sentence: "__Ce qu'est la liberté morale__ : « ___ »."
+    answer: "l'impulsion du seul appétit est esclavage, et l'obéissance à la loi qu'on s'est prescrite est liberté"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-c4
+    sentence: "« l'impulsion du seul appétit est esclavage, et l'obéissance à la loi qu'on s'est prescrite est liberté » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 8"
+    alt: ["I 8", "livre I, chapitre 8", "livre I chapitre 8", "I, 8, §", "chapitre 8"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q21
+    sentence: "« Mais je n'en ai déjà que trop dit sur cet article, et __le sens__ ___ __du mot liberté__ n'est pas ici de mon sujet » (I, 8, § 3)."
+    answer: "philosophique"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p8-q22
+    sentence: "La liberté morale, laissée de côté en I, 8, est étudiée dans la *Profession de foi du vicaire savoyard*, au livre IV de l'*___*."
+    answer: "Émile"
+  - id: rousseau-contrat-social-livre1-p8-q22b
+    sentence: "La liberté morale, laissée de côté en I, 8, est étudiée dans la *___*, au livre IV de l'*Émile*."
+    answer: "Profession de foi du vicaire savoyard"
 - id: rousseau-contrat-social-livre1-l10
   title: "Repérage : le domaine réel (I, 9)"
   notes: |-
@@ -400,3 +1766,156 @@ lessons:
   - id: rousseau-contrat-social-livre1-l10-q6
     sentence: "« au lieu de détruire l'égalité naturelle, **le pacte fondamental** substitue au contraire __une égalité morale et__ ___ à ce que la nature avait pu mettre d'inégalité physique entre les hommes » (I, 9, § 8)."
     answer: "légitime"
+- id: rousseau-contrat-social-livre1-p9
+  title: "Ce n'est pas la propriété qui fonde la société (I, 9)"
+  notes: |-
+    Le titre est soigneusement formé : le {violet}domaine{/violet} vient de *dominus*, le maître, et le droit ancien comme l'ordre féodal confondaient la maîtrise des choses et celle des personnes. Rousseau ne parle que de la maîtrise des choses, et d'abord de la terre, car nul n'est maître d'un autre. Le chapitre tire du pacte la distinction de la possession et de la propriété : {amber}__ce n'est pas la propriété qui fonde la société, c'est la société qui fonde la propriété__{/amber}.
+
+    **__La possession publique (§ 1).__** Chacun se donne à la communauté {teal}« lui et toutes ses forces{/teal}, dont {teal}les biens qu'il possède font partie »{/teal}. La possession ne change pas pour autant de nature : en passant aux mains du Souverain, elle ne devient pas propriété. Les forces de la Cité étant incomparablement plus grandes, la possession publique est {teal}« plus forte{/teal} et {teal}plus irrévocable{/teal}, sans être {teal}plus légitime »{/teal}, du moins pour les étrangers. À l'égard de ses membres, l'État est maître de leurs biens par le contrat ; à l'égard des autres Puissances, seulement {teal}« par le droit de premier occupant{/teal} qu'il {teal}tient des particuliers »{/teal}. Entre les sociétés, il n'y a pas de contrat : elles restent comme dans l'état de nature.
+
+    **__Le droit du premier occupant n'est pas un droit propre (§ 2).__** {teal}« Le droit de premier occupant{/teal}, quoique {teal}plus réel que celui du plus fort{/teal}, ne devient {teal}un vrai droit{/teal} qu'après l'établissement de celui de {teal}propriété »{/teal}. Par nature, chacun a droit à {teal}« tout ce qui lui est nécessaire »{/teal} ; mais l'acte positif qui le rend propriétaire d'un bien {teal}« l'exclut de tout le reste »{/teal}. C'est pourquoi ce droit, {teal}« si faible dans l'état de nature{/teal}, est {teal}respectable à tout homme civil »{/teal} : {teal}« On respecte moins{/teal} dans ce droit {teal}ce qui est à autrui{/teal} que {teal}ce qui n'est pas à soi »{/teal}. On ne respecte pas le premier occupant pour lui-même, mais parce que la loi a fait sa part à chacun.
+
+    **__Trois conditions, et leurs limites (§ 3-4).__** Pour autoriser ce droit sur un terrain, il faut :
+    - {teal}« que ce terrain{/teal} ne soit encore {teal}habité par personne »{/teal}
+    - {teal}« qu'on n'en occupe{/teal} que la quantité {teal}dont on a besoin pour subsister »{/teal}
+    - {teal}« qu'on en prenne possession{/teal} [...] {teal}par le travail et la culture »{/teal}, non par {red}« une vaine cérémonie »{/red}
+
+    Rousseau articule deux thèses que {sky}Locke{/sky} opposait (note 57) : celle de Locke, qui fait du besoin et du travail le fondement de la propriété, et celle de {sky}Hobbes{/sky}, qui la met sous la dépendance de l'État. Le besoin et le travail bornent le droit ; seule la loi le fait propriété. {sky}Voltaire{/sky} ne s'y est pas trompé, qui, en marge de son exemplaire, s'indignait de cette limite par le besoin et voyait dans le *Contrat social* une « philosophie de gueux » (note 58). La cible est aussi la conquête : {yellow}Nuñez Balbao{/yellow} prenant possession, sur le rivage, {teal}« de la mer du sud{/teal} et de {teal}toute l'Amérique méridionale{/teal} au nom de {teal}la couronne de Castille »{/teal}, alors que le Roi catholique n'avait {teal}« qu'à prendre{/teal} de son cabinet {teal}possession de tout l'univers »{/teal}. La fiction des terres vierges ne légitime rien : {coral}s'emparer d'un territoire immense est une usurpation punissable{/coral}, qui {teal}« ôte au reste des hommes{/teal} le séjour et les aliments {teal}que la nature leur donne en commun »{/teal}.
+
+    **__Territoire et souveraineté (§ 5).__** Les terres contiguës des particuliers deviennent le territoire public, et la souveraineté, s'étendant des sujets au terrain, devient à la fois {teal}« réel{/teal} et {teal}personnel »{/teal}, {teal}« ce qui met les possesseurs{/teal} dans {teal}une plus grande dépendance »{/teal}. Le passage est ironique (note 60) : les anciens monarques, {teal}« {/teal}{yellow}rois des Perses, des Scythes, des Macédoniens{/yellow}{teal} »{/teal}, se regardaient comme les chefs des hommes ; ceux d'aujourd'hui s'appellent {teal}« plus habilement »{/teal} {yellow}rois de France, d'Espagne, d'Angleterre{/yellow} : {teal}« En tenant ainsi le terrain{/teal}, ils sont bien sûrs {teal}d'en tenir les habitants »{/teal}. Traiter un royaume comme un patrimoine, c'est traiter ses sujets comme le gibier qui y vit.
+
+    **__Le paradoxe de l'aliénation des biens (§ 6-7).__** Loin de dépouiller les particuliers, la communauté qui accepte leurs biens {teal}« ne fait que leur en assurer{/teal} la {teal}légitime possession »{/teal}, pour {teal}« changer{/teal} {red}l'usurpation{/red} en {green}un véritable droit{/green}, et {red}la jouissance{/red} en {green}propriété{/green}{teal} »{/teal}. Les possesseurs deviennent {teal}« dépositaires du bien public »{/teal}, leurs droits respectés de tous et défendus de toutes les forces de l'État : ils ont, {teal}« pour ainsi dire, acquis{/teal} tout ce qu'{teal}ils ont donné »{/teal}. Le pendant exact de la liberté civile : comme elle remplace l'indépendance naturelle, la propriété remplace la possession. Mais elle reste conditionnée : {teal}« le droit que chaque particulier{/teal} a sur son propre fond est toujours {teal}subordonné{/teal} au droit que la communauté a sur {teal}tous »{/teal}, sans quoi le lien social n'aurait ni solidité ni force (§ 7). Comme le besoin bornait la possession, l'utilité publique borne la propriété.
+
+    **__L'égalité par convention (§ 8).__** Le livre se clôt sur une remarque {teal}« qui doit servir de base{/teal} à {teal}tout le système social »{/teal} : {teal}« {/teal}{red}au lieu de détruire l'égalité naturelle{/red}, {teal}le pacte fondamental »{/teal} {green}substitue une égalité morale et légitime à l'inégalité physique{/green} ; inégaux en force ou en génie, les hommes {teal}« deviennent tous égaux{/teal} par convention et {teal}de droit »{/teal}. Cette égalité est double : {amber}égalité devant la loi{/amber}, les mêmes lois valant pour tous les sujets, et {amber}égalité des citoyens qui font la loi{/amber}. Le *Contrat social* reprend ainsi la question que le second *Discours* laissait ouverte : comment rendre les hommes égaux dans l'état civil.
+
+    ! Le premier occupant n'a pas de droit propre : la loi seule fait de son occupation une propriété, sous les conditions du besoin et du travail.
+    ! L'égalité que fonde le pacte n'abolit pas les inégalités de force ou de génie : elle les rend sans effet en droit.
+  points:
+  - id: rousseau-contrat-social-livre1-p9-q1
+    sentence: "« Chaque membre de la communauté se donne à elle au moment qu'elle se forme, tel qu'il se trouve actuellement, lui et ___, dont les biens qu'il possède font partie » (I, 9, § 1)."
+    answer: "toutes ses forces"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q2
+    sentence: "« la possession publique est aussi dans le fait plus forte et plus irrévocable, __sans être plus__ ___, au moins pour les étrangers » (I, 9, § 1)."
+    answer: "légitime"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q3
+    sentence: "« Car l'État à l'égard de ses membres est maître de tous leurs biens par le ___, qui dans l'État sert de base à tous les droits » (I, 9, § 1)."
+    answer: "contrat social"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q4
+    sentence: "L'État n'est maître des biens de ses membres, « à l'égard des autres Puissances », que « par le droit de ___ qu'il tient des particuliers » (I, 9, § 1)."
+    answer: "premier occupant"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q5
+    sentence: "« **Le droit de premier occupant**, __quoique plus__ ___ __que celui du plus fort__, ne devient un vrai droit qu'après l'établissement de celui de propriété » (I, 9, § 2)."
+    answer: "réel"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-c1
+    sentence: "__Ce que vaut le droit du premier occupant__ : « ___ »."
+    answer: "Le droit de premier occupant, quoique plus réel que celui du plus fort, ne devient un vrai droit qu'après l'établissement de celui de propriété"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-c2
+    sentence: "« Le droit de premier occupant, quoique plus réel que celui du plus fort, ne devient un vrai droit qu'après l'établissement de celui de propriété » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 9"
+    alt: ["I 9", "livre I, chapitre 9", "livre I chapitre 9", "I, 9, §", "chapitre 9"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q6
+    sentence: "« Tout homme a naturellement droit à tout ce qui lui est ___ » (I, 9, § 2)."
+    answer: "nécessaire"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q7
+    sentence: "« mais **l'acte positif** qui le rend propriétaire de quelque bien __l'__ ___ __de tout le reste__ » (I, 9, § 2)."
+    answer: "exclut"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q8
+    sentence: "« On respecte moins dans ce droit ce qui est à autrui que ___ » (I, 9, § 2)."
+    answer: "ce qui n'est pas à soi"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q9
+    sentence: "Première condition du droit de premier occupant : « que ce terrain __ne soit encore__ ___ __par personne__ » (I, 9, § 3)."
+    answer: "habité"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q10
+    sentence: "Deuxième condition du droit de premier occupant : « qu'on n'en occupe que la quantité __dont on a__ ___ __pour subsister__ » (I, 9, § 3)."
+    answer: "besoin"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q11
+    sentence: "Troisième condition : qu'on en prenne possession « non par une ___, mais par le travail et la culture » (I, 9, § 3)."
+    answer: "vaine cérémonie"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q12
+    sentence: "Faire du besoin et du **travail** le fondement de la propriété vient de ___ ; la mettre sous la dépendance de l'État vient de Hobbes."
+    answer: "Locke"
+  - id: rousseau-contrat-social-livre1-p9-q13
+    sentence: "Faire du besoin et du travail le fondement de la propriété vient de Locke ; la mettre **sous la dépendance de l'État** vient de ___."
+    answer: "Hobbes"
+  - id: rousseau-contrat-social-livre1-p9-q14
+    sentence: "Voltaire, en marge de son exemplaire, voyait dans le *Contrat social* une « philosophie de ___ »."
+    answer: "gueux"
+  - id: rousseau-contrat-social-livre1-p9-q14b
+    sentence: "___, en marge de son exemplaire, voyait dans le *Contrat social* une « philosophie de gueux »."
+    answer: "Voltaire"
+  - id: rousseau-contrat-social-livre1-p9-q15
+    sentence: "« Quand Nuñez Balbao prenait sur le rivage possession de la mer du sud et de toute l'Amérique méridionale __au nom de la couronne de__ ___ » (I, 9, § 4)."
+    answer: "Castille"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q16
+    sentence: "« le Roi catholique n'avait tout d'un coup qu'à prendre __de son__ ___ __possession de tout l'univers__ » (I, 9, § 4)."
+    answer: "cabinet"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q17
+    sentence: "« Comment un homme ou un peuple peut-il s'emparer d'un territoire immense et en priver tout le genre humain autrement que par __une__ ___ » (I, 9, § 4) ?"
+    answer: "usurpation punissable"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q18
+    sentence: "« comment le droit de souveraineté s'étendant des sujets au terrain qu'ils occupent devient à la fois ___ » (I, 9, § 5)."
+    answer: "réel et personnel"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q19
+    sentence: "« Ceux d'aujourd'hui s'appellent plus habilement rois de France, d'Espagne, d'Angleterre etc. **En tenant ainsi le terrain**, __ils sont bien sûrs d'en tenir les__ ___ » (I, 9, § 5)."
+    answer: "habitants"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q20
+    sentence: "La communauté, en acceptant les biens des particuliers, « ne fait que leur en assurer la légitime possession, __changer l'__ ___ __en un véritable droit__ » (I, 9, § 6)."
+    answer: "usurpation"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q21
+    sentence: "« Alors **les possesseurs** __étant considérés comme__ ___ __du bien public__ » (I, 9, § 6)."
+    answer: "dépositaires"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q22
+    sentence: "« par une cession avantageuse au public et plus encore à eux-mêmes, ils ont, pour ainsi dire, __acquis tout ce qu'ils ont__ ___ » (I, 9, § 6)."
+    answer: "donné"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q23
+    sentence: "Sans la subordination du droit des particuliers à celui de la communauté, « il n'y aurait __ni__ ___ __dans le lien social__, ni force réelle dans l'exercice de la Souveraineté » (I, 9, § 7)."
+    answer: "solidité"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q24
+    sentence: "« Je terminerai ce chapitre et ce livre par une remarque __qui doit servir de base à__ ___ » (I, 9, § 8)."
+    answer: "tout le système social"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q25
+    sentence: "« le pacte fondamental substitue au contraire une égalité morale et légitime __à ce que la nature avait pu mettre d'inégalité__ ___ __entre les hommes__ » (I, 9, § 8)."
+    answer: "physique"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q26
+    sentence: "« et que, pouvant être inégaux __en force ou en__ ___, ils deviennent tous égaux par convention et de droit » (I, 9, § 8)."
+    answer: "génie"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-c3
+    sentence: "__La remarque qui clôt le livre I__ : « ___ »."
+    answer: "au lieu de détruire l'égalité naturelle, le pacte fondamental substitue au contraire une égalité morale et légitime à ce que la nature avait pu mettre d'inégalité physique entre les hommes, et que, pouvant être inégaux en force ou en génie, ils deviennent tous égaux par convention et de droit"
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-c4
+    sentence: "« le pacte fondamental substitue au contraire une égalité morale et légitime à ce que la nature avait pu mettre d'inégalité physique entre les hommes [...] » : __ce passage du *Contrat social* se lit en__ ___."
+    answer: "I, 9"
+    alt: ["I 9", "livre I, chapitre 9", "livre I chapitre 9", "I, 9, §", "chapitre 9"]
+    citation: true
+  - id: rousseau-contrat-social-livre1-p9-q27
+    sentence: "L'égalité « par convention et de droit » est double : égalité **devant la loi**, les mêmes lois valant pour tous les sujets, et égalité des citoyens qui ___."
+    answer: "font la loi"
+  - id: rousseau-contrat-social-livre1-p9-q27b
+    sentence: "L'égalité « par convention et de droit » est double : égalité ___, les mêmes lois valant pour tous les sujets, et égalité des citoyens qui font la loi."
+    answer: "devant la loi"
