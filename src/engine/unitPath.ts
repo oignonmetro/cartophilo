@@ -1,7 +1,7 @@
 import type { ItemLocation } from '@/content/course'
-import { itemsOfUnit, lessonCountLabel } from '@/content/course'
+import { itemsOfLesson, itemsOfUnit, lessonCountLabel } from '@/content/course'
 import type { Lesson, PracticeItem, Unit } from '@/content/schema'
-import { dueCards, isFragile, type CardState } from './srs'
+import { createCard, dueCards, isFragile, type CardState } from './srs'
 import { levelOf, type LessonProgressMap } from './progress'
 
 /**
@@ -250,6 +250,31 @@ export function consolidationEntries(
   return [...due, ...rest]
     .slice(0, options.limit)
     .map((card) => ({ card, item: itemsById.get(card.itemId)!.item }))
+}
+
+/**
+ * Éléments d'une unité dont le savoir n'a jamais été testé (aucune réponse,
+ * juste ou fausse), pris dans les leçons déjà faites : le plus souvent des
+ * cartes ajoutées par une mise à jour après le passage de leur leçon. Les
+ * étapes de l'unité (révision, entraînement, approfondissement, séance finale)
+ * les servent avant tout le reste, sans quoi rien ne les ferait revenir : la
+ * révision espacée ne connaît que les cartes déjà répondues.
+ *
+ * Une leçon pas encore faite garde ses cartes, elle les fera découvrir ; un
+ * élément remis à plus tard attend son rattrapage. Dans l'ordre de l'unité.
+ */
+export function untestedEntries(
+  unit: Unit,
+  progress: LessonProgressMap,
+  cards: Record<string, CardState>,
+  deferred: Record<string, number>,
+  now: number,
+): ConsolidationEntry[] {
+  return unit.lessons
+    .filter((lesson) => levelOf(progress, lesson.id) >= 1)
+    .flatMap((lesson) => itemsOfLesson(lesson, unit))
+    .filter((item) => !(item.id in deferred) && (cards[item.id]?.lastReviewed ?? null) === null)
+    .map((item) => ({ card: createCard(item.id, now), item }))
 }
 
 /** Nombre de rechutes à partir duquel une carte entre dans la séance finale. */

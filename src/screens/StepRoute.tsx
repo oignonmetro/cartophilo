@@ -16,8 +16,10 @@ import {
   consolidationEntries,
   deferredOfUnit,
   finalEntries,
+  FINAL_LIMIT,
   nextNodeAfter,
   stepKey,
+  untestedEntries,
   type ConsolidationEntry,
 } from '@/engine/unitPath'
 import { useProgress } from '@/store/progressStore'
@@ -81,19 +83,32 @@ function StepSession({ unitId, stepId }: { unitId: string; stepId: string }) {
   const [entries] = useState<ConsolidationEntry[]>(() => {
     if (!unit || !node || node.kind === 'lesson' || node.kind === 'catchup') return []
     const unitItemIds = itemsOfUnit(unit).map((item) => item.id)
-    const { cards: allCards, deferred } = useProgress.getState()
+    const { cards: allCards, deferred, lessons } = useProgress.getState()
     const cards = withoutDeferred(allCards[course.id] ?? {}, deferred[course.id] ?? {})
-    // La séance finale ne reprend que les cartes qui ont rechuté plusieurs
-    // fois, les plus fragiles d'abord (voir `finalEntries`).
-    if (node.kind === 'final') return finalEntries(cards, itemsById, unitItemIds)
-    return consolidationEntries(cards, itemsById, {
+    const now = Date.now()
+    // Ce qui n'a jamais été testé dans l'unité passe avant tout le reste
+    // (voir `untestedEntries`).
+    const untested = untestedEntries(
+      unit,
+      lessons[course.id] ?? {},
+      allCards[course.id] ?? {},
+      deferred[course.id] ?? {},
+      now,
+    )
+    // La séance finale ne complète qu'avec les cartes qui ont rechuté
+    // plusieurs fois, les plus fragiles d'abord (voir `finalEntries`).
+    if (node.kind === 'final') {
+      return [...untested, ...finalEntries(cards, itemsById, unitItemIds)].slice(0, FINAL_LIMIT)
+    }
+    const tested = consolidationEntries(cards, itemsById, {
       // Seul l'entraînement sort de l'unité : c'est là qu'on va chercher ce
       // qui a été appris ailleurs et qui redemande du travail.
       scope: node.kind === 'workout' ? 'course' : 'unit',
       unitItemIds,
-      now: Date.now(),
+      now,
       limit: STEP_LIMIT,
     })
+    return [...untested, ...tested].slice(0, STEP_LIMIT)
   })
 
   const exercises = useMemo(() => {
@@ -160,7 +175,7 @@ function StepSession({ unitId, stepId }: { unitId: string; stepId: string }) {
         <h1 className="text-2xl font-black">Rien à travailler</h1>
         <p className="max-w-xs text-sm text-ink-soft">
           {node.kind === 'final'
-            ? "Aucune carte de cette unité n'a rechuté plusieurs fois : il n'y a rien à reprendre dans ce bilan. Vous pouvez le valider."
+            ? "Aucune carte de cette unité n'attend d'être testée ni n'a rechuté plusieurs fois : il n'y a rien à reprendre dans ce bilan. Vous pouvez le valider."
             : "Cette étape reprend ce que vous avez déjà rencontré. Faites d'abord les leçons qui la précèdent, ou passez cette étape si elles ont été sautées."}
         </p>
         <div className="flex gap-3">

@@ -544,6 +544,15 @@ describe('session de révision', () => {
     expect(covered.size).toBeGreaterThanOrEqual(4)
   })
 
+  it('ouvre la séance sur les cartes jamais testées', () => {
+    const mixed = entries([{ lastReviewed: T0 }, {}, { lastReviewed: T0 }, {}])
+    const untested = [LESSON[1].id, LESSON[3].id]
+    for (let seed = 0; seed < 10; seed += 1) {
+      const first = buildReviewSession(mixed, seed).slice(0, 2)
+      expect(first.flatMap((exercise) => itemIdsOf(exercise)).sort()).toEqual([...untested].sort())
+    }
+  })
+
   it('demande la production libre sur les cartes solides', () => {
     const solid = entries([
       { step: null, interval: 40 },

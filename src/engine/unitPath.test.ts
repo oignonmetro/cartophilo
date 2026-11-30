@@ -16,6 +16,7 @@ import {
   sectionRank,
   solidity,
   stepKey,
+  untestedEntries,
 } from './unitPath'
 
 function vocab(id: string): Vocab {
@@ -254,6 +255,25 @@ describe('sélection des éléments à consolider', () => {
   it('respecte le plafond', () => {
     const cards = Object.fromEntries(unitItemIds.map((id) => [id, card(id, { due: now - DAY })]))
     expect(consolidationEntries(cards, itemsById, { scope: 'unit', unitItemIds, now, limit: 2 })).toHaveLength(2)
+  })
+})
+
+describe('éléments jamais testés', () => {
+  const answered = (itemId: string): CardState => ({ ...createCard(itemId, 0), lastReviewed: 1 })
+  const ids = (entries: ReturnType<typeof untestedEntries>) => entries.map((entry) => entry.item.id)
+  const allDone = { 'v1-l1': done, 'v1-l2': done, 'v1-l3': done }
+
+  it('retient ce qui n’a ni carte ni réponse, dans l’ordre de l’unité', () => {
+    const cards = { 'v1-w1': createCard('v1-w1', 0), 'v1-w2': answered('v1-w2') }
+    expect(ids(untestedEntries(U3, allDone, cards, {}, 0))).toEqual(['v1-w1', 'v1-w3'])
+  })
+
+  it('laisse leurs cartes aux leçons pas encore faites', () => {
+    expect(ids(untestedEntries(U3, { 'v1-l2': done }, {}, {}, 0))).toEqual(['v1-w2'])
+  })
+
+  it('laisse au rattrapage ce qui a été remis à plus tard', () => {
+    expect(ids(untestedEntries(U3, allDone, {}, { 'v1-w2': 1 }, 0))).toEqual(['v1-w1', 'v1-w3'])
   })
 })
 

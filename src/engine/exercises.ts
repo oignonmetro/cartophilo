@@ -2729,7 +2729,11 @@ function buildMixedSession(
 
   const count = vocabPool.length >= MATCH_SIZE ? 1 : 0
   const rounds = matchRounds(vocabPool, count, rng, rampEndingAtMax(count), canSpeak)
-  return [...shuffle(exercises, rng), ...rounds]
+  // Les éléments jamais testés (voir `untestedEntries`) ouvrent la séance :
+  // quittée en route, elle les aura au moins interrogés.
+  const untested = new Set(exercises.filter((_, index) => entries[index]!.card.lastReviewed === null))
+  const ordered = shuffle(exercises, rng).sort((a, b) => Number(untested.has(b)) - Number(untested.has(a)))
+  return [...ordered, ...rounds]
 }
 
 /**

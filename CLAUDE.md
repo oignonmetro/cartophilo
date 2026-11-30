@@ -188,6 +188,12 @@ pas seulement Glossaire et Repérage.
   unité (nœud `catchup` de `unitPath.ts`, juste avant la séance finale,
   qu'il retient ; `buildCatchupSession`). Le rattrapage s'ouvre à tout
   moment depuis la carte de l'unité, et une bonne réponse lève le report.
+- Cartes jamais testées (2026-11-30) : dans les étapes d'une unité
+  (révision, entraînement, approfondissement, séance finale), les cartes
+  sans aucune réponse, juste ou fausse, des leçons déjà faites (ajoutées par
+  une mise à jour, le plus souvent) passent avant toutes les autres
+  (`untestedEntries`, `unitPath.ts`). La révision générale (« Réviser ») ne
+  sert toujours que les cartes échues.
 - Parenthèse (2026-11-23) : des leçons consécutives d'une unité qui portent
   la même clé `aside:` (ainsi `aside: parmenide` sur `platon-idees-i1b`,
   `i1d`, `i1c`) forment une parenthèse. Dans leur séance, rappel compris,
