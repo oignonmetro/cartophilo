@@ -495,8 +495,8 @@ function RuleBody({ rule }: { rule: NoteRule }) {
  * s'affiche en italique, convention typographique classique pour un mot
  * étranger au milieu d'une phrase française.
  */
-export function Rich({ text }: { text: string }) {
-  return <Spans spans={parseInline(text)} />
+export function Rich({ text, highlight }: { text: string; highlight?: boolean }) {
+  return <Spans spans={parseInline(text)} highlight={highlight} />
 }
 
 /**
@@ -643,7 +643,18 @@ function withGaps(text: string, gaps: GapSlots | undefined): ReactNode {
  * parent — la couleur ne se voit sur le texte en gras que si on la lui
  * passe explicitement.
  */
-function Spans({ spans, colorClass, gaps }: { spans: Inline[]; colorClass?: string; gaps?: GapSlots }) {
+function Spans({
+  spans,
+  colorClass,
+  gaps,
+  highlight,
+}: {
+  spans: Inline[]
+  colorClass?: string
+  gaps?: GapSlots
+  /** Dans un texte cité, le marqueur de couleur surligne au lieu de teinter les lettres (voir `PassageText`). */
+  highlight?: boolean
+}) {
   return (
     <>
       {spans.map((span, index) => {
@@ -651,19 +662,19 @@ function Spans({ spans, colorClass, gaps }: { spans: Inline[]; colorClass?: stri
           case 'strong':
             return (
               <strong key={index} className={`font-black ${colorClass ?? 'text-ink'}`}>
-                <Spans spans={span.children} colorClass={colorClass} gaps={gaps} />
+                <Spans spans={span.children} colorClass={colorClass} gaps={gaps} highlight={highlight} />
               </strong>
             )
           case 'em':
             return (
               <em key={index} className="italic">
-                <Spans spans={span.children} colorClass={colorClass} gaps={gaps} />
+                <Spans spans={span.children} colorClass={colorClass} gaps={gaps} highlight={highlight} />
               </em>
             )
           case 'underline':
             return (
               <span key={index} className="font-bold underline decoration-2 underline-offset-[3px]">
-                <Spans spans={span.children} colorClass={colorClass} gaps={gaps} />
+                <Spans spans={span.children} colorClass={colorClass} gaps={gaps} highlight={highlight} />
               </span>
             )
           case 'form':
@@ -673,6 +684,13 @@ function Spans({ spans, colorClass, gaps }: { spans: Inline[]; colorClass?: stri
               </em>
             )
           case 'color': {
+            if (highlight) {
+              return (
+                <mark key={index} data-hl={span.color} className="hl">
+                  <Spans spans={span.children} gaps={gaps} highlight />
+                </mark>
+              )
+            }
             const tint = INLINE_COLORS[span.color]
             const quote = span.color === 'teal' ? quoteEdges(span.children) : null
             if (quote) {

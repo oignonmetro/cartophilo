@@ -5,6 +5,8 @@
  * de la leçon suivante. Sans React ni réseau, pour rester testables.
  */
 
+import { hasHighlights, strippedOffset, stripHighlights } from '@/content/highlights'
+
 const GAP = '___'
 
 /** Remplit les trous d'une phrase, dans l'ordre, avec les réponses séparées par « ; ». */
@@ -70,7 +72,8 @@ export function sentenceBounds(text: string, start: number, end: number): { star
 /**
  * Une carte-citation trouée sur la sélection : la phrase qui la contient (ou
  * tout le paragraphe), entre guillemets français, la sélection remplacée par
- * `___`. `null` si la sélection est vide.
+ * `___`. `null` si la sélection est vide. Les surlignages du paragraphe ne
+ * passent pas dans la carte : un trou les couperait, et la carte cite les mots.
  */
 export function citationCardFromSelection(
   text: string,
@@ -78,6 +81,9 @@ export function citationCardFromSelection(
   end: number,
   scope: 'sentence' | 'paragraph',
 ): { sentence: string; answer: string } | null {
+  if (hasHighlights(text)) {
+    return citationCardFromSelection(stripHighlights(text), strippedOffset(text, start), strippedOffset(text, end), scope)
+  }
   const answer = text.slice(start, end).trim()
   if (!answer) return null
   // Les espaces sélectionnés en bord de sélection restent dans la phrase.

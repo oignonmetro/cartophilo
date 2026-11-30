@@ -177,6 +177,11 @@
   --radius-blob: 1.75rem;
 }
 
+/* La part de la teinte dans le fond d'un surlignage (voir `.hl`). */
+:root {
+  --hl-strength: 42%;
+}
+
 /*
  * Thème sombre : mêmes variables, valeurs inversées — tout le reste de la
  * feuille les lit par `var(...)`, rien d'autre à changer. Les teintes vives
@@ -198,6 +203,7 @@
     --color-cream: #1b1a2b;
     --color-paper: #262540;
     --color-line: #38364f;
+    --hl-strength: 36%;
   }
 }
 
@@ -208,6 +214,7 @@
   --color-cream: #1b1a2b;
   --color-paper: #262540;
   --color-line: #38364f;
+  --hl-strength: 36%;
 }
 
 @layer base {
@@ -319,6 +326,30 @@ table[data-compact] :is(th, td) {
 table[data-squeezed] :is(th, td) {
   overflow-wrap: anywhere;
 }
+
+/*
+ * Surlignage d'un texte étudié (`{couleur}…{/couleur}` dans `passage.text`,
+ * voir `PassageText` et le surligneur de l'éditeur) : un fond transparent sous
+ * l'encre du texte, qui reste lisible sur papier clair comme sur fond sombre.
+ */
+.hl {
+  background-color: color-mix(in srgb, var(--hl) var(--hl-strength), transparent);
+  color: inherit;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+[data-hl='teal'] { --hl: var(--color-teal); }
+[data-hl='violet'] { --hl: var(--color-violet); }
+[data-hl='coral'] { --hl: var(--color-coral); }
+[data-hl='amber'] { --hl: var(--color-amber); }
+[data-hl='sky'] { --hl: var(--color-sky); }
+[data-hl='yellow'] { --hl: var(--color-yellow); }
+[data-hl='green'] { --hl: var(--color-green); }
+[data-hl='red'] { --hl: var(--color-red); }
+[data-hl='pink'] { --hl: var(--color-pink); }
+[data-hl='plum'] { --hl: var(--color-plum); }
+[data-hl='blue'] { --hl: var(--color-blue); }
 
 /*
  * Dans le rappel rouvert pendant un exercice (voir `RappelSheet`) : le passage

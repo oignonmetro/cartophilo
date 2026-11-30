@@ -66,6 +66,17 @@ s'affichent partout où le texte est lu. Dans l'éditeur, l'onglet Texte a les
 boutons G, I, S (ou Ctrl+B, Ctrl+I, Ctrl+U) sur la sélection ; un second appui
 retire le marqueur.
 
+**Surligner le texte cité** : le marqueur de couleur des rappels,
+`{amber}…{/amber}`, s'écrit dans `text` et s'y lit comme un coup de
+surligneur (un fond teinté sous les mots), partout où le texte est montré :
+leçon, extraits d'un rappel fragment par fragment, « Revoir le rappel »,
+« Lire le texte ». Il ne traverse jamais une ligne vide (un marqueur par
+alinéa), et `npm run content:check` refuse un marqueur jamais fermé. Il se
+pose dans l'éditeur, sans rien taper (voir « Dans l'éditeur visuel »). Les
+cartes n'en portent pas : leurs phrases citent les mots seuls. **Les
+surlignages sont ceux de l'utilisateur** : une réécriture de l'unité les
+reporte, comme ses autres mises en relief, et on n'en ajoute pas de soi-même.
+
 **« Ouverture » et « prolongement » sont réservés aux élargissements** à
 propos de l'ensemble du texte, hors de l'extrait. Le dernier paragraphe de
 l'extrait ne s'appelle jamais ainsi, ni dans son libellé, ni dans son titre, ni
@@ -309,6 +320,16 @@ sélectionne le morceau à faire retrouver et « Trouer dans sa phrase » (ou
 l'onglet Exercices, chaque carte porte son genre (citation ou explication) et
 son repère de fragment, et « Trier : citations d'abord » regroupe les
 cartes-explication en fin de leçon.
+
+**Le surligneur** est au-dessus du texte, en tête de l'onglet Rappel comme
+dans l'aperçu de l'onglet Texte : on choisit un feutre (jaune d'office, retenu
+d'une fois sur l'autre), puis on glisse sur les mots, à la souris ou au
+doigt ; le trait se pose au relâchement, par mots entiers. Repasser avec la
+même couleur l'efface, toucher un surlignage le retire tout entier, la gomme
+n'efface que ce sur quoi on glisse, et ↶ annule le dernier trait. Au doigt, le
+trait part le long de la ligne, un glissement vertical faisant défiler la
+page. Un second appui sur le feutre en main le repose : le texte se
+sélectionne alors comme d'ordinaire. Il s'enregistre avec la leçon.
 
 Pour une longue liste déjà écrite (au format Quizlet décrit plus haut),
 « ⇪ Importer une liste… » sous l'unité découpe la liste en leçons d'après les

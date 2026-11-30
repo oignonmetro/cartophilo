@@ -1,8 +1,8 @@
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { TONES } from '@/components/session/RuleNote'
-import { PassageText } from '@/components/PassageText'
 import { ImportSplitDialog, type ImportTarget } from './ImportSplitDialog'
 import { PassageEditor } from './PassageEditor'
+import { PassageHighlighter } from './PassageHighlighter'
 import { lessonTables } from '@/content/course'
 import { tableExercises } from '@/engine/exercises'
 import { createRng } from '@/engine/rng'
@@ -1002,7 +1002,11 @@ export default function ContentEditorScreen() {
                 </header>
                 {passage?.text.trim() && (
                   <>
-                    <PassageText text={passage.text} />
+                    <PassageHighlighter
+                      key={`${selection.unit}:${selection.lesson}`}
+                      text={passage.text}
+                      onChange={(text) => setPassage({ ...passage, text })}
+                    />
                     <p className={`text-xs font-black tracking-widest uppercase ${tone.eyebrow}`}>Explication</p>
                   </>
                 )}

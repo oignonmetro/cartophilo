@@ -16,6 +16,7 @@ import type {
 import { GAP, type TableExerciseChoice } from '@/content/schema'
 import { isCitation, isPassageLesson, itemsOfLesson, itemsOfUnit, lessonTables, type LessonTable } from '@/content/course'
 import { findVocabGap, type TermSplit } from '@/content/text'
+import { highlightExcerpts } from '@/content/highlights'
 import { fragmentNoteSections, plainInline, splitNoteSections, type NoteTableBlock } from '@/content/notes'
 import {
   findNode,
@@ -1523,7 +1524,10 @@ function buildPassageSession(
         topic: 'grammar',
         passage: {
           label: `${lesson.passage.label} · ${range}/${total}`,
-          text: covered.filter((text) => text !== undefined).join(' '),
+          text: highlightExcerpts(
+            lesson.passage.text,
+            covered.filter((text) => text !== undefined),
+          ),
           source: lesson.passage.source,
         },
         fragment: `${range}/${total}`,

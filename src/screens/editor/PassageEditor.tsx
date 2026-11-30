@@ -1,7 +1,8 @@
 import { useRef, useState } from "react";
-import { PassageText } from "@/components/PassageText";
+import { stripHighlights } from "@/content/highlights";
 import { isTextlessPassageLabel } from "@/content/schema";
 import { inputClass } from "./Modal";
+import { PassageHighlighter } from "./PassageHighlighter";
 import { citationCardFromSelection, isCitation } from "./textUnit";
 import type { PassageDTO, PointDTO } from "./types";
 
@@ -125,7 +126,9 @@ export function PassageEditor({
   }
 
   const selected = selection
-    ? passage.text.slice(selection.start, selection.end).trim()
+    ? stripHighlights(
+        passage.text.slice(selection.start, selection.end),
+      ).trim()
     : "";
 
   return (
@@ -343,7 +346,10 @@ export function PassageEditor({
             {textless ? passage.label : `Le texte · ${passage.label || "…"}`}
           </p>
           {!textless && passage.text.trim() ? (
-            <PassageText text={passage.text} />
+            <PassageHighlighter
+              text={passage.text}
+              onChange={(text) => onChange({ ...passage, text })}
+            />
           ) : (
             <p className="text-sm text-ink-faint">
               {textless ? "Pas de texte cité." : "Le texte apparaîtra ici."}

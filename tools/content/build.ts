@@ -66,6 +66,7 @@ import {
   unitsOf as unitsOfCourse,
 } from '../../src/content/course.ts'
 import { lostInRewrite } from '../../src/screens/editor/richNotes.ts'
+import { brokenHighlight } from '../../src/content/highlights.ts'
 import {
   alphabetGatingRemarks,
   conjugationVerbRemarks,
@@ -161,9 +162,16 @@ function formatIssues(error: z.ZodError): string {
  * échouer les tests, donc la CI : on le signale ici, avant de pousser.
  */
 function checkNotesRewrite(file: string, raw: unknown, problems: string[]) {
-  const lessons = (raw as { lessons?: { id?: string; notes?: unknown }[] } | null)?.lessons
+  const lessons = (raw as { lessons?: { id?: string; notes?: unknown; passage?: { text?: unknown } }[] } | null)?.lessons
   if (!Array.isArray(lessons)) return
   for (const lesson of lessons) {
+    const text = lesson?.passage?.text
+    const broken = typeof text === 'string' ? brokenHighlight(text) : null
+    if (broken !== null) {
+      problems.push(
+        `${file}\n    leçon "${lesson.id}" : surlignage du texte cité mal formé (un {couleur} jamais fermé, ou à cheval sur deux alinéas) :\n    ${broken}`,
+      )
+    }
     if (typeof lesson?.notes !== 'string') continue
     const lost = lostInRewrite(lesson.notes)
     if (lost === null) continue
