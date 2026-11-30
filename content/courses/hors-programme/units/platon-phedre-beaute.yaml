@@ -1,5 +1,7 @@
 # Unité de texte (voir content/textes.md) : Platon, Phèdre, 249d-250c,
-# traduction L. Brisson (GF). Découpage seul : rappels et cartes à écrire.
+# traduction L. Brisson (GF). Rappels écrits d'après l'analyse du texte et le
+# notebook NotebookLM « Platon, le Phédon et le Phèdre » (Hackforth, Nicholson,
+# Price, D. Scott), recoupé ; les rappels sont à relire.
 # Deux coquilles de l'édition corrigées dans le passage (245c-250c) : « excède
 # pas » (246a), point-virgule avant « à la septième » (248e).
 
@@ -11,66 +13,714 @@ color: "green"
 group: "Platon : le Phèdre"
 depth: "normale"
 lessons:
+- id: "platon-phedre-beaute-i1"
+  title: "Le passage, sa place et son plan"
+  notes: |-
+    **La palinodie revient à ce qu'elle voulait prouver** : {coral}la folie amoureuse est un bien{/coral}. Le détour par la nature de l'âme, sa chute et la réminiscence permet maintenant de dire {amber}**pourquoi la vue d'un beau visage peut mettre un homme hors de lui**{/amber}.
+
+    | Mouvement | Lieu | Ce qui s'y joue |
+    | définir la quatrième folie | 249d-e | Voir la beauté d'ici-bas rappelle la vraie, donne des ailes et fait passer pour fou, ce qui est la meilleure des possessions divines. |
+    | mesurer la difficulté du souvenir | 249e-250a | Toute âme humaine a vu l'être, mais peu s'en souviennent assez, et celles-là sont bouleversées sans comprendre. |
+    | opposer les autres réalités à la beauté | 250b-c | La justice et la sagesse n'ont pas d'éclat ici-bas, tandis que la beauté resplendissait dans la vision pure d'avant le corps. |
+
+    **La question.** {amber}Pourquoi la beauté, plutôt que la justice ou la sagesse, réveille-t-elle le souvenir de ce que l'âme a vu ?{/amber}
+
+    {coral}**La beauté d'ici-bas est l'occasion privilégiée du ressouvenir, et le trouble qu'elle cause est une possession divine.**{/coral}
+
+    __Comment un trouble où l'on ne se possède plus peut-il être un chemin de connaissance ?__
+
+    ! L'amour n'est {red}pas loué comme plaisir{/red} : il l'est comme {green}retour de l'âme vers ce qu'elle a contemplé{/green}.
+  passage:
+    label: "Introduction"
+  points:
+  - id: "platon-phedre-beaute-i1-1"
+    sentence: "En 249d, la palinodie revient à la quatrième forme de ___."
+    answer: "folie"
+    alt: []
+  - id: "platon-phedre-beaute-i1-2"
+    sentence: "La quatrième folie est celle que réveille la vue de la ___ __d'ici-bas__."
+    answer: "beauté"
+    alt: []
+  - id: "platon-phedre-beaute-i1-3"
+    sentence: "La thèse du passage est que la beauté d'ici-bas est l'occasion privilégiée du ___."
+    answer: "ressouvenir"
+    alt: ["réminiscence", "souvenir"]
+  - id: "platon-phedre-beaute-i1-4"
+    sentence: "Le trouble amoureux est présenté comme une ___, __et non comme un simple plaisir__."
+    answer: "possession divine"
+    alt: []
 - id: "platon-phedre-beaute-p14"
-  title: "Comme l'oiseau, regarder vers le haut"
-  notes: ""
+  title: "La quatrième folie, la meilleure des possessions divines"
+  notes: |-
+    {coral}**Qui voit ici la beauté et se souvient de la vraie prend des ailes, regarde vers le haut et paraît fou : c'est la meilleure des possessions divines.**{/coral}
+
+    **Pourquoi « voilà donc où en vient tout ce discours » ?** Socrate rassemble le détour ouvert avec l'examen de l'âme : {amber}il fallait des ailes, une chute et un souvenir pour expliquer l'amour{/amber}.
+
+    **La folie se décrit par étapes.**
+
+    1. voir {violet}la beauté d'ici-bas{/violet} ;
+    2. se remémorer {violet}la vraie{/violet} ;
+    3. prendre des ailes et désirer s'envoler ;
+    4. {red}ne pas y parvenir{/red} ;
+    5. porter le regard vers le haut et négliger les choses d'ici-bas.
+
+    **Pourquoi « comme l'oiseau » ?** {yellow}L'oiseau qui ne peut encore voler lève la tête vers le ciel{/yellow} : le désir est là, la force manque. __L'amoureux est entre deux mondes__, et cet entre-deux se voit de dehors comme {red}un dérangement{/red}.
+
+    **Pourquoi la meilleure ?** La possession est {violet}divine{/violet}, et la quatrième {green}résulte des causes les meilleures{/green} : elle naît du souvenir des réalités. Elle profite {amber}à celui qui l'éprouve{/amber} et {amber}à celui qui y est associé{/amber}, l'aimé. {coral}La thèse de la palinodie est atteinte{/coral} : l'amoureux n'est pas celui qu'il faut fuir.
+
+    **Que devient le nom d'amoureux ?** __C'est parce qu'il a part à cette folie__ que celui qui aime les beaux garçons est appelé « amoureux du beau » : l'amour se définit par {green}ce qu'il vise à travers un corps{/green}.
+
+    ! L'oiseau ne {red}s'envole pas encore{/red} : la beauté d'ici-bas met en mouvement, elle {green}n'achève pas le retour{/green}.
   passage:
     label: "249d-e"
     part: "La quatrième folie"
     text: |-
       Voilà donc où en vient tout ce discours sur la quatrième forme de folie : dans ce cas, quand, en voyant la beauté d'ici-bas et en se remémorant la vraie (beauté), on prend des ailes et que, pourvu de ces ailes, on éprouve un vif désir de s'envoler sans y arriver, quand, comme l'oiseau, on porte son regard vers le haut et qu'on néglige les choses d'ici-bas, on a ce qu'il faut pour se faire accuser de folie.
-  points: []
-- id: "platon-phedre-beaute-p14b"
-  title: "La meilleure des possessions divines"
-  notes: ""
-  passage:
-    label: "249d-e"
-    part: "La quatrième folie"
-    text: |-
+
       Conclusion : de toutes les formes de possession divine, la quatrième est la meilleure et résulte des causes les meilleures, aussi bien pour celui qui l'éprouve lui-même que pour celui qui y est associé ; et c'est parce qu'il a part à cette forme de folie que celui qui aime les beaux garçons est appelé “amoureux du beau”.
-  points: []
+  points:
+  - id: "platon-phedre-beaute-p14-1"
+    fragment: "1/2"
+    sentence: "« Voilà donc où en vient tout ce discours sur ___ : dans ce cas, quand, en voyant la beauté d'ici-bas et en se remémorant la vraie (beauté), on prend des ailes et que, pourvu de ces ailes, on éprouve un vif désir de s'envoler sans y arriver, quand, comme l'oiseau, on porte son regard vers le haut et qu'on néglige les choses d'ici-bas, on a ce qu'il faut pour se faire accuser de folie. »"
+    answer: "la quatrième forme de folie"
+    alt: []
+  - id: "platon-phedre-beaute-p14-2"
+    fragment: "1/2"
+    sentence: "« Voilà donc où en vient tout ce discours sur la quatrième forme de folie : dans ce cas, quand, en voyant la beauté d'ici-bas et en se remémorant la vraie (beauté), on prend des ailes et que, ___, on éprouve un vif désir de s'envoler sans y arriver, quand, comme l'oiseau, on porte son regard vers le haut et qu'on néglige les choses d'ici-bas, on a ce qu'il faut pour se faire accuser de folie. »"
+    answer: "pourvu de ces ailes"
+    alt: []
+  - id: "platon-phedre-beaute-p14-3"
+    fragment: "1/2"
+    sentence: "« Voilà donc où en vient tout ce discours sur la quatrième forme de folie : dans ce cas, quand, en voyant la beauté d'ici-bas et en se remémorant la vraie (beauté), on prend des ailes et que, pourvu de ces ailes, on éprouve ___ sans y arriver, quand, comme l'oiseau, on porte son regard vers le haut et qu'on néglige les choses d'ici-bas, on a ce qu'il faut pour se faire accuser de folie. »"
+    answer: "un vif désir de s'envoler"
+    alt: []
+  - id: "platon-phedre-beaute-p14-4"
+    fragment: "1/2"
+    sentence: "« Voilà donc où en vient tout ce discours sur la quatrième forme de folie : dans ce cas, quand, en voyant la beauté d'ici-bas et en se remémorant la vraie (beauté), on prend des ailes et que, pourvu de ces ailes, on éprouve un vif désir de s'envoler sans y arriver, quand, comme l'oiseau, ___ et qu'on néglige les choses d'ici-bas, on a ce qu'il faut pour se faire accuser de folie. »"
+    answer: "on porte son regard vers le haut"
+    alt: []
+  - id: "platon-phedre-beaute-p14-5"
+    fragment: "1/2"
+    sentence: "« Voilà donc où en vient tout ce discours sur la quatrième forme de folie : dans ce cas, quand, en voyant la beauté d'ici-bas et en se remémorant la vraie (beauté), on prend des ailes et que, pourvu de ces ailes, on éprouve un vif désir de s'envoler sans y arriver, ___, on a ce qu'il faut pour se faire accuser de folie. »"
+    answer: "quand, comme l'oiseau, on porte son regard vers le haut et qu'on néglige les choses d'ici-bas"
+    alt: []
+  - id: "platon-phedre-beaute-p14-6"
+    fragment: "1/2"
+    sentence: "« Voilà donc où en vient tout ce discours sur la quatrième forme de folie : dans ce cas, quand, en voyant ___ et en se remémorant la vraie (beauté), on prend des ailes et que, pourvu de ces ailes, on éprouve un vif désir de s'envoler sans y arriver, quand, comme l'oiseau, on porte son regard vers le haut et qu'on néglige les choses d'ici-bas, on a ce qu'il faut pour se faire accuser de folie. »"
+    answer: "la beauté d'ici-bas"
+    alt: []
+  - id: "platon-phedre-beaute-p14-7"
+    fragment: "1/2"
+    sentence: "« Voilà donc où en vient tout ce discours sur la quatrième forme de folie : dans ce cas, quand, en voyant la beauté d'ici-bas et ___ (beauté), on prend des ailes et que, pourvu de ces ailes, on éprouve un vif désir de s'envoler sans y arriver, quand, comme l'oiseau, on porte son regard vers le haut et qu'on néglige les choses d'ici-bas, on a ce qu'il faut pour se faire accuser de folie. »"
+    answer: "en se remémorant la vraie"
+    alt: []
+  - id: "platon-phedre-beaute-p14-8"
+    fragment: "1/2"
+    sentence: "« Voilà donc où en vient tout ce discours sur la quatrième forme de folie : dans ce cas, quand, en voyant la beauté d'ici-bas et en se remémorant la vraie (beauté), ___ et que, pourvu de ces ailes, on éprouve un vif désir de s'envoler sans y arriver, quand, comme l'oiseau, on porte son regard vers le haut et qu'on néglige les choses d'ici-bas, on a ce qu'il faut pour se faire accuser de folie. »"
+    answer: "on prend des ailes"
+    alt: []
+  - id: "platon-phedre-beaute-p14-9"
+    fragment: "1/2"
+    sentence: "« Voilà donc où en vient tout ce discours sur la quatrième forme de folie : dans ce cas, quand, en voyant la beauté d'ici-bas et en se remémorant la vraie (beauté), on prend des ailes et que, pourvu de ces ailes, on éprouve un vif désir de s'envoler ___, quand, comme l'oiseau, on porte son regard vers le haut et qu'on néglige les choses d'ici-bas, on a ce qu'il faut pour se faire accuser de folie. »"
+    answer: "sans y arriver"
+    alt: []
+  - id: "platon-phedre-beaute-p14-10"
+    fragment: "1/2"
+    sentence: "« Voilà donc où en vient tout ce discours sur la quatrième forme de folie : dans ce cas, quand, en voyant la beauté d'ici-bas et en se remémorant la vraie (beauté), on prend des ailes et que, pourvu de ces ailes, on éprouve un vif désir de s'envoler sans y arriver, quand, ___, on porte son regard vers le haut et qu'on néglige les choses d'ici-bas, on a ce qu'il faut pour se faire accuser de folie. »"
+    answer: "comme l'oiseau"
+    alt: []
+  - id: "platon-phedre-beaute-p14-11"
+    fragment: "1/2"
+    sentence: "« Voilà donc où en vient tout ce discours sur la quatrième forme de folie : dans ce cas, quand, en voyant la beauté d'ici-bas et en se remémorant la vraie (beauté), on prend des ailes et que, pourvu de ces ailes, on éprouve un vif désir de s'envoler sans y arriver, quand, comme l'oiseau, on porte son regard vers le haut et ___, on a ce qu'il faut pour se faire accuser de folie. »"
+    answer: "qu'on néglige les choses d'ici-bas"
+    alt: []
+  - id: "platon-phedre-beaute-p14-12"
+    fragment: "1/2"
+    sentence: "« Voilà donc où en vient tout ce discours sur la quatrième forme de folie : dans ce cas, quand, en voyant la beauté d'ici-bas et en se remémorant la vraie (beauté), on prend des ailes et que, pourvu de ces ailes, on éprouve un vif désir de s'envoler sans y arriver, quand, comme l'oiseau, on porte son regard vers le haut et qu'on néglige les choses d'ici-bas, on a ce qu'il faut pour ___. »"
+    answer: "se faire accuser de folie"
+    alt: []
+  - id: "platon-phedre-beaute-p14-13"
+    fragment: "1/2"
+    sentence: "« Voilà donc où en vient tout ce discours sur la quatrième forme de folie : dans ce cas, quand, ___ et que, pourvu de ces ailes, on éprouve un vif désir de s'envoler sans y arriver, quand, comme l'oiseau, on porte son regard vers le haut et qu'on néglige les choses d'ici-bas, on a ce qu'il faut pour se faire accuser de folie. »"
+    answer: "en voyant la beauté d'ici-bas et en se remémorant la vraie (beauté), on prend des ailes"
+    alt: []
+  - id: "platon-phedre-beaute-p14-14"
+    fragment: "2/2"
+    sentence: "« Conclusion : ___, la quatrième est la meilleure et résulte des causes les meilleures, aussi bien pour celui qui l'éprouve lui-même que pour celui qui y est associé ; et c'est parce qu'il a part à cette forme de folie que celui qui aime les beaux garçons est appelé “amoureux du beau”. »"
+    answer: "de toutes les formes de possession divine"
+    alt: []
+  - id: "platon-phedre-beaute-p14-15"
+    fragment: "2/2"
+    sentence: "« Conclusion : de toutes les formes de possession divine, la quatrième est la meilleure et résulte des causes les meilleures, aussi bien ___ que pour celui qui y est associé ; et c'est parce qu'il a part à cette forme de folie que celui qui aime les beaux garçons est appelé “amoureux du beau”. »"
+    answer: "pour celui qui l'éprouve lui-même"
+    alt: []
+  - id: "platon-phedre-beaute-p14-16"
+    fragment: "2/2"
+    sentence: "« Conclusion : de toutes les formes de possession divine, la quatrième est la meilleure et résulte des causes les meilleures, aussi bien pour celui qui l'éprouve lui-même que pour celui qui y est associé ; et c'est parce qu'il a part à cette forme de folie que ___ est appelé “amoureux du beau”. »"
+    answer: "celui qui aime les beaux garçons"
+    alt: []
+  - id: "platon-phedre-beaute-p14-17"
+    fragment: "2/2"
+    sentence: "« Conclusion : de toutes les formes de possession divine, la quatrième est la meilleure et résulte des causes les meilleures, ___ ; et c'est parce qu'il a part à cette forme de folie que celui qui aime les beaux garçons est appelé “amoureux du beau”. »"
+    answer: "aussi bien pour celui qui l'éprouve lui-même que pour celui qui y est associé"
+    alt: []
+  - id: "platon-phedre-beaute-p14-18"
+    fragment: "2/2"
+    sentence: "« Conclusion : de toutes les formes de possession divine, la quatrième ___ et résulte des causes les meilleures, aussi bien pour celui qui l'éprouve lui-même que pour celui qui y est associé ; et c'est parce qu'il a part à cette forme de folie que celui qui aime les beaux garçons est appelé “amoureux du beau”. »"
+    answer: "est la meilleure"
+    alt: []
+  - id: "platon-phedre-beaute-p14-19"
+    fragment: "2/2"
+    sentence: "« Conclusion : de toutes les formes de possession divine, la quatrième est la meilleure et résulte ___, aussi bien pour celui qui l'éprouve lui-même que pour celui qui y est associé ; et c'est parce qu'il a part à cette forme de folie que celui qui aime les beaux garçons est appelé “amoureux du beau”. »"
+    answer: "des causes les meilleures"
+    alt: []
+  - id: "platon-phedre-beaute-p14-20"
+    fragment: "2/2"
+    sentence: "« Conclusion : de toutes les formes de possession divine, la quatrième est la meilleure et résulte des causes les meilleures, aussi bien pour celui qui l'éprouve lui-même que pour ___ ; et c'est parce qu'il a part à cette forme de folie que celui qui aime les beaux garçons est appelé “amoureux du beau”. »"
+    answer: "celui qui y est associé"
+    alt: []
+  - id: "platon-phedre-beaute-p14-21"
+    fragment: "2/2"
+    sentence: "« Conclusion : de toutes les formes de possession divine, la quatrième est la meilleure et résulte des causes les meilleures, aussi bien pour celui qui l'éprouve lui-même que pour celui qui y est associé ; et c'est parce qu'il a part à cette forme de folie que celui qui aime les beaux garçons est appelé “___”. »"
+    answer: "amoureux du beau"
+    alt: []
+  - id: "platon-phedre-beaute-p14-22"
+    fragment: "2/2"
+    sentence: "« Conclusion : de toutes les formes de possession divine, ___, aussi bien pour celui qui l'éprouve lui-même que pour celui qui y est associé ; et c'est parce qu'il a part à cette forme de folie que celui qui aime les beaux garçons est appelé “amoureux du beau”. »"
+    answer: "la quatrième est la meilleure et résulte des causes les meilleures"
+    alt: []
+  - id: "platon-phedre-beaute-p14-23"
+    sentence: "Dans la quatrième folie, voir la beauté d'ici-bas fait se remémorer la ___ beauté."
+    answer: "vraie"
+    alt: []
+  - id: "platon-phedre-beaute-p14-24"
+    sentence: "Celui qu'elle saisit désire s'envoler sans y ___."
+    answer: "arriver"
+    alt: ["parvenir"]
+  - id: "platon-phedre-beaute-p14-25"
+    sentence: "Celui qu'elle saisit est comparé à l'___, __le regard porté vers le haut__."
+    answer: "oiseau"
+    alt: []
+  - id: "platon-phedre-beaute-p14-26"
+    sentence: "La **quatrième** forme de possession divine est dite la ___."
+    answer: "meilleure"
+    alt: []
+  - id: "platon-phedre-beaute-p14-27"
+    sentence: "La quatrième folie profite à celui qui l'éprouve et à celui qui y est ___."
+    answer: "associé"
+    alt: []
+  - id: "platon-phedre-beaute-p14-28"
+    sentence: "C'est parce qu'il a part à cette folie que l'amant des beaux garçons est appelé amoureux du ___."
+    answer: "beau"
+    alt: []
 - id: "platon-phedre-beaute-p15"
-  title: "Un souvenir difficile"
-  notes: ""
+  title: "Un souvenir difficile, un petit nombre hors de lui-même"
+  notes: |-
+    {coral}**Toute âme humaine a vu l'être, mais peu s'en souviennent assez ; et ceux-là sont bouleversés par ce qui y ressemble sans savoir ce qui leur arrive.**{/coral}
+
+    **Pourquoi rappeler que toute âme humaine a contemplé l'être ?** Sans cette prémisse, {red}la quatrième folie serait le privilège d'une autre espèce{/red}. C'est la condition posée en 249b : {amber}sinon, elle ne serait pas venue dans un homme{/amber}. {coral}Le fonds est commun à tous.{/coral}
+
+    **Pourquoi, alors, si peu d'amoureux véritables ?** parce qu'{violet}avoir vu{/violet} n'est pas {violet}se souvenir{/violet}. Deux obstacles :
+
+    | Âmes | Obstacle |
+    | celles qui n'ont eu qu'une brève vision | le souvenir est faible dès l'origine |
+    | celles qui, tombées, se sont tournées vers l'injustice | de mauvaises fréquentations font oublier les choses sacrées |
+
+    Le premier vient de {amber}l'histoire céleste{/amber}, le second de {amber}la vie d'ici{/amber} : {coral}la conduite peut perdre ce que la vision avait donné{/coral}.
+
+    **Qu'arrive-t-il au petit nombre ?** Devant {violet}quelque chose qui ressemble aux choses de là-bas{/violet}, ces âmes sont {teal}« projetées hors d'elles-mêmes »{/teal} et ne se possèdent plus. La secousse est à la mesure de ce qui est rappelé, non de ce qui est vu.
+
+    **Pourquoi ne comprennent-elles pas ?** {red}Faute d'en avoir une perception satisfaisante{/red} : elles sentent le choc sans discerner __le modèle dans la ressemblance__. Il y faudra le raisonnement.
+
+    ! La sortie de soi n'est {red}pas encore la connaissance{/red} : c'en est {green}le premier ébranlement{/green}.
   passage:
     label: "249e-250a"
     part: "Le souvenir des réalités"
     text: |-
       Comme je l'ai dit en effet, toute âme humaine a, par nature, contemplé l'être ; sinon elle ne serait pas venue dans le vivant dont je parle. Or, se souvenir de ces réalités-là à partir de celles d'ici-bas n'est chose facile pour aucune âme ; ce ne l'est ni pour toutes celles qui n'ont eu qu'une brève vision des choses de là-bas, ni pour celles qui, après leur chute ici-bas, ont eu le malheur de se laisser tourner vers l'injustice par on ne sait quelles fréquentations et d'oublier les choses sacrées dont, en ce temps-là, elles ont eu la vision.
-  points: []
-- id: "platon-phedre-beaute-p15b"
-  title: "Le petit nombre hors de lui-même"
-  notes: ""
-  passage:
-    label: "249e-250a"
-    part: "Le souvenir des réalités"
-    text: |-
+
       Il n'en reste donc qu'un petit nombre chez qui le souvenir présente un état suffisant. Or, quand il arrive qu'elles aperçoivent quelque chose qui ressemble aux choses de là-bas, ces âmes sont projetées hors d'elles-mêmes et elles ne se possèdent plus. Elles ne savent pas à quoi s'en tenir sur ce qu'elles éprouvent, faute d'en avoir une perception satisfaisante.
-  points: []
+  points:
+  - id: "platon-phedre-beaute-p15-1"
+    fragment: "1/2"
+    sentence: "« Comme je l'ai dit en effet, toute âme humaine ___ ; sinon elle ne serait pas venue dans le vivant dont je parle. Or, se souvenir de ces réalités-là à partir de celles d'ici-bas n'est chose facile pour aucune âme ; ce ne l'est ni pour toutes celles qui n'ont eu qu'une brève vision des choses de là-bas, ni pour celles qui, après leur chute ici-bas, ont eu le malheur de se laisser tourner vers l'injustice par on ne sait quelles fréquentations et d'oublier les choses sacrées dont, en ce temps-là, elles ont eu la vision. »"
+    answer: "a, par nature, contemplé l'être"
+    alt: []
+  - id: "platon-phedre-beaute-p15-2"
+    fragment: "1/2"
+    sentence: "« Comme je l'ai dit en effet, toute âme humaine a, par nature, contemplé l'être ; sinon elle ne serait pas venue ___. Or, se souvenir de ces réalités-là à partir de celles d'ici-bas n'est chose facile pour aucune âme ; ce ne l'est ni pour toutes celles qui n'ont eu qu'une brève vision des choses de là-bas, ni pour celles qui, après leur chute ici-bas, ont eu le malheur de se laisser tourner vers l'injustice par on ne sait quelles fréquentations et d'oublier les choses sacrées dont, en ce temps-là, elles ont eu la vision. »"
+    answer: "dans le vivant dont je parle"
+    alt: []
+  - id: "platon-phedre-beaute-p15-3"
+    fragment: "1/2"
+    sentence: "« Comme je l'ai dit en effet, toute âme humaine a, par nature, contemplé l'être ; sinon elle ne serait pas venue dans le vivant dont je parle. Or, se souvenir de ces réalités-là à partir de celles d'ici-bas n'est chose facile pour aucune âme ; ce ne l'est ni pour toutes celles qui n'ont eu qu'une brève vision des choses de là-bas, ni pour celles qui, ___, ont eu le malheur de se laisser tourner vers l'injustice par on ne sait quelles fréquentations et d'oublier les choses sacrées dont, en ce temps-là, elles ont eu la vision. »"
+    answer: "après leur chute ici-bas"
+    alt: []
+  - id: "platon-phedre-beaute-p15-4"
+    fragment: "1/2"
+    sentence: "« Comme je l'ai dit en effet, toute âme humaine a, par nature, contemplé l'être ; sinon elle ne serait pas venue dans le vivant dont je parle. Or, se souvenir de ces réalités-là à partir de celles d'ici-bas n'est chose facile pour aucune âme ; ce ne l'est ni pour toutes celles qui n'ont eu qu'une brève vision des choses de là-bas, ni pour celles qui, après leur chute ici-bas, ont eu le malheur de se laisser tourner vers l'injustice par on ne sait quelles fréquentations et ___ dont, en ce temps-là, elles ont eu la vision. »"
+    answer: "d'oublier les choses sacrées"
+    alt: []
+  - id: "platon-phedre-beaute-p15-5"
+    fragment: "1/2"
+    sentence: "« Comme je l'ai dit en effet, toute âme humaine a, par nature, contemplé l'être ; ___. Or, se souvenir de ces réalités-là à partir de celles d'ici-bas n'est chose facile pour aucune âme ; ce ne l'est ni pour toutes celles qui n'ont eu qu'une brève vision des choses de là-bas, ni pour celles qui, après leur chute ici-bas, ont eu le malheur de se laisser tourner vers l'injustice par on ne sait quelles fréquentations et d'oublier les choses sacrées dont, en ce temps-là, elles ont eu la vision. »"
+    answer: "sinon elle ne serait pas venue dans le vivant dont je parle"
+    alt: []
+  - id: "platon-phedre-beaute-p15-6"
+    fragment: "1/2"
+    sentence: "« Comme je l'ai dit en effet, toute âme humaine a, par nature, contemplé l'être ; sinon elle ne serait pas venue dans le vivant dont je parle. Or, se souvenir de ces réalités-là à partir de celles d'ici-bas n'est ___ pour aucune âme ; ce ne l'est ni pour toutes celles qui n'ont eu qu'une brève vision des choses de là-bas, ni pour celles qui, après leur chute ici-bas, ont eu le malheur de se laisser tourner vers l'injustice par on ne sait quelles fréquentations et d'oublier les choses sacrées dont, en ce temps-là, elles ont eu la vision. »"
+    answer: "chose facile"
+    alt: []
+  - id: "platon-phedre-beaute-p15-7"
+    fragment: "1/2"
+    sentence: "« Comme je l'ai dit en effet, toute âme humaine a, par nature, contemplé l'être ; sinon elle ne serait pas venue dans le vivant dont je parle. Or, se souvenir de ces réalités-là à partir de celles d'ici-bas n'est chose facile pour aucune âme ; ce ne l'est ni pour toutes celles qui n'ont eu ___ des choses de là-bas, ni pour celles qui, après leur chute ici-bas, ont eu le malheur de se laisser tourner vers l'injustice par on ne sait quelles fréquentations et d'oublier les choses sacrées dont, en ce temps-là, elles ont eu la vision. »"
+    answer: "qu'une brève vision"
+    alt: []
+  - id: "platon-phedre-beaute-p15-8"
+    fragment: "1/2"
+    sentence: "« Comme je l'ai dit en effet, toute âme humaine a, par nature, contemplé l'être ; sinon elle ne serait pas venue dans le vivant dont je parle. Or, se souvenir de ces réalités-là à partir de celles d'ici-bas n'est chose facile pour aucune âme ; ce ne l'est ni pour toutes celles qui n'ont eu qu'une brève vision des choses de là-bas, ni pour celles qui, après leur chute ici-bas, ont eu le malheur de se laisser tourner ___ par on ne sait quelles fréquentations et d'oublier les choses sacrées dont, en ce temps-là, elles ont eu la vision. »"
+    answer: "vers l'injustice"
+    alt: []
+  - id: "platon-phedre-beaute-p15-9"
+    fragment: "1/2"
+    sentence: "« Comme je l'ai dit en effet, toute âme humaine a, par nature, contemplé l'être ; sinon elle ne serait pas venue dans le vivant dont je parle. Or, se souvenir de ces réalités-là à partir de celles d'ici-bas n'est chose facile pour aucune âme ; ce ne l'est ni pour toutes celles qui n'ont eu qu'une brève vision des choses de là-bas, ni pour celles qui, après leur chute ici-bas, ont eu le malheur de se laisser tourner vers l'injustice par on ne sait quelles fréquentations et d'oublier ___ dont, en ce temps-là, elles ont eu la vision. »"
+    answer: "les choses sacrées"
+    alt: []
+  - id: "platon-phedre-beaute-p15-10"
+    fragment: "1/2"
+    sentence: "« Comme je l'ai dit en effet, ___ ; sinon elle ne serait pas venue dans le vivant dont je parle. Or, se souvenir de ces réalités-là à partir de celles d'ici-bas n'est chose facile pour aucune âme ; ce ne l'est ni pour toutes celles qui n'ont eu qu'une brève vision des choses de là-bas, ni pour celles qui, après leur chute ici-bas, ont eu le malheur de se laisser tourner vers l'injustice par on ne sait quelles fréquentations et d'oublier les choses sacrées dont, en ce temps-là, elles ont eu la vision. »"
+    answer: "toute âme humaine a, par nature, contemplé l'être"
+    alt: []
+  - id: "platon-phedre-beaute-p15-11"
+    fragment: "1/2"
+    sentence: "« Comme je l'ai dit en effet, toute âme humaine a, par nature, contemplé l'être ; sinon elle ne serait pas venue dans le vivant dont je parle. Or, ___ ; ce ne l'est ni pour toutes celles qui n'ont eu qu'une brève vision des choses de là-bas, ni pour celles qui, après leur chute ici-bas, ont eu le malheur de se laisser tourner vers l'injustice par on ne sait quelles fréquentations et d'oublier les choses sacrées dont, en ce temps-là, elles ont eu la vision. »"
+    answer: "se souvenir de ces réalités-là à partir de celles d'ici-bas n'est chose facile pour aucune âme"
+    alt: []
+  - id: "platon-phedre-beaute-p15-12"
+    fragment: "1/2"
+    sentence: "« Comme je l'ai dit en effet, toute âme humaine a, par nature, contemplé l'être ; sinon elle ne serait pas venue dans le vivant dont je parle. Or, se souvenir de ces réalités-là à partir de celles d'ici-bas n'est chose facile pour aucune âme ; ce ne l'est ni pour toutes celles qui n'ont eu qu'une brève vision des choses de là-bas, ni pour celles qui, après leur chute ici-bas, ont eu le malheur de ___ et d'oublier les choses sacrées dont, en ce temps-là, elles ont eu la vision. »"
+    answer: "se laisser tourner vers l'injustice par on ne sait quelles fréquentations"
+    alt: []
+  - id: "platon-phedre-beaute-p15-13"
+    fragment: "2/2"
+    sentence: "« Il n'en reste donc qu'___ chez qui le souvenir présente un état suffisant. Or, quand il arrive qu'elles aperçoivent quelque chose qui ressemble aux choses de là-bas, ces âmes sont projetées hors d'elles-mêmes et elles ne se possèdent plus. Elles ne savent pas à quoi s'en tenir sur ce qu'elles éprouvent, faute d'en avoir une perception satisfaisante. »"
+    answer: "un petit nombre"
+    alt: []
+  - id: "platon-phedre-beaute-p15-14"
+    fragment: "2/2"
+    sentence: "« Il n'en reste donc qu'un petit nombre chez qui le souvenir présente un état suffisant. Or, quand il arrive qu'elles aperçoivent ___ aux choses de là-bas, ces âmes sont projetées hors d'elles-mêmes et elles ne se possèdent plus. Elles ne savent pas à quoi s'en tenir sur ce qu'elles éprouvent, faute d'en avoir une perception satisfaisante. »"
+    answer: "quelque chose qui ressemble"
+    alt: []
+  - id: "platon-phedre-beaute-p15-15"
+    fragment: "2/2"
+    sentence: "« Il n'en reste donc qu'un petit nombre chez qui le souvenir présente un état suffisant. Or, quand il arrive qu'elles aperçoivent quelque chose qui ressemble aux choses de là-bas, ces âmes sont projetées hors d'elles-mêmes et ___. Elles ne savent pas à quoi s'en tenir sur ce qu'elles éprouvent, faute d'en avoir une perception satisfaisante. »"
+    answer: "elles ne se possèdent plus"
+    alt: []
+  - id: "platon-phedre-beaute-p15-16"
+    fragment: "2/2"
+    sentence: "« Il n'en reste donc qu'un petit nombre chez qui le souvenir présente un état suffisant. Or, quand il arrive qu'elles aperçoivent quelque chose qui ressemble aux choses de là-bas, ces âmes sont projetées hors d'elles-mêmes et elles ne se possèdent plus. Elles ne savent pas ___ sur ce qu'elles éprouvent, faute d'en avoir une perception satisfaisante. »"
+    answer: "à quoi s'en tenir"
+    alt: []
+  - id: "platon-phedre-beaute-p15-17"
+    fragment: "2/2"
+    sentence: "« Il n'en reste donc qu'un petit nombre chez qui le souvenir présente un état suffisant. Or, quand il arrive qu'elles aperçoivent quelque chose qui ressemble aux choses de là-bas, ces âmes sont projetées hors d'elles-mêmes et elles ne se possèdent plus. ___, faute d'en avoir une perception satisfaisante. »"
+    answer: "Elles ne savent pas à quoi s'en tenir sur ce qu'elles éprouvent"
+    alt: []
+  - id: "platon-phedre-beaute-p15-18"
+    fragment: "2/2"
+    sentence: "« Il n'en reste donc qu'un petit nombre chez qui le souvenir présente ___. Or, quand il arrive qu'elles aperçoivent quelque chose qui ressemble aux choses de là-bas, ces âmes sont projetées hors d'elles-mêmes et elles ne se possèdent plus. Elles ne savent pas à quoi s'en tenir sur ce qu'elles éprouvent, faute d'en avoir une perception satisfaisante. »"
+    answer: "un état suffisant"
+    alt: []
+  - id: "platon-phedre-beaute-p15-19"
+    fragment: "2/2"
+    sentence: "« Il n'en reste donc qu'un petit nombre chez qui le souvenir présente un état suffisant. Or, quand il arrive qu'elles aperçoivent quelque chose qui ___, ces âmes sont projetées hors d'elles-mêmes et elles ne se possèdent plus. Elles ne savent pas à quoi s'en tenir sur ce qu'elles éprouvent, faute d'en avoir une perception satisfaisante. »"
+    answer: "ressemble aux choses de là-bas"
+    alt: []
+  - id: "platon-phedre-beaute-p15-20"
+    fragment: "2/2"
+    sentence: "« Il n'en reste donc qu'un petit nombre chez qui le souvenir présente un état suffisant. Or, quand il arrive qu'elles aperçoivent quelque chose qui ressemble aux choses de là-bas, ces âmes sont ___ et elles ne se possèdent plus. Elles ne savent pas à quoi s'en tenir sur ce qu'elles éprouvent, faute d'en avoir une perception satisfaisante. »"
+    answer: "projetées hors d'elles-mêmes"
+    alt: []
+  - id: "platon-phedre-beaute-p15-21"
+    fragment: "2/2"
+    sentence: "« Il n'en reste donc qu'un petit nombre chez qui le souvenir présente un état suffisant. Or, quand il arrive qu'elles aperçoivent quelque chose qui ressemble aux choses de là-bas, ces âmes sont projetées hors d'elles-mêmes et elles ne se possèdent plus. Elles ne savent pas à quoi s'en tenir sur ce qu'elles éprouvent, faute d'en avoir ___. »"
+    answer: "une perception satisfaisante"
+    alt: []
+  - id: "platon-phedre-beaute-p15-22"
+    fragment: "2/2"
+    sentence: "« ___. Or, quand il arrive qu'elles aperçoivent quelque chose qui ressemble aux choses de là-bas, ces âmes sont projetées hors d'elles-mêmes et elles ne se possèdent plus. Elles ne savent pas à quoi s'en tenir sur ce qu'elles éprouvent, faute d'en avoir une perception satisfaisante. »"
+    answer: "Il n'en reste donc qu'un petit nombre chez qui le souvenir présente un état suffisant"
+    alt: []
+  - id: "platon-phedre-beaute-p15-23"
+    fragment: "2/2"
+    sentence: "« Il n'en reste donc qu'un petit nombre chez qui le souvenir présente un état suffisant. Or, quand il arrive qu'elles aperçoivent quelque chose qui ressemble aux choses de là-bas, ___. Elles ne savent pas à quoi s'en tenir sur ce qu'elles éprouvent, faute d'en avoir une perception satisfaisante. »"
+    answer: "ces âmes sont projetées hors d'elles-mêmes et elles ne se possèdent plus"
+    alt: []
+  - id: "platon-phedre-beaute-p15-24"
+    sentence: "Toute âme humaine a, par ___, contemplé l'être."
+    answer: "nature"
+    alt: []
+  - id: "platon-phedre-beaute-p15-25"
+    sentence: "Le souvenir des réalités est difficile pour les âmes qui n'en ont eu qu'une ___ vision."
+    answer: "brève"
+    alt: []
+  - id: "platon-phedre-beaute-p15-26"
+    sentence: "Après leur chute, des âmes oublient les choses sacrées, tournées vers l'___ par de mauvaises fréquentations."
+    answer: "injustice"
+    alt: []
+  - id: "platon-phedre-beaute-p15-27"
+    sentence: "Seul un petit nombre d'âmes garde un ___ __suffisant__."
+    answer: "souvenir"
+    alt: []
+  - id: "platon-phedre-beaute-p15-28"
+    sentence: "Ce qui bouleverse le petit nombre est la vue de ce qui ___ __aux choses de là-bas__."
+    answer: "ressemble"
+    alt: []
+  - id: "platon-phedre-beaute-p15-29"
+    sentence: "Ces âmes sont projetées ___ et ne se possèdent plus."
+    answer: "hors d'elles-mêmes"
+    alt: []
+  - id: "platon-phedre-beaute-p15-30"
+    sentence: "Ces âmes ne comprennent pas ce qu'elles éprouvent faute d'une ___ __satisfaisante__."
+    answer: "perception"
+    alt: []
 - id: "platon-phedre-beaute-p16"
   title: "Les images sans éclat"
-  notes: ""
+  notes: |-
+    {coral}**La justice et la sagesse perdent leur éclat dans leurs images terrestres : on ne les y reconnaît qu'à grand-peine.**{/coral}
+
+    **Pourquoi parler ici de la justice et de la sagesse ?** L'âme les a contemplées avec la science (247d). Elles sont {violet}précieuses{/violet}, mais {red}leur image ne brille pas{/red}. Il faut le dire pour comprendre le privilège de la beauté.
+
+    **Que veut dire « image » ?** __Ce qui, ici-bas, ressemble à la réalité sans l'être__ : {yellow}une loi juste, un homme modéré{/yellow}. L'acte juste se voit, sa justice ne saute pas aux yeux.
+
+    **Que tirer de « voilà pourquoi » ?** La conséquence est le {amber}petit nombre{/amber} annoncé : on n'atteint les réalités qu'à travers des images faibles, et {coral}la ressemblance qui y subsiste, les « airs de famille », demande à être discernée{/coral}.
+
+    **Quels sont ces « organes » peu nets ?** Nos moyens de connaître d'ici-bas, qui {red}ne donnent pas une représentation nette{/red}. Les lecteurs hésitent entre les {violet}sens{/violet}, instruments du corps, et les {violet}instruments du raisonnement{/violet}, par lesquels seuls une justice se laisse examiner. La conséquence est la même : la saisie est {amber}lente et difficile{/amber}.
+
+    | Réalité | Son image ici-bas |
+    | la justice, la sagesse | sans éclat |
+    | la beauté | resplendissante, comme le diront les lignes suivantes |
+
+    ! Les images ne sont {red}pas sans valeur{/red} : elles gardent un {green}air de famille{/green}, seul chemin vers le modèle.
   passage:
     label: "250b-c"
     part: "La beauté et l'initiation"
     text: |-
       Ce qu'il y a de sûr, c'est que la justice, la sagesse et tout ce qu'il peut encore y avoir de précieux pour l'âme, tout cela perd son éclat, lorsque perçu dans ce qui se trouve ici-bas en être l'image. Voilà pourquoi seul un petit nombre d'êtres humains arrivent, non sans difficulté, – car ils se servent d'organes qui ne donnent pas des choses une représentation nette – à contempler à travers les images de ces réalités, les “airs de famille” qui y subsistent.
-  points: []
+  points:
+  - id: "platon-phedre-beaute-p16-1"
+    sentence: "« Ce qu'il y a de sûr, c'est que ___ et tout ce qu'il peut encore y avoir de précieux pour l'âme, tout cela perd son éclat, lorsque perçu dans ce qui se trouve ici-bas en être l'image. Voilà pourquoi seul un petit nombre d'êtres humains arrivent, non sans difficulté, – car ils se servent d'organes qui ne donnent pas des choses une représentation nette – à contempler à travers les images de ces réalités, les “airs de famille” qui y subsistent. »"
+    answer: "la justice, la sagesse"
+    alt: []
+  - id: "platon-phedre-beaute-p16-2"
+    sentence: "« Ce qu'il y a de sûr, c'est que la justice, la sagesse et tout ce qu'il peut encore y avoir ___, tout cela perd son éclat, lorsque perçu dans ce qui se trouve ici-bas en être l'image. Voilà pourquoi seul un petit nombre d'êtres humains arrivent, non sans difficulté, – car ils se servent d'organes qui ne donnent pas des choses une représentation nette – à contempler à travers les images de ces réalités, les “airs de famille” qui y subsistent. »"
+    answer: "de précieux pour l'âme"
+    alt: []
+  - id: "platon-phedre-beaute-p16-3"
+    sentence: "« Ce qu'il y a de sûr, c'est que la justice, la sagesse et tout ce qu'il peut encore y avoir de précieux pour l'âme, tout cela perd son éclat, lorsque perçu dans ce qui se trouve ici-bas en être l'image. Voilà pourquoi seul un petit nombre d'êtres humains arrivent, ___, – car ils se servent d'organes qui ne donnent pas des choses une représentation nette – à contempler à travers les images de ces réalités, les “airs de famille” qui y subsistent. »"
+    answer: "non sans difficulté"
+    alt: []
+  - id: "platon-phedre-beaute-p16-4"
+    sentence: "« Ce qu'il y a de sûr, c'est que la justice, la sagesse et tout ce qu'il peut encore y avoir de précieux pour l'âme, tout cela perd son éclat, lorsque perçu dans ce qui se trouve ici-bas en être l'image. Voilà pourquoi seul un petit nombre d'êtres humains arrivent, non sans difficulté, – car ils se servent d'organes qui ne donnent pas des choses une représentation nette – à contempler ___, les “airs de famille” qui y subsistent. »"
+    answer: "à travers les images de ces réalités"
+    alt: []
+  - id: "platon-phedre-beaute-p16-5"
+    sentence: "« Ce qu'il y a de sûr, c'est que la justice, la sagesse et tout ce qu'il peut encore y avoir de précieux pour l'âme, tout cela perd son éclat, lorsque perçu dans ce qui se trouve ici-bas en être l'image. ___, – car ils se servent d'organes qui ne donnent pas des choses une représentation nette – à contempler à travers les images de ces réalités, les “airs de famille” qui y subsistent. »"
+    answer: "Voilà pourquoi seul un petit nombre d'êtres humains arrivent, non sans difficulté"
+    alt: []
+  - id: "platon-phedre-beaute-p16-6"
+    sentence: "« Ce qu'il y a de sûr, c'est que la justice, la sagesse et tout ce qu'il peut encore y avoir de précieux pour l'âme, tout cela ___, lorsque perçu dans ce qui se trouve ici-bas en être l'image. Voilà pourquoi seul un petit nombre d'êtres humains arrivent, non sans difficulté, – car ils se servent d'organes qui ne donnent pas des choses une représentation nette – à contempler à travers les images de ces réalités, les “airs de famille” qui y subsistent. »"
+    answer: "perd son éclat"
+    alt: []
+  - id: "platon-phedre-beaute-p16-7"
+    sentence: "« Ce qu'il y a de sûr, c'est que la justice, la sagesse et tout ce qu'il peut encore y avoir de précieux pour l'âme, tout cela perd son éclat, lorsque perçu dans ce qui se trouve ici-bas ___. Voilà pourquoi seul un petit nombre d'êtres humains arrivent, non sans difficulté, – car ils se servent d'organes qui ne donnent pas des choses une représentation nette – à contempler à travers les images de ces réalités, les “airs de famille” qui y subsistent. »"
+    answer: "en être l'image"
+    alt: []
+  - id: "platon-phedre-beaute-p16-8"
+    sentence: "« Ce qu'il y a de sûr, c'est que la justice, la sagesse et tout ce qu'il peut encore y avoir de précieux pour l'âme, tout cela perd son éclat, lorsque perçu dans ce qui se trouve ici-bas en être l'image. Voilà pourquoi ___ d'êtres humains arrivent, non sans difficulté, – car ils se servent d'organes qui ne donnent pas des choses une représentation nette – à contempler à travers les images de ces réalités, les “airs de famille” qui y subsistent. »"
+    answer: "seul un petit nombre"
+    alt: []
+  - id: "platon-phedre-beaute-p16-9"
+    sentence: "« Ce qu'il y a de sûr, c'est que la justice, la sagesse et tout ce qu'il peut encore y avoir de précieux pour l'âme, tout cela perd son éclat, lorsque perçu dans ce qui se trouve ici-bas en être l'image. Voilà pourquoi seul un petit nombre d'êtres humains arrivent, non sans difficulté, – car ils se servent ___ qui ne donnent pas des choses une représentation nette – à contempler à travers les images de ces réalités, les “airs de famille” qui y subsistent. »"
+    answer: "d'organes"
+    alt: []
+  - id: "platon-phedre-beaute-p16-10"
+    sentence: "« Ce qu'il y a de sûr, c'est que la justice, la sagesse et tout ce qu'il peut encore y avoir de précieux pour l'âme, tout cela perd son éclat, lorsque perçu dans ce qui se trouve ici-bas en être l'image. Voilà pourquoi seul un petit nombre d'êtres humains arrivent, non sans difficulté, – car ils se servent d'organes qui ne donnent pas des choses une représentation nette – à contempler à travers les images de ces réalités, ___ qui y subsistent. »"
+    answer: "les “airs de famille”"
+    alt: []
+  - id: "platon-phedre-beaute-p16-11"
+    sentence: "« Ce qu'il y a de sûr, c'est que la justice, la sagesse et tout ce qu'il peut encore y avoir de précieux pour l'âme, tout cela perd son éclat, lorsque perçu dans ce qui se trouve ici-bas en être l'image. Voilà pourquoi seul un petit nombre d'êtres humains arrivent, non sans difficulté, – car ils se servent d'organes qui ___ – à contempler à travers les images de ces réalités, les “airs de famille” qui y subsistent. »"
+    answer: "ne donnent pas des choses une représentation nette"
+    alt: []
+  - id: "platon-phedre-beaute-p16-12"
+    sentence: "« Ce qu'il y a de sûr, c'est que la justice, la sagesse et tout ce qu'il peut encore y avoir de précieux pour l'âme, ___. Voilà pourquoi seul un petit nombre d'êtres humains arrivent, non sans difficulté, – car ils se servent d'organes qui ne donnent pas des choses une représentation nette – à contempler à travers les images de ces réalités, les “airs de famille” qui y subsistent. »"
+    answer: "tout cela perd son éclat, lorsque perçu dans ce qui se trouve ici-bas en être l'image"
+    alt: []
+  - id: "platon-phedre-beaute-p16-13"
+    sentence: "« Ce qu'il y a de sûr, c'est que la justice, la sagesse et tout ce qu'il peut encore y avoir de précieux pour l'âme, tout cela perd son éclat, lorsque perçu dans ce qui se trouve ici-bas en être l'image. Voilà pourquoi seul un petit nombre d'êtres humains arrivent, non sans difficulté, – car ils se servent d'organes qui ne donnent pas des choses une représentation nette – ___. »"
+    answer: "à contempler à travers les images de ces réalités, les “airs de famille” qui y subsistent"
+    alt: []
+  - id: "platon-phedre-beaute-p16-14"
+    sentence: "La justice et la sagesse perdent leur ___ dans leurs images d'ici-bas."
+    answer: "éclat"
+    alt: []
+  - id: "platon-phedre-beaute-p16-15"
+    sentence: "Les organes dont nous nous servons ne donnent pas des choses une représentation ___."
+    answer: "nette"
+    alt: []
+  - id: "platon-phedre-beaute-p16-16"
+    sentence: "À travers les images, le petit nombre contemple les « ___ » qui y subsistent."
+    answer: "airs de famille"
+    alt: []
+  - id: "platon-phedre-beaute-p16-17"
+    sentence: "À la différence de la justice et de la sagesse, la réalité qui resplendit est la ___."
+    answer: "beauté"
+    alt: []
+  - id: "platon-phedre-beaute-p16-18"
+    sentence: "L'image d'une réalité est ce qui, ici-bas, lui ___ __sans l'être__."
+    answer: "ressemble"
+    alt: []
 - id: "platon-phedre-beaute-p16b"
-  title: "La beauté resplendissante"
-  notes: ""
+  title: "La beauté resplendissante, l'initiation et l'huître"
+  notes: |-
+    {coral}**Avant le corps, la beauté resplendissait sous nos yeux, et nous étions des initiés purs ; à présent nous portons le corps comme une coquille.**{/coral}
+
+    **Pourquoi « la beauté, elle » ?** L'opposition avec la justice et la sagesse est marquée : {amber}la beauté brillait{/amber}, et c'est ce brillant que ses images gardent assez pour réveiller l'âme.
+
+    **Pourquoi « nous » ?** Le récit passe à la première personne : {green}c'est notre propre passé{/green}. « nous à la suite de Zeus et d'autres à la suite d'un autre dieu » : chacun a eu son guide, et la suite en tirera que chacun aime selon le dieu qu'il suivait (252c-e).
+
+    **Pourquoi le vocabulaire des mystères ?** La vision est dite {violet}initiation{/violet}, ceux qui la vivent {violet}mystes et époptes{/violet}.
+
+    ? myste, épopte : dans les mystères grecs, l'initié, puis celui qui est admis à la vision suprême.
+
+    {coral}__Connaître est ici être admis à voir, et en être transformé__{/coral}, ce qui mène à la {green}béatitude suprême{/green}.
+
+    **La symétrie de la pureté.** Les apparitions étaient {violet}intègres, simples, immuables et bienheureuses{/violet} ; nous aussi étions intacts et purs, dans une lumière pure, {red}à l'abri des maux à venir{/red}. __Tel l'objet, tel celui qui le voit.__
+
+    **Pourquoi « tombeau » ?** Le grec joue sur *sôma*, le corps, et *sèma*, le tombeau : nous étions sans cette « marque ». Le {sky}*Cratyle*{/sky} (400c) et le {sky}*Gorgias*{/sky} (493a) rapportent la formule.
+
+    **Pourquoi l'huître ?** {yellow}L'huître est attachée à sa coquille et la transporte{/yellow} : le corps nous {red}enferme{/red} et nous le promenons, sans nous confondre avec lui.
+
+    ! Le corps-tombeau ne condamne {red}pas le monde sensible en bloc{/red} : c'est un beau visible qui {green}rouvre le souvenir{/green}.
   passage:
     label: "250b-c"
     part: "La beauté et l'initiation"
     text: |-
       La beauté, elle, était resplendissante à voir, en ce temps où, mêlés à un chœur bienheureux, – nous à la suite de Zeus et d'autres à la suite d'un autre dieu –, nous en avions une vision bienheureuse et divine, en ce temps où nous étions initiés à cette initiation dont il est permis de dire qu'elle mène à la béatitude suprême.
-  points: []
-- id: "platon-phedre-beaute-p16c"
-  title: "L'huître et sa coquille"
-  notes: ""
-  passage:
-    label: "250b-c"
-    part: "La beauté et l'initiation"
-    text: |-
+
       Cette initiation, nous la célébrions dans l'intégrité de notre nature, à l'abri de tous les maux qui nous attendaient dans le temps à venir. Intègres, simples, immuables et bienheureuses étaient les apparitions dont nous étions comblés en tant que mystes et époptes, car, dans une lumière pure, nous étions purs ; nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous, attachés à lui comme l'huître à sa coquille.
-  points: []
+  points:
+  - id: "platon-phedre-beaute-p16b-1"
+    fragment: "1/2"
+    sentence: "« La beauté, elle, était ___, en ce temps où, mêlés à un chœur bienheureux, – nous à la suite de Zeus et d'autres à la suite d'un autre dieu –, nous en avions une vision bienheureuse et divine, en ce temps où nous étions initiés à cette initiation dont il est permis de dire qu'elle mène à la béatitude suprême. »"
+    answer: "resplendissante à voir"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-2"
+    fragment: "1/2"
+    sentence: "« La beauté, elle, était resplendissante à voir, en ce temps où, ___, – nous à la suite de Zeus et d'autres à la suite d'un autre dieu –, nous en avions une vision bienheureuse et divine, en ce temps où nous étions initiés à cette initiation dont il est permis de dire qu'elle mène à la béatitude suprême. »"
+    answer: "mêlés à un chœur bienheureux"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-3"
+    fragment: "1/2"
+    sentence: "« La beauté, elle, était resplendissante à voir, en ce temps où, mêlés à un chœur bienheureux, – nous à la suite de Zeus et d'autres ___ –, nous en avions une vision bienheureuse et divine, en ce temps où nous étions initiés à cette initiation dont il est permis de dire qu'elle mène à la béatitude suprême. »"
+    answer: "à la suite d'un autre dieu"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-4"
+    fragment: "1/2"
+    sentence: "« La beauté, elle, était resplendissante à voir, en ce temps où, mêlés à un chœur bienheureux, – nous à la suite de Zeus et d'autres à la suite d'un autre dieu –, ___, en ce temps où nous étions initiés à cette initiation dont il est permis de dire qu'elle mène à la béatitude suprême. »"
+    answer: "nous en avions une vision bienheureuse et divine"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-5"
+    fragment: "1/2"
+    sentence: "« La beauté, elle, était resplendissante à voir, en ce temps où, mêlés à ___, – nous à la suite de Zeus et d'autres à la suite d'un autre dieu –, nous en avions une vision bienheureuse et divine, en ce temps où nous étions initiés à cette initiation dont il est permis de dire qu'elle mène à la béatitude suprême. »"
+    answer: "un chœur bienheureux"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-6"
+    fragment: "1/2"
+    sentence: "« La beauté, elle, était resplendissante à voir, en ce temps où, mêlés à un chœur bienheureux, – nous ___ et d'autres à la suite d'un autre dieu –, nous en avions une vision bienheureuse et divine, en ce temps où nous étions initiés à cette initiation dont il est permis de dire qu'elle mène à la béatitude suprême. »"
+    answer: "à la suite de Zeus"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-7"
+    fragment: "1/2"
+    sentence: "« La beauté, elle, était resplendissante à voir, en ce temps où, mêlés à un chœur bienheureux, – nous à la suite de Zeus et d'autres à la suite d'un autre dieu –, nous en avions une vision ___, en ce temps où nous étions initiés à cette initiation dont il est permis de dire qu'elle mène à la béatitude suprême. »"
+    answer: "bienheureuse et divine"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-8"
+    fragment: "1/2"
+    sentence: "« La beauté, elle, était resplendissante à voir, en ce temps où, mêlés à un chœur bienheureux, – nous à la suite de Zeus et d'autres à la suite d'un autre dieu –, nous en avions une vision bienheureuse et divine, en ce temps où nous étions initiés à cette initiation dont il est permis de dire qu'elle mène à ___. »"
+    answer: "la béatitude suprême"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-9"
+    fragment: "1/2"
+    sentence: "« ___, en ce temps où, mêlés à un chœur bienheureux, – nous à la suite de Zeus et d'autres à la suite d'un autre dieu –, nous en avions une vision bienheureuse et divine, en ce temps où nous étions initiés à cette initiation dont il est permis de dire qu'elle mène à la béatitude suprême. »"
+    answer: "La beauté, elle, était resplendissante à voir"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-10"
+    fragment: "1/2"
+    sentence: "« La beauté, elle, était resplendissante à voir, en ce temps où, mêlés à un chœur bienheureux, – nous à la suite de Zeus et d'autres à la suite d'un autre dieu –, nous en avions une vision bienheureuse et divine, en ce temps où ___. »"
+    answer: "nous étions initiés à cette initiation dont il est permis de dire qu'elle mène à la béatitude suprême"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-11"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions ___, à l'abri de tous les maux qui nous attendaient dans le temps à venir. Intègres, simples, immuables et bienheureuses étaient les apparitions dont nous étions comblés en tant que mystes et époptes, car, dans une lumière pure, nous étions purs ; nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous, attachés à lui comme l'huître à sa coquille. »"
+    answer: "dans l'intégrité de notre nature"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-12"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions dans l'intégrité de notre nature, ___ qui nous attendaient dans le temps à venir. Intègres, simples, immuables et bienheureuses étaient les apparitions dont nous étions comblés en tant que mystes et époptes, car, dans une lumière pure, nous étions purs ; nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous, attachés à lui comme l'huître à sa coquille. »"
+    answer: "à l'abri de tous les maux"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-13"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions dans l'intégrité de notre nature, à l'abri de tous les maux qui nous attendaient dans le temps à venir. Intègres, simples, immuables et bienheureuses étaient ___ dont nous étions comblés en tant que mystes et époptes, car, dans une lumière pure, nous étions purs ; nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous, attachés à lui comme l'huître à sa coquille. »"
+    answer: "les apparitions"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-14"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions dans l'intégrité de notre nature, à l'abri de tous les maux qui nous attendaient dans le temps à venir. Intègres, simples, immuables et bienheureuses étaient les apparitions dont ___ en tant que mystes et époptes, car, dans une lumière pure, nous étions purs ; nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous, attachés à lui comme l'huître à sa coquille. »"
+    answer: "nous étions comblés"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-15"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions dans l'intégrité de notre nature, à l'abri de tous les maux qui nous attendaient dans le temps à venir. Intègres, simples, immuables et bienheureuses étaient les apparitions dont nous étions comblés en tant que mystes et époptes, car, dans une lumière pure, nous étions purs ; nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous, ___ comme l'huître à sa coquille. »"
+    answer: "attachés à lui"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-16"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions dans l'intégrité de notre nature, à l'abri de tous les maux qui nous attendaient dans le temps à venir. ___ dont nous étions comblés en tant que mystes et époptes, car, dans une lumière pure, nous étions purs ; nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous, attachés à lui comme l'huître à sa coquille. »"
+    answer: "Intègres, simples, immuables et bienheureuses étaient les apparitions"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-17"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions dans l'intégrité de notre nature, à l'abri de tous les maux qui nous attendaient dans le temps à venir. ___ étaient les apparitions dont nous étions comblés en tant que mystes et époptes, car, dans une lumière pure, nous étions purs ; nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous, attachés à lui comme l'huître à sa coquille. »"
+    answer: "Intègres, simples, immuables et bienheureuses"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-18"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions dans l'intégrité de notre nature, à l'abri de tous les maux qui nous attendaient dans le temps à venir. Intègres, simples, immuables et bienheureuses étaient les apparitions dont nous étions comblés en tant que ___, car, dans une lumière pure, nous étions purs ; nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous, attachés à lui comme l'huître à sa coquille. »"
+    answer: "mystes et époptes"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-19"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions dans l'intégrité de notre nature, à l'abri de tous les maux qui nous attendaient dans le temps à venir. Intègres, simples, immuables et bienheureuses étaient les apparitions dont nous étions comblés en tant que mystes et époptes, car, ___, nous étions purs ; nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous, attachés à lui comme l'huître à sa coquille. »"
+    answer: "dans une lumière pure"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-20"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions dans l'intégrité de notre nature, à l'abri de tous les maux qui nous attendaient dans le temps à venir. Intègres, simples, immuables et bienheureuses étaient les apparitions dont nous étions comblés en tant que mystes et époptes, car, dans une lumière pure, nous étions purs ; nous ne portions pas la marque de ___ que sous le nom de “corps” nous promenons à présent avec nous, attachés à lui comme l'huître à sa coquille. »"
+    answer: "ce tombeau"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-21"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions dans l'intégrité de notre nature, à l'abri de tous les maux qui nous attendaient dans le temps à venir. Intègres, simples, immuables et bienheureuses étaient les apparitions dont nous étions comblés en tant que mystes et époptes, car, dans une lumière pure, nous étions purs ; nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous, attachés à lui ___. »"
+    answer: "comme l'huître à sa coquille"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-22"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions dans l'intégrité de notre nature, à l'abri de tous les maux qui nous attendaient dans le temps à venir. Intègres, simples, immuables et bienheureuses étaient les apparitions dont nous étions comblés en tant que mystes et époptes, ___ ; nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous, attachés à lui comme l'huître à sa coquille. »"
+    answer: "car, dans une lumière pure, nous étions purs"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-23"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions dans l'intégrité de notre nature, à l'abri de tous les maux qui nous attendaient dans le temps à venir. Intègres, simples, immuables et bienheureuses étaient les apparitions dont nous étions comblés en tant que mystes et époptes, car, dans une lumière pure, nous étions purs ; ___, attachés à lui comme l'huître à sa coquille. »"
+    answer: "nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-24"
+    fragment: "2/2"
+    sentence: "« Cette initiation, nous la célébrions dans l'intégrité de notre nature, à l'abri de tous les maux qui nous attendaient dans le temps à venir. Intègres, simples, immuables et bienheureuses étaient les apparitions dont nous étions comblés en tant que mystes et époptes, car, dans une lumière pure, nous étions purs ; nous ne portions pas la marque de ce tombeau que sous le nom de “corps” nous promenons à présent avec nous, ___. »"
+    answer: "attachés à lui comme l'huître à sa coquille"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-25"
+    sentence: "Au temps de la vision céleste, la ___ était resplendissante à voir."
+    answer: "beauté"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-26"
+    sentence: "Socrate se compte parmi ceux qui suivaient ___ dans le chœur bienheureux."
+    answer: "Zeus"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-27"
+    sentence: "L'initiation céleste mène à la ___ __suprême__."
+    answer: "béatitude"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-28"
+    sentence: "Les apparitions contemplées étaient intègres, ___, immuables et bienheureuses."
+    answer: "simples"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-29"
+    sentence: "Les apparitions contemplées étaient intègres, simples, ___ et bienheureuses."
+    answer: "immuables"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-30"
+    sentence: "Les âmes contemplaient en tant que ___ et époptes."
+    answer: "mystes"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-31"
+    sentence: "Les âmes contemplaient en tant que mystes et ___."
+    answer: "époptes"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-32"
+    sentence: "Dans les mystères, l'**épopte** est celui qui est admis à la ___ __suprême__."
+    answer: "vision"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-33"
+    sentence: "Le jeu sur *sôma* et *sèma* rapproche le **corps** et le ___."
+    answer: "tombeau"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-34"
+    sentence: "L'âme est attachée au corps comme l'___ à sa coquille."
+    answer: "huître"
+    alt: []
+  - id: "platon-phedre-beaute-p16b-35"
+    sentence: "La formule qui fait du corps un tombeau est aussi rapportée dans le ___ (400c)."
+    answer: "*Cratyle*"
+    alt: ["Cratyle"]
+- id: "platon-phedre-beaute-o1"
+  title: "Ce qui suit : la beauté, seule à se montrer"
+  notes: |-
+    **La suite du dialogue donne la raison du privilège.** {sky}En 250d{/sky}, la vue est dite la plus perçante des perceptions du corps ; {red}la pensée sage ne s'y laisse pas voir{/red}, sans quoi elle susciterait de terribles amours. {coral}__À la beauté seule est échu d'être la plus manifeste et la plus aimable__{/coral}. Viennent ensuite la repousse des ailes, avec sa douleur et sa joie (251a-252b), puis le choix de l'aimé d'après le dieu qu'on suivait (252c-253c).
+
+    | Texte | La beauté | Le chemin |
+    | *Phèdre* | image qui garde son éclat | un choc qui réveille le souvenir |
+    | {sky}*Banquet*{/sky}, 210a-212a | terme d'une montée | des beaux corps au beau en soi, degré par degré |
+    | {sky}Plotin{/sky}, traité 1 | trace de la forme dans la matière | l'âme se retourne vers l'intelligible et se purifie |
+
+    **La différence avec le *Banquet*** est nette : là, {green}on monte par degrés{/green} ; ici, {amber}la secousse précède la compréhension{/amber}, et la raison doit encore conduire l'attelage.
+
+    **Pour le concept de vie.** __La vie incarnée est comprise comme un enfermement__, mais un enfermement {green}ouvert par un sensible{/green} : {coral}le beau est ce qui, dans la vie d'ici-bas, fait repousser ce qui permet d'en vivre une autre{/coral}.
+
+    ! Le privilège de la beauté ne fait {red}pas d'elle la plus haute réalité{/red} dans ce passage : elle est {green}la plus visible{/green}.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "platon-phedre-beaute-o1-1"
+    sentence: "En 250d, la perception la plus perçante qui nous vienne du corps est la ___."
+    answer: "vue"
+    alt: []
+  - id: "platon-phedre-beaute-o1-2"
+    sentence: "En 250d, si la pensée sage se donnait à voir, elle susciterait de terribles ___."
+    answer: "amours"
+    alt: []
+  - id: "platon-phedre-beaute-o1-3"
+    sentence: "À la **beauté** seule est échu d'être la plus ___ et la plus aimable."
+    answer: "manifeste"
+    alt: []
+  - id: "platon-phedre-beaute-o1-4"
+    sentence: "À la **beauté** seule est échu d'être la plus manifeste et la plus ___."
+    answer: "aimable"
+    alt: []
+  - id: "platon-phedre-beaute-o1-5"
+    sentence: "Après le passage, le *Phèdre* décrit la repousse des ___ chez l'amoureux."
+    answer: "ailes"
+    alt: []
+  - id: "platon-phedre-beaute-o1-6"
+    sentence: "Dans le ___, on monte **par degrés** des beaux corps au beau en soi."
+    answer: "*Banquet*"
+    alt: ["Banquet"]
+  - id: "platon-phedre-beaute-o1-7"
+    sentence: "Dans le traité ___, Plotin reprend la question du beau et de la remontée de l'âme."
+    answer: "1"
+    alt: []
+  - id: "platon-phedre-beaute-o1-8"
+    sentence: "Dans le traité 1, ___ reprend la question du beau et de la remontée de l'âme."
+    answer: "Plotin"
+    alt: []
