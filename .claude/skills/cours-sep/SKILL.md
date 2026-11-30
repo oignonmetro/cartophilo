@@ -101,6 +101,14 @@ compléter à la prochaine relecture, et à déclasser si un point n'y revient p
    la carte elle-même : voir « Le relief dans la carte » et « Ce qu'on
    interroge » dans `content/philosophie.md` (retouches d'`arvie1`, le
    2026-11-06 ; modèle : `arvie1-l1`).
+10. **Dédoubler les cartes à plusieurs informations** (règle de l'utilisateur,
+    2026-11-30, sur « Kant : l'esthétique » puis La vie > Manuel). Une carte
+    dont la phrase donne une autre information importante est suivie de la même
+    phrase, trouée sur celle-ci, si aucune autre carte de la leçon ne la
+    demande ; relief déplacé sur la nouvelle question, réponse absente du reste
+    de la phrase. À faire dès l'écriture, sans attendre la relecture : détail
+    dans `content/philosophie.md`, « Ce qu'on interroge » (modèle :
+    `ea1-l1-p16`).
 
 ### Tendanciel : vu une fois, net, à suivre
 

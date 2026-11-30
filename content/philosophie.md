@@ -173,6 +173,32 @@ membre. Mais **on n'interroge pas tout** :
   suivante, même tiré d'une autre citation (*auxesis* en leçon 1 : pas
   d'*auxèsin* en leçon 5).
 
+**Une carte à plusieurs informations importantes se dédouble** (règle de
+l'utilisateur, 2026-11-30, tirée de ses retouches sur `ea1` et `vies1`,
+appliquée à « Kant : l'esthétique » et à La vie > Manuel) : la même phrase,
+juste après l'originale, avec le trou sur une autre information, la première
+réponse reprenant sa place dans la phrase. Ainsi, après « __c'est dans les
+jugements portant sur la beauté__ ___ […] une faculté dotée de son principe
+propre » (« naturelle »), vient « __c'est dans les jugements portant sur la
+beauté naturelle__ […] une faculté dotée de ___ » (« son principe propre »,
+`ea1-l1-p16`). Se relit dès le premier jet, carte par carte : thèse et raison,
+deux pôles, les membres d'une énumération, la notion et sa définition, le
+terme et l'œuvre où il se dit.
+
+- le trou dédoublé porte sur une information **qu'aucune autre carte de la
+  leçon ne demande** : ce n'est alors pas une redondance. Un détail secondaire
+  ne se dédouble pas ;
+- **le relief se déplace avec le trou** : gras sur la notion que la nouvelle
+  carte interroge, souligné, bien refermé, sur la question à laquelle elle
+  répond (« Le relief dans la carte ») ;
+- **la phrase ne souffle pas la réponse**, ni dans un titre, ni dans un mot qui
+  la contient (« vertébrés » dans « invertébrés ») ; elle peut se raccourcir
+  autour du nouveau trou ;
+- un seul `___`, une réponse courte, le groupe entier ; l'`explanation` (la
+  référence) se reporte ;
+- l'originale garde son identifiant (la révision espacée s'y rattache), la
+  nouvelle en prend un à la suite (`…-p3b`).
+
 **Toute citation de l'auteur étudié s'apprend, avec sa référence** (règle de
 l'utilisateur, 2026-11-21, pour toute unité) :
 
