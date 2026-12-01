@@ -47,10 +47,11 @@ l'épreuve :
     arguments déployés pour les défendre. Chez Plotin, le groupe « L'âme et
     sa descente » (`ame1` à `ame7`, 2026-11-23) est tiré de deux chapitres
     d'un mémoire de F. Lacroix sur le traité 6 et de l'article de Narbonne
-    sur la non-descente (2008), complétés par les citations GF des cours des
-    traités 6, 10 et 27. Le groupe « L'unité des sens de la vie » (`plvie1` à
+    sur la non-descente (2008) ; toutes les citations de Plotin y sont dans
+    la traduction GF (2026-12-02). Le groupe « L'unité des sens de la vie » (`plvie1` à
     `plvie3`) est tiré du chapitre de Michalewski dans le collectif *La vie
-    comme problème pour la pensée* (scan, citations en Bréhier). Chez Marx, la piste s'ouvre sur le
+    comme problème pour la pensée* (scan ; citations de Plotin remises en GF le
+    2026-12-02). Chez Marx, la piste s'ouvre sur le
     cours tiré de l'article « Karl Marx » de la SEP (`sep-marx1` à
     `sep-marx4`, groupées sous « Idées générales »), écrit avec la
     skill `cours-sep`, puis sur le cours tiré de l'introduction de Lucien Sève
