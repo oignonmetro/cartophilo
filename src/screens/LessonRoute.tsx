@@ -54,7 +54,7 @@ function LessonSession({ lessonId }: { lessonId: string }) {
   // (voir `sessionResume`). Lue une fois, à l'ouverture.
   const [saved, setSaved] = useState(() => loadSnapshot(course.id, lessonId))
 
-  const [level] = useState(() =>
+  const [level, setLevel] = useState<number>(() =>
     saved?.level ?? (levelLesson ? lessonDifficulty(levelLesson, useProgress.getState().cards[course.id] ?? {}) : 0),
   )
 
@@ -201,6 +201,17 @@ function LessonSession({ lessonId }: { lessonId: string }) {
       onSnapshot={(snapshot) => saveSnapshot(course.id, lessonId, { ...snapshot, seed, level })}
       onQuit={backHome}
       onSkipAside={aside.length > 0 ? skipAside : undefined}
+      onReset={() => {
+        useProgress.getState().resetLesson(
+          course.id,
+          lessonId,
+          itemsOfLesson(entry.lesson, entry.unit).map((item) => item.id),
+        )
+        clearSnapshot(course.id, lessonId)
+        setSaved(null)
+        setLevel(0)
+        setAttempt((value) => value + 1)
+      }}
       onFinish={(outcome, deferred) => {
         clearSnapshot(course.id, lessonId)
         // Une leçon dont des cartes ont été remises à plus tard est tout de

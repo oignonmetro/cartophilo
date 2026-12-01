@@ -81,6 +81,8 @@ interface SessionScreenProps {
    * parenthèse », à côté de « Revoir plus tard »).
    */
   onSkipAside?: () => void
+  /** Leçon : efface ce qui en est appris et la rejoue depuis le début (après confirmation). */
+  onReset?: () => void
 }
 
 /**
@@ -241,6 +243,7 @@ function SessionRunner({
   onSnapshot,
   onFinish,
   onSkipAside,
+  onReset,
   haptics,
 }: SessionScreenProps & { haptics: SessionHaptics }) {
   const { course, itemsById } = useCourse()
@@ -647,7 +650,7 @@ function SessionRunner({
           plutôt que couper son bouton, même si l'intention reste que rien
           n'ait normalement besoin de défiler ici. */}
       <main className="flex min-h-0 flex-1 flex-col overflow-y-auto px-4 pb-6 md:pb-10">
-        {(origin || rappel || deferrable || onSkipAside) && (
+        {(origin || rappel || deferrable || onSkipAside || onReset) && (
           <div className="mb-2 flex min-h-6 flex-wrap items-center gap-x-2 gap-y-1">
             {rappel && (
               <button
@@ -697,6 +700,19 @@ function SessionRunner({
                   <ChevronLeftIcon size={14} />
                 </span>
                 Voir plus tard
+              </button>
+            )}
+            {onReset && (
+              <button
+                type="button"
+                onClick={() => {
+                  if (window.confirm("Réinitialiser l'apprentissage de cette leçon ? Ses cartes et son avancement seront effacés.")) onReset()
+                }}
+                title="Effacer ce qui est appris de cette leçon et la reprendre depuis le début"
+                className={`${deferrable || onSkipAside ? '' : 'ml-auto '}flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-xs font-extrabold text-ink-faint transition-colors hover:bg-ink/5 hover:text-ink-soft`}
+              >
+                <RefreshIcon size={14} />
+                Réinitialiser la leçon
               </button>
             )}
           </div>

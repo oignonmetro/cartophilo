@@ -184,6 +184,12 @@ interface ProgressState extends ProgressSnapshot {
   deferItems: (courseId: string, itemIds: readonly string[], now?: number) => void
   /** Lève le report d'éléments (sans effet sur ceux qui n'étaient pas reportés). */
   releaseItems: (courseId: string, itemIds: readonly string[]) => void
+  /**
+   * Remet une leçon à zéro : ses cartes de révision, leur report éventuel et
+   * son acquis disparaissent, comme si elle n'avait jamais été faite. L'XP et
+   * la série restent, et les étapes de révision de l'unité aussi.
+   */
+  resetLesson: (courseId: string, lessonId: string, itemIds: readonly string[]) => void
   /** Clôt une session de leçon : plancher d'acquisition, XP, série. */
   finishLesson: (
     courseId: string,
@@ -528,6 +534,19 @@ export const useProgress = create<ProgressState>()(
           const bucket = { ...current }
           for (const id of itemIds) delete bucket[id]
           return { deferred: { ...state.deferred, [courseId]: bucket } }
+        }),
+
+      resetLesson: (courseId, lessonId, itemIds) =>
+        set((state) => {
+          const drop = new Set(itemIds)
+          const without = <T,>(bucket: Record<string, T> | undefined) =>
+            Object.fromEntries(Object.entries(bucket ?? {}).filter(([id]) => !drop.has(id)))
+          const { [lessonId]: _lesson, ...lessons } = state.lessons[courseId] ?? {}
+          return {
+            cards: { ...state.cards, [courseId]: without(state.cards[courseId]) },
+            deferred: { ...state.deferred, [courseId]: without(state.deferred[courseId]) },
+            lessons: { ...state.lessons, [courseId]: lessons },
+          }
         }),
 
       finishLesson: (courseId, lessonId, outcome, now = Date.now()) => {
