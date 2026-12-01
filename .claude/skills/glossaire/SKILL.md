@@ -39,7 +39,11 @@ faire soi-même coûte trop cher en tokens. Je ne vérifie sur la GF
 NotebookLM, ceux de l'utilisateur, ceux d'une entrée existante. Pas de
 balayage `gf.py cherche` pour trouver soi-même les passages, même quand
 NotebookLM est indisponible (limite d'usage) : ouvrir le journal, puis
-attendre.
+attendre. Une citation de NotebookLM introuvable telle quelle (autre
+traduction, paraphrase, chapitre ou traité faux) passe par `gf.py approche
+"citation" N M`, qui en rend l'équivalent GF et son vrai repère, avant
+d'être écartée : c'est une vérification de son repère, non un balayage
+(voir `cours-traite`, § 1).
 
 **Marx** : skill à part, `glossaire-marx` (`.claude/skills/glossaire-marx/`).
 

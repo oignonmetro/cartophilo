@@ -6,6 +6,10 @@ extrait une fois (pdftotext) dans un cache du dossier temporaire.
   python -I .claude/skills/cours-traite/gf.py cherche "fantôme sur" ["autre phrase" ...]
   python -I .claude/skills/cours-traite/gf.py chapitre 30 8        (traité 30, chap. 8)
   python -I .claude/skills/cours-traite/gf.py plan 6               (plan détaillé du traité 6)
+  python -I .claude/skills/cours-traite/gf.py approche "citation" [N [M]]
+      (les phrases de la GF les plus proches d'une citation introuvable, donnée dans une
+      autre traduction ou mal située : dans le traité N, chap. M et ses deux voisins, ou
+      dans tout le traité N, ou dans les 54 traités)
   python -I .claude/skills/cours-traite/gf.py verifie <fichier.yaml> [id-de-leçon]
       (chaque citation « » du fichier, à partir de cette leçon, se retrouve-t-elle dans la GF ?)
   python -I .claude/skills/cours-traite/gf.py chapitres <fichier.yaml> [id-de-leçon]
@@ -55,10 +59,15 @@ def norm(s):
                    if unicodedata.category(c) != "Mn").lower()
 
 
+_LIGNES = {}
+
+
 def lines_of(t):
     for a, b, txt in volumes():
         if a <= t <= b:
-            return open(txt, encoding="utf-8").read().split("\n")
+            if txt not in _LIGNES:
+                _LIGNES[txt] = open(txt, encoding="utf-8").read().split("\n")
+            return list(_LIGNES[txt])
     sys.exit(f"pas de volume pour le traité {t}")
 
 
@@ -177,6 +186,112 @@ def _flat(s):
     # La GF extraite colle les mots coupés en fin de ligne (« luimême ») : on colle partout.
     s = re.sub(r"\b(lui|elle|soi|toi|moi|eux|elles|nous|vous) (meme|memes)\b", r"\1\2", s)
     return re.sub(r"\s+", " ", s).strip()
+
+
+VIDES = set("""a au aux avec ce ces cet cette ceci cela ci comme dans de des du elle elles en
+est et etre etant eux il ils je la le les leur leurs lui mais meme memes ne ni nous on ou par pas
+plus pour qu que quel quelle qui sa se ses si son sont sur ta te tes toi ton tous tout toute
+toutes un une vous y d l s n c j m t qu lorsque quand car donc alors aussi bien encore
+avoir a ont fait faire autre autres chose choses certes sorte ainsi tant tel telle""".split())
+
+
+def _mots(s):
+    return [w for w in _flat(s).replace("'", " ").split() if len(w) > 2 and w not in VIDES]
+
+
+def _phrases(texte):
+    """Phrases du texte, coupées après . ? ! ; : suivis d'un blanc, repères de ligne ôtés."""
+    texte = re.sub(r"\s*\[\d+\]\s*", " ", texte)
+    return [p.strip() for p in re.split(r"(?<=[.?!;:])\s+", texte) if len(p.strip()) > 15]
+
+
+def _segments(traites, chap=None):
+    """(traité, chapitre, texte) : le chapitre donné et ses deux voisins, ou tous les chapitres."""
+    for t in traites:
+        if chap:
+            cs = [c for c in (chap, chap - 1, chap + 1) if c >= 1]
+        else:
+            cs = range(1, 80)
+        manques, plus_long = 0, 0
+        for c in cs:
+            x = chapitre_texte(t, c)
+            if x is None:
+                manques += 1
+                if not chap and manques > 2:
+                    break
+                continue
+            # passé le dernier chapitre, la recherche de secours tombe sur les notes
+            # (« 14. Comme le note Igal… ») et rend des pans entiers du volume
+            if not chap and plus_long and len(x) > max(12000, 2.5 * plus_long):
+                break
+            manques, plus_long = 0, max(plus_long, len(x))
+            yield t, c, x
+
+
+def _classe(q, traites, chap):
+    """Candidats de la zone, rangés du plus proche au plus lointain : (score, t, c, phrase)."""
+    import difflib
+    import math
+    cands = []
+    for t, c, x in _segments(traites, chap):
+        ph = _phrases(x)
+        for i in range(len(ph)):
+            # une phrase seule, et deux phrases de suite (la citation peut les enjamber)
+            cands.append((t, c, ph[i]))
+            if i + 1 < len(ph):
+                cands.append((t, c, ph[i] + " " + ph[i + 1]))
+    sacs = [set(_mots(p)) for _, _, p in cands]
+    df = {}
+    for s in sacs:
+        for w in s:
+            df[w] = df.get(w, 0) + 1
+    poids = {w: math.log(1 + len(cands) / df.get(w, 0.5)) for w in set(q)}
+    total = sum(poids.values())
+    res = []
+    for (t, c, p), s in zip(cands, sacs):
+        commun = sum(poids[w] for w in set(q) if w in s)
+        if commun:
+            # une phrase longue qui contient tout ne doit pas battre la phrase exacte
+            res.append((commun / total - 0.002 * max(0, len(s) - len(set(q))), t, c, p))
+    res.sort(key=lambda r: -r[0])
+    fq = " ".join(q)
+    return sorted(((s + 0.3 * difflib.SequenceMatcher(None, fq, " ".join(_mots(p))).ratio(), t, c, p)
+                   for s, t, c, p in res[:24]), key=lambda r: -r[0])
+
+
+SEUIL = 0.45
+
+
+def approche(citation, traite=None, chap=None, n=3):
+    """Les phrases de la GF les plus proches d'une citation donnée dans une autre traduction
+    ou mal située : mots pleins communs, pondérés par leur rareté, puis ordre des mots.
+    Si rien d'assez proche n'est dans la zone indiquée (le chapitre et ses voisins, puis le
+    traité), la recherche s'élargit d'elle-même, jusqu'aux 54 traités."""
+    q = _mots(citation)
+    if not q:
+        sys.exit("citation sans mot plein")
+    zones = []
+    if traite and chap:
+        zones.append(([traite], chap, f"traité {traite}, chap. {chap - 1} à {chap + 1}"))
+    if traite:
+        zones.append(([traite], None, f"traité {traite}"))
+    zones.append((list(range(1, 55)), None, "les 54 traités"))
+    for traites, c, nom in zones:
+        garde = _classe(q, traites, c)
+        if garde and garde[0][0] >= SEUIL:
+            break
+        print(f"(rien d'assez proche dans {nom})")
+    if not garde:
+        sys.exit("aucune phrase proche")
+    vus = []
+    for s, t, c, p in garde:
+        if any(p in v or v in p for v in vus):
+            continue
+        vus.append(p)
+        print(f"-- traité {t}, chap. {c} (proximité {s:.2f})")
+        print(p)
+        if len(vus) >= n:
+            break
 
 
 def _corpus():
@@ -433,6 +548,8 @@ if __name__ == "__main__":
         cherche(args)
     elif cmd == "chapitre":
         chapitre(int(args[0]), int(args[1]))
+    elif cmd == "approche":
+        approche(args[0], *(int(a) for a in args[1:3]))
     elif cmd == "plan":
         plan(int(args[0]))
     elif cmd == "verifie":

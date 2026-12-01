@@ -61,9 +61,22 @@ racine du dépôt :
 python -I .claude/skills/cours-traite/gf.py cherche "phrase à retrouver" "autre phrase"
 python -I .claude/skills/cours-traite/gf.py chapitre 30 8
 python -I .claude/skills/cours-traite/gf.py plan 6
+python -I .claude/skills/cours-traite/gf.py approche "citation introuvable" [N [M]]
 ```
 (texte extrait une fois dans un cache ; recherche insensible aux accents et
-aux apostrophes). Une citation introuvable se corrige ou se retire.
+aux apostrophes). Une citation introuvable passe d'abord par `approche`
+(ajouté le 2026-12-01) : il rend les phrases de la GF les plus proches,
+mots pleins communs pondérés par leur rareté. Il cherche dans le traité N,
+chap. M et ses voisins, et s'élargit de lui-même au traité, puis aux 54
+traités (une quarantaine de secondes), si rien d'assez proche n'y est
+(proximité au-dessous de 0,45). Une citation donnée dans une autre
+traduction (Bréhier), paraphrasée ou mal située s'y retrouve, et se
+recopie depuis la GF avec son vrai repère ; une proximité au-dessus de 1
+est la même phrase. Ce n'est qu'après qu'une citation se corrige ou se
+retire. Les citations très courtes (quatre ou cinq mots) s'y retrouvent
+mal. Ne jamais vérifier une citation par `grep` sur le texte brut : la GF
+mêle apostrophes droites et courbes (« d’une »), et une citation exacte y
+paraît introuvable (2026-12-01, traité 49, chap. 13).
 
 Repérer quatre parties : la **notice** (avant
 le texte), le **plan détaillé**, la **traduction** (lignes dans la marge,
