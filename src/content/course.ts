@@ -50,6 +50,14 @@ export function findLesson(course: Course, lessonId: string): LessonEntry | null
 /** La clé de la parenthèse que forment les introductions d'une unité de texte. */
 const INTRODUCTION_ASIDE = 'introduction'
 
+/** La clé de la parenthèse que forment les leçons de repérage (« Repérage : le plan du traité 7 »). */
+const REPERAGE_ASIDE = 'reperage'
+
+/** Le titre d'une leçon de repérage : il commence par « Repérage ». */
+export function isReperageTitle(title: string): boolean {
+  return /^rep[ée]rage\b/i.test(title.trim())
+}
+
 /** Le repère d'une introduction d'unité de texte. */
 export function isIntroductionLabel(label: string): boolean {
   return label.trim().toLowerCase() === 'introduction'
@@ -58,11 +66,17 @@ export function isIntroductionLabel(label: string): boolean {
 /**
  * La clé de parenthèse d'une leçon, d'après le repère de son texte et sa clé
  * `aside:` ; `null` hors parenthèse. Toute introduction d'une unité de texte
- * est une parenthèse, et des introductions qui se suivent n'en forment qu'une :
- * leur clé commune l'emporte sur celle écrite dans la leçon.
+ * est une parenthèse, de même qu'une leçon de repérage (titre en « Repérage ») ;
+ * des leçons de même nature qui se suivent n'en forment qu'une : leur clé
+ * commune l'emporte sur celle écrite dans la leçon.
  */
-export function asideKey(label: string | null | undefined, aside: string | null | undefined): string | null {
+export function asideKey(
+  label: string | null | undefined,
+  aside: string | null | undefined,
+  title?: string | null,
+): string | null {
   if (label && isIntroductionLabel(label)) return INTRODUCTION_ASIDE
+  if (title && isReperageTitle(title)) return REPERAGE_ASIDE
   return aside ?? null
 }
 
@@ -76,7 +90,7 @@ export function asideKey(label: string | null | undefined, aside: string | null 
 export function asideFrom(unit: Unit, lessonId: string): Lesson[] {
   const start = unit.lessons.findIndex((lesson) => lesson.id === lessonId)
   const keyOf = (lesson: Lesson) =>
-    asideKey(lesson.kind === 'grammar' ? lesson.passage?.label : undefined, lesson.aside)
+    asideKey(lesson.kind === 'grammar' ? lesson.passage?.label : undefined, lesson.aside, lesson.title)
   const first = unit.lessons[start]
   const key = first && keyOf(first)
   if (!key) return []

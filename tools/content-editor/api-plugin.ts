@@ -161,6 +161,7 @@ function buildTree(): TreeCourse[] {
           aside: asideKey(
             l.passage ? String((l.passage as Record<string, unknown>).label ?? '') : null,
             l.aside ? String(l.aside) : null,
+            String(l.title ?? ''),
           ),
         }))
         units.push({

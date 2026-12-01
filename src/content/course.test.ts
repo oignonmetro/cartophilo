@@ -307,4 +307,15 @@ describe('asideFrom', () => {
     expect(asideFrom(text, 'i2').map((l) => l.id)).toEqual(['i2'])
     expect(asideFrom(text, 'l1')).toEqual([])
   })
+
+  it("met d'office entre parenthèses les leçons de repérage", () => {
+    const titled = (id: string, title: string): Lesson => ({ ...aside(id), title, kind: 'grammar', points: [] })
+    const w: Unit = {
+      ...unit('w', []),
+      lessons: [titled('r1', 'Repérage : le plan du traité 6'), titled('a', 'Une leçon'), titled('r2', 'Repérage : le plan')],
+    }
+    expect(asideFrom(w, 'r1').map((l) => l.id)).toEqual(['r1'])
+    expect(asideFrom(w, 'a')).toEqual([])
+    expect(asideFrom(w, 'r2').map((l) => l.id)).toEqual(['r2'])
+  })
 })

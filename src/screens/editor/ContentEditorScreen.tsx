@@ -3,7 +3,7 @@ import { TONES } from '@/components/session/RuleNote'
 import { ImportSplitDialog, type ImportTarget } from './ImportSplitDialog'
 import { PassageEditor } from './PassageEditor'
 import { PassageHighlighter } from './PassageHighlighter'
-import { asideKey, isIntroductionLabel, lessonTables } from '@/content/course'
+import { asideKey, lessonTables } from '@/content/course'
 import { tableExercises } from '@/engine/exercises'
 import { createRng } from '@/engine/rng'
 import type { Lesson } from '@/content/schema'
@@ -527,9 +527,9 @@ export default function ContentEditorScreen() {
           <div className="flex items-center gap-3 text-sm">
             {unitLessons && (
               <AsideToggle
-                aside={asideKey(passage?.label, aside)}
-                introduction={passage ? isIntroductionLabel(passage.label) : false}
-                companions={companionsOf(unitLessons, selection.lesson, asideKey(passage?.label, aside))}
+                aside={asideKey(passage?.label, aside, title)}
+                forced={asideKey(passage?.label, null, title) !== null}
+                companions={companionsOf(unitLessons, selection.lesson, asideKey(passage?.label, aside, title))}
                 onChange={(on) => setAside(on ? asideKeyFor(unitLessons, selection.lesson) : null)}
               />
             )}
@@ -1545,23 +1545,23 @@ function companionsOf(lessons: readonly TreeLesson[], lessonId: string, key: str
  * Met la leçon entre parenthèses (voir `aside` dans `lessonSchema`) : elle
  * rejoint la parenthèse d'une leçon voisine, ou en ouvre une. Dans l'app, une
  * parenthèse se saute d'un coup (« Sauter la parenthèse », voir `LessonRoute`).
- * Une introduction d'unité de texte y est d'office (voir `asideKey`) : le
+ * Une introduction d'unité de texte ou un repérage y est d'office (voir `asideKey`) : le
  * bouton le montre, sans permettre de l'en sortir.
  */
 function AsideToggle({
   aside,
-  introduction,
+  forced,
   companions,
   onChange,
 }: {
   aside: string | null
-  introduction: boolean
+  forced: boolean
   companions: TreeLesson[]
   onChange: (on: boolean) => void
 }) {
   const on = aside !== null
-  const hint = introduction
-    ? "Introduction d'une unité de texte : toujours entre parenthèses"
+  const hint = forced
+    ? "Introduction ou repérage : toujours entre parenthèses"
     : !on
     ? "Mettre la leçon entre parenthèses : l'app proposera de la sauter"
     : companions.length === 0
@@ -1571,14 +1571,14 @@ function AsideToggle({
     <button
       type="button"
       aria-pressed={on}
-      aria-disabled={introduction}
+      aria-disabled={forced}
       title={hint}
       onClick={() => {
-        if (!introduction) onChange(!on)
+        if (!forced) onChange(!on)
       }}
       className={`rounded-lg border-2 px-3 py-1.5 font-bold ${
         on ? 'border-amber bg-amber/15 text-amber' : 'border-line text-ink-soft hover:bg-ink/5'
-      } ${introduction ? 'cursor-default' : ''}`}
+      } ${forced ? 'cursor-default' : ''}`}
     >
       ( ) Parenthèse{on && companions.length > 0 ? ` · ${companions.length + 1} leçons` : ''}
     </button>

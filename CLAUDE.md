@@ -207,7 +207,9 @@ pas seulement Glossaire et Repérage.
   Toute leçon d'introduction d'une unité de texte (`passage.label:
   "Introduction"`) est d'office une parenthèse (2026-12-01, `asideKey` dans
   `src/content/course.ts`) : les introductions qui se suivent n'en font
-  qu'une, sans clé `aside:` à écrire.
+  qu'une, sans clé `aside:` à écrire. Il en va de même (2026-12-02) des
+  leçons de repérage, dont le titre commence par « Repérage » (« Repérage :
+  le plan du traité 7 », unités-œuvres comprises).
 - Le moteur de vocabulaire (`kind: vocab`, plus aucun cours ne l'emploie
   depuis le retrait du cours `demo`) n'a plus d'écran de présentation à part (l'ancienne
   auto-évaluation « nouveau / incertain / je savais ») : un mot rencontre
