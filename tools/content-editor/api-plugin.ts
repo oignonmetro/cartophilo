@@ -6,7 +6,7 @@ import type { Plugin, Connect } from 'vite'
 import { parseDocument, Document, Pair, Scalar, YAMLSeq, YAMLMap, isMap, isScalar } from 'yaml'
 import { importQuizletRows, importTextUnitRows } from '../content/quizletImport.ts'
 import { pointProblems, tidyLine, tidyPoint, tidyText } from '../content/tidy.ts'
-import { ALPHABETICAL_TRACKS, orderTrackUnits } from '../../src/content/course.ts'
+import { ALPHABETICAL_TRACKS, asideKey, orderTrackUnits } from '../../src/content/course.ts'
 
 /**
  * API de développement pour l'éditeur de contenu : lit et réécrit les
@@ -158,7 +158,10 @@ function buildTree(): TreeCourse[] {
           id: String(l.id),
           title: String(l.title ?? l.id),
           label: l.passage ? String((l.passage as Record<string, unknown>).label ?? '') : null,
-          aside: l.aside ? String(l.aside) : null,
+          aside: asideKey(
+            l.passage ? String((l.passage as Record<string, unknown>).label ?? '') : null,
+            l.aside ? String(l.aside) : null,
+          ),
         }))
         units.push({
           id: unitId,

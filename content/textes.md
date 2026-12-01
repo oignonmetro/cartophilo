@@ -39,6 +39,9 @@ Chaque unité suit le même schéma :
    **La question, la thèse et la problématique ne s'annoncent pas comme
    telles** (ni « Sa thèse : » ni « Sa problématique : ») : elles s'énoncent
    directement (voir la skill `unite-texte`, § 3).
+   **Les introductions forment d'office une parenthèse** (2026-12-01) : on
+   peut les sauter d'un coup, leurs cartes attendant le rattrapage de l'unité.
+   Aucune clé `aside:` à leur écrire.
 3. **Une leçon par paragraphe ou par segment** (`§1`, `§2`…), dans l'ordre du
    texte, au grain que fixe le niveau de l'unité (voir « Trois niveaux »
    plus bas). Chacune

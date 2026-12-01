@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import type { LibraryCourse, Unit, Vocab } from './schema'
+import type { Lesson, LibraryCourse, Unit, Vocab } from './schema'
 import { asideFrom, citationsOnlyLesson, courseLabel, findUnit, groupCoursesByLanguage, groupParts, lessonCountLabel, orderTrackUnits, titleYear, unitLetters } from './course'
 import type { ManifestEntry } from './schema'
 
@@ -290,5 +290,21 @@ describe('asideFrom', () => {
 
   it("s'arrête à la première leçon d'une autre clé", () => {
     expect(asideFrom(u, 'q1').map((l) => l.id)).toEqual(['q1'])
+  })
+
+  it("met d'office entre parenthèses les introductions d'une unité de texte", () => {
+    const passage = (id: string, label: string, key?: string): Lesson => ({
+      ...aside(id, key),
+      kind: 'grammar',
+      points: [],
+      passage: { label },
+    })
+    const text: Unit = {
+      ...unit('t', []),
+      lessons: [passage('i1', 'Introduction', 'i1'), passage('i2', 'Introduction'), passage('l1', '§1')],
+    }
+    expect(asideFrom(text, 'i1').map((l) => l.id)).toEqual(['i1', 'i2'])
+    expect(asideFrom(text, 'i2').map((l) => l.id)).toEqual(['i2'])
+    expect(asideFrom(text, 'l1')).toEqual([])
   })
 })

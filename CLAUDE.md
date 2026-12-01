@@ -203,6 +203,10 @@ pas seulement Glossaire et Repérage.
   Dans l'éditeur visuel, le bouton « ( ) Parenthèse », dans la barre du
   haut (à côté d'Annuler), y met la leçon ouverte : elle rejoint la parenthèse d'une leçon voisine, ou en
   ouvre une (`asideKeyFor`) ; l'arborescence marque ces leçons d'un « ( ) ».
+  Toute leçon d'introduction d'une unité de texte (`passage.label:
+  "Introduction"`) est d'office une parenthèse (2026-12-01, `asideKey` dans
+  `src/content/course.ts`) : les introductions qui se suivent n'en font
+  qu'une, sans clé `aside:` à écrire.
 - Le moteur de vocabulaire (`kind: vocab`, plus aucun cours ne l'emploie
   depuis le retrait du cours `demo`) n'a plus d'écran de présentation à part (l'ancienne
   auto-évaluation « nouveau / incertain / je savais ») : un mot rencontre

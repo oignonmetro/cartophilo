@@ -47,6 +47,25 @@ export function findLesson(course: Course, lessonId: string): LessonEntry | null
   return lessonsOf(course).find((entry) => entry.lesson.id === lessonId) ?? null
 }
 
+/** La clé de la parenthèse que forment les introductions d'une unité de texte. */
+const INTRODUCTION_ASIDE = 'introduction'
+
+/** Le repère d'une introduction d'unité de texte. */
+export function isIntroductionLabel(label: string): boolean {
+  return label.trim().toLowerCase() === 'introduction'
+}
+
+/**
+ * La clé de parenthèse d'une leçon, d'après le repère de son texte et sa clé
+ * `aside:` ; `null` hors parenthèse. Toute introduction d'une unité de texte
+ * est une parenthèse, et des introductions qui se suivent n'en forment qu'une :
+ * leur clé commune l'emporte sur celle écrite dans la leçon.
+ */
+export function asideKey(label: string | null | undefined, aside: string | null | undefined): string | null {
+  if (label && isIntroductionLabel(label)) return INTRODUCTION_ASIDE
+  return aside ?? null
+}
+
 /**
  * La parenthèse (voir `aside` dans `lessonSchema`) que la leçon ouvre ou
  * continue, de cette leçon à la dernière de la parenthèse : ce que « Sauter
@@ -56,11 +75,14 @@ export function findLesson(course: Course, lessonId: string): LessonEntry | null
  */
 export function asideFrom(unit: Unit, lessonId: string): Lesson[] {
   const start = unit.lessons.findIndex((lesson) => lesson.id === lessonId)
-  const key = unit.lessons[start]?.aside
-  if (start === -1 || !key) return []
+  const keyOf = (lesson: Lesson) =>
+    asideKey(lesson.kind === 'grammar' ? lesson.passage?.label : undefined, lesson.aside)
+  const first = unit.lessons[start]
+  const key = first && keyOf(first)
+  if (!key) return []
   const rest: Lesson[] = []
   for (const lesson of unit.lessons.slice(start)) {
-    if (lesson.aside !== key) break
+    if (keyOf(lesson) !== key) break
     rest.push(lesson)
   }
   return rest

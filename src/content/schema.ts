@@ -184,7 +184,8 @@ const lessonBase = {
    * Parenthèse : des leçons consécutives d'une unité qui portent la même clé
    * forment un détour qu'on peut sauter d'un coup (« Sauter la parenthèse »,
    * voir `asideFrom` et `LessonRoute`) ; leurs cartes attendent alors le
-   * rattrapage de l'unité.
+   * rattrapage de l'unité. Les introductions d'une unité de texte forment
+   * d'office une parenthèse, sans clé à écrire (voir `asideKey`).
    */
   aside: z.string().min(1).optional(),
 }
