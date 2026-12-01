@@ -95,7 +95,7 @@ def _bornes(t):
     fin = [i for i, l in enumerate(L) if re.match(r"NOTES DU TRAIT. %d\b" % t, l.strip())]
     if fin:
         # le texte du traité commence après les notes du traité précédent du volume
-        avant = [i for i, l in enumerate(L[:fin[0]]) if re.match(r"NOTES DE?S? TRAIT", l.strip())]
+        avant = [i for i, l in enumerate(L[:fin[0]]) if re.match(r"NOTES D(?:U|ES) TRAIT", l.strip())]
         return L, (avant[-1] if avant else 0), fin[0]
     commune = [i for i, l in enumerate(L) if re.match(r"NOTES DES TRAIT.S (\d+)-(\d+)", l.strip())]
     for i in commune:
@@ -131,16 +131,45 @@ def chapitre_texte(t, c):
     def a_un_5(a, b):
         return any(v == 5 and a < p < b for p, v in reperes)
 
-    tete = r"(?<![\d\[])%d\. (?=[A-ZÀ-ÖØ-Þ«–])"
-    debuts = [m.start() for m in re.finditer(tete % c, R) if suivant(m.start()) == 5]
+    def premier_5(pos):
+        return next((p for p, v in reperes if p > pos and v == 5), len(R))
+
+    # « 3 26. – Comment » (traité 18) : un appel de note entre le numéro et son point
+    tete = NUMERO.replace("(%s)", "%d")
+    # le [5] d'un vrai début de chapitre vient dans ses cinq premières lignes ; un numéro du
+    # plan détaillé (« 10. Conclusion : … », traité 3) ou d'une note n'est suivi d'un [5]
+    # qu'après des pages
+    def vrai_debut(s):
+        """Un numéro de plan ou de note n'est pas un début de chapitre : son [5] tarde, ou
+        il précède des « Chap. » de plan, ou le début d'un chapitre antérieur (« 1. »)."""
+        f = premier_5(s)
+        if suivant(s) != 5 or f - s > 1500 or "Chap. " in R[s:f]:
+            return False
+        return not any(int(m.group(1)) < c for m in re.finditer(NUMERO % r"\d{1,2}", R[s + 2:f]))
+
+    debuts = [m.start() for m in re.finditer(tete % c, R) if vrai_debut(m.start())]
     suites = [m.start() for m in re.finditer(tete % (c + 1), R) if suivant(m.start()) == 5]
     for s in reversed(debuts):
         fins = [x for x in suites if x > s and a_un_5(s, x)]
-        seg = R[s:(fins[0] if fins else len(R))]
+        seg = _coupe(R[s:(fins[0] if fins else len(R))], c, t)
         if a_un_5(s, s + len(seg)):
             return seg
-    # chapitre bref, sans repère : en début de ligne, jusqu'au chapitre suivant
-    start = next((i for i in range(fin - 1, max(debut, fin - 4000) - 1, -1)
+    # traité d'un seul chapitre, sans numéro (traité 21) : le texte va de la phrase qui
+    # précède son premier [5] à la fin de la zone
+    if c == 1 and not [m for m in re.finditer(tete % 2, R) if vrai_debut(m.start())]:
+        p5 = premier_5(0)
+        if p5 < len(R):
+            return _coupe(R[max(0, p5 - 600):], 1, t)
+    # chapitre bref, sans repère : en début de ligne, jusqu'au chapitre suivant, mais après
+    # le début du chapitre 1 (avant lui, la zone tient les notes du traité précédent :
+    # « 10. La possession par soi-même… » passait pour le chapitre 10 du traité 3)
+    plancher = debut
+    if c > 1:
+        un = chapitre_texte(t, 1)
+        if un is None:
+            return None
+        plancher = next((i for i in range(debut, fin) if un[:40] in L[i]), fin)
+    start = next((i for i in range(fin - 1, max(plancher, fin - 4000), -1)
                   if re.match(r"%d\. " % c, L[i])), None)
     if start is None:
         return None
@@ -149,7 +178,36 @@ def chapitre_texte(t, c):
         if re.match(r"%d\. " % (c + 1), l):
             break
         out.append(l)
-    return " ".join(x.strip() for x in out if x.strip())
+    seg = " ".join(x.strip() for x in out if x.strip())
+    # un chapitre bref sans repère ne peut pas en contenir, et doit être dans le traité
+    if re.search(r"\[\d+\]", seg):
+        return None
+    return seg
+
+
+NUMERO = r"(?<![\d\[])(%s)(?: \d{1,3})?\.(?:\d{1,3} | ?)(?=[A-ZÀ-ÖØ-Þ«–])"
+"""Un numéro de chapitre, sous les formes que prend la GF extraite : « 9. Tous », « 3 26. –
+Comment » (traité 18, appel de note avant le point), « 10.79 Le but » (traité 3, appel de
+note collé après), « 4.– Mais » (traité 29, tiret collé)."""
+
+
+def _coupe(seg, c, t=None):
+    """Les repères de ligne d'un chapitre vont croissant ([5], [10], [15]…). S'ils repartent
+    en arrière, le chapitre suivant a commencé sans qu'on reconnaisse son numéro : on coupe
+    à ce numéro (c + 1) s'il est là, sinon au dernier numéro qui précède le repère où la suite
+    repart. Sans cette coupe, le chapitre 9 du traité 3 englobait le 10, et un « chap. 10 »
+    introuvable rendait un pan du plan détaillé. Les chapitres intercalés du traité 2
+    (8¹ à 8⁵, imprimés « 81. »…« 85. » dans le chapitre 8) n'y coupent pas."""
+    if t == 2 and c == 8:
+        return seg
+    marques = [(m.start(), int(m.group(1))) for m in re.finditer(r"\[(\d+)\]", seg)]
+    for (p0, a), (p1, b) in zip(marques, marques[1:]):
+        if b <= a:
+            nums = list(re.finditer(NUMERO % r"\d+", seg[p0:p1]))
+            suivant = [m for m in nums if m.group(1) == str(c + 1)]
+            m = (suivant or nums or [None])[-1]
+            return seg[:p0 + m.start()].rstrip() if m else seg[:p0].rstrip()
+    return seg
 
 
 def chapitre(t, c):
@@ -276,13 +334,29 @@ def approche(citation, traite=None, chap=None, n=3):
     if traite:
         zones.append(([traite], None, f"traité {traite}"))
     zones.append((list(range(1, 55)), None, "les 54 traités"))
+    premiere = None
     for traites, c, nom in zones:
         garde = _classe(q, traites, c)
+        if premiere is None:
+            premiere = (garde, nom)
         if garde and garde[0][0] >= SEUIL:
             break
         print(f"(rien d'assez proche dans {nom})")
+    else:
+        # rien n'atteint le seuil : la zone indiquée garde ses meilleures phrases (une
+        # traduction éloignée, Bréhier par exemple, y reste sous le seuil), puis le reste
+        if len(zones) > 1 and premiere[0]:
+            print(f"== les plus proches dans {premiere[1]} :")
+            _affiche(premiere[0], 2)
+            print("== ailleurs :")
+            _affiche([r for r in garde if r[1:3] not in {x[1:3] for x in premiere[0][:2]}], 2)
+            return
     if not garde:
         sys.exit("aucune phrase proche")
+    _affiche(garde, n)
+
+
+def _affiche(garde, n):
     vus = []
     for s, t, c, p in garde:
         if any(p in v or v in p for v in vus):

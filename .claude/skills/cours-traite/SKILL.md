@@ -74,9 +74,21 @@ traduction (Bréhier), paraphrasée ou mal située s'y retrouve, et se
 recopie depuis la GF avec son vrai repère ; une proximité au-dessus de 1
 est la même phrase. Ce n'est qu'après qu'une citation se corrige ou se
 retire. Les citations très courtes (quatre ou cinq mots) s'y retrouvent
-mal. Ne jamais vérifier une citation par `grep` sur le texte brut : la GF
-mêle apostrophes droites et courbes (« d’une »), et une citation exacte y
+mal. Sous le seuil, il donne à part les plus proches de la zone indiquée
+(une traduction éloignée y reste souvent) et celles d'ailleurs. Ne jamais
+vérifier une citation par `grep` sur le texte brut : la GF mêle
+apostrophes droites et courbes (« d’une »), et une citation exacte y
 paraît introuvable (2026-12-01, traité 49, chap. 13).
+
+Le découpage en chapitres (`chapitre`, `chapitres`, `approche`) a été
+corrigé le 2026-12-01 : il débordait. La zone d'un traité remontait au
+début du volume (la fin du traité précédent, « NOTES DU TRAITÉ », n'était
+pas reconnue) ; un chapitre inexistant (traité 9, chap. 12) rendait un pan
+de plan ou de notes ; un numéro imprimé autrement (« 3 26. – », « 10.79 »,
+« 4.– ») faisait englober le chapitre suivant ; le traité 21, d'un seul
+chapitre sans numéro, n'avait pas de chapitre 1. Un repère faux pouvait
+donc passer pour juste. Un chapitre introuvable se dit désormais « non
+vérifiable » : vérifier alors le repère à la main par `chapitre`.
 
 Repérer quatre parties : la **notice** (avant
 le texte), le **plan détaillé**, la **traduction** (lignes dans la marge,
