@@ -376,6 +376,9 @@ def _source(path, depuis):
     L = open(path, encoding="utf-8").read().split(chr(10))
     if depuis:
         L = L[L.index("- id: " + depuis):]
+    # les commentaires YAML (« # Reprend la leçon « Comment l'Un produit… » ») ne sont pas
+    # du contenu : leurs guillemets n'y citent pas la GF
+    L = [l for l in L if not l.startswith("#")]
     s = chr(10).join(L)
     s = re.sub(r"\{/?[a-z]+\}", "", s).replace("___", "[T]").replace("**", "").replace("__", "")
     return s.replace('\\"', '"')
