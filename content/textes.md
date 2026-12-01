@@ -32,7 +32,8 @@ Chaque unité suit le même schéma :
    et les débats nécessaires pour comprendre le texte, puis des
    cartes-explication. On ne fait pas apprendre par cœur un texte qu'on ne
    comprend pas encore. **Pas de leçon consacrée aux notions** : chacune
-   s'introduit au fil des leçons, dans un encadré `? terme : définition` du
+   s'introduit au fil des leçons, dans un encadré `? Terme : définition` (le
+   terme prend toujours une majuscule à sa première lettre) du
    rappel de la leçon où le texte s'en sert pour la première fois, et ses
    cartes vont dans cette leçon (demandé par l'utilisateur sur `n1863`).
    **La question, la thèse et la problématique ne s'annoncent pas comme

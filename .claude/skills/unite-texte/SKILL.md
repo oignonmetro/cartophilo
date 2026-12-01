@@ -397,7 +397,7 @@ rivales et leurs tenants, sa place dans l'œuvre. **Jamais de leçon sur les
 notions** (« notions à connaître », définitions préalables) : l'utilisateur
 les a fait supprimer sur `n1863`, il veut les découvrir petit à petit, au
 moment où l'explication en a besoin. Chaque notion se définit donc dans un
-encadré `? terme : définition` du rappel de la leçon où le texte l'emploie
+encadré `? Terme : définition` du rappel de la leçon où le texte l'emploie
 pour la première fois (§ 4), avec ses cartes ; une notion que la seule
 introduction emploie s'y glose en passant, entre parenthèses ou par
 apposition, sans encadré. Un rappel par leçon, un
@@ -479,7 +479,9 @@ Le rappel contient :
 - **un tableau** dès qu'une notion se compare sur deux axes (quatre
   exemples et ce dont ils ont besoin, deux vertus, trois lectures) ;
 - **un piège** (`! …`) en fin : le contresens à éviter ;
-- **les notions en encadré** (`? terme : définition`, en violet) : chaque
+- **les notions en encadré** (`? Terme : définition`, en violet ; le terme
+  prend toujours une majuscule à sa première lettre, « ? Réminiscence »,
+  « ? Forme intelligible (*eidos*) », 2026-12-01) : chaque
   notion que l'explication emploie (*valeur*, *capital*, *substance*,
   *idéologie*…) se définit dans un encadré, à la leçon où le texte s'en
   sert pour la première fois, et l'explication s'en sert sans la redéfinir.

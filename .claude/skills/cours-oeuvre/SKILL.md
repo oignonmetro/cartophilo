@@ -226,7 +226,7 @@ les corriger.
    groupe, sous sa forme courte (« L'Analytique (§61-68) ») ;
    `subtitle` ce que la partie établit ; `icon: compass`, `color` celle de
    la piste. Les notions qui traversent l'œuvre s'expliquent au fil des
-   leçons, à leur première apparition (encadré `? terme : …`), jamais dans
+   leçons, à leur première apparition (encadré `? Terme : …`, majuscule au terme), jamais dans
    une leçon ou une unité qui leur serait consacrée (règle générale de
    l'utilisateur, 2026-11-27) ; `kant-cfj-introduction`, faite à sa demande
    auparavant, reste une exception.

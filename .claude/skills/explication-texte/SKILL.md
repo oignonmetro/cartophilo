@@ -243,4 +243,4 @@ Chacune de ces étapes est une passe à part, qui relit tout le doc :
 Quand l'utilisateur demande ensuite d'en faire une unité-texte, la skill
 `unite-texte` reprend le découpage X.Y comme repères des leçons (`passage.label`
 et `passage.part`) et les explications de la phase B comme matière des
-rappels, notions en encadré `? terme : …` à leur première apparition.
+rappels, notions en encadré `? Terme : …` (majuscule au terme) à leur première apparition.
