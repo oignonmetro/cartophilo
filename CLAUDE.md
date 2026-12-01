@@ -198,7 +198,7 @@ pas seulement Glossaire et Repérage.
 - Parenthèse (2026-11-23) : des leçons consécutives d'une unité qui portent
   la même clé `aside:` (ainsi `aside: parmenide` sur `platon-idees-i1b`,
   `i1d`, `i1c`) forment une parenthèse. Dans leur séance, rappel compris,
-  un bouton « Sauter la parenthèse » remet à plus tard ses cartes, de la
+  un bouton « Voir plus tard » remet à plus tard ses cartes, de la
   leçon en cours à la dernière de la parenthèse, compte ces leçons pour
   faites et reprend le parcours juste après (`asideFrom`, `LessonRoute`).
   Dans l'éditeur visuel, le bouton « ( ) Parenthèse », dans la barre du

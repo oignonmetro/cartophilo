@@ -1544,7 +1544,7 @@ function companionsOf(lessons: readonly TreeLesson[], lessonId: string, key: str
 /**
  * Met la leçon entre parenthèses (voir `aside` dans `lessonSchema`) : elle
  * rejoint la parenthèse d'une leçon voisine, ou en ouvre une. Dans l'app, une
- * parenthèse se saute d'un coup (« Sauter la parenthèse », voir `LessonRoute`).
+ * parenthèse se saute d'un coup (« Voir plus tard », voir `LessonRoute`).
  * Une introduction d'unité de texte ou un repérage y est d'office (voir `asideKey`) : le
  * bouton le montre, sans permettre de l'en sortir.
  */

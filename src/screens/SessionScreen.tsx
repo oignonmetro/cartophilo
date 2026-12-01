@@ -696,7 +696,7 @@ function SessionRunner({
                 <span className="inline-flex rotate-180">
                   <ChevronLeftIcon size={14} />
                 </span>
-                Sauter la parenthèse
+                Voir plus tard
               </button>
             )}
           </div>

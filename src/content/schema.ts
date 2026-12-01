@@ -182,7 +182,7 @@ const lessonBase = {
   notes: z.string().optional(),
   /**
    * Parenthèse : des leçons consécutives d'une unité qui portent la même clé
-   * forment un détour qu'on peut sauter d'un coup (« Sauter la parenthèse »,
+   * forment un détour qu'on peut sauter d'un coup (« Voir plus tard »,
    * voir `asideFrom` et `LessonRoute`) ; leurs cartes attendent alors le
    * rattrapage de l'unité. Les introductions d'une unité de texte forment
    * d'office une parenthèse, sans clé à écrire (voir `asideKey`).

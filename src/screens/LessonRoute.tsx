@@ -113,7 +113,7 @@ function LessonSession({ lessonId }: { lessonId: string }) {
   const goTo = (node: NonNullable<ReturnType<typeof nextAfter>>) =>
     navigate(node.lesson ? `/lecon/${node.lesson.id}` : `/etape/${unit.id}/${node.id}`, { replace: true })
 
-  // « Sauter la parenthèse » : ses cartes, de cette leçon à sa fin, sont
+  // « Voir plus tard » : ses cartes, de cette leçon à sa fin, sont
   // remises à plus tard, comme par « Revoir plus tard » (le rattrapage les
   // reprendra avec leurs rappels, voir `buildCatchupSession`), et ses leçons
   // comptent pour faites, sans carte créée (voir `skipTo`) : le parcours
