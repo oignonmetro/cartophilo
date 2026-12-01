@@ -239,6 +239,9 @@ def _flat(s):
     s = s.replace("’", "'").replace(" ", " ")
     s = "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn").lower()
     s = re.sub(r"\d+", " ", s)
+    # La GF extraite colle aussi les mots composés coupés en fin de ligne (« sousjacente »,
+    # traité 34, chap. 13) : le trait d'union s'efface des deux côtés.
+    s = re.sub(r"(?<=[a-z])-(?=[a-z])", "", s)
     s = re.sub(r"[^a-z' ]+", " ", s)
     s = s.replace("ici bas", "icibas")
     # La GF extraite colle les mots coupés en fin de ligne (« luimême ») : on colle partout.
