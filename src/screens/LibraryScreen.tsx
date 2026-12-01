@@ -168,6 +168,13 @@ function doneNodes(
 
 type UnitOrGroup = { kind: 'unit'; unit: Unit } | { kind: 'group'; group: string; units: Unit[] }
 
+/** Initiale (sans accent, en capitale) du titre d'une entrée ou d'un groupe. */
+function initialOf(entry: UnitOrGroup): string | null {
+  const title = entry.kind === 'group' ? entry.group : entry.unit.title
+  const first = title.normalize('NFD').replace(/\p{M}/gu, '').match(/\p{L}/u)
+  return first ? first[0]!.toUpperCase() : null
+}
+
 /**
  * Replie les unités consécutives qui portent le même `group` (voir
  * `content/README.md`), pour une piste trop longue à parcourir d'un seul
@@ -314,7 +321,7 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
   const streak = useProgress((state) => state.streak)
 
   const [activeTrackId, setActiveTrackId] = useState(
-    () => rememberedTrack(course.id, course.tracks) ?? defaultTrackId(course.tracks),
+    () => rememberedTrack(course.id, course.tracks) ?? HOME_TRACK_ID,
   )
   const [pickerOpen, setPickerOpen] = useState(false)
   const pickableCourses = useMemo(() => availableCourses(manifest), [manifest])
@@ -323,7 +330,7 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
   // se réinitialise plutôt que de garder celui (potentiellement inexistant)
   // du cours précédent.
   useEffect(() => {
-    setActiveTrackId(rememberedTrack(course.id, course.tracks) ?? defaultTrackId(course.tracks))
+    setActiveTrackId(rememberedTrack(course.id, course.tracks) ?? HOME_TRACK_ID)
   }, [course.id])
 
   // Les replis de groupe (voir `groupUnits`) partent fermés, et se
@@ -387,8 +394,19 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
     rememberTrack(course.id, id)
   }
 
+  // Sur l'accueil, `track` retombe sur la première piste : l'écran n'en montre
+  // rien (voir `RecentUnitsView`), mais les calculs ci-dessous en ont besoin.
+  const isHome = activeTrackId === HOME_TRACK_ID
   const track = course.tracks.find((candidate) => candidate.id === activeTrackId) ?? course.tracks[0]!
   const tone = TRACK_TONES[track.color] ?? TRACK_TONES.teal
+  const recent = useMemo(
+    () =>
+      recentUnits(course.tracks, lessons, (unit) => {
+        const path = doneNodes(unit, lessons, steps, deferredOfUnit(unit, deferred).length)
+        return path.total > 0 && path.count === path.total
+      }),
+    [course.tracks, lessons, steps, deferred],
+  )
 
   const { level } = levelFromXp(xp)
   const currentStreak = displayedStreak(streak, dayKey(Date.now()))
@@ -408,8 +426,20 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
     // Unités seules et en-têtes de groupe (voir `GroupSection`) partagent la
     // même grille : ce sont des cartes de même gabarit.
     <div className={CARD_GRID}>
-      {groupUnits(track.units).map((entry) =>
-        entry.kind === 'group' ? (
+      {groupUnits(track.units).map((entry, index, entries) => {
+        // Piste Glossaire : une initiale suivie d'un trait, quand elle change.
+        const glossary = track.id === 'glossaire'
+        const letter = glossary ? initialOf(entry) : null
+        const before = glossary && index > 0 ? initialOf(entries[index - 1]!) : null
+        const heading =
+          letter && letter !== before ? (
+            <div className="flex items-center gap-3 pt-2 lg:col-span-full">
+              <span className={`text-lg font-black ${tone.text}`}>{letter}</span>
+              <span className="h-0.5 flex-1 rounded-full bg-line" />
+            </div>
+          ) : null
+        const card =
+          entry.kind === 'group' ? (
           <GroupSection
             key={entry.group}
             group={entry.group}
@@ -448,8 +478,16 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
             reader={readerOf(entry.unit)}
             onReadNotes={hasSeveralNotes(entry.unit) ? () => navigate(`/fiches/${entry.unit.id}`) : undefined}
           />
-        ),
-      )}
+        )
+        return heading ? (
+          <Fragment key={`bloc-${index}`}>
+            {heading}
+            {card}
+          </Fragment>
+        ) : (
+          card
+        )
+      })}
     </div>
   )
 
