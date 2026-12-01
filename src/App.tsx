@@ -3,6 +3,7 @@ import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { CourseProvider } from '@/content/CourseProvider'
 import { NoteRefProvider } from '@/components/NoteRefSheet'
 import { HomeScreen } from '@/screens/HomeScreen'
+import { RecentScreen } from '@/screens/RecentScreen'
 import { NotesReaderScreen } from '@/screens/NotesReaderScreen'
 import { TreatiseTrainRoute } from '@/screens/TreatiseTrainRoute'
 import { LessonRoute } from '@/screens/LessonRoute'
@@ -34,6 +35,7 @@ export default function App() {
         <NoteRefProvider>
           <Routes>
             <Route path="/" element={<HomeScreen />} />
+            <Route path="/accueil" element={<RecentScreen />} />
             <Route path="/lecon/:lessonId" element={<LessonRoute />} />
             <Route path="/fiches/:unitId" element={<NotesReaderScreen />} />
             <Route path="/reperage" element={<TreatiseTrainRoute />} />

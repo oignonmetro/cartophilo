@@ -100,6 +100,21 @@ export function AppSidebar({
 
   return (
     <SidePanel label="Navigation">
+      {/* Au-dessus des cours : l'accueil n'appartient à aucun d'eux. */}
+      <nav aria-label="Accueil">
+        <button
+          type="button"
+          onClick={() => navigate('/accueil')}
+          aria-current={pathname === '/accueil' ? 'page' : undefined}
+          className={`${SIDE_ITEM} ${pathname === '/accueil' ? 'border-line bg-ink/5 text-ink' : SIDE_ITEM_IDLE}`}
+        >
+          <span className="flex w-6 justify-center">
+            <UnitIcon name="clock" size={20} />
+          </span>
+          <span className="flex-1">Accueil</span>
+        </button>
+      </nav>
+
       <nav aria-label="Cours">
         <SideHeading>Cours</SideHeading>
         {courses.map((entry) => {

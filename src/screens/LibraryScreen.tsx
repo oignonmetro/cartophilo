@@ -321,7 +321,7 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
   const streak = useProgress((state) => state.streak)
 
   const [activeTrackId, setActiveTrackId] = useState(
-    () => rememberedTrack(course.id, course.tracks) ?? HOME_TRACK_ID,
+    () => rememberedTrack(course.id, course.tracks) ?? defaultTrackId(course.tracks),
   )
   const [pickerOpen, setPickerOpen] = useState(false)
   const pickableCourses = useMemo(() => availableCourses(manifest), [manifest])
@@ -330,7 +330,7 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
   // se réinitialise plutôt que de garder celui (potentiellement inexistant)
   // du cours précédent.
   useEffect(() => {
-    setActiveTrackId(rememberedTrack(course.id, course.tracks) ?? HOME_TRACK_ID)
+    setActiveTrackId(rememberedTrack(course.id, course.tracks) ?? defaultTrackId(course.tracks))
   }, [course.id])
 
   // Les replis de groupe (voir `groupUnits`) partent fermés, et se
@@ -394,19 +394,8 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
     rememberTrack(course.id, id)
   }
 
-  // Sur l'accueil, `track` retombe sur la première piste : l'écran n'en montre
-  // rien (voir `RecentUnitsView`), mais les calculs ci-dessous en ont besoin.
-  const isHome = activeTrackId === HOME_TRACK_ID
   const track = course.tracks.find((candidate) => candidate.id === activeTrackId) ?? course.tracks[0]!
   const tone = TRACK_TONES[track.color] ?? TRACK_TONES.teal
-  const recent = useMemo(
-    () =>
-      recentUnits(course.tracks, lessons, (unit) => {
-        const path = doneNodes(unit, lessons, steps, deferredOfUnit(unit, deferred).length)
-        return path.total > 0 && path.count === path.total
-      }),
-    [course.tracks, lessons, steps, deferred],
-  )
 
   const { level } = levelFromXp(xp)
   const currentStreak = displayedStreak(streak, dayKey(Date.now()))
@@ -515,6 +504,14 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
               <ChevronLeftIcon size={14} className="-rotate-90 text-ink-faint" />
             </button>
             <div className="flex items-center gap-4 text-sm font-extrabold">
+              <button
+                type="button"
+                onClick={() => navigate('/accueil')}
+                aria-label="Accueil : dernières unités en cours"
+                className="text-ink-faint hover:text-ink"
+              >
+                <UnitIcon name="clock" size={22} />
+              </button>
               <span className="flex items-center gap-1 text-coral">
                 <FlameIcon size={20} /> {currentStreak}
               </span>
