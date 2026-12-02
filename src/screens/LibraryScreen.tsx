@@ -2,6 +2,7 @@ import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import type { LibraryCourse, SubjectGroup, TermEntry, Track, TreatiseEntry, Unit } from '@/content/schema'
+import { foldUnits, pruneFolds, shortGroupTitle, type GroupEntry, type SupergroupEntry, type TrackEntry, type UnitEntry } from '@/content/groups'
 import { countLabel, courseLabel, isTextUnit, isWorkUnit, itemsOfUnit, unitLetters } from '@/content/course'
 import type { LessonProgressMap } from '@/engine/progress'
 import {
@@ -142,7 +143,7 @@ function Fold({
       </button>
 
       {open && (
-        <motion.div initial={{ opacity: 0, y: -6 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.15 }} className={FOLD_PANEL}>
+        <motion.div initial={{ opacity: 0, y: -6 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.15 }} className={`${FOLD_PANEL} ${DRILL_HOST}`}>
           {children}
         </motion.div>
       )}
@@ -166,46 +167,12 @@ function doneNodes(
   return { count: path.filter((node) => node.status === 'done').length, total: path.length }
 }
 
-type UnitOrGroup = { kind: 'unit'; unit: Unit } | { kind: 'group'; group: string; units: Unit[] }
-
-/** Initiale (sans accent, en capitale) du titre d'une entrée ou d'un groupe. */
-function initialOf(entry: UnitOrGroup): string | null {
-  const title = entry.kind === 'group' ? entry.group : entry.unit.title
+/** Initiale (sans accent, en capitale) du titre d'une unité, d'un groupe ou d'un grand groupe. */
+function initialOf(entry: TrackEntry<Unit>): string | null {
+  const title = entry.kind === 'group' ? entry.group : entry.kind === 'supergroup' ? entry.title : entry.unit.title
   const first = title.normalize('NFD').replace(/\p{M}/gu, '').match(/\p{L}/u)
   return first ? first[0]!.toUpperCase() : null
 }
-
-/**
- * Replie les unités consécutives qui portent le même `group` (voir
- * `content/README.md`), pour une piste trop longue à parcourir d'un seul
- * tenant — cinq unités sur l'esthétique de Kant, par exemple. Une unité sans
- * `group` reste seule, exactement comme avant ce repli.
- *
- * Seules les unités *consécutives* se replient ensemble : un même `group`
- * qui reprendrait plus loin, séparé par une unité d'un autre groupe,
- * formerait un second repli plutôt que de rouvrir le premier — la piste
- * garde ainsi l'ordre de déclaration du contenu.
- */
-function groupUnits(units: readonly Unit[]): UnitOrGroup[] {
-  const result: UnitOrGroup[] = []
-  for (const unit of units) {
-    const last = result[result.length - 1]
-    if (unit.group && last?.kind === 'group' && last.group === unit.group) {
-      last.units.push(unit)
-    } else if (unit.group) {
-      result.push({ kind: 'group', group: unit.group, units: [unit] })
-    } else {
-      result.push({ kind: 'unit', unit })
-    }
-  }
-  // Un groupe qui ne finit par ne contenir qu'une seule unité (son seul
-  // membre déclaré, ou le seul resté après un voisin d'un autre groupe)
-  // n'apporte plus rien : le repli n'a de sens qu'à partir de deux unités à
-  // distinguer sous un même en-tête, sans quoi il double la carte de l'unité
-  // d'un niveau de repli vide.
-  return result.map((entry) => (entry.kind === 'group' && entry.units.length === 1 ? { kind: 'unit', unit: entry.units[0]! } : entry))
-}
-
 
 /**
  * Titre thématique de chaque Ennéade, dans la progression voulue par
@@ -333,7 +300,7 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
     setActiveTrackId(rememberedTrack(course.id, course.tracks) ?? defaultTrackId(course.tracks))
   }, [course.id])
 
-  // Les replis de groupe (voir `groupUnits`) partent fermés, et se
+  // Les replis de groupe (voir `content/groups.ts`) partent fermés, et se
   // réinitialisent au changement de piste plutôt que de garder ouvert un
   // groupe qu'on ne reverra qu'en y revenant plus tard.
   const groupsKey = `${course.id}/${activeTrackId}`
@@ -341,10 +308,11 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
   useEffect(() => {
     setOpenGroups(new Set(openGroupsMemory.get(groupsKey)))
   }, [groupsKey])
-  const toggleGroup = (group: string) => {
+  const toggleGroup = (group: string, parent?: string) => {
     setOpenGroups((current) => {
       // Sur ordinateur, un groupe ouvert tient lieu de page : un seul à la fois.
-      const next = new Set(isWide() ? [] : current)
+      // Un groupe pris dans un grand groupe le laisse ouvert.
+      const next = new Set(isWide() ? (parent ? [parent] : []) : current)
       if (current.has(group)) next.delete(group)
       else next.add(group)
       openGroupsMemory.set(groupsKey, next)
@@ -411,11 +379,67 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
   // est déjà restreint au cours affiché.
   const due = useMemo(() => dueCards(Object.values(cards), Date.now()).length, [cards])
 
+  const unitCard = (unit: Unit, compact = false) => (
+    <UnitCard
+      key={unit.id}
+      unit={unit}
+      tone={tone}
+      mastery={unitMastery(unit, cards)}
+      done={doneNodes(unit, lessons, steps, deferredIn(unit))}
+      deferred={deferredIn(unit)}
+      onCatchUp={() => navigate(`/etape/${unit.id}/${CATCHUP_ID}`)}
+      onOpen={() => openUnit(unit)}
+      reader={readerOf(unit)}
+      onReadNotes={hasSeveralNotes(unit) ? () => navigate(`/fiches/${unit.id}`) : undefined}
+      compact={compact}
+    />
+  )
+
+  /** Une unité ou un groupe ; `parent`, le grand groupe qui le contient. */
+  const foldCard = (entry: UnitEntry<Unit> | GroupEntry<Unit>, parent?: { key: string; title: string }) =>
+    entry.kind === 'unit' ? (
+      unitCard(entry.unit, Boolean(parent))
+    ) : (
+      <GroupSection
+        key={entry.group}
+        group={parent ? shortGroupTitle(entry.group, parent.title) : entry.group}
+        units={entry.units}
+        preview={entry.units.map((unit) => unit.title)}
+        tone={tone}
+        cards={cards}
+        open={openGroups.has(entry.group)}
+        onToggle={() => toggleGroup(entry.group, parent?.key)}
+      >
+        {entry.units.map((unit) => unitCard(unit, true))}
+      </GroupSection>
+    )
+
+  const supergroupCard = (entry: SupergroupEntry<Unit>) => {
+    const key = `supergroup:${entry.title}`
+    return (
+      <GroupSection
+        key={key}
+        group={entry.title}
+        units={entry.units}
+        groups={entry.entries.length}
+        preview={entry.entries.map((each) =>
+          each.kind === 'group' ? shortGroupTitle(each.group, entry.title) : each.unit.title,
+        )}
+        tone={tone}
+        cards={cards}
+        open={openGroups.has(key)}
+        onToggle={() => toggleGroup(key)}
+      >
+        {entry.entries.map((each) => foldCard(each, { key, title: entry.title }))}
+      </GroupSection>
+    )
+  }
+
   const unitList = (
     // Unités seules et en-têtes de groupe (voir `GroupSection`) partagent la
     // même grille : ce sont des cartes de même gabarit.
     <div className={CARD_GRID}>
-      {groupUnits(track.units).map((entry, index, entries) => {
+      {pruneFolds(foldUnits(track.units, track.supergroups)).map((entry, index, entries) => {
         // Piste Glossaire : une initiale suivie d'un trait, quand elle change.
         const glossary = track.id === 'glossaire'
         const letter = glossary ? initialOf(entry) : null
@@ -427,47 +451,7 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
               <span className="h-0.5 flex-1 rounded-full bg-line" />
             </div>
           ) : null
-        const card =
-          entry.kind === 'group' ? (
-          <GroupSection
-            key={entry.group}
-            group={entry.group}
-            units={entry.units}
-            tone={tone}
-            cards={cards}
-            open={openGroups.has(entry.group)}
-            onToggle={() => toggleGroup(entry.group)}
-          >
-            {entry.units.map((unit) => (
-              <UnitCard
-                key={unit.id}
-                unit={unit}
-                tone={tone}
-                mastery={unitMastery(unit, cards)}
-                done={doneNodes(unit, lessons, steps, deferredIn(unit))}
-                deferred={deferredIn(unit)}
-                onCatchUp={() => navigate(`/etape/${unit.id}/${CATCHUP_ID}`)}
-                onOpen={() => openUnit(unit)}
-                reader={readerOf(unit)}
-                onReadNotes={hasSeveralNotes(unit) ? () => navigate(`/fiches/${unit.id}`) : undefined}
-                compact
-              />
-            ))}
-          </GroupSection>
-        ) : (
-          <UnitCard
-            key={entry.unit.id}
-            unit={entry.unit}
-            tone={tone}
-            mastery={unitMastery(entry.unit, cards)}
-            done={doneNodes(entry.unit, lessons, steps, deferredIn(entry.unit))}
-            deferred={deferredIn(entry.unit)}
-            onCatchUp={() => navigate(`/etape/${entry.unit.id}/${CATCHUP_ID}`)}
-            onOpen={() => openUnit(entry.unit)}
-            reader={readerOf(entry.unit)}
-            onReadNotes={hasSeveralNotes(entry.unit) ? () => navigate(`/fiches/${entry.unit.id}`) : undefined}
-          />
-        )
+        const card = entry.kind === 'supergroup' ? supergroupCard(entry) : foldCard(entry)
         return heading ? (
           <Fragment key={`bloc-${index}`}>
             {heading}
@@ -944,7 +928,8 @@ function UnitCard({
 }
 
 /**
- * Repli d'unités qui partagent un même `group` (voir `groupUnits`) : un
+ * Repli d'unités qui partagent un même `group`, ou de groupes réunis en un
+ * grand groupe (voir `content/groups.ts`) : un
  * en-tête au même gabarit qu'une carte d'unité, qui déroule ses unités en
  * dessous plutôt que de les étaler toutes dans la liste — utile dès qu'une
  * piste couvre plusieurs unités sur un même auteur ou une même œuvre.
@@ -952,6 +937,8 @@ function UnitCard({
 function GroupSection({
   group,
   units,
+  groups,
+  preview,
   tone,
   cards,
   open,
@@ -960,6 +947,10 @@ function GroupSection({
 }: {
   group: string
   units: Unit[]
+  /** Nombre de groupes réunis, pour un grand groupe. */
+  groups?: number
+  /** Titres de ce que contient le repli (voir `Fold`). */
+  preview: string[]
   tone: (typeof TRACK_TONES)[string]
   cards: Record<string, CardState>
   open: boolean
@@ -977,7 +968,7 @@ function GroupSection({
       open={open}
       onToggle={onToggle}
       tone={tone}
-      preview={units.map((unit) => unit.title)}
+      preview={preview}
       header={
         <>
           <ProgressRing
@@ -988,6 +979,7 @@ function GroupSection({
           <span className="flex-1">
             <span className="text-base leading-tight font-extrabold">{group}</span>
             <span className="mt-0.5 block text-xs font-bold text-ink-faint">
+              {groups ? `${groups} groupes · ` : ''}
               {units.length} unité{units.length > 1 ? 's' : ''} · {countLabel(units[0]!.kind, mastery.total)}
             </span>
           </span>

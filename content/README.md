@@ -309,6 +309,30 @@ l'auteur, déjà donné par le groupe qui la contient. Dans une piste ou un
 cours consacré à un seul auteur (Plotin, Marx), le nom du groupe s'en
 passe : le répéter à chaque groupe serait aussi redondant qu'au sous-titre.
 
+### Réunir des groupes en un grand groupe
+
+Quand les groupes d'une piste s'accumulent, `supergroups` (facultatif, sur la
+piste, dans `course.yaml`) en réunit plusieurs sous un repli de niveau
+supérieur :
+
+```yaml
+  - id: metaphysique
+    supergroups:
+      - title: "Aristote"
+        groups:
+          - "Aristote : la puissance et l'acte"
+          - "La métaphysique d'Aristote (SEP)"
+    units: [theta1, sep-meta1]
+```
+
+`groups` reprend les noms exacts des groupes (un nom qu'aucune unité ne porte
+est sans effet). Ils se rassemblent à la place du
+premier d'entre eux, qu'ils se suivent ou non, sans qu'on déplace aucune unité.
+Sous le grand groupe « Aristote », le préfixe « Aristote : » d'un nom de groupe
+ne s'affiche plus. Un grand groupe qui ne réunit qu'une entrée ne se voit pas.
+Dans l'éditeur visuel, le bouton « ⤴ » d'un groupe l'y range ou l'en sort ; le
+grand groupe s'y renomme (✎) ou s'y défait (✕).
+
 ## Publier le squelette d'un niveau avant son contenu
 
 Une piste (`kind: library`) peut avoir `units: []`, aucune unité. L'écran

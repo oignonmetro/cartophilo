@@ -162,6 +162,9 @@ pas seulement Glossaire et Repérage.
   le plan (`work`), jamais `lessons`. Les schémas qu'elle a eus un temps
   (plan dessiné, « Voir la carte », plan à trous) sont supprimés
   définitivement, code compris (2026-10-07) : ne pas les recréer.
+- Grands groupes (2026-12-02) : `supergroups`, sur une piste de `course.yaml`,
+  réunit des groupes d'unités sous un repli de niveau supérieur (« Aristote »
+  dans La métaphysique et dans les Idées de La vie) ; voir `content/README.md`.
 - Tableau à trous : tout tableau `| … |` d'un rappel de leçon devient,
   juste après le rappel et avant les cartes, deux exercices (`tableExercises` dans
   `src/engine/exercises.ts`) : une colonne vidée à remplir depuis une banque

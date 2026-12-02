@@ -4,9 +4,10 @@ import { ImportSplitDialog, type ImportTarget } from './ImportSplitDialog'
 import { PassageEditor } from './PassageEditor'
 import { PassageHighlighter } from './PassageHighlighter'
 import { asideKey, lessonTables } from '@/content/course'
+import { assignGroup, foldUnits, renameGroup, renameSupergroup, shortGroupTitle, supergroupOf, type GroupEntry, type UnitEntry } from '@/content/groups'
 import { tableExercises } from '@/engine/exercises'
 import { createRng } from '@/engine/rng'
-import type { Lesson } from '@/content/schema'
+import type { Lesson, Supergroup } from '@/content/schema'
 import { TablesEditor } from './TablesEditor'
 import { formattingShortcut } from './formatting'
 import { RichNotesEditor, TitleField } from './RichNotesEditor'
@@ -65,17 +66,6 @@ function nextPointId(lessonId: string, points: PointDTO[]): string {
     if (Number.isFinite(n)) max = Math.max(max, n)
   }
   return `${prefix}${max + 1}`
-}
-
-/** Un unique repli par `group` : les unités consécutives qui le partagent. */
-function groupUnits(units: TreeUnit[]): { label: string | null; units: TreeUnit[] }[] {
-  const out: { label: string | null; units: TreeUnit[] }[] = []
-  for (const unit of units) {
-    const last = out[out.length - 1]
-    if (unit.group && last?.label === unit.group) last.units.push(unit)
-    else out.push({ label: unit.group, units: [unit] })
-  }
-  return out
 }
 
 /**
@@ -405,17 +395,51 @@ export default function ContentEditorScreen() {
     },
     [unitDrag, writeTrackUnits],
   )
+  const writeSupergroups = useCallback(
+    async (course: string, track: TreeTrack, supergroups: Supergroup[]) => {
+      try {
+        const res = await fetch(`/api/supergroups?course=${course}&track=${track.id}`, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ supergroups }),
+        })
+        const data = await res.json()
+        if (!res.ok) throw new Error(data.error ?? res.statusText)
+        await loadTree()
+      } catch (err) {
+        window.alert(`Impossible de ranger les groupes : ${(err as Error).message}`)
+      }
+    },
+    [loadTree],
+  )
+  /** Range un groupe dans un grand groupe, existant ou neuf ; un nom vide l'en sort. */
+  const askSupergroup = useCallback(
+    (course: string, track: TreeTrack, group: string) => {
+      const current = supergroupOf(track.supergroups, group) ?? ''
+      const others = track.supergroups.map((each) => `« ${each.title} »`).join(', ')
+      const answer = window.prompt(
+        `Grand groupe de « ${group} » (laisser vide pour l'en sortir)${others ? `\nDéjà là : ${others}` : ''}`,
+        current,
+      )
+      if (answer === null || answer.trim() === current) return
+      void writeSupergroups(course, track, assignGroup(track.supergroups, group, answer.trim() || null))
+    },
+    [writeSupergroups],
+  )
   /** Renomme (`label`) ou défait (`null`) un groupe : ses unités changent de `group`, sans bouger. */
   const regroup = useCallback(
-    (course: string, track: TreeTrack, members: TreeUnit[], label: string | null) => {
+    async (course: string, track: TreeTrack, group: string, members: TreeUnit[], label: string | null) => {
       const ids = new Set(members.map((unit) => unit.id))
-      void writeTrackUnits(
+      await writeTrackUnits(
         course,
         track,
         track.units.map((unit) => ({ id: unit.id, group: ids.has(unit.id) ? label : unit.group })),
       )
+      // Le grand groupe qui nommait ce groupe suit son nouveau nom.
+      if (supergroupOf(track.supergroups, group) !== null)
+        await writeSupergroups(course, track, renameGroup(track.supergroups, group, label))
     },
-    [writeTrackUnits],
+    [writeTrackUnits, writeSupergroups],
   )
 
   const save = useCallback(async (): Promise<boolean> => {
@@ -618,8 +642,8 @@ export default function ContentEditorScreen() {
                             + Nouveau groupe
                           </button>
                       </div>
-                      {groupUnits(track.units).map((entry, index) => {
-                        const units = entry.units.map((unit) => (
+                      {(() => {
+                        const unitRows = (rows: TreeUnit[]) => rows.map((unit) => (
                             <details key={unit.id} className="mb-0.5">
                               <summary
                                 draggable
@@ -812,9 +836,8 @@ export default function ContentEditorScreen() {
                             </details>
                           ))
                         // Un groupe se déploie comme un sous-onglet : son nom, puis ses unités en retrait.
-                        const label = entry.label
-                        return label ? (
-                          <details key={`g-${index}-${label}`} className="mb-0.5">
+                        const groupRow = (label: string, members: TreeUnit[], title: string, key: string) => (
+                          <details key={key} className="mb-0.5">
                             <summary
                               onDragOver={(event) => {
                                 if (!unitDrag || unitDrag.course !== course.id || unitDrag.track !== track.id) return
@@ -832,9 +855,21 @@ export default function ContentEditorScreen() {
                               }`}
                             >
                               <span className="flex-1">
-                                {label}
-                                <span className="ml-1 font-normal text-ink-faint">({entry.units.length})</span>
+                                {title}
+                                <span className="ml-1 font-normal text-ink-faint">({members.length})</span>
                               </span>
+                              <button
+                                type="button"
+                                title="Ranger dans un grand groupe, ou l'en sortir"
+                                onClick={(event) => {
+                                  event.preventDefault()
+                                  event.stopPropagation()
+                                  askSupergroup(course.id, track, label)
+                                }}
+                                className="rounded px-1 text-ink-faint opacity-0 hover:text-teal-deep group-hover:opacity-100"
+                              >
+                                ⤴
+                              </button>
                               <button
                                 type="button"
                                 title="Renommer le groupe"
@@ -842,7 +877,7 @@ export default function ContentEditorScreen() {
                                   event.preventDefault()
                                   event.stopPropagation()
                                   const renamed = window.prompt('Nouveau nom du groupe', label)?.trim()
-                                  if (renamed && renamed !== label) regroup(course.id, track, entry.units, renamed)
+                                  if (renamed && renamed !== label) void regroup(course.id, track, label, members, renamed)
                                 }}
                                 className="rounded px-1 text-ink-faint opacity-0 hover:text-teal-deep group-hover:opacity-100"
                               >
@@ -855,21 +890,70 @@ export default function ContentEditorScreen() {
                                   event.preventDefault()
                                   event.stopPropagation()
                                   if (window.confirm(`Défaire le groupe « ${label} » ? Ses unités restent à leur place, sans groupe.`))
-                                    regroup(course.id, track, entry.units, null)
+                                    void regroup(course.id, track, label, members, null)
                                 }}
                                 className="rounded px-1 text-ink-faint opacity-0 hover:text-error group-hover:opacity-100"
                               >
                                 ✕
                               </button>
                             </summary>
-                            <div className="ml-2 border-l-2 border-line pl-2">{units}</div>
+                            <div className="ml-2 border-l-2 border-line pl-2">{unitRows(members)}</div>
                           </details>
-                        ) : (
-                          <div key={`u-${index}`} className="mb-0.5">
-                            {units}
-                          </div>
                         )
-                      })}
+                        const supergroupRow = (title: string, entries: (UnitEntry<TreeUnit> | GroupEntry<TreeUnit>)[]) => (
+                          <details key={`s-${title}`} className="mb-0.5">
+                            <summary className="group flex cursor-pointer items-center gap-1 rounded-lg px-2 py-1 text-xs font-black text-teal-deep uppercase">
+                              <span className="flex-1">
+                                {title}
+                                <span className="ml-1 font-normal text-ink-faint">({entries.length})</span>
+                              </span>
+                              <button
+                                type="button"
+                                title="Renommer le grand groupe"
+                                onClick={(event) => {
+                                  event.preventDefault()
+                                  event.stopPropagation()
+                                  const renamed = window.prompt('Nouveau nom du grand groupe', title)?.trim()
+                                  if (renamed && renamed !== title)
+                                    void writeSupergroups(course.id, track, renameSupergroup(track.supergroups, title, renamed))
+                                }}
+                                className="rounded px-1 text-ink-faint opacity-0 hover:text-teal-deep group-hover:opacity-100"
+                              >
+                                ✎
+                              </button>
+                              <button
+                                type="button"
+                                title="Défaire le grand groupe (ses groupes restent)"
+                                onClick={(event) => {
+                                  event.preventDefault()
+                                  event.stopPropagation()
+                                  if (window.confirm(`Défaire le grand groupe « ${title} » ? Ses groupes restent.`))
+                                    void writeSupergroups(course.id, track, renameSupergroup(track.supergroups, title, null))
+                                }}
+                                className="rounded px-1 text-ink-faint opacity-0 hover:text-error group-hover:opacity-100"
+                              >
+                                ✕
+                              </button>
+                            </summary>
+                            <div className="ml-2 border-l-2 border-line pl-2">
+                              {entries.map((each, at) =>
+                                each.kind === 'group'
+                                  ? groupRow(each.group, each.units, shortGroupTitle(each.group, title), `g-${at}-${each.group}`)
+                                  : unitRows([each.unit]),
+                              )}
+                            </div>
+                          </details>
+                        )
+                        return foldUnits(track.units, track.supergroups).map((entry, index) => {
+                          if (entry.kind === 'supergroup') return supergroupRow(entry.title, entry.entries)
+                          if (entry.kind === 'group') return groupRow(entry.group, entry.units, entry.group, `g-${index}-${entry.group}`)
+                          return (
+                            <div key={`u-${index}`} className="mb-0.5">
+                              {unitRows([entry.unit])}
+                            </div>
+                          )
+                        })
+                      })()}
                       {(pendingGroups[`${course.id}/${track.id}`] ?? [])
                         .filter((label) => !track.units.some((unit) => unit.group === label))
                         .map((label) => (

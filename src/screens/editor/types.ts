@@ -1,3 +1,5 @@
+import type { Supergroup } from '@/content/schema'
+
 /** Types échangés avec l'API de l'éditeur (`tools/content-editor/api-plugin.ts`). */
 
 export interface TreeLesson {
@@ -25,6 +27,8 @@ export interface TreeTrack {
   title: string
   kind: TrackKind
   units: TreeUnit[]
+  /** Les grands groupes de la piste (voir `supergroupSchema`). */
+  supergroups: Supergroup[]
   /** Piste rangée d'office (glossaire par titre, piste chronologique) : son ordre ne se déplace pas. */
   sorted: boolean
 }

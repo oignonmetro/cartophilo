@@ -45,6 +45,7 @@ interface TreeTrack {
   title: string
   kind: string
   units: TreeUnit[]
+  supergroups: { title: string; groups: string[] }[]
   sorted: boolean
 }
 
@@ -180,6 +181,7 @@ function buildTree(): TreeCourse[] {
         title: String(t.title ?? t.id),
         kind: String(t.kind ?? 'grammar'),
         units: orderTrackUnits(id, t.order === 'chronological' ? 'chronological' : undefined, units),
+        supergroups: (t.supergroups ?? []) as TreeTrack['supergroups'],
         sorted: ALPHABETICAL_TRACKS.has(id) || t.order === 'chronological',
       })
     }
@@ -610,6 +612,57 @@ export function contentEditorApi(): Plugin {
             if (!isMap(doc.contents)) continue
             if (setUnitGroup(doc.contents, unit.group)) writeYamlDoc(unitFile, doc)
           }
+          sendJson(res, 200, { ok: true })
+        } catch (error) {
+          sendJson(res, 500, { error: String((error as Error).message) })
+        }
+      })
+
+      // Les grands groupes d'une piste, remplacés d'un bloc : le calcul se
+      // fait dans l'éditeur (voir `src/content/groups.ts`).
+      server.middlewares.use('/api/supergroups', async (req, res) => {
+        if (req.method !== 'PUT') {
+          sendJson(res, 405, { error: 'méthode non supportée' })
+          return
+        }
+        const url = new URL(req.url ?? '', 'http://localhost')
+        const course = url.searchParams.get('course')
+        const track = url.searchParams.get('track')
+        if (!course || !track) {
+          sendJson(res, 400, { error: 'course et track sont requis' })
+          return
+        }
+        try {
+          const body = JSON.parse(await readBody(req)) as { supergroups?: TreeTrack['supergroups'] }
+          const wanted = (body.supergroups ?? []).filter((each) => each.title.trim() && each.groups.length > 0)
+          const courseFile = join(contentDir, course, 'course.yaml')
+          const courseDoc = readYamlDoc(courseFile)
+          const tracksData = ((courseDoc.toJS() as Record<string, unknown>).tracks ?? []) as Record<string, unknown>[]
+          const trackIdx = tracksData.findIndex((t) => t.id === track)
+          const node = trackIdx === -1 ? null : courseDoc.getIn(['tracks', trackIdx])
+          if (!isMap(node)) {
+            sendJson(res, 404, { error: `piste "${track}" introuvable` })
+            return
+          }
+          if (wanted.length === 0) node.delete('supergroups')
+          else {
+            const seq = new YAMLSeq()
+            for (const each of wanted) {
+              const map = new YAMLMap()
+              map.set('title', dq(each.title.trim()))
+              const groups = new YAMLSeq()
+              for (const group of each.groups) groups.items.push(dq(group))
+              map.set('groups', groups)
+              seq.items.push(map)
+            }
+            if (node.has('supergroups')) node.set('supergroups', seq)
+            else {
+              // Juste avant les unités, qu'ils rangent.
+              const at = node.items.findIndex((pair) => isScalar(pair.key) && pair.key.value === 'units')
+              node.items.splice(at === -1 ? node.items.length : at, 0, new Pair(new Scalar('supergroups'), seq))
+            }
+          }
+          writeYamlDoc(courseFile, courseDoc, { indentSeq: true })
           sendJson(res, 200, { ok: true })
         } catch (error) {
           sendJson(res, 500, { error: String((error as Error).message) })

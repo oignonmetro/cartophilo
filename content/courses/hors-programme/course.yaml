@@ -17,7 +17,7 @@ tagline: "Sujet libre : tout peut tomber."
 status: available
 default: true
 layout: library
-version: 154
+version: 155
 
 tracks:
   - id: morale
@@ -64,6 +64,13 @@ tracks:
     # Sépare la morale du reste : elle seule, parmi ces six pistes, est
     # aussi au programme de l'oral.
     dividerBefore: true
+    supergroups:
+      - title: "Aristote"
+        groups:
+          - "Aristote : la puissance et l'acte"
+          - "Aristote : la philosophie première"
+          - "La métaphysique d'Aristote"
+          - "La métaphysique d'Aristote (SEP)"
     units:
       - theta1
       - theta2

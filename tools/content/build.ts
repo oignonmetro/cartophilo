@@ -25,6 +25,7 @@ import { z } from 'zod'
 import {
   courseSchema,
   subjectSchema,
+  supergroupSchema,
   treatiseEntrySchema,
   unitColorSchema,
   unitSchema,
@@ -104,6 +105,8 @@ const courseFileSchema = z.discriminatedUnion('layout', [
           dividerBefore: z.boolean().default(false),
           // Vide, une piste publie le squelette d'un niveau avant tout contenu.
           units: z.array(z.string()),
+          // Grands groupes, qui réunissent des groupes d'unités.
+          supergroups: z.array(supergroupSchema).optional(),
           // Index de référence pure (voir Plotin, piste Repérage) : entrées
           // écrites en clair ici, jamais renvoyées à units/ comme les leçons.
           entries: z.array(treatiseEntrySchema).optional(),

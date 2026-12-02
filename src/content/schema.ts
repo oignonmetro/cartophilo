@@ -542,6 +542,18 @@ export const unitSchema = z.object({
 })
 
 /**
+ * Un grand groupe d'une piste : il réunit sous un même repli des groupes
+ * d'unités (voir `group` dans `unitSchema`), par exemple « Aristote » pour les
+ * groupes sur cet auteur. Il les nomme, et les rassemble à la place du premier
+ * d'entre eux, qu'ils se suivent ou non (voir `content/groups.ts`).
+ */
+export const supergroupSchema = z.object({
+  title: z.string().min(1),
+  groups: z.array(z.string().min(1)).min(1),
+})
+export type Supergroup = z.infer<typeof supergroupSchema>
+
+/**
  * Une piste de l'agencement `library` : un onglet de l'écran d'accueil.
  *
  * `units` peut être vide : c'est ce qui permet de publier le squelette d'un
@@ -558,6 +570,8 @@ export const trackSchema = z.object({
   /** Trait vertical avant cet onglet, pour isoler un sous-ensemble de pistes. */
   dividerBefore: z.boolean().default(false),
   units: z.array(unitSchema),
+  /** Les grands groupes de la piste (voir `supergroupSchema`). */
+  supergroups: z.array(supergroupSchema).optional(),
   /**
    * Index de référence pur : une liste plate d'entrées cliquables, chacune
    * ouvrant un résumé, sans jamais passer par le moteur de leçons ni la
