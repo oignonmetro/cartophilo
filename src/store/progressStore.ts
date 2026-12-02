@@ -190,6 +190,8 @@ interface ProgressState extends ProgressSnapshot {
    * la série restent, et les étapes de révision de l'unité aussi.
    */
   resetLesson: (courseId: string, lessonId: string, itemIds: readonly string[]) => void
+  /** Remet toute une unité à zéro : ses leçons, ses étapes, ses cartes et leurs reports. */
+  resetUnit: (courseId: string, unitId: string, lessonIds: readonly string[], itemIds: readonly string[]) => void
   /** Clôt une session de leçon : plancher d'acquisition, XP, série. */
   finishLesson: (
     courseId: string,
@@ -546,6 +548,25 @@ export const useProgress = create<ProgressState>()(
             cards: { ...state.cards, [courseId]: without(state.cards[courseId]) },
             deferred: { ...state.deferred, [courseId]: without(state.deferred[courseId]) },
             lessons: { ...state.lessons, [courseId]: lessons },
+          }
+        }),
+
+      resetUnit: (courseId, unitId, lessonIds, itemIds) =>
+        set((state) => {
+          const drop = new Set(itemIds)
+          const without = <T,>(bucket: Record<string, T> | undefined) =>
+            Object.fromEntries(Object.entries(bucket ?? {}).filter(([id]) => !drop.has(id)))
+          const lessons = Object.fromEntries(
+            Object.entries(state.lessons[courseId] ?? {}).filter(([id]) => !lessonIds.includes(id)),
+          )
+          const steps = Object.fromEntries(
+            Object.entries(state.steps[courseId] ?? {}).filter(([id]) => !id.startsWith(`${unitId}:`)),
+          )
+          return {
+            cards: { ...state.cards, [courseId]: without(state.cards[courseId]) },
+            deferred: { ...state.deferred, [courseId]: without(state.deferred[courseId]) },
+            lessons: { ...state.lessons, [courseId]: lessons },
+            steps: { ...state.steps, [courseId]: steps },
           }
         }),
 

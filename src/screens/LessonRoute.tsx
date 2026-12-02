@@ -202,12 +202,13 @@ function LessonSession({ lessonId }: { lessonId: string }) {
       onQuit={backHome}
       onSkipAside={aside.length > 0 ? skipAside : undefined}
       onReset={() => {
-        useProgress.getState().resetLesson(
+        useProgress.getState().resetUnit(
           course.id,
-          lessonId,
-          itemsOfLesson(entry.lesson, entry.unit).map((item) => item.id),
+          unit.id,
+          unit.lessons.map((lesson) => lesson.id),
+          unit.lessons.flatMap((lesson) => itemsOfLesson(lesson, unit).map((item) => item.id)),
         )
-        clearSnapshot(course.id, lessonId)
+        for (const lesson of unit.lessons) clearSnapshot(course.id, lesson.id)
         setSaved(null)
         setLevel(0)
         setAttempt((value) => value + 1)

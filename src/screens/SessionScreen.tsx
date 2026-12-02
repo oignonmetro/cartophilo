@@ -706,13 +706,13 @@ function SessionRunner({
               <button
                 type="button"
                 onClick={() => {
-                  if (window.confirm("Réinitialiser l'apprentissage de cette leçon ? Ses cartes et son avancement seront effacés.")) onReset()
+                  if (window.confirm("Réinitialiser l'apprentissage de cette unité ? Les cartes et l'avancement de toutes ses leçons seront effacés.")) onReset()
                 }}
-                title="Effacer ce qui est appris de cette leçon et la reprendre depuis le début"
+                title="Effacer ce qui est appris dans toute l'unité et la reprendre depuis le début"
                 className={`${deferrable || onSkipAside ? '' : 'ml-auto '}flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-xs font-extrabold text-ink-faint transition-colors hover:bg-ink/5 hover:text-ink-soft`}
               >
                 <RefreshIcon size={14} />
-                Réinitialiser la leçon
+                Réinitialiser l'unité
               </button>
             )}
           </div>
