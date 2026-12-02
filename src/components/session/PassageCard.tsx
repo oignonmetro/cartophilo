@@ -168,6 +168,7 @@ export function PassageCard({
                 <CorrectionGap
                   typed={value}
                   expected={point.answer}
+                  compare
                   onResolved={() => setGapResolved(true)}
                   onSkip={() => onAnswer(false)}
                 />

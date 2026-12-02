@@ -365,6 +365,7 @@ export function GrammarGap({
                 <CorrectionGap
                   typed={value}
                   expected={point.answer}
+                  compare
                   onResolved={() => setGapResolved(true)}
                   onSkip={() => onAnswer(false)}
                 />

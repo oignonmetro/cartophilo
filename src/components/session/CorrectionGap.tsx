@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react'
 import { motion } from 'framer-motion'
+import { diffAnswer } from '@/engine/answerDiff'
 import { learningLanguage } from '@/lib/speech'
 import { useProgress } from '@/store/progressStore'
 import { divergenceAt } from './ExpectedAnswer'
@@ -40,11 +41,18 @@ const SKIPPABLE_ANSWER = 60
 export function CorrectionGap({
   typed,
   expected,
+  compare = false,
   onResolved,
   onSkip,
 }: {
   typed: string
   expected: string
+  /**
+   * Compare mot à mot (cartes à trou, citations surtout) : la réponse tapée
+   * se réaffiche, ses mots faux barrés, et ceux qu'il fallait écrire sont
+   * surlignés dans la réponse attendue (voir `diffAnswer`).
+   */
+  compare?: boolean
   onResolved: () => void
   /** Passe à l'exercice suivant sans recopier (longues réponses seulement). */
   onSkip: () => void
@@ -111,11 +119,52 @@ export function CorrectionGap({
   }
   const type = (next: string) => setValue(next.slice(0, hole.length))
 
+  // Rien à comparer quand rien n'a été tapé (« Je ne sais pas »).
+  const diff = compare && typed.trim() ? diffAnswer(typed, expected) : null
+
   return (
     <div className="flex w-full min-w-0 flex-col items-center gap-2 text-center">
+      {diff && (
+        <p className="max-w-full text-base leading-relaxed font-bold break-words whitespace-pre-wrap text-ink-soft">
+          <span className="block text-xs font-black tracking-wide text-ink-faint uppercase">Votre réponse</span>
+          {diff.typed.map((segment) =>
+            segment.wrong ? (
+              <mark key={segment.at} className="rounded bg-error/20 px-0.5 font-black text-error line-through">
+                {segment.text}
+              </mark>
+            ) : (
+              segment.text
+            ),
+          )}
+        </p>
+      )}
+
       <span className={`max-w-full font-black break-words ${long ? 'text-xl leading-snug' : 'text-4xl'}`}>
-        {prefix}
-        <span className="underline decoration-2 underline-offset-4">{hole}</span>
+        {diff?.shared ? (
+          // Les mots retrouvés passent à l'encre : seuls les manqués ressortent.
+          <span className="leading-relaxed whitespace-pre-wrap text-ink">
+            {diff.expected.map((segment) => {
+              const underline = targeted && segment.at >= at ? 'underline decoration-2 underline-offset-4' : ''
+              return segment.wrong ? (
+                <mark
+                  key={segment.at}
+                  className="rounded bg-error/20 px-0.5 text-error underline decoration-2 underline-offset-4"
+                >
+                  {segment.text}
+                </mark>
+              ) : (
+                <span key={segment.at} className={underline}>
+                  {segment.text}
+                </span>
+              )
+            })}
+          </span>
+        ) : (
+          <>
+            {prefix}
+            <span className="underline decoration-2 underline-offset-4">{hole}</span>
+          </>
+        )}
       </span>
 
       {resolved ? (
