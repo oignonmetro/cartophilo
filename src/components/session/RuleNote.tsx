@@ -624,12 +624,14 @@ function withGaps(text: string, gaps: GapSlots | undefined): ReactNode {
     if (index % 2 === 0) return <Fragment key={index}>{piece}</Fragment>
     // Ce qui touche le trou sans espace (voir `RichGaps`) est rendu avec lui
     // dans une enveloppe insécable, sans quoi le navigateur coupe à ses bords.
+    // Le trou lui-même rétablit le passage à la ligne : une réponse longue (une
+    // phrase citée entière) sortirait sinon de la carte.
     const [before, rank, after] = piece.split(GLUE)
     if (!before && !after) return <Fragment key={index}>{gaps.render(Number(rank))}</Fragment>
     return (
       <span key={index} className="whitespace-nowrap">
         {before}
-        {gaps.render(Number(rank))}
+        <span className="whitespace-normal">{gaps.render(Number(rank))}</span>
         {after}
       </span>
     )

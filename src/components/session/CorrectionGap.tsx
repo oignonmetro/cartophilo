@@ -4,6 +4,9 @@ import { learningLanguage } from '@/lib/speech'
 import { useProgress } from '@/store/progressStore'
 import { divergenceAt } from './ExpectedAnswer'
 
+/** Au-delà de ce nombre de caractères, la réponse à recopier passe en bloc. */
+const LONG_ANSWER = 32
+
 /**
  * Réponse attendue, mise en valeur, avec en dessous une invite à la
  * réécrire — recopier grave mieux que lire, mais ce n'est plus un test : la
@@ -43,7 +46,7 @@ export function CorrectionGap({
   const [value, setValue] = useState('')
   const [resolved, setResolved] = useState(false)
   const [shake, setShake] = useState(false)
-  const input = useRef<HTMLInputElement>(null)
+  const input = useRef<HTMLInputElement & HTMLTextAreaElement>(null)
 
   useEffect(() => {
     input.current?.focus()
@@ -71,10 +74,26 @@ export function CorrectionGap({
   }, [value])
 
   const width = Math.max(hole.length, 1)
+  // Une réponse longue (une phrase citée entière) ne tient ni en grands
+  // caractères ni dans un champ d'une ligne : elle se lit et se recopie dans un
+  // bloc qui passe à la ligne et s'allonge vers le bas.
+  const long = hole.length > LONG_ANSWER
+  const field = {
+    ref: input,
+    value,
+    animate: shake ? { x: [0, -6, 6, -4, 4, 0] } : {},
+    transition: { duration: 0.35 },
+    autoCapitalize: 'off',
+    autoCorrect: 'off',
+    spellCheck: false,
+    lang: learningLanguage(),
+    'aria-label': 'Recopier la partie manquante',
+  }
+  const type = (next: string) => setValue(next.slice(0, hole.length))
 
   return (
-    <div className="flex flex-col items-center gap-2 text-center">
-      <span className="text-4xl font-black">
+    <div className="flex w-full min-w-0 flex-col items-center gap-2 text-center">
+      <span className={`max-w-full font-black break-words ${long ? 'text-xl leading-snug' : 'text-4xl'}`}>
         {prefix}
         <span className="underline decoration-2 underline-offset-4">{hole}</span>
       </span>
@@ -82,22 +101,27 @@ export function CorrectionGap({
       {resolved ? (
         <p className="text-sm font-bold text-success">Recopiée, bien joué.</p>
       ) : (
-        <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+        <div className="flex w-full flex-wrap items-center justify-center gap-x-3 gap-y-1">
           <span className="text-sm font-bold">Réécrivez-la :</span>
-          <motion.input
-            ref={input}
-            value={value}
-            onChange={(event) => setValue(event.target.value.slice(0, hole.length))}
-            animate={shake ? { x: [0, -6, 6, -4, 4, 0] } : {}}
-            transition={{ duration: 0.35 }}
-            autoCapitalize="off"
-            autoCorrect="off"
-            spellCheck={false}
-            lang={learningLanguage()}
-            aria-label="Recopier la partie manquante"
-            style={{ width: `${width}ch` }}
-            className="border-b-4 border-ink-faint bg-transparent text-center text-lg font-black outline-none focus:border-teal"
-          />
+          {long ? (
+            <motion.textarea
+              {...field}
+              rows={Math.ceil(hole.length / 45)}
+              onChange={(event) => type(event.target.value)}
+              // La réponse tient en un paragraphe : Entrée n'y ajoute rien.
+              onKeyDown={(event) => {
+                if (event.key === 'Enter') event.preventDefault()
+              }}
+              className="field-sizing-content w-full resize-none border-b-4 border-ink-faint bg-transparent text-center text-lg font-black outline-none focus:border-teal"
+            />
+          ) : (
+            <motion.input
+              {...field}
+              onChange={(event) => type(event.target.value)}
+              style={{ width: `${width}ch` }}
+              className="max-w-full border-b-4 border-ink-faint bg-transparent text-center text-lg font-black outline-none focus:border-teal"
+            />
+          )}
         </div>
       )}
     </div>

@@ -136,8 +136,8 @@ export function PassageCard({
         <AnswerModeSwitch mode={mode} disabled={answered} onChange={setMode} />
       </div>
 
-      <div className="min-h-0 flex-1 overflow-y-auto md:flex md:flex-col md:justify-[safe_center]">
-        <div className="card-3d flex flex-col gap-3 px-5 py-6 md:px-10 md:py-10">
+      <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto md:justify-[safe_center]">
+        <div className="card-3d flex shrink-0 flex-col gap-3 px-5 py-6 md:px-10 md:py-10">
           <p className={`${textSize} ${sentenceTextSizeMd(textSize)} text-center leading-relaxed font-semibold`}>
             <RichGaps
               text={point.sentence}
@@ -150,6 +150,26 @@ export function PassageCard({
             </motion.p>
           )}
         </div>
+
+        {/* La correction défile avec la carte : sous une longue réponse, figée
+            en bas, elle ne laissait à la carte qu'une lucarne. */}
+        {checked !== null && (
+          <motion.div
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            className={`flex shrink-0 flex-col items-center gap-1 rounded-2xl border-2 px-4 py-3 text-center text-sm ${
+              checked ? 'border-success/40 bg-success/10' : 'border-error/40 bg-error/10'
+            }`}
+          >
+            {checked ? (
+              <p className="font-extrabold text-success">Exact.</p>
+            ) : (
+              <div className="w-full text-error">
+                <CorrectionGap typed={value} expected={point.answer} onResolved={() => setGapResolved(true)} />
+              </div>
+            )}
+          </motion.div>
+        )}
       </div>
 
       <div className={`flex shrink-0 flex-col ${keyboardOpen ? 'gap-2' : 'gap-3'}`}>
@@ -185,24 +205,6 @@ export function PassageCard({
               </button>
             )}
           </>
-        )}
-
-        {checked !== null && (
-          <motion.div
-            initial={{ opacity: 0, y: 6 }}
-            animate={{ opacity: 1, y: 0 }}
-            className={`flex flex-col items-center gap-1 rounded-2xl border-2 px-4 py-3 text-center text-sm ${
-              checked ? 'border-success/40 bg-success/10' : 'border-error/40 bg-error/10'
-            }`}
-          >
-            {checked ? (
-              <p className="font-extrabold text-success">Exact.</p>
-            ) : (
-              <div className="text-error">
-                <CorrectionGap typed={value} expected={point.answer} onResolved={() => setGapResolved(true)} />
-              </div>
-            )}
-          </motion.div>
         )}
 
         {checked !== null ? (
