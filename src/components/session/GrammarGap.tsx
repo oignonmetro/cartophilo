@@ -16,6 +16,7 @@ import { Rich, RichGaps } from './RuleNote'
 import { ExpectedAnswer } from './ExpectedAnswer'
 import { AnswerModeSwitch } from './AnswerModeSwitch'
 import { RATINGS, RevealButtons } from './RevealButtons'
+import { TypedAnswer } from './TypedAnswer'
 import { useSessionHaptics } from './useSessionHaptics'
 import { useSessionSounds } from './useSessionSounds'
 
@@ -253,6 +254,7 @@ export function GrammarGap({
                     ref={blank}
                     value={revealable && mode === 'reveal' ? (revealed ? point.answer : '') : value}
                     state={revealable && mode === 'reveal' ? (revealed ? 'revealed' : null) : checked}
+                    expected={bank ? undefined : point.answer}
                   />
                 ) : (
                   '___'
@@ -434,10 +436,11 @@ export function GrammarGap({
   )
 }
 
-const Blank = forwardRef<HTMLSpanElement, { value: string; state: null | boolean | 'revealed' }>(function Blank(
-  { value, state },
-  ref,
-) {
+const Blank = forwardRef<
+  HTMLSpanElement,
+  { value: string; state: null | boolean | 'revealed'; /** Réponse écrite : ses seuls mots faux se barrent. */ expected?: string }
+>(function Blank({ value, state, expected }, ref) {
+  const compared = state === false && expected !== undefined && value.trim() ? expected : null
   const tone =
     state === null
       ? 'border-ink-faint text-ink'
@@ -447,11 +450,13 @@ const Blank = forwardRef<HTMLSpanElement, { value: string; state: null | boolean
           'border-teal text-teal-deep'
         : state
           ? 'border-success text-success'
-          : 'border-error text-error line-through'
+          : compared
+            ? 'border-error text-ink'
+            : 'border-error text-error line-through'
 
   return (
     <span ref={ref} className={`mx-1 inline-block min-w-28 border-b-4 px-2 text-center align-baseline ${tone}`}>
-      {value || ' '}
+      {compared ? <TypedAnswer typed={value.trim()} expected={compared} /> : value || ' '}
     </span>
   )
 })

@@ -48,9 +48,9 @@ export function CorrectionGap({
   typed: string
   expected: string
   /**
-   * Compare mot à mot (cartes à trou, citations surtout) : la réponse tapée
-   * se réaffiche, ses mots faux barrés, et ceux qu'il fallait écrire sont
-   * surlignés dans la réponse attendue (voir `diffAnswer`).
+   * Compare mot à mot (cartes à trou, citations surtout) : les mots qu'il
+   * fallait écrire sont surlignés dans la réponse attendue (voir
+   * `diffAnswer`). La réponse tapée, elle, reste dans son trou (`TypedAnswer`).
    */
   compare?: boolean
   onResolved: () => void
@@ -124,21 +124,6 @@ export function CorrectionGap({
 
   return (
     <div className="flex w-full min-w-0 flex-col items-center gap-2 text-center">
-      {diff && (
-        <p className="max-w-full text-base leading-relaxed font-bold break-words whitespace-pre-wrap text-ink-soft">
-          <span className="block text-xs font-black tracking-wide text-ink-faint uppercase">Votre réponse</span>
-          {diff.typed.map((segment) =>
-            segment.wrong ? (
-              <mark key={segment.at} className="rounded bg-error/20 px-0.5 font-black text-error line-through">
-                {segment.text}
-              </mark>
-            ) : (
-              segment.text
-            ),
-          )}
-        </p>
-      )}
-
       <span className={`max-w-full font-black break-words ${long ? 'text-xl leading-snug' : 'text-4xl'}`}>
         {diff?.shared ? (
           // Les mots retrouvés passent à l'encre : seuls les manqués ressortent.

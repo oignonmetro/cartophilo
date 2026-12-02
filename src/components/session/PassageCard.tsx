@@ -12,6 +12,7 @@ import { Rich, RichGaps } from './RuleNote'
 import { AnswerModeSwitch } from './AnswerModeSwitch'
 import { CorrectionGap } from './CorrectionGap'
 import { RATINGS, RevealButtons } from './RevealButtons'
+import { TypedAnswer } from './TypedAnswer'
 import { useSessionHaptics } from './useSessionHaptics'
 import { useSessionSounds } from './useSessionSounds'
 
@@ -67,6 +68,13 @@ export function PassageCard({
   const [checked, setChecked] = useState<null | boolean>(null)
   const [gapResolved, setGapResolved] = useState(false)
   const input = useRef<HTMLTextAreaElement>(null)
+
+  // Réponse écrite fausse : elle reste dans ses trous, la bonne se lisant dans
+  // la correction en dessous. Rien de tapé, les trous montrent la bonne.
+  const typedByGap = checked === false && value.trim() ? splitGaps(point.sentence, value.trim()).fills : null
+  // Un « ; » oublié ou en trop : tout ce qui est tapé tient dans le premier
+  // trou, et se compare alors à la réponse entière.
+  const wholeInFirst = typedByGap !== null && gapCount > 1 && typedByGap[0] === value.trim()
 
   useEffect(() => {
     setRevealed(false)
@@ -141,7 +149,15 @@ export function PassageCard({
           <p className={`${textSize} ${sentenceTextSizeMd(textSize)} text-center leading-relaxed font-semibold`}>
             <RichGaps
               text={point.sentence}
-              renderGap={(index) => <Fill text={fills[index] ?? ''} shown={answered} state={checked} />}
+              renderGap={(index) => (
+                <Fill
+                  text={fills[index] ?? ''}
+                  typed={typedByGap?.[index]}
+                  expected={wholeInFirst ? point.answer : (fills[index] ?? '')}
+                  shown={answered}
+                  state={checked}
+                />
+              )}
             />
           </p>
           {answered && point.explanation && (
@@ -273,18 +289,32 @@ function PassageHeader({
 }
 
 /** Un trou : vide tant que la réponse n'est pas montrée, rempli ensuite. */
-function Fill({ text, shown, state }: { text: string; shown: boolean; state: null | boolean }) {
+function Fill({
+  text,
+  typed,
+  expected,
+  shown,
+  state,
+}: {
+  text: string
+  /** Réponse fausse tapée pour ce trou, affichée à la place de la bonne. */
+  typed?: string
+  expected: string
+  shown: boolean
+  state: null | boolean
+}) {
   const tone = !shown
     ? 'border-ink-faint'
     : state === false
-      ? // La réponse affichée est la bonne : seul le soulignement dit l'erreur.
-        'border-error text-teal-deep'
+      ? // Bonne réponse affichée faute de saisie : seul le soulignement dit
+        // l'erreur. La réponse tapée, elle, reste à l'encre, ses mots faux barrés.
+        `border-error ${typed === undefined ? 'text-teal-deep' : 'text-ink'}`
       : state === true
         ? 'border-success text-success'
         : 'border-teal text-teal-deep'
   return (
     <span className={`mx-0.5 inline border-b-4 px-1 font-extrabold ${tone}`}>
-      {shown ? text : ' '.repeat(14)}
+      {!shown ? ' '.repeat(14) : typed === undefined ? text : <TypedAnswer typed={typed} expected={expected} />}
     </span>
   )
 }
