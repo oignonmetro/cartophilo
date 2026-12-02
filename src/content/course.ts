@@ -324,6 +324,17 @@ export function isTextUnit(unit: Unit): boolean {
   return unit.lessons.some(isPassageLesson)
 }
 
+/**
+ * La référence du texte qu'étudie la leçon, dans une unité de texte : le
+ * sous-titre de l'unité, ou la source du paragraphe quand l'unité articule
+ * plusieurs textes (voir `passageSchema.source`). `null` hors unité de texte.
+ */
+export function textReference(unit: Unit, lesson: Lesson): string | null {
+  if (!isTextUnit(unit)) return null
+  const source = lesson.kind === 'grammar' ? lesson.passage?.source : undefined
+  return source ?? unit.subtitle ?? null
+}
+
 /** Une unité-œuvre : son plan tient lieu de contenu, ses leçons en dérivent (voir `workSchema`). */
 export function isWorkUnit(unit: Unit): unit is Unit & { work: NonNullable<Unit['work']> } {
   return unit.work !== undefined

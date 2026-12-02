@@ -18,6 +18,15 @@ date, quel que soit l'ordre de `units:`, qui ne départage que les textes de
 la même année ; la compilation refuse un titre sans date. Pour une période,
 « (1857-1858) », c'est la première année qui compte.
 
+## La référence
+
+Le `subtitle` d'une unité de texte est sa **référence**, affichée en tête de
+chacun de ses exercices : le titre de l'œuvre en italique, puis la place du
+passage. « *Éthique*, I, Appendice » ; chez Plotin, « Traité 7 (*titre du
+traité*), chap. 2, l. 27-48 ». Il est donc obligatoire, et complet à lui seul.
+Quand l'unité articule plusieurs textes, le `source` d'un paragraphe, écrit de
+même, le remplace sur ses exercices.
+
 ## Le déroulé
 
 Chaque unité suit le même schéma :

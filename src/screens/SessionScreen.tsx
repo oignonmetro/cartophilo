@@ -2,7 +2,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import type { Exercise, TreatiseGhostExercise } from '@/engine/exercises'
 import { isCitationExercise, isExplanationOnly, isNonLocating, isPresentation, itemIdsOf, retryIndex } from '@/engine/exercises'
-import { lessonsOf } from '@/content/course'
+import { lessonsOf, textReference } from '@/content/course'
+import { Rich } from '@/components/session/RuleNote'
 import { ratingFromAnswer, type Rating } from '@/engine/srs'
 import { useCourse } from '@/content/CourseProvider'
 import { useProgress } from '@/store/progressStore'
@@ -346,6 +347,22 @@ function SessionRunner({
     }
     return null
   }, [kind, current, itemsById, lessonsById])
+
+  // La référence du texte, toujours affichée sur les exercices d'une unité de
+  // texte (un rappel n'a pas d'élément : sa leçon se lit dans son identifiant).
+  const reference = useMemo(() => {
+    if (!current) return null
+    const lessonIds =
+      current.kind === 'rule' ? [current.id.split(':')[1]] : itemIdsOf(current).map((id) => itemsById.get(id)?.lessonId)
+    const found = new Set(
+      lessonIds.map((id) => {
+        const entry = id ? lessonsById.get(id) : undefined
+        return entry ? textReference(entry.unit, entry.lesson) : null
+      }),
+    )
+    const [only] = found
+    return found.size === 1 ? (only ?? null) : null
+  }, [current, itemsById, lessonsById])
 
   // Le rappel de la leçon d'où sort l'exercice, à rouvrir en cours de route
   // (voir `RappelSheet`). Rien pour un rappel lui-même, ni pour une manche qui
@@ -716,6 +733,11 @@ function SessionRunner({
               </button>
             )}
           </div>
+        )}
+        {reference && (
+          <p className="mb-2 shrink-0 text-center text-xs leading-snug font-bold text-ink-soft">
+            <Rich text={reference} />
+          </p>
         )}
         <AnimatePresence mode="wait">
           <motion.div

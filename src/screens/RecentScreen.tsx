@@ -1,3 +1,4 @@
+import { Rich } from '@/components/session/RuleNote'
 import { useEffect, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useCourse } from '@/content/CourseProvider'
@@ -155,7 +156,9 @@ export function RecentScreen() {
                     <span className="min-w-0 flex-1">
                       <span className="block text-base font-extrabold text-ink">{entry.unit.title}</span>
                       {entry.unit.subtitle && (
-                        <span className="block truncate text-xs text-ink-soft">{entry.unit.subtitle}</span>
+                        <span className="block truncate text-xs text-ink-soft">
+                          <Rich text={entry.unit.subtitle} />
+                        </span>
                       )}
                     </span>
                   </span>

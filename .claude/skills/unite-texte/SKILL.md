@@ -357,7 +357,7 @@ garde-fou de compréhension avant de choisir les trous.
 
 id: <id>
 title: "<Titre court du texte> (<année>)"   # date obligatoire chez Marx : la piste Textes se trie par elle
-subtitle: "<Œuvre, livre, chapitre, lignes>"
+subtitle: "<*Œuvre*, livre, chapitre, lignes>"   # la référence, affichée sur chaque exercice
 icon: page
 color: coral                      # la couleur de la piste
 group: "<Groupe>"                 # Hors-programme ou La vie seulement

@@ -59,7 +59,7 @@ export function TextSheet({ unit, onClose }: { unit: Unit; onClose: () => void }
                   <p
                     className={`-mb-2 border-t-2 border-line pt-4 text-xs font-black tracking-widest uppercase ${tone.eyebrow}`}
                   >
-                    {source}
+                    <Rich text={source} />
                   </p>
                 )}
                 <section className="flex flex-col gap-2">

@@ -29,6 +29,7 @@ import { TextSheet } from '@/components/TextSheet'
 import { ENNEAD_NUMERALS, acquiredCount } from '@/engine/treatises'
 import { PlanSheet } from '@/components/work/PlanSheet'
 import { NoteBlocks, TONES, Rich } from '@/components/session/RuleNote'
+import { plainInline } from '@/content/notes'
 import { ChevronLeftIcon, ClockIcon, FlameIcon, StarIcon, UnitIcon } from '@/components/icons'
 
 /**
@@ -1170,7 +1171,7 @@ function GlossarySearch({
       if (titles.some((title) => title === needle)) return 0
       if (titles.some((title) => ` ${title} `.includes(` ${needle} `))) return 1
       if (titles.some((title) => title.includes(needle))) return 2
-      const others = [unit.subtitle, term?.greek].filter(Boolean).map((text) => searchable(text!))
+      const others = [unit.subtitle && plainInline(unit.subtitle), term?.greek].filter(Boolean).map((text) => searchable(text!))
       if (others.some((text) => text.includes(needle))) return 3
       if (term?.definition && searchable(term.definition).includes(needle)) return 4
       return null

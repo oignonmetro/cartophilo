@@ -94,7 +94,11 @@ export function RappelSheet({
                 <header className="flex flex-col gap-1">
                   {fiche.passage && (
                     <p className={`text-xs font-black tracking-widest uppercase ${tone.eyebrow}`}>
-                      {fiche.passage.source ? `${fiche.passage.source} · ` : ''}
+                      {fiche.passage.source && (
+                        <>
+                          <Rich text={fiche.passage.source} /> ·{' '}
+                        </>
+                      )}
                       {fiche.passage.label}
                     </p>
                   )}
