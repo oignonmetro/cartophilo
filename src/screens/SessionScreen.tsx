@@ -683,6 +683,11 @@ function SessionRunner({
           plutôt que couper son bouton, même si l'intention reste que rien
           n'ait normalement besoin de défiler ici. */}
       <main className="flex min-h-0 flex-1 flex-col overflow-y-auto px-4 pb-6 md:pb-10">
+        {reference && (
+          <p className="mb-2 shrink-0 text-center text-xs leading-snug font-bold text-ink-soft">
+            <Rich text={reference} />
+          </p>
+        )}
         {(origin || rappel || deferrable || onSkipAside || onReset) && (
           <div className="mb-2 flex min-h-6 flex-wrap items-center gap-x-2 gap-y-1">
             {rappel && (
@@ -749,11 +754,6 @@ function SessionRunner({
               </button>
             )}
           </div>
-        )}
-        {reference && (
-          <p className="mb-2 shrink-0 text-center text-xs leading-snug font-bold text-ink-soft">
-            <Rich text={reference} />
-          </p>
         )}
         <AnimatePresence mode="wait">
           <motion.div
