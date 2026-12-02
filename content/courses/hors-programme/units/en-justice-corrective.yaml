@@ -1,5 +1,7 @@
 # Unité de texte (voir content/textes.md) : Aristote, Éthique à Nicomaque,
-# V, 7, 1131b25-1132a24, traduction R. Bodéüs (GF). Découpage seul : rappels et cartes à écrire.
+# V, 7, 1131b25-1132a24, traduction R. Bodéüs (GF), niveau normale, citations au
+# niveau 1. Rappels d'après le texte, les notes de Bodéüs et le notebook
+# « Aristote : la morale, l'éthique » (Bostock, Pakaluk, Filotas).
 
 id: "en-justice-corrective"
 title: "La justice corrective : rétablir l’égalité"
@@ -9,84 +11,457 @@ color: "yellow"
 group: "Aristote : la morale"
 depth: "normale"
 lessons:
+- id: "en-justice-corrective-i1"
+  title: "La justice qui répare"
+  notes: |-
+    **Reste la justice qui corrige les torts entre les personnes :** {coral}**elle ne proportionne pas au mérite, elle rétablit une égalité**{/coral}.
+
+    **Où en est-on ?** La justice distributive donne des parts proportionnées aux mérites. La seconde forme intervient dans les rapports entre particuliers, {violet}consentis{/violet} (vente, prêt, dépôt) ou {violet}non consentis{/violet} (vol, adultère, coups, meurtre).
+
+    ? Justice corrective : la forme de la justice particulière qui apporte un {coral}correctif{/coral} dans les rapports entre personnes.
+
+    **Quelle difficulté ?** Les parties n'ont ni le même rang ni la même vertu. __Faut-il que la réparation en tienne compte__, comme le partage tient compte du mérite ?
+
+    **La progression** : les lignes **1131b25-1132a2** opposent la proportion arithmétique à celle des partages ; les lignes **2-14** montrent que la loi traite les parties en égales et que le juge rétablit l'égalité ; les lignes **14-24** définissent le juste correctif comme milieu et le juge comme justice animée.
+
+    | Mouvement | Lieu | Ce qui s'y joue |
+    | --- | --- | --- |
+    | Changer de proportion | 1131b25-1132a2 | de l'égalité des rapports à l'égalité arithmétique |
+    | Ne regarder que le dommage | 1132a2-14 | les personnes sont tenues pour égales ; perte et profit |
+    | Trouver le milieu | 1132a14-24 | le juge restaure l'égal entre les deux parties |
+
+    ! L'édition numérique de Bodéüs place après 1132a14 un passage que les manuscrits donnent plus loin (1132b11-20), sur l'origine des mots « perte » et « profit ».
+  passage:
+    label: "Introduction"
+  points:
+  - id: "en-justice-corrective-i1-1"
+    sentence: "La justice **corrective** intervient dans les rapports entre personnes, qu'ils soient consentis ou ___."
+    answer: "non consentis"
+    alt: []
+  - id: "en-justice-corrective-i1-2"
+    sentence: "La vente et le prêt sont des rapports **consentis** ; le vol et les coups, des rapports ___."
+    answer: "non consentis"
+    alt: []
+  - id: "en-justice-corrective-i1-3"
+    sentence: "La justice **distributive** proportionne les parts au mérite ; la corrective rétablit une ___."
+    answer: "égalité"
+    alt: []
 - id: "en-justice-corrective-p1"
-  title: "Les rapports consentis ou non"
-  notes: ""
+  title: "Une autre proportion : l'arithmétique"
+  notes: |-
+    **Corriger n'est pas distribuer :** {coral}**le juste des transactions est une égalité selon la proportion arithmétique**{/coral}.
+
+    **Pourquoi « la forme qui reste » ?** La division de la justice particulière a été annoncée ; la distributive est traitée, reste la corrective, qui couvre {violet}les rapports consentis ou non{/violet}.
+
+    **Pourquoi « sous une forme différente » ?** Aristote le justifie en rappelant la première : dans la distribution des {violet}biens communs{/violet}, le partage reproduit le rapport des {violet}contributions{/violet} de chacun. __L'injuste y est ce qui déroge à cette proportion__.
+
+    **Que garde la justice des transactions ?** {green}Elle est encore une sorte d'égalité{/green}, l'injuste une sorte d'inégalité.
+
+    **Que change-t-elle ?** {red}Elle ne suit plus la proportion des mérites{/red} : elle suit {amber}la proportion arithmétique{/amber}.
+
+    ? Proportion arithmétique : l'égalité des {coral}écarts{/coral} : ce qu'on ôte à la grandeur en excès égale ce qu'on ajoute à la grandeur en défaut, pour revenir à la moyenne.
+
+    Exemple chiffré : entre 8 et 4, la moyenne est 6 ; on retranche 2 à l'un et on l'ajoute à l'autre.
+
+    | | Distributive | Corrective |
+    | --- | --- | --- |
+    | objet | biens communs | rapports entre personnes |
+    | proportion | selon les contributions, le mérite | arithmétique |
+    | ce qu'elle égale | des rapports | des quantités |
+
+    **Pourquoi ce changement ?** Dans un partage, il faut apprécier les titres de chacun ; dans une réparation, il s'agit de {sky}rendre ce qui a été pris{/sky}. __La quantité du tort ne dépend pas du rapport des mérites__.
+
+    ! « Contractés » ne veut pas dire seulement « par contrat » : le délit aussi établit un rapport entre deux personnes.
   passage:
     label: "1131b25-1132a2"
     part: "Une autre proportion"
     text: |-
-      Quant à la forme qui reste, celle qui apporte un correctif, elle se rencontre dans les rapports contractés entre les hommes, qu'ils soient consentis ou qu'ils ne le soient pas. Or ce qui est juste dans cette perspective se présente sous une forme différente de la précédente.
-  points: []
-- id: "en-justice-corrective-p2"
-  title: "La proportion dans les partages"
-  notes: ""
-  passage:
-    label: "1131b25-1132a2"
-    part: "Une autre proportion"
-    text: |-
-      En effet, ce qui est juste dans la distribution des biens communs traduit toujours l'exigence de proportionnalité qu'on a exposée, puisque si l'on envisage le partage de richesses communes, celui-ci doit exprimer le même rapport que celui qu'ont entre elles les contributions de chacun à la communauté. Et ce qui est injuste, à l'opposé du juste ainsi entendu, c'est ce qui déroge à l'exigence du proportionnel.
-  points: []
-- id: "en-justice-corrective-p3"
-  title: "La proportion arithmétique"
-  notes: ""
-  passage:
-    label: "1131b25-1132a2"
-    part: "Une autre proportion"
-    text: |-
-      Dans les rapports contractés entre personnes, en revanche, ce qui est juste, c'est une sorte d'égalité, certes, et ce qui est injuste, une sorte d'inégalité, mais l'égalité ne traduit pas la proportionnalité exigée dans le premier cas : elle traduit au contraire la proportion arithmétique.
-  points: []
+      Quant à la forme qui reste, celle qui apporte un correctif, elle se rencontre dans les rapports contractés entre les hommes, qu'ils soient consentis ou qu'ils ne le soient pas. Or ce qui est juste dans cette perspective se présente sous une forme différente de la précédente. En effet, ce qui est juste dans la distribution des biens communs traduit toujours l'exigence de proportionnalité qu'on a exposée, puisque si l'on envisage le partage de richesses communes, celui-ci doit exprimer le même rapport que celui qu'ont entre elles les contributions de chacun à la communauté. Et ce qui est injuste, à l'opposé du juste ainsi entendu, c'est ce qui déroge à l'exigence du proportionnel. Dans les rapports contractés entre personnes, en revanche, ce qui est juste, c'est une sorte d'égalité, certes, et ce qui est injuste, une sorte d'inégalité, mais l'égalité ne traduit pas la proportionnalité exigée dans le premier cas : elle traduit au contraire la proportion arithmétique.
+  points:
+  - id: "en-justice-corrective-p1-1"
+    fragment: "1/5"
+    sentence: "« Quant à la forme qui reste, celle qui apporte un correctif, elle se rencontre dans les rapports contractés entre les hommes, ___. »"
+    answer: "qu'ils soient consentis ou qu'ils ne le soient pas"
+    alt: []
+  - id: "en-justice-corrective-p1-2"
+    fragment: "3/5"
+    sentence: "« En effet, ce qui est juste dans la distribution des ___ traduit toujours l'exigence de ___ qu'on a exposée, puisque si l'on envisage le partage de richesses communes, celui-ci doit exprimer le même rapport que celui qu'ont entre elles les contributions de chacun à la communauté. »"
+    answer: "biens communs ; proportionnalité"
+    alt: []
+  - id: "en-justice-corrective-p1-3"
+    fragment: "4/5"
+    sentence: "« Et ce qui est injuste, à l'opposé du juste ainsi entendu, c'est ___. »"
+    answer: "ce qui déroge à l'exigence du proportionnel"
+    alt: []
+  - id: "en-justice-corrective-p1-4"
+    fragment: "5/5"
+    sentence: "« Dans les rapports contractés entre personnes, en revanche, ce qui est juste, c'est une sorte d'égalité, certes, et ce qui est injuste, une sorte d'inégalité, mais l'égalité ne traduit pas la proportionnalité exigée dans le premier cas : elle traduit au contraire ___. »"
+    answer: "la proportion arithmétique"
+    alt: []
+  - id: "en-justice-corrective-p1-5"
+    sentence: "La justice **corrective** s'applique aux rapports contractés, consentis ou ___."
+    answer: "non consentis"
+    alt: []
+  - id: "en-justice-corrective-p1-6"
+    sentence: "Le partage des **richesses communes** doit exprimer le rapport des ___ de chacun à la communauté."
+    answer: "contributions"
+    alt: []
+  - id: "en-justice-corrective-p1-7"
+    sentence: "Dans les rapports entre personnes, le juste est une sorte d'___."
+    answer: "égalité"
+    alt: []
+  - id: "en-justice-corrective-p1-8"
+    sentence: "L'égalité du juste correctif suit la proportion ___."
+    answer: "arithmétique"
+    alt: []
+  - id: "en-justice-corrective-p1-9"
+    sentence: "La **proportion arithmétique** égale des ___ : ce qu'on ôte à l'un, on l'ajoute à l'autre."
+    answer: "écarts"
+    alt: ["quantités"]
 - id: "en-justice-corrective-p4"
-  title: "Seul compte le dommage"
-  notes: ""
+  title: "La loi ne regarde que le dommage"
+  notes: |-
+    **Dans la réparation, la qualité morale des parties ne compte pas :** {coral}**la loi les traite en égales et considère le seul dommage**{/coral}.
+
+    **Pourquoi « peu importe » ?** C'est la conséquence de la proportion arithmétique : __si l'on ne proportionne pas au mérite, que l'auteur soit honnête ou vil ne change rien__ à la grandeur à rétablir.
+
+    **Pourquoi ces deux exemples ?** La {violet}spoliation{/violet} touche les biens, l'{violet}adultère{/violet} la maison : dans les deux, on serait tenté d'excuser l'honnête homme qui lèse un vilain. {red}Ce serait rendre licite de faire tort à certains{/red}, remarque Bodéüs.
+
+    **Que regarde alors la loi ?** {green}Si l'une a commis une injustice dont l'autre a été victime{/green}, un dommage causé et subi. __Deux places seulement, celle de l'auteur et celle de la victime__.
+
+    ? Dommage : le {coral}tort causé{/coral} par l'un et subi par l'autre.
+
+    **Que signifie « sur un pied d'égalité » ?** Aristote ne dit pas que les hommes sont égaux en valeur : la loi {amber}les traite comme tels{/amber}. Filotas y voit une égalisation délibérée, qui évite que chaque procès devienne une dispute sur la valeur des plaideurs.
+
+    **Une limite** : selon Bodéüs, le mérite de l'auteur est écarté, mais le statut de la victime peut entrer dans l'évaluation du dommage ; frapper un magistrat n'est pas le même tort (V, 8).
+
+    ! L'indifférence porte sur les personnes, non sur la gravité du tort, qui reste à mesurer.
   passage:
     label: "1132a2-14"
     part: "La loi traite les personnes en égales"
     text: |-
       Peu importe en effet qu'une spoliation soit commise par un honnête homme aux dépens d'un vilain ou l'inverse, ou que l'auteur d'un adultère soit honnête homme ou vilain. Ce qui importe, au contraire, c'est le dommage occasionné, et la seule chose que considère la loi, traitant les personnes sur un pied d'égalité, c'est de savoir si l'une a commis une injustice dont l'autre a été victime, autrement dit, si l'un a causé un dommage dont l'autre a été victime.
-  points: []
+  points:
+  - id: "en-justice-corrective-p4-1"
+    fragment: "1/2"
+    sentence: "« Peu importe en effet qu'une spoliation soit commise par ___ aux dépens d'un ___ ou l'inverse, ou que l'auteur d'un adultère soit honnête homme ou vilain. »"
+    answer: "un honnête homme ; vilain"
+    alt: []
+  - id: "en-justice-corrective-p4-2"
+    fragment: "2/2"
+    sentence: "« Ce qui importe, au contraire, c'est ___, et la seule chose que considère la loi, traitant les personnes sur un pied d'égalité, c'est de savoir si l'une a commis une injustice dont l'autre a été victime, autrement dit, si l'un a causé un dommage dont l'autre a été victime. »"
+    answer: "le dommage occasionné"
+    alt: []
+  - id: "en-justice-corrective-p4-3"
+    fragment: "2/2"
+    sentence: "« Ce qui importe, au contraire, c'est le dommage occasionné, et la seule chose que considère la loi, ___, c'est de savoir si l'une a commis une injustice dont l'autre a été victime, autrement dit, si l'un a causé un dommage dont l'autre a été victime. »"
+    answer: "traitant les personnes sur un pied d'égalité"
+    alt: []
+  - id: "en-justice-corrective-p4-4"
+    sentence: "La seule chose que considère la **loi** corrective, c'est le ___ occasionné."
+    answer: "dommage"
+    alt: []
+  - id: "en-justice-corrective-p4-5"
+    sentence: "La loi traite les personnes sur un pied d'___."
+    answer: "égalité"
+    alt: []
+  - id: "en-justice-corrective-p4-6"
+    sentence: "Les deux exemples d'une injustice jugée sans égard à la qualité des personnes sont la spoliation et l'___."
+    answer: "adultère"
+    alt: []
+  - id: "en-justice-corrective-p4-7"
+    sentence: "La loi demande seulement si l'une a commis une injustice dont l'autre a été ___."
+    answer: "victime"
+    alt: []
+  - id: "en-justice-corrective-p4-8"
+    sentence: "Selon Bodéüs, le mérite de l'auteur est exclu, mais le statut de la ___ peut compter dans l'évaluation du dommage."
+    answer: "victime"
+    alt: ["personne lésée"]
 - id: "en-justice-corrective-p5"
-  title: "Le juge retranche du profit"
-  notes: ""
+  title: "Le juge rétablit l'égalité en retranchant du profit"
+  notes: |-
+    **L'injustice introduit une inégalité :** {coral}**le juge la corrige par la peine, qui retranche du profit**{/coral}.
+
+    **Pourquoi « Si bien que » ?** Les parties étant tenues pour égales, __tout ce qui les rend inégales vient du tort__ ; le défaire, c'est rétablir.
+
+    **Pourquoi des coups et un meurtre ?** Ce sont les cas où l'on ne voit pas de bien transféré. Aristote y montre pourtant une inégalité : {violet}l'un a agi, l'autre a subi{/violet}. __La distinction entre l'affection subie et l'action entraîne des inégalités__.
+
+    ? Affection : ce qu'un être {coral}subit{/coral}, par opposition à l'action qu'on exerce.
+
+    **Que fait le juge ?** {green}Par la peine infligée, il retranche quelque chose du profit{/green}. Le grec *zêmia*, note Bodéüs, signifie à la fois la perte subie et la peine infligée : la peine est une perte imposée à l'auteur au bénéfice de la victime.
+
+    **Pourquoi s'excuser sur les mots ?** {red}Qui frappe ne « profite » pas au sens ordinaire{/red}. Aristote reconnaît que le mot {amber}n'est pas adapté{/amber} dans certains cas, mais le garde.
+
+    **Qu'est-ce qui autorise alors à parler de perte et de profit ?** {sky}La mesure du tort{/sky} : __dès lors que le tort subi a été mesuré, on parle bien de perte et de profit__. Le dommage devient une quantité, que l'on peut retirer d'un côté et rendre de l'autre.
+
+    | Acteur | Nom donné à sa situation | Effet de la peine |
+    | --- | --- | --- |
+    | qui a donné les coups | profit | on lui retranche |
+    | qui les a reçus | perte | on compense |
+
+    ! La peine n'est pas d'abord présentée comme vengeance ni comme dissuasion, mais comme retour à l'égal.
   passage:
     label: "1132a2-14"
     part: "La loi traite les personnes en égales"
     text: |-
       Si bien que, devant ce traitement injuste, qui introduit de l'inégalité, le juge s'efforce de rétablir l'égalité. En effet, lorsqu'une personne a reçu des coups alors que l'autre en a donné ou encore qu'elle a tué et que la première est morte, la distinction entre l'affection subie et l'action entraîne des inégalités, mais le juge s'efforce, par la peine infligée, de rétablir l'égalité, en retranchant quelque chose du profit. C'est en effet ce qu'on dit à peu près dans pareils cas, même si le mot n'est pas adapté certaines fois. Il y a profit par exemple pour celui qui a donné des coups et il y a perte pour celui qui a subi les coups. Enfin, dès l'instant en tout cas où le tort subi a été mesuré, on parle bien de perte et de profit.
-  points: []
+  points:
+  - id: "en-justice-corrective-p5-1"
+    fragment: "1/5"
+    sentence: "« Si bien que, devant ce traitement injuste, qui introduit de l'inégalité, le juge s'efforce ___. »"
+    answer: "de rétablir l'égalité"
+    alt: []
+  - id: "en-justice-corrective-p5-2"
+    fragment: "1/5"
+    sentence: "« Si bien que, devant ce traitement injuste, qui introduit de l'inégalité, ___. »"
+    answer: "le juge s'efforce de rétablir l'égalité"
+    alt: []
+  - id: "en-justice-corrective-p5-3"
+    fragment: "2/5"
+    sentence: "« En effet, lorsqu'une personne a reçu des coups alors que l'autre en a donné ou encore qu'elle a tué et que la première est morte, la distinction entre l'affection subie et l'action entraîne des inégalités, mais le juge s'efforce, ___, de rétablir l'égalité, en retranchant quelque chose ___. »"
+    answer: "par la peine infligée ; du profit"
+    alt: []
+  - id: "en-justice-corrective-p5-4"
+    fragment: "4/5"
+    sentence: "« Il y a ___ par exemple pour celui qui a donné des coups et il y a ___ pour celui qui a subi les coups. »"
+    answer: "profit ; perte"
+    alt: []
+  - id: "en-justice-corrective-p5-5"
+    sentence: "Le **juge** s'efforce de rétablir l'égalité par la ___ infligée."
+    answer: "peine"
+    alt: []
+  - id: "en-justice-corrective-p5-6"
+    sentence: "La peine rétablit l'égalité en retranchant quelque chose du ___."
+    answer: "profit"
+    alt: []
+  - id: "en-justice-corrective-p5-7"
+    sentence: "Il y a **profit** pour celui qui a donné les coups et ___ pour celui qui les a subis."
+    answer: "perte"
+    alt: []
+  - id: "en-justice-corrective-p5-8"
+    sentence: "On parle bien de perte et de profit dès que le tort subi a été ___."
+    answer: "mesuré"
+    alt: []
+  - id: "en-justice-corrective-p5-9"
+    sentence: "Le grec ___ signifie à la fois la perte subie et la peine infligée."
+    answer: "zêmia"
+    alt: ["zemia"]
 - id: "en-justice-corrective-p6"
-  title: "Perte et profit"
-  notes: ""
+  title: "Perte et profit : conserver ce qui nous revient"
+  notes: |-
+    **Les mots du commerce donnent la mesure du juste :** {coral}**maintenir l'égalité avant et après**{/coral}.
+
+    **Pourquoi « Or les mots » ?** Aristote vient de reconnaître que « profit » et « perte » convenaient mal aux coups. Il en donne l'origine : __ils viennent de l'échange contracté par consentement__, d'où on les a transportés.
+
+    **Quel est leur sens premier ?** La référence est {violet}le point de départ{/violet} :
+
+    | Au terme de l'opération | Nom |
+    | --- | --- |
+    | plus que ce qui nous revient | profit |
+    | moins qu'au départ | perte |
+    | ni plus ni moins que le capital | on conserve ce qui nous revient |
+
+    ? Capital : ce qu'on {coral}avait au départ{/coral}, étalon du profit et de la perte.
+
+    **Pourquoi les opérations « autorisées sans obligation de prix » ?** Dans l'achat et la vente, la loi laisse les parties fixer le prix : {sky}gagner ou perdre y est permis{/sky}. __Dans les rapports non consentis, rien n'autorise l'écart__.
+
+    **Que conclut-on ?** {green}Le juste dans les rapports qui échappent au consentement est un moyen terme entre un profit et une perte{/green} : __que chacun ait après ce qu'il avait avant__.
+
+    **Quelle portée a « avant et après » ?** La justice corrective {amber}ne vise pas une égalité absolue{/amber} entre les parties : Bodéüs précise qu'elle rétablit un état égal à ce qu'il était, sans enrichir le pauvre aux dépens du riche.
+
+    ! Le profit permis dans une vente consentie n'est pas une injustice à corriger.
   passage:
     label: "1132a2-14"
     part: "La loi traite les personnes en égales"
     text: |-
-      Or les mots employés en l'occurrence, je veux dire celui de perte et celui de profit, viennent de l'échange contracté par consentement. En effet, en avoir plus que ce qui nous revient, c'est, dit-on, en profiter, et en avoir moins qu'au départ, c'est essuyer une perte, comme il arrive lorsqu'on achète et qu'on revend ou dans toutes les autres opérations que la loi autorise sans obligation de prix. Lorsqu'en revanche, on n'obtient ni plus ni moins que cela même qu'on avait pour capital, on prétend conserver ce qui nous revient sans perte ni profit.
-  points: []
-- id: "en-justice-corrective-p7"
-  title: "Maintenir l'égalité avant et après"
-  notes: ""
-  passage:
-    label: "1132a2-14"
-    part: "La loi traite les personnes en égales"
-    text: |-
-      Par conséquent, le moyen terme entre un certain profit et une perte, ce qui est juste dans les rapports qui échappent au consentement, c'est de maintenir l'égalité avant et après.
-  points: []
+      Or les mots employés en l'occurrence, je veux dire celui de perte et celui de profit, viennent de l'échange contracté par consentement. En effet, en avoir plus que ce qui nous revient, c'est, dit-on, en profiter, et en avoir moins qu'au départ, c'est essuyer une perte, comme il arrive lorsqu'on achète et qu'on revend ou dans toutes les autres opérations que la loi autorise sans obligation de prix. Lorsqu'en revanche, on n'obtient ni plus ni moins que cela même qu'on avait pour capital, on prétend conserver ce qui nous revient sans perte ni profit. Par conséquent, le moyen terme entre un certain profit et une perte, ce qui est juste dans les rapports qui échappent au consentement, c'est de maintenir l'égalité avant et après.
+  points:
+  - id: "en-justice-corrective-p6-1"
+    fragment: "1/4"
+    sentence: "« Or les mots employés en l'occurrence, je veux dire celui de perte et celui de profit, viennent de ___. »"
+    answer: "l'échange contracté par consentement"
+    alt: []
+  - id: "en-justice-corrective-p6-2"
+    fragment: "3/4"
+    sentence: "« Lorsqu'en revanche, on n'obtient ni plus ni moins que cela même qu'on avait pour capital, on prétend conserver ce qui nous revient ___. »"
+    answer: "sans perte ni profit"
+    alt: []
+  - id: "en-justice-corrective-p6-3"
+    fragment: "4/4"
+    sentence: "« Par conséquent, le moyen terme entre un certain profit et une perte, ce qui est juste dans les rapports qui échappent au consentement, c'est de ___. »"
+    answer: "maintenir l'égalité avant et après"
+    alt: []
+  - id: "en-justice-corrective-p6-4"
+    fragment: "4/4"
+    sentence: "« Par conséquent, le moyen terme entre un certain profit et une perte, ___, c'est de maintenir l'égalité avant et après. »"
+    answer: "ce qui est juste dans les rapports qui échappent au consentement"
+    alt: []
+  - id: "en-justice-corrective-p6-5"
+    sentence: "Les mots **perte** et **profit** viennent de l'échange contracté par ___."
+    answer: "consentement"
+    alt: []
+  - id: "en-justice-corrective-p6-6"
+    sentence: "En avoir plus que ce qui nous revient, c'est en ___."
+    answer: "profiter"
+    alt: []
+  - id: "en-justice-corrective-p6-7"
+    sentence: "En avoir moins qu'au départ, c'est essuyer une ___."
+    answer: "perte"
+    alt: []
+  - id: "en-justice-corrective-p6-8"
+    sentence: "Le juste dans les rapports non consentis est de maintenir l'égalité ___ et après."
+    answer: "avant"
+    alt: []
+  - id: "en-justice-corrective-p6-9"
+    sentence: "La justice corrective rétablit non une égalité absolue entre les parties, mais l'état ___ au tort."
+    answer: "antérieur"
+    alt: ["d'avant"]
 - id: "en-justice-corrective-p8"
-  title: "Le milieu entre perte et profit"
-  notes: ""
+  title: "Le juste correctif, milieu entre perte et profit"
+  notes: |-
+    **La justice corrective rejoint la doctrine du milieu :** {coral}**le juste y est le milieu entre perte et profit**{/coral}.
+
+    **Quel syllogisme Aristote tire-t-il ?** __L'égal est le milieu entre le trop et le trop peu__ ; le profit et la perte sont un trop et un trop peu ; leur milieu est donc l'égal, que nous appelons juste.
+
+    **Pourquoi « en des sens contraires » ?** Chacun est à la fois un trop et un trop peu, selon qu'on regarde les biens ou les maux :
+
+    | Situation | Biens | Maux |
+    | --- | --- | --- |
+    | profit | trop | trop peu |
+    | perte ou dommage | trop peu | trop |
+
+    __Avoir moins de mal qu'il ne revient est donc un profit__, autant qu'avoir plus de bien.
+
+    **Pourquoi cette précision ?** Elle permet de compter les torts où rien n'est pris : {violet}celui qui échappe à un mal{/violet} qui lui revenait a plus que sa part.
+
+    **En quoi le milieu diffère-t-il de celui des partages ?** {green}Les deux extrêmes sont ici les deux parties{/green} : l'une est au-dessus de l'égal d'autant que l'autre est au-dessous. La distribution prenait son milieu {red}dans le proportionnel{/red}.
+
+    ! Ce milieu n'est pas un compromis où chacun céderait la moitié de son droit : c'est l'égalité d'avant le tort.
   passage:
     label: "1132a14-24"
     part: "Le juge, justice animée"
     text: |-
       Tirons la conséquence. Entre le trop et le trop peu, l'égal constitue le milieu ; or, le profit et la perte constituent chacun ce qui est trop et ce qui est trop peu en des sens contraires (trop de bien et trop peu de mal représentent un profit, alors que trop de mal et trop peu de bien, au contraire, représentent un dommage) ; quant au milieu entre les deux, on l'a vu, c'est l'égal que nous appelons juste. Par conséquent, ce qui est juste à titre de correctif, c'est le milieu entre perte et profit.
-  points: []
+  points:
+  - id: "en-justice-corrective-p8-1"
+    fragment: "3/3"
+    sentence: "« Par conséquent, ce qui est juste à titre de correctif, c'est ___. »"
+    answer: "le milieu entre perte et profit"
+    alt: []
+  - id: "en-justice-corrective-p8-2"
+    fragment: "3/3"
+    sentence: "« Par conséquent, ___, c'est le milieu entre perte et profit. »"
+    answer: "ce qui est juste à titre de correctif"
+    alt: []
+  - id: "en-justice-corrective-p8-3"
+    sentence: "Entre le trop et le trop peu, le milieu est constitué par l'___."
+    answer: "égal"
+    alt: []
+  - id: "en-justice-corrective-p8-4"
+    sentence: "Trop de bien et trop peu de mal représentent un ___."
+    answer: "profit"
+    alt: []
+  - id: "en-justice-corrective-p8-5"
+    sentence: "Trop de mal et trop peu de bien représentent un ___."
+    answer: "dommage"
+    alt: ["une perte", "perte"]
+  - id: "en-justice-corrective-p8-6"
+    sentence: "Le juste **correctif** est le milieu entre la perte et le ___."
+    answer: "profit"
+    alt: []
 - id: "en-justice-corrective-p9"
-  title: "Aller devant le juge"
-  notes: ""
+  title: "Le juge, justice animée"
+  notes: |-
+    **Puisque le juste est un milieu, on le cherche chez un tiers :** {coral}**le juge se veut la justice animée**{/coral}.
+
+    **Pourquoi « C'est précisément la raison » ?** Chaque partie juge de sa propre perte et du profit de l'autre. __Le milieu entre elles demande quelqu'un qui ne soit aucune des deux__.
+
+    **Que veut dire « justice animée » ?** Le juge est {violet}le juste en personne{/violet}, doué d'une âme : ce que la formule générale de la loi ne mesure pas, il le mesure dans le cas.
+
+    ? Justice animée (*dikaion empsuchon*) : le juste {coral}incarné dans un homme{/coral}, auquel les parties peuvent s'adresser.
+
+    **Pourquoi « se veut en quelque sorte » ?** La formule dit une {amber}prétention{/amber} et une fonction, non une garantie : __tel juge peut manquer le milieu__.
+
+    **Pourquoi les médiateurs ?** Dans certains cas on recourt à eux, {sky}dont le nom grec dit le milieu{/sky}. L'idée est la même : __obtenir le moyen terme, c'est obtenir justice__.
+
+    **Quelle réserve ferme la phrase ?** {teal}« Si tant est que le juge aussi offre ce moyen terme »{/teal} : un accord sur le milieu vaut justice parce que le juge, lui aussi, vise ce milieu. {red}L'accord ne crée pas le juste, il le trouve{/red}.
+
+    | Figure | Ce que les parties y cherchent |
+    | --- | --- |
+    | juge | la justice animée, un moyen terme |
+    | médiateurs | un moyen terme sur lequel s'accorder |
+
+    ! Le juge n'invente pas le droit selon son humeur : il est cherché pour le milieu qu'il représente.
   passage:
     label: "1132a14-24"
     part: "Le juge, justice animée"
     text: |-
       C'est précisément la raison pour laquelle, en cas de contestation, les parties s'en remettent au juge. Or, aller devant le juge, c'est se rendre à ce qui est juste, puisque le juge se veut en quelque sorte la justice animée. Et les parties recherchent dans le juge un moyen terme. Elles en appellent aussi, dans certains cas, à des médiateurs, dans l'idée que si elles parviennent à tomber d'accord sur le moyen terme, elles obtiendront justice, si tant est que le juge aussi offre ce moyen terme.
-  points: []
+  points:
+  - id: "en-justice-corrective-p9-1"
+    fragment: "2/4"
+    sentence: "« Or, aller devant le juge, c'est se rendre à ce qui est juste, puisque le juge se veut en quelque sorte ___. »"
+    answer: "la justice animée"
+    alt: []
+  - id: "en-justice-corrective-p9-2"
+    fragment: "3/4"
+    sentence: "« Et les parties recherchent dans le juge ___. »"
+    answer: "un moyen terme"
+    alt: []
+  - id: "en-justice-corrective-p9-3"
+    sentence: "En cas de contestation, les parties s'en remettent au ___."
+    answer: "juge"
+    alt: []
+  - id: "en-justice-corrective-p9-4"
+    sentence: "Aller devant le juge, c'est se rendre à ce qui est ___."
+    answer: "juste"
+    alt: []
+  - id: "en-justice-corrective-p9-5"
+    sentence: "Le juge se veut en quelque sorte la **justice** ___."
+    answer: "animée"
+    alt: ["incarnée"]
+  - id: "en-justice-corrective-p9-6"
+    sentence: "Les parties recherchent dans le juge un moyen ___."
+    answer: "terme"
+    alt: []
+  - id: "en-justice-corrective-p9-7"
+    sentence: "Dans certains cas, les parties en appellent aussi à des ___."
+    answer: "médiateurs"
+    alt: []
+- id: "en-justice-corrective-o1"
+  title: "Portée : la ligne coupée et les limites du modèle"
+  notes: |-
+    **La suite illustre l'opération du juge par une ligne coupée en parts inégales :** {coral}**on ôte au grand segment l'excès sur la moitié et on l'ajoute au petit**{/coral}.
+
+    **Quel écart entre les deux parts après un tort ?** Si l'on ôte à l'un une quantité pour l'ajouter à l'autre, {violet}le second dépasse le premier de deux fois cette quantité{/violet} : la moyenne est à égale distance des deux.
+
+    **Quelle étymologie ?** Aristote rapproche *dikaion* (juste) de *dicha* (en deux), et le juge, *dikastês*, serait celui qui coupe en deux. Bodéüs la tient pour fantaisiste : le mot vient de *dikê*.
+
+    **Quelle objection ?** Pour Bostock, __le langage du profit et de la perte convient au vol ou à la dette, mal à la mutilation ou au meurtre__ : le meurtrier ne gagne rien qu'on puisse rendre, et la peine ne se réduit pas à un calcul. Pakaluk replace l'analyse dans un droit où le délit se poursuit comme un tort fait à la victime, ce qui explique l'accent sur la réparation.
+
+    **Pourquoi la réciprocité ensuite ?** En V, 8, Aristote refuse d'identifier le juste au talion : {red}rendre coup pour coup ne suffit pas{/red}, la fonction de celui qui frappe et le caractère volontaire de l'acte importent. Dans les échanges, la réciprocité vaut, mais {green}selon la proportion{/green}.
+
+    | Forme du juste | Mesure |
+    | --- | --- |
+    | distributive | proportion géométrique |
+    | corrective | proportion arithmétique |
+    | des échanges | réciprocité proportionnelle |
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "en-justice-corrective-o1-1"
+    sentence: "L'opération du juge est figurée par une ___ coupée en segments inégaux."
+    answer: "ligne"
+    alt: []
+  - id: "en-justice-corrective-o1-2"
+    sentence: "Aristote rapproche le **juste** (*dikaion*) du grec *dicha*, qui signifie en ___."
+    answer: "deux"
+    alt: []
+  - id: "en-justice-corrective-o1-3"
+    sentence: "Selon ___, le vocabulaire du profit convient mal au meurtre."
+    answer: "Bostock"
+    alt: []
+  - id: "en-justice-corrective-o1-4"
+    sentence: "En V, 8, Aristote refuse de réduire le juste à la simple ___."
+    answer: "réciprocité"
+    alt: ["talion", "loi du talion"]

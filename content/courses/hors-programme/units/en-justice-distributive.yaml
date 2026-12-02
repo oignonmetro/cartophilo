@@ -1,5 +1,7 @@
 # Unité de texte (voir content/textes.md) : Aristote, Éthique à Nicomaque,
-# V, 6, 1131a10-32, traduction R. Bodéüs (GF). Découpage seul : rappels et cartes à écrire.
+# V, 6, 1131a10-32, traduction R. Bodéüs (GF), niveau normale, citations au
+# niveau 2. Rappels d'après le texte, les notes de Bodéüs et le notebook
+# « Aristote : la morale, l'éthique » (Bostock, Pakaluk, Filotas).
 
 id: "en-justice-distributive"
 title: "La justice distributive : l’égalité proportionnelle"
@@ -9,57 +11,404 @@ color: "yellow"
 group: "Aristote : la morale"
 depth: "normale"
 lessons:
+- id: "en-justice-distributive-i1"
+  title: "Le juste dans les partages"
+  notes: |-
+    **Après la justice qui vaut toute la vertu, Aristote étudie celle qui n'en est qu'une partie, et d'abord dans les partages :** {coral}**le juste distributif est une égalité proportionnelle**{/coral}.
+
+    **Où en est-on ?** La justice particulière a deux formes. L'une répartit {violet}l'honneur, les richesses{/violet} et les autres avantages qui se partagent entre membres de la communauté politique ; l'autre apporte un correctif dans les rapports entre personnes. __Le passage traite de la première__.
+
+    ? Justice distributive : la forme de la justice particulière qui règle la {coral}répartition des biens communs{/coral} entre les membres de la cité.
+
+    **Quelle difficulté ?** Tous veulent un partage {green}égal{/green}, et personne n'admet que tous reçoivent la même chose quels que soient leurs titres. __Il faut une égalité qui supporte des parts inégales__.
+
+    **La progression** : les lignes **1131a10-14** établissent que le juste est un milieu ; les lignes **14-24** qu'il implique quatre termes ; les lignes **24-32** que le mérite commande la proportion.
+
+    | Mouvement | Lieu | Ce qui s'y joue |
+    | --- | --- | --- |
+    | Faire du juste un milieu | 1131a10-14 | l'injuste est inéquitable, le juste est donc l'équitable, milieu entre trop et trop peu |
+    | Compter les termes | 1131a14-24 | deux personnes, deux parts, un même rapport |
+    | Introduire le mérite | 1131a24-32 | les régimes se disputent sur son critère ; le juste est proportionnel |
+
+    ! Dans cette traduction, « équitable » rend le grec *ison*, l'égal : ne pas le confondre avec l'équité qui corrige la loi (V, 14), que Bodéüs nomme l'honnêteté.
+  passage:
+    label: "Introduction"
+  points:
+  - id: "en-justice-distributive-i1-1"
+    sentence: "La première forme de la justice particulière répartit les **honneurs**, les ___ et les autres avantages communs."
+    answer: "richesses"
+    alt: []
+  - id: "en-justice-distributive-i1-2"
+    sentence: "La justice **distributive** règle le ___ des biens entre les membres de la communauté politique."
+    answer: "partage"
+    alt: ["la répartition", "répartition"]
+  - id: "en-justice-distributive-i1-3"
+    sentence: "Dans la traduction de Bodéüs, **équitable** traduit le grec *ison*, c'est-à-dire l'___."
+    answer: "égal"
+    alt: []
+  - id: "en-justice-distributive-i1-4"
+    sentence: "L'autre forme de la justice particulière apporte un ___ dans les rapports entre les personnes."
+    answer: "correctif"
+    alt: []
 - id: "en-justice-distributive-p1"
-  title: "L'équitable entre le trop et le trop peu"
-  notes: ""
+  title: "Le juste est un milieu"
+  notes: |-
+    **L'injuste est l'inégal : le juste sera l'égal,** {coral}**et comme l'égal est un milieu, le juste est un milieu**{/coral}.
+
+    **Pourquoi partir de l'injuste ?** Il est plus visible : on reconnaît qui prend trop. __De la définition de l'injuste, on tire celle du juste par les contraires__.
+
+    **Pourquoi y a-t-il « quelque milieu » ?** L'inéquitable suppose un écart, et un écart se mesure à partir d'un point. __Partout où l'on peut avoir trop ou trop peu, il y a place pour l'égal__, qui est entre les deux.
+
+    ? Milieu : ce qui se tient entre {coral}le trop et le trop peu{/coral}, excès et défaut.
+
+    **Quelle est l'inférence ?** {green}Injuste, donc inéquitable ; juste, donc équitable{/green} ; l'équitable est un milieu, donc le juste est un milieu.
+
+    **Pourquoi la parenthèse sur l'opinion de tout le monde ?** Que le juste soit égal est admis {teal}« même sans argument »{/teal}. Aristote s'appuie sur un accord commun, mais ce qui s'accorde moins, c'est {red}de quelle égalité il s'agit{/red} : la suite le montrera.
+
+    **Pourquoi le juste, vertu, rejoint-il la doctrine du milieu ?** Toute vertu morale vise un milieu (II, 5). Ici le milieu est pris {amber}dans les choses mêmes{/amber}, les parts, et non d'abord dans une passion.
+
+    ! Le milieu n'est pas ici une moyenne entre deux vices du même agent : c'est la juste quantité entre trop et trop peu.
   passage:
     label: "1131a10-14"
     part: "Le juste, un milieu"
     text: |-
       Mais dès lors que l'homme injuste est inéquitable ainsi que son acte, c'est évident qu'il existe aussi quelque milieu qui se distingue de l'inéquitable. Or ce milieu, c'est l'équitable car, dans chaque type d'actions où il y a place pour le trop et le trop peu, il y a place aussi pour l'équitable. Si donc ce qui est injuste est inéquitable, ce qui est juste est équitable (voilà bien une chose qui, même sans argument, rejoint l'opinion de tout le monde), mais dès lors que l'équitable est un milieu, le juste doit être un milieu.
-  points: []
+  points:
+  - id: "en-justice-distributive-p1-1"
+    fragment: "1/3"
+    sentence: "« Mais dès lors que l'homme injuste est ___ ainsi que son acte, c'est évident qu'il existe aussi ___ qui se distingue de l'inéquitable. »"
+    answer: "inéquitable ; quelque milieu"
+    alt: []
+  - id: "en-justice-distributive-p1-2"
+    fragment: "2/3"
+    sentence: "« Or ce milieu, c'est ___ car, dans chaque type d'actions où il y a place pour le trop et le trop peu, il y a place aussi pour l'équitable. »"
+    answer: "l'équitable"
+    alt: []
+  - id: "en-justice-distributive-p1-3"
+    fragment: "2/3"
+    sentence: "« Or ce milieu, c'est l'équitable car, dans chaque type d'actions où il y a place pour le trop et le trop peu, ___. »"
+    answer: "il y a place aussi pour l'équitable"
+    alt: []
+  - id: "en-justice-distributive-p1-4"
+    fragment: "3/3"
+    sentence: "« Si donc ce qui est injuste est inéquitable, ___ (voilà bien une chose qui, même sans argument, rejoint l'opinion de tout le monde), mais dès lors que l'équitable est un milieu, le juste doit être un milieu. »"
+    answer: "ce qui est juste est équitable"
+    alt: []
+  - id: "en-justice-distributive-p1-5"
+    fragment: "3/3"
+    sentence: "« Si donc ce qui est injuste est inéquitable, ce qui est juste est équitable (voilà bien une chose qui, même sans argument, rejoint l'opinion de tout le monde), mais dès lors que l'équitable est un milieu, ___. »"
+    answer: "le juste doit être un milieu"
+    alt: []
+  - id: "en-justice-distributive-p1-6"
+    fragment: "1/3"
+    sentence: "« Mais dès lors que l'homme injuste est inéquitable ainsi que son acte, c'est évident qu'___. »"
+    answer: "il existe aussi quelque milieu qui se distingue de l'inéquitable"
+    alt: []
+  - id: "en-justice-distributive-p1-7"
+    fragment: "3/3"
+    sentence: "« ___, ce qui est juste est équitable (voilà bien une chose qui, même sans argument, rejoint l'opinion de tout le monde), mais dès lors que l'équitable est un milieu, le juste doit être un milieu. »"
+    answer: "Si donc ce qui est injuste est inéquitable"
+    alt: []
+  - id: "en-justice-distributive-p1-8"
+    sentence: "Dans toute action où il y a place pour le **trop** et le **trop peu**, il y a place aussi pour l'___."
+    answer: "équitable"
+    alt: ["égal"]
+  - id: "en-justice-distributive-p1-9"
+    sentence: "Si l'**injuste** est inéquitable, alors le **juste** est ___."
+    answer: "équitable"
+    alt: ["égal"]
+  - id: "en-justice-distributive-p1-10"
+    sentence: "L'égalité du juste est admise par tous, même sans ___."
+    answer: "argument"
+    alt: []
+  - id: "en-justice-distributive-p1-11"
+    sentence: "Puisque l'équitable est un milieu, le juste est un ___."
+    answer: "milieu"
+    alt: []
 - id: "en-justice-distributive-p2"
-  title: "Des choses et des personnes"
-  notes: ""
+  title: "Quatre termes : deux personnes, deux parts"
+  notes: |-
+    **Le juste n'est pas seulement une égalité de choses :** {coral}**il l'est pour des personnes, et requiert au moins quatre termes**{/coral}.
+
+    **Pourquoi « au minimum deux choses » ?** {violet}L'égal est une relation{/violet} : rien n'est égal tout seul. Il faut au moins deux quantités comparées.
+
+    **Pourquoi « Cependant » ?** Une comparaison de choses ne suffit pas au juste. __Le juste est toujours juste pour quelqu'un__ : la même part peut être juste donnée à l'un, injuste donnée à l'autre.
+
+    **Que reprend « En d'autres termes » ?** Trois aspects du juste, chacun imposant ses termes :
+
+    | En tant que | Le juste est | Il exige |
+    | --- | --- | --- |
+    | milieu | une moyenne entre le trop et le trop peu | des extrêmes |
+    | équitable | un équilibre entre deux quantités | deux choses |
+    | juste | juste pour certaines personnes | des bénéficiaires |
+
+    **Pourquoi quatre ?** {green}Les personnes sont au moins deux, les choses forment deux parts{/green}. __Avec une seule personne il n'y aurait rien à partager__ ; avec une seule part, rien à comparer.
+
+    **Qu'exclut cette analyse ?** {red}Qu'on juge d'un partage en comparant les seules parts{/red}. Deux parts égales ne disent rien de la justice tant qu'on ignore qui les reçoit.
+
+    ! Les personnes ne sont pas des spectatrices du partage : elles sont deux des quatre termes.
   passage:
     label: "1131a14-24"
     part: "Quatre termes"
     text: |-
       D'autre part, l'équitable implique au minimum la comparaison de deux choses. Cependant il faut nécessairement que le juste soit encore une moyenne équitable relativement, c'est-à-dire pour certaines personnes. – En d'autres termes, comme milieu, le juste est une moyenne entre certaines choses (c'est-à-dire le trop et le trop peu) et comme équitable, il est un équilibre entre deux quantités, mais en tant que tel, il est juste pour certaines personnes. Il faut donc nécessairement que le juste implique à tout le moins quatre termes, puisque les personnes pour lesquelles une répartition se trouve juste sont au moins deux et que les choses impliquées forment deux parts.
-  points: []
+  points:
+  - id: "en-justice-distributive-p2-1"
+    fragment: "1/4"
+    sentence: "« D'autre part, l'équitable implique ___. »"
+    answer: "au minimum la comparaison de deux choses"
+    alt: []
+  - id: "en-justice-distributive-p2-2"
+    fragment: "2/4"
+    sentence: "« Cependant il faut nécessairement que le juste soit encore une moyenne équitable relativement, c'est-à-dire ___. »"
+    answer: "pour certaines personnes"
+    alt: []
+  - id: "en-justice-distributive-p2-3"
+    fragment: "4/4"
+    sentence: "« Il faut donc nécessairement que le juste implique à tout le moins ___, puisque les personnes pour lesquelles une répartition se trouve juste sont au moins deux et que les choses impliquées forment deux parts. »"
+    answer: "quatre termes"
+    alt: []
+  - id: "en-justice-distributive-p2-4"
+    fragment: "4/4"
+    sentence: "« Il faut donc nécessairement que le juste implique à tout le moins quatre termes, puisque ___ et que les choses impliquées forment deux parts. »"
+    answer: "les personnes pour lesquelles une répartition se trouve juste sont au moins deux"
+    alt: []
+  - id: "en-justice-distributive-p2-5"
+    fragment: "4/4"
+    sentence: "« Il faut donc nécessairement que le juste implique à tout le moins quatre termes, puisque les personnes pour lesquelles une répartition se trouve juste sont au moins deux et que ___. »"
+    answer: "les choses impliquées forment deux parts"
+    alt: []
+  - id: "en-justice-distributive-p2-6"
+    fragment: "2/4"
+    sentence: "« Cependant ___, c'est-à-dire pour certaines personnes. »"
+    answer: "il faut nécessairement que le juste soit encore une moyenne équitable relativement"
+    alt: []
+  - id: "en-justice-distributive-p2-7"
+    fragment: "4/4"
+    sentence: "« Il faut donc nécessairement que ___, puisque les personnes pour lesquelles une répartition se trouve juste sont au moins deux et que les choses impliquées forment deux parts. »"
+    answer: "le juste implique à tout le moins quatre termes"
+    alt: []
+  - id: "en-justice-distributive-p2-8"
+    sentence: "L'**équitable** implique au minimum la comparaison de deux ___."
+    answer: "choses"
+    alt: []
+  - id: "en-justice-distributive-p2-9"
+    sentence: "Comme **milieu**, le juste est une moyenne entre le ___ et le trop peu."
+    answer: "trop"
+    alt: []
+  - id: "en-justice-distributive-p2-10"
+    sentence: "Comme **juste**, il l'est pour certaines ___."
+    answer: "personnes"
+    alt: []
+  - id: "en-justice-distributive-p2-11"
+    sentence: "Les **quatre termes** du juste distributif sont deux personnes et deux ___."
+    answer: "parts"
+    alt: ["choses"]
 - id: "en-justice-distributive-p3"
-  title: "L'égalité des parts suit celle des personnes"
-  notes: ""
+  title: "Même rapport entre les parts qu'entre les personnes"
+  notes: |-
+    **La justice distributive égale des rapports :** {coral}**les parts doivent être entre elles comme les personnes le sont entre elles**{/coral}.
+
+    **Pourquoi « De plus » ?** Quatre termes ne suffisent pas : il faut dire comment ils se lient. __L'égalité observée entre les personnes doit se retrouver dans les parts__.
+
+    ? Rapport : la {coral}relation de grandeur{/coral} entre deux termes ; ici entre personnes d'un côté, entre parts de l'autre.
+
+    En lettres, si A et B sont les personnes, C et D leurs parts : A est à B comme C est à D.
+
+    **Pourquoi des parts inégales peuvent-elles être justes ?** {green}Si les personnes ne sont pas égales, elles ne peuvent obtenir des parts égales{/green}. L'inégalité des parts conserve alors le rapport qui existait entre les personnes.
+
+    **D'où viennent les disputes ?** De la rupture de ce rapport, et elle peut se produire {violet}dans deux sens{/violet} :
+
+    | Personnes | Parts reçues | Qui se plaint |
+    | --- | --- | --- |
+    | égales | inégales | l'égal moins bien servi |
+    | inégales | égales | le supérieur ramené au niveau commun |
+
+    **Pourquoi le second cas importe-t-il ?** Il contredit l'idée que l'égalité des parts serait toujours juste : __donner la même chose à des inégaux est une injustice__. {red}L'égalité arithmétique des parts n'est pas le critère{/red}.
+
+    ! La plainte ne prouve pas à elle seule l'injustice : les parties se disputent aussi sur ce qui les rend égales ou inégales.
   passage:
     label: "1131a14-24"
     part: "Quatre termes"
     text: |-
-      De plus, il faut que l'égalité qu'on observe entre les personnes se retrouve dans les parts impliquées, car le rapport entre celles-ci est le même qu'entre celles-là. En effet, si les personnes ne sont pas égales, elles ne peuvent obtenir des parts égales.
-  points: []
-- id: "en-justice-distributive-p4"
-  title: "L'origine des disputes"
-  notes: ""
-  passage:
-    label: "1131a14-24"
-    part: "Quatre termes"
-    text: |-
-      Et c'est de là que viennent les disputes et les plaintes, soit que des parts inégales se trouvent attribuées à des personnes égales, soit que des personnes inégales se trouvent en possession de parts égales lors des distributions.
-  points: []
+      De plus, il faut que l'égalité qu'on observe entre les personnes se retrouve dans les parts impliquées, car le rapport entre celles-ci est le même qu'entre celles-là. En effet, si les personnes ne sont pas égales, elles ne peuvent obtenir des parts égales. Et c'est de là que viennent les disputes et les plaintes, soit que des parts inégales se trouvent attribuées à des personnes égales, soit que des personnes inégales se trouvent en possession de parts égales lors des distributions.
+  points:
+  - id: "en-justice-distributive-p3-1"
+    fragment: "1/3"
+    sentence: "« De plus, il faut que ___ se retrouve dans ___, car le rapport entre celles-ci est le même qu'entre celles-là. »"
+    answer: "l'égalité qu'on observe entre les personnes ; les parts impliquées"
+    alt: []
+  - id: "en-justice-distributive-p3-2"
+    fragment: "2/3"
+    sentence: "« En effet, ___. »"
+    answer: "si les personnes ne sont pas égales, elles ne peuvent obtenir des parts égales"
+    alt: []
+  - id: "en-justice-distributive-p3-3"
+    fragment: "3/3"
+    sentence: "« Et c'est de là que viennent ___, soit que des parts inégales se trouvent attribuées à des personnes égales, soit que des personnes inégales se trouvent en possession de parts égales lors des distributions. »"
+    answer: "les disputes et les plaintes"
+    alt: []
+  - id: "en-justice-distributive-p3-4"
+    fragment: "3/3"
+    sentence: "« Et c'est de là que viennent les disputes et les plaintes, soit que ___ se trouvent attribuées à ___, soit que des personnes inégales se trouvent en possession de parts égales lors des distributions. »"
+    answer: "des parts inégales ; des personnes égales"
+    alt: []
+  - id: "en-justice-distributive-p3-5"
+    sentence: "Le **rapport** entre les parts doit être le même qu'entre les ___."
+    answer: "personnes"
+    alt: []
+  - id: "en-justice-distributive-p3-6"
+    sentence: "Des personnes **inégales** ne peuvent obtenir des parts ___."
+    answer: "égales"
+    alt: []
+  - id: "en-justice-distributive-p3-7"
+    sentence: "Première source des disputes : des parts inégales attribuées à des personnes ___."
+    answer: "égales"
+    alt: []
+  - id: "en-justice-distributive-p3-8"
+    sentence: "Seconde source des disputes : des personnes inégales en possession de parts ___."
+    answer: "égales"
+    alt: []
 - id: "en-justice-distributive-p5"
-  title: "Chaque régime a sa mesure du mérite"
-  notes: ""
+  title: "Le mérite, disputé, et la proportion"
+  notes: |-
+    **Ce qui rend les personnes égales ou inégales dans un partage, c'est le mérite :** {coral}**le juste est donc proportionnel au mérite**{/coral}.
+
+    **Pourquoi « donne à le voir » ?** L'usage ordinaire confirme la structure : __tout le monde reconnaît qu'un partage juste doit refléter un certain mérite__.
+
+    ? Mérite (*axia*) : le {coral}titre{/coral} au nom duquel une personne a droit à une part plus ou moins grande.
+
+    **Pourquoi « toutefois » ?** L'accord est formel : {red}on ne s'entend pas sur ce qui fait le mérite{/red}.
+
+    | Partisans | Ce qui fait le mérite |
+    | --- | --- |
+    | de la démocratie | la condition libre |
+    | de l'oligarchie | la richesse, ou la qualité du lignage |
+    | de l'aristocratie | la vertu |
+
+    **Quelle conséquence politique ?** Chaque régime applique {green}la même proportion avec un critère différent{/green}. Le démocrate, qui tient tous les hommes libres pour égaux, conclut à des parts égales ; l'oligarque, à des parts selon la fortune. Le conflit des régimes porte sur la mesure, non sur la forme du juste. Selon Bodéüs, le choix du critère relève du législateur et de la justice générale ; la justice distributive le reçoit de la loi.
+
+    **Pourquoi « Donc » proportionnel ?** __La proportion est une égalité de rapports__, et implique au moins quatre termes : exactement ce que le juste demandait.
+
+    ? Proportion : l'{coral}égalité de deux rapports{/coral}, qui met en jeu au moins quatre termes.
+
+    **Pourquoi la parenthèse sur le nombre ?** La proportion ne vaut pas seulement des {violet}nombres formés d'unités{/violet}, objet du mathématicien, mais de toute {violet}quantité dénombrée{/violet}. __On peut donc proportionner des mérites et des biens__.
+
+    ! Proportionnel ne veut pas dire égal pour chacun : c'est l'égalité qui porte sur les rapports.
   passage:
     label: "1131a24-32"
     part: "Le mérite et la proportion"
     text: |-
-      De plus, la considération du mérite donne à le voir. Ce qui est juste dans les partages doit en effet, tout le monde le reconnaît, refléter un certain mérite. – Le mérite toutefois ne tient pas pour tout le monde à la même chose. Au contraire, pour les partisans de la démocratie, c'est la condition libre ; pour ceux de l'oligarchie, c'est la richesse ou, pour d'autres, la qualité du lignage, alors que pour les partisans de l'aristocratie, c'est la vertu.
-  points: []
-- id: "en-justice-distributive-p6"
-  title: "Le juste est proportionnel"
-  notes: ""
+      De plus, la considération du mérite donne à le voir. Ce qui est juste dans les partages doit en effet, tout le monde le reconnaît, refléter un certain mérite. – Le mérite toutefois ne tient pas pour tout le monde à la même chose. Au contraire, pour les partisans de la démocratie, c'est la condition libre ; pour ceux de l'oligarchie, c'est la richesse ou, pour d'autres, la qualité du lignage, alors que pour les partisans de l'aristocratie, c'est la vertu. Donc, ce qui est juste, c'est quelque chose de proportionnel (le proportionnel, en effet, constitue une propriété, non seulement du nombre, formé d'unités, mais globalement de la quantité dénombrée) dès lors que la proportion est une égalité de rapports et qu'elle implique quatre termes au moins.
+  points:
+  - id: "en-justice-distributive-p5-1"
+    fragment: "2/5"
+    sentence: "« Ce qui est juste dans les partages doit en effet, tout le monde le reconnaît, ___. »"
+    answer: "refléter un certain mérite"
+    alt: []
+  - id: "en-justice-distributive-p5-2"
+    fragment: "3/5"
+    sentence: "« – Le mérite toutefois ___. »"
+    answer: "ne tient pas pour tout le monde à la même chose"
+    alt: []
+  - id: "en-justice-distributive-p5-3"
+    fragment: "4/5"
+    sentence: "« Au contraire, pour les partisans de la démocratie, c'est ___ ; pour ceux de l'oligarchie, c'est la richesse ou, pour d'autres, la qualité du lignage, alors que pour les partisans de l'aristocratie, c'est la vertu. »"
+    answer: "la condition libre"
+    alt: []
+  - id: "en-justice-distributive-p5-4"
+    fragment: "4/5"
+    sentence: "« Au contraire, pour les partisans de la démocratie, c'est la condition libre ; pour ceux de l'oligarchie, c'est ___ ou, pour d'autres, ___, alors que pour les partisans de l'aristocratie, c'est la vertu. »"
+    answer: "la richesse ; la qualité du lignage"
+    alt: []
+  - id: "en-justice-distributive-p5-5"
+    fragment: "4/5"
+    sentence: "« Au contraire, pour les partisans de la démocratie, c'est la condition libre ; pour ceux de l'oligarchie, c'est la richesse ou, pour d'autres, la qualité du lignage, alors que ___. »"
+    answer: "pour les partisans de l'aristocratie, c'est la vertu"
+    alt: []
+  - id: "en-justice-distributive-p5-6"
+    fragment: "5/5"
+    sentence: "« Donc, ce qui est juste, c'est ___ (le proportionnel, en effet, constitue une propriété, non seulement du nombre, formé d'unités, mais globalement de la quantité dénombrée) dès lors que la proportion est une égalité de rapports et qu'elle implique quatre termes au moins. »"
+    answer: "quelque chose de proportionnel"
+    alt: []
+  - id: "en-justice-distributive-p5-7"
+    fragment: "5/5"
+    sentence: "« Donc, ce qui est juste, c'est quelque chose de proportionnel (le proportionnel, en effet, constitue une propriété, non seulement du nombre, formé d'unités, mais globalement de la quantité dénombrée) dès lors que la proportion est ___ et qu'elle implique ___. »"
+    answer: "une égalité de rapports ; quatre termes au moins"
+    alt: []
+  - id: "en-justice-distributive-p5-8"
+    fragment: "4/5"
+    sentence: "« Au contraire, pour les partisans de la démocratie, c'est la condition libre ; pour ceux de l'oligarchie, ___, alors que pour les partisans de l'aristocratie, c'est la vertu. »"
+    answer: "c'est la richesse ou, pour d'autres, la qualité du lignage"
+    alt: []
+  - id: "en-justice-distributive-p5-9"
+    fragment: "5/5"
+    sentence: "« Donc, ce qui est juste, c'est quelque chose de proportionnel (le proportionnel, en effet, constitue une propriété, non seulement du nombre, formé d'unités, mais globalement de la quantité dénombrée) dès lors que ___ et qu'elle implique quatre termes au moins. »"
+    answer: "la proportion est une égalité de rapports"
+    alt: []
+  - id: "en-justice-distributive-p5-10"
+    sentence: "Pour les partisans de la **démocratie**, le mérite est la condition ___."
+    answer: "libre"
+    alt: []
+  - id: "en-justice-distributive-p5-11"
+    sentence: "Pour les partisans de l'**oligarchie**, le mérite est la richesse ou la qualité du ___."
+    answer: "lignage"
+    alt: []
+  - id: "en-justice-distributive-p5-12"
+    sentence: "Pour les partisans de l'**aristocratie**, le mérite est la ___."
+    answer: "vertu"
+    alt: []
+  - id: "en-justice-distributive-p5-13"
+    sentence: "La **proportion** est une égalité de ___."
+    answer: "rapports"
+    alt: []
+  - id: "en-justice-distributive-p5-14"
+    sentence: "La proportion vaut du nombre formé d'unités et de la quantité ___ en général."
+    answer: "dénombrée"
+    alt: []
+  - id: "en-justice-distributive-p5-15"
+    sentence: "Le **juste** dans les partages est quelque chose de ___."
+    answer: "proportionnel"
+    alt: []
+- id: "en-justice-distributive-o1"
+  title: "Portée : la proportion géométrique et le conflit des régimes"
+  notes: |-
+    **La suite donne à la proportion son nom et à l'injuste sa forme :** {coral}**le juste distributif suit une proportion géométrique**{/coral}.
+
+    **Quelle proportion ?** Si A est à B comme C à D, alors par permutation A est à C comme B à D, et l'ensemble A + C est à B + D comme A est à B. {violet}La distribution laisse intact le rapport des personnes{/violet}. L'injuste est le {red}disproportionnel{/red} : l'un reçoit trop de bien, l'autre trop peu ; pour les maux, c'est l'inverse.
+
+    ? Proportion géométrique : l'égalité de {coral}rapports{/coral} entre termes, par opposition à l'égalité d'écarts de la proportion arithmétique.
+
+    **Où le conflit des critères se poursuit-il ?** Dans les *Politiques* (III, 9), démocrates et oligarques saisissent chacun une part du juste : les uns, égaux en liberté, se croient égaux en tout ; les autres, inégaux en fortune, inégaux en tout.
+
+    **Que gagne Aristote à la proportion ?** Selon Filotas, il concilie deux opinions reçues : {green}le juste est égal{/green}, et {green}un partage juste peut être inégal{/green}.
+
+    **Quelle objection ?** Bostock remarque qu'__un critère unique de mérite concentrerait tous les biens sur les mêmes têtes__, alors que les titres varient avec les biens à répartir : le soin se donne selon le besoin, non selon la vertu.
+
+    | Proportion | Ce qui est égalé | Justice |
+    | --- | --- | --- |
+    | géométrique | des rapports | distributive |
+    | arithmétique | des écarts | corrective |
   passage:
-    label: "1131a24-32"
-    part: "Le mérite et la proportion"
-    text: |-
-      Donc, ce qui est juste, c'est quelque chose de proportionnel (le proportionnel, en effet, constitue une propriété, non seulement du nombre, formé d'unités, mais globalement de la quantité dénombrée) dès lors que la proportion est une égalité de rapports et qu'elle implique quatre termes au moins.
-  points: []
+    label: "Prolongement"
+  points:
+  - id: "en-justice-distributive-o1-1"
+    sentence: "Les mathématiciens appellent **géométrique** la proportion que suit la justice ___."
+    answer: "distributive"
+    alt: []
+  - id: "en-justice-distributive-o1-2"
+    sentence: "L'**injuste** dans les partages est ce qui est ___."
+    answer: "disproportionnel"
+    alt: []
+  - id: "en-justice-distributive-o1-3"
+    sentence: "Pour le partage des **maux**, avoir la moindre part compte comme un ___."
+    answer: "bien"
+    alt: []
+  - id: "en-justice-distributive-o1-4"
+    sentence: "Selon ___, la proportion concilie l'égalité du juste et l'inégalité des parts."
+    answer: "Filotas"
+    alt: []
+  - id: "en-justice-distributive-o1-5"
+    sentence: "L'objection de ___ : un critère unique de mérite ne convient pas à tous les biens."
+    answer: "Bostock"
+    alt: []
