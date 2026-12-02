@@ -21,6 +21,7 @@ import {
   stepKey,
   untestedEntries,
   type ConsolidationEntry,
+  type UnitStepKind,
 } from '@/engine/unitPath'
 import { useProgress } from '@/store/progressStore'
 import { SessionScreen } from './SessionScreen'
@@ -80,8 +81,8 @@ function StepSession({ unitId, stepId }: { unitId: string; stepId: string }) {
   const [catchupIds] = useState<string[]>(() =>
     unit && node?.kind === 'catchup' ? deferredOfUnit(unit, useProgress.getState().deferred[course.id] ?? {}) : [],
   )
-  const [entries] = useState<ConsolidationEntry[]>(() => {
-    if (!unit || !node || node.kind === 'lesson' || node.kind === 'catchup') return []
+  const [{ entries, kind: stepKind }] = useState<{ entries: ConsolidationEntry[]; kind: UnitStepKind | null }>(() => {
+    if (!unit || !node || node.kind === 'lesson' || node.kind === 'catchup') return { entries: [], kind: null }
     const unitItemIds = itemsOfUnit(unit).map((item) => item.id)
     const { cards: allCards, deferred, lessons } = useProgress.getState()
     const cards = withoutDeferred(allCards[course.id] ?? {}, deferred[course.id] ?? {})
@@ -98,7 +99,7 @@ function StepSession({ unitId, stepId }: { unitId: string; stepId: string }) {
     // La séance finale ne complète qu'avec les cartes qui ont rechuté
     // plusieurs fois, les plus fragiles d'abord (voir `finalEntries`).
     if (node.kind === 'final') {
-      return [...untested, ...finalEntries(cards, itemsById, unitItemIds)].slice(0, FINAL_LIMIT)
+      return { entries: [...untested, ...finalEntries(cards, itemsById, unitItemIds)].slice(0, FINAL_LIMIT), kind: 'final' }
     }
     const tested = consolidationEntries(cards, itemsById, {
       // Seul l'entraînement sort de l'unité : c'est là qu'on va chercher ce
@@ -108,7 +109,20 @@ function StepSession({ unitId, stepId }: { unitId: string; stepId: string }) {
       now,
       limit: STEP_LIMIT,
     })
-    return [...untested, ...tested].slice(0, STEP_LIMIT)
+    const own = [...untested, ...tested].slice(0, STEP_LIMIT)
+    // Une révision sans rien à revoir (tout ce qui précède est une parenthèse
+    // sautée) devient une séance d'entraînement : points fragiles, dans et
+    // hors de l'unité.
+    if (node.kind === 'review' && own.length === 0) {
+      const fragile = consolidationEntries(cards, itemsById, {
+        scope: 'course',
+        unitItemIds,
+        now,
+        limit: STEP_LIMIT,
+      })
+      if (fragile.length > 0) return { entries: fragile, kind: 'workout' }
+    }
+    return { entries: own, kind: node.kind }
   })
 
   const exercises = useMemo(() => {
@@ -197,7 +211,7 @@ function StepSession({ unitId, stepId }: { unitId: string; stepId: string }) {
 
   return (
     <SessionScreen
-      kind={node.kind}
+      kind={stepKind ?? node.kind}
       exercises={exercises}
       onQuit={backHome}
       onFinish={(outcome, deferred) => {
