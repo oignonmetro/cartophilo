@@ -1,0 +1,623 @@
+# Cours tiré de l'article « Aristotle's Metaphysics » de la SEP (C. D. C. Reeve),
+# sections 5 à 11 : la substance dans Ζ (critères, substrat et matière, être ce que
+# c'est, composés de matière et de forme, définition, unité de la définition,
+# universaux, substance comme cause d'être).
+#
+# Citations : Métaphysique, trad. M.-P. Duminil et A. Jaulin (GF-Flammarion, 2008,
+# PDF fourni), numérotation de Bekker. Vocabulaire de cette traduction partout :
+# « être ce que c'est » (essence), « substrat » (hupokeimenon), « aspect » ou
+# « forme », « énoncé » (logos). Les renvois que l'article fait à d'autres textes
+# (Topiques, Physique, Seconds Analytiques, De l'âme) sont rendus par paraphrase,
+# avec leur référence, faute de ces textes.
+#
+# Provisoire : les chapitres Z 7 à 9 sont traités sans les passages complets ; la
+# querelle sur les formes particulières (Ζ 13) est résumée d'après l'article.
+
+id: sep-meta2
+title: "La substance dans Zêta"
+subtitle: "Critères, matière, être ce que c'est, composés, définition, universaux, cause d'être"
+icon: "bulb"
+color: "green"
+group: "La métaphysique d'Aristote (SEP)"
+lessons:
+- id: "sep-meta2-l1"
+  title: "« Qu'est-ce que l'être ? » revient à « qu'est-ce que la substance ? »"
+  notes: |-
+    **Dans Ζ, Aristote reprend la primauté de la substance et en tire que la question « qu'est-ce que l'être ? » {coral}est la question « qu'est-ce que la substance ? »{/coral}, mais il ne tient pour acquis ni les exemples ni les critères des *Catégories*.**
+
+    **Pourquoi la substance est-elle le sens premier d'« être » ?** {teal}« le premier être est le ce que c'est, qui précisément signifie la substance »{/teal} (*Métaphysique*, Z 1, 1028a13-15) : dire ce qu'est une chose (un humain, un dieu) la situe dans la substance, tandis que dire qu'elle est blanche, chaude ou longue de trois coudées ne dit pas ce qu'elle est. Les autres prédicats sont des êtres parce qu'ils sont des quantités, des qualités ou des affections de cet être premier. {yellow}« Marcher », « être assis » ne sont des étants qu'à travers ce qui marche ou ce qui est assis.{/yellow} Dans tous les sens de « premier », la substance est première : {amber}par l'énoncé, par la connaissance et chronologiquement{/amber}, car seule elle est séparable.
+
+    D'où : {teal}« qu'est-ce que l'être ? » équivaut à la question : « qu'est-ce que la substance ? »{/teal} (1028b2-4). Les uns disent que l'être est un, d'autres qu'il y en a plusieurs, en nombre fini ou infini : il faut donc étudier surtout, et presque exclusivement, ce qu'est l'être en ce sens.
+
+    **Pourquoi la question reste-t-elle ouverte ?** On pourrait croire que les *Catégories* y répondent : elles donnent des exemples (tel homme, tel cheval) et un critère négatif (« ni dans un sujet ni dit d'un sujet »). Mais en Ζ.2, Aristote rappelle les réponses diverses des philosophes : {pink}les corps (plantes, animaux, éléments, astres), ce qui est plus fondamental que les corps (surfaces, lignes, points), les choses imperceptibles (Formes, objets mathématiques){/pink}. Il tient le sensible pour le cas le plus clair sans trancher s'il y en a d'autres.
+
+    **Quel critère manque ?** Savoir *ce qui rend* une chose substance. Le critère négatif dit seulement quelles choses le sont : il faut identifier {green}la cause de ce qu'une chose soit substance{/green}, c'est-à-dire, dit Aristote, la substance de cette chose.
+
+    ! La substance d'une chose n'est pas la chose elle-même : c'est {coral}ce par quoi{/coral} elle est une substance.
+  points:
+  - id: "sep-meta2-l1-p1"
+    sentence: "« Qu'est-ce que l'être ? » équivaut, selon Aristote, à la question « qu'est-ce que la ___ ? »."
+    answer: "substance"
+    alt: []
+  - id: "sep-meta2-l1-p2"
+    sentence: "*Métaphysique*, Z 1, 1028a13-15 : « ___ est le ce que c'est, qui précisément signifie la substance »"
+    answer: "le premier être"
+    alt: []
+  - id: "sep-meta2-l1-p3"
+    sentence: "*Métaphysique*, Z 1, 1028a13-15 : « le premier être est ___, qui précisément signifie la substance »"
+    answer: "le ce que c'est"
+    alt: []
+  - id: "sep-meta2-l1-p4"
+    sentence: "*Métaphysique*, Z 1, 1028a13-15 : « le premier être est le ce que c'est, ___ »"
+    answer: "qui précisément signifie la substance"
+    alt: []
+  - id: "sep-meta2-l1-p5"
+    sentence: "*Métaphysique*, Z 1, 1028b2-4 : « « ___ » équivaut à la question : « qu'est-ce que la substance ? » »"
+    answer: "qu'est-ce que l'être ?"
+    alt: []
+  - id: "sep-meta2-l1-p6"
+    sentence: "*Métaphysique*, Z 1, 1028b2-4 : « « qu'est-ce que l'être ? » équivaut à la question : « ___ » »"
+    answer: "qu'est-ce que la substance ?"
+    alt: []
+  - id: "sep-meta2-l1-p7"
+    sentence: "*Métaphysique*, Z 1, 1028b2-4 : « « qu'est-ce que l'être ? » ___ : « qu'est-ce que la substance ? » »"
+    answer: "équivaut à la question"
+    alt: []
+  - id: "sep-meta2-l1-p8"
+    sentence: "« le premier être est le ce que c'est, qui précisément signifie la substance » (*Métaphysique*, ___)"
+    answer: "Z 1, 1028a13-15"
+    alt: []
+  - id: "sep-meta2-l1-p9"
+    sentence: "« « qu'est-ce que l'être ? » équivaut à la question : « qu'est-ce que la substance ? » » (*Métaphysique*, ___)"
+    answer: "Z 1, 1028b2-4"
+    alt: []
+  - id: "sep-meta2-l1-p10"
+    sentence: "Dire ce qu'est une chose (un humain, un dieu) signifie la ___ ; dire qu'elle est blanche ou chaude ne le fait pas."
+    answer: "substance"
+    alt: []
+  - id: "sep-meta2-l1-p11"
+    sentence: "Dans tous les sens de « premier », la substance est première : par l'___, par la connaissance et chronologiquement."
+    answer: "énoncé"
+    alt: []
+  - id: "sep-meta2-l1-p12"
+    sentence: "Seule la substance est ___ : aucun des autres prédicats ne peut exister à part d'elle."
+    answer: "séparable"
+    alt: []
+  - id: "sep-meta2-l1-p13"
+    sentence: "En Ζ.2, Aristote rappelle les candidats à la substance (corps, surfaces, lignes, points, Formes, objets mathématiques) et tient pour la plus claire la substance ___."
+    answer: "sensible"
+    alt: []
+  - id: "sep-meta2-l1-p14"
+    sentence: "Le critère négatif des *Catégories* (« ni dans un sujet ni dit d'un sujet ») dit quelles choses sont substances, mais pas ce qui ___ une chose substance."
+    answer: "rend"
+    alt: []
+- id: "sep-meta2-l2"
+  title: "Le substrat n'est pas la substance : la matière écartée"
+  notes: |-
+    **Si l'on cherche la substance d'une chose dans le {violet}substrat{/violet}, on aboutit à une matière sans aucune forme ; {coral}Aristote la refuse, car la substance doit être séparable et un ceci{/coral}, et la forme et le composé y répondent mieux.**
+
+    Ζ.3 liste quatre candidats à la substance d'une chose : {amber}l'être ce que c'est, l'universel, le genre et le substrat{/amber}, et examine le dernier. {teal}« Le substrat est ce de quoi le reste se dit, mais lui-même ne se dit plus d'autre chose »{/teal} (*Métaphysique*, Z 3, 1028b36-37) : on dirait donc la même chose que le critère des *Catégories*. Mais le substrat est ici {violet}matière, forme ou composé des deux{/violet}, notions de la *Physique* absentes des *Catégories*.
+
+    **Pourquoi change-t-on de point de vue ?** Les *Catégories* cherchent des {amber}sujets de prédication{/amber} (de quoi parle-t-on ?), la *Physique* des {amber}sujets de changement{/amber} (qu'est-ce qui reçoit des prédicats contraires et subsiste ?). Un sujet de changement est aussi sujet de prédication, non l'inverse (six est pair, mais ne change pas). Pour la génération et la corruption d'une substance, il faut un autre sujet, dont la substance est prédicat : la matière, qui prend ou perd la forme. Les individus apparaissent alors comme des composés de matière et de forme.
+
+    **Que donne le critère du substrat ?** On peut analyser un composé en ses prédicats et leur substrat. {pink}Quand on retranche en pensée longueur, largeur, profondeur, qualités et effets, il ne reste que la matière{/pink}, sans propriété propre : « matière première », dit la tradition, sans que le texte dise qu'elle existe. Le critère mène donc à {red}la matière informe comme substance{/red}.
+
+    **Pourquoi Aristote refuse-t-il ce résultat ?** Parce que {teal}« on est d'avis que être séparable et être un ceci sont au plus haut point des propriétés de la substance »{/teal} (1029a27-28). *Séparable* : capable d'exister indépendamment ; *un ceci* : individu déterminé. La matière, elle, ne remplit pas les deux à la fois : {yellow}le bois d'un bureau existait avant lui et lui survit, mais il n'est qu'une quantité de bois, pas un individu défini ; et en tant que ce bureau, il ne peut en être séparé{/yellow}. La forme et le composé sont plus substance ; le composé, postérieur et évident, est laissé de côté, et c'est à la forme qu'il faut réfléchir.
+
+    ! Rejeter la matière comme substance ne la supprime pas : elle reste {pink}le sujet du changement{/pink}, simplement elle n'est pas ce qui fait d'une chose une substance.
+  points:
+  - id: "sep-meta2-l2-p1"
+    sentence: "Le substrat est ce de quoi le reste se dit, mais qui ne se dit plus d'autre chose ; poussé à la limite, ce critère fait de la substance une ___ sans aucune forme."
+    answer: "matière"
+    alt: []
+  - id: "sep-meta2-l2-p2"
+    sentence: "*Métaphysique*, Z 3, 1028b36-37 : « ___ est ce de quoi le reste se dit, mais lui-même ne se dit plus d'autre chose »"
+    answer: "Le substrat"
+    alt: []
+  - id: "sep-meta2-l2-p3"
+    sentence: "*Métaphysique*, Z 3, 1028b36-37 : « Le substrat est ___, mais lui-même ne se dit plus d'autre chose »"
+    answer: "ce de quoi le reste se dit"
+    alt: []
+  - id: "sep-meta2-l2-p4"
+    sentence: "*Métaphysique*, Z 3, 1028b36-37 : « Le substrat est ce de quoi le reste se dit, mais ___ »"
+    answer: "lui-même ne se dit plus d'autre chose"
+    alt: []
+  - id: "sep-meta2-l2-p5"
+    sentence: "*Métaphysique*, Z 3, 1029a27-28 : « on est d'avis que ___ sont au plus haut point des propriétés de la substance »"
+    answer: "être séparable et être un ceci"
+    alt: []
+  - id: "sep-meta2-l2-p6"
+    sentence: "*Métaphysique*, Z 3, 1029a27-28 : « on est d'avis que être séparable et être un ceci sont ___ »"
+    answer: "au plus haut point des propriétés de la substance"
+    alt: []
+  - id: "sep-meta2-l2-p7"
+    sentence: "« Le substrat est ce de quoi le reste se dit, mais lui-même ne se dit plus d'autre chose » (*Métaphysique*, ___)"
+    answer: "Z 3, 1028b36-37"
+    alt: []
+  - id: "sep-meta2-l2-p8"
+    sentence: "« on est d'avis que être séparable et être un ceci sont au plus haut point des propriétés de la substance » (*Métaphysique*, ___)"
+    answer: "Z 3, 1029a27-28"
+    alt: []
+  - id: "sep-meta2-l2-p9"
+    sentence: "Les quatre candidats à la substance d'une chose sont l'être ce que c'est, l'universel, le genre et le ___."
+    answer: "substrat"
+    alt: []
+  - id: "sep-meta2-l2-p10"
+    sentence: "Dans les *Catégories*, le substrat est un sujet de prédication ; dans la *Physique*, c'est un sujet de ___."
+    answer: "changement"
+    alt: []
+  - id: "sep-meta2-l2-p11"
+    sentence: "Dans la *Physique*, le sujet fondamental du changement est la ___, qui prend ou perd la forme."
+    answer: "matière"
+    alt: []
+  - id: "sep-meta2-l2-p12"
+    sentence: "« Séparable » (*chôriston*) signifie « capable d'exister indépendamment » ; « un ceci » (*tode ti*) signifie un individu ___."
+    answer: "déterminé"
+    alt: []
+  - id: "sep-meta2-l2-p13"
+    sentence: "La matière échoue à être à la fois séparable et un ceci : le bois d'un bureau peut exister avant lui, mais il n'est pas un individu ___."
+    answer: "défini"
+    alt: []
+  - id: "sep-meta2-l2-p14"
+    sentence: "La matière à laquelle on aboutit en retranchant en pensée tous les prédicats est appelée par la tradition « matière ___ »."
+    answer: "première"
+    alt: []
+- id: "sep-meta2-l3"
+  title: "L'être ce que c'est : la substance est l'essence"
+  notes: |-
+    **Ζ.4 répond d'abord que la substance d'une chose est son {violet}être ce que c'est{/violet} (son essence), mais les essences sont hiérarchisées : {coral}seule celle des substances l'est au sens premier{/coral}.**
+
+    « Être ce que c'est » (*to ti ên einai*, « ce qu'il était d'être ») est devenu *essentia* en latin. Dans les œuvres logiques, il est lié à la **définition** : *Topiques*, 102a3 : la définition est un énoncé qui signifie l'être ce que c'est ; et au prédicat *par soi* (*kath' hauto*). On définit des choses, non des mots : la définition du tigre dit ce que c'est qu'être un tigre, pas le sens du mot.
+
+    {teal}« l'être ce que c'est de chaque chose est ce qu'elle est dite par soi, car ton être n'est pas l'être du musicien, puisque tu n'es pas musicien par toi-même ; donc c'est ce que tu es par toi-même. »{/teal} (*Métaphysique*, Z 4, 1029b13-16). {yellow}Ton essence n'est pas celle du musicien : tu es musicien par accident{/yellow}.
+
+    **Pourquoi la hiérarchie ?** La définition « se dit en plusieurs sens » : le blanc, le musical ont eux aussi leur essence. Mais à cause du *pros hen* de « être », elles sont secondes : {teal}« premièrement et simplement, c'est des substances qu'il y a définition et être ce que c'est »{/teal} (Z 4, 1030b4-6). Seules les essences premières sont substances.
+
+    **Que dit Ζ.6 ?** Ce qui est premier et dit par soi est identique à son essence. Un composé accidentel comme « humain pâle » n'est pas dit par soi et n'a pas d'essence première : celle-ci correspond à une espèce (homme), non à une notion plus étroite (homme pâle).
+
+    **Cela revient-il à dire que la substance est l'espèce ?** Non, pour deux raisons : le texte dit qu'une essence première *correspond* à une espèce, il ne dit pas qu'elle l'est ; et *eidos*, qui voulait dire « espèce » dans les œuvres logiques, signifie ici {green}« forme »{/green}, par opposition à la matière. L'universel « homme » est dit en Ζ.10 un composé en un sens : {amber}cet énoncé et cette matière pris universellement{/amber} (*Métaphysique*, Z 10, 1035b29-30). La forme qui est substance première n'est pas l'espèce de l'individu, mais ce qui est prédiqué de la matière qui le compose.
+
+    ! Dire que l'espèce « homme » est substance seconde, c'est un propos des *Catégories* ; {pink}en Ζ, la substance première est la forme{/pink}.
+  points:
+  - id: "sep-meta2-l3-p1"
+    sentence: "Pour Aristote, ce que les œuvres logiques appellent la ___ d'une chose est un énoncé qui signifie son être ce que c'est (*Topiques*, 102a3)."
+    answer: "définition"
+    alt: []
+  - id: "sep-meta2-l3-p2"
+    sentence: "*Métaphysique*, Z 4, 1029b13-16 : « ___, car ton être n'est pas l'être du musicien, puisque tu n'es pas musicien par toi-même ; donc c'est ce que tu es par toi-même. »"
+    answer: "l'être ce que c'est de chaque chose est ce qu'elle est dite par soi"
+    alt: []
+  - id: "sep-meta2-l3-p3"
+    sentence: "*Métaphysique*, Z 4, 1029b13-16 : « l'être ce que c'est de chaque chose est ce qu'elle est dite par soi, ___, puisque tu n'es pas musicien par toi-même ; donc c'est ce que tu es par toi-même. »"
+    answer: "car ton être n'est pas l'être du musicien"
+    alt: []
+  - id: "sep-meta2-l3-p4"
+    sentence: "*Métaphysique*, Z 4, 1029b13-16 : « l'être ce que c'est de chaque chose est ce qu'elle est dite par soi, car ton être n'est pas l'être du musicien, ___ ; donc c'est ce que tu es par toi-même. »"
+    answer: "puisque tu n'es pas musicien par toi-même"
+    alt: []
+  - id: "sep-meta2-l3-p5"
+    sentence: "*Métaphysique*, Z 4, 1029b13-16 : « l'être ce que c'est de chaque chose est ce qu'elle est dite par soi, car ton être n'est pas l'être du musicien, puisque tu n'es pas musicien par toi-même ; ___. »"
+    answer: "donc c'est ce que tu es par toi-même"
+    alt: []
+  - id: "sep-meta2-l3-p6"
+    sentence: "*Métaphysique*, Z 4, 1030b4-6 : « ___, c'est des substances qu'il y a définition et être ce que c'est »"
+    answer: "premièrement et simplement"
+    alt: []
+  - id: "sep-meta2-l3-p7"
+    sentence: "*Métaphysique*, Z 4, 1030b4-6 : « premièrement et simplement, c'est ___ »"
+    answer: "des substances qu'il y a définition et être ce que c'est"
+    alt: []
+  - id: "sep-meta2-l3-p8"
+    sentence: "« l'être ce que c'est de chaque chose est ce qu'elle est dite par soi, car ton être n'est pas l'être du musicien, puisque tu n'es pas musicien par toi-même ; donc c'est ce que tu es par toi-même. » (*Métaphysique*, ___)"
+    answer: "Z 4, 1029b13-16"
+    alt: []
+  - id: "sep-meta2-l3-p9"
+    sentence: "« premièrement et simplement, c'est des substances qu'il y a définition et être ce que c'est » (*Métaphysique*, ___)"
+    answer: "Z 4, 1030b4-6"
+    alt: []
+  - id: "sep-meta2-l3-p10"
+    sentence: "« Être ce que c'est » traduit *to ti ên einai*, littéralement « ce qu'il était d'___ »."
+    answer: "être"
+    alt: []
+  - id: "sep-meta2-l3-p11"
+    sentence: "On ne définit pas des mots, mais des ___ : la définition du tigre dit ce que c'est qu'être un tigre."
+    answer: "choses"
+    alt: []
+  - id: "sep-meta2-l3-p12"
+    sentence: "Les essences du blanc ou du musical existent, mais sont secondes, à cause de l'ambiguïté *pros hen* de « ___ »."
+    answer: "être"
+    alt: []
+  - id: "sep-meta2-l3-p13"
+    sentence: "Un composé accidentel comme « humain pâle » n'a pas d'essence ___, car « pâle » n'appartient à l'humain que par accident."
+    answer: "première"
+    alt: []
+  - id: "sep-meta2-l3-p14"
+    sentence: "Une essence première correspond à une ___ (homme) et non à une notion plus étroite (homme pâle)."
+    answer: "espèce"
+    alt: []
+  - id: "sep-meta2-l3-p15"
+    sentence: "Dans le cadre hylémorphique de Ζ, *eidos* ne signifie plus « espèce » : il signifie ___, par opposition à la matière."
+    answer: "forme"
+    alt: []
+  - id: "sep-meta2-l3-p16"
+    sentence: "Selon Ζ.10, un universel comme « homme » est un composé en un sens : cet ___ et cette matière pris universellement."
+    answer: "énoncé"
+    alt: []
+- id: "sep-meta2-l4"
+  title: "Les substances sont des composés de matière et de forme"
+  notes: |-
+    **Une substance individuelle est un composé de matière et de forme ; {coral}la génération produit le composé en mettant la forme dans une matière, mais ne produit ni la matière ni la forme{/coral}, et c'est la forme qui est la cause motrice.**
+
+    Ζ.7-9 relient la substance à la forme. Que l'on pense à des objets naturels (plantes, animaux) ou à des artefacts (maisons), les conditions de la génération sont les mêmes. {pink}On ne produit pas la matière{/pink} (ce serait une régression à l'infini : il faudrait la produire à partir d'une matière) {pink}ni la forme{/pink} (à partir de quoi la ferait-on ?) : {teal}« on fait entrer la forme dans ce substrat et c'est une sphère de bronze »{/teal} (*Métaphysique*, Z 8, 1033b10-11). Les deux préexistent (*Métaphysique*, Z 9, 1034b12).
+
+    **Qu'est-ce qui meut, dans cette production ?** La forme. Dans la production par art, « la forme est dans l'âme » de l'artisan (*Métaphysique*, Z 7, 1032b23) : {yellow}le constructeur a en tête le plan de la maison et le met dans les matériaux{/yellow}. Dans la production naturelle, la forme est dans le géniteur : *Métaphysique*, Z 8, 1033b29-31 : l'humain engendre l'humain, le géniteur est de la même sorte que l'engendré, non le même, mais un par la forme.
+
+    **Comment nomme-t-on le produit ?** Par sa forme, non par sa matière : on produit une maison, un homme, non des briques ou de la chair. Ce qui est fait d'or s'appelle « en or », non « or » (*Métaphysique*, Z 8, 1033a7) : il y avait de l'or au départ, ce n'est donc pas de l'or qui est venu à être, mais une statue.
+
+    {teal}« il est manifeste que ce qu'on appelle forme ou substance ne vient pas à être, mais que la substance composée qu'on désigne d'après elle vient à être, que la matière est un constituant de tout ce qui est engendré et qu'il y a d'un côté cette forme, de l'autre cette matière. »{/teal} (Z 8, 1033b16-19).
+
+    **Quelle conclusion pour la substance ?** L'essence d'un composé est sa forme : *Métaphysique*, Z 7, 1032b1 : par « forme », j'entends l'être ce que c'est de chaque chose et la substance première. {green}C'est la forme qui rend une chose ce qu'elle est : la substance d'une chose est sa forme.{/green}
+
+    ! Ce n'est pas la forme qui est engendrée, mais {pink}le composé{/pink} : la forme sert de cause, elle n'est pas un résultat.
+  points:
+  - id: "sep-meta2-l4-p1"
+    sentence: "Dans la génération, on produit le composé en mettant la ___ dans une matière : ni la matière ni la forme ne sont produites."
+    answer: "forme"
+    alt: []
+  - id: "sep-meta2-l4-p2"
+    sentence: "*Métaphysique*, Z 8, 1033b10-11 : « on fait entrer ___ dans ce substrat et c'est une sphère de bronze »"
+    answer: "la forme"
+    alt: []
+  - id: "sep-meta2-l4-p3"
+    sentence: "*Métaphysique*, Z 8, 1033b10-11 : « on fait entrer la forme dans ___ et c'est une sphère de bronze »"
+    answer: "ce substrat"
+    alt: []
+  - id: "sep-meta2-l4-p4"
+    sentence: "*Métaphysique*, Z 8, 1033b10-11 : « on fait entrer la forme dans ce substrat et c'est ___ »"
+    answer: "une sphère de bronze"
+    alt: []
+  - id: "sep-meta2-l4-p5"
+    sentence: "*Métaphysique*, Z 8, 1033b16-19 : « il est manifeste que ce qu'on appelle forme ou substance ___, mais que la substance composée qu'on désigne d'après elle vient à être, que la matière est un constituant de tout ce qui est engendré et qu'il y a d'un côté cette forme, de l'autre cette matière. »"
+    answer: "ne vient pas à être"
+    alt: []
+  - id: "sep-meta2-l4-p6"
+    sentence: "*Métaphysique*, Z 8, 1033b16-19 : « il est manifeste que ce qu'on appelle forme ou substance ne vient pas à être, mais que ___ qu'on désigne d'après elle vient à être, que la matière est un constituant de tout ce qui est engendré et qu'il y a d'un côté cette forme, de l'autre cette matière. »"
+    answer: "la substance composée"
+    alt: []
+  - id: "sep-meta2-l4-p7"
+    sentence: "*Métaphysique*, Z 8, 1033b16-19 : « il est manifeste que ce qu'on appelle forme ou substance ne vient pas à être, mais que la substance composée qu'on désigne d'après elle vient à être, que ___ et qu'il y a d'un côté cette forme, de l'autre cette matière. »"
+    answer: "la matière est un constituant de tout ce qui est engendré"
+    alt: []
+  - id: "sep-meta2-l4-p8"
+    sentence: "*Métaphysique*, Z 8, 1033b16-19 : « il est manifeste que ce qu'on appelle forme ou substance ne vient pas à être, mais que la substance composée qu'on désigne d'après elle vient à être, que la matière est un constituant de tout ce qui est engendré et qu'il y a ___. »"
+    answer: "d'un côté cette forme, de l'autre cette matière"
+    alt: []
+  - id: "sep-meta2-l4-p9"
+    sentence: "« on fait entrer la forme dans ce substrat et c'est une sphère de bronze » (*Métaphysique*, ___)"
+    answer: "Z 8, 1033b10-11"
+    alt: []
+  - id: "sep-meta2-l4-p10"
+    sentence: "« il est manifeste que ce qu'on appelle forme ou substance ne vient pas à être, mais que la substance composée qu'on désigne d'après elle vient à être, que la matière est un constituant de tout ce qui est engendré et qu'il y a d'un côté cette forme, de l'autre cette matière. » (*Métaphysique*, ___)"
+    answer: "Z 8, 1033b16-19"
+    alt: []
+  - id: "sep-meta2-l4-p11"
+    sentence: "On ne produit pas la matière, car il faudrait la produire à partir d'une autre matière, d'où une régression à l'___."
+    answer: "infini"
+    alt: []
+  - id: "sep-meta2-l4-p12"
+    sentence: "Dans la production par art, la forme est dans l'___ de l'artisan : le constructeur a en tête le plan de la maison (*Métaphysique*, Z 7, 1032b23)."
+    answer: "âme"
+    alt: []
+  - id: "sep-meta2-l4-p13"
+    sentence: "Dans la production naturelle, la forme est dans le géniteur : « l'humain engendre l'humain » ; géniteur et engendré sont un par la ___ (*Métaphysique*, Z 8, 1033b29-31)."
+    answer: "forme"
+    alt: []
+  - id: "sep-meta2-l4-p14"
+    sentence: "Ce qui est fait d'or s'appelle « ___ », non « or » : c'est une statue qui vient à être, non de l'or (*Métaphysique*, Z 8, 1033a7)."
+    answer: "en or"
+    alt: []
+  - id: "sep-meta2-l4-p15"
+    sentence: "Le produit est nommé d'après sa forme : on produit une maison ou un homme, non des briques ou de la ___."
+    answer: "chair"
+    alt: []
+  - id: "sep-meta2-l4-p16"
+    sentence: "Dans la génération, la cause motrice (« cause efficiente ») est la ___, et la substance d'une chose est sa forme."
+    answer: "forme"
+    alt: []
+- id: "sep-meta2-l5"
+  title: "Substance et définition : la matière dans l'énoncé"
+  notes: |-
+    **Ζ.10-11 se demandent si la définition d'une chose comprend sa matière ; {coral}la réponse d'Aristote, que la matière est une partie du composé mais non de la forme, ne règle qu'en partie le cas des choses qui exigent une matière particulière{/coral}.**
+
+    **Quelle difficulté soulève la relation entre énoncé et chose ?** {teal}« Puisque la définition est un énoncé, que tout énoncé comporte des parties, que la partie de l'énoncé est à la partie de la chose dans le même rapport que l'énoncé à la chose »{/teal} (*Métaphysique*, Z 10, 1034b20-22) : si une chose a des parties, sa définition doit comprendre les définitions de ces parties. Or {yellow}le cercle se divise en segments, mais sa définition ne comprend pas ceux des segments ; la syllabe se divise en lettres, et la sienne comprend celles des lettres{/yellow}. De plus, le segment se définit à partir du cercle, non l'inverse : définir le cercle par ses segments ferait régresser à l'infini (demi-cercles, quarts de cercle…).
+
+    **Comment Aristote le résout-il ?** Il précise le tout dont la matière est censée être la partie : {teal}« le bronze est une partie de la statue composée, mais non de la statue au sens de forme »{/teal} (Z 10, 1035a5-6). Les parties qui entrent dans l'énoncé de la forme sont des parties de la forme ; les autres sont des parties du composé, comme une matière : {yellow}ni la ligne divisée en demi-lignes ni l'humain divisé en os, fibres et chair ne sont formés de ces éléments « comme de parties de leur substance, mais comme d'une matière »{/yellow}.
+
+    **La solution suffit-elle ?** Pas entièrement. Elle marche quand la matière est indifférente (une statue peut être de n'importe quel métal). Mais certaines substances exigent une matière particulière : {teal}« certaines choses sont probablement ceci dans cela ou ces choses-ci dans cet état-ci »{/teal} (Z 11, 1036b23-24). La forme de l'humain est toujours dans la chair et les os ; la main n'est partie de l'humain qu'à l'état de main vivante. Peut-être cette exigence est-elle elle-même formelle : une sorte de matière s'analyse à son tour en matière et forme (le bronze est un mélange de cuivre et d'étain selon une proportion), donc renvoie à un prédicat. Quant à la matière ultime (« matière première »), elle n'entre dans aucune définition, car elle est indéfinie (1037a27).
+
+    Ζ.11 rappelle enfin : {teal}« À l'évidence aussi, l'âme est la substance première, le corps est la matière »{/teal} (1037a5-6).
+
+    ! Aristote ne dit pas que la matière n'a rien à voir avec la définition de {pink}tout{/pink} : il dit qu'elle n'entre pas dans {green}la forme{/green} comme partie.
+  points:
+  - id: "sep-meta2-l5-p1"
+    sentence: "Si une chose a des parties, sa définition doit comprendre leurs définitions ; or la définition du cercle ne comprend pas celles de ses ___, alors que celle de la syllabe comprend celles de ses lettres."
+    answer: "segments"
+    alt: []
+  - id: "sep-meta2-l5-p2"
+    sentence: "*Métaphysique*, Z 10, 1034b20-22 : « Puisque ___, que tout énoncé comporte des parties, que la partie de l'énoncé est à la partie de la chose dans le même rapport que l'énoncé à la chose »"
+    answer: "la définition est un énoncé"
+    alt: []
+  - id: "sep-meta2-l5-p3"
+    sentence: "*Métaphysique*, Z 10, 1034b20-22 : « Puisque la définition est un énoncé, que tout énoncé comporte des parties, que ___ »"
+    answer: "la partie de l'énoncé est à la partie de la chose dans le même rapport que l'énoncé à la chose"
+    alt: []
+  - id: "sep-meta2-l5-p4"
+    sentence: "*Métaphysique*, Z 10, 1035a5-6 : « le bronze est ___, mais non de la statue au sens de forme »"
+    answer: "une partie de la statue composée"
+    alt: []
+  - id: "sep-meta2-l5-p5"
+    sentence: "*Métaphysique*, Z 10, 1035a5-6 : « le bronze est une partie de la statue composée, ___ »"
+    answer: "mais non de la statue au sens de forme"
+    alt: []
+  - id: "sep-meta2-l5-p6"
+    sentence: "*Métaphysique*, Z 11, 1036b23-24 : « certaines choses sont probablement ___ ou ces choses-ci dans cet état-ci »"
+    answer: "ceci dans cela"
+    alt: []
+  - id: "sep-meta2-l5-p7"
+    sentence: "*Métaphysique*, Z 11, 1036b23-24 : « certaines choses sont probablement ceci dans cela ou ___ »"
+    answer: "ces choses-ci dans cet état-ci"
+    alt: []
+  - id: "sep-meta2-l5-p8"
+    sentence: "*Métaphysique*, Z 11, 1037a5-6 : « À l'évidence aussi, ___, le corps est la matière »"
+    answer: "l'âme est la substance première"
+    alt: []
+  - id: "sep-meta2-l5-p9"
+    sentence: "*Métaphysique*, Z 11, 1037a5-6 : « À l'évidence aussi, l'âme est la substance première, ___ »"
+    answer: "le corps est la matière"
+    alt: []
+  - id: "sep-meta2-l5-p10"
+    sentence: "« Puisque la définition est un énoncé, que tout énoncé comporte des parties, que la partie de l'énoncé est à la partie de la chose dans le même rapport que l'énoncé à la chose » (*Métaphysique*, ___)"
+    answer: "Z 10, 1034b20-22"
+    alt: []
+  - id: "sep-meta2-l5-p11"
+    sentence: "« le bronze est une partie de la statue composée, mais non de la statue au sens de forme » (*Métaphysique*, ___)"
+    answer: "Z 10, 1035a5-6"
+    alt: []
+  - id: "sep-meta2-l5-p12"
+    sentence: "« certaines choses sont probablement ceci dans cela ou ces choses-ci dans cet état-ci » (*Métaphysique*, ___)"
+    answer: "Z 11, 1036b23-24"
+    alt: []
+  - id: "sep-meta2-l5-p13"
+    sentence: "« À l'évidence aussi, l'âme est la substance première, le corps est la matière » (*Métaphysique*, ___)"
+    answer: "Z 11, 1037a5-6"
+    alt: []
+  - id: "sep-meta2-l5-p14"
+    sentence: "Le segment se définit à partir du cercle, non l'inverse : définir le cercle par ses segments entraînerait une régression à l'___."
+    answer: "infini"
+    alt: []
+  - id: "sep-meta2-l5-p15"
+    sentence: "Pour lever la difficulté, Aristote précise le tout dont la matière serait une partie : la matière est partie du ___, non de la forme."
+    answer: "composé"
+    alt: []
+  - id: "sep-meta2-l5-p16"
+    sentence: "Certaines substances exigent une matière particulière : la forme de l'humain est toujours dans la chair et les ___."
+    answer: "os"
+    alt: []
+  - id: "sep-meta2-l5-p17"
+    sentence: "La main n'est partie de l'humain qu'à l'état de main ___ : une main morte n'en est pas une partie."
+    answer: "vivante"
+    alt: []
+  - id: "sep-meta2-l5-p18"
+    sentence: "Une sorte de matière s'analyse elle-même en matière et forme : le bronze est un mélange de cuivre et d'étain selon une ___."
+    answer: "proportion"
+    alt: []
+  - id: "sep-meta2-l5-p19"
+    sentence: "La matière ultime (« matière première ») n'entre dans aucune définition, parce qu'elle est ___ (Z 11, 1037a27)."
+    answer: "indéfinie"
+    alt: []
+- id: "sep-meta2-l6"
+  title: "L'unité de la définition : la différence de la différence"
+  notes: |-
+    **Ζ.12 pose le problème de l'{violet}unité de la définition{/violet} : pourquoi « animal bipède » est-il une chose une ? {coral}Aristote le réduit à la dernière différence, mais ne le résout pas.{/coral}**
+
+    **Quel est le problème ?** Une définition est complexe, une combinaison de termes. {teal}« Pourquoi donc est-ce une unité et non une pluralité, animal et bipède ? »{/teal} (*Métaphysique*, Z 12, 1037b13-14). Il pense à « humain pâle » (Ζ.4) : une unité accidentelle n'est pas une définition. Le nom unique ne règle rien : on pourrait avoir un seul mot (« manteau ») pour « humain pâle », ce ne serait pas pour autant une définition ni une essence.
+
+    **Quelle solution propose-t-il pour les définitions par division ?** On part du genre le plus large et on le divise par une différence, puis on divise encore, jusqu'à l'espèce. {pink}La division doit prendre « la différence de la différence »{/pink} : si l'on divise l'animal par « pourvu de pieds », la division suivante doit porter sur cette différence en tant que telle, « pied fendu » ou « pied non fendu », non « ailé » ou « aptère ». Alors {teal}« manifestement la différence dernière sera la substance de la chose et sa définition »{/teal} (1038a19-20) : chaque différence entraîne la précédente (être fendu suppose être pourvu de pieds), et la longue chaîne se remplace par la dernière, car dire « pourvu de pieds bipède » est redondant.
+
+    **Pourquoi la solution est-elle insuffisante ?** Elle montre comment réduire plusieurs différences à une, non pourquoi *genre et différence* font une unité : {red}genre + différence reste une pluralité{/red}, même avec la différence dernière. Aristote reviendra sur ce problème en Η 6 avec une autre solution.
+
+    ! Le problème de l'unité ne vient pas de la {pink}langue{/pink} (un seul mot ou plusieurs) : il tient à la {green}structure même de la définition{/green}.
+  points:
+  - id: "sep-meta2-l6-p1"
+    sentence: "Le problème de l'___ de la définition est d'expliquer pourquoi « animal bipède » est une chose une et non une pluralité."
+    answer: "unité"
+    alt: []
+  - id: "sep-meta2-l6-p2"
+    sentence: "*Métaphysique*, Z 12, 1037b13-14 : « ___, animal et bipède ? »"
+    answer: "Pourquoi donc est-ce une unité et non une pluralité"
+    alt: []
+  - id: "sep-meta2-l6-p3"
+    sentence: "*Métaphysique*, Z 12, 1037b13-14 : « Pourquoi donc est-ce une unité et non une pluralité, ___ ? »"
+    answer: "animal et bipède"
+    alt: []
+  - id: "sep-meta2-l6-p4"
+    sentence: "*Métaphysique*, Z 12, 1038a19-20 : « manifestement ___ sera la substance de la chose et sa définition »"
+    answer: "la différence dernière"
+    alt: []
+  - id: "sep-meta2-l6-p5"
+    sentence: "*Métaphysique*, Z 12, 1038a19-20 : « manifestement la différence dernière sera ___ »"
+    answer: "la substance de la chose et sa définition"
+    alt: []
+  - id: "sep-meta2-l6-p6"
+    sentence: "« Pourquoi donc est-ce une unité et non une pluralité, animal et bipède ? » (*Métaphysique*, ___)"
+    answer: "Z 12, 1037b13-14"
+    alt: []
+  - id: "sep-meta2-l6-p7"
+    sentence: "« manifestement la différence dernière sera la substance de la chose et sa définition » (*Métaphysique*, ___)"
+    answer: "Z 12, 1038a19-20"
+    alt: []
+  - id: "sep-meta2-l6-p8"
+    sentence: "Selon Aristote, la division correcte d'un genre prend « la différence de la ___ » : on divise « pourvu de pieds » en pied fendu et pied non fendu."
+    answer: "différence"
+    alt: []
+  - id: "sep-meta2-l6-p9"
+    sentence: "Chaque différence entraîne la précédente (être fendu suppose être pourvu de pieds) : on peut donc remplacer la chaîne par la dernière différence, car énoncer les autres serait ___."
+    answer: "redondant"
+    alt: []
+  - id: "sep-meta2-l6-p10"
+    sentence: "Même avec la dernière différence, genre + différence constitue une ___ : le problème de l'unité n'est pas résolu et Aristote y reviendra en Η 6."
+    answer: "pluralité"
+    alt: []
+  - id: "sep-meta2-l6-p11"
+    sentence: "Un mot unique pour « humain pâle » (Aristote suggère *himation*, « manteau ») n'en ferait ni une ___ ni une essence."
+    answer: "définition"
+    alt: []
+- id: "sep-meta2-l7"
+  title: "Les universaux ne sont pas des substances : une tension"
+  notes: |-
+    **Ζ.13 oppose la thèse que la substance est la forme et que la forme est universelle à la thèse qu'{coral}aucun universel n'est une substance{/coral} : les interprètes se divisent sur la manière d'éviter la contradiction.**
+
+    Les trois candidats de Ζ.3 étaient l'être ce que c'est, l'universel, le genre et le substrat ; après le substrat et l'essence vient l'universel. Mais Ζ.13 accumule les arguments contre lui. {teal}« la substance de chaque chose est propre à chacune et n'appartient pas à une autre, alors que l'universel est commun »{/teal} (*Métaphysique*, Z 13, 1038b10-11) : de quelle chose l'universel serait-il la substance ? De toutes, impossible ; d'une seule, alors les autres seraient aussi celle-là. Autre argument : {teal}« on appelle substance ce qui ne se dit pas d'un substrat, tandis que l'universel se dit toujours d'un substrat »{/teal} (1038b15-16).
+
+    **Où est la tension ?** Les trois propositions suivantes sont difficiles à tenir ensemble : {amber}(i) la substance est la forme ; (ii) la forme est universelle ; (iii) aucun universel n'est une substance.{/amber} Les uns jugent la théorie contradictoire. D'autres suppriment l'une des trois, de deux manières opposées :
+
+    - **les formes sont particulières** : chaque individu a sa forme, qui ne se dit que de lui (Sellars, Harter, Hartman, Irwin, Witt) ;
+    - **Ζ.13 ne nie pas tout universel substance**, mais une thèse plus faible, compatible avec une seule forme par espèce (Woods, Owen, Code, Loux, Lewis).
+
+    **Quel parti prend l'article ?** Il soutient que les formes substantielles sont universelles. Les arguments : les substances sont les définissables par excellence (Z 4), la définition porte sur l'universel (Z 11), il est impossible de définir un particulier (Z 15). Une forme propre à Callias aurait une définition propre à lui seul, ce qu'Aristote refuse.
+
+    **Comment répondre aux textes contraires ?** {green}(1) « un ceci » (*tode ti*) n'exclut pas « universel » (*katholou*) :{/green} l'universel s'oppose au particulier (*kath' hekaston*), non à l'individu ; un *tode ti* est une chose pleinement déterminée, non subdivisable, ce qui laisse la possibilité d'un universel *tode ti*. (2) Que rien d'universel n'existe en dehors des particuliers peut viser des espèces particulières, non des spécimens. (3) Le blocage de Ζ.13 est une enquête par apories : l'argument de 1038b11-15 conclut seulement qu'aucun universel n'est substance d'*aucun de ses cas*, ce qui est compatible avec ceci : la forme est prédiquée accidentellement des morceaux de matière, et elle est la substance d'elle-même.
+
+    ! Les deux lectures ne s'opposent pas sur la thèse (iii) seule : elles s'opposent sur {pink}ce que Ζ.13 veut vraiment exclure{/pink}.
+  points:
+  - id: "sep-meta2-l7-p1"
+    sentence: "Ζ.13 produit une tension : la substance est la forme, la forme est universelle, et aucun universel n'est une ___."
+    answer: "substance"
+    alt: []
+  - id: "sep-meta2-l7-p2"
+    sentence: "*Métaphysique*, Z 13, 1038b10-11 : « ___ et n'appartient pas à une autre, alors que l'universel est commun »"
+    answer: "la substance de chaque chose est propre à chacune"
+    alt: []
+  - id: "sep-meta2-l7-p3"
+    sentence: "*Métaphysique*, Z 13, 1038b10-11 : « la substance de chaque chose est propre à chacune et n'appartient pas à une autre, alors que ___ »"
+    answer: "l'universel est commun"
+    alt: []
+  - id: "sep-meta2-l7-p4"
+    sentence: "*Métaphysique*, Z 13, 1038b15-16 : « on appelle substance ___, tandis que l'universel se dit toujours d'un substrat »"
+    answer: "ce qui ne se dit pas d'un substrat"
+    alt: []
+  - id: "sep-meta2-l7-p5"
+    sentence: "*Métaphysique*, Z 13, 1038b15-16 : « on appelle substance ce qui ne se dit pas d'un substrat, tandis que ___ »"
+    answer: "l'universel se dit toujours d'un substrat"
+    alt: []
+  - id: "sep-meta2-l7-p6"
+    sentence: "« la substance de chaque chose est propre à chacune et n'appartient pas à une autre, alors que l'universel est commun » (*Métaphysique*, ___)"
+    answer: "Z 13, 1038b10-11"
+    alt: []
+  - id: "sep-meta2-l7-p7"
+    sentence: "« on appelle substance ce qui ne se dit pas d'un substrat, tandis que l'universel se dit toujours d'un substrat » (*Métaphysique*, ___)"
+    answer: "Z 13, 1038b15-16"
+    alt: []
+  - id: "sep-meta2-l7-p8"
+    sentence: "Selon une des lectures de Ζ.13, les formes substantielles sont ___ : chaque individu a la sienne, qui ne se dit que de lui."
+    answer: "particulières"
+    alt: []
+  - id: "sep-meta2-l7-p9"
+    sentence: "Une forme propre à Callias aurait une définition propre à lui seul, or Aristote juge impossible de définir un ___ (Z 15)."
+    answer: "particulier"
+    alt: []
+  - id: "sep-meta2-l7-p10"
+    sentence: "« Un ceci » (*tode ti*) ne s'oppose pas à « universel » : un universel *tode ti* serait une chose pleinement ___, non subdivisable en universels inférieurs."
+    answer: "déterminée"
+    alt: []
+  - id: "sep-meta2-l7-p11"
+    sentence: "L'universel (*katholou*) s'oppose au particulier (*kath' hekaston*), c'est-à-dire à ce qui est ___ et ne se dit de rien d'autre."
+    answer: "irrépétable"
+    alt: []
+  - id: "sep-meta2-l7-p12"
+    sentence: "L'argument de 1038b11-15 conclut seulement qu'aucun universel n'est substance d'aucun de ses ___."
+    answer: "cas"
+    alt: []
+- id: "sep-meta2-l8"
+  title: "La substance, cause de l'être : pourquoi ces briques sont une maison"
+  notes: |-
+    **La substance est un principe et une cause de l'être : {coral}c'est la forme qui explique que cette matière soit quelque chose{/coral}, un homme, une maison.**
+
+    **Qu'est-ce qu'une cause ?** *Physique*, II, 3 : *aitia* (« cause », peut-être mieux « explication ») se dit en plusieurs sens. {amber}Matérielle{/amber} : ce dont une chose provient et qui persiste (bronze, argent pour une statue). {amber}Formelle{/amber} : la forme, l'énoncé de l'être ce que c'est. {amber}Efficiente{/amber} : la source première du changement ou du repos (le conseiller pour l'action, le père pour l'enfant). {amber}Finale{/amber} : la fin, ce en vue de quoi (la santé pour la promenade). Deux choses peuvent être causes l'une de l'autre en des sens différents : le travail est cause efficiente de la forme physique, qui est cause finale du travail. Une même chose peut cumuler plusieurs sens : « forme, moteur et fin coïncident souvent », et l'âme, forme du vivant, est cause de trois façons (*De l'âme*, II, 4, 415b10).
+
+    **Que fait Ζ.17 ?** {teal}« puisque la substance est un principe et une cause »{/teal} (*Métaphysique*, Z 17, 1041a9-10), on la cherche en cherchant un *pourquoi* : pourquoi une chose appartient-elle à une autre ? **Pourquoi la question « pourquoi un homme est-il un homme ? » est-elle vaine ?** Chaque chose est elle-même : une seule réponse pour tous les cas, sommaire. Il faut reformuler en profitant de l'analyse hylémorphique : {teal}« pourquoi la matière est quelque chose, par exemple pourquoi ces matériaux-ci sont-ils une maison ? Parce qu'il leur appartient ce qui est l'être d'une maison. »{/teal} (1041b5-7).
+
+    {green}La réponse est la forme ou l'être ce que c'est, parfois aussi cause finale (maison, lit), parfois cause efficiente.{/green} Ainsi : {teal}« on cherche la cause de la matière, c'est-à-dire la forme par laquelle quelque chose est, c'est-à-dire la substance. »{/teal} (1041b7-9).
+
+    **Pourquoi la prédication de forme est-elle plus basique ?** Callias est un homme parce que la forme « homme » est présente dans la chair et les os de son corps ; Fallingwater est une maison parce que la forme « maison » est présente dans ses matériaux. Une prédication d'espèce (« Callias est un homme ») s'explique par une prédication de forme, dont le sujet est la matière, non le composé. {amber}La forme substantielle est sa propre substance{/amber} (elle est prédiquée par soi d'elle seule) ; celle d'un composé matériel l'est de façon dérivée, comme cause qu'il soit de telle sorte.
+
+    ! La forme n'est pas ici « une cause parmi d'autres » : c'est {coral}la cause qui fait que la matière est quelque chose{/coral}.
+  points:
+  - id: "sep-meta2-l8-p1"
+    sentence: "La substance est la cause d'être d'une chose : c'est la ___ par laquelle la matière est quelque chose (par exemple une maison)."
+    answer: "forme"
+    alt: []
+  - id: "sep-meta2-l8-p2"
+    sentence: "*Métaphysique*, Z 17, 1041a9-10 : « puisque ___ »"
+    answer: "la substance est un principe et une cause"
+    alt: []
+  - id: "sep-meta2-l8-p3"
+    sentence: "*Métaphysique*, Z 17, 1041b5-7 : « pourquoi la matière est quelque chose, par exemple ___ ? Parce qu'il leur appartient ce qui est l'être d'une maison. »"
+    answer: "pourquoi ces matériaux-ci sont-ils une maison"
+    alt: []
+  - id: "sep-meta2-l8-p4"
+    sentence: "*Métaphysique*, Z 17, 1041b5-7 : « pourquoi la matière est quelque chose, par exemple pourquoi ces matériaux-ci sont-ils une maison ? Parce qu'il leur appartient ___. »"
+    answer: "ce qui est l'être d'une maison"
+    alt: []
+  - id: "sep-meta2-l8-p5"
+    sentence: "*Métaphysique*, Z 17, 1041b7-9 : « on cherche ___, c'est-à-dire la forme par laquelle quelque chose est, c'est-à-dire la substance. »"
+    answer: "la cause de la matière"
+    alt: []
+  - id: "sep-meta2-l8-p6"
+    sentence: "*Métaphysique*, Z 17, 1041b7-9 : « on cherche la cause de la matière, c'est-à-dire ___, c'est-à-dire la substance. »"
+    answer: "la forme par laquelle quelque chose est"
+    alt: []
+  - id: "sep-meta2-l8-p7"
+    sentence: "*Métaphysique*, Z 17, 1041b7-9 : « on cherche la cause de la matière, c'est-à-dire la forme par laquelle quelque chose est, ___. »"
+    answer: "c'est-à-dire la substance"
+    alt: []
+  - id: "sep-meta2-l8-p8"
+    sentence: "« puisque la substance est un principe et une cause » (*Métaphysique*, ___)"
+    answer: "Z 17, 1041a9-10"
+    alt: []
+  - id: "sep-meta2-l8-p9"
+    sentence: "« pourquoi la matière est quelque chose, par exemple pourquoi ces matériaux-ci sont-ils une maison ? Parce qu'il leur appartient ce qui est l'être d'une maison. » (*Métaphysique*, ___)"
+    answer: "Z 17, 1041b5-7"
+    alt: []
+  - id: "sep-meta2-l8-p10"
+    sentence: "« on cherche la cause de la matière, c'est-à-dire la forme par laquelle quelque chose est, c'est-à-dire la substance. » (*Métaphysique*, ___)"
+    answer: "Z 17, 1041b7-9"
+    alt: []
+  - id: "sep-meta2-l8-p11"
+    sentence: "Les quatre sens d'*aitia* (*Physique*, II, 3) sont la cause matérielle, la cause formelle, la cause efficiente et la cause ___."
+    answer: "finale"
+    alt: []
+  - id: "sep-meta2-l8-p12"
+    sentence: "La cause efficiente est la source première du changement ou du repos : le ___ pour l'action, le père pour l'enfant."
+    answer: "conseiller"
+    alt: []
+  - id: "sep-meta2-l8-p13"
+    sentence: "La santé est cause finale de la promenade : c'est ce en ___ de quoi on marche."
+    answer: "vue"
+    alt: []
+  - id: "sep-meta2-l8-p14"
+    sentence: "Aristote écrit que forme, moteur et fin « ___ souvent » : une même chose peut être cause en plusieurs sens."
+    answer: "coïncident"
+    alt: []
+  - id: "sep-meta2-l8-p15"
+    sentence: "L'âme, forme du vivant, est cause de trois façons : formelle, efficiente et ___ (*De l'âme*, II, 4, 415b10)."
+    answer: "finale"
+    alt: []
+  - id: "sep-meta2-l8-p16"
+    sentence: "Chercher pourquoi un homme est un homme est vain, car chaque chose est ___ : il faut reformuler en cherchant pourquoi cette matière est un homme."
+    answer: "elle-même"
+    alt: []
+  - id: "sep-meta2-l8-p17"
+    sentence: "Une prédication d'espèce (« Callias est un homme ») s'explique par une prédication de ___, dont le sujet est la matière."
+    answer: "forme"
+    alt: []

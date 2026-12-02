@@ -1,0 +1,320 @@
+# Cours tiré de l'article « Aristotle's Metaphysics » de la SEP (C. D. C. Reeve),
+# sections 1 à 4 : l'objet de la métaphysique (« première philosophie », étude de
+# l'étant en tant qu'étant), les Catégories, le rôle de la substance (Γ 2, pros hen)
+# et les axiomes (Γ 3, principe de non-contradiction).
+#
+# Citations : Métaphysique, trad. M.-P. Duminil et A. Jaulin (GF-Flammarion, 2008,
+# PDF fourni), numérotation de Bekker ; Catégories, GF (PDF fourni, p. 33-83),
+# traducteur non vérifié. Vocabulaire de cette traduction partout : « être ce que
+# c'est » (essence), « substrat », « énoncé », « état accompli ». Le passage
+# d'Épsilon 1 (1026a27-32) est cité d'après la même édition.
+#
+# Provisoire : la *Physique*, II, 3 (causes) n'a pas été fournie ; l'article n'est
+# pas cité à ce sujet ici.
+
+id: sep-meta1
+title: "L'objet de la métaphysique et l'être"
+subtitle: "Première philosophie, Catégories, pros hen, principe de non-contradiction"
+icon: "bulb"
+color: "green"
+group: "La métaphysique d'Aristote (SEP)"
+lessons:
+- id: "sep-meta1-l1"
+  title: "La première philosophie : étudier les étants en tant qu'étants"
+  notes: |-
+    **La métaphysique étudie les causes et les principes des étants {violet}en tant qu'étants{/violet}, et ce qu'elle étudie n'est pas un objet particulier : c'est {coral}une manière d'étudier tous les étants{/coral}.**
+
+    « Première » ne veut pas dire la branche à étudier d'abord : {amber}c'est la plus générale et la plus fondamentale{/amber}. On commence toujours par ce qui est mieux connu *pour nous* et l'on arrive à ce qui est mieux connu *en soi* ; ses principes, très abstraits, sont mieux connus en soi. Et comme il faut avoir étudié la nature pour y accéder, on la dit venir {sky}« après la physique »{/sky}.
+
+    **Pourquoi « en tant qu'étant » n'est-il pas un sujet d'étude mystérieux ?** Parce que Aristote ne distingue pas deux choses, une étude et un objet appelé « l'être en tant qu'être », mais {coral}trois{/coral} : une étude, un sujet (les étants) et {amber}la manière dont on les étudie{/amber}. « En tant que » (*hêi*) veut dire « pour autant que » : étudier x en tant que y, c'est ne considérer de x que son aspect y.
+
+    | Science | Étudie les étants en tant que |
+    | La physique | mobiles, sujets au changement |
+    | Les mathématiques | dénombrables et mesurables |
+    | La métaphysique | étants, sans autre précision |
+
+    Une autre manière de la délimiter, dans Épsilon : la physique étudie des objets matériels et mobiles, les mathématiques des objets immobiles mais non séparés de la matière, et il reste la place d'une science des êtres {green}éternels, immobiles et indépendants de la matière{/green} : la théologie, science « première ».
+
+    **Comment une seule science peut-elle être à la fois première et universelle ?** {teal}« Si donc il n'y a pas de substance autre que celles constituées par nature,{/teal} {pink}la physique sera science première{/pink} ; {teal}mais, s'il existe une certaine substance immobile,{/teal} {green}la science de cette substance est antérieure, elle est la philosophie première{/green}, {teal}et ainsi elle est universelle parce qu'elle est première{/teal} ; {teal}et c'est à elle qu'il appartiendra d'étudier l'être en tant qu'être{/teal}, ce qu'il est et les propriétés qui lui appartiennent en tant qu'être. » (*Métaphysique*, E 1, 1026a27-32). Son universalité vient de son antériorité, non de son extension.
+
+    ! « L'être en tant qu'être » ne désigne {pink}aucun objet à part{/pink} : il s'agit des étants, étudiés sous l'aspect de leur être.
+  points:
+  - id: "sep-meta1-l1-p1"
+    sentence: "Étudier les étants « en tant qu'étants » n'est pas étudier un objet particulier appelé « l'être en tant qu'être » : c'est les étudier sous un seul ___, celui de leur être."
+    answer: "aspect"
+    alt: []
+  - id: "sep-meta1-l1-p2"
+    sentence: "*Métaphysique*, E 1, 1026a27-32 : « Si donc il n'y a pas de substance autre que celles constituées par nature, la physique sera science première ; mais, s'il existe une certaine ___, la science de cette substance est antérieure, elle est la philosophie première, et ainsi elle est universelle parce qu'elle est première ; et c'est à elle qu'il appartiendra d'étudier l'être en tant qu'être, ce qu'il est et les propriétés qui lui appartiennent en tant qu'être. »"
+    answer: "substance immobile"
+    alt: []
+  - id: "sep-meta1-l1-p3"
+    sentence: "*Métaphysique*, E 1, 1026a27-32 : « Si donc il n'y a pas de substance autre que celles constituées par nature, ___ ; mais, s'il existe une certaine substance immobile, la science de cette substance est antérieure, elle est la philosophie première, et ainsi elle est universelle parce qu'elle est première ; et c'est à elle qu'il appartiendra d'étudier l'être en tant qu'être, ce qu'il est et les propriétés qui lui appartiennent en tant qu'être. »"
+    answer: "la physique sera science première"
+    alt: []
+  - id: "sep-meta1-l1-p4"
+    sentence: "*Métaphysique*, E 1, 1026a27-32 : « Si donc il n'y a pas de substance autre que celles constituées par nature, la physique sera science première ; mais, s'il existe une certaine substance immobile, la science de cette substance est antérieure, ___, et ainsi elle est universelle parce qu'elle est première ; et c'est à elle qu'il appartiendra d'étudier l'être en tant qu'être, ce qu'il est et les propriétés qui lui appartiennent en tant qu'être. »"
+    answer: "elle est la philosophie première"
+    alt: []
+  - id: "sep-meta1-l1-p5"
+    sentence: "*Métaphysique*, E 1, 1026a27-32 : « Si donc il n'y a pas de substance autre que celles constituées par nature, la physique sera science première ; mais, s'il existe une certaine substance immobile, la science de cette substance est antérieure, elle est la philosophie première, et ainsi ___ ; et c'est à elle qu'il appartiendra d'étudier l'être en tant qu'être, ce qu'il est et les propriétés qui lui appartiennent en tant qu'être. »"
+    answer: "elle est universelle parce qu'elle est première"
+    alt: []
+  - id: "sep-meta1-l1-p6"
+    sentence: "*Métaphysique*, E 1, 1026a27-32 : « Si donc il n'y a pas de substance autre que celles constituées par nature, la physique sera science première ; mais, s'il existe une certaine substance immobile, la science de cette substance est antérieure, elle est la philosophie première, et ainsi elle est universelle parce qu'elle est première ; et c'est à elle qu'il appartiendra d'___, ce qu'il est et les propriétés qui lui appartiennent en tant qu'être. »"
+    answer: "étudier l'être en tant qu'être"
+    alt: []
+  - id: "sep-meta1-l1-p7"
+    sentence: "*Métaphysique*, E 1, 1026a27-32 : « Si donc il n'y a pas de substance autre que celles constituées par nature, la physique sera science première ; mais, ___ ; et c'est à elle qu'il appartiendra d'étudier l'être en tant qu'être, ce qu'il est et les propriétés qui lui appartiennent en tant qu'être. »"
+    answer: "s'il existe une certaine substance immobile, la science de cette substance est antérieure, elle est la philosophie première, et ainsi elle est universelle parce qu'elle est première"
+    alt: []
+  - id: "sep-meta1-l1-p8"
+    sentence: "« Si donc il n'y a pas de substance autre que celles constituées par nature, la physique sera science première ; mais, s'il existe une certaine substance immobile, la science de cette substance est antérieure, elle est la philosophie première, et ainsi elle est universelle parce qu'elle est première ; et c'est à elle qu'il appartiendra d'étudier l'être en tant qu'être, ce qu'il est et les propriétés qui lui appartiennent en tant qu'être. » (*Métaphysique*, ___)"
+    answer: "E 1, 1026a27-32"
+    alt: []
+  - id: "sep-meta1-l1-p9"
+    sentence: "Étudier x en tant que y, c'est ne considérer de x que son aspect y : la physique étudie les étants en tant que ___."
+    answer: "mobiles"
+    alt: []
+  - id: "sep-meta1-l1-p10"
+    sentence: "Les mathématiques étudient les étants en tant que ___ et mesurables."
+    answer: "dénombrables"
+    alt: []
+  - id: "sep-meta1-l1-p11"
+    sentence: "Dans « philosophie première », « première » ne désigne pas la branche à étudier d'abord, mais celle qui porte sur ce qu'il y a de plus général et de plus ___."
+    answer: "fondamental"
+    alt: []
+  - id: "sep-meta1-l1-p12"
+    sentence: "On part de ce qui est mieux connu ___ pour arriver à ce qui est mieux connu en soi, les principes de la philosophie première étant mieux connus en soi."
+    answer: "pour nous"
+    alt: []
+  - id: "sep-meta1-l1-p13"
+    sentence: "La philosophie première est dite venir « après la ___ » parce qu'il faut avoir étudié la nature pour l'aborder."
+    answer: "physique"
+    alt: []
+  - id: "sep-meta1-l1-p14"
+    sentence: "La science de l'être en tant qu'être est aussi une théologie : science des êtres éternels, immobiles et indépendants de la ___."
+    answer: "matière"
+    alt: []
+  - id: "sep-meta1-l1-p15"
+    sentence: "Dans le livre B, Aristote délimite aussi son sujet par une liste d'___ (*aporiai*), difficultés où la pensée se noue."
+    answer: "apories"
+    alt: []
+- id: "sep-meta1-l2"
+  title: "Les Catégories : la substance, sujet de tout le reste"
+  notes: |-
+    **Les {violet}Catégories{/violet} divisent les étants en dix catégories (substance, qualité, quantité, relation…) et font de la substance, {coral}seule indépendante{/coral}, le sujet de tout le reste.**
+
+    **Deux relations organisent ces dix catégories.** La première va d'une catégorie à la substance : {violet}« être dans un sujet »{/violet} (inhérence). {teal}« par « dans un sujet », j'entends ce qui, tout en n'étant pas dans quelque chose à la façon d'une partie, est incapable d'être à part de ce en quoi il est »{/teal} (*Catégories*, chap. 2, 1a24-25). {yellow}La couleur est dans un corps, le savoir dans l'âme{/yellow} : ni blancheur ni science ne peuvent exister seules. La seconde joue à l'intérieur d'une catégorie : {violet}« se dire d'un sujet »{/violet}, du plus général au moins général. {yellow}« Homme » se dit de tel homme, « animal » se dit d'homme, donc aussi de tel homme{/yellow} : elle est {amber}transitive{/amber}.
+
+    **Qui est substance au sens premier ?** {teal}« La substance est ce qui se dit proprement, premièrement et avant tout ; ce qui à la fois ne se dit pas d'un certain sujet et n'est pas dans un certain sujet ; par exemple tel homme ou tel cheval. »{/teal} (chap. 5, 2a11-14). Les individus sont les {green}substances premières{/green} ; les espèces et les genres, qui se disent d'eux, sont des substances secondes.
+
+    **Pourquoi les individus sont-ils fondamentaux ?** Tout ce qui n'est pas substance première se dit d'elle ou est en elle. {coral}« animal » ne se dirait d'aucun homme en général s'il ne se disait d'aucun homme singulier{/coral} ; de même la couleur n'est dans le corps en général que parce qu'elle est dans des corps singuliers. D'où : {teal}« si les substances premières n'existaient pas, il serait impossible que quelque chose d'autre existe »{/teal} (2b5-6). Chaque catégorie a ainsi la forme d'un {yellow}arbre renversé{/yellow}, du plus général aux individus, qui en sont les feuilles.
+
+    ! Dans ce texte, {pink}ce cheval est un cheval{/pink} est un fait brut, sans structure : l'individu n'est pas encore analysé en matière et forme, ce que fera plus tard Aristote.
+  points:
+  - id: "sep-meta1-l2-p1"
+    sentence: "Les individus comme tel homme ou tel cheval sont appelés substances ___ : sans eux, rien d'autre n'existerait."
+    answer: "premières"
+    alt: []
+  - id: "sep-meta1-l2-p2"
+    sentence: "*Catégories*, chapitre 2, 1a24-25 : « par « ___ », j'entends ce qui, tout en n'étant pas dans quelque chose à la façon d'une partie, est incapable d'être à part de ce en quoi il est »"
+    answer: "dans un sujet"
+    alt: []
+  - id: "sep-meta1-l2-p3"
+    sentence: "*Catégories*, chapitre 2, 1a24-25 : « par « dans un sujet », j'entends ce qui, tout en n'étant pas dans quelque chose ___, est incapable d'être à part de ce en quoi il est »"
+    answer: "à la façon d'une partie"
+    alt: []
+  - id: "sep-meta1-l2-p4"
+    sentence: "*Catégories*, chapitre 2, 1a24-25 : « par « dans un sujet », j'entends ce qui, tout en n'étant pas dans quelque chose à la façon d'une partie, est ___ »"
+    answer: "incapable d'être à part de ce en quoi il est"
+    alt: []
+  - id: "sep-meta1-l2-p5"
+    sentence: "*Catégories*, chapitre 5, 2a11-14 : « ___ ; ce qui à la fois ne se dit pas d'un certain sujet et n'est pas dans un certain sujet ; par exemple tel homme ou tel cheval. »"
+    answer: "La substance est ce qui se dit proprement, premièrement et avant tout"
+    alt: []
+  - id: "sep-meta1-l2-p6"
+    sentence: "*Catégories*, chapitre 5, 2a11-14 : « La substance est ce qui se dit proprement, premièrement et avant tout ; ce qui à la fois ___ ; par exemple tel homme ou tel cheval. »"
+    answer: "ne se dit pas d'un certain sujet et n'est pas dans un certain sujet"
+    alt: []
+  - id: "sep-meta1-l2-p7"
+    sentence: "*Catégories*, chapitre 5, 2a11-14 : « La substance est ce qui se dit proprement, premièrement et avant tout ; ce qui à la fois ne se dit pas d'un certain sujet et n'est pas dans un certain sujet ; par exemple ___. »"
+    answer: "tel homme ou tel cheval"
+    alt: []
+  - id: "sep-meta1-l2-p8"
+    sentence: "*Catégories*, chapitre 5, 2b5-6 : « ___, il serait impossible que quelque chose d'autre existe. »"
+    answer: "si les substances premières n'existaient pas"
+    alt: []
+  - id: "sep-meta1-l2-p9"
+    sentence: "*Catégories*, chapitre 5, 2b5-6 : « si les substances premières n'existaient pas, ___. »"
+    answer: "il serait impossible que quelque chose d'autre existe"
+    alt: []
+  - id: "sep-meta1-l2-p10"
+    sentence: "« par « dans un sujet », j'entends ce qui, tout en n'étant pas dans quelque chose à la façon d'une partie, est incapable d'être à part de ce en quoi il est » (*Catégories*, ___)"
+    answer: "chapitre 2, 1a24-25"
+    alt: []
+  - id: "sep-meta1-l2-p11"
+    sentence: "« La substance est ce qui se dit proprement, premièrement et avant tout ; ce qui à la fois ne se dit pas d'un certain sujet et n'est pas dans un certain sujet ; par exemple tel homme ou tel cheval. » (*Catégories*, ___)"
+    answer: "chapitre 5, 2a11-14"
+    alt: []
+  - id: "sep-meta1-l2-p12"
+    sentence: "« si les substances premières n'existaient pas, il serait impossible que quelque chose d'autre existe. » (*Catégories*, ___)"
+    answer: "chapitre 5, 2b5-6"
+    alt: []
+  - id: "sep-meta1-l2-p13"
+    sentence: "Les qualités, les quantités et les relations dépendent des substances : chacune est ___ un sujet, sans en être une partie et sans pouvoir exister à part."
+    answer: "dans"
+    alt: []
+  - id: "sep-meta1-l2-p14"
+    sentence: "Le genre « animal » se dit de l'espèce « homme » et donc aussi de tel homme : la relation « se dit de » est ___."
+    answer: "transitive"
+    alt: []
+  - id: "sep-meta1-l2-p15"
+    sentence: "Les espèces et les genres sont appelés substances ___ ; l'espèce est plus substance que le genre parce qu'elle est plus proche de la substance première."
+    answer: "secondes"
+    alt: []
+  - id: "sep-meta1-l2-p16"
+    sentence: "Dans une catégorie, genres et espèces forment un arbre renversé dont les feuilles sont les ___."
+    answer: "individus"
+    alt: []
+  - id: "sep-meta1-l2-p17"
+    sentence: "Dans les *Catégories*, le fait que ce cheval soit un cheval n'est pas encore analysé en matière et en ___."
+    answer: "forme"
+    alt: []
+- id: "sep-meta1-l3"
+  title: "L'être se dit en plusieurs sens, relativement à la substance"
+  notes: |-
+    **{violet}« Être »{/violet} se dit en plusieurs sens, mais ils ne sont pas simplement homonymes : {coral}tous se rapportent à un sens central, la substance{/coral}, ce qui rend la science de l'être en tant qu'être possible.**
+
+    **Quelle difficulté faut-il lever ?** La science de l'être en tant qu'être est universelle, alors que « être » est ambigu : comment une seule science porterait-elle sur un terme équivoque ? {yellow}Il y a des tables à manger et des tables des marées : aucun sens unique de « table » ne les couvre, donc aucune science des tables en tant que tables.{/yellow} Si « être » était équivoque de cette façon, la science de l'être serait impossible au même titre.
+
+    **Pourquoi n'en est-il pas ainsi ?** Parce que l'ambiguïté de « être » est {violet}*pros hen*{/violet}, « relativement à un ». {teal}« L'être se dit en plusieurs sens, mais relativement à une unité et à une seule nature, sans homonymie »{/teal} (*Métaphysique*, Γ 2, 1003a33-34). {yellow}« Sain » se dit d'un exercice (il produit la santé), d'un teint (il en est le signe), d'une personne (elle la possède) : trois sens, mais une même référence, la santé{/yellow}, que possèdent au sens premier les organismes sains ; « médical » fonctionne de même.
+
+    Il en va ainsi de l'être : {teal}« l'être se dit en plusieurs sens, mais à chaque fois relativement à un seul principe. En effet, certaines choses sont dites des êtres parce qu'elles sont des substances, d'autres parce qu'elles sont des affections d'une substance »{/teal} (1003b5-8). {yellow}Un cheval est un étant au sens premier, car il est une substance ; la couleur blanche en est un parce qu'elle qualifie une substance.{/yellow}
+
+    **Qu'en tire-t-on ?** Rendre compte de l'être de quoi que ce soit finit par faire référence à la substance : {green}la science de l'être en tant qu'être sera donc l'étude de son cas central, les substances{/green}.
+
+    ! *Pros hen* n'est ni l'homonymie pure ni la synonymie : {pink}« être » n'est pas un genre commun{/pink}, mais ses sens ne sont pas sans lien.
+  points:
+  - id: "sep-meta1-l3-p1"
+    sentence: "Les sens de « être » ne sont pas de simples homonymes : ils se rapportent à un sens central, selon une ambiguïté qu'Aristote appelle ___ (« relativement à un »)."
+    answer: "*pros hen*"
+    alt: []
+  - id: "sep-meta1-l3-p2"
+    sentence: "*Métaphysique*, Γ 2, 1003a33-34 : « L'être se dit en plusieurs sens, mais ___, sans homonymie »"
+    answer: "relativement à une unité et à une seule nature"
+    alt: []
+  - id: "sep-meta1-l3-p3"
+    sentence: "*Métaphysique*, Γ 2, 1003a33-34 : « L'être se dit en plusieurs sens, mais relativement à une unité et à une seule nature, ___ »"
+    answer: "sans homonymie"
+    alt: []
+  - id: "sep-meta1-l3-p4"
+    sentence: "*Métaphysique*, Γ 2, 1003a33-34 : « ___, mais relativement à une unité et à une seule nature, sans homonymie »"
+    answer: "L'être se dit en plusieurs sens"
+    alt: []
+  - id: "sep-meta1-l3-p5"
+    sentence: "*Métaphysique*, Γ 2, 1003b5-8 : « de la même manière aussi l'être se dit en plusieurs sens, mais à chaque fois ___. En effet, certaines choses sont dites des êtres parce qu'elles sont des substances, d'autres parce qu'elles sont des affections d'une substance »"
+    answer: "relativement à un seul principe"
+    alt: []
+  - id: "sep-meta1-l3-p6"
+    sentence: "*Métaphysique*, Γ 2, 1003b5-8 : « de la même manière aussi l'être se dit en plusieurs sens, mais à chaque fois relativement à un seul principe. En effet, certaines choses sont dites des êtres ___, d'autres parce qu'elles sont des affections d'une substance »"
+    answer: "parce qu'elles sont des substances"
+    alt: []
+  - id: "sep-meta1-l3-p7"
+    sentence: "*Métaphysique*, Γ 2, 1003b5-8 : « de la même manière aussi l'être se dit en plusieurs sens, mais à chaque fois relativement à un seul principe. En effet, certaines choses sont dites des êtres parce qu'elles sont des substances, d'autres ___ »"
+    answer: "parce qu'elles sont des affections d'une substance"
+    alt: []
+  - id: "sep-meta1-l3-p8"
+    sentence: "*Métaphysique*, Γ 2, 1003b5-8 : « de la même manière aussi l'être se dit en plusieurs sens, mais ___, d'autres parce qu'elles sont des affections d'une substance »"
+    answer: "à chaque fois relativement à un seul principe. En effet, certaines choses sont dites des êtres parce qu'elles sont des substances"
+    alt: []
+  - id: "sep-meta1-l3-p9"
+    sentence: "« L'être se dit en plusieurs sens, mais relativement à une unité et à une seule nature, sans homonymie » (*Métaphysique*, ___)"
+    answer: "Γ 2, 1003a33-34"
+    alt: []
+  - id: "sep-meta1-l3-p10"
+    sentence: "« de la même manière aussi l'être se dit en plusieurs sens, mais à chaque fois relativement à un seul principe. En effet, certaines choses sont dites des êtres parce qu'elles sont des substances, d'autres parce qu'elles sont des affections d'une substance » (*Métaphysique*, ___)"
+    answer: "Γ 2, 1003b5-8"
+    alt: []
+  - id: "sep-meta1-l3-p11"
+    sentence: "« Sain » se dit d'un exercice, d'un teint et d'une personne, tous par rapport à la ___, que possèdent au sens premier les organismes sains."
+    answer: "santé"
+    alt: []
+  - id: "sep-meta1-l3-p12"
+    sentence: "Si « être » était aussi équivoque que « table » (table à manger, table des marées), il n'y aurait pas plus de science de l'être en tant qu'être que de science des ___ en tant que tables."
+    answer: "tables"
+    alt: []
+  - id: "sep-meta1-l3-p13"
+    sentence: "Les étants au sens premier sont les substances ; la couleur blanche n'est un étant que parce qu'elle ___ une substance."
+    answer: "qualifie"
+    alt: []
+  - id: "sep-meta1-l3-p14"
+    sentence: "Rendre compte de l'être de n'importe quoi demande de faire référence à la ___ : c'est elle que la science de l'être en tant qu'être étudiera d'abord."
+    answer: "substance"
+    alt: []
+- id: "sep-meta1-l4"
+  title: "Le principe de non-contradiction, le plus sûr des principes"
+  notes: |-
+    **La philosophie première doit aussi traiter des axiomes communs à tous les raisonnements, au premier rang le {violet}principe de non-contradiction{/violet}, {coral}le plus sûr des principes, qui ne se démontre pas mais dont on ne peut douter{/coral}.**
+
+    **Pourquoi relève-t-il d'elle ?** Celui qui connaît le mieux un genre peut dire les principes les plus sûrs de ce genre ; celui qui connaît les étants en tant qu'étants peut dire {amber}les principes les plus sûrs de toutes choses{/amber}, et c'est le philosophe.
+
+    {teal}« Le principe le plus sûr de tous est celui sur lequel l'erreur est impossible »{/teal} (*Métaphysique*, Γ 3, 1005b11-12). Il n'est {pink}pas une hypothèse{/pink} : ce que doit posséder celui qui apprend à connaître quoi que ce soit, il le possède au départ. Ce principe est : {teal}« c'est qu'il est impossible que le même appartienne et n'appartienne pas en même temps à la même chose et du même point de vue »{/teal} (1005b19-20).
+
+    **Pourquoi ne peut-il pas être prouvé ?** Toute preuve, quel qu'en soit l'objet, l'emploie implicitement : en offrir une serait {red}circulaire{/red}. Aristote soutient donc autre chose : {green}il est impossible de le tenir pour faux{/green}. Qui prétend le nier, pour exprimer sa croyance, doit dire quelque chose, c'est-à-dire *signifier* quelque chose ; or signifier une chose plutôt qu'une autre suppose le principe. Quiconque affirme quoi que ce soit s'y est déjà engagé.
+
+    Aristote ne montre donc pas que le principe est une vérité nécessaire, mais qu'il est {coral}indubitable{/coral}.
+
+    ! Le « même point de vue » et les autres précisions ne sont pas des détours : elles écartent les {pink}difficultés dialectiques{/pink} qui ne sont que verbales.
+  points:
+  - id: "sep-meta1-l4-p1"
+    sentence: "Le **principe de non-contradiction** n'est pas démontré, parce que toute démonstration le ___ : en offrir une serait circulaire."
+    answer: "présuppose"
+    alt: []
+  - id: "sep-meta1-l4-p2"
+    sentence: "*Métaphysique*, Γ 3, 1005b11-12 : « Le principe ___ est celui sur lequel l'erreur est impossible »"
+    answer: "le plus sûr de tous"
+    alt: []
+  - id: "sep-meta1-l4-p3"
+    sentence: "*Métaphysique*, Γ 3, 1005b11-12 : « Le principe le plus sûr de tous est celui sur lequel ___ »"
+    answer: "l'erreur est impossible"
+    alt: []
+  - id: "sep-meta1-l4-p4"
+    sentence: "*Métaphysique*, Γ 3, 1005b19-20 : « c'est qu'___ que le même appartienne et n'appartienne pas en même temps à la même chose et du même point de vue »"
+    answer: "il est impossible"
+    alt: []
+  - id: "sep-meta1-l4-p5"
+    sentence: "*Métaphysique*, Γ 3, 1005b19-20 : « c'est qu'il est impossible que ___ et du même point de vue »"
+    answer: "le même appartienne et n'appartienne pas en même temps à la même chose"
+    alt: []
+  - id: "sep-meta1-l4-p6"
+    sentence: "*Métaphysique*, Γ 3, 1005b19-20 : « c'est qu'il est impossible que le même appartienne et n'appartienne pas en même temps à la même chose et ___ »"
+    answer: "du même point de vue"
+    alt: []
+  - id: "sep-meta1-l4-p7"
+    sentence: "*Métaphysique*, Γ 3, 1005b19-20 : « c'est qu'___ »"
+    answer: "il est impossible que le même appartienne et n'appartienne pas en même temps à la même chose et du même point de vue"
+    alt: []
+  - id: "sep-meta1-l4-p8"
+    sentence: "« Le principe le plus sûr de tous est celui sur lequel l'erreur est impossible » (*Métaphysique*, ___)"
+    answer: "Γ 3, 1005b11-12"
+    alt: []
+  - id: "sep-meta1-l4-p9"
+    sentence: "« c'est qu'il est impossible que le même appartienne et n'appartienne pas en même temps à la même chose et du même point de vue » (*Métaphysique*, ___)"
+    answer: "Γ 3, 1005b19-20"
+    alt: []
+  - id: "sep-meta1-l4-p10"
+    sentence: "Aristote ne démontre pas le principe de non-contradiction : il soutient qu'il est ___, car celui qui prétend le nier doit signifier quelque chose, ce qui le suppose."
+    answer: "indubitable"
+    alt: []
+  - id: "sep-meta1-l4-p11"
+    sentence: "Ce que doit posséder celui qui apprend à connaître quoi que ce soit n'est pas une hypothèse : le principe le plus sûr est donc aussi le plus ___."
+    answer: "connu"
+    alt: []
+  - id: "sep-meta1-l4-p12"
+    sentence: "La philosophie première traite aussi des axiomes parce que celui qui connaît les étants en tant qu'étants peut dire les principes les plus ___ de toutes choses."
+    answer: "sûrs"
+    alt: []
+  - id: "sep-meta1-l4-p13"
+    sentence: "Aristote ne cherche pas à prouver que le principe de non-contradiction est une vérité ___ ; il montre qu'on ne peut pas le tenir pour faux."
+    answer: "nécessaire"
+    alt: []

@@ -97,7 +97,9 @@ l'épreuve :
     mot par mot, puis le retour au global qui corrige, une étape à la fois.
 - **Hors-programme**, un sous-onglet par domaine philosophique :
   - La morale
-  - La métaphysique
+  - La métaphysique (dont, depuis le 2026-12-02, le groupe « La métaphysique d'Aristote (SEP) »,
+    `sep-meta1` à `sep-meta4`, tiré de l'article de Reeve et écrit avec `cours-sep`, citations de la
+    *Métaphysique* dans la traduction GF de Duminil et Jaulin, et l'unité-texte `lambda6`)
   - L'esthétique
   - La politique
   - Les sciences humaines
