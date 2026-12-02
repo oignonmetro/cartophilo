@@ -263,8 +263,9 @@ retour au global), dont les parties X.Y deviennent les repères des leçons.
     phrases. Le rappel ne donne pas les mouvements du texte : il en donne
     **la structure argumentative** (la thèse, ses raisons, chaque « donc »,
     ce qui est posé et ce qui est déduit), pour le comprendre vite et
-    facilement. Peu de cartes-explication : l'essentiel des cartes fait
-    apprendre le texte.
+    facilement. **4 à 8 cartes-explication par leçon** : chaque leçon
+    condensant beaucoup de texte, le rapport entre texte et explication baisse
+    déjà, et il n'y a pas à réduire en plus les cartes-explication.
 - **Identifiant de l'unité** : court, sans accent, unique dans le cours
   (`n1841`, `t10c1`, `m8`). Leçons `<id>-i1`, `<id>-i2`… (introduction),
   `<id>-p1`, `<id>-p2`… (paragraphes), `<id>-o1`, `<id>-o2`…
@@ -818,6 +819,9 @@ la phrase dans une copie**, et c'est le commentaire qui dit ce qui compte.
    l'entoure n'apprend rien.
 
 ## 6. Les cartes-explication (ensuite, en fin de paragraphe)
+
+En unité allégée, **4 à 8 par leçon** de texte (voir `content/textes.md`,
+« Trois niveaux »).
 
 Elles font trouver ce qu'il faut savoir *sur* le paragraphe : la portée d'une
 formule, le sens d'une image, un terme technique et son grec, le contresens à

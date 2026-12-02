@@ -112,7 +112,12 @@ non d'après le temps dont on dispose (décidé avec l'utilisateur le
 | Le rappel | interroge chaque mot (« pourquoi ce mot, cette tournure, cet ordre ? ») jusqu'à sa conclusion | interroge chaque phrase : ses mots décisifs, ses prémisses implicites, son articulation avec la précédente | donne la structure argumentative du passage (thèse, raisons, « donc », ce qui est posé et ce qui est déduit), pour le comprendre vite et facilement ; pas les mouvements du texte |
 | Notions, exemples | un encadré pour chaque notion, un exemple pour chaque question | un encadré pour chaque notion nouvelle, un exemple par leçon | les notions sans lesquelles on ne comprend pas ; un exemple si le passage est abstrait |
 | Autres textes de l'auteur | cités et expliqués : en quoi ils éclairent la phrase | cités quand ils éclairent | seulement s'ils sont indispensables |
-| Cartes-explication | nombreuses (une par question du rappel, environ) | quelques-unes par leçon | peu : l'essentiel des cartes fait apprendre le texte |
+| Cartes-explication | nombreuses (une par question du rappel, environ) | quelques-unes par leçon | 4 à 8 par leçon (voir ci-dessous) |
+
+**Une unité allégée garde 4 à 8 cartes-explication par leçon** (décidé avec
+l'utilisateur le 2026-12-02). Plus l'unité est allégée, plus chaque leçon
+condense de texte : le rapport entre texte et explication baisse déjà de
+lui-même, il n'y a donc pas à réduire en plus le nombre de cartes-explication.
 
 **Les leçons d'introduction ne dépendent pas du niveau**, mais du texte
 seul : y a-t-il beaucoup à savoir pour le comprendre (ce qui le précède, le
