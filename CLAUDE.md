@@ -164,7 +164,9 @@ pas seulement Glossaire et Repérage.
   définitivement, code compris (2026-10-07) : ne pas les recréer.
 - Grands groupes (2026-12-02) : `supergroups`, sur une piste de `course.yaml`,
   réunit des groupes d'unités sous un repli de niveau supérieur (« Aristote »
-  dans La métaphysique et dans les Idées de La vie) ; voir `content/README.md`.
+  dans La métaphysique et dans les Idées de La vie, « Platon » dans La
+  métaphysique, « Kant » dans L'esthétique et L'épistémologie) ; voir
+  `content/README.md`.
 - Tableau à trous : tout tableau `| … |` d'un rappel de leçon devient,
   juste après le rappel et avant les cartes, deux exercices (`tableExercises` dans
   `src/engine/exercises.ts`) : une colonne vidée à remplir depuis une banque

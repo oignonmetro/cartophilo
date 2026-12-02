@@ -17,7 +17,7 @@ tagline: "Sujet libre : tout peut tomber."
 status: available
 default: true
 layout: library
-version: 155
+version: 156
 
 tracks:
   - id: morale
@@ -71,6 +71,10 @@ tracks:
           - "Aristote : la philosophie première"
           - "La métaphysique d'Aristote"
           - "La métaphysique d'Aristote (SEP)"
+      - title: "Platon"
+        groups:
+          - "Platon : la théorie des Formes"
+          - "Platon : le Phèdre"
     units:
       - theta1
       - theta2
@@ -103,6 +107,11 @@ tracks:
     kind: grammar
     color: violet
     icon: palette
+    supergroups:
+      - title: "Kant"
+        groups:
+          - "Kant : l'esthétique"
+          - "Kant : textes de la Critique de la faculté de juger"
     units:
       - ea1
       - ea2
@@ -144,6 +153,11 @@ tracks:
     kind: grammar
     color: blue
     icon: magnify
+    supergroups:
+      - title: "Kant"
+        groups:
+          - "Kant : la philosophie des sciences"
+          - "Kant : la théorie du jugement"
     units:
       - pascal-les-deux-infinis-2
       - kant-le-courage-de-savoir
