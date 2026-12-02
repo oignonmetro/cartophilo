@@ -675,6 +675,50 @@ et affiche les astérisques ; sortir le titre du gras.
   `answer` les donne dans l'ordre, séparés par ` ; `.
 - **La réponse est exactement le texte masqué**, même une phrase entière.
 
+Deux règles commandent toute série de cartes-citation, dans cet ordre.
+
+### Règle 1 : choisir ce qui doit être appris
+
+Avant d'écrire une carte, dresser fragment par fragment la liste de **ce que
+l'utilisateur devrait savoir par cœur, ces morceaux pris seuls** :
+
+- les mots qui posent le problème ;
+- la thèse ou la réponse, **entière** même quand la phrase est longue ;
+- les membres de l'argument ;
+- les exemples et les images, dans leur formulation.
+
+Les transitions, les connecteurs et les chevilles restent hors des morceaux.
+**Jamais de découpage mécanique** du texte en tranches contiguës, une carte par
+tranche : le niveau règle combien on retient, le choix reste un jugement sur
+chaque phrase. Même au niveau 4, les cascades se bâtissent sur des morceaux
+qui ont un sens.
+
+Modèle donné par l'utilisateur (`plotin/units/t7c2`, premier paragraphe) :
+« comment naît-il » ; « demeure inchangé » ; la réponse entière, « En chaque
+chose, il y a un acte qui appartient à la réalité […] tout en étant différent
+de la chose elle-même. » ; « feu, pour lequel il y a la chaleur qui constitue
+sa réalité, et une autre chaleur qui naît de la première » ; « le feu exerce
+l'acte qui est naturellement inhérent à sa réalité tout en restant du feu ».
+
+### Règle 2 : apprendre les morceaux longs en cascade
+
+**Un morceau long ne se demande jamais d'un bloc sans avoir été préparé.** Dès
+qu'un morceau choisi passe neuf mots environ, des cartes plus courtes, prises
+**à l'intérieur de lui**, le précèdent :
+
+1. les mots ou groupes décisifs ;
+2. les membres de phrase ;
+3. pour une très longue phrase, ses grandes propositions ;
+4. le morceau entier.
+
+- Jusqu'à huit mots environ, une seule carte suffit. À neuf ou dix, un trou
+  intérieur puis le morceau. Au-delà, deux au moins.
+- Les trous d'un fragment vont du plus court au plus long.
+- La cascade n'élargit pas la part apprise : elle ne sort pas des morceaux
+  choisis à la règle 1.
+- **En réduisant un niveau, on retire des morceaux, jamais la cascade de ceux
+  qu'on garde.**
+
 ### Le niveau de citations
 
 La quantité de cartes-citation **varie d'un texte à l'autre** : l'un est plein
