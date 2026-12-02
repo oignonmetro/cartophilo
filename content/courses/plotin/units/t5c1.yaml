@@ -1,6 +1,7 @@
 # Unité de texte (voir content/textes.md) : Plotin, traité 5 (V, 9), Sur
 # l'Intellect, les idées et ce qui est, chapitre 1, traduction GF (éd.
-# L. Brisson et J.-F. Pradeau). Découpage seul : rappels et cartes à écrire.
+# L. Brisson et J.-F. Pradeau). Niveau allégé, citations au niveau 3 ; notice
+# et notes de F. Fronterotta mobilisées.
 
 id: "t5c1"
 title: "Les trois genres d'hommes (5 [V, 9], 1)"
@@ -10,39 +11,386 @@ icon: "page"
 color: "coral"
 depth: "allegee"
 lessons:
-- id: "t5c1-p1"
-  title: "La sensation avant l'intellect"
-  notes: ""
-  passage:
-    label: "l. 1-9"
-    part: "Ceux qui en restent au sensible"
-    text: |-
-      Dès leur naissance, tous les hommes ont recours à la sensation avant l'intellect, et ils rencontrent d'abord, nécessairement, les choses sensibles. Certains en restent là et pensent, leur vie durant, que les choses sensibles sont la réalité première et dernière ; ils considèrent ce qui est pénible et ce qui est agréable en elles comme le mal et le bien – en croyant que cela suffit – et ils passent leur vie, on le sait, à poursuivre l'un et à éviter l'autre.
-  points: []
-- id: "t5c1-p1b"
-  title: "Comme de lourds oiseaux"
-  notes: ""
-  passage:
-    label: "l. 1-9"
-    part: "Ceux qui en restent au sensible"
-    text: |-
-      Et ceux d'entre eux qui ont une prétention à la raison, posent que cela est le savoir, comme de lourds oiseaux qui, après avoir recueilli beaucoup de choses à terre, sont incapables de s'envoler très haut à cause de leur poids alors même que la nature les a pourvus d'ailes.
-  points: []
-- id: "t5c1-p2"
-  title: "N'avoir de la vertu que le nom"
-  notes: ""
-  passage:
-    label: "l. 10-16"
-    part: "Ceux qui s'élèvent quelque peu"
-    text: |-
-      Mais d'autres hommes s'élèvent quelque peu des choses d'ici-bas parce que la meilleure partie de l'âme les attire de ce qui est agréable vers ce qui a une beauté plus grande. Mais ils sont incapables de voir ce qui se trouve là-bas et ils n'ont pas d'autre lieu où se poser : n'ayant de la vertu que le nom, ils retombent parmi les actions et les « choix » d'ici-bas, d'où ils ont d'abord tenté de s'élever.
-  points: []
-- id: "t5c1-p3"
-  title: "Le retour dans la patrie"
-  notes: ""
-  passage:
-    label: "l. 16-22"
-    part: "Les hommes divins"
-    text: |-
-      Il y a encore un troisième genre d'hommes, divins par la supériorité de leur puissance et par la pénétration de leur vue, qui voient par leur vue perçante la splendeur de là-bas et s'y élèvent, comme au-dessus des nuages et de l'obscurité d'ici-bas ; ils y restent, en regardant de là-bas toutes les choses d'ici-bas et en se réjouissant de ce lieu de vérité qui leur est familier, comme un homme qui revient, après une longue errance, dans sa patrie bien gouvernée.
-  points: []
+  - id: "t5c1-i1"
+    title: "Le texte, sa place et son plan"
+    notes: "**Le traité 5 étudie** {violet}**l'Intellect**{/violet} **et** {violet}**les Formes**{/violet}**, mais il commence par** {amber}__classer les hommes selon ce qu'ils tiennent pour le réel__{/amber}**.** Le chapitre 1, qui est l'ouverture du traité, distingue {coral}trois genres d'hommes{/coral}.\n\n? Intelligible : ce que seule la pensée saisit, par opposition au {violet}sensible{/violet}, que saisissent les sens. Plotin le nomme ici {teal}« là-bas »{/teal} et le sensible {teal}« ici-bas »{/teal}.\n\n**Pourquoi ouvrir ainsi un traité sur l'Intellect ?** parce que parler des Formes n'a de sens que pour qui admet __qu'il existe autre chose que les corps__. Avant de dire comment est fait ce monde, Plotin montre {amber}les attitudes qui le manquent, et celle qui l'atteint{/amber}. Le texte a ainsi une fonction {violet}protreptique{/violet} : {coral}il invite le lecteur à se situer et à monter{/coral}.\n\n? Protreptique : un discours qui {violet}exhorte à la philosophie{/violet} : il ne se contente pas de prouver, il veut tourner celui qui l'écoute vers un genre de vie.\n\n**Plotin ne nomme aucune école.** Les notes de la traduction GF reconnaissent pourtant {sky}les épicuriens{/sky} dans le premier genre, {sky}les stoïciens{/sky} dans le deuxième, {sky}les platoniciens{/sky} dans le troisième. {amber}Ce silence compte{/amber} : les trois genres sont des __manières de vivre__ autant que des doctrines.\n\n| Mouvement | Lieu | Ce qui s'y joue |\n| décrire ceux qui en restent au sensible | l. 1-9 | prendre le premier connu pour le premier réel enferme dans la poursuite du plaisir et la fuite de la peine |\n| décrire ceux qui s'élèvent puis retombent | l. 10-16 | une aspiration au meilleur sans vision d'un autre lieu ramène aux conduites d'ici-bas |\n| décrire ceux qui s'élèvent et demeurent | l. 16-22 | la puissance et la vue permettent d'atteindre là-bas, qui se révèle la patrie |\n\n! Il ne s'agit pas de trois races d'hommes fixées d'avance : {green}tous commencent par la sensation{/green}, et la différence tient à __jusqu'où ils vont à partir de là__."
+    passage:
+      label: "Introduction"
+    points:
+      - id: "t5c1-i1-1"
+        sentence: "Avant d'analyser l'**Intellect** et les **Formes**, le chapitre 1 du traité 5 __classe les hommes en trois ___ selon ce qu'ils tiennent pour le réel__."
+        answer: "genres"
+        alt: []
+      - id: "t5c1-i1-2"
+        sentence: "Un discours qui **exhorte à la philosophie** et __veut tourner son auditeur vers un genre de vie__, comme l'ouverture du traité 5, est dit ___."
+        answer: "protreptique"
+        alt: []
+      - id: "t5c1-i1-3"
+        sentence: "Dans le vocabulaire de Plotin, ce que **seule la pensée** saisit, l'___, __est désigné par l'expression « là-bas »__."
+        answer: "intelligible"
+        alt: []
+      - id: "t5c1-i1-4"
+        sentence: "Selon les notes de la traduction GF, le **premier genre** d'hommes du traité 5, __celui qui en reste au sensible__, vise les ___."
+        answer: "épicuriens"
+        alt:
+          - "epicuriens"
+      - id: "t5c1-i1-5"
+        sentence: "Selon les notes de la traduction GF, le **deuxième genre** d'hommes du traité 5, __celui qui s'élève puis retombe__, vise les ___."
+        answer: "stoïciens"
+        alt:
+          - "stoiciens"
+      - id: "t5c1-i1-6"
+        sentence: "Selon les notes de la traduction GF, le **troisième genre** d'hommes du traité 5, __celui qui atteint là-bas et y demeure__, vise les ___."
+        answer: "platoniciens"
+        alt: []
+  - id: "t5c1-p1"
+    title: "La sensation avant l'intellect"
+    notes: "**Tous les hommes partent du même point,** {violet}**la sensation**{/violet}**, et certains** {red}**__ne le quittent jamais__**{/red}**.** La première phrase pose une condition commune, la suivante une faute.\n\n**Pourquoi {teal}« dès leur naissance »{/teal} et {teal}« tous »{/teal} ?** pour établir que partir des sens n'est {green}pas une erreur{/green} : c'est {amber}__la situation de tout homme__{/amber}, philosophe compris. La sensation vient {teal}« avant l'intellect »{/teal} dans __l'ordre de nos acquisitions__.\n\n**Pourquoi {teal}« nécessairement »{/teal} ?** si nous usons d'abord des sens, {coral}les premiers objets rencontrés ne peuvent être que sensibles{/coral}. Prémisse implicite : __chaque faculté a ses objets propres__.\n\n**Où est alors la faute ?** à {red}en rester là{/red}. Ces hommes concluent que ce qu'ils rencontrent {teal}en premier{/teal} est {red}__la réalité première et dernière__{/red}. Ils confondent {amber}__l'ordre dans lequel nous connaissons__{/amber} avec {amber}__l'ordre de ce qui est__{/amber}. {green}Premier pour nous{/green} ne veut pas dire {green}premier en soi{/green}. Et {teal}« dernière »{/teal} ferme la porte : {coral}rien au-delà ne reste à chercher{/coral}.\n\n**Pourquoi passer de la réalité au bien et au mal ?** parce que {amber}ce qu'on tient pour réel fixe ce qu'on tient pour bon{/amber}. S'il n'existe que le sensible, le bien et le mal doivent s'y trouver, et la sensation n'y présente que {yellow}l'agréable et le pénible{/yellow}. D'où la vie entière : __poursuivre l'un, éviter l'autre__.\n\n**Que vise l'incise {teal}« en croyant que cela suffit »{/teal} ?** le manque propre à cette position : {red}elle ne cherche rien, parce qu'elle se croit complète{/red}. C'est ce qui rend le premier genre immobile.\n\n! Plotin ne condamne pas la sensation. Il condamne {red}le verdict qui la déclare suffisante{/red}."
+    passage:
+      label: "l. 1-9"
+      part: "Ceux qui en restent au sensible"
+      text: "Dès leur naissance, tous les hommes ont recours à la sensation avant l'intellect, et ils rencontrent d'abord, nécessairement, les choses sensibles. Certains en restent là et pensent, leur vie durant, que les choses sensibles sont la réalité première et dernière ; ils considèrent ce qui est pénible et ce qui est agréable en elles comme le mal et le bien – en croyant que cela suffit – et ils passent leur vie, on le sait, à poursuivre l'un et à éviter l'autre."
+    points:
+      - id: "t5c1-p1-1"
+        fragment: "1/2"
+        sentence: "« Dès leur naissance, tous les hommes ont recours à la sensation ___, et ils rencontrent d'abord, nécessairement, les choses sensibles. »"
+        answer: "avant l'intellect"
+        alt: []
+      - id: "t5c1-p1-2"
+        fragment: "1/2"
+        sentence: "« Dès leur naissance, tous les hommes ont recours à la sensation avant l'intellect, et ils rencontrent d'abord, ___. »"
+        answer: "nécessairement, les choses sensibles"
+        alt: []
+      - id: "t5c1-p1-3"
+        fragment: "1/2"
+        sentence: "« Dès leur naissance, ___, et ils rencontrent d'abord, nécessairement, les choses sensibles. »"
+        answer: "tous les hommes ont recours à la sensation avant l'intellect"
+        alt: []
+      - id: "t5c1-p1-4"
+        fragment: "2/2"
+        sentence: "« Certains en restent là et pensent, leur vie durant, que les choses sensibles sont ___ ; ils considèrent ce qui est pénible et ce qui est agréable en elles comme le mal et le bien – en croyant que cela suffit – et ils passent leur vie, on le sait, à poursuivre l'un et à éviter l'autre. »"
+        answer: "la réalité première et dernière"
+        alt: []
+      - id: "t5c1-p1-5"
+        fragment: "2/2"
+        sentence: "« Certains en restent là et pensent, leur vie durant, que les choses sensibles sont la réalité première et dernière ; ils considèrent ___ en elles comme ___ – en croyant que cela suffit – et ils passent leur vie, on le sait, à poursuivre l'un et à éviter l'autre. »"
+        answer: "ce qui est pénible et ce qui est agréable ; le mal et le bien"
+        alt: []
+      - id: "t5c1-p1-6"
+        fragment: "2/2"
+        sentence: "« Certains en restent là et pensent, leur vie durant, que les choses sensibles sont la réalité première et dernière ; ils considèrent ce qui est pénible et ce qui est agréable en elles comme le mal et le bien – ___ – et ils passent leur vie, on le sait, à poursuivre l'un et à éviter l'autre. »"
+        answer: "en croyant que cela suffit"
+        alt: []
+      - id: "t5c1-p1-7"
+        fragment: "2/2"
+        sentence: "« Certains en restent là et pensent, leur vie durant, que les choses sensibles sont la réalité première et dernière ; ils considèrent ce qui est pénible et ce qui est agréable en elles comme le mal et le bien – en croyant que cela suffit – et ils passent leur vie, on le sait, ___. »"
+        answer: "à poursuivre l'un et à éviter l'autre"
+        alt: []
+      - id: "t5c1-p1-8"
+        fragment: "2/2"
+        sentence: "« ___ et pensent, leur vie durant, que ___ ; ils considèrent ce qui est pénible et ce qui est agréable en elles comme le mal et le bien – en croyant que cela suffit – et ils passent leur vie, on le sait, à poursuivre l'un et à éviter l'autre. »"
+        answer: "Certains en restent là ; les choses sensibles sont la réalité première et dernière"
+        alt: []
+      - id: "t5c1-p1-9"
+        sentence: "Partir de la **sensation** n'est pas la faute du premier genre : c'est __la condition commune à ___ les hommes__, philosophe compris."
+        answer: "tous"
+        alt: []
+      - id: "t5c1-p1-10"
+        sentence: "Les sensibles sont rencontrés **nécessairement** en premier, parce que __nous usons des sens avant d'user de l'__ ___."
+        answer: "intellect"
+        alt: []
+      - id: "t5c1-p1-11"
+        sentence: "La **faute** du premier genre est de __confondre ce qui est premier dans l'ordre de notre ___ avec ce qui est premier dans l'ordre de ce qui est__."
+        answer: "connaissance"
+        alt: []
+      - id: "t5c1-p1-12"
+        sentence: "Ce qu'on tient pour **réel** fixe ce qu'on tient pour **bon** : s'il n'y a que le sensible, le bien se réduit à ___ __et le mal à ce qui est pénible__."
+        answer: "l'agréable"
+        alt:
+          - "ce qui est agréable"
+      - id: "t5c1-p1-13"
+        sentence: "L'incise « en croyant que cela ___ » explique l'**immobilité** du premier genre : __se croyant complet, il ne cherche rien au-delà__."
+        answer: "suffit"
+        alt: []
+  - id: "t5c1-p1b"
+    title: "Comme de lourds oiseaux"
+    notes: "**Même ceux qui réfléchissent, parmi ces hommes,** {red}**__restent au sol__**{/red}**, et une comparaison dit pourquoi.**\n\n**Qui sont {teal}ceux qui ont « une prétention à la raison »{/teal} ?** ceux qui {amber}font une théorie de cette vie{/amber} : ils ne se bornent pas à poursuivre le plaisir, ils {red}**posent que cela est le savoir**{/red}. {teal}« Prétention »{/teal} juge d'avance cette théorie : __ils raisonnent, mais sur le seul sensible__.\n\n**La comparaison des {yellow}lourds oiseaux{/yellow}** se lit terme à terme :\n\n| Dans l'image | Chez ces hommes |\n| les choses recueillies à terre | les connaissances tirées des sens, accumulées |\n| le poids | ce que cette accumulation et cet attachement pèsent sur l'âme |\n| l'envol impossible | l'incapacité de s'élever vers l'intelligible |\n| les ailes données par la nature | une puissance de monter que tout homme possède |\n\n**Quelle fonction a-t-elle ?** elle répond à une objection : {amber}ces gens ne sont pas ignorants, ils savent beaucoup de choses{/amber}. L'image montre que {coral}la quantité de ce qu'on recueille ne rapproche pas du haut, elle en éloigne{/coral} : __plus l'oiseau ramasse, plus il est lourd__. Un savoir {violet}sensible{/violet} peut grandir indéfiniment {red}sans changer de niveau{/red}.\n\n**Pourquoi des oiseaux, et non des bêtes sans ailes ?** pour que l'échec soit {pink}un échec{/pink} : {green}__la nature les a pourvus d'ailes__{/green}. La cause n'est donc pas un défaut de nature, mais {coral}une charge qui empêche d'user de ce qu'on a{/coral}. C'est ce qui rend l'exhortation possible : {amber}__on n'invite à voler que celui qui a des ailes__{/amber}.\n\n**D'où vient l'image ?** les notes de la traduction renvoient au {sky}*Phèdre*{/sky} (249d et suivantes), où l'âme saisie par la beauté cherche à s'envoler, et au {sky}*Phédon*{/sky} (81b-c), sur les âmes que les plaisirs du corps rendent incapables de contempler.\n\n! L'image ne dit pas que ces hommes manquent de la raison. Elle dit qu'ils {red}l'emploient à ramasser{/red}."
+    passage:
+      label: "l. 1-9"
+      part: "Ceux qui en restent au sensible"
+      text: "Et ceux d'entre eux qui ont une prétention à la raison, posent que cela est le savoir, comme de lourds oiseaux qui, après avoir recueilli beaucoup de choses à terre, sont incapables de s'envoler très haut à cause de leur poids alors même que la nature les a pourvus d'ailes."
+    points:
+      - id: "t5c1-p1b-1"
+        sentence: "« Et ceux d'entre eux qui ont ___, posent que cela est le savoir, comme de lourds oiseaux qui, après avoir recueilli beaucoup de choses à terre, sont incapables de s'envoler très haut à cause de leur poids alors même que la nature les a pourvus d'ailes. »"
+        answer: "une prétention à la raison"
+        alt: []
+      - id: "t5c1-p1b-2"
+        sentence: "« Et ceux d'entre eux qui ont une prétention à la raison, posent que cela est le savoir, ___ qui, après avoir recueilli beaucoup de choses à terre, sont incapables de s'envoler très haut à cause de leur poids alors même que la nature les a pourvus d'ailes. »"
+        answer: "comme de lourds oiseaux"
+        alt: []
+      - id: "t5c1-p1b-3"
+        sentence: "« Et ceux d'entre eux qui ont une prétention à la raison, posent que cela est le savoir, comme de lourds oiseaux qui, après avoir recueilli beaucoup de choses à terre, sont incapables de s'envoler très haut ___ alors même que la nature les a pourvus d'ailes. »"
+        answer: "à cause de leur poids"
+        alt: []
+      - id: "t5c1-p1b-4"
+        sentence: "« Et ceux d'entre eux qui ont une prétention à la raison, posent que cela est le savoir, comme de lourds oiseaux qui, après avoir recueilli beaucoup de choses à terre, sont incapables de s'envoler très haut à cause de leur poids alors même que ___. »"
+        answer: "la nature les a pourvus d'ailes"
+        alt: []
+      - id: "t5c1-p1b-5"
+        sentence: "« Et ceux d'entre eux qui ont une prétention à la raison, posent que cela est le savoir, comme de lourds oiseaux qui, après avoir ___, sont incapables de s'envoler très haut à cause de leur poids alors même que la nature les a pourvus d'ailes. »"
+        answer: "recueilli beaucoup de choses à terre"
+        alt: []
+      - id: "t5c1-p1b-6"
+        sentence: "« Et ceux d'entre eux qui ont une prétention à la raison, posent que cela est le savoir, comme de lourds oiseaux qui, après avoir recueilli beaucoup de choses à terre, ___ alors même que la nature les a pourvus d'ailes. »"
+        answer: "sont incapables de s'envoler très haut à cause de leur poids"
+        alt: []
+      - id: "t5c1-p1b-7"
+        sentence: "« Et ceux d'entre eux qui ont une prétention à la raison, ___, comme de lourds oiseaux qui, après avoir recueilli beaucoup de choses à terre, sont incapables de s'envoler très haut à cause de leur poids ___. »"
+        answer: "posent que cela est le savoir ; alors même que la nature les a pourvus d'ailes"
+        alt: []
+      - id: "t5c1-p1b-8"
+        sentence: "Ceux qui ont « une ___ à la raison » sont ceux qui, dans le premier genre, __**font une théorie** de la vie sensible et la nomment savoir__."
+        answer: "prétention"
+        alt: []
+      - id: "t5c1-p1b-9"
+        sentence: "Dans l'image des lourds oiseaux, **les choses recueillies à terre** figurent __les ___ tirées des sens et accumulées__."
+        answer: "connaissances"
+        alt: []
+      - id: "t5c1-p1b-10"
+        sentence: "L'image montre qu'un **savoir sensible** peut grandir sans fin sans changer de ___ : __plus l'oiseau ramasse, plus il est lourd__."
+        answer: "niveau"
+        alt: []
+      - id: "t5c1-p1b-11"
+        sentence: "Les **ailes** données par la nature signifient que l'échec du premier genre __ne vient pas d'un défaut de nature mais d'une ___ qui empêche d'en user__."
+        answer: "charge"
+        alt:
+          - "poids"
+      - id: "t5c1-p1b-12"
+        sentence: "La précision des **ailes** rend possible l'exhortation : __on ne peut inviter à s'élever que celui qui en a la__ ___."
+        answer: "puissance"
+        alt:
+          - "capacité"
+      - id: "t5c1-p1b-13"
+        sentence: "L'envol de l'âme saisie par la beauté, auquel renvoie l'image des lourds oiseaux, vient du ___ de **Platon** (249d et suivantes)."
+        answer: "Phèdre"
+        alt:
+          - "Phedre"
+  - id: "t5c1-p2"
+    title: "N'avoir de la vertu que le nom"
+    notes: "**Le deuxième genre** {green}**s'élève**{/green} **vraiment, mais** {red}**__faute d'un lieu où se tenir, il retombe__**{/red}**.**\n\n**Pourquoi {teal}« quelque peu »{/teal} ?** l'élévation est {amber}réelle et partielle{/amber} : assez pour quitter le plaisir, pas assez pour quitter {teal}« ici-bas »{/teal}.\n\n**Qu'est-ce qui les fait monter ?** {coral}__la meilleure partie de l'âme__{/coral}, qui les attire {yellow}de l'agréable vers ce qui a une beauté plus grande{/yellow}. Deux conséquences : l'âme a des {violet}parties{/violet} de valeur inégale, et la montée se fait {amber}__par la beauté__{/amber}, c'est-à-dire par un attrait, non par la contrainte. Ce qui attire plus que le plaisir, c'est {yellow}une conduite honnête, plus belle que la jouissance{/yellow}.\n\n**Pourquoi ne tiennent-ils pas ?** l'argument tient en deux manques liés : __ils ne peuvent **voir** ce qui est là-bas__, donc __ils n'ont **pas d'autre lieu où se poser**__. La prémisse implicite : {amber}on ne quitte durablement un lieu que pour un autre{/amber}. Qui refuse le plaisir sans apercevoir de réalité supérieure n'a, pour exercer sa vertu, que {red}les choses mêmes qu'il voulait dépasser{/red}. {yellow}Comme un oiseau parti du sol qui, ne voyant aucune branche, redescend{/yellow}.\n\n**Pourquoi {teal}« n'ayant de la vertu que le nom »{/teal} ?** parce que leur vertu ne les mène nulle part : elle consiste à {violet}choisir{/violet} parmi les biens d'ici-bas. Or la vertu véritable, chez Plotin, {green}détache et élève{/green} l'âme (le traité 1 en fait une {violet}purification{/violet}). Une vertu qui ne fait qu'ordonner l'attachement {red}en porte le nom sans en avoir l'effet{/red}.\n\n**Pourquoi {teal}« les « choix » »{/teal} entre guillemets ?** c'est {sky}un mot de l'école visée{/sky} : les notes GF y reconnaissent la doctrine {sky}stoïcienne{/sky} d'une vertu qui règle les {violet}actions{/violet} et les {violet}choix{/violet}.\n\n**Le cercle est complet** : ils retombent parmi les actions {teal}« d'où ils ont d'abord tenté de s'élever »{/teal}. __L'effort moral revient à son point de départ__.\n\n! Le deuxième genre n'est pas l'égal du premier : {green}il est attiré par le meilleur{/green}. Ce qui lui manque n'est pas la bonne volonté, mais {red}**la vision d'un monde intelligible**{/red}."
+    passage:
+      label: "l. 10-16"
+      part: "Ceux qui s'élèvent quelque peu"
+      text: "Mais d'autres hommes s'élèvent quelque peu des choses d'ici-bas parce que la meilleure partie de l'âme les attire de ce qui est agréable vers ce qui a une beauté plus grande. Mais ils sont incapables de voir ce qui se trouve là-bas et ils n'ont pas d'autre lieu où se poser : n'ayant de la vertu que le nom, ils retombent parmi les actions et les « choix » d'ici-bas, d'où ils ont d'abord tenté de s'élever."
+    points:
+      - id: "t5c1-p2-1"
+        fragment: "1/2"
+        sentence: "« Mais d'autres hommes s'élèvent quelque peu des choses d'ici-bas parce que ___ les attire de ce qui est agréable vers ce qui a une beauté plus grande. »"
+        answer: "la meilleure partie de l'âme"
+        alt: []
+      - id: "t5c1-p2-2"
+        fragment: "1/2"
+        sentence: "« Mais d'autres hommes s'élèvent quelque peu des choses d'ici-bas parce que la meilleure partie de l'âme les attire ___. »"
+        answer: "de ce qui est agréable vers ce qui a une beauté plus grande"
+        alt: []
+      - id: "t5c1-p2-3"
+        fragment: "1/2"
+        sentence: "« Mais d'autres hommes ___ parce que la meilleure partie de l'âme les attire de ce qui est agréable vers ce qui a une beauté plus grande. »"
+        answer: "s'élèvent quelque peu des choses d'ici-bas"
+        alt: []
+      - id: "t5c1-p2-4"
+        fragment: "1/2"
+        sentence: "« Mais d'autres hommes s'élèvent quelque peu des choses d'ici-bas ___ de ce qui est agréable vers ce qui a une beauté plus grande. »"
+        answer: "parce que la meilleure partie de l'âme les attire"
+        alt: []
+      - id: "t5c1-p2-5"
+        fragment: "2/2"
+        sentence: "« Mais ils sont incapables de voir ce qui se trouve là-bas et ils n'ont pas d'autre lieu où se poser : n'ayant ___, ils retombent parmi les actions et les « choix » d'ici-bas, d'où ils ont d'abord tenté de s'élever. »"
+        answer: "de la vertu que le nom"
+        alt: []
+      - id: "t5c1-p2-6"
+        fragment: "2/2"
+        sentence: "« Mais ils sont incapables de voir ce qui se trouve là-bas et ils n'ont ___ : n'ayant de la vertu que le nom, ils retombent parmi les actions et les « choix » d'ici-bas, d'où ils ont d'abord tenté de s'élever. »"
+        answer: "pas d'autre lieu où se poser"
+        alt: []
+      - id: "t5c1-p2-7"
+        fragment: "2/2"
+        sentence: "« Mais ils sont ___ et ils n'ont pas d'autre lieu où se poser : n'ayant de la vertu que le nom, ils retombent parmi les actions et les « choix » d'ici-bas, d'où ils ont d'abord tenté de s'élever. »"
+        answer: "incapables de voir ce qui se trouve là-bas"
+        alt: []
+      - id: "t5c1-p2-8"
+        fragment: "2/2"
+        sentence: "« Mais ils sont incapables de voir ce qui se trouve là-bas et ils n'ont pas d'autre lieu où se poser : n'ayant de la vertu que le nom, ils retombent parmi ___, d'où ils ont d'abord tenté de s'élever. »"
+        answer: "les actions et les « choix » d'ici-bas"
+        alt: []
+      - id: "t5c1-p2-9"
+        fragment: "2/2"
+        sentence: "« Mais ils sont incapables de voir ce qui se trouve là-bas et ils n'ont pas d'autre lieu où se poser : n'ayant de la vertu que le nom, ils retombent parmi les actions et les « choix » d'ici-bas, ___. »"
+        answer: "d'où ils ont d'abord tenté de s'élever"
+        alt: []
+      - id: "t5c1-p2-10"
+        fragment: "2/2"
+        sentence: "« Mais ils sont incapables de voir ce qui se trouve là-bas et ils n'ont pas d'autre lieu où se poser : ___ parmi les actions et les « choix » d'ici-bas, d'où ils ont d'abord tenté de s'élever. »"
+        answer: "n'ayant de la vertu que le nom, ils retombent"
+        alt: []
+      - id: "t5c1-p2-11"
+        fragment: "2/2"
+        sentence: "« Mais ils sont incapables de voir ce qui se trouve là-bas et ___ : n'ayant de la vertu que le nom, ils retombent parmi les actions et les « choix » d'ici-bas, d'où ils ont d'abord tenté de s'élever. »"
+        answer: "ils n'ont pas d'autre lieu où se poser"
+        alt: []
+      - id: "t5c1-p2-12"
+        sentence: "Le deuxième genre s'élève parce que __la **meilleure partie** de l'___ l'attire de l'agréable vers une beauté plus grande__."
+        answer: "âme"
+        alt: []
+      - id: "t5c1-p2-13"
+        sentence: "La montée du deuxième genre se fait par un **attrait** : ce qui le tire hors du plaisir est __une ___ plus grande__."
+        answer: "beauté"
+        alt: []
+      - id: "t5c1-p2-14"
+        sentence: "Prémisse implicite de la retombée : on ne **quitte durablement** le sensible que __pour un autre ___ où se tenir__."
+        answer: "lieu"
+        alt: []
+      - id: "t5c1-p2-15"
+        sentence: "S'ils n'ont pas d'autre lieu où se poser, c'est parce qu'ils sont __**incapables de ___** ce qui se trouve là-bas__."
+        answer: "voir"
+        alt: []
+      - id: "t5c1-p2-16"
+        sentence: "Leur **vertu** n'en a que le nom, parce qu'elle __ordonne l'attachement aux choses d'ici-bas au lieu d'en ___ l'âme__."
+        answer: "détacher"
+        alt:
+          - "purifier"
+          - "élever"
+      - id: "t5c1-p2-17"
+        sentence: "Le mot « **choix** », mis entre guillemets par la traduction, désigne selon les notes GF la doctrine ___ d'une vertu __réglant les actions et les choix pratiques__."
+        answer: "stoïcienne"
+        alt:
+          - "stoicienne"
+      - id: "t5c1-p2-18"
+        sentence: "La retombée du deuxième genre forme un **cercle** : son effort moral __le ramène à son point de__ ___."
+        answer: "départ"
+        alt: []
+  - id: "t5c1-p3"
+    title: "Le retour dans la patrie"
+    notes: "**Le troisième genre** {green}**voit**{/green} **là-bas,** {green}**s'y élève**{/green} **et** {green}**__y demeure__**{/green} **:** chaque trait répond à un manque des deux premiers.\n\n| Ce qui manquait | Ce que le troisième genre possède |\n| le poids empêche l'envol | une {teal}puissance{/teal} supérieure |\n| on est incapable de voir là-bas | une {teal}vue perçante{/teal} |\n| on retombe | {teal}« ils y restent »{/teal} |\n| on n'a pas d'autre lieu | un {teal}lieu de vérité{/teal} familier |\n\n**Pourquoi les dire {teal}« divins »{/teal} ?** la phrase en donne la raison aussitôt : __par la supériorité de leur **puissance** et la pénétration de leur **vue**__. Ils sont divins {amber}par ce dont ils sont capables{/amber}, qui les apparente à ce qu'ils atteignent. Les notes GF y reconnaissent les {sky}platoniciens{/sky}, introduits par une quasi-citation du {sky}*Phédon*{/sky} (82b).\n\n**Pourquoi la vue vient-elle avant l'élévation ?** parce que {coral}c'est parce qu'ils voient la splendeur de là-bas qu'ils s'y élèvent{/coral} : exactement ce qui manquait au deuxième genre. __Voir donne un but, donc un appui__.\n\n**Que montre l'image {yellow}« au-dessus des nuages et de l'obscurité »{/yellow} ?** {violet}ici-bas{/violet} est un milieu qui {red}voile{/red} : on n'y manque pas de lumière parce qu'elle n'existe pas, mais parce que quelque chose l'arrête. Monter, c'est {green}passer au-dessus de ce qui obscurcit{/green}. Les notes renvoient au mythe du {sky}*Phédon*{/sky} (109e-110a).\n\n**Pourquoi regardent-ils encore {teal}les choses d'ici-bas{/teal} ?** parce qu'ils les regardent {amber}__de là-bas__{/amber} : le sensible n'est pas oublié, il est {green}jugé depuis ce qui lui est supérieur{/green}. C'est le renversement du premier genre, qui jugeait de tout depuis le sensible.\n\n**La comparaison finale, {yellow}le retour dans la patrie{/yellow}**, porte la thèse la plus forte. {teal}« Revient »{/teal} : __là-bas n'est pas une terre étrangère à conquérir, mais le lieu d'origine__. {teal}« Après une longue errance »{/teal} : la vie prise dans le sensible était {red}un égarement{/red}, un mouvement sans lieu fixe. {teal}« Bien gouvernée »{/teal} : on y retrouve {green}un ordre{/green}, là où l'errance n'en avait pas. D'où la {violet}joie{/violet} et la familiarité.\n\n**Quelle fonction a cette image ?** {amber}rassurer et attirer{/amber} : monter ne demande pas de devenir autre, mais de {coral}**rentrer chez soi**{/coral}. Le traité 1 dit de même, en reprenant {sky}Homère{/sky} : {teal}« Notre patrie, c'est le lieu d'où nous sommes venus, et notre père est là-bas »{/teal} (chap. 8).\n\n! L'image du retour {red}ne décrit pas un voyage{/red} : le même chapitre 8 du traité 1 précise qu'on n'y va pas à pied, mais en {green}réveillant une vision{/green}."
+    passage:
+      label: "l. 16-22"
+      part: "Les hommes divins"
+      text: "Il y a encore un troisième genre d'hommes, divins par la supériorité de leur puissance et par la pénétration de leur vue, qui voient par leur vue perçante la splendeur de là-bas et s'y élèvent, comme au-dessus des nuages et de l'obscurité d'ici-bas ; ils y restent, en regardant de là-bas toutes les choses d'ici-bas et en se réjouissant de ce lieu de vérité qui leur est familier, comme un homme qui revient, après une longue errance, dans sa patrie bien gouvernée."
+    points:
+      - id: "t5c1-p3-1"
+        fragment: "1/2"
+        sentence: "« Il y a encore un troisième genre d'hommes, ___ par la supériorité de leur puissance et par la pénétration de leur vue, qui voient par leur vue perçante la splendeur de là-bas et s'y élèvent, comme au-dessus des nuages et de l'obscurité d'ici-bas ; »"
+        answer: "divins"
+        alt: []
+      - id: "t5c1-p3-2"
+        fragment: "1/2"
+        sentence: "« Il y a encore un troisième genre d'hommes, divins par ___ et par ___, qui voient par leur vue perçante la splendeur de là-bas et s'y élèvent, comme au-dessus des nuages et de l'obscurité d'ici-bas ; »"
+        answer: "la supériorité de leur puissance ; la pénétration de leur vue"
+        alt: []
+      - id: "t5c1-p3-3"
+        fragment: "1/2"
+        sentence: "« Il y a encore un troisième genre d'hommes, divins par la supériorité de leur puissance et par la pénétration de leur vue, qui voient par leur vue perçante ___ et s'y élèvent, comme au-dessus des nuages et de l'obscurité d'ici-bas ; »"
+        answer: "la splendeur de là-bas"
+        alt: []
+      - id: "t5c1-p3-4"
+        fragment: "1/2"
+        sentence: "« Il y a encore un troisième genre d'hommes, divins par la supériorité de leur puissance et par la pénétration de leur vue, qui voient par leur vue perçante la splendeur de là-bas et s'y élèvent, comme ___ ; »"
+        answer: "au-dessus des nuages et de l'obscurité d'ici-bas"
+        alt: []
+      - id: "t5c1-p3-5"
+        fragment: "1/2"
+        sentence: "« Il y a encore ___ et par la pénétration de leur vue, qui voient par leur vue perçante la splendeur de là-bas et s'y élèvent, comme au-dessus des nuages et de l'obscurité d'ici-bas ; »"
+        answer: "un troisième genre d'hommes, divins par la supériorité de leur puissance"
+        alt: []
+      - id: "t5c1-p3-6"
+        fragment: "1/2"
+        sentence: "« Il y a encore un troisième genre d'hommes, divins par la supériorité de leur puissance et par la pénétration de leur vue, ___, comme au-dessus des nuages et de l'obscurité d'ici-bas ; »"
+        answer: "qui voient par leur vue perçante la splendeur de là-bas et s'y élèvent"
+        alt: []
+      - id: "t5c1-p3-7"
+        fragment: "2/2"
+        sentence: "« ils y restent, en regardant de là-bas toutes les choses d'ici-bas et en se réjouissant de ___ qui leur est familier, comme un homme qui revient, après une longue errance, dans sa patrie bien gouvernée. »"
+        answer: "ce lieu de vérité"
+        alt: []
+      - id: "t5c1-p3-8"
+        fragment: "2/2"
+        sentence: "« ils y restent, en regardant de là-bas toutes les choses d'ici-bas et en se réjouissant de ce lieu de vérité qui leur est familier, comme un homme qui revient, ___, dans sa patrie bien gouvernée. »"
+        answer: "après une longue errance"
+        alt: []
+      - id: "t5c1-p3-9"
+        fragment: "2/2"
+        sentence: "« ils y restent, en regardant de là-bas toutes les choses d'ici-bas et en se réjouissant de ce lieu de vérité qui leur est familier, comme un homme qui revient, après une longue errance, ___. »"
+        answer: "dans sa patrie bien gouvernée"
+        alt: []
+      - id: "t5c1-p3-10"
+        fragment: "2/2"
+        sentence: "« ils y restent, ___ et en se réjouissant de ce lieu de vérité qui leur est familier, comme un homme qui revient, après une longue errance, dans sa patrie bien gouvernée. »"
+        answer: "en regardant de là-bas toutes les choses d'ici-bas"
+        alt: []
+      - id: "t5c1-p3-11"
+        fragment: "2/2"
+        sentence: "« ils y restent, en regardant de là-bas toutes les choses d'ici-bas et en se réjouissant de ce lieu de vérité qui leur est familier, ___. »"
+        answer: "comme un homme qui revient, après une longue errance, dans sa patrie bien gouvernée"
+        alt: []
+      - id: "t5c1-p3-12"
+        fragment: "2/2"
+        sentence: "« ___, en regardant de là-bas toutes les choses d'ici-bas et ___, comme un homme qui revient, après une longue errance, dans sa patrie bien gouvernée. »"
+        answer: "ils y restent ; en se réjouissant de ce lieu de vérité qui leur est familier"
+        alt: []
+      - id: "t5c1-p3-13"
+        sentence: "Les hommes du troisième genre sont **divins** par la supériorité de leur ___, __qui répond au poids des lourds oiseaux__."
+        answer: "puissance"
+        alt: []
+      - id: "t5c1-p3-14"
+        sentence: "La pénétration de leur ___ répond au manque du deuxième genre, __incapable de voir ce qui se trouve là-bas__."
+        answer: "vue"
+        alt: []
+      - id: "t5c1-p3-15"
+        sentence: "À l'opposé du deuxième genre qui retombe, les hommes divins __s'élèvent là-bas et y__ ___."
+        answer: "restent"
+        alt:
+          - "demeurent"
+      - id: "t5c1-p3-16"
+        sentence: "Les hommes divins n'oublient pas le sensible : ils __regardent les choses d'ici-bas **depuis**__ ___, à l'inverse du premier genre."
+        answer: "là-bas"
+        alt: []
+      - id: "t5c1-p3-17"
+        sentence: "Dans la comparaison finale, le verbe « ___ » établit que l'intelligible n'est pas une terre étrangère mais __le lieu d'origine de l'âme__."
+        answer: "revient"
+        alt: []
+      - id: "t5c1-p3-18"
+        sentence: "Dans la même comparaison, la vie prise dans le sensible apparaît comme une longue ___, __un égarement dont on rentre__."
+        answer: "errance"
+        alt: []
+      - id: "t5c1-p3-19"
+        sentence: "Au chapitre 8 du **traité 1**, Plotin dit de même que « Notre ___, c'est le lieu d'où nous sommes venus, __et notre père est là-bas__ »."
+        answer: "patrie"
+        alt: []
+  - id: "t5c1-o1"
+    title: "Ce que l'ouverture établit, et ce qu'elle doit encore prouver"
+    notes: "**Le chapitre ordonne trois vies, mais** {amber}__il ne démontre pas encore qu'il existe un « là-bas »__{/amber}**.** Il le suppose, et mesure les hommes à lui.\n\n**Ce qui est établi par le raisonnement** : si tout commence par la sensation, __s'arrêter là est une décision, non une nécessité__ ; et qui monte sans voir de terme {red}retombe{/red}. **Ce qui reste à montrer** : qu'il y a une réalité intelligible, ce qu'elle est, comment on y parvient. {coral}C'est le programme de la suite du traité{/coral} : le chapitre 2 refait la montée par les beautés, des corps à l'âme puis à l'{violet}Intellect{/violet}, les chapitres suivants étudient celui-ci et les Formes.\n\n**Pourquoi commencer par la sensation ?** les notes GF y voient un écho du début de la {sky}*Métaphysique*{/sky} (A, 1) d'{sky}Aristote{/sky}, qui souligne que la sensation est la première connaissance que pratiquent naturellement les hommes. Plotin accorde ce départ, et {red}refuse qu'on y reste{/red}.\n\n**La montée par la beauté** reprend le {sky}*Banquet*{/sky} (210b-c) : d'un corps beau à la beauté des âmes. La {violet}beauté{/violet} est le fil du chapitre : c'est une beauté plus grande qui attire le deuxième genre, c'est une splendeur que voit le troisième.\n\n**Les trois genres disent trois sens du mot « vivre »** : {red}poursuivre et fuir{/red}, {pink}choisir et agir{/pink}, {green}contempler en un lieu familier{/green}. __La question de ce qui existe décide de la question de la manière de vivre__.\n\n! La hiérarchie ne vaut pas mépris de l'action : le troisième genre voit encore les choses d'ici-bas. Ce qui change, c'est {green}le point d'où on les regarde{/green}."
+    passage:
+      label: "Prolongement"
+    points:
+      - id: "t5c1-o1-1"
+        sentence: "Le chapitre 1 du traité 5 **ordonne trois vies** mais ne ___ pas encore __qu'il existe un monde intelligible__ : il le suppose."
+        answer: "démontre"
+        alt:
+          - "prouve"
+      - id: "t5c1-o1-2"
+        sentence: "La **montée** que le chapitre 2 du traité 5 refait par degrés va de la beauté des corps à celle de l'âme, puis à celle de l'___."
+        answer: "Intellect"
+        alt: []
+      - id: "t5c1-o1-3"
+        sentence: "Le départ pris de la **sensation**, au début du traité 5, fait écho selon les notes GF à l'ouverture de la ___ d'**Aristote** (A, 1)."
+        answer: "Métaphysique"
+        alt:
+          - "Metaphysique"
+      - id: "t5c1-o1-4"
+        sentence: "La montée **par la beauté** qui soutient l'ouverture du traité 5 reprend le ___ de **Platon** (210b-c)."
+        answer: "Banquet"
+        alt: []
+      - id: "t5c1-o1-5"
+        sentence: "L'enjeu des trois genres est autant éthique que théorique : __ce qu'on tient pour **réel** décide de la manière de__ ___."
+        answer: "vivre"
+        alt: []
