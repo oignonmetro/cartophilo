@@ -34,9 +34,9 @@ export const SIDE_ITEM = 'flex w-full items-center gap-3 rounded-xl border-2 px-
 export const SIDE_ITEM_IDLE = 'border-transparent text-ink-soft hover:bg-ink/5 hover:text-ink'
 
 /**
- * Navigation de l'application sur ordinateur : les cours, les pistes du cours
- * ouvert (avec leur nom, que les onglets à icône seule du téléphone ne
- * disent pas), puis la révision, la série et le profil.
+ * Navigation de l'application sur ordinateur : les pistes du cours ouvert
+ * (avec leur nom, que les onglets à icône seule du téléphone ne disent pas),
+ * les cours, puis la révision, la série et le profil.
  */
 export function AppSidebar({
   activeTrackId,
@@ -100,7 +100,7 @@ export function AppSidebar({
 
   return (
     <SidePanel label="Navigation">
-      {/* Au-dessus des cours : l'accueil n'appartient à aucun d'eux. */}
+      {/* En tête : l'accueil n'appartient à aucun cours. */}
       <nav aria-label="Accueil">
         <button
           type="button"
@@ -113,30 +113,6 @@ export function AppSidebar({
           </span>
           <span className="flex-1">Accueil</span>
         </button>
-      </nav>
-
-      <nav aria-label="Cours">
-        <SideHeading>Cours</SideHeading>
-        {courses.map((entry) => {
-          const active = entry.id === course.id
-          return (
-            <button
-              key={entry.id}
-              type="button"
-              onClick={() => pickCourse(entry.id)}
-              disabled={switchingTo !== null}
-              aria-current={active ? 'true' : undefined}
-              className={`${SIDE_ITEM} disabled:opacity-60 ${active ? 'border-line bg-ink/5 text-ink' : SIDE_ITEM_IDLE}`}
-            >
-              <span className="w-6 text-center text-lg" aria-hidden>
-                {entry.flag}
-              </span>
-              <span className="flex-1">{entry.level ? `${entry.name} ${entry.level}` : entry.name}</span>
-              {switchingTo === entry.id && <span className="text-ink-faint">…</span>}
-            </button>
-          )
-        })}
-        {error && <p className="px-3 pt-1 text-xs font-bold text-error">{error}</p>}
       </nav>
 
       {course.layout === 'library' && (
@@ -164,6 +140,30 @@ export function AppSidebar({
           })}
         </nav>
       )}
+
+      <nav aria-label="Cours">
+        <SideHeading>Cours</SideHeading>
+        {courses.map((entry) => {
+          const active = entry.id === course.id
+          return (
+            <button
+              key={entry.id}
+              type="button"
+              onClick={() => pickCourse(entry.id)}
+              disabled={switchingTo !== null}
+              aria-current={active ? 'true' : undefined}
+              className={`${SIDE_ITEM} disabled:opacity-60 ${active ? 'border-line bg-ink/5 text-ink' : SIDE_ITEM_IDLE}`}
+            >
+              <span className="w-6 text-center text-lg" aria-hidden>
+                {entry.flag}
+              </span>
+              <span className="flex-1">{entry.level ? `${entry.name} ${entry.level}` : entry.name}</span>
+              {switchingTo === entry.id && <span className="text-ink-faint">…</span>}
+            </button>
+          )
+        })}
+        {error && <p className="px-3 pt-1 text-xs font-bold text-error">{error}</p>}
+      </nav>
 
       <div className="mt-auto flex flex-col gap-2">
         {due > 0 && (
