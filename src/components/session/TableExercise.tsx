@@ -12,6 +12,7 @@ import { useNumberKeys } from '@/lib/useNumberKeys'
 import { useProgress, type AnswerMode } from '@/store/progressStore'
 import { NoteTable, Rich, TONES } from './RuleNote'
 import { AnswerModeSwitch } from './AnswerModeSwitch'
+import { CorrectionGap } from './CorrectionGap'
 import { RATINGS, RevealButtons } from './RevealButtons'
 import { useSessionHaptics } from './useSessionHaptics'
 import { useSessionSounds } from './useSessionSounds'
@@ -245,6 +246,7 @@ export function TableCell({
   const [revealed, setRevealed] = useState(false)
   const [value, setValue] = useState('')
   const [checked, setChecked] = useState<null | boolean>(null)
+  const [gapResolved, setGapResolved] = useState(false)
   const input = useRef<HTMLInputElement>(null)
   const answered = revealed || checked !== null
 
@@ -252,6 +254,7 @@ export function TableCell({
     setRevealed(false)
     setValue('')
     setChecked(null)
+    setGapResolved(false)
   }, [exercise.id])
 
   useEffect(() => {
@@ -308,12 +311,13 @@ export function TableCell({
         }
         return
       }
+      if (!checked && !gapResolved) return // « Continuer » attend la recopie
       event.preventDefault()
       onAnswer(checked)
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [isDesktop, mode, revealed, checked, value, onAnswer])
+  }, [isDesktop, mode, revealed, checked, gapResolved, value, onAnswer])
 
   const renderCell = useCallback(
     (row: number, column: number) => {
@@ -393,23 +397,34 @@ export function TableCell({
           >
             {checked ? (
               <p className="font-extrabold text-success">Exact.</p>
-            ) : value.trim() ? (
-              <>
-                <p className="text-error">
-                  <span className="font-bold">Votre réponse : </span>
-                  <span className="line-through">{value}</span>
-                </p>
-                <p className="text-ink-soft">La bonne réponse est affichée dans le tableau.</p>
-              </>
             ) : (
-              <p className="font-bold text-error">La bonne réponse est affichée dans le tableau.</p>
+              <>
+                {value.trim() && (
+                  <p className="text-error">
+                    <span className="font-bold">Votre réponse : </span>
+                    <span className="line-through">{value}</span>
+                  </p>
+                )}
+                <div className="text-error">
+                  <CorrectionGap
+                    typed={value}
+                    expected={plainInline(expected)}
+                    onResolved={() => setGapResolved(true)}
+                  />
+                </div>
+              </>
             )}
           </motion.div>
         )}
 
         {checked !== null ? (
           <div className="flex flex-col items-center gap-2">
-            <Button block tone={checked ? 'success' : 'error'} onClick={() => onAnswer(checked)}>
+            <Button
+              block
+              tone={checked ? 'success' : 'error'}
+              disabled={!checked && !gapResolved}
+              onClick={() => onAnswer(checked)}
+            >
               Continuer
             </Button>
             {!checked && value.trim() && (
