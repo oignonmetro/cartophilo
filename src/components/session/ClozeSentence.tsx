@@ -166,6 +166,7 @@ export function ClozeSentence({
           typed={value}
           bank={bank}
           onGapResolved={() => setGapResolved(true)}
+          onGapSkipped={() => onAnswer(false)}
         />
 
         <div className={`flex flex-col items-center ${keyboardOpen ? 'gap-1.5' : 'gap-3'}`}>
@@ -231,6 +232,7 @@ function Feedback({
   typed,
   bank,
   onGapResolved,
+  onGapSkipped,
 }: {
   state: null | boolean
   expected: string
@@ -238,6 +240,7 @@ function Feedback({
   typed: string
   bank: string[] | null
   onGapResolved: () => void
+  onGapSkipped: () => void
 }) {
   if (state === null) return null
   return (
@@ -255,7 +258,7 @@ function Feedback({
         // la réponse s'affiche comme avant.
         <ExpectedAnswer typed={typed} expected={expected} />
       ) : (
-        <CorrectionGap typed={typed} expected={expected} onResolved={onGapResolved} />
+        <CorrectionGap typed={typed} expected={expected} onResolved={onGapResolved} onSkip={onGapSkipped} />
       )}
     </motion.div>
   )

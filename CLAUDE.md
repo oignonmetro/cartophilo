@@ -196,6 +196,13 @@ pas seulement Glossaire et Repérage.
   unité (nœud `catchup` de `unitPath.ts`, juste avant la séance finale,
   qu'il retient ; `buildCatchupSession`). Le rattrapage s'ouvre à tout
   moment depuis la carte de l'unité, et une bonne réponse lève le report.
+- Cartes composées (2026-12-02, `src/engine/cascade.ts`) : une carte-citation
+  qui troue ce que trouent d'autres cartes de sa leçon, à la même place du
+  même fragment, ne s'interroge pas tant que ces membres ne sont pas sus.
+  En séance elle passe derrière eux (`holdComposite`), hors leçon elle amène
+  les membres non sus (`missed` sur la carte, `withUnknownMembers`), et le
+  report d'un membre l'emporte. Le lien se déduit des phrases : rien à écrire
+  dans le contenu.
 - Cartes jamais testées (2026-11-30) : dans les étapes d'une unité
   (révision, entraînement, approfondissement, séance finale), les cartes
   sans aucune réponse, juste ou fausse, des leçons déjà faites (ajoutées par

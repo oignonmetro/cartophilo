@@ -4,6 +4,7 @@ import type { Exercise, TreatiseGhostExercise } from '@/engine/exercises'
 import { isCitationExercise, isExplanationOnly, isNonLocating, isPresentation, itemIdsOf, retryIndex } from '@/engine/exercises'
 import { lessonsOf, textReference } from '@/content/course'
 import { Rich } from '@/components/session/RuleNote'
+import { holdComposite, membersOfCourse, withComposites } from '@/engine/cascade'
 import { ratingFromAnswer, type Rating } from '@/engine/srs'
 import { useCourse } from '@/content/CourseProvider'
 import { useProgress } from '@/store/progressStore'
@@ -335,6 +336,17 @@ function SessionRunner({
 
   const skipped = current !== undefined && skips(current)
 
+  // Une carte-citation composée attend que ses membres soient réussis (voir
+  // `holdComposite`) : elle passe derrière eux avant de s'afficher.
+  const members = useMemo(() => membersOfCourse(course), [course])
+  const reordered = useMemo(
+    () => (skipped ? null : holdComposite(queue, position, members, attempt.seen, attempt.passed)),
+    [skipped, queue, position, members, attempt.seen, attempt.passed],
+  )
+  useEffect(() => {
+    if (reordered) setQueue(reordered)
+  }, [reordered])
+
   // Hors leçon (révision, entraînement…), les exercices se mélangent : le titre
   // de la leçon d'où vient celui-ci dit sur quoi l'on est interrogé.
   const lessonsById = useMemo(() => new Map(lessonsOf(course).map((entry) => [entry.lesson.id, entry])), [course])
@@ -547,14 +559,18 @@ function SessionRunner({
    */
   const defer = useCallback(
     (exercise: Exercise) => {
-      const ids = itemIdsOf(exercise)
+      // Les cartes composées qui le contiennent attendent avec lui, sauf
+      // celles déjà réussies.
+      const own = itemIdsOf(exercise)
+      const done = new Set(queue.filter((candidate) => attempt.passed.has(candidate.id)).flatMap(itemIdsOf))
+      const ids = withComposites(own, members).filter((id) => own.includes(id) || !done.has(id))
       deferItems(course.id, ids)
       setDeferredHere((state) => new Set([...state, ...ids]))
       setQueue((current_) =>
         current_.filter((candidate, index) => index < position || !itemIdsOf(candidate).some((id) => ids.includes(id))),
       )
     },
-    [course.id, deferItems, position],
+    [course.id, deferItems, position, queue, attempt.passed, members],
   )
   // Un seul élément par exercice : reporter une association reporterait du
   // même coup toutes ses paires. Pas de report au rattrapage, qui est
@@ -573,7 +589,7 @@ function SessionRunner({
     onFinish(outcome, deferredHere.size)
   }, [attempt.correct, attempt.total, current, haptics, onFinish, deferredHere])
 
-  if (!current || skipped) return null
+  if (!current || skipped || reordered) return null
 
   if (paused) {
     return (

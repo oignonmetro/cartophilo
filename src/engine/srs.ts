@@ -57,6 +57,11 @@ export interface CardState {
   step: number | null
   /** Dernière réponse, en millisecondes epoch. */
   lastReviewed: number | null
+  /**
+   * La dernière réponse était fausse : ce qui compose d'autres cartes n'est
+   * alors pas su (voir `cascade.ts`). Absent sinon.
+   */
+  missed?: boolean
 }
 
 export const MINUTE = 60_000
@@ -145,6 +150,8 @@ export function isFragile(card: CardState): boolean {
  */
 export function review(card: CardState, rating: Rating, now: number): CardState {
   const next: CardState = { ...card, lastReviewed: now }
+  if (rating === 'again') next.missed = true
+  else delete next.missed
 
   // Phase d'apprentissage : on progresse de palier en palier.
   if (card.step !== null) {

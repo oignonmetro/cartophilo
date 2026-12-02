@@ -108,7 +108,12 @@ export function TypeAnswer({
           {checked ? (
             <p className="text-sm font-bold">Bonne réponse.</p>
           ) : (
-            <CorrectionGap typed={value} expected={expected} onResolved={() => setGapResolved(true)} />
+            <CorrectionGap
+              typed={value}
+              expected={expected}
+              onResolved={() => setGapResolved(true)}
+              onSkip={() => onAnswer(false)}
+            />
           )}
         </motion.div>
       )}

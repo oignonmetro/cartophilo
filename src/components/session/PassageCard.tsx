@@ -165,7 +165,12 @@ export function PassageCard({
               <p className="font-extrabold text-success">Exact.</p>
             ) : (
               <div className="w-full text-error">
-                <CorrectionGap typed={value} expected={point.answer} onResolved={() => setGapResolved(true)} />
+                <CorrectionGap
+                  typed={value}
+                  expected={point.answer}
+                  onResolved={() => setGapResolved(true)}
+                  onSkip={() => onAnswer(false)}
+                />
               </div>
             )}
           </motion.div>

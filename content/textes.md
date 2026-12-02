@@ -308,6 +308,16 @@ Une leçon sans `part` reste, comme avant, une section à elle.
 - **« Lire le texte »**, sur la carte de l'unité dans la bibliothèque, ouvre à
   tout moment l'introduction et tous les paragraphes à la suite.
 - En révision, une carte revient seule, avec l'en-tête de son paragraphe.
+- **Les cartes composées attendent leurs membres.** Une carte-citation dont le
+  trou contient ceux d'autres cartes du même fragment, à la même place (la
+  proposition après ses mots clefs, la citation entière après ses
+  propositions), ne s'interroge qu'une fois ces membres réussis : en séance,
+  elle passe derrière un membre manqué ; en révision, elle amène avec elle les
+  membres non sus ; un membre remis à plus tard l'emporte avec lui. Rien à
+  écrire : le lien se lit sur les cartes (`src/engine/cascade.ts`), il suffit
+  que leurs phrases citent le même texte, mot pour mot.
+- Une longue réponse manquée (plus de soixante caractères) peut passer sans
+  recopie : « Passer la réécriture », ou Entrée sur le champ vide.
 - **« Citations »**, interrupteur dans l'en-tête d'une leçon qui cite un
   texte : allumé, il saute en direct les cartes-explication et les rappels de
   fragment, et le paragraphe s'affiche sans son rappel ; le réglage vaut

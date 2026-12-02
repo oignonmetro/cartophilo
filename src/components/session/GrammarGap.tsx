@@ -362,7 +362,12 @@ export function GrammarGap({
               </div>
             ) : (
               <div className="text-error">
-                <CorrectionGap typed={value} expected={point.answer} onResolved={() => setGapResolved(true)} />
+                <CorrectionGap
+                  typed={value}
+                  expected={point.answer}
+                  onResolved={() => setGapResolved(true)}
+                  onSkip={() => onAnswer(false)}
+                />
               </div>
             )}
             {point.explanation && (

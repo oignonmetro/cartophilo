@@ -9,6 +9,7 @@ import {
   workOrder,
   type Exercise,
 } from '@/engine/exercises'
+import { membersOfCourse, withUnknownMembers } from '@/engine/cascade'
 import { createRng, seedFrom } from '@/engine/rng'
 import { withoutDeferred, type SessionOutcome } from '@/engine/progress'
 import {
@@ -125,6 +126,20 @@ function StepSession({ unitId, stepId }: { unitId: string; stepId: string }) {
     return { entries: own, kind: node.kind }
   })
 
+  // Les membres non sus d'une carte-citation composée viennent avec elle
+  // (voir `withUnknownMembers`).
+  const [staged] = useState(() => {
+    const { cards, deferred } = useProgress.getState()
+    return withUnknownMembers(
+      entries,
+      cards[course.id] ?? {},
+      deferred[course.id] ?? {},
+      itemsById,
+      membersOfCourse(course),
+      Date.now(),
+    )
+  })
+
   const exercises = useMemo(() => {
     if (!node) return []
     // Le rattrapage rejoue les cartes reportées comme à leur découverte
@@ -133,7 +148,7 @@ function StepSession({ unitId, stepId }: { unitId: string; stepId: string }) {
     // L'approfondissement et la séance finale forcent la production ; les
     // deux autres suivent l'état réel de chaque carte.
     const session =
-      node.kind === 'drill' || node.kind === 'final' ? buildPracticeSession(entries) : buildReviewSession(entries)
+      node.kind === 'drill' || node.kind === 'final' ? buildPracticeSession(staged) : buildReviewSession(staged)
     // Une unité-œuvre se clôt en reconstituant son plan, livre par livre :
     // le fil du raisonnement de chacun.
     if (node.kind !== 'final' || !unit?.work) return session
@@ -144,7 +159,7 @@ function StepSession({ unitId, stepId }: { unitId: string; stepId: string }) {
       return order ? [order] : []
     })
     return [...session, ...closing]
-  }, [entries, node, unit, catchupIds])
+  }, [entries, staged, node, unit, catchupIds])
 
   if (!unit || !node || node.kind === 'lesson') return <Navigate to="/" replace />
 

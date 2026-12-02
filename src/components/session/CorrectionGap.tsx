@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type KeyboardEvent } from 'react'
 import { motion } from 'framer-motion'
 import { learningLanguage } from '@/lib/speech'
 import { useProgress } from '@/store/progressStore'
@@ -33,17 +33,21 @@ const SKIPPABLE_ANSWER = 60
  * toujours, et recopier n'est qu'un renfort — sans échappatoire, puisqu'il
  * n'y a plus rien à deviner. Seule exception, les longues phrases
  * (`SKIPPABLE_ANSWER`) : tant que leurs composés ne sont pas appris par les
- * cartes qui les précèdent, « Passer la réécriture » laisse avancer ; la
- * réponse reste comptée fausse.
+ * cartes qui les précèdent, « Passer la réécriture », ou Entrée sur le champ
+ * encore vide, passe directement à l'exercice suivant ; la réponse reste
+ * comptée fausse.
  */
 export function CorrectionGap({
   typed,
   expected,
   onResolved,
+  onSkip,
 }: {
   typed: string
   expected: string
   onResolved: () => void
+  /** Passe à l'exercice suivant sans recopier (longues réponses seulement). */
+  onSkip: () => void
 }) {
   const targeted = useProgress((state) => state.targetedCorrection)
   const at = targeted ? divergenceAt(typed, expected) : 0
@@ -51,7 +55,6 @@ export function CorrectionGap({
   const hole = expected.slice(at)
   const [value, setValue] = useState('')
   const [resolved, setResolved] = useState(false)
-  const [skipped, setSkipped] = useState(false)
   const [shake, setShake] = useState(false)
   const input = useRef<HTMLInputElement & HTMLTextAreaElement>(null)
 
@@ -85,6 +88,7 @@ export function CorrectionGap({
   // caractères ni dans un champ d'une ligne : elle se lit et se recopie dans un
   // bloc qui passe à la ligne et s'allonge vers le bas.
   const long = hole.length > LONG_ANSWER
+  const skippable = hole.length > SKIPPABLE_ANSWER
   const field = {
     ref: input,
     value,
@@ -95,6 +99,15 @@ export function CorrectionGap({
     spellCheck: false,
     lang: learningLanguage(),
     'aria-label': 'Recopier la partie manquante',
+    onKeyDown: (event: KeyboardEvent) => {
+      if (event.key !== 'Enter') return
+      // La réponse tient en un paragraphe : Entrée n'y ajoute rien.
+      event.preventDefault()
+      if (!skippable || value || event.repeat) return
+      // La même frappe ne doit pas atteindre les raccourcis de l'exercice suivant.
+      event.stopPropagation()
+      onSkip()
+    },
   }
   const type = (next: string) => setValue(next.slice(0, hole.length))
 
@@ -105,9 +118,7 @@ export function CorrectionGap({
         <span className="underline decoration-2 underline-offset-4">{hole}</span>
       </span>
 
-      {skipped ? (
-        <p className="text-sm font-bold text-ink-faint">Réécriture passée.</p>
-      ) : resolved ? (
+      {resolved ? (
         <p className="text-sm font-bold text-success">Recopiée, bien joué.</p>
       ) : (
         <div className="flex w-full flex-wrap items-center justify-center gap-x-3 gap-y-1">
@@ -117,10 +128,6 @@ export function CorrectionGap({
               {...field}
               rows={Math.ceil(hole.length / 45)}
               onChange={(event) => type(event.target.value)}
-              // La réponse tient en un paragraphe : Entrée n'y ajoute rien.
-              onKeyDown={(event) => {
-                if (event.key === 'Enter') event.preventDefault()
-              }}
               className="field-sizing-content w-full resize-none border-b-4 border-ink-faint bg-transparent text-center text-lg font-black outline-none focus:border-teal"
             />
           ) : (
@@ -131,14 +138,10 @@ export function CorrectionGap({
               className="max-w-full border-b-4 border-ink-faint bg-transparent text-center text-lg font-black outline-none focus:border-teal"
             />
           )}
-          {hole.length > SKIPPABLE_ANSWER && (
+          {skippable && (
             <button
               type="button"
-              onClick={() => {
-                setSkipped(true)
-                setResolved(true)
-                onResolved()
-              }}
+              onClick={onSkip}
               className="basis-full text-sm font-bold text-ink-faint underline decoration-dotted underline-offset-4 transition-colors hover:text-ink-soft"
             >
               Passer la réécriture

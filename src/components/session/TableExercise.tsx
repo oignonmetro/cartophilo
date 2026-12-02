@@ -410,6 +410,7 @@ export function TableCell({
                     typed={value}
                     expected={plainInline(expected)}
                     onResolved={() => setGapResolved(true)}
+                    onSkip={() => onAnswer(false)}
                   />
                 </div>
               </>

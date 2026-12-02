@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useCourse } from '@/content/CourseProvider'
 import { buildReviewSession } from '@/engine/exercises'
+import { membersOfCourse, withUnknownMembers } from '@/engine/cascade'
 import { withoutDeferred, type SessionOutcome } from '@/engine/progress'
 import { dueCards, type CardState } from '@/engine/srs'
 import { EMPTY_CARDS, EMPTY_DEFERRED, useProgress } from '@/store/progressStore'
@@ -32,12 +33,14 @@ export function ReviewRoute() {
   // confondues — mélanger vocabulaire, grammaire et conjugaison ancre mieux
   // que réviser chaque nature d'un bloc. `cards` est déjà restreint au cours
   // affiché.
-  const [entries] = useState<{ card: CardState; item: PracticeItem }[]>(() =>
-    dueCards(Object.values(cards), Date.now(), REVIEW_LIMIT).map((card) => ({
+  const [entries] = useState<{ card: CardState; item: PracticeItem }[]>(() => {
+    const now = Date.now()
+    const due = dueCards(Object.values(cards), now, REVIEW_LIMIT).map((card) => ({
       card,
       item: itemsById.get(card.itemId)!.item,
-    })),
-  )
+    }))
+    return withUnknownMembers(due, allCards, deferred, itemsById, membersOfCourse(course), now)
+  })
 
   const exercises = useMemo(() => buildReviewSession(entries), [entries])
 

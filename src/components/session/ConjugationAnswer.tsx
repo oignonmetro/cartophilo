@@ -134,7 +134,12 @@ export function ConjugationAnswer({
             <p className="font-extrabold text-success">Bonne réponse.</p>
           ) : (
             <div className="text-error">
-              <CorrectionGap typed={value} expected={form.answer} onResolved={() => setGapResolved(true)} />
+              <CorrectionGap
+                typed={value}
+                expected={form.answer}
+                onResolved={() => setGapResolved(true)}
+                onSkip={() => onAnswer(false)}
+              />
             </div>
           )}
           {/* L'infinitif appris était caché par l'énoncé : la correction est
