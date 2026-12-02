@@ -7,6 +7,9 @@ import { divergenceAt } from './ExpectedAnswer'
 /** Au-delà de ce nombre de caractères, la réponse à recopier passe en bloc. */
 const LONG_ANSWER = 32
 
+/** Au-delà, la recopie peut se passer : une phrase entière s'apprend d'abord par ses morceaux. */
+const SKIPPABLE_ANSWER = 60
+
 /**
  * Réponse attendue, mise en valeur, avec en dessous une invite à la
  * réécrire — recopier grave mieux que lire, mais ce n'est plus un test : la
@@ -28,7 +31,10 @@ const LONG_ANSWER = 32
  * — exactement ce qu'un exercice de correction ne doit jamais être : on ne
  * peut pas corriger ce qu'on n'a jamais su. La réponse s'affiche donc
  * toujours, et recopier n'est qu'un renfort — sans échappatoire, puisqu'il
- * n'y a plus rien à deviner.
+ * n'y a plus rien à deviner. Seule exception, les longues phrases
+ * (`SKIPPABLE_ANSWER`) : tant que leurs composés ne sont pas appris par les
+ * cartes qui les précèdent, « Passer la réécriture » laisse avancer ; la
+ * réponse reste comptée fausse.
  */
 export function CorrectionGap({
   typed,
@@ -45,6 +51,7 @@ export function CorrectionGap({
   const hole = expected.slice(at)
   const [value, setValue] = useState('')
   const [resolved, setResolved] = useState(false)
+  const [skipped, setSkipped] = useState(false)
   const [shake, setShake] = useState(false)
   const input = useRef<HTMLInputElement & HTMLTextAreaElement>(null)
 
@@ -98,7 +105,9 @@ export function CorrectionGap({
         <span className="underline decoration-2 underline-offset-4">{hole}</span>
       </span>
 
-      {resolved ? (
+      {skipped ? (
+        <p className="text-sm font-bold text-ink-faint">Réécriture passée.</p>
+      ) : resolved ? (
         <p className="text-sm font-bold text-success">Recopiée, bien joué.</p>
       ) : (
         <div className="flex w-full flex-wrap items-center justify-center gap-x-3 gap-y-1">
@@ -121,6 +130,19 @@ export function CorrectionGap({
               style={{ width: `${width}ch` }}
               className="max-w-full border-b-4 border-ink-faint bg-transparent text-center text-lg font-black outline-none focus:border-teal"
             />
+          )}
+          {hole.length > SKIPPABLE_ANSWER && (
+            <button
+              type="button"
+              onClick={() => {
+                setSkipped(true)
+                setResolved(true)
+                onResolved()
+              }}
+              className="basis-full text-sm font-bold text-ink-faint underline decoration-dotted underline-offset-4 transition-colors hover:text-ink-soft"
+            >
+              Passer la réécriture
+            </button>
           )}
         </div>
       )}
