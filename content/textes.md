@@ -107,7 +107,7 @@ non d'après le temps dont on dispose (décidé avec l'utilisateur le
 
 | | Approfondie | Normale | Allégée |
 | Pour quel texte | dense et central : chaque mot compte, on pourrait avoir à l'expliquer | le cas ordinaire | peu à expliquer et à commenter ; le but est surtout de l'apprendre par cœur |
-| Modèle | `n1863` | `m1844` à `m1844e` | à venir |
+| Modèle | `n1863` (Marx), `t34c13` (Plotin) | `m1844` à `m1844e` | à venir |
 | Une leçon pour | un segment de phrase (une proposition, une incise) | une ou deux phrases | un paragraphe ; s'il est trop long, une, deux ou trois phrases |
 | Le rappel | interroge chaque mot (« pourquoi ce mot, cette tournure, cet ordre ? ») jusqu'à sa conclusion | interroge chaque phrase : ses mots décisifs, ses prémisses implicites, son articulation avec la précédente | donne la structure argumentative du passage (thèse, raisons, « donc », ce qui est posé et ce qui est déduit), pour le comprendre vite et facilement ; pas les mouvements du texte |
 | Notions, exemples | un encadré pour chaque notion, un exemple pour chaque question | un encadré pour chaque notion nouvelle, un exemple par leçon | les notions sans lesquelles on ne comprend pas ; un exemple si le passage est abstrait |

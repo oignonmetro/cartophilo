@@ -21,6 +21,53 @@ citation fait apprendre par cœur ; on n'apprend pas par cœur un texte qu'on
 ne comprend pas encore. D'où l'ordre : introduction, texte et explication,
 puis citations, puis explications ciblées.
 
+## Les deux modèles
+
+Deux unités `approfondie` font référence (désignées par l'utilisateur le
+2026-12-02). **Avant d'écrire une unité, en lire quelques leçons** (les deux
+introductions, trois ou quatre leçons de texte qui se suivent, un
+prolongement), dans celle qui ressemble le plus au cas traité ; jamais les
+deux fichiers en entier.
+
+| | « Le capitaliste, capital personnifié » | « L'un est une réalité » |
+| --- | --- | --- |
+| Fichier | `content/courses/marx/units/n1863.yaml` | `content/courses/plotin/units/t34c13.yaml` |
+| Sources | le texte seul et son explication écrite d'abord (Claude Doc), sans commentaire | une synthèse de l'argumentation fournie, un rapport de jury, les notes d'édition |
+| Repères | mouvements et parties (`"1.1"` à `"3.4"`), `part` nommant la partie | lignes (`"13, 36-50"`), `part` nommant l'argument |
+| Leçons | 2 d'introduction, 39 de texte, 2 de prolongement | 2 d'introduction, 29 de texte, 3 de prolongement |
+| Citations | niveau 2 (51 %) | niveau 3 (71 %) |
+
+Ce qu'elles ont en commun, et qu'on reprend :
+
+- **Première introduction** : le texte situé (œuvre, traduction, ce qui le
+  précède immédiatement), la progression en une phrase, puis le tableau
+  `Mouvement | Lieu | Ce qui s'y joue` et un piège (`n1863-i1`,
+  `t34c13-i1`).
+- **Seconde introduction** : la question, la réponse qu'elle écarte, la
+  thèse, la problématique, puis le tableau des difficultés avec la réponse du
+  texte. Pour la manière d'énoncer, suivre `n1863-i2` et le § 3 : les
+  étiquettes « Sa thèse : » de `t34c13-i2` ne se reprennent pas.
+- **Une leçon par proposition ou par incise** (de cinq à une quarantaine de
+  mots), les leçons d'une même partie partageant `label` et `part`.
+- **Le rappel** s'ouvre sur ce que fait le segment, reformulé en une phrase
+  de thèse ; puis il avance par questions en gras sur les mots du texte
+  (« Pourquoi « En outre » ? », « Pourquoi « donc » ? », « Pourquoi deux
+  expressions ? »), chacune menée jusqu'à sa conclusion ; les notions en
+  encadré à leur première apparition ; un exemple concret pour ce qui est
+  abstrait ; la prémisse implicite dépliée ; les autres textes de l'auteur et
+  les adversaires convoqués là où ils éclairent un mot ; un piège à la fin
+  (`n1863-p1` à `p3`, `t34c13-m1` à `m1d`).
+- **Les cartes** : quelques cartes-citation en cascade sur le segment, puis
+  des cartes-explication nombreuses, qui suivent l'ordre du rappel (notions,
+  prémisses, exemples, renvois cités).
+- **La fin d'un mouvement** fait le point sur ce qu'il a établi et sur ce
+  qui reste à montrer (`n1863-p16`).
+- **Les prolongements** : le bilan (ce que le texte démontre et ce qu'il
+  laisse sans preuve, `n1863-o1`, `t34c13-bilan`), puis la portée et les
+  confrontations (`n1863-o2`, `t34c13-o2` et `o3`).
+
+Les règles ci-dessous priment sur ce que ces unités feraient autrement.
+
 ## 0. Ce qu'il faut avoir avant de commencer
 
 - **Le cours et la piste** : la piste `textes` de `marx` ou de `plotin` ; pour
@@ -204,7 +251,8 @@ retour au global), dont les parties X.Y deviennent les repères des leçons.
   prendre celui que l'utilisateur demande ; sinon `normale`, et le dire.
   - **`approfondie`** : texte dense et central, où chaque mot compte. Une
     leçon par segment de phrase (une proposition, une incise) ; le rappel
-    interroge chaque mot. Modèle : `marx/units/n1863`.
+    interroge chaque mot. Modèles : `marx/units/n1863` et
+    `plotin/units/t34c13` (voir « Les deux modèles »).
   - **`normale`** : le cas ordinaire. Une leçon par phrase ou par deux
     phrases ; le rappel interroge chaque phrase, ses mots décisifs, ses
     prémisses implicites, son lien avec la précédente. Modèle :
