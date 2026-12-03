@@ -303,6 +303,10 @@ retour au global), dont les parties X.Y deviennent les repères des leçons.
   identifiants suivent celui du paragraphe (`<id>-p1`, `<id>-p1b`,
   `<id>-p1c`…), sans numéro dans le titre. Les cartes-citation citent alors
   leur seul segment, entre « », sans `fragment`.
+- **Dialogues** (Platon, Plotin) : dans `passage.text`, chaque réplique,
+  ouverte par son tiret, fait son propre alinéa (une ligne vide avant elle),
+  même quand l'édition ou le PDF les enchaîne. Les tirets d'incise restent
+  dans la phrase.
 - **Fragments** : un paragraphe de plus de 80 mots environ se cite en
   plusieurs fragments (`1/3`, `2/3`, `3/3`), coupés aux fins de phrase.
 - **Paragraphe en parties** : quand l'utilisateur veut une explication très

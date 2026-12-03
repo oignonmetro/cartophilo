@@ -160,6 +160,10 @@ pas seulement Glossaire et Repérage.
 - Contenu philosophique (Hors-programme, La vie, Plotin, Marx) : suivre
   `content/philosophie.md` à la lettre ; pour une unité de texte (piste
   Textes), `content/textes.md` en précise les écarts.
+- Dialogues (2026-12-04) : dans tout texte cité de Platon ou de Plotin
+  (`passage.text`) qui prend la forme d'un dialogue, chaque réplique, ouverte
+  par son tiret, commence à la ligne (une ligne vide avant elle). Les tirets
+  d'incise restent dans la phrase.
 - Unité-œuvre (se repérer dans une œuvre entière : où se trouve chaque idée,
   fil rouge, relations entre chapitres) : localiser, associer, remettre dans
   l'ordre ; format et consignes dans `content/oeuvres.md`. On n'y écrit que
