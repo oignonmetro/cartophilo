@@ -5,7 +5,6 @@ import {
   markupFromRuns,
   marksAt,
   mergeRuns,
-  reparseRuns,
   restyle,
   runsFromMarkup,
   runsLength,
@@ -19,9 +18,9 @@ import {
 import { cleanCell } from './tableGrid'
 
 /**
- * Les retouches d'une case de tableau, sur ses segments : les mêmes que celles
- * d'un bloc du rappel, sans tout ce qui touche aux blocs (une case n'en est
- * qu'un, d'une seule ligne).
+ * Les retouches d'un champ écrit sur place (case de tableau, texte cité), sur
+ * ses segments : les mêmes que celles d'un bloc du rappel, sans tout ce qui
+ * touche aux blocs.
  */
 
 export interface CellState {
@@ -37,15 +36,38 @@ export const cellMarkup = (runs: Run[]): string => cleanCell(markupFromRuns(runs
 
 export const cellRuns = (markup: string): Run[] => runsFromMarkup(markup)
 
+/** Comment un champ lit et écrit son contenu. */
+export interface FieldFormat {
+  parse(markup: string): Run[]
+  /** `previous` : ce que le champ disait avant, pour ne pas réécrire ce qu'on n'a pas touché. */
+  serialize(runs: Run[], previous?: string): string
+  /** Le texte reçu est-il celui que le champ vient d'écrire ? */
+  same(emitted: string, received: string): boolean
+  /** Le champ a-t-il plusieurs lignes ? */
+  breaks?: boolean
+  /** Une couleur y est-elle un surlignage ? */
+  highlight?: boolean
+}
+
+/** Une case telle qu'elle revient de sa rangée : sans sa marge de tête, et rien si elle n'a que des espaces. */
+const asWritten = (markup: string) => (markup.trim() ? markup.trimStart() : '')
+
+export const cellFormat: FieldFormat = {
+  parse: cellRuns,
+  serialize: (runs) => cellMarkup(runs),
+  same: (a, b) => asWritten(a) === asWritten(b),
+}
+
 /**
- * Des marqueurs tapés tels quels deviennent leur mise en forme, et les barres
- * (qui couperaient la rangée) des « / » ; le curseur garde sa distance à la fin.
+ * Des marqueurs tapés tels quels deviennent leur mise en forme (et, dans une
+ * case, les barres qui couperaient la rangée des « / ») ; le curseur garde sa
+ * distance à la fin.
  */
-export function tidyCell({ runs, from, to }: CellState): CellState {
-  const unbarred = mergeRuns(runs.map((run) => ({ ...run, text: run.text.replace(/\|/g, '/') })))
-  const reread = reparseRuns(unbarred)
-  if (!reread) return { runs: unbarred, from, to }
-  const before = runsLength(unbarred)
+export function tidyField({ runs, from, to }: CellState, format: FieldFormat): CellState {
+  const merged = mergeRuns(runs)
+  const reread = format.parse(format.serialize(merged))
+  if (runsText(reread) === runsText(merged)) return { runs: merged, from, to }
+  const before = runsLength(merged)
   const after = runsLength(reread)
   const move = (pos: number) => Math.max(0, Math.min(after, after - (before - pos)))
   return { runs: reread, from: move(from), to: move(to) }
@@ -58,17 +80,27 @@ export function insertText({ runs, from, to }: CellState, text: string, pending?
   return { runs: insertRuns(cut, from, [{ text, marks }]), from: at, to: at }
 }
 
-/** Collage : le texte au format des `notes:` se relit comme tel, sur une seule ligne. */
-export function insertMarkup({ runs, from, to }: CellState, markup: string): CellState {
-  const pasted = runsFromMarkup(cleanCell(markup.replace(/\r\n?/g, '\n')))
+/** Collage : le texte au format du contenu se relit comme tel. */
+export function insertMarkup({ runs, from, to }: CellState, markup: string, format: FieldFormat = cellFormat): CellState {
+  const text = markup.replace(/\r\n?/g, '\n')
+  const pasted = format.parse(format.breaks ? text : cleanCell(text))
   const at = from + runsLength(pasted)
   return { runs: mergeRuns([...sliceRuns(runs, 0, from), ...pasted, ...sliceRuns(runs, to)]), from: at, to: at }
 }
 
-/** Pose ou retire une mise en forme sur la sélection (non vide). */
+/**
+ * Pose ou retire une mise en forme sur la sélection (non vide) : les espaces de
+ * ses bords restent dehors, un marqueur collé à une espace ne s'appliquant pas.
+ */
 export function toggleCellMark({ runs, from, to }: CellState, key: MarkKey, color?: NoteColor): CellState {
-  const active = hasMark(runs, from, to, key, color)
-  return { runs: restyle(runs, from, to, (marks) => withMark(marks, key, !active, color)), from, to }
+  const selected = runsText(runs).slice(from, to)
+  const start = from + selected.length - selected.trimStart().length
+  const end = to - (selected.length - selected.trimEnd().length)
+  if (end <= start) return { runs, from, to }
+  // Déjà posée si chaque mot la porte : l'espace entre deux alinéas n'en porte jamais.
+  const words = [...runsText(runs).slice(start, end).matchAll(/\S+/g)]
+  const active = words.every((word) => hasMark(runs, start + word.index, start + word.index + word[0].length, key, color))
+  return { runs: restyle(runs, start, end, (marks) => withMark(marks, key, !active, color)), from, to }
 }
 
 /**

@@ -2,60 +2,34 @@ import { describe, expect, it } from 'vitest'
 import { buildLessonSession } from '@/engine/exercises'
 import { tidyText } from '../../tools/content/tidy'
 import { citationCardFromSelection } from '@/screens/editor/textUnit'
-import {
-  brokenHighlight,
-  highlightBand,
-  highlightExcerpts,
-  isHighlighted,
-  passageParagraphs,
-  passageWords,
-  setHighlight,
-  spanOfWords,
-  strippedOffset,
-  stripHighlights,
-} from './highlights'
+import { toggleCellMark } from '@/screens/editor/cellEdit'
+import { citationFromRuns, parsePassage, serializePassage } from '@/screens/editor/passageFormat'
+import { runsText } from '@/screens/editor/richNotes'
+import { brokenHighlight, highlightExcerpts, passageParagraphs, strippedOffset, stripHighlights } from './highlights'
 import type { GrammarLesson, NoteColor } from './schema'
 
-/** Surligne du mot `first` au mot `last`, tels qu'ils se lisent à l'écran. */
-function mark(text: string, first: string, last = first, color: NoteColor | null = 'amber'): string {
-  const paragraphs = passageParagraphs(text)
-  const words = passageWords(paragraphs)
-  const shown = words.map((word) =>
-    paragraphs[word.paragraph]!.map((run) => run.text)
-      .join('')
-      .slice(word.from, word.to),
-  )
-  return setHighlight(text, spanOfWords(words, shown.indexOf(first), shown.indexOf(last)), color)
+/** Surligne dans le champ du texte cité, de `first` à la fin de `last` ; repasser la même couleur l'efface. */
+function mark(text: string, first: string, last = first, color: NoteColor = 'amber'): string {
+  const runs = parsePassage(text)
+  const shown = runsText(runs)
+  const state = { runs, from: shown.indexOf(first), to: shown.indexOf(last) + last.length }
+  return serializePassage(toggleCellMark(state, 'color', color).runs, text)
 }
 
 const TEXT = "C'est par pure ignorance que les disciples expliquent Hegel."
 
 describe('surlignage d’un texte cité', () => {
-  it('pose le marqueur de couleur des rappels autour des mots', () => {
-    expect(mark(TEXT, 'pure', 'ignorance')).toBe(
+  it('pose le marqueur de couleur des rappels autour des mots, espaces des bords dehors', () => {
+    expect(mark(TEXT, 'pure', 'ignorance ')).toBe(
       "C'est par {amber}pure ignorance{/amber} que les disciples expliquent Hegel.",
     )
   })
 
-  it('surligne un mot sans son élision', () => {
-    expect(mark("Contre l'accommodement.", 'accommodement.')).toBe("Contre l'{amber}accommodement.{/amber}")
-  })
-
-  it('joint deux mots surlignés côte à côte en un seul trait', () => {
-    expect(mark(mark(TEXT, 'pure'), 'ignorance')).toBe(mark(TEXT, 'pure', 'ignorance'))
-  })
-
-  it('efface tout ou partie d’un trait, sans laisser d’espace surlignée au bord', () => {
+  it('efface tout ou partie d’un trait', () => {
     const marked = mark(TEXT, 'par', 'ignorance')
-    expect(mark(marked, 'par', 'ignorance', null)).toBe(TEXT)
-    expect(mark(marked, 'pure', 'pure', null)).toBe(
-      "C'est {amber}par{/amber} pure {amber}ignorance{/amber} que les disciples expliquent Hegel.",
-    )
-  })
-
-  it('change la couleur d’une partie d’un trait', () => {
-    expect(mark(mark(TEXT, 'pure', 'ignorance'), 'ignorance', 'ignorance', 'sky')).toBe(
-      "C'est par {amber}pure{/amber} {sky}ignorance{/sky} que les disciples expliquent Hegel.",
+    expect(mark(marked, 'par', 'ignorance')).toBe(TEXT)
+    expect(mark(marked, 'pure')).toBe(
+      "C'est {amber}par {/amber}pure{amber} ignorance{/amber} que les disciples expliquent Hegel.",
     )
   })
 
@@ -63,29 +37,25 @@ describe('surlignage d’un texte cité', () => {
     const text = 'Dans *Le Capital* il écrit.'
     const marked = mark(text, 'Capital', 'il')
     expect(brokenHighlight(marked)).toBeNull()
-    expect(stripHighlights(marked)).not.toContain('{')
     expect(passageParagraphs(marked)[0]!.map((run) => run.text).join('')).toBe('Dans Le Capital il écrit.')
-    expect(mark(marked, 'Capital', 'il', null)).toBe(text)
+    expect(mark(marked, 'Capital', 'il')).toBe(text)
     // La mise en forme automatique de l'enregistrement ne le défait pas.
     expect(brokenHighlight(tidyText(marked))).toBeNull()
     expect(tidyText(tidyText(marked))).toBe(tidyText(marked))
   })
 
   it('ne traverse jamais un alinéa', () => {
-    const marked = mark('Un premier alinéa.\n\nUn second alinéa.', 'premier', 'second')
+    const text = 'Un premier alinéa.\n\nUn second alinéa.'
+    const marked = mark(text, 'premier', 'second')
     expect(marked).toBe('Un {amber}premier alinéa.{/amber}\n\n{amber}Un second{/amber} alinéa.')
     expect(brokenHighlight(marked)).toBeNull()
+    expect(mark(marked, 'premier', 'second')).toBe(text)
   })
 
-  it('retrouve le trait entier sous un mot, et dit si une plage est déjà surlignée', () => {
-    const paragraphs = passageParagraphs(mark(TEXT, 'pure', 'que'))
-    const words = passageWords(paragraphs)
-    const band = highlightBand(paragraphs, words[3]!)!
-    expect(band).toEqual(spanOfWords(words, 3, 5))
-    expect(highlightBand(paragraphs, words[0]!)).toBeNull()
-    expect(isHighlighted(paragraphs, band, 'amber')).toBe(true)
-    expect(isHighlighted(paragraphs, band, 'sky')).toBe(false)
-    expect(isHighlighted(paragraphs, spanOfWords(words, 2, 4), 'amber')).toBe(false)
+  it('ne réécrit pas l’alinéa qu’on n’a pas touché', () => {
+    const text = 'Un **premier**\nalinéa.\n\nUn second.'
+    expect(serializePassage(parsePassage(text), text)).toBe(text)
+    expect(mark(text, 'second')).toBe('Un **premier**\nalinéa.\n\nUn {amber}second{/amber}.')
   })
 
   it('signale un marqueur jamais fermé ou à cheval sur deux alinéas', () => {
@@ -109,6 +79,20 @@ describe('surlignage et cartes', () => {
     expect(citationCardFromSelection(marked, from, marked.indexOf('.'), 'paragraph')).toEqual({
       sentence: '« Il était ___. Il était beau. »',
       answer: 'grand',
+    })
+  })
+
+  it('troue la sélection faite dans le texte affiché, sans couper une mise en forme', () => {
+    const runs = parsePassage('Il lut **Le {amber}Capital{/amber}** hier. Puis rien.')
+    const from = runsText(runs).indexOf('Capital')
+    expect(citationFromRuns(runs, from, from + 'Capital '.length, 'sentence')).toEqual({
+      sentence: '« Il lut **Le **___ hier. »',
+      answer: '**Capital**',
+    })
+    const hier = runsText(runs).indexOf('hier')
+    expect(citationFromRuns(runs, hier, hier + 4, 'sentence')).toEqual({
+      sentence: '« Il lut **Le Capital** ___. »',
+      answer: 'hier',
     })
   })
 

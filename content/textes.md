@@ -76,9 +76,9 @@ Chaque unité suit le même schéma :
 
 **La mise en forme du texte cité** suit celle de l'original : `*italique*`,
 `**gras**`, `__souligné__` s'écrivent dans `text` comme dans un rappel, et
-s'affichent partout où le texte est lu. Dans l'éditeur, l'onglet Texte a les
-boutons G, I, S (ou Ctrl+B, Ctrl+I, Ctrl+U) sur la sélection ; un second appui
-retire le marqueur.
+s'affichent partout où le texte est lu. Dans l'éditeur, le texte s'écrit tel
+qu'il se lira, sans marqueurs : boutons G, I, S, m (ou Ctrl+B, Ctrl+I, Ctrl+U,
+Ctrl+Maj+I) sur la sélection ; un second appui retire la mise en forme.
 
 **Surligner le texte cité** : le marqueur de couleur des rappels,
 `{amber}…{/amber}`, s'écrit dans `text` et s'y lit comme un coup de
@@ -344,7 +344,7 @@ la main, sans toucher au YAML.
 « + Nouvelle unité » demande d'abord le genre de l'unité (classique ou de
 texte), puis, dans le même formulaire, la référence, la présentation et le
 repère de la première leçon (`§1`, `Introduction`, `Prolongement`…). Chaque leçon d'une unité
-de texte gagne un onglet **Texte** : on y colle le paragraphe, un champ
+de texte gagne un onglet **Texte** : on y colle le paragraphe dans son cadre, un champ
 « Référence » facultatif y renseigne `passage.source` (utile seulement si
 l'unité articule plusieurs textes, voir plus haut), puis on
 sélectionne le morceau à faire retrouver et « Trouer dans sa phrase » (ou
@@ -353,15 +353,12 @@ l'onglet Exercices, chaque carte porte son genre (citation ou explication) et
 son repère de fragment, et « Trier : citations d'abord » regroupe les
 cartes-explication en fin de leçon.
 
-**Le surligneur** est au-dessus du texte, en tête de l'onglet Rappel comme
-dans l'aperçu de l'onglet Texte : on choisit un feutre (jaune d'office, retenu
-d'une fois sur l'autre), puis on glisse sur les mots, à la souris ou au
-doigt ; le trait se pose au relâchement, par mots entiers. Repasser avec la
-même couleur l'efface, toucher un surlignage le retire tout entier, la gomme
-n'efface que ce sur quoi on glisse, et ↶ annule le dernier trait. Au doigt, le
-trait part le long de la ligne, un glissement vertical faisant défiler la
-page. Un second appui sur le feutre en main le repose : le texte se
-sélectionne alors comme d'ordinaire. Il s'enregistre avec la leçon.
+**Le texte cité** s'écrit dans un seul cadre, en tête de l'onglet Rappel comme
+dans l'onglet Texte, tel qu'il se lira : sa barre porte les mises en forme et
+les couleurs du rappel, une couleur y étant un surlignage. On sélectionne des
+mots, puis on touche une couleur ; la même couleur, retouchée, l'efface.
+Ctrl+Z annule. Dans l'onglet Texte, la même sélection sert à créer une
+carte-citation, sous le texte. Tout s'enregistre avec la leçon.
 
 Pour une longue liste déjà écrite (au format Quizlet : une carte par ligne,
 `recto :: verso`, voir la skill `unite-texte`, § 7),

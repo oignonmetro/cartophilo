@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { cellMarkup, cellRuns, insertMarkup, paintCell, quoteCell, tidyCell, toggleCellMark } from './cellEdit'
+import { cellMarkup, cellRuns, cellFormat, insertMarkup, paintCell, quoteCell, tidyField, toggleCellMark } from './cellEdit'
 import { cleanCell } from './tableGrid'
 
 const state = (markup: string, from = 0, to = from) => ({ runs: cellRuns(markup), from, to })
@@ -16,7 +16,7 @@ describe('cases de tableau', () => {
   })
 
   it('relit les marqueurs tapés', () => {
-    const typed = tidyCell({ runs: [{ text: 'un **mot**', marks: {} }], from: 10, to: 10 })
+    const typed = tidyField({ runs: [{ text: 'un **mot**', marks: {} }], from: 10, to: 10 }, cellFormat)
     expect(typed.runs.map((run) => run.text)).toEqual(['un ', 'mot'])
     expect(typed.from).toBe(6)
   })

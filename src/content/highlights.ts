@@ -40,25 +40,6 @@ export function strippedOffset(text: string, offset: number): number {
   return offset - removed
 }
 
-/** Une position dans le texte visible : l'alinéa, puis le rang du caractère. */
-export interface Spot {
-  paragraph: number
-  offset: number
-}
-
-/** Une plage du texte visible, fin exclue. */
-export interface Span {
-  start: Spot
-  end: Spot
-}
-
-/** Un mot qu'on peut surligner. */
-export interface Word {
-  paragraph: number
-  from: number
-  to: number
-}
-
 /** Les alinéas d'un texte, en segments ; mêmes coupes que `PassageText`. */
 export function passageParagraphs(text: string): Run[][] {
   return text.split(PARAGRAPH_BREAK).flatMap((chunk, index) => (index % 2 === 0 ? [runsFromMarkup(chunk)] : []))
@@ -66,71 +47,9 @@ export function passageParagraphs(text: string): Run[][] {
 
 const visible = (runs: Run[]) => runs.map((run) => run.text).join('')
 
-/**
- * Les mots d'un texte, dans l'ordre. Une élision (« l' », « qu' ») en est un à
- * elle seule : on surligne « accommodement » sans son article.
- */
-export function passageWords(paragraphs: Run[][]): Word[] {
-  return paragraphs.flatMap((runs, paragraph) =>
-    [...visible(runs).matchAll(/[^\s'’]*['’]|[^\s'’]+/g)].map((match) => ({
-      paragraph,
-      from: match.index,
-      to: match.index + match[0].length,
-    })),
-  )
-}
-
-/** La plage qui va d'un mot à un autre, dans quelque sens qu'on les donne. */
-export function spanOfWords(words: readonly Word[], a: number, b: number): Span {
-  const first = words[Math.min(a, b)]!
-  const last = words[Math.max(a, b)]!
-  return { start: { paragraph: first.paragraph, offset: first.from }, end: { paragraph: last.paragraph, offset: last.to } }
-}
-
 /** La couleur de chaque caractère visible d'un alinéa. */
 export function colorsOf(runs: Run[]): (NoteColor | undefined)[] {
   return runs.flatMap((run) => Array.from({ length: run.text.length }, () => run.marks.color))
-}
-
-/** Les bornes d'une plage dans l'alinéa `paragraph`. */
-function boundsIn(span: Span, paragraph: number, length: number): [number, number] {
-  return [
-    paragraph === span.start.paragraph ? span.start.offset : 0,
-    paragraph === span.end.paragraph ? span.end.offset : length,
-  ]
-}
-
-/** Toute la plage porte-t-elle déjà cette couleur ? Les espaces ne comptent pas. */
-export function isHighlighted(paragraphs: Run[][], span: Span, color: NoteColor): boolean {
-  let seen = false
-  for (let p = span.start.paragraph; p <= span.end.paragraph; p++) {
-    const runs = paragraphs[p] ?? []
-    const text = visible(runs)
-    const colors = colorsOf(runs)
-    const [from, to] = boundsIn(span, p, text.length)
-    for (let i = from; i < to; i++) {
-      if (/\s/.test(text[i]!)) continue
-      if (colors[i] !== color) return false
-      seen = true
-    }
-  }
-  return seen
-}
-
-/**
- * Le surlignage d'un seul tenant qui touche ce mot, tout entier : ce qu'un
- * simple appui retire. `null` si le mot n'est pas surligné.
- */
-export function highlightBand(paragraphs: Run[][], word: Word): Span | null {
-  const colors = colorsOf(paragraphs[word.paragraph] ?? [])
-  let from = word.from
-  while (from < word.to && !colors[from]) from++
-  if (from === word.to) return null
-  const color = colors[from]
-  let to = from + 1
-  while (from > 0 && colors[from - 1] === color) from--
-  while (to < colors.length && colors[to] === color) to++
-  return { start: { paragraph: word.paragraph, offset: from }, end: { paragraph: word.paragraph, offset: to } }
 }
 
 /**
@@ -162,28 +81,6 @@ function paint(runs: Run[], colors: (NoteColor | undefined)[]): Run[] {
 
 const sameRuns = (a: Run[], b: Run[]) =>
   a.length === b.length && a.every((run, i) => run.text === b[i]!.text && sameMarks(run.marks, b[i]!.marks))
-
-/**
- * Surligne une plage (`color`), ou y efface tout surlignage (`null`). Seuls
- * les alinéas touchés se réécrivent ; un alinéa qui ne se relirait pas à
- * l'identique est laissé tel quel.
- */
-export function setHighlight(text: string, span: Span, color: NoteColor | null): string {
-  const chunks = text.split(PARAGRAPH_BREAK)
-  for (let p = span.start.paragraph; p <= span.end.paragraph; p++) {
-    const chunk = chunks[p * 2]
-    if (chunk === undefined) continue
-    const runs = runsFromMarkup(chunk)
-    const colors = colorsOf(runs)
-    const [from, to] = boundsIn(span, p, colors.length)
-    for (let i = from; i < to; i++) colors[i] = color ?? undefined
-    const next = paint(runs, colors)
-    if (sameRuns(runs, next)) continue
-    const written = markupFromRuns(next)
-    if (sameRuns(runsFromMarkup(written), next)) chunks[p * 2] = written
-  }
-  return chunks.join('')
-}
 
 /* ——— Un extrait cité ailleurs que dans son paragraphe ——— */
 
@@ -235,7 +132,7 @@ export function highlightExcerpts(passage: string | undefined, excerpts: string[
 /**
  * Le premier alinéa dont la mise en forme se perdrait : un marqueur de couleur
  * resté à l'écran (jamais fermé, ou à cheval sur deux alinéas), ou un alinéa
- * que le surligneur ne saurait pas réécrire. `null` si tout se retrouve.
+ * que l'éditeur ne saurait pas réécrire. `null` si tout se retrouve.
  */
 export function brokenHighlight(text: string): string | null {
   for (const chunk of text.split(PARAGRAPH_BREAK)) {

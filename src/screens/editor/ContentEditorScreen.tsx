@@ -2,7 +2,7 @@ import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'rea
 import { TONES } from '@/components/session/RuleNote'
 import { ImportSplitDialog, type ImportTarget } from './ImportSplitDialog'
 import { PassageEditor } from './PassageEditor'
-import { PassageHighlighter } from './PassageHighlighter'
+import { PassageField } from './PassageField'
 import { asideKey, lessonTables } from '@/content/course'
 import { assignGroup, foldUnits, renameGroup, renameSupergroup, shortGroupTitle, supergroupOf, type GroupEntry, type UnitEntry } from '@/content/groups'
 import { tableExercises } from '@/engine/exercises'
@@ -1087,7 +1087,7 @@ export default function ContentEditorScreen() {
                 </header>
                 {passage?.text.trim() && (
                   <>
-                    <PassageHighlighter
+                    <PassageField
                       key={`${selection.unit}:${selection.lesson}`}
                       text={passage.text}
                       onChange={(text) => setPassage({ ...passage, text })}

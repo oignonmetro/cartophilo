@@ -26,8 +26,7 @@ export function PassageText({ text }: { text: string }) {
   )
 }
 
-/** La mise en page du texte cité, reprise par le surligneur de l'éditeur (voir `PassageHighlighter`). */
-export const PASSAGE_QUOTE = 'flex flex-col gap-3 border-l-4 border-violet/40 pl-4'
+const PASSAGE_QUOTE = 'flex flex-col gap-3 border-l-4 border-violet/40 pl-4'
 // Justifié sur grand écran seulement : sur une colonne de téléphone, un corps
 // serif justifié creuse des blancs entre les mots d'une ligne sur deux ; la
 // césure (`lang="fr"`) y adoucit le fer à gauche.
