@@ -571,16 +571,21 @@ rapportant à ce qui précède et à ce qui suit. Modèle : `platon-phedre-ame`.
   étape ?** », « **Pourquoi prouver une absence de naissance, quand on
   cherchait l'immortalité ?** »), jamais une étiquette répétée de leçon en
   leçon (« Fonction : », « Enjeu : »).
-- **Quoi** : la **fonction** (à quelle demande du texte il répond, ce qu'il
-  reprend, ce qu'il prépare, avec le repère du passage visé) et l'**enjeu**
-  (ce qu'on perdrait sans lui, ce que la suite ne pourrait plus établir).
-- **Longueur** : une phrase si la place du morceau est simple, quelques-unes
-  si elle demande à être justifiée. Pas de redite du plan de l'introduction :
+- **Quoi** : le **rôle argumentatif précis** du morceau dans l'économie
+  générale du texte, aux deux échelles (précisé le 2026-12-04) : proche (le
+  paragraphe, la section) et lointaine (l'œuvre). Répondre à : qu'est-ce que
+  cela permet pour la suite ? pourquoi maintenant, et pas plus tôt ni plus
+  tard ? dans quel but ? Donc la **fonction** (à quelle demande il répond, ce
+  qu'il reprend, ce qu'il prépare) et l'**enjeu** (ce qu'on perdrait sans
+  lui), avec le repère des passages visés, proches ou lointains. Ce qui se
+  dit d'un autre lieu de l'œuvre se vérifie, ou ne s'écrit pas.
+- **Longueur** : quelques phrases, une seule si la place du morceau est
+  vraiment simple. Pas de redite du plan de l'introduction :
   « après la première preuve vient la deuxième » ne situe rien.
 - **Carte** : une carte-explication par leçon sur cette fonction ou cet
   enjeu (identifiant `…-e1` dans le modèle), qui se comprend hors de la leçon.
-- **Introductions** : quand l'extrait interrompt ou prolonge un mouvement de
-  l'œuvre, dire de même ce qui s'y joue pour l'ensemble.
+- **Introductions** : dire de même ce que l'extrait fait dans l'œuvre
+  (pourquoi à cet endroit, ce que la suite en tire), avec sa carte.
 
 Une unité refondue ou reprise reçoit ce paragraphe là où il manque.
 
@@ -1011,8 +1016,15 @@ Pour toute l'unité, vérifier :
       cartes ; aucune portée ni confrontation dans une leçon de texte ;
 - [ ] un rappel complet (thèse, argument, tableau s'il y a lieu, piège) pour
       chaque paragraphe ;
-- [ ] chaque leçon de texte situe son morceau (fonction et enjeu par rapport
-      aux autres), avec sa carte (§ 4) ;
+- [ ] chaque leçon de texte situe son morceau (rôle argumentatif proche et
+      lointain : ce qu'il permet, pourquoi maintenant, dans quel but), avec sa
+      carte (§ 4) ; les introductions disent ce que l'extrait fait dans
+      l'œuvre ;
+- [ ] sur une unité reprise ou relue, **toutes** les demandes en vigueur
+      appliquées sans attendre un rappel, y compris celles postérieures à sa
+      création (situation des morceaux, 20 à 30 % de citations réparties selon
+      l'importance et non également, plans en deux colonnes, texte surligné,
+      gras et soulignage des cartes) ;
 - [ ] chaque trou choisi d'après la règle (§ 5) : thèse d'abord, ce que le
       commentaire juge décisif, pas de trou qui se devine, pas de doublon,
       aucune thèse sans carte ;

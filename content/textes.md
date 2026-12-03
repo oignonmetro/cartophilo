@@ -65,10 +65,11 @@ Chaque unité suit le même schéma :
      dire, le contresens à éviter).
 
    **Chaque morceau se situe par rapport aux autres** (2026-12-03) : en tête
-   du rappel, après la thèse, une question en gras propre au passage, puis sa
-   fonction (ce qu'il reprend, ce qu'il prépare) et son enjeu (ce que la suite
-   perdrait sans lui), en une phrase ou un peu plus, avec une
-   carte-explication (skill `unite-texte`, § 4 ; modèle `platon-phedre-ame`).
+   du rappel, après la thèse, une question en gras propre au passage, puis son
+   rôle argumentatif précis dans l'économie du texte, proche (paragraphe,
+   section) et lointaine (œuvre) : ce qu'il permet pour la suite, pourquoi
+   maintenant, dans quel but (2026-12-04), avec une carte-explication (skill
+   `unite-texte`, § 4 ; modèles `platon-phedre-ame`, `kant-crp-espace`).
 4. **Une ouverture, facultative** : un court prolongement hors du texte (un
    autre texte de l'auteur, la postérité d'une formule), traité comme un
    paragraphe de plus, avec son propre texte et au moins une carte.
