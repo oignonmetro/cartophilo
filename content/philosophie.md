@@ -375,6 +375,10 @@ cette session.
 > cette leçon. `npm run content:check` échoue sur le premier tiret cadratin
 > trouvé, d'où qu'il vienne.
 
+**Signe de paragraphe :** `§` seul, même devant plusieurs paragraphes
+(« § 2-3 », « aux § 76-77 ») ; jamais le signe doublé, qui est l'usage
+anglais.
+
 **Points laissés de côté :** si un point du texte source paraît important
 mais n'est qu'effleuré (renvoi à une note, à une référence bibliographique
 non développée), le signaler dans un commentaire YAML plutôt que de produire
