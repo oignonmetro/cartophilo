@@ -180,7 +180,9 @@ lessons:
 - **`passage`** fait d'une leçon de grammaire une leçon de texte : c'est lui qui
   déclenche l'ordre gardé, l'en-tête de carte et le texte intégral.
   `passage.text` est le paragraphe tel qu'il est cité, sans guillemets autour ;
-  une ligne vide y sépare deux alinéas.
+  une ligne vide y sépare deux alinéas. **Dans un dialogue** (Platon, Plotin),
+  chaque réplique, ouverte par son tiret, fait son propre alinéa (2026-12-04) ;
+  les tirets d'incise restent dans la phrase.
 - **`fragment`** (« 1/3 ») ne sert que lorsqu'un paragraphe est trop long pour
   tenir sur une carte et se cite en plusieurs morceaux. Il s'affiche en tête de
   carte (« §1 · 1/3 »), jamais dans `sentence`. Une carte-citation porte le
