@@ -5,6 +5,12 @@
 # Citations de Locke en anglais, telles que l'article les donne, avec une
 # traduction entre crochets ; concepts clefs en anglais. « Deliberate,
 # voluntary alienating of rights » est de Simmons (1993, 69).
+#
+# Leçons « Le texte » : passages du Second Treatise en anglais, copiés de la
+# transcription de marxists.org (reference/subject/politics/locke), dont
+# l'orthographe diffère par endroits de celle de l'article ; coquilles de
+# numérisation corrigées (« Tabour », « cloth »). Traductions entre crochets
+# faites pour ce cours.
 
 id: sep-locke3
 title: "Le consentement et les fins du gouvernement"
@@ -13,6 +19,91 @@ icon: "column"
 color: "red"
 group: "Locke : la philosophie politique"
 lessons:
+- id: "sep-locke3-t95"
+  title: "Le texte : free, equal, and independent (§95)"
+  notes: |-
+    **Parce que les hommes sont naturellement libres, {coral}seul leur propre consentement peut les soumettre à un pouvoir politique{/coral} (*Second Treatise*, §95).**
+
+    {teal}« {/teal}Men being, as has been said, by nature, all {teal}free, equal, and independent{/teal}, no one can be put out of this estate, and subjected to the political power of another, {teal}without his own consent{/teal}.{teal} »{/teal}
+    [Les hommes étant tous, comme on l'a dit, par nature libres, égaux et indépendants, nul ne peut être tiré de cet état et soumis au pouvoir politique d'un autre sans son propre consentement.]
+
+    {teal}« {/teal}The only way whereby any one divests himself of his natural liberty, and puts on the bonds of civil society, is by {teal}agreeing with other men{/teal} to join and unite into a community for their {teal}comfortable, safe, and peaceable living{/teal} one amongst another, in a {teal}secure enjoyment of their properties{/teal}, and a greater security against any, that are not of it.{teal} »{/teal}
+    [La seule voie par laquelle quelqu'un se dépouille de sa liberté naturelle et revêt les liens de la société civile est de convenir avec d'autres hommes de se joindre et s'unir en une communauté, pour vivre ensemble commodément, sûrement et paisiblement, dans la jouissance assurée de leurs propriétés et avec une plus grande sécurité contre ceux qui n'en sont pas.]
+
+    **Pourquoi quelques-uns peuvent le faire sans les autres.** {coral}Cela ne lèse pas la liberté des autres{/coral}, qui restent dans la liberté de l'état de nature.
+
+    **Ce que le consentement produit.** Les consentants {amber}forment un seul corps politique{/amber}, {teal}« wherein the {amber}majority{/amber} have a right to act and conclude the rest »{/teal} [où la majorité a le droit d'agir et de décider pour le reste].
+  points:
+  - id: "sep-locke3-t95-p1"
+    sentence: "*Second Treatise*, §95 : « Men being, as has been said, by nature, all ___ »"
+    answer: "free, equal, and independent"
+    alt: []
+    explanation: "Libres, égaux et indépendants."
+    citation: true
+  - id: "sep-locke3-t95-p2"
+    sentence: "*Second Treatise*, §95 : « no one can be put out of this estate, and subjected to the ___ of another, without his own consent »"
+    answer: "political power"
+    alt: []
+    explanation: "Le pouvoir politique d'un autre."
+    citation: true
+  - id: "sep-locke3-t95-p3"
+    sentence: "*Second Treatise*, §95 : « no one can be put out of this estate, and subjected to the political power of another, ___ »"
+    answer: "without his own consent"
+    alt: []
+    explanation: "Sans son propre consentement."
+    citation: true
+  - id: "sep-locke3-t95-p4"
+    sentence: "*Second Treatise*, §95 : « The only way whereby any one divests himself of his ___, and puts on the bonds of civil society »"
+    answer: "natural liberty"
+    alt: []
+    explanation: "Sa liberté naturelle."
+    citation: true
+  - id: "sep-locke3-t95-p5"
+    sentence: "*Second Treatise*, §95 : « The only way whereby any one divests himself of his natural liberty, and puts on the ___ of civil society »"
+    answer: "bonds"
+    alt: []
+    explanation: "Les liens de la société civile."
+    citation: true
+  - id: "sep-locke3-t95-p6"
+    sentence: "*Second Treatise*, §95 : « is by ___ with other men to join and unite into a community »"
+    answer: "agreeing"
+    alt: []
+    explanation: "En convenant."
+    citation: true
+  - id: "sep-locke3-t95-p7"
+    sentence: "*Second Treatise*, §95 : « to join and unite into a community for their ___ living one amongst another »"
+    answer: "comfortable, safe, and peaceable"
+    alt: []
+    explanation: "Commodément, sûrement, paisiblement."
+    citation: true
+  - id: "sep-locke3-t95-p8"
+    sentence: "*Second Treatise*, §95 : « in a secure ___, and a greater security against any, that are not of it »"
+    answer: "enjoyment of their properties"
+    alt: []
+    explanation: "La jouissance de leurs propriétés."
+    citation: true
+  - id: "sep-locke3-t95-p9"
+    sentence: "*Second Treatise*, §95 : « wherein the ___ have a right to act and conclude the rest »"
+    answer: "majority"
+    alt: []
+    explanation: "La majorité."
+    citation: true
+  - id: "sep-locke3-t95-p10"
+    sentence: "*Second Treatise*, §95 : « wherein the majority have a right to ___ the rest »"
+    answer: "act and conclude"
+    alt: []
+    explanation: "Agir et décider."
+    citation: true
+  - id: "sep-locke3-t95-p11"
+    sentence: "« no one can be put out of this estate, and subjected to the political power of another, without his own consent » (*Second Treatise*, ___)"
+    answer: "§95"
+    alt: ["95", "2.95"]
+    citation: true
+  - id: "sep-locke3-t95-p12"
+    sentence: "__Quelques hommes peuvent s'unir sans les autres__ parce que cela ne lèse pas la **___** de ceux qui restent dans l'état de nature."
+    answer: "liberté"
+    alt: ["freedom"]
+    explanation: "*Second Treatise*, §95."
 - id: "sep-locke3-l1"
   title: "Express consent et tacit consent"
   notes: |-
@@ -76,6 +167,85 @@ lessons:
     sentence: "__Comme beaucoup n'ont jamais consenti expressément__, la légitimité des gouvernements exige une version du consentement **___**."
     answer: "tacite"
     alt: ["tacit"]
+- id: "sep-locke3-t119"
+  title: "Le texte : express and tacit consent (§119)"
+  notes: |-
+    **Reste à savoir {coral}ce qui suffit à déclarer qu'un homme consent{/coral} à un gouvernement : Locke distingue l'exprès et le tacite (*Second Treatise*, §119).**
+
+    {teal}« {/teal}No body doubts but an {teal}express consent{/teal}, of any man entering into any society, makes him a {teal}perfect member of that society{/teal}, a subject of that government.{teal} »{/teal}
+    [Personne ne doute que le consentement exprès d'un homme qui entre dans une société n'en fasse un membre à part entière, un sujet de ce gouvernement.]
+
+    {teal}« {/teal}And to this I say, that every man, that hath any {teal}possessions, or enjoyment{/teal}, of any part of the dominions of any government, doth thereby give his {teal}tacit consent{/teal}, and is as far forth {teal}obliged to obedience{/teal} to the laws of that government, {teal}during such enjoyment{/teal}, as any one under it; whether this his possession be of {teal}land{/teal}, to him and his heirs for ever, or a {teal}lodging only for a week{/teal}; or whether it be barely {teal}travelling freely on the highway{/teal}.{teal} »{/teal}
+    [Je dis à cela que tout homme qui a quelque possession ou jouissance d'une partie des domaines d'un gouvernement donne par là son consentement tacite et est, pour autant, obligé d'obéir aux lois de ce gouvernement pendant cette jouissance, comme quiconque y est soumis, qu'il possède une terre pour lui et ses héritiers à jamais, ou un logement pour une semaine seulement, ou qu'il ne fasse que voyager librement sur la grand-route.]
+
+    **La difficulté posée.** Pour le tacite : {amber}que regarder comme un consentement, et jusqu'où lie-t-il{/amber}, quand on n'en a rien exprimé ?
+
+    **La portée de la réponse.** Elle va {red}jusqu'à la simple présence{/red} sur le territoire d'un gouvernement, mais mesure l'obligation à la jouissance : elle dure autant qu'elle.
+  points:
+  - id: "sep-locke3-t119-p1"
+    sentence: "*Second Treatise*, §119 : « No body doubts but an ___ consent, of any man entering into any society, makes him a perfect member of that society »"
+    answer: "express"
+    alt: []
+    explanation: "Exprès."
+    citation: true
+  - id: "sep-locke3-t119-p2"
+    sentence: "*Second Treatise*, §119 : « an express consent, of any man entering into any society, makes him a ___ of that society »"
+    answer: "perfect member"
+    alt: []
+    explanation: "Un membre à part entière."
+    citation: true
+  - id: "sep-locke3-t119-p3"
+    sentence: "*Second Treatise*, §119 : « every man, that hath any ___, of any part of the dominions of any government »"
+    answer: "possessions, or enjoyment"
+    alt: []
+    explanation: "Possession ou jouissance."
+    citation: true
+  - id: "sep-locke3-t119-p4"
+    sentence: "*Second Treatise*, §119 : « doth thereby give his ___ »"
+    answer: "tacit consent"
+    alt: []
+    explanation: "Consentement tacite."
+    citation: true
+  - id: "sep-locke3-t119-p5"
+    sentence: "*Second Treatise*, §119 : « and is as far forth ___ to the laws of that government, during such enjoyment »"
+    answer: "obliged to obedience"
+    alt: []
+    explanation: "Obligé d'obéir."
+    citation: true
+  - id: "sep-locke3-t119-p6"
+    sentence: "*Second Treatise*, §119 : « and is as far forth obliged to obedience to the laws of that government, ___ »"
+    answer: "during such enjoyment"
+    alt: []
+    explanation: "Pendant cette jouissance."
+    citation: true
+  - id: "sep-locke3-t119-p7"
+    sentence: "*Second Treatise*, §119 : « whether this his possession be of ___, to him and his heirs for ever, or a lodging only for a week »"
+    answer: "land"
+    alt: []
+    explanation: "Une terre."
+    citation: true
+  - id: "sep-locke3-t119-p8"
+    sentence: "*Second Treatise*, §119 : « whether this his possession be of land, to him and his heirs for ever, or a ___ only for a week »"
+    answer: "lodging"
+    alt: []
+    explanation: "Un logement."
+    citation: true
+  - id: "sep-locke3-t119-p9"
+    sentence: "*Second Treatise*, §119 : « or whether it be barely ___ »"
+    answer: "travelling freely on the highway"
+    alt: []
+    explanation: "Voyager librement sur la grand-route."
+    citation: true
+  - id: "sep-locke3-t119-p10"
+    sentence: "« doth thereby give his tacit consent » (*Second Treatise*, ___)"
+    answer: "§119"
+    alt: ["119", "2.119"]
+    citation: true
+  - id: "sep-locke3-t119-p11"
+    sentence: "__La difficulté propre au consentement tacite__ est de savoir quoi regarder comme tel et jusqu'où il **___**."
+    answer: "lie"
+    alt: ["oblige", "binds"]
+    explanation: "*Second Treatise*, §119."
 - id: "sep-locke3-l2"
   title: "Peut-on consentir sans le savoir ? Simmons, Pitkin, Dunn"
   notes: |-
@@ -227,6 +397,93 @@ lessons:
     sentence: "__Au calcul de l'entrant, Grant ajoute un devoir de **___**__, puisque d'autres risquent aussi leur vie."
     answer: "réciprocité"
     alt: ["reciprocity"]
+- id: "sep-locke3-t124"
+  title: "Le texte : the great and chief end (§123-124)"
+  notes: |-
+    **Si l'homme est si libre dans l'état de nature, {coral}pourquoi s'en défaire{/coral} ? Parce que la jouissance de son droit y est très incertaine (*Second Treatise*, §123-124).**
+
+    {teal}« {/teal}Though in the state of nature he hath such a right, yet the {teal}enjoyment of it is very uncertain{/teal}, and constantly exposed to the invasion of others.{teal} »{/teal}
+    [Quoiqu'il ait ce droit dans l'état de nature, la jouissance en est très incertaine et constamment exposée aux empiètements d'autrui.]
+
+    {teal}« {/teal}He seeks out, and is willing to join in society with others, who are already united, or have a mind to unite, for the {teal}mutual preservation of their lives, liberties and estates{/teal}, which I call by the general name, {teal}property{/teal}.{teal} »{/teal}
+    [Il cherche et consent à se joindre en société avec d'autres, déjà unis ou ayant dessein de s'unir, pour la conservation mutuelle de leurs vies, libertés et biens, que j'appelle du nom général de propriété.]
+
+    {teal}« {/teal}The {teal}great and chief end{/teal}, therefore, of men's {teal}uniting into commonwealths{/teal}, and putting themselves under government, is the {teal}preservation of their property{/teal}.{teal} »{/teal}
+    [La grande et principale fin pour laquelle les hommes s'unissent en républiques et se mettent sous un gouvernement est donc la conservation de leur propriété.]
+
+    **La cause de l'insécurité.** Tous sont rois autant que lui, tous ses égaux, et la plupart observent mal l'équité et la justice.
+
+    **Ce qui manque d'abord.** {amber}Une loi établie, fixe et connue{/amber}, reçue par consentement commun comme mesure du juste : la loi de nature est claire, mais {coral}les hommes, partiaux par intérêt et ignorants faute de l'étudier, ne l'appliquent pas volontiers à leur propre cas{/coral}.
+  points:
+  - id: "sep-locke3-t124-p1"
+    sentence: "*Second Treatise*, §123 : « yet the enjoyment of it is very ___, and constantly exposed to the invasion of others »"
+    answer: "uncertain"
+    alt: []
+    explanation: "Très incertaine."
+    citation: true
+  - id: "sep-locke3-t124-p2"
+    sentence: "*Second Treatise*, §123 : « yet the enjoyment of it is very uncertain, and constantly exposed to the ___ of others »"
+    answer: "invasion"
+    alt: []
+    explanation: "Aux empiètements."
+    citation: true
+  - id: "sep-locke3-t124-p3"
+    sentence: "*Second Treatise*, §123 : « for the mutual preservation of their ___, which I call by the general name, property »"
+    answer: "lives, liberties and estates"
+    alt: []
+    explanation: "Vies, libertés et biens."
+    citation: true
+  - id: "sep-locke3-t124-p4"
+    sentence: "*Second Treatise*, §123 : « for the mutual preservation of their lives, liberties and estates, which I call by the general name, ___ »"
+    answer: "property"
+    alt: []
+    explanation: "Le nom général."
+    citation: true
+  - id: "sep-locke3-t124-p5"
+    sentence: "*Second Treatise*, §123 : « for the ___ of their lives, liberties and estates »"
+    answer: "mutual preservation"
+    alt: []
+    explanation: "La conservation mutuelle."
+    citation: true
+  - id: "sep-locke3-t124-p6"
+    sentence: "*Second Treatise*, §124 : « The ___, therefore, of men's uniting into commonwealths »"
+    answer: "great and chief end"
+    alt: []
+    explanation: "La grande et principale fin."
+    citation: true
+  - id: "sep-locke3-t124-p7"
+    sentence: "*Second Treatise*, §124 : « of men's uniting into ___, and putting themselves under government »"
+    answer: "commonwealths"
+    alt: []
+    explanation: "En républiques."
+    citation: true
+  - id: "sep-locke3-t124-p8"
+    sentence: "*Second Treatise*, §124 : « and putting themselves under government, is the ___ »"
+    answer: "preservation of their property"
+    alt: []
+    explanation: "La conservation de leur propriété."
+    citation: true
+  - id: "sep-locke3-t124-p9"
+    sentence: "*Second Treatise*, §124 : « The great and chief end, therefore, ___, is the preservation of their property »"
+    answer: "of men's uniting into commonwealths, and putting themselves under government"
+    alt: []
+    explanation: "S'unir et se mettre sous un gouvernement."
+    citation: true
+  - id: "sep-locke3-t124-p10"
+    sentence: "« The great and chief end, therefore, of men's uniting into commonwealths, and putting themselves under government, is the preservation of their property » (*Second Treatise*, ___)"
+    answer: "§124"
+    alt: ["124", "2.124"]
+    citation: true
+  - id: "sep-locke3-t124-p11"
+    sentence: "__La première chose qui manque à l'état de nature__ est une loi **établie, fixe et ___**."
+    answer: "connue"
+    alt: ["known"]
+    explanation: "*Second Treatise*, §124."
+  - id: "sep-locke3-t124-p12"
+    sentence: "__La loi de nature s'applique mal__ parce que les hommes, juges de leur propre cas, sont **___** par leur intérêt."
+    answer: "partiaux"
+    alt: ["biassed"]
+    explanation: "*Second Treatise*, §124."
 - id: "sep-locke3-l5"
   title: "Les fins du gouvernement : majorité, constitution, bien public"
   notes: |-
