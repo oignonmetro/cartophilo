@@ -105,7 +105,7 @@ l'épreuve :
     `sep-locke1` à `sep-locke5`, tiré de l'article de Tuckness dans la SEP et écrit avec
     `cours-sep` : pas de « (SEP) » dans le titre, concepts clefs et citations de Locke en
     anglais, avec une traduction proposée ; les leçons « Le texte », `…-tN`, donnent en entier
-    des passages du *Second Treatise*, copiés de marxists.org)
+    des passages du *Second Treatise* dans la leçon de l'édition Laslett)
   - Les sciences humaines
   - L'épistémologie
 - **La vie** : les sous-onglets de Plotin et Marx (Idées, Textes), le
