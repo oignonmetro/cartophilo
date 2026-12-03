@@ -468,11 +468,13 @@ const Blank = forwardRef<
           ? 'border-success text-success'
           : compared
             ? 'border-error text-ink'
-            : 'border-error text-error line-through'
+            : // Rien de saisi (« Je ne sais pas ») : le trou reste vide, sans
+              // trait barré, puisqu'il n'y a rien à barrer.
+              `border-error text-error ${value.trim() ? 'line-through' : ''}`
 
   return (
     <span ref={ref} className={`mx-1 box-decoration-clone border-b-4 px-2 ${tone}`}>
-      {compared ? <TypedAnswer typed={value.trim()} expected={compared} /> : value ? keepQuotes(value) : EMPTY_GAP}
+      {compared ? <TypedAnswer typed={value.trim()} expected={compared} /> : value.trim() ? keepQuotes(value) : EMPTY_GAP}
     </span>
   )
 })

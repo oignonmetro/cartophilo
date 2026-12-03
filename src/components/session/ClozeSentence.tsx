@@ -217,11 +217,12 @@ const Blank = forwardRef<HTMLSpanElement, { value: string; state: null | boolean
       ? 'border-ink-faint text-ink'
       : state
         ? 'border-success text-success'
-        : 'border-error text-error line-through'
+        : // Rien de saisi : le trou reste vide, il n'y a rien à barrer.
+          `border-error text-error ${value.trim() ? 'line-through' : ''}`
 
   return (
     <span ref={ref} className={`mx-1 box-decoration-clone border-b-4 px-2 ${tone}`}>
-      {value ? keepQuotes(value) : EMPTY_GAP}
+      {value.trim() ? keepQuotes(value) : EMPTY_GAP}
     </span>
   )
 })
