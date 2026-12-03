@@ -742,6 +742,44 @@ cartes-explication.
   découpage et l'ampleur du rappel.
 - **Sans demande**, le choisir d'après le texte, et le dire dans le compte
   rendu avec la part mesurée.
+#### Choisir le niveau
+
+Leçons des réglages demandés par l'utilisateur le 2026-12-03. Elles valent
+quand on choisit un niveau, qu'on en conseille un ou qu'on en rediscute.
+
+- **Le niveau suit la densité en phrases frappantes**, non l'importance du
+  texte ni sa difficulté. Un passage fait d'exemples, qui demande beaucoup
+  d'explication mais offre peu de formules, reste **sous 50 %** (*Éthique à
+  Nicomaque*, III, 7 : le malade, la pierre, les vices du corps). Ce qui
+  demande à être compris va dans le rappel et les cartes-explication.
+- **Un traité traduit et argumentatif plafonne d'ordinaire à 65 %**, même
+  bref et canonique : *Éthique à Nicomaque*, II, 1 à 65 % au plus, VIII, 1 à
+  50 % ; *Métaphysique*, Λ, 6 à 65 %, E, 1 à 55 % ; traité 5, 1 à 65 % au plus
+  malgré ses images.
+- **45 % environ** pour ce qui se résume ou se suit sans se réciter : la suite
+  technique de propositions (traité 34, 13-14), la liste et le récit
+  réglementé (*Phèdre*, le décret d'Adrastée et ses neuf destinées).
+- **55 à 60 %** pour un texte où quelques formules portent l'argument et le
+  reste les déplie (*Phèdre*, l'âme et la beauté ; *De l'âme*, III, 9-10 ;
+  *Lettre à Pythoclès* ; Kant sur le bonheur ; Rousseau, les bornes du
+  pouvoir souverain).
+- **Le niveau 4 est l'exception** : une page dont la lettre même est ce qu'on
+  cite (« les deux infinis » de Pascal, Montaigne sur la coutume, Rousseau sur
+  le droit du plus fort, la statue de Plotin, 1 [I, 6], 9, l'ouverture du
+  traité 6). Ne pas le conseiller pour un texte parce qu'il est court ou
+  célèbre, et ne pas baisser de soi-même celui qui l'a déjà.
+- Dans une liste, un exemple ou une anecdote, **des trous courts sur les
+  termes**, jamais la cascade jusqu'à la phrase entière.
+- Conseiller un niveau en **pourcentage visé**, avec ce qu'on garderait en
+  priorité.
+
+**Pour abaisser une unité** : dresser d'abord la liste des formules à garder ;
+retirer les cartes les plus longues qui en sortent, en laissant les trous
+courts sur les mots clefs ; garder la cascade entière des formules retenues,
+et au moins une carte par fragment ; vérifier qu'aucune carte longue restante
+n'a perdu ses cartes préparatoires ; mesurer, et dater le nouveau pourcentage
+dans l'en-tête du fichier.
+
 - La part vaut pour l'unité, **répartie selon la richesse** : une phrase
   célèbre ou une définition reçoit sa cascade complète même au niveau 1, une
   transition peut n'avoir aucune carte. Au niveau 4, chaque leçon atteint 90 %.
