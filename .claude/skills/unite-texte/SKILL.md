@@ -41,7 +41,7 @@ Ce qu'elles ont en commun, et qu'on reprend :
 
 - **Première introduction** : le texte situé (œuvre, traduction, ce qui le
   précède immédiatement), la progression en une phrase, puis le tableau
-  `Mouvement | Lieu | Ce qui s'y joue` et un piège (`n1863-i1`,
+  `Lieu | Ce qui s'y joue` et un piège (`n1863-i1`,
   `t34c13-i1`).
 - **Seconde introduction** : la question, la réponse qu'elle écarte, la
   thèse, la problématique, puis le tableau des difficultés avec la réponse du
@@ -470,21 +470,18 @@ suivent alors le commentaire (§ 6, « Tout le commentaire »).
 **Le plan du texte**, dans la première leçon d'introduction : deux ou trois
 phrases qui disent la progression, chaque groupe de lignes en gras avec son verbe
 (« **Les lignes 412b17-25 refont l'expérience sur l'œil** »), puis un tableau de
-structure `Mouvement | Lieu | Ce qui s'y joue`, sur le modèle de `traite2.yaml`
-(`cours-traite`, « Première leçon : le plan »). Une ligne par mouvement
-argumentatif ; un seul repère dans la colonne Lieu.
+structure à **deux colonnes**, `Lieu | Ce qui s'y joue`, sur le modèle de
+`kant-crp-espace-i1`. Une ligne par mouvement argumentatif ; un seul repère
+dans la colonne Lieu. Pas de colonne « Mouvement » (jugée en trop par
+l'utilisateur, 2026-12-03).
 
-- **Mouvement** nomme ce que fait l'auteur et sur quoi : « écarter les mauvaises
-  lectures de « potentiellement », puis distinguer la capacité de l'exercice ».
-  Jamais un verbe seul ni une suite de verbes sans objet (« préciser la
-  puissance, répartir, conclure », « poser », « montrer »), ni l'exemple employé
-  à la place du rôle (« la hache », « l'œil ») : c'est le tableau que
-  l'utilisateur a refusé sur `aristote-ame-vue-oeil`, parce qu'il ne disait pas
-  le rôle de chaque partie.
-- **Ce qui s'y joue** dit, en une phrase complète, la thèse établie et sa raison
-  (« la puissance de vivre suppose l'âme, ce qui exclut le cadavre et la
-  semence ») : on doit pouvoir suivre l'argument du texte en lisant cette seule
-  colonne.
+- **Lieu**, à gauche : le repère seul, dans une forme que le moteur reconnaît.
+- **Ce qui s'y joue**, à droite : tout ce qu'il faut savoir de ce lieu, en une
+  phrase complète : ce que fait l'auteur et sur quoi, la thèse établie et sa
+  raison (« la puissance de vivre suppose l'âme, ce qui exclut le cadavre et
+  la semence »). On doit pouvoir suivre l'argument du texte en lisant cette
+  seule colonne. Jamais un verbe sans objet (« poser », « montrer »), ni
+  l'exemple employé à la place du rôle (« la hache », « l'œil »).
 
 **Leçons de prolongement** : le plus souvent une ou deux, leur pendant à la fin de l'unité,
 après les paragraphes. Elles reçoivent ce que le commentaire développe *après*
@@ -663,7 +660,7 @@ chaque marque a une fonction. Les retouches de l'utilisateur sur
 **Paragraphe long, découpé en extraits** (une fiche linéaire qui explique
 extrait par extrait) : une seule leçon pour le paragraphe, dont le rappel
 s'ouvre sur une vue d'ensemble du mouvement (affichée avec le paragraphe
-entier : un tableau `Moment | Fragment | Ce qui s'y joue`, aux mêmes exigences
+entier : un tableau `Fragment | Ce qui s'y joue`, aux mêmes exigences
 que le plan du texte, § 3), puis une section par
 extrait, ouverte par `=== k Intitulé`, où k est le premier fragment de
 l'extrait : elle s'affiche juste avant ses cartes, avec le texte qu'elle

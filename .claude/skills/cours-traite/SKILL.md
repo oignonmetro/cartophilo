@@ -290,22 +290,19 @@ fin, la reposer sous forme de question, jamais sous forme de remarque.
 Une leçon par **mouvement du raisonnement**, dans l'ordre du texte, chacune
 d'un écran au plus (au-delà, couper) :
 
-- **Première leçon : le plan**, en tableau de structure (`Mouvement | Lieu |
-  Ce qui s'y joue`, un repère par case dans la colonne Lieu, trois lignes au
-  moins), précédé de deux ou trois phrases qui disent la progression ; la
-  première cite la question telle que Plotin la pose (« sommes-nous
-  immortels ? »). On voit l'ensemble avant le détail (choix de l'utilisateur
-  au traité 1). Modèle : `traite2.yaml` (retouches de l'utilisateur, commit
-  e5dbe3f).
+- **Première leçon : le plan**, en tableau de structure à deux colonnes
+  (`Lieu | Ce qui s'y joue`, un repère par case dans la colonne Lieu, trois
+  lignes au moins), précédé de deux ou trois phrases qui disent la
+  progression ; la première cite la question telle que Plotin la pose
+  (« sommes-nous immortels ? »). On voit l'ensemble avant le détail (choix de
+  l'utilisateur au traité 1). Pas de colonne « Mouvement » (jugée en trop,
+  2026-12-03).
   - Une ligne par **mouvement argumentatif**, pas par chapitre : un plan de
     dix moments est trop long (traité 6, ramené à cinq mouvements).
-  - « Mouvement » nomme ce que fait Plotin (« réfuter le matérialisme
-    (épicuriens et stoïciens) », « écarter les fausses définitions
-    incorporelles »).
-  - « Ce qui s'y joue » énonce **la thèse établie avec sa raison** (« une
-    réalité corporelle, étant divisible, passive et quantitative, est par
-    nature incapable de générer la vie, la sensation ou la pensée »), non
-    un simple thème.
+  - « Ce qui s'y joue » dit ce que fait Plotin et énonce **la thèse établie
+    avec sa raison** (« contre les matérialistes : une réalité corporelle,
+    étant divisible, passive et quantitative, est par nature incapable de
+    générer la vie, la sensation ou la pensée »), non un simple thème.
   - Un traité de beaucoup de chapitres reçoit, en plus du plan global, une
     **leçon de sous-repérage avant chaque mouvement** qui en compte plusieurs
     (traité 2 : chap. 2-8³, 8⁴-8⁵, 9-12, 13-15), même forme de tableau. Un

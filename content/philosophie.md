@@ -419,7 +419,9 @@ moments dans l'ordre (le repère ne se révèle qu'une fois le moment placé),
 puis en replaçant les repères, puis en écrivant un repère seul (« 126a »
 vaut « 126a-128e »). Pour qu'un plan serve ainsi, mettre les repères dans
 une colonne à part, un repère par case, sans autre texte ; trois lignes au
-moins ; un numéro d'étape (« 1 », « II ») n'est pas un repère. C'est la façon
+moins ; un numéro d'étape (« 1 », « II ») n'est pas un repère. Un plan n'a que **deux colonnes**, `Lieu | Ce qui s'y joue` : à gauche le
+repère, à droite ce qu'il faut savoir dessus, sans colonne « Mouvement » ou
+« Moment » à part (2026-12-03). C'est la façon
 la plus simple de donner à une unité classique ses exercices de repérage :
 le plan d'ensemble dans le premier rappel, puis, dans des leçons de
 repérage, le plan de chaque partie.
