@@ -1,6 +1,6 @@
 import { forwardRef, useEffect, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
-import { withFrenchQuotes } from '@/lib/frenchQuotes'
+import { EMPTY_GAP, keepQuotes, withFrenchQuotes } from '@/lib/frenchQuotes'
 import type { ClozeExercise } from '@/engine/exercises'
 import { normalizeForm } from '@/engine/exercises'
 import { Button } from '@/components/Button'
@@ -105,9 +105,9 @@ export function ClozeSentence({
       <div className="min-h-0 flex-1 overflow-y-auto md:flex md:flex-col md:justify-[safe_center]">
         <div className="card-3d flex flex-col items-center gap-3 px-5 py-6 text-center md:gap-4 md:px-10 md:py-12">
           <p className={`${textSize} ${sentenceTextSizeMd(textSize)} leading-relaxed font-bold`}>
-            {sentence.before}
+            {keepQuotes(sentence.before)}
             <Blank ref={blank} value={value} state={checked} />
-            {sentence.after}
+            {keepQuotes(sentence.after)}
           </p>
           {vocab.example && <p className="text-sm text-ink-soft">{vocab.example.translation}</p>}
         </div>
@@ -220,8 +220,8 @@ const Blank = forwardRef<HTMLSpanElement, { value: string; state: null | boolean
         : 'border-error text-error line-through'
 
   return (
-    <span ref={ref} className={`mx-1 inline-block min-w-24 border-b-4 px-2 text-center align-baseline ${tone}`}>
-      {value || ' '}
+    <span ref={ref} className={`mx-1 box-decoration-clone border-b-4 px-2 ${tone}`}>
+      {value ? keepQuotes(value) : EMPTY_GAP}
     </span>
   )
 })

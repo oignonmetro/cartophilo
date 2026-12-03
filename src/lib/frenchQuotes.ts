@@ -5,6 +5,9 @@
  * juste.
  */
 
+/** Contenu d'un trou vide : des espaces insécables, qui lui donnent sa largeur sans en faire un bloc. */
+export const EMPTY_GAP = '\u00a0'.repeat(14)
+
 const OTHER_QUOTES = /["“”„]/
 
 function opensQuote(before: string): boolean {
@@ -62,4 +65,17 @@ export function unifyQuotes(text: string): string {
     .replace(/\s/g, ' ')
     .replace(/« */g, '« ')
     .replace(/ *»/g, ' »')
+}
+
+/** Les espaces déjà écrites à l'intérieur des guillemets, rendues insécables : la longueur ne change pas. */
+export function glueQuotes(text: string): string {
+  return text.replace(/« /g, '«\u00a0').replace(/ »/g, '\u00a0»')
+}
+
+/**
+ * Texte à afficher : une espace insécable à l'intérieur de chaque guillemet,
+ * ajoutée au besoin, pour qu'aucun ne reste seul au bord d'une ligne.
+ */
+export function keepQuotes(text: string): string {
+  return text.replace(/«(?: +|(?![\s]))/g, '«\u00a0').replace(/(?: +|(?<![\s]))»/g, '\u00a0»')
 }

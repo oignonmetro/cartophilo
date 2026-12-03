@@ -1,6 +1,6 @@
 import { forwardRef, useEffect, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
-import { withFrenchQuotes } from '@/lib/frenchQuotes'
+import { EMPTY_GAP, keepQuotes, withFrenchQuotes } from '@/lib/frenchQuotes'
 import type { GrammarGapExercise } from '@/engine/exercises'
 import { matchesAnswer, splitGaps, typedGaps } from '@/engine/exercises'
 import type { Rating } from '@/engine/srs'
@@ -471,8 +471,8 @@ const Blank = forwardRef<
             : 'border-error text-error line-through'
 
   return (
-    <span ref={ref} className={`mx-1 inline-block min-w-28 border-b-4 px-2 text-center align-baseline ${tone}`}>
-      {compared ? <TypedAnswer typed={value.trim()} expected={compared} /> : value || ' '}
+    <span ref={ref} className={`mx-1 box-decoration-clone border-b-4 px-2 ${tone}`}>
+      {compared ? <TypedAnswer typed={value.trim()} expected={compared} /> : value ? keepQuotes(value) : EMPTY_GAP}
     </span>
   )
 })

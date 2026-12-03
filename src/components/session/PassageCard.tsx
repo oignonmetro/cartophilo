@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
-import { withFrenchQuotes } from '@/lib/frenchQuotes'
+import { EMPTY_GAP, keepQuotes, withFrenchQuotes } from '@/lib/frenchQuotes'
 import type { PassageExercise } from '@/engine/exercises'
 import { matchesAnswer, splitGaps } from '@/engine/exercises'
 import type { Rating } from '@/engine/srs'
@@ -314,8 +314,8 @@ function Fill({
         ? 'border-success text-success'
         : 'border-teal text-teal-deep'
   return (
-    <span className={`mx-0.5 inline border-b-4 px-1 font-extrabold ${tone}`}>
-      {!shown ? ' '.repeat(14) : typed === undefined ? text : <TypedAnswer typed={typed} expected={expected} />}
+    <span className={`mx-0.5 box-decoration-clone border-b-4 px-1 font-extrabold ${tone}`}>
+      {!shown ? EMPTY_GAP : typed === undefined ? keepQuotes(text) : <TypedAnswer typed={typed} expected={expected} />}
     </span>
   )
 }

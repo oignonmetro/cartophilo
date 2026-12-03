@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react'
 import { motion } from 'framer-motion'
-import { unifyQuotes, withFrenchQuotes } from '@/lib/frenchQuotes'
+import { glueQuotes, unifyQuotes, withFrenchQuotes } from '@/lib/frenchQuotes'
 import { diffAnswer } from '@/engine/answerDiff'
 import { learningLanguage } from '@/lib/speech'
 import { useProgress } from '@/store/progressStore'
@@ -60,8 +60,11 @@ export function CorrectionGap({
 }) {
   const targeted = useProgress((state) => state.targetedCorrection)
   const at = targeted ? divergenceAt(typed, expected) : 0
-  const prefix = expected.slice(0, at)
-  const hole = expected.slice(at)
+  // Affichées, les espaces des guillemets ne se coupent pas ; la longueur, donc
+  // `at`, reste la même.
+  const shown = glueQuotes(expected)
+  const prefix = shown.slice(0, at)
+  const hole = shown.slice(at)
   const [value, setValue] = useState('')
   const [resolved, setResolved] = useState(false)
   const [shake, setShake] = useState(false)
@@ -124,7 +127,7 @@ export function CorrectionGap({
   }
 
   // Rien à comparer quand rien n'a été tapé (« Je ne sais pas »).
-  const diff = compare && typed.trim() ? diffAnswer(typed, expected) : null
+  const diff = compare && typed.trim() ? diffAnswer(typed, shown) : null
 
   return (
     <div className="flex w-full min-w-0 flex-col items-center gap-2 text-center">
