@@ -1,6 +1,9 @@
 # Unité de texte (voir content/textes.md) : Spinoza, Éthique, III, propositions 4 à 9,
 # traduction Ch. Appuhn (édition GF fournie par l'utilisateur).
-# Découpage seul : rappels et cartes à écrire.
+# Remplie le 2026-12-03 : profondeur normale, citations à 30 % environ.
+# Commentaire : P. Macherey, Introduction à l'Éthique, III, ch. 1 ; R. J. Delahunty ;
+# C. Ramond, Dictionnaire Spinoza ; notebook « Spinoza » ; renvois vérifiés dans
+# l'Éthique, trad. Appuhn.
 
 id: "spinoza-conatus"
 title: "L'effort pour persévérer dans son être"
@@ -10,9 +13,145 @@ color: "coral"
 group: "Spinoza : l'Éthique"
 depth: "normale"
 lessons:
+- id: "spinoza-conatus-i1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Ces six propositions ouvrent** {coral}la théorie de l'effort{/coral} **dans la troisième partie de l'*Éthique*, « De l'origine et de la nature des affections ».** Le texte est cité dans la traduction de {sky}Charles Appuhn{/sky}.
+
+    **Qu'est-ce qui précède ?** Les propositions 1 à 3 ont montré que notre Âme est {violet}active{/violet} en tant qu'elle a des idées adéquates et {violet}passive{/violet} en tant qu'elle en a d'inadéquates, et que le Corps et l'Âme ne se déterminent pas l'un l'autre. Reste à savoir {amber}quelle force{/amber} se déploie dans ces actions et ces passions.
+
+    ? Idée adéquate : une idée qui a, considérée en elle-même, {violet}tous les caractères intrinsèques d'une idée vraie{/violet}. Une idée {violet}inadéquate{/violet} est mutilée et confuse.
+
+    **Pourquoi quitter l'Âme à la proposition 4 ?** __Les propositions 4 à 8 ne parlent plus de l'homme, mais d'une « chose » quelconque.__ {sky}Pierre Macherey{/sky} le souligne : les problèmes de l'affectivité sont mis entre parenthèses, et l'Âme ne revient qu'à la proposition 9.
+
+    | Lieu | Ce qui s'y joue |
+    | propositions 4 et 5 | Écarter toute destruction venue du dedans. Une chose n'est détruite que du dehors, et ce qui peut la détruire ne peut loger avec elle dans le même sujet. |
+    | propositions 6 à 8 | Poser l'effort positif. Chaque chose s'efforce de persévérer dans son être, cet effort est son essence actuelle et il n'enveloppe aucun terme. |
+    | proposition 9 | Revenir à l'Âme. Elle fait cet effort avec ses idées claires comme avec ses idées confuses, et elle en a conscience. |
+    | scolie de la proposition 9 | Nommer l'effort. Volonté, appétit et désir en sont les noms, et le jugement du bien en dérive. |
+
+    **Où mène le texte ?** Il fournit à toute la vie affective sa source. Le scolie de la proposition 11 en tire la {violet}joie{/violet} et la {violet}tristesse{/violet}, qui forment avec le désir les trois affections primitives ; la quatrième partie fera de l'effort {coral}le fondement de la vertu{/coral}.
+
+    ! Les propositions 4 à 8 ne sont pas {red}une psychologie{/red} ni même une théorie réservée aux vivants : elles valent de {green}toute chose{/green}.
+  passage:
+    label: "Introduction"
+  points:
+  - id: "spinoza-conatus-i1-x1"
+    sentence: "Les propositions 4 à 9 appartiennent à la **___ partie** de l'*Éthique*, « De l'origine et de la nature des affections »."
+    answer: "troisième"
+    alt: ["3e"]
+  - id: "spinoza-conatus-i1-x2"
+    sentence: "Selon III, 1 et 3, l'Âme est active en tant qu'elle a des **idées ___**, passive en tant qu'elle a des idées inadéquates."
+    answer: "adéquates"
+    alt: []
+  - id: "spinoza-conatus-i1-x3"
+    sentence: "De la proposition 4 à la proposition 8, le texte ne parle plus de l'homme mais d'une **___** quelconque."
+    answer: "chose"
+    alt: []
+  - id: "spinoza-conatus-i1-x4"
+    sentence: "Les propositions 4 et 5 écartent toute destruction qui viendrait __du ___ de la chose.__"
+    answer: "dedans"
+    alt: []
+  - id: "spinoza-conatus-i1-x5"
+    sentence: "Les propositions 6 à 8 établissent positivement l'**___** de chaque chose pour persévérer dans son être."
+    answer: "effort"
+    alt: []
+  - id: "spinoza-conatus-i1-x6"
+    sentence: "La proposition ___ **revient à l'Âme** et à la conscience qu'elle a de son effort."
+    answer: "9"
+    alt: ["neuf"]
+  - id: "spinoza-conatus-i1-x7"
+    sentence: "Avec le désir, la **joie** et la ___ forment les trois affections primitives, tirées du scolie de III, 11."
+    answer: "tristesse"
+    alt: []
+  - id: "spinoza-conatus-i1-x8"
+    sentence: "La quatrième partie fera de l'effort pour se conserver le __fondement de la ___.__"
+    answer: "vertu"
+    alt: []
+- id: "spinoza-conatus-i2"
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **Le texte se demande ce qui fait qu'une chose, une fois qu'elle existe, {coral}continue d'exister{/coral}, et d'où viennent en nous les élans que nous appelons vouloir et désirer.**
+
+    {coral}**Chaque chose s'efforce, autant qu'il est en elle, de persévérer dans son être ; cet effort est son essence même, et en l'homme conscient il se nomme désir, qui précède tout jugement sur le bien.**{/coral}
+
+    __Or la première partie a établi que « l'essence des choses produites par Dieu n'enveloppe pas l'existence » (I, 24). Comment une chose qui ne tient pas d'elle-même son existence peut-elle tendre par elle-même à exister, sans se suffire comme la substance, sans rester inerte comme une pierre posée, et sans viser un but ?__ Il faut une puissance qui soit bien la sienne, quoiqu'elle l'ait reçue, et qui puisse être vaincue sans jamais se contredire.
+
+    **Quelles réponses le texte écarte-t-il ?** Qu'un être porterait en lui {red}de quoi se détruire{/red} ; que l'effort serait {red}une faculté ajoutée{/red} à une essence déjà complète ; que nous désirerions les choses {red}parce que nous les jugeons bonnes{/red}.
+
+    | Difficulté | Où elle se trouve | Réponse du texte |
+    | des êtres semblent se détruire eux-mêmes | proposition 4 | rien dans la définition d'une chose ne la nie : la destruction vient du dehors |
+    | ne pas se détruire n'est pas encore résister | proposition 6 | la chose exprime la puissance de Dieu, et s'oppose donc à ce qui ôterait son existence |
+    | tout ce qui vit finit par mourir | proposition 8 | l'effort n'enveloppe aucun terme ; la fin vient d'une cause extérieure |
+    | l'erreur et la confusion semblent nous affaiblir | proposition 9 | les idées confuses sont aussi portées par l'effort |
+    | nous croyons désirer ce qui est bon | scolie | le jugement du bien suit le désir |
+
+    **En quoi le texte traite-t-il de la vie ?**
+
+    | Ce que le texte dit | Ce qui en suit pour la vie |
+    | rien ne se détruit que du dehors | la mort n'est pas inscrite dans la nature du vivant |
+    | chaque chose s'efforce de persévérer | l'effort de vivre n'est pas propre au vivant : il vaut de tout ce qui est |
+    | l'effort est l'essence actuelle | vivre n'est pas un état auquel s'ajouterait un instinct de conservation |
+    | le Désir est l'appétit conscient | la vie humaine est désir avant d'être choix |
+
+    ! Persévérer dans son être n'est pas {red}survivre à tout prix{/red} : c'est affirmer {green}ce que sa nature fait être{/green}.
+  passage:
+    label: "Introduction"
+  points:
+  - id: "spinoza-conatus-i2-x1"
+    sentence: "Le texte se demande ce qui fait qu'une chose, une fois qu'elle existe, **___ d'exister**."
+    answer: "continue"
+    alt: []
+  - id: "spinoza-conatus-i2-x2"
+    sentence: "Selon I, 24, l'essence des choses produites par Dieu __n'enveloppe pas l'___.__"
+    answer: "existence"
+    alt: []
+  - id: "spinoza-conatus-i2-x3"
+    sentence: "La thèse : l'effort pour persévérer dans son être est l'**___** même de chaque chose."
+    answer: "essence"
+    alt: []
+  - id: "spinoza-conatus-i2-x4"
+    sentence: "La problématique : comment une chose qui ne tient pas d'elle-même son existence peut-elle __tendre par elle-même à exister, sans viser un__ ___ ?"
+    answer: "but"
+    alt: ["fin"]
+  - id: "spinoza-conatus-i2-x5"
+    sentence: "Le texte écarte que nous désirions les choses parce que nous les **___** bonnes."
+    answer: "jugeons"
+    alt: []
+  - id: "spinoza-conatus-i2-x6"
+    sentence: "Pour la vie, la proposition 4 implique que la ___ **n'est pas inscrite** dans la nature du vivant."
+    answer: "mort"
+    alt: []
+  - id: "spinoza-conatus-i2-x7"
+    sentence: "L'effort de persévérer n'est pas propre au vivant : il vaut de __toute ___.__"
+    answer: "chose"
+    alt: []
+  - id: "spinoza-conatus-i2-x8"
+    sentence: "Persévérer dans son être, ce n'est pas survivre à tout prix, mais affirmer ce que sa **___** fait être."
+    answer: "nature"
+    alt: []
 - id: "spinoza-conatus-p1"
   title: "Rien ne se détruit de soi"
-  notes: ""
+  notes: |-
+    **La proposition 4 pose que {coral}toute destruction vient du dehors{/coral} : pour la vie, aucune mort ne suit de la seule nature de ce qui vit.**
+
+    ? Chose : le mot vaut de {violet}tout ce qui existe{/violet} de façon singulière, une pierre, un animal, un homme, une idée.
+
+    **Pourquoi commencer par une négation ?** Parce qu'avant d'attribuer aux choses un effort pour durer, il faut {amber}déblayer l'hypothèse contraire{/amber} : qu'elles travailleraient à leur propre perte.
+
+    **Pourquoi « évidente par elle-même » ?** __La proposition n'a besoin d'aucune proposition antérieure : il suffit de savoir ce qu'est une définition.__
+
+    ? Définition : l'énoncé qui explique {violet}l'essence{/violet} d'une chose, ce sans quoi elle ne peut ni être ni être conçue.
+
+    **Pourquoi « affirme, mais ne nie pas » ?** Définir, c'est dire ce qu'une chose est. Une définition qui contiendrait ce qui supprime la chose définie {red}ne définirait rien{/red}. Les deux verbes qui suivent, {violet}poser{/violet} et {violet}ôter{/violet}, redisent la même opposition du côté de la chose.
+
+    **Pourquoi « aussi longtemps » que nous regardons la chose seule ?** Cette réserve fait toute la portée de la thèse. __Spinoza ne dit pas que la chose est indestructible__ : il dit qu'{green}en elle{/green} on ne trouvera rien qui la détruise. Dehors, tout peut le faire.
+
+    **Peut-on passer de l'essence à l'existence ?** La démonstration parle de l'essence, la proposition 6 parlera de ce qui {amber}ôte l'existence{/amber}. {sky}Macherey{/sky} voit là un pas qui ne va pas de lui-même : l'essence d'une chose finie n'enveloppe pas son existence, mais elle n'enveloppe pas non plus sa non-existence.
+
+    **Et le suicide ?** Il semble réfuter la proposition. La quatrième partie répond : {teal}« personne donc n'omet d'appéter ce qui lui est utile ou de conserver son être, sinon vaincu par des causes extérieures et contraires à sa nature »{/teal} (IV, 20, scolie). {yellow}Sénèque s'ouvrant les veines{/yellow} cède à l'ordre d'un tyran.
+
+    ! La proposition ne dit pas que {red}rien ne meurt{/red}, mais que rien ne meurt {green}de sa seule essence{/green}.
   passage:
     label: "Proposition 4"
     part: "Rien ne se détruit de soi"
@@ -22,10 +161,83 @@ lessons:
       *Démonstration*
 
       Cette proposition est évidente par elle-même, car la définition d'une chose quelconque affirme, mais ne nie pas l'essence de cette chose ; autrement dit, elle pose, mais n'ôte pas l'essence de la chose. Aussi longtemps donc que nous avons égard seulement à la chose elle-même et non à des causes extérieures, nous ne pourrons rien trouver en elle qui la puisse détruire. C. Q. F. D.
-  points: []
+  points:
+  - id: "spinoza-conatus-p1-c1"
+    sentence: "« Nulle chose ne peut être détruite sinon ___. »"
+    answer: "par une cause extérieure"
+    alt: []
+  - id: "spinoza-conatus-p1-c2"
+    sentence: "« ___ sinon par une cause extérieure. »"
+    answer: "Nulle chose ne peut être détruite"
+    alt: []
+  - id: "spinoza-conatus-p1-c3"
+    sentence: "« ___. »"
+    answer: "Nulle chose ne peut être détruite sinon par une cause extérieure"
+    alt: []
+  - id: "spinoza-conatus-p1-c4"
+    sentence: "« Cette proposition est ___, car la définition d'une chose quelconque affirme, mais ne nie pas l'essence de cette chose ; autrement dit, elle pose, mais n'ôte pas l'essence de la chose. »"
+    answer: "évidente par elle-même"
+    alt: []
+  - id: "spinoza-conatus-p1-c5"
+    sentence: "« Cette proposition est évidente par elle-même, car la définition d'une chose quelconque ___ l'essence de cette chose ; autrement dit, elle pose, mais n'ôte pas l'essence de la chose. »"
+    answer: "affirme, mais ne nie pas"
+    alt: []
+  - id: "spinoza-conatus-p1-c6"
+    sentence: "« Cette proposition est évidente par elle-même, car la définition d'une chose quelconque affirme, mais ne nie pas l'essence de cette chose ; autrement dit, elle ___ l'essence de la chose. »"
+    answer: "pose, mais n'ôte pas"
+    alt: []
+  - id: "spinoza-conatus-p1-x1"
+    sentence: "La proposition 4 situe toute destruction d'une chose __hors d'elle, dans une cause ___.__"
+    answer: "extérieure"
+    alt: []
+  - id: "spinoza-conatus-p1-x2"
+    sentence: "La proposition 4 est évidente par elle-même parce qu'il suffit de considérer ce qu'est une **___**."
+    answer: "définition"
+    alt: []
+  - id: "spinoza-conatus-p1-x3"
+    sentence: "Une définition qui contiendrait ce qui supprime la chose définie ne ___ rien."
+    answer: "définirait"
+    alt: ["définit"]
+  - id: "spinoza-conatus-p1-x4"
+    sentence: "La thèse vaut tant que l'on regarde la chose seule, et non les **___ extérieures**."
+    answer: "causes"
+    alt: []
+  - id: "spinoza-conatus-p1-x5"
+    sentence: "Spinoza ne dit pas que la chose est indestructible, mais qu'on ne trouvera rien __en ___ qui la détruise.__"
+    answer: "elle"
+    alt: []
+  - id: "spinoza-conatus-p1-x6"
+    sentence: "Pour Macherey, l'essence d'une chose finie n'enveloppe pas son existence, mais pas davantage sa ___."
+    answer: "non-existence"
+    alt: ["non existence"]
+  - id: "spinoza-conatus-p1-x7"
+    sentence: "Selon IV, 20, scolie, celui qui néglige de conserver son être est **___** par des causes extérieures."
+    answer: "vaincu"
+    alt: []
+  - id: "spinoza-conatus-p1-x8"
+    sentence: "Contraint par l'ordre d'un tyran à s'ouvrir les veines, ___ illustre une mort volontaire venue du dehors."
+    answer: "Sénèque"
+    alt: []
 - id: "spinoza-conatus-p2"
   title: "Les natures contraires"
-  notes: ""
+  notes: |-
+    **La proposition 5 en tire que {coral}ce qui peut détruire une chose ne peut pas loger avec elle dans un même sujet{/coral} : un vivant n'est pas composé durablement de ce qui le tue.**
+
+    ? Nature contraire : deux choses sont contraires {violet}en tant que l'une peut détruire l'autre{/violet}. La contrariété se définit par cet effet, non par une différence de qualités.
+
+    ? Sujet : ici, {violet}ce en quoi les choses sont{/violet} et qui les porte ensemble. Il ne s'agit pas d'un moi ni d'une conscience.
+
+    **Pourquoi « c'est-à-dire » ?** Il traduit une relation entre deux choses, détruire, en une impossibilité de lieu : {amber}ne pas pouvoir être dans le même sujet{/amber}.
+
+    **Pourquoi « dans la mesure où » ?** Parce que la contrariété admet {coral}des degrés{/coral} : deux choses s'excluent pour autant que l'une peut détruire l'autre, et pour le reste elles peuvent s'accorder. {sky}Macherey{/sky} insiste sur cette gradation, que la quatrième partie exploitera pour définir le mauvais.
+
+    **Comment la démonstration procède-t-elle ?** __Par l'absurde.__ Supposons les deux choses réunies dans un sujet : ce sujet contiendrait {red}de quoi se détruire{/red}, ce que la proposition 4 interdit. Donc elles ne peuvent y être ensemble.
+
+    **Un exemple.** {yellow}Un poison absorbé{/yellow} est dans le corps au sens du lieu, mais il ne fait pas partie de sa nature : pour autant qu'il le détruit, il lui reste étranger et le corps lui résiste.
+
+    **Que gagne-t-on ?** La proposition 4 disait seulement qu'une chose ne se détruit pas. On sait désormais qu'elle ne peut {green}rien accueillir{/green} en elle qui la détruise : la négation passe entre les choses, non dans une chose. {sky}Macherey{/sky} rappelle que {sky}Hegel{/sky} reprochera à Spinoza de n'avoir pas rendu justice au négatif.
+
+    ! La proposition ne nie pas {red}les conflits en l'homme{/red} : elle impose de les comprendre par l'action en lui de {green}causes contraires{/green}.
   passage:
     label: "Proposition 5"
     part: "Les natures contraires"
@@ -35,10 +247,67 @@ lessons:
       *Démonstration*
 
       Si elles pouvaient en effet s'accorder entre elles ou être en même temps dans le même sujet, quelque chose pourrait être donné dans ce sujet qui eût le pouvoir de le détruire, ce qui (Prop. préc.) est absurde. Donc des choses, etc. C. Q. F. D.
-  points: []
+  points:
+  - id: "spinoza-conatus-p2-c1"
+    sentence: "« Des choses sont ___, c'est-à-dire ne peuvent être dans le même sujet, dans la mesure où l'une peut détruire l'autre. »"
+    answer: "d'une nature contraire"
+    alt: []
+  - id: "spinoza-conatus-p2-c2"
+    sentence: "« Des choses sont d'une nature contraire, c'est-à-dire ___, dans la mesure où l'une peut détruire l'autre. »"
+    answer: "ne peuvent être dans le même sujet"
+    alt: []
+  - id: "spinoza-conatus-p2-c3"
+    sentence: "« Des choses sont d'une nature contraire, c'est-à-dire ne peuvent être dans le même sujet, ___. »"
+    answer: "dans la mesure où l'une peut détruire l'autre"
+    alt: []
+  - id: "spinoza-conatus-p2-x1"
+    sentence: "Deux choses sont de nature contraire pour autant que l'une peut ___ **l'autre**."
+    answer: "détruire"
+    alt: []
+  - id: "spinoza-conatus-p2-x2"
+    sentence: "La proposition 5 traduit la contrariété en l'impossibilité d'être dans un **même ___**."
+    answer: "sujet"
+    alt: []
+  - id: "spinoza-conatus-p2-x3"
+    sentence: "Les mots « dans la mesure où » font de la contrariété une relation qui admet des ___."
+    answer: "degrés"
+    alt: []
+  - id: "spinoza-conatus-p2-x4"
+    sentence: "La démonstration de la proposition 5 procède **par l'___**, en s'appuyant sur la proposition 4."
+    answer: "absurde"
+    alt: []
+  - id: "spinoza-conatus-p2-x5"
+    sentence: "Un sujet qui réunirait deux choses contraires contiendrait __de quoi se ___.__"
+    answer: "détruire"
+    alt: []
+  - id: "spinoza-conatus-p2-x6"
+    sentence: "La proposition 5 place la négation **___** les choses, non à l'intérieur d'une chose."
+    answer: "entre"
+    alt: []
+  - id: "spinoza-conatus-p2-x7"
+    sentence: "Macherey rappelle que ___ reprochera à Spinoza de n'avoir pas rendu justice au négatif."
+    answer: "Hegel"
+    alt: []
 - id: "spinoza-conatus-p3"
   title: "L'effort pour persévérer dans son être"
-  notes: ""
+  notes: |-
+    **La proposition 6 énonce la thèse positive : {coral}chaque chose s'efforce de persévérer dans son être{/coral}. L'élan de vivre y apparaît comme un cas d'une puissance présente en tout ce qui est.**
+
+    ? Effort : le verbe latin {blue}*conari*{/blue} dit une poussée, un élan engagé. Il ne suppose {violet}ni conscience, ni but représenté, ni peine{/violet}. Le substantif {blue}*conatus*{/blue} le nomme.
+
+    **Pourquoi « chaque chose » ?** __Parce que rien n'est excepté__ : l'homme ne tient pas son effort d'un privilège qui le séparerait de la nature.
+
+    **Pourquoi « autant qu'il est en elle » ?** Les mots disent deux choses à la fois. L'effort est considéré {green}à partir de la chose seule{/green}, abstraction faite des causes extérieures ; et il a {amber}la mesure de sa puissance{/amber}, finie. {sky}Descartes{/sky} usait de la formule {blue}*quantum in se est*{/blue} pour l'inertie des corps.
+
+    **Pourquoi « persévérer dans son être » ?** Il ne s'agit pas de durer sous n'importe quelle forme : l'être en question est {coral}ce que la chose est{/coral}. Changer de nature, ce serait déjà périr.
+
+    ? Mode : une {violet}affection de la substance{/violet}, ce qui est en autre chose et se conçoit par elle. Les choses singulières sont des modes.
+
+    **Pourquoi remonter à Dieu ?** Pour fournir à l'effort {amber}sa force{/amber}. Le corollaire de I, 25 fait de chaque chose singulière une expression des attributs de Dieu ; or {teal}« la puissance de Dieu est son essence même »{/teal} (I, 34). Exprimer Dieu, c'est donc exprimer une puissance.
+
+    **Pourquoi « d'une manière certaine et déterminée » ?** La chose n'a pas la puissance infinie, mais {violet}une part déterminée{/violet} de cette puissance. {yellow}Un chêne n'exprime pas Dieu comme un homme{/yellow}.
+
+    ! L'effort n'est pas {red}une finalité{/red} : la chose ne vise pas sa conservation comme un but, {green}elle l'affirme{/green}.
   passage:
     label: "Proposition 6"
     part: "L'effort pour persévérer dans son être"
@@ -47,11 +316,138 @@ lessons:
 
       *Démonstration*
 
-      Les choses singulières en effet sont des modes par où les attributs de Dieu s'expriment d'une manière certaine et déterminée (Coroll. de la Prop. 25, p. I), c'est-à-dire (Prop. 34, p. I) des choses qui expriment la puissance de Dieu, par laquelle il est et agit, d'une manière certaine et déterminée ; et aucune chose n'a rien en elle par quoi elle puisse être détruite, c'est-à-dire qui ôte son existence (Prop. 4) ; mais, au contraire, elle est opposée à tout ce qui peut ôter son existence (Prop. préc.) ; et ainsi, autant qu'elle peut et qu'il est en elle, elle s'efforce de persévérer dans son être. C. Q. F. D.
-  points: []
+      Les choses singulières en effet sont des modes par où les attributs de Dieu s'expriment d'une manière certaine et déterminée (Coroll. de la Prop. 25, p. I), c'est-à-dire (Prop. 34, p. I) des choses qui expriment la puissance de Dieu, par laquelle il est et agit, d'une manière certaine et déterminée ;
+  points:
+  - id: "spinoza-conatus-p3-c1"
+    sentence: "« Chaque chose, ___, s'efforce de persévérer dans son être. »"
+    answer: "autant qu'il est en elle"
+    alt: []
+  - id: "spinoza-conatus-p3-c2"
+    sentence: "« Chaque chose, autant qu'il est en elle, ___. »"
+    answer: "s'efforce de persévérer dans son être"
+    alt: []
+  - id: "spinoza-conatus-p3-c3"
+    sentence: "« ___. »"
+    answer: "Chaque chose, autant qu'il est en elle, s'efforce de persévérer dans son être"
+    alt: []
+  - id: "spinoza-conatus-p3-c4"
+    sentence: "« Les choses singulières en effet sont ___ par où les attributs de Dieu s'expriment d'une manière certaine et déterminée (Coroll. de la Prop. 25, p. I), c'est-à-dire (Prop. 34, p. I) des choses qui expriment la puissance de Dieu, par laquelle il est et agit, d'une manière certaine et déterminée ; »"
+    answer: "des modes"
+    alt: []
+  - id: "spinoza-conatus-p3-c5"
+    sentence: "« Les choses singulières en effet sont des modes par où les attributs de Dieu s'expriment d'une manière certaine et déterminée (Coroll. de la Prop. 25, p. I), c'est-à-dire (Prop. 34, p. I) des choses qui ___, par laquelle il est et agit, d'une manière certaine et déterminée ; »"
+    answer: "expriment la puissance de Dieu"
+    alt: []
+  - id: "spinoza-conatus-p3-x1"
+    sentence: "Le verbe latin ___ désigne une poussée qui ne suppose ni conscience ni but représenté."
+    answer: "conari"
+    alt: ["conor"]
+  - id: "spinoza-conatus-p3-x2"
+    sentence: "L'effort de la proposition 6 vaut de **___ chose**, et non de l'homme ou du vivant seuls."
+    answer: "chaque"
+    alt: ["toute"]
+  - id: "spinoza-conatus-p3-x3"
+    sentence: "« Autant qu'il est en elle » considère la chose **abstraction faite des causes ___**."
+    answer: "extérieures"
+    alt: []
+  - id: "spinoza-conatus-p3-x4"
+    sentence: "La même formule donne à l'effort la mesure de la **___** de la chose, qui est finie."
+    answer: "puissance"
+    alt: []
+  - id: "spinoza-conatus-p3-x5"
+    sentence: "Chez Descartes, la formule *quantum in se est* servait à énoncer l'___ des corps."
+    answer: "inertie"
+    alt: []
+  - id: "spinoza-conatus-p3-x6"
+    sentence: "Les choses singulières sont des **___** par lesquels s'expriment les attributs de Dieu."
+    answer: "modes"
+    alt: []
+  - id: "spinoza-conatus-p3-x7"
+    sentence: "Selon I, 34, la puissance de Dieu est son ___ **même**."
+    answer: "essence"
+    alt: []
+  - id: "spinoza-conatus-p3-x8"
+    sentence: "La chose finie n'a qu'une part __certaine et ___ de la puissance de Dieu.__"
+    answer: "déterminée"
+    alt: []
+- id: "spinoza-conatus-p3b"
+  title: "De la puissance à la résistance"
+  notes: |-
+    **La démonstration s'achève : {coral}puissante et sans négation interne, la chose s'oppose à ce qui lui ôterait l'existence{/coral}. Vivre, en ce sens, c'est déjà résister.**
+
+    **Qu'apportent les deux propositions précédentes ?** La proposition 4 donne qu'{violet}aucune chose n'a rien en elle{/violet} qui la détruise ; la proposition 5, qu'elle est {violet}opposée{/violet} à tout ce qui peut la détruire.
+
+    **Pourquoi « c'est-à-dire qui ôte son existence » ?** La proposition 4 parlait de l'essence. Spinoza précise maintenant que {amber}détruire, c'est ôter l'existence{/amber} : le principe logique devient un principe sur les choses qui existent.
+
+    **Suffit-il de ne pas se détruire pour résister ?** {sky}Delahunty{/sky} reprend l'objection de {sky}Martineau{/sky} : écarter une cause de destruction n'est pas fournir {red}une cause d'effets nouveaux{/red} ; or Spinoza charge l'effort de repousser ce qui diminue la chose et de s'approprier ce qui l'accroît.
+
+    **Que peut-on répondre ?** __La démonstration ne part pas de la proposition 4 seule.__ Sa première moitié a donné à la chose {green}une puissance{/green} ; la seconde montre que rien en elle ne tourne cette puissance contre elle. Une puissance sans contradiction interne, rencontrant son contraire, {coral}s'y oppose{/coral}. Reste à savoir si l'opposition de la proposition 5, établie comme une exclusion, contient déjà une résistance active.
+
+    **Pourquoi « autant qu'elle peut et qu'il est en elle » ?** Les deux formules se doublent : {amber}la résistance a la force de la chose, et pas davantage{/amber}. La quatrième partie pose qu'il est toujours donné dans la Nature une chose {teal}« plus puissante et plus forte »{/teal} (axiome) : l'effort peut être vaincu.
+
+    {yellow}Un animal blessé{/yellow} ne décide pas d'abord de survivre : tout ce qui en lui s'accorde avec sa nature s'oppose à ce qui la défait.
+
+    ! S'efforcer n'est pas {red}réussir{/red} : l'effort demeure {green}même quand il succombe{/green}.
+  passage:
+    label: "Proposition 6"
+    part: "L'effort pour persévérer dans son être"
+    text: |-
+      et aucune chose n'a rien en elle par quoi elle puisse être détruite, c'est-à-dire qui ôte son existence (Prop. 4) ; mais, au contraire, elle est opposée à tout ce qui peut ôter son existence (Prop. préc.) ; et ainsi, autant qu'elle peut et qu'il est en elle, elle s'efforce de persévérer dans son être. C. Q. F. D.
+  points:
+  - id: "spinoza-conatus-p3b-c1"
+    sentence: "« et ___, c'est-à-dire qui ôte son existence (Prop. 4) ; mais, au contraire, elle est opposée à tout ce qui peut ôter son existence (Prop. préc.) ; et ainsi, autant qu'elle peut et qu'il est en elle, elle s'efforce de persévérer dans son être. »"
+    answer: "aucune chose n'a rien en elle par quoi elle puisse être détruite"
+    alt: []
+  - id: "spinoza-conatus-p3b-c2"
+    sentence: "« et aucune chose n'a rien en elle par quoi elle puisse être détruite, c'est-à-dire qui ôte son existence (Prop. 4) ; mais, au contraire, elle est ___ (Prop. préc.) ; et ainsi, autant qu'elle peut et qu'il est en elle, elle s'efforce de persévérer dans son être. »"
+    answer: "opposée à tout ce qui peut ôter son existence"
+    alt: []
+  - id: "spinoza-conatus-p3b-x1"
+    sentence: "Pour la démonstration de la proposition 6, détruire une chose, c'est ___ **son existence**."
+    answer: "ôter"
+    alt: []
+  - id: "spinoza-conatus-p3b-x2"
+    sentence: "De la proposition 5, la démonstration tire que chaque chose est **___** à tout ce qui peut ôter son existence."
+    answer: "opposée"
+    alt: []
+  - id: "spinoza-conatus-p3b-x3"
+    sentence: "Delahunty reprend l'objection de ___ : exclure une cause de destruction n'est pas donner un principe actif."
+    answer: "Martineau"
+    alt: []
+  - id: "spinoza-conatus-p3b-x4"
+    sentence: "La réponse à l'objection tient à ce que la chose exprime une **___** à laquelle rien en elle ne s'oppose."
+    answer: "puissance"
+    alt: []
+  - id: "spinoza-conatus-p3b-x5"
+    sentence: "La formule « autant qu'elle peut » donne à la résistance la **___** de la chose, et pas davantage."
+    answer: "force"
+    alt: ["puissance", "mesure"]
+  - id: "spinoza-conatus-p3b-x6"
+    sentence: "L'axiome de la quatrième partie pose qu'il y a toujours dans la Nature une chose **plus ___** qu'une chose singulière donnée."
+    answer: "puissante"
+    alt: ["forte"]
 - id: "spinoza-conatus-p4"
   title: "L'effort est l'essence actuelle"
-  notes: ""
+  notes: |-
+    **La proposition 7 identifie l'effort à ce qu'est la chose : {coral}il n'est rien en dehors de son essence actuelle{/coral}. Un vivant n'a donc pas un instinct de conservation ajouté à sa vie.**
+
+    ? Essence actuelle : l'essence de la chose {violet}en tant qu'elle existe en acte{/violet} et produit ses effets, et non la simple possibilité qu'elle exprime dans une définition.
+
+    **Pourquoi « n'est rien en dehors » ?** Pour exclure qu'il y ait d'abord {red}une chose{/red}, puis {red}une force{/red} qui viendrait la pousser. __Ôtez l'effort, il ne reste pas une chose au repos : il ne reste pas la chose.__
+
+    **D'où vient la première prémisse ?** De I, 36 : {teal}« rien n'existe de la nature de quoi ne suive quelque effet »{/teal}. Une essence donnée {coral}produit{/coral} nécessairement quelque chose.
+
+    **Et la seconde ?** De I, 29 : il n'y a rien de contingent. Les choses ne peuvent {amber}rien d'autre{/amber} que ce qui suit de leur nature déterminée. La première prémisse dit que la chose peut quelque chose, la seconde qu'elle ne peut que cela : sa {violet}puissance{/violet} est donc exactement ce qui suit de son essence.
+
+    **Pourquoi « puissance […] ou l'effort » ?** Les deux mots sont tenus pour équivalents. La puissance n'est pas une réserve inemployée : elle s'exerce.
+
+    **Pourquoi « soit seule, soit avec d'autres choses » ?** C'est le même effort, que la chose agisse par elle seule ou en concours. {sky}Macherey{/sky} y voit s'ouvrir l'action en commun : selon IV, 18, scolie, {yellow}deux individus de même nature qui se joignent{/yellow} composent un individu {green}deux fois plus puissant{/green}.
+
+    **Pourquoi « fait ou s'efforce de faire » ?** L'effort couvre ce qui réussit et ce qui est empêché.
+
+    **Quelle portée ?** La quatrième partie identifie {violet}vertu{/violet} et {violet}puissance{/violet} (définition 8) et fait de l'effort pour se conserver {coral}la première et unique origine de la vertu{/coral} (IV, 22, corollaire).
+
+    ! L'essence n'est pas ici {red}un type commun immobile{/red} : elle est {green}l'activité de cette chose-ci{/green}.
   passage:
     label: "Proposition 7"
     part: "L'effort est l'essence actuelle"
@@ -61,10 +457,90 @@ lessons:
       *Démonstration*
 
       De l'essence supposée donnée d'une chose quelconque suit nécessairement quelque chose (Prop. 36, p. I), et les choses ne peuvent rien que ce qui suit nécessairement de leur nature déterminée (Prop. 29, p. I) ; donc la puissance d'une chose quelconque, ou l'effort par lequel, soit seule, soit avec d'autres choses, elle fait ou s'efforce de faire quelque chose, c'est-à-dire (Prop. 6, p. III) la puissance ou l'effort, par lequel elle s'efforce de persévérer dans son être, n'est rien en dehors de l'essence même donnée ou actuelle de la chose. C. Q. F. D.
-  points: []
+  points:
+  - id: "spinoza-conatus-p4-c1"
+    fragment: "1/3"
+    sentence: "« L'effort par lequel chaque chose s'efforce de persévérer dans son être n'est rien en dehors de l'___ de cette chose. »"
+    answer: "essence actuelle"
+    alt: []
+  - id: "spinoza-conatus-p4-c2"
+    fragment: "1/3"
+    sentence: "« L'effort par lequel chaque chose s'efforce de persévérer dans son être ___. »"
+    answer: "n'est rien en dehors de l'essence actuelle de cette chose"
+    alt: []
+  - id: "spinoza-conatus-p4-c3"
+    fragment: "1/3"
+    sentence: "« ___ n'est rien en dehors de l'___ de cette chose. »"
+    answer: "L'effort par lequel chaque chose s'efforce de persévérer dans son être ; essence actuelle"
+    alt: []
+  - id: "spinoza-conatus-p4-c4"
+    fragment: "2/3"
+    sentence: "« De l'essence supposée donnée d'une chose quelconque ___ (Prop. 36, p. I), et les choses ne peuvent rien que ce qui suit nécessairement de leur nature déterminée (Prop. 29, p. I) ; »"
+    answer: "suit nécessairement quelque chose"
+    alt: []
+  - id: "spinoza-conatus-p4-c5"
+    fragment: "3/3"
+    sentence: "« donc la puissance d'une chose quelconque, ou l'effort par lequel, ___, elle fait ou s'efforce de faire quelque chose, c'est-à-dire (Prop. 6, p. III) la puissance ou l'effort, par lequel elle s'efforce de persévérer dans son être, n'est rien en dehors de l'essence même donnée ou actuelle de la chose. »"
+    answer: "soit seule, soit avec d'autres choses"
+    alt: []
+  - id: "spinoza-conatus-p4-x1"
+    sentence: "L'essence **___** est celle de la chose en tant qu'elle existe en acte et produit ses effets."
+    answer: "actuelle"
+    alt: []
+  - id: "spinoza-conatus-p4-x2"
+    sentence: "La proposition 7 exclut que l'effort soit une force __ajoutée à une chose déjà ___.__"
+    answer: "constituée"
+    alt: ["complète", "faite"]
+  - id: "spinoza-conatus-p4-x3"
+    sentence: "Selon I, 36, rien n'existe de la nature de quoi ne suive quelque ___."
+    answer: "effet"
+    alt: []
+  - id: "spinoza-conatus-p4-x4"
+    sentence: "La proposition I, 29 établit qu'il n'est rien donné de ___ dans la nature."
+    answer: "contingent"
+    alt: []
+  - id: "spinoza-conatus-p4-x5"
+    sentence: "La démonstration tient pour équivalents la **puissance** d'une chose et son ___."
+    answer: "effort"
+    alt: []
+  - id: "spinoza-conatus-p4-x6"
+    sentence: "Pour Macherey, « soit seule, soit avec d'autres choses » ouvre la perspective d'une **action en ___**."
+    answer: "commun"
+    alt: []
+  - id: "spinoza-conatus-p4-x7"
+    sentence: "Selon IV, 18, scolie, deux individus de même nature qui se joignent composent un individu **___** plus puissant."
+    answer: "deux fois"
+    alt: []
+  - id: "spinoza-conatus-p4-x8"
+    sentence: "La quatrième partie entend par la même chose la **vertu** et la ___."
+    answer: "puissance"
+    alt: []
+  - id: "spinoza-conatus-p4-x9"
+    sentence: "Selon IV, 22, corollaire, l'effort pour se conserver est la première et unique origine de la ___."
+    answer: "vertu"
+    alt: []
 - id: "spinoza-conatus-p5"
   title: "Une durée indéfinie"
-  notes: ""
+  notes: |-
+    **La proposition 8 tire la conséquence pour le temps : {coral}l'effort ne porte en lui aucun terme{/coral}. Aucune durée de vie n'est inscrite dans l'essence d'un vivant.**
+
+    ? Envelopper : {violet}contenir ou impliquer{/violet}. L'effort n'enveloppe pas un temps fini si rien en lui ne fixe un moment où il cesse.
+
+    ? Durée : {teal}« une continuation indéfinie de l'existence »{/teal} (II, définition 5).
+
+    **Pourquoi « indéfini » et non infini ?** Indéfini veut dire {amber}sans borne assignable de l'intérieur{/amber}. La durée, explique la définition 5, ne peut être déterminée ni par la nature de la chose ni par sa cause efficiente, qui pose son existence mais ne l'ôte pas.
+
+    **Comment la démonstration procède-t-elle ?** __Encore par l'absurde.__ Supposons un terme compris dans l'effort : de la puissance même qui fait exister la chose suivrait sa destruction à l'échéance. La chose se détruirait donc d'elle-même, contre la proposition 4.
+
+    **Pourquoi « cette puissance étant considérée seule » ?** Tout l'argument tient à cette abstraction. Avec les causes extérieures, la chose a bien une durée limitée ; {green}par sa seule puissance, elle n'en a aucune{/green}.
+
+    **Pourquoi « la même puissance par où elle existe actuellement » ?** Il ne faut pas une force nouvelle à chaque instant pour continuer : {coral}continuer d'exister et exister relèvent d'une même puissance{/coral}.
+
+    **Est-ce l'éternité ?** Non. L'{violet}éternité{/violet} est l'existence même conçue comme suivant de la seule définition de la chose (I, définition 8) ; elle ne s'explique pas par la durée. {sky}Macherey{/sky} met en garde contre la confusion : une existence prolongée sans fin resterait de la durée.
+
+    **Et la vieillesse ?** {yellow}Un organisme qui s'use{/yellow} semble porter son terme. La thèse oblige à chercher les causes de l'usure dans {amber}ses rapports avec ce qui n'est pas lui{/amber}, jusque parmi les choses dont il se nourrit.
+
+    ! La proposition ne promet pas {red}l'immortalité{/red} : toute chose singulière {green}rencontre plus fort qu'elle{/green}.
   passage:
     label: "Proposition 8"
     part: "Une durée indéfinie"
@@ -74,10 +550,80 @@ lessons:
       *Démonstration*
 
       Si en effet il enveloppait un temps limité qui déterminât la durée de la chose, il suivrait de la puissance même par où la chose existe, cette puissance étant considérée seule, qu'après ce temps limité la chose ne pourrait plus exister mais devrait être détruite ; or cela (Prop. 4) est absurde ; donc l'effort par lequel la chose existe, n'enveloppe aucun temps défini ; mais, au contraire, puisque (Prop. 4), si elle n'est détruite par aucune cause extérieure, elle continuera d'exister par la même puissance par où elle existe actuellement, cet effort enveloppe un temps indéfini. C. Q. F. D.
-  points: []
+  points:
+  - id: "spinoza-conatus-p5-c1"
+    fragment: "1/3"
+    sentence: "« L'effort par lequel chaque chose s'efforce de persévérer dans son être, n'enveloppe ___, mais un temps indéfini. »"
+    answer: "aucun temps fini"
+    alt: []
+  - id: "spinoza-conatus-p5-c2"
+    fragment: "1/3"
+    sentence: "« L'effort par lequel chaque chose s'efforce de persévérer dans son être, n'enveloppe aucun temps fini, mais un ___. »"
+    answer: "temps indéfini"
+    alt: []
+  - id: "spinoza-conatus-p5-c3"
+    fragment: "1/3"
+    sentence: "« L'effort par lequel chaque chose s'efforce de persévérer dans son être, ___. »"
+    answer: "n'enveloppe aucun temps fini, mais un temps indéfini"
+    alt: []
+  - id: "spinoza-conatus-p5-c4"
+    fragment: "2/3"
+    sentence: "« Si en effet il enveloppait un temps limité qui déterminât la durée de la chose, il suivrait de la puissance même par où la chose existe, ___, qu'après ce temps limité la chose ne pourrait plus exister mais devrait être détruite ; »"
+    answer: "cette puissance étant considérée seule"
+    alt: []
+  - id: "spinoza-conatus-p5-c5"
+    fragment: "3/3"
+    sentence: "« mais, au contraire, puisque (Prop. 4), si elle n'est détruite par aucune cause extérieure, elle continuera d'exister ___, cet effort enveloppe un temps indéfini. »"
+    answer: "par la même puissance par où elle existe actuellement"
+    alt: []
+  - id: "spinoza-conatus-p5-x1"
+    sentence: "L'effort n'enveloppe aucun temps fini : rien en lui ne fixe le **moment** où il ___."
+    answer: "cesse"
+    alt: ["cesserait"]
+  - id: "spinoza-conatus-p5-x2"
+    sentence: "La durée est, selon II, définition 5, une continuation ___ **de l'existence**."
+    answer: "indéfinie"
+    alt: []
+  - id: "spinoza-conatus-p5-x3"
+    sentence: "La cause efficiente d'une chose **pose** son existence, mais ne l'___ pas."
+    answer: "ôte"
+    alt: []
+  - id: "spinoza-conatus-p5-x4"
+    sentence: "Si l'effort enveloppait un temps limité, la chose serait détruite par sa propre ___, contre la proposition 4."
+    answer: "puissance"
+    alt: []
+  - id: "spinoza-conatus-p5-x5"
+    sentence: "La durée limitée d'une chose ne vient pas de sa puissance considérée seule, mais des **causes ___**."
+    answer: "extérieures"
+    alt: []
+  - id: "spinoza-conatus-p5-x6"
+    sentence: "La durée indéfinie ne doit pas être confondue avec l'___, qui ne s'explique pas par la durée."
+    answer: "éternité"
+    alt: []
+  - id: "spinoza-conatus-p5-x7"
+    sentence: "La proposition 8 ne promet pas l'___ : toute chose singulière peut rencontrer plus fort qu'elle."
+    answer: "immortalité"
+    alt: []
 - id: "spinoza-conatus-p6"
-  title: "L'esprit conscient de son effort"
-  notes: ""
+  title: "L'Âme consciente de son effort"
+  notes: |-
+    **La proposition 9 revient à l'Âme : {coral}qu'elle comprenne ou qu'elle se trompe, elle fait effort pour persévérer, et elle en a conscience{/coral}. La vie de l'esprit est portée tout entière par le même élan.**
+
+    ? Âme : chez Spinoza, {violet}l'idée du Corps existant en acte{/violet}. Elle n'est pas une chose séparée qui logerait dans le corps.
+
+    **Pourquoi « aussi en tant qu'elle a des idées confuses » ?** __Parce que l'effort n'est pas la récompense de la raison.__ L'essence de l'Âme est faite d'idées {violet}adéquates{/violet} et {violet}inadéquates{/violet} (III, 3) ; si l'effort est son essence (7), il passe par les unes comme par les autres, {coral}pour une durée indéfinie{/coral} (8). {yellow}L'ignorant s'efforce autant qu'il est en lui, comme le sage{/yellow}.
+
+    **Que devient la confusion ?** Elle oriente l'effort sans le créer. La proposition 12 montrera que l'Âme, {teal}« autant qu'elle peut, s'efforce d'imaginer ce qui accroît ou seconde la puissance d'agir du Corps »{/teal}.
+
+    **D'où vient la conscience ?** De II, 23 : {teal}« l'Âme ne se connaît elle-même qu'en tant qu'elle perçoit les idées des affections du Corps »{/teal}. Comme elle en a nécessairement, elle a conscience d'elle-même, donc de {amber}son essence{/amber}, qui est effort.
+
+    ? Affection du Corps : {violet}une modification{/violet} que le corps subit, par exemple sous l'action d'un corps extérieur.
+
+    **La conscience commande-t-elle l'effort ?** Non. Elle {green}l'accompagne{/green} et en dépend ; elle ne le précède ni ne le déclenche.
+
+    **La conscience est-elle une connaissance ?** Pas nécessairement. L'appendice de la première partie l'avait dit : les hommes naissent ignorants des causes, ont un appétit de rechercher ce qui leur est utile {coral}et en ont conscience{/coral}. On peut être conscient de son effort et {red}ignorer ce qui le détermine{/red} : de là l'illusion de liberté.
+
+    ! La proposition ne dit pas que {red}l'effort vise la conscience{/red}, ni qu'il en a besoin : les choses sans conscience {green}persévèrent aussi{/green}.
   passage:
     label: "Proposition 9"
     part: "L'esprit conscient de son effort"
@@ -87,10 +633,75 @@ lessons:
       *Démonstration*
 
       L'essence de l'Âme est constituée par des idées adéquates et des inadéquates (comme nous l'avons montré dans la Prop. 3) ; par suite (Prop. 7), elle s'efforce de persévérer dans son être en tant qu'elle a les unes et aussi en tant qu'elle a les autres ; et cela (Prop. 8) pour une durée indéfinie. Puisque, d'ailleurs, l'Âme (Prop. 23, p. II), par les idées des affections du Corps, a nécessairement conscience d'elle-même, elle a (Prop. 7) conscience de son effort. C. Q. F. D.
-  points: []
+  points:
+  - id: "spinoza-conatus-p6-c1"
+    fragment: "1/3"
+    sentence: "« L'Âme en tant qu'elle a des ___, et aussi en tant qu'elle a des ___, s'efforce de persévérer dans son être pour une durée indéfinie et a conscience de son effort. »"
+    answer: "idées claires et distinctes ; idées confuses"
+    alt: []
+  - id: "spinoza-conatus-p6-c2"
+    fragment: "1/3"
+    sentence: "« L'Âme en tant qu'elle a des idées claires et distinctes, et aussi en tant qu'elle a des idées confuses, ___ et a conscience de son effort. »"
+    answer: "s'efforce de persévérer dans son être pour une durée indéfinie"
+    alt: []
+  - id: "spinoza-conatus-p6-c3"
+    fragment: "1/3"
+    sentence: "« L'Âme en tant qu'elle a des idées claires et distinctes, et aussi en tant qu'elle a des idées confuses, s'efforce de persévérer dans son être pour une durée indéfinie et ___. »"
+    answer: "a conscience de son effort"
+    alt: []
+  - id: "spinoza-conatus-p6-c4"
+    fragment: "3/3"
+    sentence: "« Puisque, d'ailleurs, l'Âme (Prop. 23, p. II), ___, a nécessairement conscience d'elle-même, elle a (Prop. 7) conscience de son effort. »"
+    answer: "par les idées des affections du Corps"
+    alt: []
+  - id: "spinoza-conatus-p6-x1"
+    sentence: "L'Âme est, chez Spinoza, l'**idée** du ___ existant en acte."
+    answer: "Corps"
+    alt: []
+  - id: "spinoza-conatus-p6-x2"
+    sentence: "L'effort de l'Âme passe par ses idées confuses parce que son essence est faite d'idées **adéquates** et d'idées ___."
+    answer: "inadéquates"
+    alt: []
+  - id: "spinoza-conatus-p6-x3"
+    sentence: "La durée indéfinie de l'effort de l'Âme vient de la proposition ___."
+    answer: "8"
+    alt: ["huit"]
+  - id: "spinoza-conatus-p6-x4"
+    sentence: "Selon III, 12, l'Âme s'efforce d'imaginer ce qui accroît la __puissance d'agir du ___.__"
+    answer: "Corps"
+    alt: []
+  - id: "spinoza-conatus-p6-x5"
+    sentence: "Selon II, 23, l'Âme ne se connaît elle-même qu'en percevant les idées des **___** du Corps."
+    answer: "affections"
+    alt: []
+  - id: "spinoza-conatus-p6-x6"
+    sentence: "La conscience ne déclenche pas l'effort : elle l'___."
+    answer: "accompagne"
+    alt: []
+  - id: "spinoza-conatus-p6-x7"
+    sentence: "Les hommes sont conscients de leur appétit mais **ignorants des ___** qui le déterminent."
+    answer: "causes"
+    alt: []
 - id: "spinoza-conatus-p7"
   title: "Volonté et appétit"
-  notes: ""
+  notes: |-
+    **Le scolie donne à l'effort ses noms : {coral}volonté{/coral} s'il est rapporté à l'Âme seule, {coral}appétit{/coral} s'il l'est à l'Âme et au Corps. L'appétit est l'essence même de l'homme vivant.**
+
+    ? Scolie : une {violet}remarque{/violet} qui suit une démonstration, où Spinoza commente, nomme, polémique.
+
+    **Pourquoi « quand il se rapporte » ?** Parce qu'il n'y a pas {red}deux efforts{/red}. {amber}Un seul effort{/amber} est considéré de deux manières, comme l'Âme et le Corps sont une même chose conçue sous deux attributs (III, 2, scolie).
+
+    ? Volonté : non une faculté libre de choisir, mais {violet}l'effort rapporté à l'Âme seule{/violet}. La deuxième partie avait établi que {teal}« la volonté et l'entendement sont une seule et même chose »{/teal} (II, 49, corollaire).
+
+    ? Appétit : {violet}l'effort rapporté à la fois à l'Âme et au Corps{/violet}, donc l'effort de l'homme entier. {yellow}La faim n'est ni une idée sans corps ni un mouvement sans idée{/yellow}.
+
+    **Pourquoi « par là » ?** Le mot tire la conséquence de la proposition 7 : si l'effort est l'essence, l'appétit, qui est cet effort en nous, est {coral}l'essence même de l'homme{/coral}.
+
+    **Pourquoi « de la nature de laquelle suit nécessairement » ?** On retrouve I, 36 : de notre essence suivent des actes. Ce qui sert à notre conservation n'est pas {red}choisi après délibération{/red} : il {green}suit{/green} de ce que nous sommes.
+
+    **Pourquoi « déterminé à le faire » ?** __L'homme n'est pas devant son appétit comme un juge qui l'autoriserait.__ Il est cet appétit.
+
+    ! « Conservation » n'est pas {red}une prudence qui économise ses forces{/red} : c'est conserver un être qui est {green}puissance d'agir{/green}.
   passage:
     label: "Proposition 9, scolie"
     part: "Volonté, appétit, désir"
@@ -98,13 +709,286 @@ lessons:
       *Scolie*
 
       Cet effort, quand il se rapporte à l'Âme seule, est appelé Volonté ; mais, quand il se rapporte à la fois à l'Âme et au Corps, est appelé Appétit ; l'appétit n'est par là rien d'autre que l'essence même de l'homme, de la nature de laquelle suit nécessairement ce qui sert à sa conservation ; et l'homme est ainsi déterminé à le faire.
-  points: []
+  points:
+  - id: "spinoza-conatus-p7-c1"
+    sentence: "« Cet effort, quand il se rapporte ___, est appelé ___ ; mais, quand il se rapporte à la fois à l'Âme et au Corps, est appelé Appétit ; »"
+    answer: "à l'Âme seule ; Volonté"
+    alt: []
+  - id: "spinoza-conatus-p7-c2"
+    sentence: "« Cet effort, quand il se rapporte à l'Âme seule, est appelé Volonté ; mais, quand il se rapporte ___, est appelé ___ ; »"
+    answer: "à la fois à l'Âme et au Corps ; Appétit"
+    alt: []
+  - id: "spinoza-conatus-p7-c3"
+    sentence: "« l'appétit n'est par là rien d'autre que ___, de la nature de laquelle suit nécessairement ce qui sert à sa conservation ; et l'homme est ainsi déterminé à le faire. »"
+    answer: "l'essence même de l'homme"
+    alt: []
+  - id: "spinoza-conatus-p7-c4"
+    sentence: "« l'appétit n'est par là rien d'autre que l'essence même de l'homme, de la nature de laquelle suit nécessairement ___ ; et l'homme est ainsi déterminé à le faire. »"
+    answer: "ce qui sert à sa conservation"
+    alt: []
+  - id: "spinoza-conatus-p7-x1"
+    sentence: "Rapporté à l'**Âme seule**, l'effort est appelé ___."
+    answer: "Volonté"
+    alt: []
+  - id: "spinoza-conatus-p7-x2"
+    sentence: "Rapporté à la fois à l'Âme et au Corps, l'effort est appelé ___."
+    answer: "Appétit"
+    alt: []
+  - id: "spinoza-conatus-p7-x3"
+    sentence: "La volonté et l'appétit ne sont pas deux forces : __un seul ___ considéré de deux manières.__"
+    answer: "effort"
+    alt: []
+  - id: "spinoza-conatus-p7-x4"
+    sentence: "Selon II, 49, corollaire, la volonté et l'___ sont une seule et même chose."
+    answer: "entendement"
+    alt: []
+  - id: "spinoza-conatus-p7-x5"
+    sentence: "Les mots « par là » font de l'appétit l'essence de l'homme en vertu de la proposition ___."
+    answer: "7"
+    alt: ["sept"]
+  - id: "spinoza-conatus-p7-x6"
+    sentence: "Ce qui sert à la conservation de l'homme n'est pas choisi après délibération : il __suit ___ de sa nature.__"
+    answer: "nécessairement"
+    alt: []
 - id: "spinoza-conatus-p8"
-  title: "Le désir précède le jugement du bien"
-  notes: ""
+  title: "Le désir, appétit conscient"
+  notes: |-
+    **Spinoza définit ensuite le désir : {coral}l'appétit avec conscience de lui-même{/coral}. La vie humaine ne reçoit pas là une force nouvelle, mais la conscience de celle qu'elle est.**
+
+    ? Désir : {violet}l'Appétit avec conscience de lui-même{/violet}.
+
+    **Pourquoi « nulle différence […], sinon que » ?** La seule différence est une addition qui ne change pas la chose : {amber}la conscience{/amber}. Le désir n'est pas un appétit supérieur, raisonnable, opposé à l'appétit du corps.
+
+    **Pourquoi « généralement » ?** Parce que le mot désir s'emploie {violet}pour les hommes{/violet}, qui ont d'ordinaire conscience de leurs appétits.
+
+    **La différence compte-t-elle ?** La première définition des affections ira jusqu'au bout : {teal}« que l'homme, en effet, ait ou n'ait pas conscience de son appétit, cet appétit n'en demeure pas moins le même »{/teal}. {sky}Delahunty{/sky} en conclut que la troisième partie reconnaît {coral}des appétits sans conscience{/coral}.
+
+    **Comment cette définition est-elle reprise ?** {teal}« Le Désir est l'essence même de l'homme en tant qu'elle est conçue comme déterminée à faire quelque chose par une affection quelconque donnée en elle »{/teal}. __L'ajout « par une affection » rend compte de la conscience__, puisque l'Âme se connaît par les affections du Corps. {sky}Macherey{/sky} s'arrête sur cette précision, que Spinoza justifie lui-même.
+
+    **Pourquoi ne pas définir simplement le désir par l'appétit ?** Spinoza veut éviter {red}une tautologie{/red} et comprendre sous un même nom tous les efforts de la nature humaine : appétit, volonté, désir, impulsion.
+
+    **Que prépare-t-on ?** Le scolie de la proposition 11 ajoutera au désir la {violet}joie{/violet}, passage à une perfection plus grande, et la {violet}tristesse{/violet}, passage à une moindre.
+
+    ! Le désir n'est pas chez Spinoza {red}le manque{/red} d'un objet absent : il est {green}l'essence même en acte{/green}.
   passage:
     label: "Proposition 9, scolie"
     part: "Volonté, appétit, désir"
     text: |-
-      De plus, il n'y a nulle différence entre l'Appétit et le Désir, sinon que le Désir se rapporte généralement aux hommes, en tant qu'ils ont conscience de leurs appétits, et peut, pour cette raison, se définir ainsi : le Désir est l'Appétit avec conscience de lui-même. Il est donc établi par tout cela que nous ne nous efforçons à rien, ne voulons, n'appétons ni ne désirons aucune chose, parce que nous la jugeons bonne ; mais, au contraire, nous jugeons qu'une chose est bonne parce que nous nous efforçons vers elle, la voulons, appétons et désirons.
-  points: []
+      De plus, il n'y a nulle différence entre l'Appétit et le Désir, sinon que le Désir se rapporte généralement aux hommes, en tant qu'ils ont conscience de leurs appétits, et peut, pour cette raison, se définir ainsi : le Désir est l'Appétit avec conscience de lui-même.
+  points:
+  - id: "spinoza-conatus-p8-c1"
+    sentence: "« De plus, il n'y a ___, sinon que le Désir se rapporte généralement aux hommes, en tant qu'ils ont conscience de leurs appétits, et peut, pour cette raison, se définir ainsi : le Désir est l'Appétit avec conscience de lui-même. »"
+    answer: "nulle différence entre l'Appétit et le Désir"
+    alt: []
+  - id: "spinoza-conatus-p8-c2"
+    sentence: "« De plus, il n'y a nulle différence entre l'Appétit et le Désir, sinon que le Désir se rapporte généralement aux hommes, en tant qu'ils ont conscience de leurs appétits, et peut, pour cette raison, se définir ainsi : le Désir est ___. »"
+    answer: "l'Appétit avec conscience de lui-même"
+    alt: []
+  - id: "spinoza-conatus-p8-x1"
+    sentence: "Le Désir est l'**Appétit** avec ___ de lui-même."
+    answer: "conscience"
+    alt: []
+  - id: "spinoza-conatus-p8-x2"
+    sentence: "Entre l'appétit et le désir, la conscience s'ajoute **sans changer** la ___ elle-même."
+    answer: "chose"
+    alt: []
+  - id: "spinoza-conatus-p8-x3"
+    sentence: "La définition I des affections reconnaît qu'avec ou sans conscience, l'appétit demeure le ___."
+    answer: "même"
+    alt: []
+  - id: "spinoza-conatus-p8-x4"
+    sentence: "Dans la définition I des affections, le désir est l'essence de l'homme déterminée à agir par une ___ **donnée en elle**."
+    answer: "affection"
+    alt: []
+  - id: "spinoza-conatus-p8-x5"
+    sentence: "Spinoza n'explique pas simplement le désir par l'appétit, pour éviter une ___."
+    answer: "tautologie"
+    alt: []
+  - id: "spinoza-conatus-p8-x6"
+    sentence: "Le désir spinoziste n'est pas d'abord le ___ d'un objet : il est l'essence en acte."
+    answer: "manque"
+    alt: []
+- id: "spinoza-conatus-p8b"
+  title: "Le désir précède le jugement du bien"
+  notes: |-
+    **Le texte se conclut sur un renversement : {coral}nous ne désirons pas une chose parce qu'elle est jugée bonne, nous la jugeons bonne parce que nous la désirons{/coral}. La valeur suit la vie qui s'efforce.**
+
+    **Pourquoi « il est donc établi par tout cela » ?** La formule présente le renversement comme une conséquence : __si l'effort est l'essence (7), aucun jugement ne peut le précéder pour le mettre en mouvement.__
+
+    **Pourquoi quatre verbes ?** {violet}S'efforcer{/violet}, {violet}vouloir{/violet}, {violet}appéter{/violet}, {violet}désirer{/violet} reprennent tous les noms donnés à l'effort : aucun, pas même la volonté, n'échappe à la règle.
+
+    **Quelle thèse est écartée ?** Celle d'un bien {red}d'abord connu{/red}, qui attirerait ensuite la volonté. {sky}Delahunty{/sky} rapproche la formule d'{sky}Aristote{/sky}, qu'elle retourne exactement.
+
+    **Que reste-t-il du bien ?** Non une propriété des choses, mais {amber}un nom{/amber} que nous donnons à ce vers quoi nous tendons. La proposition 39 le rappellera : {teal}« nous appelons bonne la chose que nous désirons »{/teal}, et {yellow}l'Avare juge que l'abondance d'argent est ce qu'il y a de meilleur{/yellow}.
+
+    **Pourquoi « au contraire » ?** Les deux propositions emploient les mêmes termes dans l'ordre inverse. Ce n'est pas le jugement qui disparaît : {green}il change de place{/green}, et devient un effet.
+
+    **Tout se vaut-il alors ?** Non. La quatrième partie définit le bon comme {teal}« ce que nous savons avec certitude nous être utile »{/teal} (définition 1). Le désir précède le jugement, mais {coral}la raison peut connaître ce qui sert réellement notre être{/coral} ; et la connaissance du bon et du mauvais n'est que la joie ou la tristesse dont nous avons conscience (IV, 8).
+
+    ! Le renversement ne dit pas que {red}rien n'est utile ou nuisible{/red} : il dit que le bien se comprend {green}à partir du désir{/green}, non l'inverse.
+  passage:
+    label: "Proposition 9, scolie"
+    part: "Volonté, appétit, désir"
+    text: |-
+      Il est donc établi par tout cela que nous ne nous efforçons à rien, ne voulons, n'appétons ni ne désirons aucune chose, parce que nous la jugeons bonne ; mais, au contraire, nous jugeons qu'une chose est bonne parce que nous nous efforçons vers elle, la voulons, appétons et désirons.
+  points:
+  - id: "spinoza-conatus-p8b-c1"
+    sentence: "« Il est donc établi par tout cela que nous ne nous efforçons à rien, ne voulons, n'appétons ni ne désirons aucune chose, ___ ; mais, au contraire, nous jugeons qu'une chose est bonne parce que nous nous efforçons vers elle, la voulons, appétons et désirons. »"
+    answer: "parce que nous la jugeons bonne"
+    alt: []
+  - id: "spinoza-conatus-p8b-c2"
+    sentence: "« Il est donc établi par tout cela que nous ne nous efforçons à rien, ne voulons, n'appétons ni ne désirons aucune chose, parce que nous la jugeons bonne ; mais, au contraire, ___ parce que nous nous efforçons vers elle, la voulons, appétons et désirons. »"
+    answer: "nous jugeons qu'une chose est bonne"
+    alt: []
+  - id: "spinoza-conatus-p8b-c3"
+    sentence: "« Il est donc établi par tout cela que nous ne nous efforçons à rien, ne voulons, n'appétons ni ne désirons aucune chose, parce que nous la jugeons bonne ; mais, au contraire, nous jugeons qu'une chose est bonne ___. »"
+    answer: "parce que nous nous efforçons vers elle, la voulons, appétons et désirons"
+    alt: []
+  - id: "spinoza-conatus-p8b-c4"
+    sentence: "« Il est donc établi par tout cela que ___ ; mais, au contraire, nous jugeons qu'une chose est bonne parce que nous nous efforçons vers elle, la voulons, appétons et désirons. »"
+    answer: "nous ne nous efforçons à rien, ne voulons, n'appétons ni ne désirons aucune chose, parce que nous la jugeons bonne"
+    alt: []
+  - id: "spinoza-conatus-p8b-c5"
+    sentence: "« Il est donc établi par tout cela que nous ne nous efforçons à rien, ne voulons, n'appétons ni ne désirons aucune chose, parce que nous la jugeons bonne ; mais, au contraire, ___. »"
+    answer: "nous jugeons qu'une chose est bonne parce que nous nous efforçons vers elle, la voulons, appétons et désirons"
+    alt: []
+  - id: "spinoza-conatus-p8b-x1"
+    sentence: "Selon la fin du scolie, le jugement sur le bien n'est pas la **cause** du désir, mais son ___."
+    answer: "effet"
+    alt: ["conséquence"]
+  - id: "spinoza-conatus-p8b-x2"
+    sentence: "Les quatre verbes de la dernière phrase soumettent à la même règle même la ___, que l'on croirait guidée par le jugement."
+    answer: "volonté"
+    alt: []
+  - id: "spinoza-conatus-p8b-x3"
+    sentence: "Delahunty voit dans la dernière phrase un retournement exact d'une formule d'___."
+    answer: "Aristote"
+    alt: []
+  - id: "spinoza-conatus-p8b-x4"
+    sentence: "En III, 39, scolie, l'___ juge que l'abondance d'argent est ce qu'il y a de meilleur."
+    answer: "Avare"
+    alt: []
+  - id: "spinoza-conatus-p8b-x5"
+    sentence: "La quatrième partie entend par bon ce que nous savons avec certitude nous être ___."
+    answer: "utile"
+    alt: []
+  - id: "spinoza-conatus-p8b-x6"
+    sentence: "Selon IV, 8, la connaissance du bon et du mauvais est la joie ou la tristesse en tant que nous en avons ___."
+    answer: "conscience"
+    alt: []
+- id: "spinoza-conatus-o1"
+  title: "Prolongement : la vie, la mort et l'être"
+  notes: |-
+    **Le texte donne de quoi penser la vie sans la mettre à part du reste de la nature.**
+
+    **Spinoza a-t-il défini la vie ?** Oui, dans les *Pensées métaphysiques* (II, 6), ouvrage antérieur à l'*Éthique* : {teal}« nous entendons donc par "vie" la force par laquelle les choses persévèrent dans leur être »{/teal}. Cette force y est dite {coral}distincte des choses elles-mêmes{/coral}, sauf en Dieu. __L'*Éthique* franchit le pas : l'effort n'est rien en dehors de l'essence actuelle.__
+
+    **Est-ce une philosophie de la vie ?** {sky}Sylvain Zac{/sky} a donné des raisons de ramener l'effort à la vie. {sky}Charles Ramond{/sky} répond que c'est plutôt {green}la vie qui est ramenée à l'effort universel{/green} des choses : elle devient un principe {violet}logique et ontologique{/violet} d'identité et de permanence, plutôt que biologique.
+
+    **Qu'est-ce alors que mourir ?** La quatrième partie dit que la mort du Corps se produit {coral}quand ses parties reçoivent un autre rapport de mouvement et de repos{/coral} (IV, 39, scolie). Spinoza n'ose nier qu'un corps où le sang circule encore puisse {amber}changer de nature{/amber} : {teal}« nulle raison ne m'oblige à admettre qu'un Corps ne meurt que s'il est changé en cadavre »{/teal}. {yellow}Un poète espagnol, frappé d'amnésie, ne reconnaît plus ses œuvres{/yellow}.
+
+    ? Vie : à partir de ces textes, on peut la penser comme {violet}la conservation d'un certain rapport{/violet} entre les parties d'un corps, soutenue par l'effort qui est son essence.
+
+    **Faut-il méditer la mort ?** Non : {teal}« un homme libre ne pense à aucune chose moins qu'à la mort, et sa sagesse est une méditation non de la mort mais de la vie »{/teal} (IV, 67). La mort venant du dehors, elle n'apprend rien sur ce que nous sommes.
+
+    **Que devient la conduite de la vie ?** {teal}« Agir par vertu absolument n'est rien d'autre en nous qu'agir, vivre et conserver son être »{/teal} sous la conduite de la Raison (IV, 24). Et se conserver suppose les autres : il nous est toujours impossible de vivre {green}sans commerce avec les choses extérieures{/green} (IV, 18, scolie).
+
+    ! Cette conservation n'est pas {red}un repli sur soi{/red} : rien n'est plus utile à l'homme que {green}l'homme{/green}.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "spinoza-conatus-o1-x1"
+    sentence: "Dans les *Pensées métaphysiques* (II, 6), Spinoza entend par vie la ___ par laquelle les choses __persévèrent dans leur être.__"
+    answer: "force"
+    alt: []
+  - id: "spinoza-conatus-o1-x2"
+    sentence: "Dans les *Pensées métaphysiques*, cette force est dite ___ **des choses elles-mêmes**, sauf en Dieu."
+    answer: "distincte"
+    alt: []
+  - id: "spinoza-conatus-o1-x3"
+    sentence: "Contre la lecture de Sylvain Zac, Charles Ramond soutient que Spinoza ne ramène pas l'être à la vie, mais la ___ **à l'être**."
+    answer: "vie"
+    alt: []
+  - id: "spinoza-conatus-o1-x4"
+    sentence: "Selon IV, 39, scolie, le Corps meurt quand ses parties reçoivent un autre rapport de **mouvement** et de ___."
+    answer: "repos"
+    alt: []
+  - id: "spinoza-conatus-o1-x5"
+    sentence: "Spinoza refuse d'admettre qu'un Corps ne meurt que s'il est __changé en ___.__"
+    answer: "cadavre"
+    alt: []
+  - id: "spinoza-conatus-o1-x6"
+    sentence: "Pour illustrer un changement de nature sans cadavre, Spinoza évoque un poète ___ **frappé d'amnésie**."
+    answer: "espagnol"
+    alt: []
+  - id: "spinoza-conatus-o1-x7"
+    sentence: "Selon IV, 67, la sagesse de l'homme libre est une méditation non de la **mort** mais de la ___."
+    answer: "vie"
+    alt: []
+  - id: "spinoza-conatus-o1-x8"
+    sentence: "Selon IV, 24, agir par vertu, c'est agir, vivre et conserver son être **sous la conduite de la ___**."
+    answer: "Raison"
+    alt: []
+  - id: "spinoza-conatus-o1-x9"
+    sentence: "Selon IV, 18, scolie, rien n'est plus utile à l'homme que l'___."
+    answer: "homme"
+    alt: []
+- id: "spinoza-conatus-o2"
+  title: "Prolongement : les confrontations"
+  notes: |-
+    **La thèse se mesure à ceux qui font désirer le bien, et à ceux qui logent la mort ou le dépassement dans le vivant.**
+
+    **{sky}Aristote{/sky}.** Il soutient que {violet}nous désirons la chose parce qu'elle nous paraît bonne{/violet}, plutôt qu'elle ne nous paraît bonne parce que nous la désirons (*Métaphysique*, Λ, 7). Pour {sky}Delahunty{/sky}, Spinoza a renversé la formule : {coral}nos jugements de valeur ne déterminent pas nos désirs, ils en sont déterminés{/coral}.
+
+    **{sky}Descartes{/sky}.** Sa première loi de la nature veut {violet}que chaque chose demeure en l'état qu'elle est, pendant que rien ne le change{/violet} (*Principes*, II, 37). La proposition 6 en retient la formule latine, {blue}*quantum in se est*{/blue}, et l'étend à toute chose, l'Âme comprise. Mais il définit le désir par {amber}la représentation de ce qui est convenable{/amber} (*Passions de l'âme*, art. 86).
+
+    **{sky}Hobbes{/sky}.** Il est proche : chacun appelle {violet}bon{/violet} l'objet de son appétit ou de son désir (*Léviathan*, VI).
+
+    **{sky}Bichat{/sky}.** {teal}La vie est l'ensemble des fonctions qui résistent à la mort{/teal}. La résistance est commune aux deux ; mais pour Spinoza {coral}l'effort n'est pas défini par la mort{/coral} : il est affirmation, et la mort n'arrive que du dehors.
+
+    **{sky}Nietzsche{/sky}.** Un vivant veut avant tout {violet}déployer sa force{/violet} ; la conservation n'en est qu'une conséquence indirecte (*Par-delà bien et mal*, §13), et il impute le principe superflu d'un instinct de conservation à {amber}l'inconséquence de Spinoza{/amber}. __On peut répondre que persévérer dans son être, chez Spinoza, c'est affirmer toute sa puissance, et non la seule survie.__
+
+    **{sky}Freud{/sky}.** *Au-delà du principe de plaisir* suppose dans le vivant une {violet}pulsion de mort{/violet}, un retour à l'inorganique venu de l'intérieur : {red}exactement ce que la proposition 4 exclut{/red}.
+
+    | Auteur | Ce qui meut le vivant | Face à Spinoza |
+    | Aristote | le bien qui apparaît | l'ordre du désir et du bien est inverse |
+    | Descartes | l'inertie pour les corps | la formule est reprise et généralisée |
+    | Nietzsche | l'accroissement de puissance | la conservation serait seconde |
+    | Freud | des pulsions de vie et de mort | la mort viendrait aussi du dedans |
+
+    ! Ces rapprochements ne sont pas {red}des sources attestées{/red} dans le texte : ils {green}mettent la thèse à l'épreuve{/green}.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "spinoza-conatus-o2-x1"
+    sentence: "Aristote soutient que nous désirons la chose parce qu'elle nous ___ **bonne** (*Métaphysique*, Λ, 7)."
+    answer: "paraît"
+    alt: ["semble"]
+  - id: "spinoza-conatus-o2-x2"
+    sentence: "La première loi de la nature chez Descartes : chaque chose demeure en l'___ **qu'elle est**, pendant que rien ne le change."
+    answer: "état"
+    alt: []
+  - id: "spinoza-conatus-o2-x3"
+    sentence: "La proposition 6 reprend la formule latine ___, « autant qu'il est en elle »."
+    answer: "quantum in se est"
+    alt: []
+  - id: "spinoza-conatus-o2-x4"
+    sentence: "Descartes définit le désir à partir de ce que l'âme se représente être ___ (*Passions de l'âme*, art. 86)."
+    answer: "convenable"
+    alt: ["convenables"]
+  - id: "spinoza-conatus-o2-x5"
+    sentence: "Au chapitre VI du *Léviathan*, ___ soutient que chacun appelle **bon** l'objet de son désir."
+    answer: "Hobbes"
+    alt: []
+  - id: "spinoza-conatus-o2-x6"
+    sentence: "Pour Bichat, la vie est l'ensemble des **fonctions** qui ___ à la mort."
+    answer: "résistent"
+    alt: []
+  - id: "spinoza-conatus-o2-x7"
+    sentence: "Pour Nietzsche, la conservation de soi n'est qu'une **conséquence ___** de la volonté de déployer sa force."
+    answer: "indirecte"
+    alt: []
+  - id: "spinoza-conatus-o2-x8"
+    sentence: "La ___ **de mort** que suppose Freud viendrait de l'intérieur du vivant, ce que la proposition 4 exclut."
+    answer: "pulsion"
+    alt: []
