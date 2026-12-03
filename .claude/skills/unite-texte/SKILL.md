@@ -534,8 +534,9 @@ Le rappel contient :
 
 - **la thèse**, dans un premier paragraphe dont l'idée directrice est en
   gras ;
-- **l'argument pas à pas**, et la place du paragraphe dans le texte (ce qu'il
-  reprend, ce qu'il prépare) ;
+- **la fonction et l'enjeu du morceau** par rapport aux autres (voir « Situer
+  chaque morceau », ci-dessous) ;
+- **l'argument pas à pas** ;
 - **un tableau** dès qu'une notion se compare sur deux axes (quatre
   exemples et ce dont ils ont besoin, deux vertus, trois lectures) ;
 - **un piège** (`! …`) en fin : le contresens à éviter ;
@@ -553,6 +554,31 @@ Le rappel contient :
   qu'une chaise vaut deux fois plus »), et sa définition reste en un ou deux
   membres colorés comme le reste du rappel. Une notion déjà définie ne se
   redéfinit pas plus loin : l'explication s'en sert.
+
+### Situer chaque morceau dans l'économie du texte
+
+**Dans toute unité de texte, à tous les niveaux** (demandé par l'utilisateur
+le 2026-12-03) : chaque leçon de texte dit ce que son morceau **fait** par
+rapport aux autres, et ce qui s'y joue. On ne comprend un passage qu'en le
+rapportant à ce qui précède et à ce qui suit. Modèle : `platon-phedre-ame`.
+
+- **Où** : en tête du rappel, juste après la thèse, dans un paragraphe ouvert
+  par une question en gras propre au passage (« **À quoi sert cette première
+  étape ?** », « **Pourquoi prouver une absence de naissance, quand on
+  cherchait l'immortalité ?** »), jamais une étiquette répétée de leçon en
+  leçon (« Fonction : », « Enjeu : »).
+- **Quoi** : la **fonction** (à quelle demande du texte il répond, ce qu'il
+  reprend, ce qu'il prépare, avec le repère du passage visé) et l'**enjeu**
+  (ce qu'on perdrait sans lui, ce que la suite ne pourrait plus établir).
+- **Longueur** : une phrase si la place du morceau est simple, quelques-unes
+  si elle demande à être justifiée. Pas de redite du plan de l'introduction :
+  « après la première preuve vient la deuxième » ne situe rien.
+- **Carte** : une carte-explication par leçon sur cette fonction ou cet
+  enjeu (identifiant `…-e1` dans le modèle), qui se comprend hors de la leçon.
+- **Introductions** : quand l'extrait interrompt ou prolonge un mouvement de
+  l'œuvre, dire de même ce qui s'y joue pour l'ensemble.
+
+Une unité refondue ou reprise reçoit ce paragraphe là où il manque.
 
 Retouches de l'utilisateur sur Bichat, à anticiper :
 
@@ -981,6 +1007,8 @@ Pour toute l'unité, vérifier :
       cartes ; aucune portée ni confrontation dans une leçon de texte ;
 - [ ] un rappel complet (thèse, argument, tableau s'il y a lieu, piège) pour
       chaque paragraphe ;
+- [ ] chaque leçon de texte situe son morceau (fonction et enjeu par rapport
+      aux autres), avec sa carte (§ 4) ;
 - [ ] chaque trou choisi d'après la règle (§ 5) : thèse d'abord, ce que le
       commentaire juge décisif, pas de trou qui se devine, pas de doublon,
       aucune thèse sans carte ;

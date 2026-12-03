@@ -63,6 +63,12 @@ Chaque unité suit le même schéma :
    - puis les **cartes-explication**, elles aussi à trou, qui font trouver une
      information centrale sur ce fragment (sa portée, ce qu'une image veut
      dire, le contresens à éviter).
+
+   **Chaque morceau se situe par rapport aux autres** (2026-12-03) : en tête
+   du rappel, après la thèse, une question en gras propre au passage, puis sa
+   fonction (ce qu'il reprend, ce qu'il prépare) et son enjeu (ce que la suite
+   perdrait sans lui), en une phrase ou un peu plus, avec une
+   carte-explication (skill `unite-texte`, § 4 ; modèle `platon-phedre-ame`).
 4. **Une ouverture, facultative** : un court prolongement hors du texte (un
    autre texte de l'auteur, la postérité d'une formule), traité comme un
    paragraphe de plus, avec son propre texte et au moins une carte.
