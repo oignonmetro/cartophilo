@@ -17,16 +17,15 @@ export function sentenceTextSizeMd(size: TextSize): string {
 }
 
 /**
- * Taille de police d'une phrase à trou, réduite selon sa longueur.
+ * Taille de police d'une phrase à trou.
  *
- * Une citation philosophique peut dépasser 500 caractères, largement plus
- * long que ce qu'une taille fixe absorbe une fois le clavier ouvert : la
- * carte déborde alors du haut de l'écran (voir `SessionScreen`, `main`
- * défile mais rien ne devrait normalement en avoir besoin). Réduire la
- * police avec la longueur garde la carte entière à l'écran plutôt que de
- * compter sur ce défilement de secours.
+ * Une longue phrase garde sa taille : la carte s'étire vers le bas, et défile
+ * au besoin. Seul le clavier virtuel ouvert la fait réduire selon sa
+ * longueur : il ne reste alors aucune place à gagner vers le bas, et une
+ * citation philosophique peut dépasser 500 caractères.
  */
-export function sentenceTextSize(base: TextSize, length: number): TextSize {
+export function sentenceTextSize(base: TextSize, length: number, keyboardOpen: boolean): TextSize {
+  if (!keyboardOpen) return base
   const baseIndex = TEXT_SIZE_LADDER.indexOf(base)
   const steps = length > 480 ? 3 : length > 320 ? 2 : length > 180 ? 1 : 0
   return TEXT_SIZE_LADDER[Math.max(0, baseIndex - steps)]!

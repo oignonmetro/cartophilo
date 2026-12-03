@@ -59,8 +59,8 @@ export function PassageCard({
   const setMode = (next: AnswerMode) => setPassageMode(device, next)
   const { parts, fills } = useMemo(() => splitGaps(point.sentence, point.answer), [point.sentence, point.answer])
   const gapCount = parts.length - 1
-  const textSize = sentenceTextSize('text-lg', point.sentence.length)
   const keyboardOpen = useKeyboardOpen()
+  const textSize = sentenceTextSize('text-lg', point.sentence.length, keyboardOpen)
   const sounds = useSessionSounds()
   const haptics = useSessionHaptics()
 

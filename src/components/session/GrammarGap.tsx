@@ -54,7 +54,6 @@ export function GrammarGap({
   const { parts, fills } = splitGaps(point.sentence, point.answer)
   const gapCount = parts.length - 1
   const split = gapCount > 1 && fills.every(Boolean)
-  const textSize = sentenceTextSize('text-xl', point.sentence.length)
   const isDesktop = useIsDesktop()
   // Écrire par défaut sur ordinateur, révéler sur téléphone : un réglage par
   // type d'écran (voir `gapModes`), indépendant de celui d'une carte de texte.
@@ -77,6 +76,7 @@ export function GrammarGap({
   // seule zone du bas (champ, correction, boutons) — voir `useKeyboardOpen`.
   // On l'allège alors pour rendre le plus de place possible à la carte.
   const keyboardOpen = useKeyboardOpen()
+  const textSize = sentenceTextSize('text-xl', point.sentence.length, keyboardOpen)
 
   // La carte défile pour son propre compte (voir plus bas) : rien ne garantit
   // que le trou tombe dans la portion visible par défaut (le haut de la

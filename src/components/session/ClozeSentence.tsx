@@ -27,7 +27,6 @@ export function ClozeSentence({
   onAnswer: (correct: boolean) => void
 }) {
   const { vocab, sentence, bank } = exercise
-  const textSize = sentenceTextSize('text-2xl', sentence.before.length + sentence.match.length + sentence.after.length)
   const [value, setValue] = useState('')
   const [checked, setChecked] = useState<null | boolean>(null)
   const [gapResolved, setGapResolved] = useState(false)
@@ -37,6 +36,11 @@ export function ClozeSentence({
   const haptics = useSessionHaptics()
   // Voir la même remarque dans `GrammarGap`.
   const keyboardOpen = useKeyboardOpen()
+  const textSize = sentenceTextSize(
+    'text-2xl',
+    sentence.before.length + sentence.match.length + sentence.after.length,
+    keyboardOpen,
+  )
   const isDesktop = useIsDesktop()
 
   // Voir la même remarque dans `GrammarGap`.
