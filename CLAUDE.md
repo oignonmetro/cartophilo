@@ -101,7 +101,10 @@ l'épreuve :
     `sep-meta1` à `sep-meta4`, tiré de l'article de Reeve et écrit avec `cours-sep`, citations de la
     *Métaphysique* dans la traduction GF de Duminil et Jaulin, et l'unité-texte `lambda6`)
   - L'esthétique
-  - La politique
+  - La politique (dont, depuis le 2026-12-03, le groupe « Locke : la philosophie politique »,
+    `sep-locke1` à `sep-locke5`, tiré de l'article de Tuckness dans la SEP et écrit avec
+    `cours-sep` : pas de « (SEP) » dans le titre, concepts clefs et citations de Locke en
+    anglais, avec une traduction proposée)
   - Les sciences humaines
   - L'épistémologie
 - **La vie** : les sous-onglets de Plotin et Marx (Idées, Textes), le

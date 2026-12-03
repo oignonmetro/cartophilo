@@ -1,0 +1,562 @@
+# Cours tiré de l'article « Locke's Political Philosophy » de la Stanford
+# Encyclopedia of Philosophy (Alex Tuckness ; révision du 6 octobre 2020),
+# sections 5 (Locke and Punishment) et 6 (Separation of Powers and the
+# Dissolution of Government).
+#
+# Citations de Locke en anglais, telles que l'article les donne (« [which] » est
+# de l'article), avec une traduction entre crochets ; concepts clefs en anglais.
+# Coquilles écartées : le partage du législatif entre Communes, Lords et Roi est
+# renvoyé par l'article à « 1.151 », repère douteux, non repris ; la prérogative
+# est le droit d'agir sans autorisation de la loi (« for a law » dans l'article).
+
+id: sep-locke4
+title: "Châtiment, séparation des pouvoirs et résistance"
+subtitle: "*Punishment*, *prerogative*, « appeal to heaven »"
+icon: "column"
+color: "red"
+group: "Locke : la philosophie politique"
+lessons:
+- id: "sep-locke4-l1"
+  title: "Political power et le droit de punir dans l'état de nature"
+  notes: |-
+    **La théorie du {blue}*punishment*{/blue} ({violet}châtiment{/violet}) est au centre de la politique de Locke, puisqu'il définit le pouvoir politique par le droit de punir.**
+
+    {blue}*Political power*{/blue} ({violet}pouvoir politique{/violet}) : {teal}« a right of making laws with penalties of death{/teal}, {teal}and consequently all less Penalties »{/teal} [un droit de faire des lois assorties de la peine de mort, et par conséquent de toutes les peines moindres] (*Two Treatises* 2.3).
+
+    **Une doctrine {teal}« very strange »{/teal}.** Locke appelle lui-même sa thèse une {teal}« very strange doctrine »{/teal} [doctrine très étrange] (2.9), sans doute parce qu'elle heurte l'idée que seuls les souverains peuvent punir.
+
+    **L'argument.**
+    1. Punir suppose une loi.
+    2. Or l'état de nature a {amber}la loi de nature{/amber} pour le gouverner : on peut donc y dire qu'un individu en « punit » un autre.
+    3. La loi fondamentale veut la conservation de l'humanité, et elle serait {teal}« in vain »{/teal} [vaine] si aucun pouvoir humain ne la faisait exécuter (2.7).
+    4. Donc {green}les individus peuvent légitimement se punir avant tout gouvernement{/green}.
+
+    **Contre {sky}Pufendorf{/sky}**, pour qui la notion de châtiment {red}n'a pas de sens hors d'un ordre juridique positif établi{/red}.
+
+    **L'objection décisive.** Qui punit dans l'état de nature est {pink}juge en sa propre cause{/pink}. Locke l'accorde volontiers : c'est un {violet}inconvénient{/violet} sérieux ({blue}*inconvenience*{/blue}) et {coral}une raison première de sortir de l'état de nature{/coral} (2.13).
+
+    **Ce qu'on transfère en entrant en société.** Dans l'état de nature, l'homme peut se livrer aux {blue}*innocent delights*{/blue} ({violet}plaisirs innocents{/violet}), chercher sa conservation dans les limites de la loi naturelle, et punir ses violations. En société civile, le premier de ces deux pouvoirs est {amber}limité par la loi{/amber}, le second {amber}transféré au gouvernement{/amber} (2.128-130) : {coral}le droit de punir de la nature fonde le droit du gouvernement d'user de la force{/coral}.
+  points:
+  - id: "sep-locke4-l1-p1"
+    sentence: "__Définition du *political power*__ : « a right of ___ with penalties of death, and consequently all less Penalties »."
+    answer: "making laws"
+    alt: []
+    explanation: "Un droit de faire des lois. *Two Treatises* 2.3."
+    citation: true
+  - id: "sep-locke4-l1-p2"
+    sentence: "__Définition du *political power*__ : « a right of making laws with ___, and consequently all less Penalties »."
+    answer: "penalties of death"
+    alt: []
+    explanation: "La peine de mort. *Two Treatises* 2.3."
+    citation: true
+  - id: "sep-locke4-l1-p3"
+    sentence: "__Définition du *political power*__ : « a right of making laws with penalties of death, and consequently ___ »."
+    answer: "all less Penalties"
+    alt: []
+    explanation: "Toutes les peines moindres. *Two Treatises* 2.3."
+    citation: true
+  - id: "sep-locke4-l1-p4"
+    sentence: "« a right of making laws with penalties of death, and consequently all less Penalties » (*Two Treatises*, ___)"
+    answer: "2.3"
+    alt: []
+    citation: true
+  - id: "sep-locke4-l1-p5"
+    sentence: "__La notion que Locke définit par le droit de faire des lois assorties de peines__ est le **___** (pouvoir politique)."
+    answer: "political power"
+    alt: []
+  - id: "sep-locke4-l1-p6"
+    sentence: "__Locke nomme sa théorie du châtiment__ une « very ___ doctrine »."
+    answer: "strange"
+    alt: []
+    explanation: "Très étrange. *Two Treatises* 2.9."
+    citation: true
+  - id: "sep-locke4-l1-p7"
+    sentence: "__La doctrine est « étrange »__ parce qu'elle heurte l'idée que seuls les **___** peuvent punir."
+    answer: "souverains"
+    alt: ["sovereigns"]
+  - id: "sep-locke4-l1-p8"
+    sentence: "__Punir exige une loi__ : l'état de nature le permet parce qu'il est gouverné par la **___**."
+    answer: "loi de nature"
+    alt: ["loi naturelle", "law of nature"]
+  - id: "sep-locke4-l1-p9"
+    sentence: "__Sans pouvoir humain pour l'exécuter, la loi de nature__ serait « in ___ »."
+    answer: "vain"
+    alt: []
+    explanation: "Vaine. *Two Treatises* 2.7."
+    citation: true
+  - id: "sep-locke4-l1-p10"
+    sentence: "__La notion de châtiment n'aurait aucun sens hors d'un ordre juridique positif__ : thèse de **___**, que Locke combat."
+    answer: "Pufendorf"
+    alt: []
+  - id: "sep-locke4-l1-p11"
+    sentence: "__L'objection décisive au droit de punir dans l'état de nature__ : chacun y serait **___**."
+    answer: "juge en sa propre cause"
+    alt: ["juge dans sa propre cause"]
+  - id: "sep-locke4-l1-p12"
+    sentence: "__Que les hommes soient juges en leur propre cause__ est un inconvénient sérieux et une raison première de **___** l'état de nature."
+    answer: "quitter"
+    alt: ["sortir de"]
+    explanation: "*Two Treatises* 2.13."
+  - id: "sep-locke4-l1-p13"
+    sentence: "__Dans l'état de nature__, les actions qui ne violent aucune loi applicable sont des **___** (plaisirs innocents)."
+    answer: "innocent delights"
+    alt: []
+  - id: "sep-locke4-l1-p14"
+    sentence: "__En entrant en société civile__, le pouvoir de punir est **___** au gouvernement."
+    answer: "transféré"
+    alt: ["transferred"]
+    explanation: "*Two Treatises* 2.128-130."
+  - id: "sep-locke4-l1-p15"
+    sentence: "__Le droit du gouvernement d'user de la **force**__ a pour fondement le pouvoir de **___** dans l'état de nature."
+    answer: "punir"
+    alt: ["punish"]
+- id: "sep-locke4-l2"
+  title: "Rétribuer ou réparer : les principes du châtiment"
+  notes: |-
+    **Selon quels principes punir ? On oppose les justifications {blue}*forward-looking*{/blue} ({violet}tournées vers l'avenir{/violet}) et {blue}*backward-looking*{/blue} ({violet}tournées vers le passé{/violet}).**
+
+    | Justification | Ce qu'elle vise |
+    | *Forward-looking* | dissuader, protéger, amender |
+    | *Backward-looking* | rétribuer le tort à sa mesure |
+
+    **Un texte qui semble mêler les deux.** Dans l'état de nature, un homme acquiert pouvoir sur un autre, mais {teal}« no absolute or arbitrary Power »{/teal}, {teal}« to use a criminal{/teal} when he has got him in his hands, {teal}according to the passionate heats{/teal}, or boundless extravagancy of his own will, {teal}but only to retribute to him{/teal}, so far as {teal}calm reason and conscience dictates{/teal}, {teal}what is proportionate to his transgression{/teal}, which is so much as may serve for {teal}reparation and restraint{/teal}. For these two are the only reasons, why one man may lawfully do harm to another, which is that [which] we call punishment. » (*Two Treatises* 2.8)
+
+    En substance : {green}pas de pouvoir absolu ou arbitraire sur le coupable{/green}, selon l'emportement ; seulement lui rendre, selon la raison calme et la conscience, ce qui est {amber}proportionné à sa faute{/amber}, autant qu'il faut pour la {amber}réparation{/amber} et la {amber}répression{/amber}, seules raisons de faire légitimement du mal à un autre.
+
+    **Deux lectures.** {sky}Simmons{/sky} : Locke combine les deux justifications. {sky}Tuckness{/sky} : au XVIIe siècle, on employait couramment « retribute » dans des théories qui {red}rejettent le rétributivisme{/red} d'aujourd'hui ; la juste mesure est celle qui {green}dédommage la victime, protège le public et dissuade{/green}. Les écrits sur la tolérance, l'éducation et la religion vont dans le même sens.
+
+    **L'intérêt de la {blue}*restitution*{/blue}.** Elle regarde {amber}en arrière{/amber}, puisqu'elle rétablit un état antérieur, et {amber}en avant{/amber}, puisqu'elle procure un bien réel à qui la reçoit. Dès l'état de nature, punir sert la fin positive de {coral}conserver la vie et la propriété humaines{/coral}, et le châtiment du gouvernement répond à la même fin.
+  points:
+  - id: "sep-locke4-l2-p1"
+    sentence: "__Dissuader, protéger la société et amender le criminel__ sont des justifications **___** (tournées vers l'avenir)."
+    answer: "forward-looking"
+    alt: []
+  - id: "sep-locke4-l2-p2"
+    sentence: "__La rétribution, qui inflige un mal comparable au crime,__ est une justification **___** (tournée vers le passé)."
+    answer: "backward-looking"
+    alt: []
+  - id: "sep-locke4-l2-p3"
+    sentence: "__Le pouvoir sur le coupable dans l'état de nature__ n'est « no ___ or arbitrary Power »."
+    answer: "absolute"
+    alt: []
+    explanation: "Aucun pouvoir absolu. *Two Treatises* 2.8."
+    citation: true
+  - id: "sep-locke4-l2-p4"
+    sentence: "__Le pouvoir sur le coupable dans l'état de nature__ n'est « no absolute or ___ Power »."
+    answer: "arbitrary"
+    alt: []
+    explanation: "Ni arbitraire. *Two Treatises* 2.8."
+    citation: true
+  - id: "sep-locke4-l2-p5"
+    sentence: "__Le coupable ne doit pas être traité__ « according to the ___, or boundless extravagancy of his own will »."
+    answer: "passionate heats"
+    alt: []
+    explanation: "Selon les emportements. *Two Treatises* 2.8."
+    citation: true
+  - id: "sep-locke4-l2-p6"
+    sentence: "__On ne peut que lui rendre__, « so far as ___ and conscience dictates, what is proportionate to his transgression »."
+    answer: "calm reason"
+    alt: []
+    explanation: "La raison calme. *Two Treatises* 2.8."
+    citation: true
+  - id: "sep-locke4-l2-p7"
+    sentence: "__On ne peut que lui rendre__, « so far as calm reason and ___ dictates, what is proportionate to his transgression »."
+    answer: "conscience"
+    alt: []
+    explanation: "*Two Treatises* 2.8."
+    citation: true
+  - id: "sep-locke4-l2-p8"
+    sentence: "__On ne peut que lui rendre__, « so far as calm reason and conscience dictates, what is ___ to his transgression »."
+    answer: "proportionate"
+    alt: []
+    explanation: "Ce qui est proportionné. *Two Treatises* 2.8."
+    citation: true
+  - id: "sep-locke4-l2-p9"
+    sentence: "__La mesure de la peine__ est ce qui peut servir à « ___ and restraint »."
+    answer: "reparation"
+    alt: []
+    explanation: "Réparation. *Two Treatises* 2.8."
+    citation: true
+  - id: "sep-locke4-l2-p10"
+    sentence: "__La mesure de la peine__ est ce qui peut servir à « reparation and ___ »."
+    answer: "restraint"
+    alt: []
+    explanation: "Répression, contention. *Two Treatises* 2.8."
+    citation: true
+  - id: "sep-locke4-l2-p11"
+    sentence: "« For these two are the only reasons, why one man may lawfully do harm to another » (*Two Treatises*, ___)"
+    answer: "2.8"
+    alt: []
+    citation: true
+  - id: "sep-locke4-l2-p12"
+    sentence: "__Locke combinerait rétribution et réparation__ : lecture de **___**."
+    answer: "Simmons"
+    alt: []
+  - id: "sep-locke4-l2-p13"
+    sentence: "__Au XVIIe siècle, « retribute » se disait dans des théories hostiles au rétributivisme__ : argument de **___**."
+    answer: "Tuckness"
+    alt: []
+  - id: "sep-locke4-l2-p14"
+    sentence: "__La notion qui regarde en arrière en rétablissant un état antérieur, et en avant en profitant à qui la reçoit,__ est la **___**."
+    answer: "restitution"
+    alt: []
+  - id: "sep-locke4-l2-p15"
+    sentence: "__Dès l'état de nature__, punir sert la fin positive de **___** la vie et la propriété humaines."
+    answer: "conserver"
+    alt: ["préserver"]
+- id: "sep-locke4-l3"
+  title: "Punir au niveau international"
+  notes: |-
+    **Locke décrit les relations internationales comme un {violet}état de nature{/violet} : {coral}les États devraient donc pouvoir punir les violations de la loi naturelle{/coral}, comme les individus avant tout gouvernement.**
+
+    {yellow}On pourrait ainsi punir des crimes de guerre ou contre l'humanité que ni le droit de l'État ni le droit international ne prévoient{/yellow} : si, pendant la Seconde Guerre mondiale, le « crime d'agression » n'était pas encore reconnu comme punissable, ceux dont les actes violaient la loi qui défend de priver autrui de la vie, de la liberté ou des biens restaient punissables.
+
+    **La lecture la plus courante** tient donc le pouvoir de punir pour {violet}symétrique{/violet} dans les deux cas.
+
+    **{sky}Tuckness{/sky} plaide l'asymétrie.** Locke limite les fins des États : le pouvoir du gouvernement sert {amber}à protéger les droits de ses propres citoyens{/amber}, non de tous les hommes (*Two Treatises* 1.92, 2.88, 2.95, 2.131, 2.147).
+    - Dans l'état de nature, on punit pour conserver sa société, qui est {green}l'humanité entière{/green} ; une fois les États formés, au bénéfice de {pink}sa société particulière{/pink}.
+    - Dans l'état de nature, nul n'est tenu de risquer sa vie pour autrui (2.6), donc pas de la risquer pour punir.
+    - Les individus {coral}n'ont donc pas consenti à ce que l'État risque leur vie pour punir par altruisme des crimes internationaux{/coral} : Locke s'opposerait à ce qu'on y contraigne des soldats.
+  points:
+  - id: "sep-locke4-l3-p1"
+    sentence: "__Locke décrit les relations internationales__ comme un **___**."
+    answer: "état de nature"
+    alt: ["state of nature"]
+  - id: "sep-locke4-l3-p2"
+    sentence: "__Dans la lecture la plus courante__, le pouvoir de punir entre États est **___** de celui des individus dans l'état de nature."
+    answer: "symétrique"
+    alt: ["symmetrical"]
+  - id: "sep-locke4-l3-p3"
+    sentence: "__Une asymétrie entre punir dans l'état de nature et punir entre États__ est défendue par **___**."
+    answer: "Tuckness"
+    alt: []
+  - id: "sep-locke4-l3-p4"
+    sentence: "__Le pouvoir du gouvernement sert à protéger les droits__ de ses **propres ___**, non de tous les hommes."
+    answer: "citoyens"
+    alt: ["citizens"]
+  - id: "sep-locke4-l3-p5"
+    sentence: "__Dans l'état de nature__, la société qu'on conserve en punissant est l'**___**."
+    answer: "humanité entière"
+    alt: ["humanité", "mankind"]
+  - id: "sep-locke4-l3-p6"
+    sentence: "__Dans l'état de nature__, nul n'est tenu de **risquer sa ___** pour autrui."
+    answer: "vie"
+    alt: ["life"]
+    explanation: "*Two Treatises* 2.6."
+  - id: "sep-locke4-l3-p7"
+    sentence: "__Les individus n'ont pas consenti__ à ce que l'État risque leur vie pour une punition **___** de crimes internationaux."
+    answer: "altruiste"
+    alt: ["altruistic"]
+- id: "sep-locke4-l4"
+  title: "Legislative, executive, federative power"
+  notes: |-
+    **Le gouvernement légitime repose sur la {violet}séparation des pouvoirs{/violet}, dont le premier est le {blue}*legislative power*{/blue} ({violet}pouvoir législatif{/violet}).**
+
+    **La suprématie du législatif.** Il est {amber}suprême{/amber} (*Two Treatises* 2.149) : il a l'autorité dernière sur {teal}« how the force for the commonwealth shall be employed »{/teal} [la manière dont la force de la république sera employée] (2.143). Il reste {coral}lié par la loi de nature{/coral} : il pose des lois qui en poursuivent les fins et fixent les peines (2.135).
+
+    | Pouvoir | Fonction |
+    | *Legislative* | faire les lois |
+    | *Executive* | les appliquer aux cas |
+    | *Federative* | agir envers l'étranger |
+
+    L'{blue}*executive power*{/blue} ({violet}exécutif{/violet}) fait appliquer la loi dans les cas particuliers. Le {blue}*federative power*{/blue} ({violet}pouvoir fédératif{/violet}) est le droit d'agir sur la scène internationale selon la loi de nature : les pays étant entre eux dans l'état de nature, ils doivent en suivre les préceptes et peuvent se punir de leurs violations pour protéger leurs citoyens.
+
+    **Pas de pouvoir judiciaire.** L'absence s'éclaire si l'on distingue {amber}pouvoirs et institutions{/amber} : un pouvoir est {green}une fonction qu'on peut légitimement exercer{/green}.
+    - La suprématie du législatif ne dit {red}pas que le parlement domine le roi{/red}, seulement que {teal}« what can give laws to another, must needs be superior to him »{/teal} [ce qui peut donner des lois à autrui lui est nécessairement supérieur] (2.150).
+    - Plusieurs institutions peuvent partager un pouvoir : {yellow}Communes, Lords et Roi devaient tous consentir à une loi{/yellow}, tous trois avaient part au législatif.
+    - Une même personne peut en exercer plusieurs : exécutif et fédératif sont d'ordinaire dans les mêmes mains.
+
+    Il n'y a donc {coral}aucune correspondance terme à terme entre pouvoirs et institutions{/coral} (Tuckness).
+  points:
+  - id: "sep-locke4-l4-p1"
+    sentence: "__Le premier et suprême des pouvoirs__ est chez Locke le **___**."
+    answer: "legislative power"
+    alt: ["pouvoir législatif"]
+    explanation: "*Two Treatises* 2.149."
+  - id: "sep-locke4-l4-p2"
+    sentence: "__Le législatif décide__ « how the ___ for the commonwealth shall be employed »."
+    answer: "force"
+    alt: []
+    explanation: "La force de la république. *Two Treatises* 2.143."
+    citation: true
+  - id: "sep-locke4-l4-p3"
+    sentence: "__Quoique suprême__, le législatif reste lié par la **___**."
+    answer: "loi de nature"
+    alt: ["loi naturelle", "law of nature"]
+  - id: "sep-locke4-l4-p4"
+    sentence: "__Le pouvoir qui applique la loi aux cas particuliers__ est l'**___**."
+    answer: "executive power"
+    alt: ["exécutif"]
+  - id: "sep-locke4-l4-p5"
+    sentence: "__Le droit d'agir sur la scène internationale selon la loi de nature__ est le **___** (pouvoir fédératif)."
+    answer: "federative power"
+    alt: []
+  - id: "sep-locke4-l4-p6"
+    sentence: "__Les pays peuvent se punir pour des violations de la loi naturelle__ parce qu'ils sont entre eux dans l'**___**."
+    answer: "état de nature"
+    alt: ["state of nature"]
+  - id: "sep-locke4-l4-p7"
+    sentence: "__L'absence d'un pouvoir judiciaire s'éclaire__ si l'on distingue les pouvoirs des **___**."
+    answer: "institutions"
+    alt: []
+  - id: "sep-locke4-l4-p8"
+    sentence: "__Un pouvoir__ est une **___** qu'on peut légitimement exercer."
+    answer: "fonction"
+    alt: ["function"]
+  - id: "sep-locke4-l4-p9"
+    sentence: "__La raison de la suprématie législative__ : « what can ___ to another, must needs be superior to him »."
+    answer: "give laws"
+    alt: []
+    explanation: "Donner des lois. *Two Treatises* 2.150."
+    citation: true
+  - id: "sep-locke4-l4-p10"
+    sentence: "__La raison de la suprématie législative__ : « what can give laws to another, must needs be ___ to him »."
+    answer: "superior"
+    alt: []
+    explanation: "Supérieur. *Two Treatises* 2.150."
+    citation: true
+  - id: "sep-locke4-l4-p11"
+    sentence: "« what can give laws to another, must needs be superior to him » (*Two Treatises*, ___)"
+    answer: "2.150"
+    alt: []
+    citation: true
+  - id: "sep-locke4-l4-p12"
+    sentence: "__Au temps de Locke__, le législatif était partagé entre la Chambre des communes, la Chambre des lords et le **___**."
+    answer: "Roi"
+    alt: ["King"]
+  - id: "sep-locke4-l4-p13"
+    sentence: "__Les deux pouvoirs d'ordinaire réunis dans les mêmes mains__ sont l'exécutif et le **___**."
+    answer: "fédératif"
+    alt: ["federative"]
+- id: "sep-locke4-l5"
+  title: "Interpréter, et Montesquieu"
+  notes: |-
+    **Locke admet des tribunaux, mais {red}l'interprétation n'est pas pour lui un pouvoir distinct{/red}.**
+
+    **Pourquoi.** Légiférer, c'est surtout {amber}énoncer une règle générale{/amber} qui dit quels actes reçoivent quelles peines ; exécuter, c'est {amber}juger comment l'appliquer au cas et user de la force{/amber} comme la règle le prescrit (*Two Treatises* 2.88-89). Les deux exigent d'interpréter.
+    - L'exécutif interprète les lois à la lumière de la loi naturelle : les lois positives {teal}« are only so far right{/teal}, as they are {teal}founded on the law of nature{/teal}, by which they are to be {teal}regulated and interpreted »{/teal} [ne sont justes qu'autant qu'elles sont fondées sur la loi de nature, par laquelle elles doivent être réglées et interprétées] (2.12).
+    - Le législatif interprète la loi naturelle quand il la {violet}précise{/violet} et l'applique aux circonstances (2.135).
+
+    Interpréter {coral}appartient aux deux fonctions{/coral}, il n'en forme pas une troisième.
+
+    **Proche de {sky}Montesquieu{/sky}.** La division célèbre en législatif, exécutif et judiciaire paraît différente, mais Montesquieu maintient la supériorité du législatif, fait de l'exécutif ce qui touche {amber}aux affaires internationales{/amber} (le fédératif de Locke) et du judiciaire {amber}l'exécution intérieure des lois{/amber} (l'exécutif de Locke) : {green}la terminologie a changé plus que les concepts{/green}. Arrêter, juger et punir relèvent pour Locke de la même fonction d'exécution.
+
+    **Constitutions mixtes.** Locke tient à ce que le législatif contienne une {violet}assemblée de représentants élus{/violet}, mais il peut aussi comporter des éléments monarchiques et aristocratiques : le peuple est libre de former des {blue}*mixed constitutions*{/blue}. La théorie n'impose pas une constitution unique ; elle veut surtout que les représentants aient {coral}assez de pouvoir pour arrêter les atteintes à la liberté et les impôts injustifiés{/coral}.
+  points:
+  - id: "sep-locke4-l5-p1"
+    sentence: "__Locke n'érige pas en pouvoir distinct__ la fonction d'**___** les lois."
+    answer: "interpréter"
+    alt: ["interprétation", "interpretation"]
+  - id: "sep-locke4-l5-p2"
+    sentence: "__Légiférer__, c'est surtout énoncer une **règle ___** fixant quelles actions reçoivent quelles peines."
+    answer: "générale"
+    alt: ["general"]
+  - id: "sep-locke4-l5-p3"
+    sentence: "__Les lois positives__ « are only so far right, as they are founded on the ___ »."
+    answer: "law of nature"
+    alt: []
+    explanation: "Fondées sur la loi de nature. *Two Treatises* 2.12."
+    citation: true
+  - id: "sep-locke4-l5-p4"
+    sentence: "__Les lois positives sont fondées sur la loi de nature__, « by which they are to be ___ and interpreted »."
+    answer: "regulated"
+    alt: []
+    explanation: "Réglées. *Two Treatises* 2.12."
+    citation: true
+  - id: "sep-locke4-l5-p5"
+    sentence: "__Les lois positives sont fondées sur la loi de nature__, « by which they are to be regulated and ___ »."
+    answer: "interpreted"
+    alt: []
+    explanation: "Interprétées. *Two Treatises* 2.12."
+    citation: true
+  - id: "sep-locke4-l5-p6"
+    sentence: "« are only so far right, as they are founded on the law of nature » (*Two Treatises*, ___)"
+    answer: "2.12"
+    alt: []
+    citation: true
+  - id: "sep-locke4-l5-p7"
+    sentence: "__Le législatif interprète lui aussi la loi naturelle__ quand il la rend plus **___** pour les circonstances."
+    answer: "précise"
+    alt: ["spécifique", "specific"]
+  - id: "sep-locke4-l5-p8"
+    sentence: "__La judiciaire de Montesquieu__, exécution intérieure des lois, correspond au pouvoir **___** de Locke."
+    answer: "exécutif"
+    alt: ["executive"]
+  - id: "sep-locke4-l5-p9"
+    sentence: "__L'exécutif de Montesquieu__, tourné vers les affaires internationales, correspond au pouvoir **___** de Locke."
+    answer: "fédératif"
+    alt: ["federative"]
+  - id: "sep-locke4-l5-p10"
+    sentence: "__Arrêter, juger et punir__ relèvent pour Locke de la même fonction : **___** la loi."
+    answer: "exécuter"
+    alt: ["exécution"]
+  - id: "sep-locke4-l5-p11"
+    sentence: "__Le peuple peut former des constitutions qui joignent éléments monarchiques, aristocratiques et élus__, dites **___**."
+    answer: "mixed"
+    alt: ["mixtes"]
+  - id: "sep-locke4-l5-p12"
+    sentence: "__Le législatif doit contenir une assemblée de **représentants ___**__."
+    answer: "élus"
+    alt: ["elected"]
+  - id: "sep-locke4-l5-p13"
+    sentence: "__Les représentants doivent pouvoir arrêter les atteintes à la liberté et les **___** injustifiés__."
+    answer: "impôts"
+    alt: ["taxes"]
+- id: "sep-locke4-l6"
+  title: "La communauté suprême et le right of revolution"
+  notes: |-
+    **Derrière le législatif suprême, {green}la communauté reste le véritable pouvoir suprême{/green}.**
+
+    **Un dépôt.** Le peuple garde le droit de {teal}« remove or alter »{/teal} [destituer ou changer] le législatif (*Two Treatises* 2.149). Il a confié le pouvoir au gouvernement ({blue}*trust*{/blue}, {violet}confiance{/violet} ou mandat) : sous toute constitution, {coral}la délégation du pouvoir est conditionnelle{/coral}.
+
+    **La société** elle-même peut être détruite par une {violet}invasion étrangère{/violet} (2.211). Mais Locke s'intéresse surtout aux cas où le peuple reprend son autorité et renverse le gouvernement (2.212-217) :
+    - la {amber}règle de droit{/amber} est méprisée ;
+    - les représentants sont {amber}empêchés de s'assembler{/amber} ;
+    - le mode d'élection est changé {amber}sans consentement{/amber} du peuple ;
+    - le peuple est {amber}livré à une puissance étrangère{/amber}.
+
+    On peut aussi se rebeller quand le gouvernement tente d'{amber}ôter leurs droits{/amber} aux gens (2.222).
+
+    **{amber}__N'est-ce pas ouvrir au désordre ?__{/amber}** Non (2.224-226) :
+    1. {coral}les opprimés se rebelleront de toute façon{/coral} ;
+    2. {coral}ceux qui ne le sont pas ne se rebelleront guère{/coral} ;
+    3. {coral}la menace d'une rébellion rend la tyrannie moins probable{/coral}.
+  points:
+  - id: "sep-locke4-l6-p1"
+    sentence: "__Au-delà du législatif__, le véritable pouvoir suprême reste la **___**."
+    answer: "communauté"
+    alt: ["community"]
+  - id: "sep-locke4-l6-p2"
+    sentence: "__Le peuple garde le droit__ de « ___ or alter » le législatif."
+    answer: "remove"
+    alt: []
+    explanation: "Destituer. *Two Treatises* 2.149."
+    citation: true
+  - id: "sep-locke4-l6-p3"
+    sentence: "__Le peuple garde le droit__ de « remove or ___ » le législatif."
+    answer: "alter"
+    alt: []
+    explanation: "Changer. *Two Treatises* 2.149."
+    citation: true
+  - id: "sep-locke4-l6-p4"
+    sentence: "Le peuple garde le droit de « remove or alter » le législatif (*Two Treatises*, ___)"
+    answer: "2.149"
+    alt: []
+    citation: true
+  - id: "sep-locke4-l6-p5"
+    sentence: "__Sous toute constitution légitime__, la délégation du pouvoir est **___**."
+    answer: "conditionnelle"
+    alt: ["conditional"]
+  - id: "sep-locke4-l6-p6"
+    sentence: "__La société tout entière peut être dissoute__ par une **___** étrangère réussie."
+    answer: "invasion"
+    alt: []
+    explanation: "*Two Treatises* 2.211."
+  - id: "sep-locke4-l6-p7"
+    sentence: "__Le peuple peut renverser un gouvernement__ qui méprise la **___**."
+    answer: "règle de droit"
+    alt: ["rule of law"]
+    explanation: "*Two Treatises* 2.212-217."
+  - id: "sep-locke4-l6-p8"
+    sentence: "__Le peuple peut reprendre son autorité__ si ses représentants sont empêchés de **___**."
+    answer: "s'assembler"
+    alt: ["se réunir"]
+  - id: "sep-locke4-l6-p9"
+    sentence: "__Le peuple peut reprendre son autorité__ si le mode d'**___** est changé sans son consentement."
+    answer: "élection"
+    alt: []
+  - id: "sep-locke4-l6-p10"
+    sentence: "__Le peuple peut reprendre son autorité__ s'il est livré à une puissance **___**."
+    answer: "étrangère"
+    alt: ["foreign"]
+  - id: "sep-locke4-l6-p11"
+    sentence: "__Les opprimés se rebelleront de toute façon et les autres ne se rebelleront guère__, et la menace même de la révolte rend la **___** moins probable."
+    answer: "tyrannie"
+    alt: ["tyranny"]
+    explanation: "*Two Treatises* 2.224-226."
+  - id: "sep-locke4-l6-p12"
+    sentence: "__La justification de la rébellion par ses effets__ se lit au *Two Treatises*, ___."
+    answer: "2.224-226"
+    alt: ["2.224–6"]
+- id: "sep-locke4-l7"
+  title: "Prerogative et appeal to heaven"
+  notes: |-
+    **La séparation des pouvoirs se complique avec la {blue}*prerogative*{/blue} ({violet}prérogative{/violet}) : {coral}le droit pour l'exécutif d'agir sans autorisation de la loi, voire contre elle{/coral}, pour mieux accomplir les lois qui visent la conservation de la vie humaine.**
+
+    ? Prerogative : La prérogative, le pouvoir de faire le bien public sans règle.
+
+    {yellow}Un roi peut faire abattre une maison pour arrêter l'incendie d'une ville{/yellow} (*Two Treatises* 2.159). Définition large : {teal}« the power of doing public good without a rule »{/teal} [le pouvoir de faire le bien public sans règle] (2.166).
+
+    **Pourquoi l'admettre, malgré la suprématie du législatif.** {amber}Les règles générales ne couvrent pas tous les cas{/amber} ; {amber}les suivre rigidement nuirait au bien public{/amber} ; {amber}le législatif ne siège pas toujours{/amber} (2.160).
+
+    **Qui juge l'abus ?** Cela dépend de la constitution :
+    - si le chef de l'exécutif n'a pas part au législatif suprême, celui-ci peut, à sa rentrée, {green}annuler ses décisions{/green} ;
+    - s'il a un {violet}veto{/violet}, c'est l'{red}impasse{/red} ; de même s'il peut seul convoquer le parlement et refuse de le faire.
+
+    Alors {coral}il n'y a pas de juge sur terre{/coral}, et les deux partis peuvent en {teal}« appeal to heaven »{/teal} [en appeler au ciel] (2.168), comme le peuple contre un gouvernement tyrannique.
+
+    **Ce que veut dire en appeler au ciel.** Les hommes, sortant de l'état de nature, instituent un gouvernement dont la constitution attribue les pouvoirs, employés à protéger les droits et le bien public. Si peuple et gouvernement disputent de l'accomplissement de cette charge, aucune autorité humaine supérieure ne reste : {green}prendre les armes et laisser Dieu juger qui a raison{/green}.
+  points:
+  - id: "sep-locke4-l7-p1"
+    sentence: "__Le droit pour l'exécutif d'agir sans autorisation de la loi, voire contre elle,__ est la **___**."
+    answer: "prerogative"
+    alt: ["prérogative"]
+  - id: "sep-locke4-l7-p2"
+    sentence: "__La prérogative vise à mieux accomplir les lois__ qui cherchent la **___** de la vie humaine."
+    answer: "conservation"
+    alt: ["préservation", "preservation"]
+  - id: "sep-locke4-l7-p3"
+    sentence: "__L'exemple de la prérogative__ : un roi ordonne d'abattre une maison pour arrêter un **___**."
+    answer: "incendie"
+    alt: ["feu", "fire"]
+    explanation: "*Two Treatises* 2.159."
+  - id: "sep-locke4-l7-p4"
+    sentence: "__Définition large de la prérogative__ : « the power of doing ___ without a rule »."
+    answer: "public good"
+    alt: []
+    explanation: "Le bien public. *Two Treatises* 2.166."
+    citation: true
+  - id: "sep-locke4-l7-p5"
+    sentence: "__Définition large de la prérogative__ : « the power of doing public good ___ »."
+    answer: "without a rule"
+    alt: []
+    explanation: "Sans règle. *Two Treatises* 2.166."
+    citation: true
+  - id: "sep-locke4-l7-p6"
+    sentence: "« the power of doing public good without a rule » (*Two Treatises*, ___)"
+    answer: "2.166"
+    alt: []
+    citation: true
+  - id: "sep-locke4-l7-p7"
+    sentence: "__La prérogative se justifie__ parce que des règles **___** ne couvrent pas tous les cas."
+    answer: "générales"
+    alt: ["general"]
+    explanation: "*Two Treatises* 2.160."
+  - id: "sep-locke4-l7-p8"
+    sentence: "__La prérogative se justifie aussi__ parce que le législatif ne **___** pas toujours."
+    answer: "siège"
+    alt: ["se réunit"]
+    explanation: "*Two Treatises* 2.160."
+  - id: "sep-locke4-l7-p9"
+    sentence: "__Entre un exécutif doté d'un **___** et le législatif__, un désaccord sur la prérogative produit une impasse."
+    answer: "veto"
+    alt: []
+  - id: "sep-locke4-l7-p10"
+    sentence: "__Quand il n'y a pas de juge sur terre__, les deux partis ont le droit d'« ___ »."
+    answer: "appeal to heaven"
+    alt: []
+    explanation: "En appeler au ciel. *Two Treatises* 2.168."
+    citation: true
+  - id: "sep-locke4-l7-p11"
+    sentence: "« appeal to heaven » (*Two Treatises*, ___)"
+    answer: "2.168"
+    alt: []
+    citation: true
+  - id: "sep-locke4-l7-p12"
+    sentence: "__En appeler au ciel__, c'est prendre les **___** contre l'adversaire et laisser Dieu juger qui a raison."
+    answer: "armes"
+    alt: ["arms"]
+  - id: "sep-locke4-l7-p13"
+    sentence: "__L'appel au ciel intervient__ quand il n'existe aucune autorité **___** supérieure pour trancher entre peuple et gouvernement."
+    answer: "humaine"
+    alt: ["human"]
