@@ -35,7 +35,7 @@ deux fichiers en entier.
 | Sources | le texte seul et son explication écrite d'abord (Claude Doc), sans commentaire | une synthèse de l'argumentation fournie, un rapport de jury, les notes d'édition |
 | Repères | mouvements et parties (`"1.1"` à `"3.4"`), `part` nommant la partie | lignes (`"13, 36-50"`), `part` nommant l'argument |
 | Leçons | 2 d'introduction, 39 de texte, 2 de prolongement | 2 d'introduction, 29 de texte, 3 de prolongement |
-| Citations | niveau 2 (51 %) | niveau 2 (45 %) |
+| Citations (avant le taux de base de 20-30 %, § 5) | niveau 2 (51 %) | niveau 2 (45 %) |
 
 Ce qu'elles ont en commun, et qu'on reprend :
 
@@ -757,8 +757,9 @@ cartes-explication.
   60 %), parler en pourcentage.
 - Le niveau de citations est **indépendant de `depth`**, qui règle le grain du
   découpage et l'ampleur du rappel.
-- **Sans demande**, le choisir d'après le texte, et le dire dans le compte
-  rendu avec la part mesurée.
+- **Sans demande**, viser le taux de base, **20 à 30 %**, ajusté d'après le
+  texte (voir « Choisir le niveau »), et le dire dans le compte rendu avec la
+  part mesurée.
 - La part vaut pour l'unité, **répartie selon la richesse** : une phrase
   célèbre ou une définition reçoit sa cascade complète même au niveau 1, une
   transition peut n'avoir aucune carte. Au niveau 4, chaque leçon atteint 90 %.
@@ -783,30 +784,31 @@ cartes-explication.
 
 #### Choisir le niveau
 
-Leçons des réglages demandés par l'utilisateur le 2026-12-03. Elles valent
-quand on choisit un niveau, qu'on en conseille un ou qu'on en rediscute.
+**Le taux de base est de 20 à 30 % des mots du texte** (décidé avec
+l'utilisateur le 2026-12-03, sur l'unité de Kant sur l'espace, descendue de
+49 à 22 %). Il n'est que rarement utile d'apprendre beaucoup de citations
+d'un texte : on part de ce taux et on l'ajuste d'après le texte, un
+dépassement restant une exception à justifier, ou une demande de
+l'utilisateur.
 
-- **Le niveau suit la densité en phrases frappantes**, non l'importance du
-  texte ni sa difficulté. Un passage fait d'exemples, qui demande beaucoup
-  d'explication mais offre peu de formules, reste **sous 50 %** (*Éthique à
-  Nicomaque*, III, 7 : le malade, la pierre, les vices du corps). Ce qui
-  demande à être compris va dans le rappel et les cartes-explication.
-- **Un traité traduit et argumentatif plafonne d'ordinaire à 65 %**, même
-  bref et canonique : *Éthique à Nicomaque*, II, 1 à 65 % au plus, VIII, 1 à
-  50 % ; *Métaphysique*, Λ, 6 à 65 %, E, 1 à 55 % ; traité 5, 1 à 65 % au plus
-  malgré ses images.
-- **45 % environ** pour ce qui se résume ou se suit sans se réciter : la suite
-  technique de propositions (traité 34, 13-14), la liste et le récit
-  réglementé (*Phèdre*, le décret d'Adrastée et ses neuf destinées).
-- **55 à 60 %** pour un texte où quelques formules portent l'argument et le
-  reste les déplie (*Phèdre*, l'âme et la beauté ; *De l'âme*, III, 9-10 ;
-  *Lettre à Pythoclès* ; Kant sur le bonheur ; Rousseau, les bornes du
-  pouvoir souverain).
+- **La part se répartit très inégalement** : elle monte sur les formules et
+  les définitions qui frappent par leur lettre même (jusqu'à 60 % d'une
+  leçon), elle tombe vers 10 % sur les leçons les moins marquantes dans leur
+  formulation (exemple, transition, remarque de méthode, liste).
+- **Les exceptions suivent la densité en phrases frappantes**, non
+  l'importance du texte ni sa difficulté. Ce qui demande à être compris va
+  dans le rappel et les cartes-explication. Au-dessus du taux de base, les
+  réglages déjà demandés donnent des plafonds, jamais des visées : 45 % pour
+  ce qui se résume ou se suit sans se réciter, 55 à 60 % pour un texte où
+  quelques formules portent l'argument, 65 % pour un traité argumentatif
+  traduit.
 - **Le niveau 4 est l'exception** : une page dont la lettre même est ce qu'on
   cite (« les deux infinis » de Pascal, Montaigne sur la coutume, Rousseau sur
   le droit du plus fort, la statue de Plotin, 1 [I, 6], 9, l'ouverture du
   traité 6). Ne pas le conseiller pour un texte parce qu'il est court ou
   célèbre, et ne pas baisser de soi-même celui qui l'a déjà.
+- Les unités écrites avant cette règle gardent leur part : ne pas les
+  abaisser sans demande.
 - Dans une liste, un exemple ou une anecdote, **des trous courts sur les
   termes**, jamais la cascade jusqu'à la phrase entière.
 - Conseiller un niveau en **pourcentage visé**, avec ce qu'on garderait en
@@ -814,7 +816,9 @@ quand on choisit un niveau, qu'on en conseille un ou qu'on en rediscute.
 
 **Pour abaisser une unité** : dresser d'abord la liste des formules à garder
 et celle des cartes à retirer, puisqu'une carte retirée perd son historique de
-révision, et attendre l'accord ; retirer alors les cartes les plus longues qui
+révision, et attendre l'accord (si l'utilisateur donne la cible et demande
+qu'on fasse soi-même la sélection, retirer sans attendre et rendre compte) ;
+retirer alors les cartes les plus longues qui
 sortent des formules gardées, en laissant les
 trous courts sur les mots clefs ; garder la cascade entière des formules retenues,
 et au moins une carte par fragment ; vérifier qu'aucune carte longue restante
