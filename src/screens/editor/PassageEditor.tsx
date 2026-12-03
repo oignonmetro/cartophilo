@@ -132,8 +132,8 @@ export function PassageEditor({
     : "";
 
   return (
-    <div className="flex min-h-0 flex-1">
-      <div className="flex min-h-0 flex-1 flex-col gap-3 border-r-2 border-line px-4 py-3">
+    <div className="flex min-h-0 min-w-0 flex-1">
+      <div className="flex min-h-0 min-w-0 flex-1 flex-col gap-3 border-r-2 border-line px-4 py-3">
         <div className="flex flex-wrap items-center gap-2">
           <span className="text-xs font-black tracking-wide text-ink-soft uppercase">
             Titre
@@ -336,7 +336,7 @@ export function PassageEditor({
         )}
       </div>
 
-      <div className="flex min-h-0 flex-1 flex-col overflow-y-auto bg-ink/3 px-6 py-6">
+      <div className="flex min-h-0 min-w-0 flex-1 flex-col overflow-y-auto bg-ink/3 px-6 py-6">
         <p className="mb-3 text-center text-xs font-black tracking-widest text-ink-faint uppercase">
           Aperçu · {citations} carte{citations > 1 ? "s" : ""}-citation
         </p>
