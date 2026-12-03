@@ -1,0 +1,941 @@
+# Unité de texte (voir content/textes.md) : Kant, Critique de la raison pure,
+# Analytique des principes, analogies de l'expérience, énoncés et preuves de 1787,
+# trad. A. Renaut (GF-Flammarion). Texte relevé dans le PDF de l'utilisateur.
+# Commentaire : B. Hall, The Arguments of Kant's Critique of Pure Reason (2011),
+# reconstructions traduites en tableaux. Citations au taux de base (20-30 %).
+
+id: kant-crp-analogies
+title: "Kant : les analogies de l'expérience (1787)"
+subtitle: "*Critique de la raison pure*, Analytique des principes"
+icon: page
+color: blue
+group: "Kant : textes de la Critique de la raison pure"
+depth: normale
+lessons:
+- id: kant-crp-analogies-i1
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le texte réunit les énoncés et les preuves, dans la version de 1787, des trois** {violet}**analogies de l'expérience**{/violet}. Elles appartiennent à l'{violet}Analytique des principes{/violet}, où {sky}Kant{/sky} énonce les jugements a priori que rend possibles l'application des catégories aux phénomènes. Après les axiomes de l'intuition et les anticipations de la perception viennent les analogies, puis les postulats de la pensée empirique. Le texte est donné dans la traduction d'{sky}Alain Renaut{/sky}.
+
+    **Pourquoi les analogies viennent-elles après tout ce qui précède ?** La Déduction a établi que les catégories valent des objets de l'expérience, le Schématisme leur a donné une signification temporelle. Il reste à montrer, catégorie par catégorie, quels principes en découlent. Les analogies le font pour les catégories de la **relation**, substance, cause, communauté : sans elles, l'Esthétique nous donnerait un temps, mais aucun ordre objectif des choses dans ce temps.
+
+    ? Analogie de l'expérience : principe qui règle a priori le rapport d'existence des phénomènes, et dit comment une existence est liée à une autre, sans permettre de la construire ni de la deviner.
+
+    | Lieu | Ce qui s'y joue |
+    | Première analogie | Dans tout changement, la **substance** __persiste__, et sa quantité dans la nature reste la même. |
+    | Deuxième analogie | La succession objective n'est connaissable que par la loi de la **causalité**. |
+    | Troisième analogie | La simultanéité objective n'est connaissable que par une **action réciproque** des substances. |
+
+    ! « Analogie » ne désigne pas ici une ressemblance approximative : en mathématique elle égale deux rapports de grandeurs et permet de construire le quatrième terme ; en philosophie elle ne donne que le rapport, non le terme.
+  tables:
+  - table: lieu-ce-qui-s-y-joue
+    exercises:
+    - {kind: order, column: Lieu}
+    - {kind: bank, column: Lieu}
+  passage:
+    label: "Introduction"
+  points:
+  - id: kant-crp-analogies-i1-1
+    sentence: "Les **analogies de l'expérience** appartiennent à l'Analytique des ___."
+    answer: "principes"
+    alt: []
+  - id: kant-crp-analogies-i1-2
+    sentence: "Les trois analogies correspondent aux catégories de la ___ : **substance**, **cause**, **communauté**."
+    answer: "relation"
+    alt: []
+  - id: kant-crp-analogies-i1-3
+    sentence: "Une analogie de l'expérience règle a priori le rapport d'___ des phénomènes."
+    answer: "existence"
+    alt: []
+  - id: kant-crp-analogies-i1-4
+    sentence: "En **mathématique**, une analogie permet de construire le quatrième terme ; en **philosophie**, elle ne donne que le ___."
+    answer: "rapport"
+    alt: []
+  - id: kant-crp-analogies-i1-5
+    sentence: "La **première** analogie porte sur la permanence de la substance, la **deuxième** sur la succession suivant la ___, la **troisième** sur la simultanéité suivant l'___."
+    answer: "causalité ; action réciproque"
+    alt: []
+  - id: kant-crp-analogies-i1-e1
+    sentence: "Après la Déduction et le **Schématisme**, les analogies montrent quels ___ découlent des catégories de la relation appliquées aux phénomènes."
+    answer: "principes"
+    alt: []
+- id: kant-crp-analogies-i2
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **La question** : {amber}**comment connaître que des phénomènes durent, se succèdent ou coexistent dans les choses, et non seulement dans mes perceptions ?**{/amber}
+
+    {coral}**Le temps lui-même n'étant pas perçu, et l'appréhension étant toujours successive, seules les catégories de la relation déterminent les rapports temporels des phénomènes**{/coral} : la substance pour la permanence, la cause pour la succession, la communauté pour la simultanéité.
+
+    **Que se joue-t-il là pour la** *Critique* **entière ?** La réponse à {sky}Hume{/sky}, que {sky}Kant{/sky} dit, dans la préface des *Prolégomènes*, l'avoir réveillé de son sommeil dogmatique, et le fondement d'une science pure de la nature, dont l'Introduction demandait comment elle est possible. La Dialectique s'appuiera sur ces acquis : on ne peut parler de substance là où rien de permanent n'est intuitionné.
+
+    **La même démarche revient trois fois**, comme le fait observer {sky}Hall{/sky} : partir d'un trait de l'expérience temporelle, demander ce qui le rend possible, écarter {red}le temps lui-même{/red} puis {red}l'appréhension{/red}, retenir {green}la catégorie{/green}.
+
+    | Rapport temporel | Pourquoi la perception ne suffit pas | Ce qui le détermine |
+    | la permanence | l'appréhension change toujours | la substance |
+    | la succession | l'imagination pourrait inverser l'ordre | la cause |
+    | la simultanéité | les perceptions ne sont jamais données ensemble comme celles d'objets coexistants | l'action réciproque |
+
+    ! Les analogies ne disent pas quelle est la cause de tel événement : elles disent qu'il en a une, et laissent à l'expérience de la trouver.
+  passage:
+    label: "Introduction"
+  points:
+  - id: kant-crp-analogies-i2-1
+    sentence: "Dans les trois preuves, deux candidats sont écartés avant la catégorie : le ___ lui-même et l'___."
+    answer: "temps ; appréhension"
+    alt: []
+  - id: kant-crp-analogies-i2-2
+    sentence: "Selon la préface des *Prolégomènes*, c'est ___ qui a réveillé Kant de son **sommeil dogmatique**."
+    answer: "Hume"
+    alt: []
+  - id: kant-crp-analogies-i2-3
+    sentence: "Les analogies fondent une science ___ de la nature, dont l'Introduction demandait la possibilité."
+    answer: "pure"
+    alt: []
+  - id: kant-crp-analogies-i2-4
+    sentence: "Les analogies ne disent pas **quelle** est la cause d'un événement : elles disent ___."
+    answer: "qu'il en a une"
+    alt: []
+  - id: kant-crp-analogies-i2-e1
+    sentence: "Pour la *Critique*, les analogies portent la réponse à ___ sur la causalité et le fondement d'une science pure de la nature."
+    answer: "Hume"
+    alt: []
+- id: kant-crp-analogies-p1
+  title: "Première analogie : le principe, et le temps qui demeure"
+  notes: |-
+    **La substance persiste à travers tout changement ; la preuve part de ce que** {coral}**le temps, où tout change, ne change pas lui-même**{/coral}.
+
+    **Pourquoi la preuve commence-t-elle par le temps, et non par les choses ?** L'Esthétique a fait du temps la forme de tous les phénomènes (§ 6) : c'est le seul point de départ que personne ne puisse contester ici. Ce premier pas pose ce qu'il faudra retrouver dans les phénomènes, un permanent, puisque le temps ne se laisse pas percevoir. Les deux autres analogies en dépendent, car ni succession ni simultanéité ne se disent sans un fond commun.
+
+    ? Substrat : ce qui se tient dessous et dont le reste n'est qu'une détermination.
+
+    ? Quantum : la quantité d'une chose, ici la somme de substance dans la nature.
+
+    **Pourquoi « connu par les phénomènes » ?** Le principe ne parle pas des choses en soi : il porte sur les changements dont nous avons {amber}__l'expérience__{/amber}.
+
+    **Pourquoi deux affirmations dans l'énoncé ?** {green}**La substance persiste**{/green}, et {green}**sa quantité est constante**{/green} : la seconde ajoute qu'il ne s'en crée ni ne s'en détruit. L'{sky}Introduction, V{/sky} citait déjà, parmi les jugements synthétiques a priori de la physique, la conservation de la quantité de matière.
+
+    **Pourquoi le temps « demeure et ne change pas » ?** Changer, c'est occuper des moments différents du temps. Si le temps changeait, {red}__il faudrait un second temps__{/red} où situer ce changement. {yellow}Les heures se succèdent dans le temps ; le temps ne succède à rien{/yellow}.
+
+    **Pourquoi « déterminations » ?** Simultanéité et succession ne sont pas des choses à côté du temps : ce sont {amber}__des manières d'y être__{/amber}.
+
+    ! La « forme permanente de l'intuition interne » n'est pas une chose permanente qu'on percevrait : c'est une forme.
+  passage:
+    label: "Première analogie"
+    text: "{coral}Dans tout changement connu par les phénomènes, la substance persiste{/coral}, et {coral}son quantum{/coral} ne se trouve dans la nature {amber}ni augmenté ni diminué{/amber}. Tous les phénomènes sont dans le temps, et c'est en lui seul, comme {violet}substrat{/violet} (comme forme permanente de l'intuition interne), qu'aussi bien {yellow}la simultanéité{/yellow} que {yellow}la succession{/yellow} se peuvent représenter. {amber}Le temps{/amber} donc, où doit être pensé tout changement des phénomènes, {coral}demeure et ne change pas{/coral}, parce qu'il est ce en quoi la successivité ou la simultanéité ne peuvent être représentés que comme en constituant des déterminations."
+    part: "Première analogie : la permanence de la substance"
+  points:
+  - id: kant-crp-analogies-p1-1
+    fragment: "1/3"
+    sentence: "« __Dans tout changement connu par les phénomènes,__ ___, et son quantum ne se trouve dans la nature ni augmenté ni diminué. »"
+    answer: "la substance persiste"
+    alt: []
+  - id: kant-crp-analogies-p1-2
+    fragment: "1/3"
+    sentence: "« Dans tout changement connu par les phénomènes, la substance persiste, et __son quantum ne se trouve dans la nature__ ___. »"
+    answer: "ni augmenté ni diminué"
+    alt: []
+  - id: kant-crp-analogies-p1-3
+    fragment: "2/3"
+    sentence: "« Tous les phénomènes sont dans le temps, et c'est en lui seul, __comme substrat__ (comme ___), qu'aussi bien la simultanéité que la succession se peuvent représenter. »"
+    answer: "forme permanente de l'intuition interne"
+    alt: []
+  - id: kant-crp-analogies-p1-4
+    fragment: "3/3"
+    sentence: "« **Le temps** donc, __où doit être pensé tout changement des phénomènes,__ ___, parce qu'il est ce en quoi la successivité ou la simultanéité ne peuvent être représentés que comme en constituant des déterminations. »"
+    answer: "demeure et ne change pas"
+    alt: []
+  - id: kant-crp-analogies-p1-5
+    fragment: "3/3"
+    sentence: "« Le temps donc, où doit être pensé tout changement des phénomènes, demeure et ne change pas, parce qu'il est ce en quoi la successivité ou la simultanéité __ne peuvent être représentés que__ ___. »"
+    answer: "comme en constituant des déterminations"
+    alt: []
+  - id: kant-crp-analogies-p1-6
+    sentence: "Selon la **première analogie**, dans tout changement la substance ___."
+    answer: "persiste"
+    alt: []
+  - id: kant-crp-analogies-p1-7
+    sentence: "Le **quantum** de la substance dans la nature reste ___."
+    answer: "constant"
+    alt: []
+  - id: kant-crp-analogies-p1-8
+    sentence: "Un **substrat** est ce dont le reste n'est qu'une ___."
+    answer: "détermination"
+    alt: []
+  - id: kant-crp-analogies-p1-9
+    sentence: "La simultanéité et la succession ne se représentent que dans le ___, comme __substrat__."
+    answer: "temps"
+    alt: []
+  - id: kant-crp-analogies-p1-10
+    sentence: "Si le temps changeait, il faudrait un ___ temps pour y situer ce changement."
+    answer: "second"
+    alt: []
+  - id: kant-crp-analogies-p1-11
+    sentence: "L'**Introduction, V**, citait la conservation de la quantité de ___ parmi les jugements synthétiques a priori de la physique."
+    answer: "matière"
+    alt: []
+  - id: kant-crp-analogies-p1-e1
+    sentence: "La première preuve part du **temps** pour fixer ce qu'il faudra retrouver dans les phénomènes : un ___, puisque le temps ne se perçoit pas."
+    answer: "permanent"
+    alt: []
+- id: kant-crp-analogies-p2
+  title: "Il faut dans les phénomènes un substrat qui représente le temps"
+  notes: |-
+    **Le temps ne se percevant pas,** {coral}**ce sont les phénomènes qui doivent offrir quelque chose qui en tienne lieu**{/coral}.
+
+    **Quel est le rôle de cette phrase dans la preuve ?** C'est la charnière : elle transporte sur les phénomènes la permanence qu'on vient d'accorder au temps. La même prémisse, que le temps n'est pas perçu, reviendra dans les deux autres analogies pour écarter la solution la plus tentante ; c'est elle qui rend les catégories indispensables. Elle prépare aussi la Réfutation de l'idéalisme, qui exigera un permanent dans l'espace.
+
+    ? Appréhension : acte par lequel l'imagination parcourt et rassemble le divers d'une intuition, un élément après l'autre.
+
+    **Pourquoi le temps n'est-il pas perçu ?** Il est la {amber}__forme__{/amber} de nos perceptions, non un de leurs objets. {yellow}On voit une feuille jaunir, non le temps passer à côté d'elle{/yellow}.
+
+    **Pourquoi « représente » le temps ?** Il faut dans le perceptible un {green}__tenant-lieu__{/green} du temps : ce par rapport à quoi on pourra dire que ceci dure, que cela change.
+
+    **Pourquoi « à travers le rapport que les phénomènes entretiennent avec lui » ?** Un changement ne se remarque que relativement à ce qui ne change pas. {yellow}Des photographies d'une même rue forment une suite ; des photographies sans rien de commun n'en forment aucune{/yellow} (l'image du folioscope est de {sky}Hall{/sky}).
+
+    ! Le substrat cherché n'est pas l'appréhension : {sky}Kant{/sky} dit aussitôt après la preuve qu'elle est toujours successive, donc toujours changeante.
+  passage:
+    label: "Première analogie"
+    text: "Or, {coral}le temps ne peut pas être perçu en lui-même{/coral}. Par conséquent, c'est {amber}dans les objets de la perception{/amber}, c'est-à-dire dans les phénomènes, que l'on doit trouver {coral}le substrat qui représente le temps en général{/coral} et dans lequel tout changement ou toute simultanéité, à travers le rapport que les phénomènes entretiennent avec lui, peuvent être perçus dans {violet}l'appréhension{/violet}."
+    part: "Première analogie : la permanence de la substance"
+  points:
+  - id: kant-crp-analogies-p2-1
+    fragment: "1/2"
+    sentence: "« Or, __le temps__ ___. »"
+    answer: "ne peut pas être perçu en lui-même"
+    alt: []
+  - id: kant-crp-analogies-p2-2
+    fragment: "2/2"
+    sentence: "« Par conséquent, c'est dans les objets de la perception, c'est-à-dire dans les phénomènes, __que l'on doit trouver__ ___ et dans lequel tout changement ou toute simultanéité, à travers le rapport que les phénomènes entretiennent avec lui, peuvent être perçus dans l'appréhension. »"
+    answer: "le substrat qui représente le temps en général"
+    alt: []
+  - id: kant-crp-analogies-p2-3
+    sentence: "La **charnière** de la première preuve : le temps ne pouvant être perçu, le substrat doit se trouver dans les ___."
+    answer: "phénomènes"
+    alt: []
+  - id: kant-crp-analogies-p2-4
+    sentence: "L'**appréhension** est l'acte par lequel l'___ parcourt le divers d'une intuition."
+    answer: "imagination"
+    alt: []
+  - id: kant-crp-analogies-p2-5
+    sentence: "Le temps n'est pas perçu parce qu'il est la ___ de nos perceptions, non un de leurs objets."
+    answer: "forme"
+    alt: []
+  - id: kant-crp-analogies-p2-6
+    sentence: "L'appréhension ne peut servir de substrat parce qu'elle est toujours ___."
+    answer: "successive"
+    alt: []
+  - id: kant-crp-analogies-p2-7
+    sentence: "L'image du **folioscope**, chez Hall, montre qu'une suite de vues demande quelque chose qui ___ à travers elles."
+    answer: "persiste"
+    alt: []
+  - id: kant-crp-analogies-p2-e1
+    sentence: "La prémisse que le temps n'est pas **perçu** reporte sur les ___ la recherche d'un permanent, et reviendra dans les deux autres analogies."
+    answer: "phénomènes"
+    alt: []
+- id: kant-crp-analogies-p3
+  title: "Ce permanent est la substance, en quantité constante"
+  notes: |-
+    **Le permanent cherché est** {coral}**la substance dans le phénomène**{/coral}**, dont la quantité ne peut donc ni croître ni diminuer.**
+
+    **Pourquoi ne conclure à la substance que maintenant ?** Il fallait d'abord faire voir un besoin, quelque chose qui demeure dans les phénomènes, avant de nommer la catégorie qui y répond : la substance n'est pas démontrée à partir de son concept, comme le feraient les rationalistes, mais exigée par la possibilité de percevoir des rapports de temps. La conclusion fournit à la deuxième analogie son sujet : ce qui se succède, ce sont les états d'une substance.
+
+    ? Substance : ce qui existe comme sujet et dont tout le reste n'est que détermination ; son schème, la forme temporelle de la catégorie, est la persistance du réel dans le temps.
+
+    **Pourquoi « dans le phénomène » ?** Il ne s'agit pas d'une substance cachée derrière les apparences : c'est {amber}__le réel présent en elles__{/amber}, que l'on connaît en appliquant la catégorie au donné.
+
+    **Pourquoi la quantité ne varie-t-elle pas ?** Une substance qui naîtrait de rien surgirait hors de tout lien avec ce qui la précède. {sky}Hall{/sky} : il faudrait raccorder deux temps, alors qu'{green}__il n'y a qu'un temps__{/green} (Esthétique, § 4).
+
+    **Où la preuve est-elle contestée ?** On passe de la {pink}persistance{/pink}, durer à travers tel changement, à la {pink}permanence{/pink}, exister toujours : des substances qui se relaieraient en se chevauchant suffiraient-elles ? La réponse que propose {sky}Hall{/sky} repose sur l'unité du temps.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | Les phénomènes sont dans des rapports de simultanéité et de succession. | prémisse |
+    | 2 | S'ils le sont, quelque chose persiste dans tout leur changement : le temps lui-même, l'appréhension ou la substance. | prémisse |
+    | 3 | Le temps, l'appréhension ou la substance persiste. | 1 et 2, modus ponens |
+    | 4 | Ce n'est pas le temps, qui ne peut être perçu. | prémisse |
+    | 5 | Ce n'est pas l'appréhension, toujours successive. | prémisse |
+    | 6 | La substance persiste dans tout changement des phénomènes. | 3, 4 et 5, syllogisme disjonctif |
+    | 7 | Si elle persiste ainsi, son quantum n'augmente ni ne diminue dans la nature. | prémisse |
+    | 8 | La substance persiste et son quantum reste le même. | 6 et 7, modus ponens |
+
+    ! La substance permanente n'est aucune des choses que nous voyons naître et périr : une bûche brûlée a changé d'état, sa matière n'est pas anéantie.
+  passage:
+    label: "Première analogie"
+    text: "Or, le substrat de tout le réel, c'est-à-dire de tout ce qui appartient à l'existence des choses, est {violet}la substance{/violet}, dans laquelle tout ce qui appartient à l'existence ne peut être pensé que {amber}comme détermination{/amber}. Par conséquent, {coral}l'élément permanent{/coral}, en relation avec lequel seulement tous les rapports temporels des phénomènes peuvent être déterminés, {coral}est la substance dans le phénomène{/coral}, c'est-à-dire le réel présent en lui, qui, comme substrat de tout changement, demeure toujours le même. Étant donné que cette substance ne peut donc changer dans l'existence, {coral}son quantum dans la nature ne peut ni augmenter ni diminuer{/coral}."
+    part: "Première analogie : la permanence de la substance"
+  points:
+  - id: kant-crp-analogies-p3-1
+    fragment: "1/3"
+    sentence: "« Or, __le substrat de tout le réel, c'est-à-dire de tout ce qui appartient à l'existence des choses, est__ ___, dans laquelle tout ce qui appartient à l'existence ne peut être pensé que comme détermination. »"
+    answer: "la substance"
+    alt: []
+  - id: kant-crp-analogies-p3-2
+    fragment: "1/3"
+    sentence: "« Or, le substrat de tout le réel, c'est-à-dire de tout ce qui appartient à l'existence des choses, est la substance, dans laquelle __tout ce qui appartient à l'existence ne peut être pensé__ ___. »"
+    answer: "que comme détermination"
+    alt: []
+  - id: kant-crp-analogies-p3-3
+    fragment: "2/3"
+    sentence: "« Par conséquent, __l'élément permanent__, en relation avec lequel seulement tous les rapports temporels des phénomènes peuvent être déterminés, est ___, c'est-à-dire le réel présent en lui, qui, comme substrat de tout changement, demeure toujours le même. »"
+    answer: "la substance dans le phénomène"
+    alt: []
+  - id: kant-crp-analogies-p3-4
+    fragment: "2/3"
+    sentence: "« Par conséquent, l'élément permanent, en relation avec lequel seulement tous les rapports temporels des phénomènes peuvent être déterminés, est la substance dans le phénomène, c'est-à-dire le réel présent en lui, qui, __comme substrat de tout changement,__ ___. »"
+    answer: "demeure toujours le même"
+    alt: []
+  - id: kant-crp-analogies-p3-5
+    fragment: "3/3"
+    sentence: "« Étant donné que cette substance ne peut donc changer dans l'existence, __son quantum dans la nature ne peut__ ___. »"
+    answer: "ni augmenter ni diminuer"
+    alt: []
+  - id: kant-crp-analogies-p3-6
+    sentence: "Dans la **substance**, tout ce qui appartient à l'existence ne peut être pensé que comme ___."
+    answer: "détermination"
+    alt: []
+  - id: kant-crp-analogies-p3-7
+    sentence: "Le **schème** de la substance est la ___ du réel dans le temps."
+    answer: "persistance"
+    alt: []
+  - id: kant-crp-analogies-p3-8
+    sentence: "La substance n'est pas tirée de son **concept**, mais exigée par la possibilité de percevoir des rapports de ___."
+    answer: "temps"
+    alt: []
+  - id: kant-crp-analogies-p3-9
+    sentence: "La difficulté de la preuve : passer de la **persistance** à la ___ de la substance."
+    answer: "permanence"
+    alt: []
+  - id: kant-crp-analogies-p3-10
+    sentence: "Pour **Hall**, une naissance absolue de substance violerait l'___ du temps."
+    answer: "unité"
+    alt: []
+  - id: kant-crp-analogies-p3-11
+    sentence: "La première analogie fournit à la **physique** le principe de conservation de la ___."
+    answer: "matière"
+    alt: []
+  - id: kant-crp-analogies-p3-e1
+    sentence: "La conclusion de la **première analogie** fournit à la suivante son sujet : ce qui se succède, ce sont les états d'une ___."
+    answer: "substance"
+    alt: []
+- id: kant-crp-analogies-q1
+  title: "Deuxième analogie : le principe et l'avertissement préliminaire"
+  notes: |-
+    **Tout changement obéit à la loi de causalité ; mais** {coral}**un changement n'est jamais que la succession des états d'une substance qui demeure**{/coral}.
+
+    **Pourquoi ouvrir la preuve par un rappel entre parenthèses ?** La deuxième analogie va chercher la cause des changements : il faut d'abord fixer ce qu'est un changement, et la première analogie vient de le permettre. L'avertissement interdit de chercher une cause à la naissance de la substance et réduit la tâche à la **succession de ses états**. Il montre aussi que les trois analogies ne sont pas juxtaposées : la deuxième s'appuie sur la première.
+
+    ? Changement : succession, dans un même sujet permanent, de deux déterminations opposées.
+
+    **Pourquoi « la loi de la liaison de la cause et de l'effet » ?** L'énoncé ne dit pas que chaque chose a une cause, mais que {amber}__chaque changement__{/amber} suit d'un autre état selon une règle.
+
+    **Pourquoi la naissance d'une substance ne serait-elle pas un changement ?** Pour changer, il faut être avant et après. {yellow}Une feuille passe du vert au jaune{/yellow} : elle change. Une substance qui commencerait n'aurait {red}__aucun état antérieur__{/red} dont elle serait passée à un autre.
+
+    **Pourquoi « le principe précédent l'a démontré » ?** Kant ne recommence pas la preuve : il {green}__reçoit l'acquis__{/green} de la permanence et le reformule.
+
+    ! « Changement » est pris au sens strict : l'apparition absolue de quelque chose n'en est pas un.
+  passage:
+    label: "Deuxième analogie"
+    text: "{coral}Tous les changements se produisent d'après la loi de la liaison de la cause et de l'effet.{/coral} (Que tous les phénomènes de la succession chronologique ne soient, dans leur globalité, que des changements, c'est-à-dire {violet}un être et un non-être se succédant l'un à l'autre dans les déterminations de la substance{/violet}, laquelle demeure là, et que par conséquent il n'y ait pas lieu d'envisager un être de la substance elle-même, qui succède à son non-être, ou un non-être de la substance, qui succède à son existence, en d'autres termes : qu'il n'y ait {amber}pas de naissance ou de disparition de la substance elle-même{/amber}, le principe précédent l'a démontré. Celui-ci aurait pu être exprimé encore de la manière suivante : {coral}toute transformation (succession) des phénomènes n'est que changement{/coral} ; car la naissance ou la disparition de la substance ne sont pas des changements de celle-ci, étant donné que le concept de changement suppose {amber}le même sujet, avec deux déterminations opposées{/amber}, comme existant, par conséquent comme permanent. Après cet avertissement préliminaire intervient la preuve.)"
+    part: "Deuxième analogie : la succession suivant la causalité"
+  points:
+  - id: kant-crp-analogies-q1-1
+    fragment: "1/4"
+    sentence: "« __**Tous les changements** se produisent d'après__ ___. »"
+    answer: "la loi de la liaison de la cause et de l'effet"
+    alt: []
+  - id: kant-crp-analogies-q1-2
+    fragment: "2/4"
+    sentence: "« (Que tous les phénomènes de la succession chronologique ne soient, dans leur globalité, que des changements, c'est-à-dire un être et un non-être se succédant l'un à l'autre dans les déterminations de la substance, laquelle demeure là, et que par conséquent il n'y ait pas lieu d'envisager un être de la substance elle-même, qui succède à son non-être, ou un non-être de la substance, qui succède à son existence, en d'autres termes : __qu'il n'y ait pas__ ___, le principe précédent l'a démontré. »"
+    answer: "de naissance ou de disparition de la substance elle-même"
+    alt: []
+  - id: kant-crp-analogies-q1-3
+    fragment: "3/4"
+    sentence: "« Celui-ci aurait pu être exprimé encore de la manière suivante : __toute transformation (succession) des phénomènes__ ___ ; car la naissance ou la disparition de la substance ne sont pas des changements de celle-ci, étant donné que le concept de changement suppose le même sujet, avec deux déterminations opposées, comme existant, par conséquent comme permanent. »"
+    answer: "n'est que changement"
+    alt: []
+  - id: kant-crp-analogies-q1-4
+    fragment: "3/4"
+    sentence: "« Celui-ci aurait pu être exprimé encore de la manière suivante : toute transformation (succession) des phénomènes n'est que changement ; car la naissance ou la disparition de la substance ne sont pas des changements de celle-ci, étant donné que __**le concept de changement** suppose__ ___, comme existant, par conséquent comme permanent. »"
+    answer: "le même sujet, avec deux déterminations opposées"
+    alt: []
+  - id: kant-crp-analogies-q1-5
+    sentence: "La **deuxième analogie** : tous les changements se produisent d'après la loi de la liaison de la ___ et de l'___."
+    answer: "cause ; effet"
+    alt: []
+  - id: kant-crp-analogies-q1-6
+    sentence: "Les phénomènes qui se succèdent sont un être et un non-être se succédant dans les ___ de la substance."
+    answer: "déterminations"
+    alt: []
+  - id: kant-crp-analogies-q1-7
+    sentence: "La **naissance** ou la disparition de la substance ne sont pas des ___ de celle-ci."
+    answer: "changements"
+    alt: []
+  - id: kant-crp-analogies-q1-8
+    sentence: "Le concept de **changement** suppose le même sujet avec deux déterminations ___."
+    answer: "opposées"
+    alt: []
+  - id: kant-crp-analogies-q1-e1
+    sentence: "L'avertissement qui précède la deuxième preuve reçoit l'acquis de la **première analogie** et réduit la question à la succession des ___ d'une substance."
+    answer: "états"
+    alt: []
+- id: kant-crp-analogies-q2
+  title: "Percevoir une succession, c'est lier deux perceptions"
+  notes: |-
+    **La preuve part d'un fait,** {coral}**je perçois des successions**{/coral}**, et remarque que toute succession suppose une liaison.**
+
+    **Pourquoi partir d'un fait aussi modeste ?** {sky}Hume{/sky} lui-même ne le nie pas : nous percevons des événements. En partant de là, {sky}Kant{/sky} prend l'adversaire sur son terrain et n'accorde rien d'avance sur la causalité. La phrase suivante ramène ce fait à un acte, la liaison, qui rattache la preuve à la Déduction : toute liaison est un ouvrage de la spontanéité, jamais un donné des sens.
+
+    ? Événement : succession objective de deux états contraires d'une chose, que Hall distingue de la simple suite de mes perceptions.
+
+    **Pourquoi « le contraire » ?** Il n'y a événement que si ce qui est maintenant {amber}__n'était pas__{/amber} tout à l'heure. {yellow}Le bateau est en aval, il ne l'était pas{/yellow}.
+
+    **Pourquoi « proprement » ?** Percevoir une succession ne se réduit pas à avoir deux perceptions : il faut les {green}**rapporter l'une à l'autre**{/green}.
+
+    **Pourquoi pas le sens ni l'intuition ?** Ils livrent un divers, {red}__non le rapport__{/red} entre ses éléments. La liaison revient à l'imagination, qui ordonne les états de la conscience selon l'avant et l'après.
+
+    ! La preuve ne suppose pas encore que la succession soit causée : elle constate seulement qu'elle est liée.
+  passage:
+    label: "Deuxième analogie"
+    text: "{amber}Je perçois que des phénomènes se succèdent{/amber}, c'est-à-dire qu'il y a à un certain moment un état des choses dont {amber}le contraire{/amber} se présentait dans l'état précédent. Je relie donc proprement deux perceptions dans le temps. Or, une telle liaison {red}n'est pas l'ouvrage du simple sens et de l'intuition{/red}, mais elle est ici le produit d'{coral}un pouvoir synthétique de l'imagination{/coral}, laquelle détermine le sens interne relativement au rapport chronologique."
+    part: "Deuxième analogie : la succession suivant la causalité"
+  points:
+  - id: kant-crp-analogies-q2-1
+    fragment: "2/3"
+    sentence: "« __Je relie donc proprement__ ___. »"
+    answer: "deux perceptions dans le temps"
+    alt: []
+  - id: kant-crp-analogies-q2-2
+    fragment: "3/3"
+    sentence: "« Or, __une telle liaison n'est pas__ ___, mais elle est ici le produit d'un pouvoir synthétique de l'imagination, laquelle détermine le sens interne relativement au rapport chronologique. »"
+    answer: "l'ouvrage du simple sens et de l'intuition"
+    alt: []
+  - id: kant-crp-analogies-q2-3
+    fragment: "3/3"
+    sentence: "« Or, une telle liaison n'est pas l'ouvrage du simple sens et de l'intuition, __mais elle est ici le produit__ d'___, laquelle détermine le sens interne relativement au rapport chronologique. »"
+    answer: "un pouvoir synthétique de l'imagination"
+    alt: []
+  - id: kant-crp-analogies-q2-4
+    sentence: "La deuxième preuve part du fait que je perçois que des phénomènes ___."
+    answer: "se succèdent"
+    alt: []
+  - id: kant-crp-analogies-q2-5
+    sentence: "Il y a succession quand un état présente le ___ de ce que présentait l'état précédent."
+    answer: "contraire"
+    alt: []
+  - id: kant-crp-analogies-q2-6
+    sentence: "La liaison de deux perceptions n'est pas l'ouvrage du simple **sens** et de l'___."
+    answer: "intuition"
+    alt: []
+  - id: kant-crp-analogies-q2-7
+    sentence: "L'**imagination** détermine le sens interne relativement au rapport ___."
+    answer: "chronologique"
+    alt: []
+  - id: kant-crp-analogies-q2-8
+    sentence: "En partant de la perception d'événements, Kant prend ___ sur son propre terrain."
+    answer: "Hume"
+    alt: []
+  - id: kant-crp-analogies-q2-e1
+    sentence: "En ramenant la succession perçue à une **liaison**, la deuxième preuve la fait relever de l'___, et non du simple sens."
+    answer: "imagination"
+    alt: []
+- id: kant-crp-analogies-q3
+  title: "La simple perception laisse l'ordre objectif indéterminé"
+  notes: |-
+    **L'imagination pouvant lier dans les deux sens,** {coral}**la perception seule ne dit pas ce qui précède dans l'objet**{/coral}.
+
+    **Pourquoi cette phrase fait-elle le nerf de la preuve ?** Elle ouvre l'écart entre l'ordre de mes perceptions et l'ordre des choses, et élimine d'un coup les deux candidats ordinaires, le temps et l'appréhension : ce qui reste à trouver, c'est ce qui comblera l'écart, et ce sera la catégorie. Sans ce moment, la liaison par l'imagination suffirait et la causalité serait inutile.
+
+    **Pourquoi le temps ne tranche-t-il pas ?** Si les instants étaient perçus, on lirait sur eux la date de chaque état. {red}__Ils ne le sont pas__{/red} (première analogie) : rien dans le temps vide ne dit qu'un état vient avant l'autre.
+
+    **Pourquoi la perception ne tranche-t-elle pas ?** {sky}Kant{/sky} prend plus loin deux exemples. {yellow}Devant une maison, je puis regarder le toit puis le sol, ou l'inverse{/yellow} : ma suite est réversible, la maison n'a pas changé. {yellow}Devant un bateau qui descend le fleuve, je ne puis le voir en aval avant de l'avoir vu en amont{/yellow}.
+
+    **D'où vient la différence ?** {green}__Ce n'est pas l'irréversibilité qui fait l'événement__{/green} : c'est parce que l'ordre est déterminé dans l'objet que mon appréhension ne peut s'inverser.
+
+    | Cas | L'appréhension | Dans l'objet |
+    | la maison | successive et réversible | des parties simultanées |
+    | le bateau | successive et irréversible | des états successifs |
+
+    ! « Reste non déterminé » ne veut pas dire que l'objet n'a pas d'ordre, mais que la perception seule ne le donne pas.
+  passage:
+    label: "Deuxième analogie"
+    text: "Toutefois, l'imagination peut associer les deux états évoqués {amber}de deux manières{/amber}, en sorte que l'un ou l'autre intervienne en premier dans le temps ; car {amber}le temps ne peut pas être perçu en lui-même{/amber} et c'est en relation à lui, pour ainsi dire empiriquement, que l'on peut déterminer dans l'objet ce qui précède et ce qui vient ensuite. Je suis donc conscient uniquement du fait que {red}mon imagination{/red} place l'un des termes avant, l'autre après, et non pas que, {coral}dans l'objet{/coral}, un état précède l'autre, ou, pour le dire autrement : reste non déterminé par la simple perception {coral}quel est le rapport objectif{/coral} des phénomènes qui se succèdent."
+    part: "Deuxième analogie : la succession suivant la causalité"
+  points:
+  - id: kant-crp-analogies-q3-1
+    fragment: "1/2"
+    sentence: "« Toutefois, __l'imagination peut associer les deux états évoqués__ ___, en sorte que l'un ou l'autre intervienne en premier dans le temps ; car le temps ne peut pas être perçu en lui-même et c'est en relation à lui, pour ainsi dire empiriquement, que l'on peut déterminer dans l'objet ce qui précède et ce qui vient ensuite. »"
+    answer: "de deux manières"
+    alt: []
+  - id: kant-crp-analogies-q3-2
+    fragment: "1/2"
+    sentence: "« Toutefois, l'imagination peut associer les deux états évoqués de deux manières, en sorte que l'un ou l'autre intervienne en premier dans **le temps** ; __car le temps__ ___ et c'est en relation à lui, pour ainsi dire empiriquement, que l'on peut déterminer dans l'objet ce qui précède et ce qui vient ensuite. »"
+    answer: "ne peut pas être perçu en lui-même"
+    alt: []
+  - id: kant-crp-analogies-q3-3
+    fragment: "2/2"
+    sentence: "« __Je suis donc conscient uniquement du fait__ ___, et non pas que, dans l'objet, un état précède l'autre, ou, pour le dire autrement : reste non déterminé par la simple perception quel est le rapport objectif des phénomènes qui se succèdent. »"
+    answer: "que mon imagination place l'un des termes avant, l'autre après"
+    alt: []
+  - id: kant-crp-analogies-q3-4
+    fragment: "2/2"
+    sentence: "« Je suis donc conscient uniquement du fait que mon imagination place l'un des termes avant, l'autre après, et non pas que, dans l'objet, un état précède l'autre, ou, pour le dire autrement : __reste non déterminé par la simple perception quel est__ ___. »"
+    answer: "le rapport objectif des phénomènes qui se succèdent"
+    alt: []
+  - id: kant-crp-analogies-q3-5
+    sentence: "L'imagination peut associer les deux états de ___ manières."
+    answer: "deux"
+    alt: []
+  - id: kant-crp-analogies-q3-6
+    sentence: "La simple perception laisse indéterminé le rapport ___ des phénomènes qui se succèdent."
+    answer: "objectif"
+    alt: []
+  - id: kant-crp-analogies-q3-7
+    sentence: "Dans l'exemple de la **maison**, la suite de mes perceptions est ___."
+    answer: "réversible"
+    alt: []
+  - id: kant-crp-analogies-q3-8
+    sentence: "Dans l'exemple du **bateau** qui descend le fleuve, l'ordre de l'appréhension est ___."
+    answer: "irréversible"
+    alt: []
+  - id: kant-crp-analogies-q3-9
+    sentence: "L'irréversibilité de l'appréhension **suit** de l'ordre déterminé dans ___, et non l'inverse."
+    answer: "l'objet"
+    alt: []
+  - id: kant-crp-analogies-q3-e1
+    sentence: "En montrant que la perception laisse l'ordre **indéterminé**, ce moment écarte le temps et l'appréhension et rend nécessaire une ___."
+    answer: "catégorie"
+    alt: []
+- id: kant-crp-analogies-q4
+  title: "Il faut un ordre nécessaire, donc le concept de cause"
+  notes: |-
+    **L'ordre objectif est un ordre nécessaire, et** {coral}**seul le concept pur de cause et d'effet peut introduire cette nécessité**{/coral}.
+
+    **Pourquoi la catégorie intervient-elle exactement ici ?** La difficulté a été portée au point où ni les sens, ni l'imagination, ni le temps ne peuvent la résoudre : il ne reste que l'entendement. C'est ici que servent la Déduction métaphysique, qui a tiré le concept de cause de la forme hypothétique du jugement, la Déduction transcendantale, qui lui a reconnu une validité objective, et le Schématisme, qui lui a donné une signification temporelle.
+
+    ? Concept pur de l'entendement : catégorie, concept qui a son origine a priori dans l'entendement et non dans l'expérience.
+
+    **Pourquoi « nécessaire » ?** Un ordre objectif est celui que {amber}__je ne suis pas libre de changer__{/amber}.
+
+    **Pourquoi une règle tirée de l'expérience ne suffirait-elle pas ?** Une règle acquise par répétition, comme l'{pink}habitude{/pink} chez {sky}Hume{/sky}, serait {red}__contingente__{/red}, et une règle contingente ne donne aucun ordre nécessaire.
+
+    **Pourquoi « comme constituant une conséquence » ?** L'effet n'est pas seulement après : il {green}**s'ensuit**{/green}. {sky}Hall{/sky} souligne l'asymétrie : {yellow}la boule posée sur un coussin y creuse un creux, quoique l'un et l'autre existent en même temps ; le creux n'entraîne pas la boule{/yellow}.
+
+    ! La cause n'est pas définie par l'antériorité chronologique seule : elle peut être simultanée avec son effet, pourvu que l'ordre de dépendance soit déterminé.
+  passage:
+    label: "Deuxième analogie"
+    text: "Dès lors, afin que ce rapport soit connu dans sa détermination, il faut que le rapport entre les deux états soit pensé de telle manière que soit par là {coral}déterminé comme nécessaire{/coral} lequel des deux doit être placé en premier, lequel en second, {amber}et non pas inversement{/amber}. Or le concept capable d'introduire une {violet}nécessité de l'unité synthétique{/violet} ne peut être qu'{coral}un concept pur de l'entendement{/coral}, lequel {red}ne se trouve pas dans la perception{/red} ; et il s'agit ici du concept du rapport de {coral}la cause et de l'effet{/coral}, dont le premier terme détermine le second, dans le temps, comme constituant {amber}une conséquence{/amber} et non pas comme quelque chose dont on pourrait simplement imaginer qu'il puisse précéder (ou comme quelque chose qui pourrait ne pas être perçu du tout)."
+    part: "Deuxième analogie : la succession suivant la causalité"
+  points:
+  - id: kant-crp-analogies-q4-1
+    fragment: "1/2"
+    sentence: "« Dès lors, afin que ce rapport soit connu dans sa détermination, il faut que le rapport entre les deux états soit pensé de telle manière que __soit par là__ ___ lequel des deux doit être placé en premier, lequel en second, et non pas inversement. »"
+    answer: "déterminé comme nécessaire"
+    alt: []
+  - id: kant-crp-analogies-q4-2
+    fragment: "2/2"
+    sentence: "« Or **le concept capable d'introduire une nécessité de l'unité synthétique** __ne peut être__ qu'___, lequel ne se trouve pas dans la perception ; et il s'agit ici du concept du rapport de la cause et de l'effet, dont le premier terme détermine le second, dans le temps, comme constituant une conséquence et non pas comme quelque chose dont on pourrait simplement imaginer qu'il puisse précéder (ou comme quelque chose qui pourrait ne pas être perçu du tout). »"
+    answer: "un concept pur de l'entendement"
+    alt: []
+  - id: kant-crp-analogies-q4-3
+    fragment: "2/2"
+    sentence: "« Or le concept capable d'introduire une nécessité de l'unité synthétique ne peut être qu'un concept pur de l'entendement, lequel ne se trouve pas dans la perception ; et __il s'agit ici du concept du rapport de__ ___, dont le premier terme détermine le second, dans le temps, comme constituant une conséquence et non pas comme quelque chose dont on pourrait simplement imaginer qu'il puisse précéder (ou comme quelque chose qui pourrait ne pas être perçu du tout). »"
+    answer: "la cause et de l'effet"
+    alt: []
+  - id: kant-crp-analogies-q4-4
+    fragment: "2/2"
+    sentence: "« Or le concept capable d'introduire une nécessité de l'unité synthétique ne peut être qu'un concept pur de l'entendement, lequel ne se trouve pas dans la perception ; et il s'agit ici du concept du rapport de la cause et de l'effet, dont le premier terme détermine le second, __dans le temps, comme constituant__ ___ et non pas comme quelque chose dont on pourrait simplement imaginer qu'il puisse précéder (ou comme quelque chose qui pourrait ne pas être perçu du tout). »"
+    answer: "une conséquence"
+    alt: []
+  - id: kant-crp-analogies-q4-5
+    fragment: "2/2"
+    sentence: "« Or le concept capable d'introduire une nécessité de l'unité synthétique ne peut être qu'un concept pur de l'entendement, lequel ne se trouve pas dans la perception ; et il s'agit ici du concept du rapport de la cause et de l'effet, dont le premier terme détermine le second, dans le temps, comme constituant une conséquence et __non pas comme quelque chose__ ___ (ou comme quelque chose qui pourrait ne pas être perçu du tout). »"
+    answer: "dont on pourrait simplement imaginer qu'il puisse précéder"
+    alt: []
+  - id: kant-crp-analogies-q4-6
+    sentence: "L'ordre objectif exige que soit déterminé comme ___ lequel des deux états vient en premier."
+    answer: "nécessaire"
+    alt: []
+  - id: kant-crp-analogies-q4-7
+    sentence: "Le concept qui introduit une nécessité ne se trouve pas dans la ___."
+    answer: "perception"
+    alt: []
+  - id: kant-crp-analogies-q4-8
+    sentence: "La **Déduction métaphysique** tire le concept de cause de la forme ___ du jugement."
+    answer: "hypothétique"
+    alt: []
+  - id: kant-crp-analogies-q4-9
+    sentence: "Une règle tirée de l'habitude serait ___ et ne donnerait aucun ordre nécessaire."
+    answer: "contingente"
+    alt: []
+  - id: kant-crp-analogies-q4-10
+    sentence: "L'exemple de la **boule sur le coussin** montre qu'une cause peut être ___ avec son effet."
+    answer: "simultanée"
+    alt: []
+  - id: kant-crp-analogies-q4-e1
+    sentence: "C'est quand ni les sens, ni l'imagination, ni le temps ne peuvent fixer l'ordre que la preuve fait appel à une ___, la cause."
+    answer: "catégorie"
+    alt: []
+- id: kant-crp-analogies-q5
+  title: "La causalité, condition de l'expérience et de ses objets"
+  notes: |-
+    **Sans la loi de causalité il n'y aurait pas d'expérience du changement,** {coral}**ni donc d'objets de cette expérience qui changent**{/coral}.
+
+    **Pourquoi la conclusion est-elle en deux temps ?** D'abord la {amber}__connaissance__{/amber}, puis ses {amber}__objets__{/amber} : ce passage applique le principe suprême des jugements synthétiques, selon lequel les conditions de possibilité de l'expérience sont en même temps celles de ses objets. La réponse à {sky}Hume{/sky} est là : la causalité n'est pas tirée de l'expérience, elle la rend possible. La suite de la *Critique* en recevra sa limite : la loi ne vaut que des phénomènes, ce qui ménagera, dans la troisième antinomie, la place d'une liberté.
+
+    ? Expérience : connaissance empirique des objets, liant les perceptions selon des règles a priori.
+
+    **Pourquoi « uniquement » ?** Les autres candidats ont été écartés : il n'y a {red}__pas d'autre voie__{/red}.
+
+    **Pourquoi la causalité vaut-elle de la nature ?** Les objets en question sont des phénomènes, {green}__non des choses en soi__{/green}. Que le sujet contribue à leur ordre n'est étrange que si on les prend pour des choses en soi.
+
+    **L'objection de** {sky}**Strawson**{/sky} : Kant glisserait de la nécessité pour mes perceptions de suivre un ordre à la nécessité causale dans les choses, par un « non-sequitur » grossier. {sky}Hall{/sky} répond que la catégorie ne s'applique pas à l'appréhension mais aux phénomènes appréhendés, dont l'ordre nécessaire explique ensuite le sien.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | Je perçois des événements, successions objectives de phénomènes. | prémisse |
+    | 2 | Si je les perçois, la succession des phénomènes y est nécessaire. | prémisse |
+    | 3 | La succession objective est nécessaire. | 1 et 2, modus ponens |
+    | 4 | Si elle l'est, son ordre est déterminé par le temps lui-même, par l'appréhension ou par la loi de causalité. | prémisse |
+    | 5 | L'un de ces trois détermine cet ordre. | 3 et 4, modus ponens |
+    | 6 | Ce n'est pas le temps, qui ne peut être perçu. | prémisse |
+    | 7 | Ce n'est pas l'appréhension, dont l'irréversibilité suppose celle de l'objet. | prémisse |
+    | 8 | La loi de causalité détermine l'ordre de la succession objective. | 5, 6 et 7, syllogisme disjonctif |
+    | 9 | Si elle le détermine, tout changement se produit selon la loi de la cause et de l'effet. | prémisse |
+    | 10 | Tout changement se produit selon cette loi. | 8 et 9, modus ponens |
+
+    ! Le principe n'est pas analytique : on peut concevoir sans contradiction un événement sans cause. Il est seulement impossible d'en faire l'expérience.
+  passage:
+    label: "Deuxième analogie"
+    text: "C'est donc uniquement dans la mesure où {coral}nous soumettons la succession des phénomènes{/coral}, par conséquent tout changement, {coral}à la loi de la causalité{/coral}, que {violet}l'expérience elle-même{/violet}, c'est-à-dire la connaissance empirique de ces phénomènes, est possible ; par suite, {coral}ils ne sont eux-mêmes possibles, comme objets de l'expérience, que d'après cette même loi{/coral}."
+    part: "Deuxième analogie : la succession suivant la causalité"
+  points:
+  - id: kant-crp-analogies-q5-1
+    fragment: "1/1"
+    sentence: "« C'est donc uniquement dans la mesure où __nous soumettons la succession des phénomènes, par conséquent tout changement,__ ___, que l'expérience elle-même, c'est-à-dire la connaissance empirique de ces phénomènes, est possible ; par suite, ils ne sont eux-mêmes possibles, comme objets de l'expérience, que d'après cette même loi. »"
+    answer: "à la loi de la causalité"
+    alt: []
+  - id: kant-crp-analogies-q5-2
+    fragment: "1/1"
+    sentence: "« C'est donc uniquement dans la mesure où nous soumettons la succession des phénomènes, par conséquent tout changement, à la loi de la causalité, que __**l'expérience elle-même**, c'est-à-dire__ ___ de ces phénomènes, est possible ; par suite, ils ne sont eux-mêmes possibles, comme objets de l'expérience, que d'après cette même loi. »"
+    answer: "la connaissance empirique"
+    alt: []
+  - id: kant-crp-analogies-q5-3
+    fragment: "1/1"
+    sentence: "« C'est donc uniquement dans la mesure où nous soumettons la succession des phénomènes, par conséquent tout changement, à la loi de la causalité, que l'expérience elle-même, c'est-à-dire la connaissance empirique de ces phénomènes, est possible ; par suite, __ils ne sont eux-mêmes possibles, comme objets de l'expérience,__ ___. »"
+    answer: "que d'après cette même loi"
+    alt: []
+  - id: kant-crp-analogies-q5-4
+    sentence: "L'**expérience** est la connaissance ___ des phénomènes."
+    answer: "empirique"
+    alt: []
+  - id: kant-crp-analogies-q5-5
+    sentence: "Les phénomènes ne sont possibles comme objets de l'expérience que d'après la loi de ___."
+    answer: "causalité"
+    alt: []
+  - id: kant-crp-analogies-q5-6
+    sentence: "La conclusion passe de la possibilité de l'expérience à celle de ses ___."
+    answer: "objets"
+    alt: []
+  - id: kant-crp-analogies-q5-7
+    sentence: "L'objection du « **non-sequitur** » est due à ___."
+    answer: "Strawson"
+    alt: []
+  - id: kant-crp-analogies-q5-8
+    sentence: "Hall répond que la catégorie ne s'applique pas à l'___, mais aux phénomènes appréhendés."
+    answer: "appréhension"
+    alt: []
+  - id: kant-crp-analogies-q5-9
+    sentence: "Le principe de causalité n'est pas ___ : un événement sans cause se conçoit sans contradiction."
+    answer: "analytique"
+    alt: []
+  - id: kant-crp-analogies-q5-e1
+    sentence: "La loi causale ne valant que des **phénomènes**, la troisième antinomie pourra ménager la place d'une ___."
+    answer: "liberté"
+    alt: []
+- id: kant-crp-analogies-r1
+  title: "Troisième analogie : le principe, et le signe de la simultanéité"
+  notes: |-
+    **Les substances simultanées agissent les unes sur les autres ; la preuve part du signe de la simultanéité :** {coral}**mes perceptions peuvent s'y suivre dans les deux sens**{/coral}.
+
+    **Pourquoi une troisième analogie ?** La première a donné la permanence, la deuxième la succession. Reste le dernier rapport de temps, la coexistence : sans règle propre, nous saurions que des choses durent et changent, mais non qu'elles existent ensemble, et la nature ne formerait pas un tout. La preuve reprend le cas que la deuxième analogie opposait à l'événement, la suite réversible.
+
+    ? Action réciproque, ou communauté : rapport de substances dont chacune contient le fondement de déterminations de l'autre.
+
+    **Pourquoi « dans l'espace » ?** La coexistence est celle de substances extérieures les unes aux autres.
+
+    **Pourquoi « réciproquement » ?** C'est la différence avec la succession, où {red}__un seul ordre__{/red} est possible. {yellow}La Lune puis la Terre, la Terre puis la Lune{/yellow} : rien n'impose de commencer par l'une.
+
+    **Pourquoi « je dis » ?** Le texte part de ce que nous jugeons en fait ; il reste à chercher {amber}__de quel droit__{/amber}.
+
+    **Pourquoi définir la simultanéité à la fin ?** Pour fixer ce qui est à fonder : non une suite de perceptions, mais {green}**une existence dans le même temps**{/green}.
+
+    ! La réversibilité des perceptions est le signe de la simultanéité, non encore sa preuve : la suite du texte le montre.
+  passage:
+    label: "Troisième analogie"
+    text: "{coral}Toutes les substances, en tant qu'elles peuvent être perçues dans l'espace comme simultanées, entretiennent une relation d'action réciproque universelle.{/coral} Des choses sont simultanées quand, dans l'intuition empirique, {amber}la perception de l'une peut succéder à la perception de l'autre et réciproquement{/amber} (ce qui ne peut se produire dans la succession chronologique des phénomènes, ainsi qu'on l'a montré à propos du deuxième principe). Ainsi puis-je appliquer ma perception d'abord à {yellow}la Lune{/yellow} et ensuite à {yellow}la Terre{/yellow}, ou tout aussi bien inversement, d'abord à la Terre, puis à la Lune, et parce que les perceptions de ces objets peuvent se suivre réciproquement, je dis qu'ils existent simultanément. {violet}La simultanéité{/violet} est ainsi {coral}l'existence du divers dans le même temps{/coral}."
+    part: "Troisième analogie : la simultanéité suivant l'action réciproque"
+  points:
+  - id: kant-crp-analogies-r1-1
+    fragment: "1/4"
+    sentence: "« **Toutes les substances**, en tant qu'elles peuvent être perçues dans l'espace comme simultanées, __entretiennent__ ___. »"
+    answer: "une relation d'action réciproque universelle"
+    alt: []
+  - id: kant-crp-analogies-r1-2
+    fragment: "2/4"
+    sentence: "« Des choses sont simultanées quand, __dans l'intuition empirique,__ ___ (ce qui ne peut se produire dans la succession chronologique des phénomènes, ainsi qu'on l'a montré à propos du deuxième principe). »"
+    answer: "la perception de l'une peut succéder à la perception de l'autre et réciproquement"
+    alt: []
+  - id: kant-crp-analogies-r1-3
+    fragment: "3/4"
+    sentence: "« Ainsi puis-je appliquer ma perception d'abord à la Lune et ensuite à la Terre, ou tout aussi bien inversement, d'abord à la Terre, puis à la Lune, et parce que __les perceptions de ces objets peuvent se suivre réciproquement__, je dis qu'___. »"
+    answer: "ils existent simultanément"
+    alt: []
+  - id: kant-crp-analogies-r1-4
+    fragment: "4/4"
+    sentence: "« __**La simultanéité** est ainsi__ ___. »"
+    answer: "l'existence du divers dans le même temps"
+    alt: []
+  - id: kant-crp-analogies-r1-5
+    sentence: "Les substances perçues comme **simultanées** dans l'espace entretiennent une relation d'___ universelle."
+    answer: "action réciproque"
+    alt: []
+  - id: kant-crp-analogies-r1-6
+    sentence: "Le signe de la simultanéité : la suite de mes perceptions est ___."
+    answer: "réciproque"
+    alt: []
+  - id: kant-crp-analogies-r1-7
+    sentence: "L'exemple de la troisième analogie est celui de la ___ et de la ___."
+    answer: "Lune ; Terre"
+    alt: []
+  - id: kant-crp-analogies-r1-8
+    sentence: "La **simultanéité** est l'existence du divers dans le ___."
+    answer: "même temps"
+    alt: []
+  - id: kant-crp-analogies-r1-9
+    sentence: "La **communauté** est le rapport de substances dont chacune contient le ___ de déterminations de l'autre."
+    answer: "fondement"
+    alt: []
+  - id: kant-crp-analogies-r1-e1
+    sentence: "La **troisième analogie** traite le dernier rapport de temps, la ___, sans laquelle la nature ne formerait pas un tout."
+    answer: "coexistence"
+    alt: []
+- id: kant-crp-analogies-r2
+  title: "Ni le temps ni l'appréhension ne donnent la coexistence"
+  notes: |-
+    **Mes perceptions se relaient sans jamais montrer que leurs objets coexistent :** {coral}**il faut un concept de l'entendement pour fonder la simultanéité dans l'objet**{/coral}.
+
+    **Que fait ce passage dans l'économie des trois preuves ?** Il répète le double refus de la première et de la deuxième, le temps puis l'appréhension, et conduit à la même issue. La répétition est un argument : quel que soit le rapport de temps considéré, ni la forme ni la perception ne le déterminent dans l'objet. Ainsi se justifie que la table des catégories compte trois relations.
+
+    **Pourquoi le temps ne sert-il à rien ?** Il faudrait voir les deux choses posées au même instant, or {red}__on ne voit aucun instant__{/red}.
+
+    **Pourquoi l'imagination échoue-t-elle ?** Quand je regarde la Terre, je n'ai plus la perception de la Lune. {yellow}Rien ne me dit que la Lune n'a pas cessé d'exister pendant que je regardais le sol, pour renaître ensuite{/yellow} : mes perceptions montrent un {amber}__relais__{/amber}, non une coexistence.
+
+    **Pourquoi « c'est nécessaire pour que » ?** La coexistence des objets est ce qui doit expliquer la réversibilité des perceptions, {green}__non ce qu'on en conclurait par simple constat__{/green}.
+
+    **Pourquoi « fondée dans l'objet » ?** L'objectivité signifie ici que la réciprocité ne tient pas à mon caprice mais à la chose.
+
+    ! Le passage ne nie pas que la Lune existe quand je regarde la Terre : il demande ce qui autorise à le dire.
+  passage:
+    label: "Troisième analogie"
+    text: "Cela dit, {amber}on ne peut pas percevoir le temps lui-même{/amber}, pour déduire, à partir du fait que les choses sont posées dans le même temps, que leurs perceptions peuvent se succéder réciproquement. {red}La synthèse de l'imagination dans l'appréhension{/red} ferait donc intervenir chacune de ces perceptions simplement comme une perception qui se trouve dans le sujet {amber}quand l'autre n'y est pas{/amber} et réciproquement, sans indiquer que les objets sont simultanés, c'est-à-dire que, si l'un est présent, l'autre est aussi dans le même temps, et que c'est nécessaire pour que les perceptions puissent se succéder réciproquement. Par voie de conséquence, {coral}un concept de l'entendement{/coral} exprimant la succession réciproque des déterminations de ces choses, telles qu'elles existent simultanément les unes en dehors des autres, {coral}est requis{/coral} pour dire que la succession réciproque des perceptions est fondée dans l'objet et pour représenter ainsi {violet}la simultanéité comme objective{/violet}."
+    part: "Troisième analogie : la simultanéité suivant l'action réciproque"
+  points:
+  - id: kant-crp-analogies-r2-1
+    fragment: "1/3"
+    sentence: "« __Cela dit,__ ___, pour déduire, à partir du fait que les choses sont posées dans le même temps, que leurs perceptions peuvent se succéder réciproquement. »"
+    answer: "on ne peut pas percevoir le temps lui-même"
+    alt: []
+  - id: kant-crp-analogies-r2-2
+    fragment: "2/3"
+    sentence: "« La synthèse de l'imagination dans l'appréhension ferait donc intervenir chacune de ces perceptions simplement comme une perception qui se trouve dans le sujet quand l'autre n'y est pas et réciproquement, __sans indiquer__ ___, c'est-à-dire que, si l'un est présent, l'autre est aussi dans le même temps, et que c'est nécessaire pour que les perceptions puissent se succéder réciproquement. »"
+    answer: "que les objets sont simultanés"
+    alt: []
+  - id: kant-crp-analogies-r2-3
+    fragment: "3/3"
+    sentence: "« __Par voie de conséquence,__ ___ exprimant la succession réciproque des déterminations de ces choses, telles qu'elles existent simultanément les unes en dehors des autres, est requis pour dire que la succession réciproque des perceptions est fondée dans l'objet et pour représenter ainsi la simultanéité comme objective. »"
+    answer: "un concept de l'entendement"
+    alt: []
+  - id: kant-crp-analogies-r2-4
+    fragment: "3/3"
+    sentence: "« Par voie de conséquence, un concept de l'entendement exprimant la succession réciproque des déterminations de ces choses, telles qu'elles existent simultanément les unes en dehors des autres, est requis pour dire que __la succession réciproque des perceptions est__ ___ et pour représenter ainsi la simultanéité comme objective. »"
+    answer: "fondée dans l'objet"
+    alt: []
+  - id: kant-crp-analogies-r2-5
+    fragment: "3/3"
+    sentence: "« Par voie de conséquence, un concept de l'entendement exprimant la succession réciproque des déterminations de ces choses, telles qu'elles existent simultanément les unes en dehors des autres, est requis pour dire que la succession réciproque des perceptions est fondée dans l'objet et __pour représenter ainsi__ ___. »"
+    answer: "la simultanéité comme objective"
+    alt: []
+  - id: kant-crp-analogies-r2-6
+    sentence: "La synthèse de l'imagination présente chaque perception comme présente dans le sujet quand l'autre ___."
+    answer: "n'y est pas"
+    alt: []
+  - id: kant-crp-analogies-r2-7
+    sentence: "L'appréhension n'indique pas que les objets sont ___."
+    answer: "simultanés"
+    alt: []
+  - id: kant-crp-analogies-r2-8
+    sentence: "Pour représenter la simultanéité comme **objective**, il faut un concept de l'___."
+    answer: "entendement"
+    alt: []
+  - id: kant-crp-analogies-r2-9
+    sentence: "Ce concept doit exprimer la succession ___ des déterminations des choses coexistantes."
+    answer: "réciproque"
+    alt: []
+  - id: kant-crp-analogies-r2-e1
+    sentence: "La troisième preuve répète le **double refus** du temps et de l'___ avant de recourir à une catégorie."
+    answer: "appréhension"
+    alt: []
+- id: kant-crp-analogies-r3
+  title: "Ce concept est celui d'action réciproque"
+  notes: |-
+    **Le concept requis est la communauté :** {coral}**la coexistence des substances ne se connaît qu'en les supposant en action réciproque**{/coral}.
+
+    **Comment cette conclusion ferme-t-elle les analogies ?** Elle nomme la catégorie, puis conclut selon la formule de la deuxième : condition de la connaissance, donc condition des objets de l'expérience. Les trois rapports de temps ont alors chacun leur règle, et les phénomènes forment **une seule nature** dans un temps unique. Restent les postulats de la pensée empirique, qui diront ce que signifient possible, réel et nécessaire.
+
+    ? Influence : rapport où le fondement de déterminations d'une substance se trouve dans une autre.
+
+    **Pourquoi définir d'abord l'influence ?** La communauté n'est que l'influence {green}**dans les deux sens**{/green}. La causalité de la deuxième analogie allait dans un seul sens ; il en faut {amber}__deux__{/amber} pour qu'aucune des substances ne précède.
+
+    **Pourquoi une action, et non une simple juxtaposition ?** Des substances sans rapport pourraient bien être côte à côte, {red}__nous ne le saurions pas__{/red} : chacune de mes perceptions resterait isolée. {yellow}Les marées dépendent de la Lune, et l'orbite de la Lune de la Terre{/yellow} (exemple de {sky}Hall{/sky}).
+
+    **Une difficulté relevée par** {sky}**Hall**{/sky} : la Lune et la Terre, substances en communauté, peuvent périr, alors que la substance de la première analogie est permanente. Le mot « substance » serait pris en deux sens, relatif et absolu.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | La perception d'une substance peut suivre réciproquement celle d'une autre. | prémisse |
+    | 2 | Si c'est le cas, ces substances sont objectivement simultanées. | prémisse |
+    | 3 | Elles sont objectivement simultanées. | 1 et 2, modus ponens |
+    | 4 | Si elles le sont, leur existence dans le même temps est déterminée par le temps, par l'appréhension ou par la catégorie de communauté. | prémisse |
+    | 5 | L'un de ces trois la détermine. | 3 et 4, modus ponens |
+    | 6 | Ce n'est pas le temps, qui ne peut être perçu. | prémisse |
+    | 7 | Ce n'est pas l'appréhension, qui ne présente qu'une substance à la fois. | prémisse |
+    | 8 | La catégorie de communauté la détermine. | 5, 6 et 7, syllogisme disjonctif |
+    | 9 | Si elle la détermine, toutes les substances perçues comme simultanées sont en action réciproque. | prémisse |
+    | 10 | Toutes les substances perçues comme simultanées dans l'espace sont en action réciproque. | 8 et 9, modus ponens |
+
+    ! L'action réciproque n'est pas l'addition de deux causalités successives : elle vaut pour des substances au même moment.
+  passage:
+    label: "Troisième analogie"
+    text: "Mais le rapport des substances où l'une contient des déterminations dont le fondement se trouve contenu dans l'autre correspond au {violet}rapport d'influence{/violet}, et quand c'est {amber}sur un mode réciproque{/amber} que le fondement des déterminations s'y trouve contenu dans l'autre, il s'agit du rapport de {coral}communauté ou d'action réciproque{/coral}. Donc, la coexistence simultanée des substances dans l'espace {coral}ne peut être connue dans l'expérience autrement qu'à travers la supposition d'une action réciproque{/coral} intervenant entre elles ; cette supposition est donc aussi {amber}la condition de la possibilité des choses elles-mêmes comme objets de l'expérience{/amber}."
+    part: "Troisième analogie : la simultanéité suivant l'action réciproque"
+  points:
+  - id: kant-crp-analogies-r3-1
+    fragment: "1/2"
+    sentence: "« Mais le rapport des substances où l'une contient des déterminations dont le fondement se trouve contenu dans l'autre __correspond__ ___, et quand c'est sur un mode réciproque que le fondement des déterminations s'y trouve contenu dans l'autre, il s'agit du rapport de communauté ou d'action réciproque. »"
+    answer: "au rapport d'influence"
+    alt: []
+  - id: kant-crp-analogies-r3-2
+    fragment: "1/2"
+    sentence: "« Mais le rapport des substances où l'une contient des déterminations dont le fondement se trouve contenu dans l'autre correspond au rapport d'influence, et quand c'est sur un mode réciproque que le fondement des déterminations s'y trouve contenu dans l'autre, __il s'agit du rapport de__ ___. »"
+    answer: "communauté ou d'action réciproque"
+    alt: []
+  - id: kant-crp-analogies-r3-3
+    fragment: "2/2"
+    sentence: "« Donc, **la coexistence simultanée des substances** dans l'espace __ne peut être connue dans l'expérience autrement qu'à travers__ ___ intervenant entre elles ; cette supposition est donc aussi la condition de la possibilité des choses elles-mêmes comme objets de l'expérience. »"
+    answer: "la supposition d'une action réciproque"
+    alt: []
+  - id: kant-crp-analogies-r3-4
+    fragment: "2/2"
+    sentence: "« Donc, la coexistence simultanée des substances dans l'espace ne peut être connue dans l'expérience autrement qu'à travers la supposition d'une action réciproque intervenant entre elles ; __cette supposition est donc aussi__ ___. »"
+    answer: "la condition de la possibilité des choses elles-mêmes comme objets de l'expérience"
+    alt: []
+  - id: kant-crp-analogies-r3-5
+    sentence: "Le rapport où le fondement de déterminations d'une substance se trouve dans une autre est l'___."
+    answer: "influence"
+    alt: []
+  - id: kant-crp-analogies-r3-6
+    sentence: "Quand l'influence est **réciproque**, il s'agit du rapport de ___."
+    answer: "communauté"
+    alt: []
+  - id: kant-crp-analogies-r3-7
+    sentence: "La coexistence des substances dans l'espace ne se connaît qu'en supposant entre elles une ___."
+    answer: "action réciproque"
+    alt: []
+  - id: kant-crp-analogies-r3-8
+    sentence: "Hall relève que le mot « **substance** » désigne dans la première analogie un permanent, dans la troisième des substances seulement ___ persistantes."
+    answer: "relativement"
+    alt: []
+  - id: kant-crp-analogies-r3-9
+    sentence: "Hall rapproche les trois analogies de la conservation de la masse, de l'**inertie** et de la ___."
+    answer: "gravitation universelle"
+    alt: []
+  - id: kant-crp-analogies-r3-e1
+    sentence: "Avec la **communauté**, chacun des trois rapports de temps a sa règle, et les phénomènes forment une seule ___ dans un temps unique."
+    answer: "nature"
+    alt: []
+- id: kant-crp-analogies-o1
+  title: "Prolongement : la réponse à Hume"
+  notes: |-
+    **Pour** {sky}**Hume**{/sky}, l'idée de connexion nécessaire ne vient d'aucune impression des objets : elle naît de {pink}__l'habitude__{/pink}, quand la répétition d'une même succession nous fait attendre un terme à la vue de l'autre.
+
+    **Ce que** {sky}**Kant**{/sky} **lui accorde** : le principe de causalité {amber}n'est pas analytique{/amber}, et aucune observation n'y montre de nécessité.
+
+    **Ce qu'il lui refuse** : qu'on puisse percevoir un événement {red}__avant__{/red} de disposer du concept de cause. Selon {sky}Hall{/sky}, {sky}Hume{/sky} confond souvent objet et événement ; or distinguer le mouvement du bateau de la vue d'une maison suppose déjà un ordre nécessaire. La causalité est donc {green}__présupposée par l'expérience même dont on voulait la tirer__{/green}.
+
+    **Une nécessité de quelle sorte ?** {sky}Hall{/sky} : nier le principe ne contient pas de contradiction, il n'est pas logiquement nécessaire ; il est nécessaire sous les conditions de notre expérience.
+
+    ! Kant ne prouve pas a priori quelle cause produit quel effet : cela reste empirique.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-analogies-o1-1
+    sentence: "Pour **Hume**, l'idée de connexion nécessaire naît de ___."
+    answer: "l'habitude"
+    alt: []
+  - id: kant-crp-analogies-o1-2
+    sentence: "Kant accorde à Hume que le principe de causalité n'est pas ___."
+    answer: "analytique"
+    alt: []
+  - id: kant-crp-analogies-o1-3
+    sentence: "Selon Hall, Hume confond souvent l'objet et l'___."
+    answer: "événement"
+    alt: []
+  - id: kant-crp-analogies-o1-4
+    sentence: "Le principe de causalité n'est pas **logiquement** nécessaire, mais nécessaire sous les conditions de notre ___."
+    answer: "expérience"
+    alt: []
+  - id: kant-crp-analogies-o1-e1
+    sentence: "La réponse à Hume consiste à montrer que la causalité est ___ par l'expérience dont il voulait la tirer."
+    answer: "présupposée"
+    alt: []
+- id: kant-crp-analogies-o2
+  title: "Prolongement : les trois analogies tiennent ensemble"
+  notes: |-
+    **Les trois analogies se soutiennent mutuellement**, selon {sky}Hall{/sky}. La succession (deuxième) et la simultanéité (troisième) supposent {green}un permanent{/green} (première) ; et sans ordre causal, nous ne pourrions {amber}__reconnaître__{/amber} ce qui persiste.
+
+    **La conséquence** : si l'une des preuves échoue, {red}les autres en pâtissent{/red}.
+
+    **Leur but commun** est d'assurer {coral}__l'unité du temps__{/coral} de l'expérience : tous les phénomènes doivent y être situés comme successifs ou simultanés, sur le fond d'une substance qui persiste.
+
+    | Analogie | Mode du temps | Principe de la physique que Hall en rapproche |
+    | première | la permanence | la conservation de la masse |
+    | deuxième | la succession | la loi d'inertie |
+    | troisième | la simultanéité | la gravitation universelle |
+
+    ! Le rapprochement avec les lois de Newton est une lecture : les analogies ne démontrent aucune loi particulière.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-analogies-o2-1
+    sentence: "La succession et la simultanéité supposent le ___ établi par la première analogie."
+    answer: "permanent"
+    alt: []
+  - id: kant-crp-analogies-o2-2
+    sentence: "Sans ordre **causal**, nous ne pourrions ___ ce qui persiste."
+    answer: "reconnaître"
+    alt: []
+  - id: kant-crp-analogies-o2-3
+    sentence: "Le but commun des analogies est d'assurer l'___ du temps de l'expérience."
+    answer: "unité"
+    alt: []
+  - id: kant-crp-analogies-o2-4
+    sentence: "Les trois **modes** du temps sont la permanence, la succession et la ___."
+    answer: "simultanéité"
+    alt: []
+  - id: kant-crp-analogies-o2-e1
+    sentence: "Parce que les trois analogies se supposent **mutuellement**, la faiblesse d'une seule preuve ___ les deux autres."
+    answer: "atteint"
+    alt: []
