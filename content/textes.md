@@ -6,7 +6,8 @@ lourd qu'ailleurs : une grande partie des cartes fait retrouver ses propres
 mots, et l'apprentissage vise à **savoir le citer** (termes clefs, formules
 clefs, phrases clefs quand il y en a).
 
-Ces unités vivent dans la piste **Textes** de Marx et de Plotin. Pour le reste
+Ces unités vivent dans la piste **Textes** de Marx, de Plotin et de La vie, et,
+dans le Hors-programme, dans la piste du domaine. Pour le reste
 (clarté de `sentence`, autonomie de chaque carte, règles éditoriales), les
 principes de `content/philosophie.md` s'appliquent, avec les écarts décrits
 ci-dessous.
@@ -115,6 +116,7 @@ non d'après le temps dont on dispose (décidé avec l'utilisateur le
 2026-11-26).
 
 | | Approfondie | Normale | Allégée |
+|---|---|---|---|
 | Pour quel texte | dense et central : chaque mot compte, on pourrait avoir à l'expliquer | le cas ordinaire | peu à expliquer et à commenter ; le but est surtout de l'apprendre par cœur |
 | Modèle | `n1863` (Marx), `t34c13` (Plotin) | `m1844` à `m1844e` | à venir |
 | Une leçon pour | un segment de phrase (une proposition, une incise) | une ou deux phrases | un paragraphe ; s'il est trop long, une, deux ou trois phrases |
@@ -359,7 +361,8 @@ trait part le long de la ligne, un glissement vertical faisant défiler la
 page. Un second appui sur le feutre en main le repose : le texte se
 sélectionne alors comme d'ordinaire. Il s'enregistre avec la leçon.
 
-Pour une longue liste déjà écrite (au format Quizlet décrit plus haut),
+Pour une longue liste déjà écrite (au format Quizlet : une carte par ligne,
+`recto :: verso`, voir la skill `unite-texte`, § 7),
 « ⇪ Importer une liste… » sous l'unité découpe la liste en leçons d'après les
 préfixes `§n, Intitulé :`. Le découpage se retouche avant création : « ✂ Couper
 ici » entre deux cartes, « Fusionner avec la précédente », repère et titre de

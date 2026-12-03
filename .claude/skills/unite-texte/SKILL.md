@@ -35,7 +35,7 @@ deux fichiers en entier.
 | Sources | le texte seul et son explication écrite d'abord (Claude Doc), sans commentaire | une synthèse de l'argumentation fournie, un rapport de jury, les notes d'édition |
 | Repères | mouvements et parties (`"1.1"` à `"3.4"`), `part` nommant la partie | lignes (`"13, 36-50"`), `part` nommant l'argument |
 | Leçons | 2 d'introduction, 39 de texte, 2 de prolongement | 2 d'introduction, 29 de texte, 3 de prolongement |
-| Citations | niveau 2 (51 %) | niveau 3 (71 %) |
+| Citations | niveau 2 (51 %) | niveau 2 (45 %) |
 
 Ce qu'elles ont en commun, et qu'on reprend :
 
@@ -63,16 +63,26 @@ Ce qu'elles ont en commun, et qu'on reprend :
 - **La fin d'un mouvement** fait le point sur ce qu'il a établi et sur ce
   qui reste à montrer (`n1863-p16`).
 - **Les prolongements** : le bilan (ce que le texte démontre et ce qu'il
-  laisse sans preuve, `n1863-o1`, `t34c13-bilan`), puis la portée et les
+  laisse sans preuve, sans redire ce que les leçons de texte ont déjà fait
+  apprendre, `n1863-o1`, `t34c13-bilan`), puis la portée et les
   confrontations (`n1863-o2`, `t34c13-o2` et `o3`).
 
 Les règles ci-dessous priment sur ce que ces unités feraient autrement.
 
 ## 0. Ce qu'il faut avoir avant de commencer
 
-- **Le cours et la piste** : la piste `textes` de `marx` ou de `plotin` ; pour
-  le Hors-programme ou La vie, la piste du domaine (par exemple `morale`),
-  sans onglet Textes dédié, avec un `group` (« La morale d'Aristote »).
+**Vide ou remplie.** Sauf indication contraire, une unité à créer reste pour le
+moment **vide** (consigne du 2026-11-27) : le découpage seul, des leçons avec
+leur `passage` (`label`, `part`, `text`), `notes: ""`, `points: []`, ni
+introduction ni prolongement, `depth:` au niveau demandé. Couper en fin de
+phrase, brancher et valider (§ 2, § 8), committer et pousser (§ 10). Le reste
+de la skill vaut quand l'utilisateur demande une unité remplie, ou le
+remplissage d'une unité vide. Un texte envoyé avec son commentaire scanné peut
+appeler une unité remplie : si rien ne le dit, le demander.
+
+- **Le cours et la piste** : la piste `textes` de `marx`, de `plotin` ou de
+  `la-vie` ; pour le Hors-programme, qui n'a pas d'onglet Textes, la piste du
+  domaine (par exemple `morale`), avec un `group` (« La morale d'Aristote »).
 - **Le texte**, dans la traduction que l'utilisateur veut faire apprendre (le
   lui demander si le commentaire en cite une autre). **Si le commentaire en
   articule deux** (un même auteur, une seule démonstration qui va de l'un à
@@ -360,7 +370,7 @@ title: "<Titre court du texte> (<année>)"   # date obligatoire chez Marx : la p
 subtitle: "<*Œuvre*, livre, chapitre, lignes>"   # la référence, affichée sur chaque exercice
 icon: page
 color: coral                      # la couleur de la piste
-group: "<Groupe>"                 # Hors-programme ou La vie seulement
+group: "<Groupe>"                 # facultatif hors du Hors-programme : traité, ensemble de passages, auteur ; suivre les voisines de la piste
 depth: normale                    # approfondie | normale | allegee, voir § 1
 lessons:                          # pas d'`intro:` sur une unité-texte (voir plus bas)
 - id: <id>-i1
@@ -417,9 +427,10 @@ inverses.
 qu'il suppose) ? Aucune si le texte se comprend de lui-même ; une s'il suffit
 de le situer et d'en donner le plan ; deux quand il faut aussi poser la
 question, la réponse ordinaire qu'il conteste, sa thèse, sa problématique et
-ses difficultés (modèle : `m1844-i1` et `m1844-i2`, « Le texte, sa place et
-son plan », puis « La question, la thèse, la problématique », avec un tableau
-`Difficulté | Où elle se trouve | Réponse du texte`).
+ses difficultés (modèle : `m1844-i1`, « Le texte, sa place et son plan », puis
+`rousseau-le-droit-du-plus-fort-i2`, « La question, la thèse, la
+problématique » ; le tableau `Difficulté | Où elle se trouve | Réponse du
+texte` se prend à `m1844-i2`, dont les étiquettes ne se reprennent pas).
 
 **La question, la thèse et la problématique ne s'annoncent pas comme telles**
 (retouches de l'utilisateur sur `rousseau-le-droit-du-plus-fort-i2`,
@@ -475,7 +486,7 @@ argumentatif ; un seul repère dans la colonne Lieu.
   semence ») : on doit pouvoir suivre l'argument du texte en lisant cette seule
   colonne.
 
-**Leçons de prolongement** : une ou deux, leur pendant à la fin de l'unité,
+**Leçons de prolongement** : le plus souvent une ou deux, leur pendant à la fin de l'unité,
 après les paragraphes. Elles reçoivent ce que le commentaire développe *après*
 le texte sans le commenter ligne à ligne (un exposé de fond, une notion
 voisine, la conclusion d'un essai thématique), et, **toujours, les portées et
@@ -486,7 +497,8 @@ garde seulement une phrase qui dit ce que le passage établit pour le concept de
 l'épreuve. Les passages parallèles qui servent à comprendre une ligne restent
 dans sa leçon ; ceux qui en tirent une thèse sur autre chose passent en
 prolongement. S'il y a deux leçons, l'une pour les portées (le concept), l'autre
-pour les confrontations (les auteurs et les débats). Même forme qu'une
+pour les confrontations (les auteurs et les débats) ; un texte riche peut en
+demander une de plus (`t34c13` : bilan et deux autres). Même forme qu'une
 introduction : `label: "Prolongement"`, pas de `text`, un rappel et des
 cartes-explication. Avec un commentaire, ce qui prépare la lecture va en
 introduction, ce qui la prolonge en prolongement. Pour faire apprendre un autre
@@ -552,7 +564,7 @@ Retouches de l'utilisateur sur Bichat, à anticiper :
 - **Pas d'attribution à un commentateur** (« d'après Huneman », « Huneman
   note que », « Huneman le résume ») pour ce que le texte ou le raisonnement
   établit déjà ; le nom ne reste que pour une position qui lui appartient en
-  propre (voir § 5, « Un commentateur »). Une phrase qui résume le texte se
+  propre (voir § 6, « Un commentateur »). Une phrase qui résume le texte se
   dit sans lui.
 - **Cases de tableau courtes** : une référence principale par case ; les
   textes d'appoint (une méthode, un second auteur) qui l'alourdissent sont
@@ -578,7 +590,8 @@ chaque marque a une fonction. Les retouches de l'utilisateur sur
   `red` et `pink` ont la même valeur (le négatif, ce qui est rejeté, le
   contraire, l'opposition) et alternent surtout pour la lisibilité : deux
   membres négatifs voisins ne prennent pas la même couleur ; `violet` les termes techniques et notions
-  clés ; `teal` les citations ; `sky` la structure, les sources et les
+  clés ; `blue` les termes étrangers, grecs, latins et allemands, en
+  italique (`{blue}*Leib*{/blue}`) ; `teal` les citations ; `sky` la structure, les sources et les
   autres auteurs ; `coral` l'argument (la raison qui justifie, les
   propriétés établies, les conclusions) ; `amber`, variante du corail, ce
   qui est central ou fait comprendre un point difficile, et les emplois
@@ -635,8 +648,9 @@ chaque marque a une fonction. Les retouches de l'utilisateur sur
   décisifs, les mots de liaison restant nus, le guillemet fermant avec le
   dernier membre (`{teal}« {/teal}bientôt {teal}ils succomberaient{/teal}
   s'ils n'avaient en eux {teal}un principe permanent de réaction »{/teal}`),
-  voir `content/philosophie.md`. Une citation courte peut s'écrire entière
-  en teal : l'application n'en teinte alors que les guillemets.
+  voir `content/philosophie.md`. Jamais de citation écrite entière dans la
+  couleur (`{teal}« … »{/teal}`), même courte : l'application n'en teinte que
+  les guillemets, et ses mots clefs restent sans couleur.
 - **Gras d'intitulé** : il ne couvre que ce qui est dit, ponctuation
   comprise, et il se rompt autour d'une couleur (`**par une définition :**
   {violet}**la vie**{/violet} **est**`). Une question posée dans
@@ -736,12 +750,38 @@ cartes-explication.
 | **1, formules** | jusqu'à 25 % environ | les phrases chocs, les passages célèbres, les définitions, les formules utiles : de quoi citer le texte dans une copie |
 | **2, essentiel** | 35 à 50 % | de plus, la thèse de chaque leçon et les mots clefs de chaque articulation |
 | **3, large** | 65 à 80 % | de plus, tous les membres de l'argument, par morceaux de phrases, et quelques phrases entières |
-| **4, par cœur** | 90 % au moins | tout le texte, en cascade : mots clefs, puis morceaux de phrases, puis parfois la phrase entière (modèle : `plotin/units/t1c9`, 96 cartes) |
+| **4, par cœur** | 90 % au moins | tout le texte, en cascade : mots clefs, puis morceaux de phrases, puis parfois la phrase entière (modèle : `plotin/units/t1c9`, 115 cartes) |
 
+- Ces fourchettes sont des visées. Entre deux, `couverture.mjs` classe ainsi :
+  moins de 30 %, niveau 1 ; de 30 à moins de 57 %, niveau 2 ; de 57 à moins de
+  90 %, niveau 3 ; 90 % et plus, niveau 4. Pour une cible intermédiaire (55 à
+  60 %), parler en pourcentage.
 - Le niveau de citations est **indépendant de `depth`**, qui règle le grain du
   découpage et l'ampleur du rappel.
 - **Sans demande**, le choisir d'après le texte, et le dire dans le compte
   rendu avec la part mesurée.
+- La part vaut pour l'unité, **répartie selon la richesse** : une phrase
+  célèbre ou une définition reçoit sa cascade complète même au niveau 1, une
+  transition peut n'avoir aucune carte. Au niveau 4, chaque leçon atteint 90 %.
+- À tout niveau, dans un fragment, **les trous vont du plus court au plus
+  long** (le mot décisif, le membre de phrase, la phrase).
+- Au niveau 4, les règles 4 et 7 ci-dessous cèdent devant les grands trous : un
+  mot qu'on devinerait ou un détail s'apprend dans le membre qui le contient,
+  jamais par un trou à lui seul.
+- **Monter le niveau d'une unité** : seulement ajouter. Les cartes existantes
+  gardent leur identifiant (la révision espacée s'y rattache) et celles de
+  l'utilisateur restent telles quelles ; les nouvelles prennent des
+  identifiants à la suite, s'insèrent à leur place dans la progression et ne
+  doublent aucune carte.
+- **Le baisser** : voir « Pour abaisser une unité », plus bas.
+- **Mesurer** avant et après, depuis la racine du dépôt :
+  ```bash
+  node .claude/skills/unite-texte/couverture.mjs content/courses/<cours>/units/<id>.yaml
+  ```
+  La commande donne la part de chaque leçon, le total et le niveau atteint, et
+  signale toute carte dont le texte ne se retrouve pas dans sa leçon (à
+  corriger, sauf substitution voulue comme un grec translittéré).
+
 #### Choisir le niveau
 
 Leçons des réglages demandés par l'utilisateur le 2026-12-03. Elles valent
@@ -773,35 +813,14 @@ quand on choisit un niveau, qu'on en conseille un ou qu'on en rediscute.
 - Conseiller un niveau en **pourcentage visé**, avec ce qu'on garderait en
   priorité.
 
-**Pour abaisser une unité** : dresser d'abord la liste des formules à garder ;
-retirer les cartes les plus longues qui en sortent, en laissant les trous
-courts sur les mots clefs ; garder la cascade entière des formules retenues,
+**Pour abaisser une unité** : dresser d'abord la liste des formules à garder
+et celle des cartes à retirer, puisqu'une carte retirée perd son historique de
+révision, et attendre l'accord ; retirer alors les cartes les plus longues qui
+sortent des formules gardées, en laissant les
+trous courts sur les mots clefs ; garder la cascade entière des formules retenues,
 et au moins une carte par fragment ; vérifier qu'aucune carte longue restante
 n'a perdu ses cartes préparatoires ; mesurer, et dater le nouveau pourcentage
 dans l'en-tête du fichier.
-
-- La part vaut pour l'unité, **répartie selon la richesse** : une phrase
-  célèbre ou une définition reçoit sa cascade complète même au niveau 1, une
-  transition peut n'avoir aucune carte. Au niveau 4, chaque leçon atteint 90 %.
-- À tout niveau, dans un fragment, **les trous vont du plus court au plus
-  long** (le mot décisif, le membre de phrase, la phrase).
-- Au niveau 4, les règles 4 et 7 ci-dessous cèdent devant les grands trous : un
-  mot qu'on devinerait ou un détail s'apprend dans le membre qui le contient,
-  jamais par un trou à lui seul.
-- **Monter le niveau d'une unité** : seulement ajouter. Les cartes existantes
-  gardent leur identifiant (la révision espacée s'y rattache) et celles de
-  l'utilisateur restent telles quelles ; les nouvelles prennent des
-  identifiants à la suite, s'insèrent à leur place dans la progression et ne
-  doublent aucune carte.
-- **Le baisser** : retirer une carte efface son historique de révision ; lister
-  celles qu'on retirerait et attendre l'accord.
-- **Mesurer** avant et après, depuis la racine du dépôt :
-  ```bash
-  node .claude/skills/unite-texte/couverture.mjs content/courses/<cours>/units/<id>.yaml
-  ```
-  La commande donne la part de chaque leçon, le total et le niveau atteint, et
-  signale toute carte dont le texte ne se retrouve pas dans sa leçon (à
-  corriger, sauf substitution voulue comme un grec translittéré).
 
 ### Choisir les trous
 
@@ -881,6 +900,14 @@ formule, le sens d'une image, un terme technique et son grec, le contresens à
   commentaire** parmi les autres cartes-explication : relire le scan page à
   page pour l'insérer au bon endroit. Le rappel en dit l'essentiel en une ou
   deux phrases.
+- **Une carte à plusieurs informations importantes se dédouble**, dès la
+  première écriture : la même phrase, juste après l'originale, avec le trou sur
+  une autre information, qu'aucune autre carte de la leçon ne demande, la
+  première réponse reprenant sa place. Le relief se déplace avec le trou
+  (gras sur la notion interrogée, souligné sur la question), la phrase ne
+  souffle pas la réponse, `explanation` se reporte. Sans en abuser : un détail
+  secondaire ne se dédouble pas (voir `content/philosophie.md`, « Ce qu'on
+  interroge »).
 - **Réponse unique, non paraphrasable** : un terme, un nom, une référence
   courte. Sinon, déplacer le trou sur un mot pivot.
 - **Une référence se trouve entière** : « II, 31 », pas « 31 » ; livre et
@@ -956,6 +983,8 @@ Pour toute l'unité, vérifier :
       aucune thèse sans carte ;
 - [ ] la quantité de cartes-citation au niveau demandé, ou choisi d'après le
       texte, et mesurée avec `couverture.mjs` (§ 5) ;
+- [ ] les cartes-explication à plusieurs informations importantes dédoublées
+      (§ 6) ;
 - [ ] chaque carte-explication attestée par une source ; les points douteux
       signalés, pas appris ;
 - [ ] tout le commentaire couvert, digressions comprises, chaque carte dans
@@ -994,7 +1023,7 @@ paragraphe par paragraphe et signale tout paragraphe perdu ; `edit:` et
 `after:` corrigent ou insèrent des cartes à leur place. Règles tirées de la
 refonte de septembre (2026-11-26) :
 
-- fusionner les leçons très courtes ; couper les longs paragraphes selon
+- fusionner les leçons très courtes (pas chez Plotin, voir § 1) ; couper les longs paragraphes selon
   leurs fragments ; laisser tel quel un paragraphe déjà découpé en extraits
   (`=== k`) ;
 - ne rien retirer d'une unité tirée d'un scan : on répartit et on complète ;
