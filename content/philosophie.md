@@ -421,7 +421,11 @@ vaut « 126a-128e »). Pour qu'un plan serve ainsi, mettre les repères dans
 une colonne à part, un repère par case, sans autre texte ; trois lignes au
 moins ; un numéro d'étape (« 1 », « II ») n'est pas un repère. Un plan n'a que **deux colonnes**, `Lieu | Ce qui s'y joue` : à gauche le
 repère, à droite ce qu'il faut savoir dessus, sans colonne « Mouvement » ou
-« Moment » à part (2026-12-03). C'est la façon
+« Moment » à part (2026-12-03). Le repère renvoie à quelque chose qui se
+voit dans le texte : une portion sans numéro propre se nomme en toutes
+lettres (« § 2, ouverture », « § 2, première moitié », « § 2, seconde
+moitié », « § 2, fin »), formes que le moteur reconnaît, plutôt que « § 2, 1
+et 2 ». C'est la façon
 la plus simple de donner à une unité classique ses exercices de repérage :
 le plan d'ensemble dans le premier rappel, puis, dans des leçons de
 repérage, le plan de chaque partie.

@@ -476,6 +476,8 @@ dans la colonne Lieu. Pas de colonne « Mouvement » (jugée en trop par
 l'utilisateur, 2026-12-03).
 
 - **Lieu**, à gauche : le repère seul, dans une forme que le moteur reconnaît.
+  Une portion sans numéro propre se nomme en toutes lettres (« § 2, première
+  moitié »), pas « § 2, 1 et 2 ».
 - **Ce qui s'y joue**, à droite : tout ce qu'il faut savoir de ce lieu, en une
   phrase complète : ce que fait l'auteur et sur quoi, la thèse établie et sa
   raison (« la puissance de vivre suppose l'âme, ce qui exclut le cadavre et

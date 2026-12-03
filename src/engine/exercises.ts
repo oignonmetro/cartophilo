@@ -1587,6 +1587,17 @@ const TABLE_ORDER_MAX = 7
 const PAGINATION_SPAN = /^(\d{1,4})\s*([a-e])\s*(\d*)(?:\s*-\s*\d{0,4}\s*[a-e]?\s*\d*)?$/i
 const DIVISION_SPAN =
   /^(?:(?:livre|liv\.|chap\.?|chapitres?|ch\.|§|l\.|lignes?|p\.)\s*)?([ivxlcdm]+|\d+(?:\^\d+)?)(?:\s*,\s*(?:l\.\s*)?(\d+))?(?:\s*-\s*(?:fin|[ivxlcdm]+|\d+(?:\^\d+)?)(?:\s*,\s*\d+)?)?$/i
+/** Une portion de division nommée en toutes lettres (« § 2, première moitié »), et son rang dans la division. */
+const PORTION_SPAN = /^(.+?)\s*,\s*(ouverture|début|première moitié|milieu|seconde moitié|deuxième moitié|fin)$/i
+const PORTION_RANKS: Record<string, number> = {
+  ouverture: 0,
+  début: 0,
+  'première moitié': 1,
+  milieu: 2,
+  'seconde moitié': 3,
+  'deuxième moitié': 3,
+  fin: 4,
+}
 const SUPERSCRIPTS = '⁰¹²³⁴⁵⁶⁷⁸⁹'
 
 /** Les exposants d'un repère en notation clavier : « 8⁴ » → « 8^4 ». */
@@ -1618,6 +1629,11 @@ function romanOrNumber(text: string): number {
 export function locationKey(text: string): number[] | null {
   const plain = plainSuperscripts(plainInline(text).trim())
   if (/^(\d+|[ivxlcdm]+)$/i.test(plain)) return null
+  const portion = PORTION_SPAN.exec(plain)
+  if (portion) {
+    const whole = DIVISION_SPAN.exec(portion[1]!)
+    return whole && !whole[2] ? [romanOrNumber(whole[1]!), PORTION_RANKS[portion[2]!.toLowerCase()]!] : null
+  }
   const pagination = PAGINATION_SPAN.exec(plain)
   if (pagination) {
     return [Number(pagination[1]), pagination[2]!.toLowerCase().charCodeAt(0) - 97, Number(pagination[3] || 0)]

@@ -1441,6 +1441,9 @@ describe('tableau de structure', () => {
     expect(tableStructure(table!)).toEqual({ column: 1 })
     expect(locationKey('54d-e')).toEqual([54, 3, 0])
     expect(locationKey('II, 3')).toEqual([2, 3])
+    expect(locationKey('§ 2, ouverture')).toEqual([2, 0])
+    expect(locationKey('§ 2, première moitié')).toEqual([2, 1])
+    expect(locationKey('§ 2, seconde moitié')).toEqual([2, 3])
     expect(locationKey('chap. 1-5')).toEqual([1, 0])
     // La forme des repères des cours de traités : « chap. 5, l. 1-24 ».
     expect(locationKey('chap. 5, l. 1-24')).toEqual([5, 1])
