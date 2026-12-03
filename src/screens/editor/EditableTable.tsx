@@ -1,21 +1,20 @@
-import { useRef, useState } from 'react'
-import { Rich, type Tone } from '@/components/session/RuleNote'
-import { COLORS, SWATCH, cellColor, toggleColor } from './colors'
-import { replaceRange } from './editText'
-import { formattingShortcut } from './formatting'
-import { cleanCell, formatTable, tableSpans } from './tableGrid'
+import { useLayoutEffect, useRef, useState } from 'react'
+import type { Tone } from '@/components/session/RuleNote'
+import { COLORS, SWATCH } from './colors'
+import { RichCell, type CellApi } from './RichCell'
+import { formatTable, tableSpans } from './tableGrid'
 
 /**
- * Un tableau du rappel, édité sur place dans son rendu : on touche une case
- * pour la réécrire (son texte brut, avec ses `**` et ses `*`), Entrée passe à
- * la case du dessous, Tab à la suivante ; au survol, des poignées déplacent
- * ou suppriment une colonne ou une ligne, et deux boutons en ajoutent ; la
- * palette du rappel colore la sélection de la case en cours (toute la case
- * à défaut de sélection), en `{teal}…{/teal}` comme ailleurs. Les
- * exercices du tableau se règlent toujours dans l'onglet Tableaux (voir
+ * Un tableau du rappel, édité sur place dans son rendu : chaque case s'écrit
+ * directement, avec ses mises en forme et sans marqueurs (voir `RichCell`),
+ * Entrée passe à la case du dessous, Tab à la suivante ; au survol, des
+ * poignées déplacent ou suppriment une colonne ou une ligne, et deux boutons
+ * en ajoutent ; la barre du rappel agit sur la case en cours, et la palette
+ * sous le tableau colore sa sélection (toute la case à défaut). Les exercices
+ * du tableau se règlent toujours dans l'onglet Tableaux (voir
  * `TablesEditor`), qui édite aussi la grille en entier.
  *
- * Le tableau ne garde pas d'état : il relit `src` (les lignes `| … |`) à
+ * Le tableau ne garde pas son texte : il relit `src` (les lignes `| … |`) à
  * chaque rendu et rend le texte retouché par `onChange`.
  */
 
@@ -36,18 +35,41 @@ export function EditableTable({
   onChange: (src: string) => void
 }) {
   const span = tableSpans(src)[0]
-  const [editing, setEditing] = useState<Cell | null>(null)
-  const field = useRef<HTMLTextAreaElement | null>(null)
+  /** La case en cours d'écriture, et de quoi la colorer. */
+  const [active, setActive] = useState<{ api: CellApi } | null>(null)
+  /** La case à atteindre dès qu'elle est dessinée (Entrée, Tab, ligne ou colonne ajoutée). */
+  const wanted = useRef<Cell | null>(null)
+  const box = useRef<HTMLDivElement | null>(null)
+  const [, setJump] = useState(0)
+
+  useLayoutEffect(() => {
+    const cell = wanted.current
+    const el = cell && box.current?.querySelector<HTMLElement>(`[data-cell="${cell.row}-${cell.column}"]`)
+    if (!el) return
+    wanted.current = null
+    el.focus()
+    const range = document.createRange()
+    range.selectNodeContents(el)
+    range.collapse(false)
+    window.getSelection()?.removeAllRanges()
+    window.getSelection()?.addRange(range)
+  })
+
   if (!span) return <pre className="text-xs">{src}</pre>
   const grid = span.grid
   const width = grid[0]!.length
   const height = grid.length
 
   const write = (next: string[][]) => onChange(formatTable(next, span.indent).join('\n'))
+  const reach = (cell: Cell) => {
+    wanted.current = cell
+    setJump((count) => count + 1)
+  }
   /** Retouche une copie de la grille ; la case en cours d'écriture ne suit pas une ligne ou une colonne qui bouge. */
   const edit = (change: (copy: string[][]) => string[][], focus: Cell | null = null) => {
+    if (!focus && box.current?.contains(document.activeElement)) (document.activeElement as HTMLElement).blur()
     write(change(grid.map((row) => row.slice())))
-    setEditing(focus)
+    if (focus) reach(focus)
   }
   const blank = () => Array<string>(width).fill('')
   const swap = <T,>(list: T[], a: number, b: number): T[] => {
@@ -58,7 +80,7 @@ export function EditableTable({
 
   /** Entrée et Tab : la case voisine, une ligne ajoutée s'il n'y en a plus. */
   const go = (row: number, column: number) => {
-    if (row < height) setEditing({ row, column })
+    if (row < height) reach({ row, column })
     else edit((copy) => [...copy, blank()], { row, column })
   }
 
@@ -69,85 +91,33 @@ export function EditableTable({
     } text-sm leading-snug`
   }
 
-  const renderCell = (row: number, column: number) => {
-    const text = grid[row]![column]!
-    if (editing?.row === row && editing.column === column) {
-      return (
-        <textarea
-          key={`${row}-${column}`}
-          autoFocus
-          value={text}
-          rows={1}
-          spellCheck={false}
-          ref={(el) => {
-            field.current = el
-            if (!el) return
-            el.style.height = 'auto'
-            // Boîte « border-box » : la hauteur du contenu, plus les bordures.
-            el.style.height = `${el.scrollHeight + el.offsetHeight - el.clientHeight}px`
-          }}
-          onFocus={(event) => event.currentTarget.setSelectionRange(text.length, text.length)}
-          onBlur={() => setEditing((current) => (current?.row === row && current.column === column ? null : current))}
-          onChange={(event) => {
-            const copy = grid.map((line) => line.slice())
-            copy[row]![column] = cleanCell(event.target.value)
-            write(copy)
-          }}
-          onKeyDown={(event) => {
-            if (event.key === 'Escape') {
-              event.preventDefault()
-              setEditing(null)
-            } else if (event.key === 'Enter' && !event.shiftKey) {
-              event.preventDefault()
-              go(row + 1, column)
-            } else if (event.key === 'Tab') {
-              event.preventDefault()
-              const at = row * width + column + (event.shiftKey ? -1 : 1)
-              if (at >= 0) go(Math.floor(at / width), at % width)
-            } else formattingShortcut()(event)
-          }}
-          title="Ctrl+B gras, Ctrl+I italique, Ctrl+U souligné ; Entrée : case du dessous, Tab : case suivante, Échap : fermer"
-          className="block w-full resize-none rounded-lg border-2 border-teal bg-paper px-1.5 py-0.5 text-center text-sm leading-snug font-normal text-ink outline-none"
-        />
-      )
-    }
-    return (
-      <div
-        role="button"
-        tabIndex={0}
-        title="Modifier la case"
-        onClick={() => setEditing({ row, column })}
-        onKeyDown={(event) => {
-          if (event.key === 'Enter' || event.key === ' ') {
-            event.preventDefault()
-            setEditing({ row, column })
-          }
-        }}
-        className="-mx-1 min-h-[1.5rem] cursor-text rounded-lg px-1 py-0.5 hover:bg-ink/6 focus:bg-ink/6 focus:outline-none"
-      >
-        {text.trim() ? <Rich text={text} /> : <span className="text-ink-faint/60">·</span>}
-      </div>
-    )
-  }
+  const renderCell = (row: number, column: number) => (
+    <RichCell
+      key={`${row}-${column}`}
+      at={`${row}-${column}`}
+      markup={grid[row]![column]!}
+      onChange={(markup) => {
+        const copy = grid.map((line) => line.slice())
+        copy[row]![column] = markup
+        write(copy)
+      }}
+      onGo={(to) => {
+        if (to === 'below') return go(row + 1, column)
+        const index = row * width + column + (to === 'previous' ? -1 : 1)
+        if (index >= 0) go(Math.floor(index / width), index % width)
+      }}
+      onFocus={(api) => setActive({ api })}
+      onBlur={() => setActive(null)}
+    />
+  )
 
   // Les poignées gardent le focus de la case en cours d'écriture : elles agissent sans le prendre.
   const keep = (event: React.MouseEvent) => event.preventDefault()
 
-  /** Comme le bouton de couleur du rappel, sur la sélection de la case en cours. */
-  const paint = (color: (typeof COLORS)[number]) => {
-    const el = field.current
-    if (!el) return
-    const change = toggleColor(el.value, el.selectionStart ?? 0, el.selectionEnd ?? 0, color)
-    replaceRange(el, change.start, change.end, change.text)
-    requestAnimationFrame(() => {
-      el.focus()
-      el.setSelectionRange(change.selectStart, change.selectEnd)
-    })
-  }
-  const current = editing ? cellColor(grid[editing.row]?.[editing.column] ?? '') : null
+  const current = active?.api.color()
 
   return (
-    <div className="group/table flex flex-col gap-1.5">
+    <div ref={box} className="group/table flex flex-col gap-1.5">
       <div className={`overflow-x-auto rounded-2xl ${tone.panel}`}>
         <table className="w-full table-auto border-collapse">
           <thead>
@@ -258,7 +228,7 @@ export function EditableTable({
           </tbody>
         </table>
       </div>
-      {editing && (
+      {active && (
         <div className="flex flex-wrap items-center gap-1.5" onMouseDown={keep}>
           <span className="text-[0.7rem] font-bold text-ink-faint">Couleur (la sélection, ou toute la case) :</span>
           {COLORS.map((color) => (
@@ -266,7 +236,10 @@ export function EditableTable({
               key={color}
               type="button"
               title={current === color ? `${color} (retirer)` : color}
-              onClick={() => paint(color)}
+              onClick={() => {
+                active.api.paint(color)
+                setActive({ api: active.api })
+              }}
               className={`h-5 w-5 shrink-0 rounded-full border-2 border-paper shadow ${SWATCH[color]} ${
                 current === color ? 'ring-2 ring-ink ring-offset-2 ring-offset-paper' : ''
               }`}

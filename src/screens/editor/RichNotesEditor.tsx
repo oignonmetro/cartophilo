@@ -1,8 +1,9 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
-import { INLINE_COLORS, type Tone } from '@/components/session/RuleNote'
+import type { Tone } from '@/components/session/RuleNote'
 import { splitTermTitle } from '@/content/definitions'
 import { EditableTable } from './EditableTable'
+import { cellApis, type CellApi } from './RichCell'
 import { COLORS, SWATCH } from './colors'
 import {
   applyLinks,
@@ -38,6 +39,8 @@ import {
   type Marks,
   type Run,
 } from './richNotes'
+import type { NoteColor } from '@/content/schema'
+import { appendRuns, offsetIn, pointIn, readRuns, trimDoubleClick } from './runsDom'
 import type { TrackKind } from './types'
 
 /**
@@ -180,90 +183,6 @@ function classesOf(kind: BlockKind, layout: Layout, tone: Tone): string {
   }
 }
 
-function markElement(key: MarkKey, marks: Marks, tint: string | undefined): HTMLElement {
-  let el: HTMLElement
-  switch (key) {
-    case 'color':
-      el = document.createElement('span')
-      el.className = `font-bold ${INLINE_COLORS[marks.color!]}`
-      el.dataset.c = marks.color
-      break
-    case 'underline':
-      el = document.createElement('span')
-      el.className = 'font-bold underline decoration-2 underline-offset-[3px]'
-      break
-    case 'strong':
-      el = document.createElement('strong')
-      el.className = `font-black ${tint ?? 'text-ink'}`
-      break
-    case 'em':
-      el = document.createElement('em')
-      el.className = 'italic'
-      break
-    case 'form':
-      el = document.createElement('em')
-      el.className = 'text-ink italic'
-      break
-    case 'link':
-      el = document.createElement('span')
-      el.className =
-        'rounded-md bg-violet/10 px-0.5 font-bold text-violet-deep underline decoration-violet/50 decoration-dotted decoration-2 underline-offset-[3px]'
-      el.dataset.l = marks.link
-      el.title = `Renvoi vers ${marks.link}`
-      break
-    case 'def':
-      el = document.createElement('span')
-      el.className = 'rounded-md bg-teal/15 px-0.5 box-decoration-clone underline decoration-teal/60 decoration-1 underline-offset-[5px]'
-      el.dataset.d = marks.def
-      el.title = `Définition citée (${marks.def}) : modifiable ici, elle s'enregistre dans definitions.yaml`
-      break
-  }
-  el.dataset.m = key
-  return el
-}
-
-/** Dessine des segments marqués, imbriqués dans le même ordre que leur écriture (voir `markupFromRuns`). */
-function appendRuns(parent: HTMLElement, runs: Run[]) {
-  const level = (group: Run[], depth: number, into: HTMLElement, tint: string | undefined) => {
-    if (depth === MARK_ORDER.length) {
-      into.append(document.createTextNode(group.map((run) => run.text).join('')))
-      return
-    }
-    const key = MARK_ORDER[depth]!
-    let start = 0
-    for (let i = 1; i <= group.length; i++) {
-      if (i < group.length && group[i]!.marks[key] === group[start]!.marks[key]) continue
-      const slice = group.slice(start, i)
-      const marks = slice[0]!.marks
-      if (marks[key]) {
-        const el = markElement(key, marks, tint)
-        into.append(el)
-        level(slice, depth + 1, el, key === 'color' ? INLINE_COLORS[marks.color!] : tint)
-      } else level(slice, depth + 1, into, tint)
-      start = i
-    }
-  }
-  level(mergeRuns(runs), 0, parent, undefined)
-}
-
-/** Relit les segments d'un bloc dessiné (ou retouché par le navigateur). */
-function readRuns(el: HTMLElement): Run[] {
-  const out: Run[] = []
-  const visit = (node: Node, marks: Marks) => {
-    for (const child of Array.from(node.childNodes)) {
-      if (child.nodeType === Node.TEXT_NODE) {
-        out.push({ text: (child as Text).data.replace(/\n/g, ' '), marks })
-      } else if (child instanceof HTMLElement && child.tagName !== 'BR') {
-        const key = child.dataset.m as MarkKey | undefined
-        const next = key ? withMark(marks, key, true, child.dataset.c ?? child.dataset.l ?? child.dataset.d) : marks
-        visit(child, next)
-      }
-    }
-  }
-  visit(el, {})
-  return mergeRuns(out)
-}
-
 /** Le bloc ne contient-il que ce que l'éditeur y a mis ? Sinon (collage du navigateur…), on le redessine. */
 function isClean(el: HTMLElement): boolean {
   return Array.from(el.querySelectorAll('*')).every(
@@ -271,17 +190,16 @@ function isClean(el: HTMLElement): boolean {
   )
 }
 
-function textNodes(el: HTMLElement): Text[] {
-  const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
-  const out: Text[] = []
-  for (let node = walker.nextNode(); node; node = walker.nextNode()) out.push(node as Text)
-  return out
-}
-
 /** Les segments sous une forme comparable, indépendante de l'ordre des clés de `marks`. */
 const runsKey = (runs: Run[]) => mergeRuns(runs).map((run) => [run.text, ...MARK_ORDER.map((key) => run.marks[key] ?? 0)])
 
 const samePos = (a: Pos, b: Pos) => a.block === b.block && a.offset === b.offset
+
+/** Ctrl+Z, Ctrl+Y, ou l'annulation du menu du navigateur. */
+function isUndo(event: Event): boolean {
+  if (event instanceof KeyboardEvent) return (event.ctrlKey || event.metaKey) && !event.altKey && ['z', 'y'].includes(event.key.toLowerCase())
+  return event instanceof InputEvent && event.type === 'beforeinput' && event.inputType.startsWith('history')
+}
 
 /** Un guillemet s'ouvre en début de bloc, après une espace ou une ouvrante ; sinon il se ferme (voir `useFrenchQuotes`). */
 const opensQuote = (before: string) => before === '' || /[\s([{«‹⁠]$/.test(before)
@@ -312,6 +230,8 @@ class Controller {
   private lastAt = 0
   private pending: { pos: Pos; marks: Marks } | null = null
   private saved: Sel | null = null
+  /** La case de tableau où se trouve la sélection : la barre d'outils agit alors sur elle. */
+  private cell: Element | null = null
   private composing = false
   lastEmitted: string | null = null
   private cleanup: (() => void)[] = []
@@ -322,10 +242,10 @@ class Controller {
     private cb: Callbacks,
     private selfId: string,
   ) {
-    // Une case de tableau s'écrit dans son propre champ : ni frappe, ni raccourci, ni collage ne passent par le rappel.
+    // Une case de tableau s'écrit elle-même (voir `RichCell`) : ni frappe, ni raccourci, ni collage ne passent par le rappel, qui n'y garde qu'Annuler.
     const on = <K extends keyof HTMLElementEventMap>(type: K, fn: (event: HTMLElementEventMap[K]) => void) => {
       const listener = (event: HTMLElementEventMap[K]) => {
-        if (event.target instanceof Element && event.target.closest('textarea')) return
+        if (event.target instanceof Element && event.target.closest('[data-cell]') && !isUndo(event)) return
         fn(event)
       }
       root.addEventListener(type, listener)
@@ -342,20 +262,7 @@ class Controller {
     on('paste', (event) => this.onPaste(event))
     on('copy', (event) => this.onCopy(event, false))
     on('cut', (event) => this.onCopy(event, true))
-    // Windows : le double-clic sélectionne le mot et l'espace qui le suit ; on retire cet espace.
-    on('dblclick', () => {
-      const selection = window.getSelection()
-      if (!selection || selection.rangeCount === 0) return
-      const range = selection.getRangeAt(0)
-      const end = range.endContainer
-      if (range.collapsed || end.nodeType !== Node.TEXT_NODE) return
-      const text = (end.textContent ?? '').slice(0, range.endOffset)
-      const trimmed = text.replace(/\s+$/, '').length
-      if (trimmed === text.length || (range.startContainer === end && trimmed <= range.startOffset)) return
-      range.setEnd(end, trimmed)
-      selection.removeAllRanges()
-      selection.addRange(range)
-    })
+    on('dblclick', () => trimDoubleClick())
     on('dragstart', (event) => event.preventDefault())
     on('drop', (event) => event.preventDefault())
     const onSelection = () => this.onSelectionChange()
@@ -446,17 +353,27 @@ class Controller {
       const key = this.elementKey(el)
       pool.set(key, [...(pool.get(key) ?? []), el])
     }
+    const found = blocks.map((block, i) => {
+      const key = this.keyOf(block, layoutOf(blocks, i))
+      return key ? pool.get(key)?.shift() : undefined
+    })
+    // Un tableau dont le texte a changé garde son élément (et la case qu'on y écrit) : il se redessine par son propre rendu.
+    const stale = [...pool.values()].flat().filter((el) => this.tables.has(el))
     const next = blocks.map((block, i) => {
       const layout = layoutOf(blocks, i)
       const key = this.keyOf(block, layout)
-      const reused = key ? pool.get(key)?.shift() : undefined
+      const reused = found[i]
       const meta: Meta = { kind: block.kind, src: block.src, orig: block.orig, gap: block.gap, level: block.level, layout: key }
       if (reused) {
         this.meta.set(reused, meta)
         return reused
       }
       changed = true
-      const el = this.build(block, layout)
+      let el = block.kind === 'table' ? stale.shift() : undefined
+      if (el) {
+        el.className = classesOf(block.kind, layout, this.tone)
+        this.tables.get(el)!.render(this.tableView(el, block.src ?? ''))
+      } else el = this.build(block, layout)
       this.meta.set(el, meta)
       return el
     })
@@ -564,22 +481,7 @@ class Controller {
     if (!(el instanceof HTMLElement)) return null
     const block = els.indexOf(el)
     if (block === -1 || this.meta.get(el)?.kind === 'table') return block === -1 ? null : { block, offset: 0 }
-    let acc = 0
-    const texts = textNodes(el)
-    if (node.nodeType === Node.TEXT_NODE) {
-      for (const text of texts) {
-        if (text === node) return { block, offset: acc + offset }
-        acc += text.length
-      }
-      return { block, offset: acc }
-    }
-    const point = document.createRange()
-    point.setStart(node, offset)
-    for (const text of texts) {
-      if (point.comparePoint(text, text.length) > 0) break
-      acc += text.length
-    }
-    return { block, offset: acc }
+    return { block, offset: offsetIn(el, node, offset) }
   }
 
   private lengthAt(index: number): number {
@@ -592,16 +494,7 @@ class Controller {
     const el = els[Math.min(pos.block, els.length - 1)]
     if (!el) return [this.root, 0]
     if (this.meta.get(el)?.kind === 'table') return [this.root, els.indexOf(el)]
-    let acc = 0
-    const texts = textNodes(el)
-    // À la jonction de deux segments, le curseur reste dans celui de gauche :
-    // la lettre tapée ensuite prend la mise en forme de celle qui précède.
-    for (const text of texts) {
-      if (pos.offset <= acc + text.length) return [text, pos.offset - acc]
-      acc += text.length
-    }
-    const last = texts[texts.length - 1]
-    return last ? [last, last.length] : [el, 0]
+    return pointIn(el, pos.offset)
   }
 
   private getSel(): Sel | null {
@@ -747,9 +640,24 @@ class Controller {
     }
   }
 
+  /** La case de tableau qui porte la sélection, s'il y en a une. */
+  private selectedCell(): Element | null {
+    const node = window.getSelection()?.anchorNode
+    const el = node instanceof Element ? node : node?.parentElement
+    const cell = el?.closest('[data-cell]')
+    return cell && this.root.contains(cell) ? cell : null
+  }
+
+  /** La dernière case où l'on a écrit, tant que la sélection n'est pas revenue dans le texte. */
+  private activeCell(): CellApi | null {
+    return this.cell?.isConnected ? (cellApis.get(this.cell) ?? null) : null
+  }
+
   private onSelectionChange() {
     const sel = this.getSel()
     if (!sel) return
+    this.cell = this.selectedCell()
+    this.activeCell()?.track()
     this.saved = sel
     if (this.pending && (!sel.collapsed || !samePos(this.pending.pos, sel.start))) this.pending = null
     this.updateState()
@@ -1038,6 +946,8 @@ class Controller {
 
   /** Pose ou retire une mise en forme ; sans sélection, elle vaut pour la prochaine lettre tapée. */
   toggleMark(key: MarkKey, color?: string) {
+    const cell = this.activeCell()
+    if (cell) return cell.toggleMark(key, color as NoteColor | undefined)
     const sel = this.current()
     if (!sel) return
     const blocks = this.read()
@@ -1077,6 +987,8 @@ class Controller {
 
   /** Le texte sélectionné, d'un seul bloc ;vide s'il n'y en a pas ou s'il en couvre plusieurs. */
   selectedText(): string {
+    const cell = this.activeCell()
+    if (cell) return cell.selectedText()
     const sel = this.current()
     if (!sel || sel.collapsed || sel.start.block !== sel.end.block) return ''
     const block = this.read()[sel.start.block]
@@ -1088,6 +1000,8 @@ class Controller {
    * au curseur. `null` retire le renvoi sous la sélection ou sous le curseur.
    */
   setLink(target: string | null, text: string) {
+    const cell = this.activeCell()
+    if (cell) return cell.setLink(target, text)
     const sel = this.current()
     if (!sel) return
     const blocks = this.read()
@@ -1213,6 +1127,9 @@ class Controller {
   private updateState() {
     const sel = this.getSel()
     if (!sel) return
+    const inCell = this.selectedCell()
+    const cell = inCell && cellApis.get(inCell)
+    if (cell) return this.cb.onState({ ...EMPTY_STATE, marks: cell.marks() })
     const blocks = this.read()
     let marks: Marks = {}
     if (sel.collapsed) {

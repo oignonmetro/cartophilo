@@ -54,9 +54,9 @@ export function tableSpans(notes: string): TableSpan[] {
   return spans
 }
 
-/** Une case telle qu'elle peut s'écrire dans une rangée : ni barre, ni retour à la ligne. */
+/** Une case telle qu'elle peut s'écrire dans une rangée : ni retour à la ligne, ni barre hors d'un renvoi (`[[cible|texte]]`). */
 export function cleanCell(text: string): string {
-  return text.replace(/\|/g, '/').replace(/\s*\n\s*/g, ' ')
+  return splitCells(text).join('/').replace(/\s*\n\s*/g, ' ')
 }
 
 /** La grille en lignes `| a | b |`, au format des rappels déjà écrits (sans alignement). */
