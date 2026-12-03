@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { motion } from 'framer-motion'
+import { withFrenchQuotes } from '@/lib/frenchQuotes'
 import type { TableBankExercise, TableCellExercise, TableGap, TableOrderExercise } from '@/engine/exercises'
 import { matchesAnswer, sameLocationStart, sameTableText, tableCellText, tableColumnTitle, tableRowText } from '@/engine/exercises'
 import { plainInline } from '@/content/notes'
@@ -358,7 +359,7 @@ export function TableCell({
             <input
               ref={input}
               value={value}
-              onChange={(event) => setValue(event.target.value)}
+              onChange={(event) => setValue(withFrenchQuotes(event.target, value))}
               onKeyDown={(event) => {
                 if (event.key !== 'Enter') return
                 event.preventDefault()

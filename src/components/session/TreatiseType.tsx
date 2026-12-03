@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
+import { withFrenchQuotes } from '@/lib/frenchQuotes'
 import type { TreatiseTypeExercise } from '@/engine/exercises'
 import type { Rating } from '@/engine/srs'
 import { isTreatiseAnswerCorrect } from '@/engine/treatiseAnswers'
@@ -132,7 +133,7 @@ export function TreatiseType({
         <input
           ref={input}
           value={value}
-          onChange={(event) => setValue(event.target.value)}
+          onChange={(event) => setValue(withFrenchQuotes(event.target, value))}
           onKeyDown={(event) => {
             if (event.key !== 'Enter') return
             if (checked === null && filled) settle(isTreatiseAnswerCorrect(to, answer, value, exercise.domain))

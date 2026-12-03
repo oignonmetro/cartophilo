@@ -1,5 +1,6 @@
 import { forwardRef, useEffect, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
+import { withFrenchQuotes } from '@/lib/frenchQuotes'
 import type { GrammarGapExercise } from '@/engine/exercises'
 import { matchesAnswer, splitGaps, typedGaps } from '@/engine/exercises'
 import type { Rating } from '@/engine/srs'
@@ -341,7 +342,7 @@ export function GrammarGap({
           <input
             ref={input}
             value={value}
-            onChange={(event) => setValue(event.target.value)}
+            onChange={(event) => setValue(withFrenchQuotes(event.target, value))}
             onKeyDown={(event) => {
               if (event.key === 'Enter' && filled && checked === null) check(value)
             }}

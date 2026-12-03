@@ -2999,7 +2999,7 @@ function normalizeCore(value: string): string {
     .replace(/(\d)\^(\d)/g, '$1$2')
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[.,!?;:"“”()]/g, '')
+    .replace(/[.,!?;:"“”„«»()]/g, '')
     .replace(/[’‘]/g, "'")
 }
 

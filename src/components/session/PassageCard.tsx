@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
+import { withFrenchQuotes } from '@/lib/frenchQuotes'
 import type { PassageExercise } from '@/engine/exercises'
 import { matchesAnswer, splitGaps } from '@/engine/exercises'
 import type { Rating } from '@/engine/srs'
@@ -201,7 +202,7 @@ export function PassageCard({
               ref={input}
               value={value}
               rows={2}
-              onChange={(event) => setValue(event.target.value)}
+              onChange={(event) => setValue(withFrenchQuotes(event.target, value))}
               onKeyDown={(event) => {
                 if (event.key !== 'Enter' || event.shiftKey) return
                 event.preventDefault()

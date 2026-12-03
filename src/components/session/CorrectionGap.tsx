@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react'
 import { motion } from 'framer-motion'
+import { unifyQuotes, withFrenchQuotes } from '@/lib/frenchQuotes'
 import { diffAnswer } from '@/engine/answerDiff'
 import { learningLanguage } from '@/lib/speech'
 import { useProgress } from '@/store/progressStore'
@@ -71,8 +72,12 @@ export function CorrectionGap({
   }, [])
 
   useEffect(() => {
-    if (resolved || value.length < hole.length) return
-    if (value.trim().toLowerCase() === hole.toLowerCase()) {
+    if (resolved) return
+    // Guillemets et apostrophes comptent, mais pas leur forme (voir `unifyQuotes`).
+    const given = unifyQuotes(value).toLowerCase()
+    const target = unifyQuotes(hole).toLowerCase()
+    if (given.length < target.length) return
+    if (given.trim() === target.trim()) {
       setResolved(true)
       onResolved()
       return
@@ -117,7 +122,6 @@ export function CorrectionGap({
       onSkip()
     },
   }
-  const type = (next: string) => setValue(next.slice(0, hole.length))
 
   // Rien à comparer quand rien n'a été tapé (« Je ne sais pas »).
   const diff = compare && typed.trim() ? diffAnswer(typed, expected) : null
@@ -161,13 +165,13 @@ export function CorrectionGap({
             <motion.textarea
               {...field}
               rows={Math.ceil(hole.length / 45)}
-              onChange={(event) => type(event.target.value)}
+              onChange={(event) => setValue(withFrenchQuotes(event.target, value))}
               className="field-sizing-content w-full resize-none border-b-4 border-ink-faint bg-transparent text-center text-lg font-black outline-none focus:border-teal"
             />
           ) : (
             <motion.input
               {...field}
-              onChange={(event) => type(event.target.value)}
+              onChange={(event) => setValue(withFrenchQuotes(event.target, value))}
               style={{ width: `${width}ch` }}
               className="max-w-full border-b-4 border-ink-faint bg-transparent text-center text-lg font-black outline-none focus:border-teal"
             />

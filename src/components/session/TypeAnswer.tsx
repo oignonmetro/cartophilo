@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
+import { withFrenchQuotes } from '@/lib/frenchQuotes'
 import type { TypeExercise } from '@/engine/exercises'
 import { isAnswerCorrect } from '@/engine/exercises'
 import { Button } from '@/components/Button'
@@ -77,7 +78,7 @@ export function TypeAnswer({
       <input
         ref={input}
         value={value}
-        onChange={(event) => setValue(event.target.value)}
+        onChange={(event) => setValue(withFrenchQuotes(event.target, value))}
         onKeyDown={(event) => {
           if (event.key !== 'Enter') return
           if (checked === null && filled) check()
