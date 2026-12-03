@@ -1,0 +1,909 @@
+# Unité de texte (voir content/textes.md) : Kant, Critique de la raison pure,
+# Esthétique transcendantale, deuxième section, § 4-5 (le temps), trad. A. Renaut
+# (GF-Flammarion). Texte et notes relevés dans le PDF de l'utilisateur. Commentaire :
+# B. Hall, The Arguments of Kant's Critique of Pure Reason (2011), dont les
+# reconstructions en prémisses sont traduites dans le vocabulaire de Renaut.
+# Citations au taux de base (20-30 %).
+
+id: kant-crp-temps
+title: "Kant : le temps, forme de l'intuition interne (1787)"
+subtitle: "*Critique de la raison pure*, Esthétique transcendantale, § 4-5"
+icon: page
+color: blue
+group: "Kant : textes de la Critique de la raison pure"
+depth: normale
+lessons:
+- id: kant-crp-temps-i1
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le texte ouvre la** {violet}**deuxième section de l'Esthétique transcendantale**{/violet}**, consacrée au temps.** Il suit l'examen de l'espace (§ 2-3) et en reprend le patron : une exposition métaphysique (§ 4), puis une exposition transcendantale (§ 5), avant des conséquences (§ 6). Il est donné dans la traduction d'{sky}Alain Renaut{/sky}, d'après la seconde édition (1787), qui ajoute le sous-titre du § 4 et tout le § 5.
+
+    **Pourquoi le temps vient-il à cet endroit de la** *Critique* **?** Le § 1 a annoncé deux formes pures de l'intuition sensible, et le § 2 les a attribuées au sens externe et au sens interne. L'espace étant réglé, il reste à faire pour le temps la même preuve : sans elle, la thèse d'une sensibilité qui apporte ses formes ne vaudrait que pour les choses du dehors. L'enjeu dépasse même le parallèle, puisque le § 6 fera du temps la condition de **tous** les phénomènes, et que le Schématisme s'appuiera sur lui pour appliquer les concepts de l'entendement à l'expérience.
+
+    | Lieu | Ce qui s'y joue |
+    | § 4, n° 1 et 2 | Le **temps** n'est __ni tiré de l'expérience ni supprimable__ : il est donné ***a priori***. |
+    | § 4, n° 3 | Cette nécessité fonde des {yellow}axiomes du temps{/yellow}, que l'expérience ne pourrait fournir. |
+    | § 4, n° 4 et 5 | Le **temps** n'est pas un {pink}concept{/pink} mais une {amber}intuition{/amber} : il est {amber}unique{/amber}, et toute durée est une {amber}limitation{/amber} du temps illimité. |
+    | § 5 | Sans cette intuition a priori, le {yellow}changement{/yellow} et le {yellow}mouvement{/yellow} seraient incompréhensibles. |
+
+    ! Le § 4 compte cinq numéros là où le § 2 comptait quatre arguments : le n° 3, sur les axiomes, est de nature transcendantale, de l'aveu même de Kant au § 5.
+  tables:
+  - table: lieu-ce-qui-s-y-joue
+    exercises:
+    - {kind: order, column: Lieu}
+    - {kind: bank, column: Lieu}
+  passage:
+    label: "Introduction"
+  points:
+  - id: kant-crp-temps-i1-1
+    sentence: "Le texte sur le temps forme la **deuxième section** de l'___ transcendantale, après celle qui porte sur __l'espace__."
+    answer: "Esthétique"
+    alt: []
+  - id: kant-crp-temps-i1-2
+    sentence: "Le **§ 4** donne l'exposition ___ du concept du temps."
+    answer: "métaphysique"
+    alt: []
+  - id: kant-crp-temps-i1-3
+    sentence: "Le **§ 5** donne l'exposition ___ du concept du temps."
+    answer: "transcendantale"
+    alt: []
+  - id: kant-crp-temps-i1-4
+    sentence: "Les **numéros 1 et 2** du § 4 établissent que le temps est donné ___."
+    answer: "a priori"
+    alt: []
+  - id: kant-crp-temps-i1-5
+    sentence: "Les **numéros 4 et 5** du § 4 établissent que le temps est une ___ et non un concept."
+    answer: "intuition"
+    alt: []
+  - id: kant-crp-temps-i1-6
+    sentence: "Le **§ 5** montre que sans l'intuition a priori du temps, le ___ et le __mouvement__ seraient incompréhensibles."
+    answer: "changement"
+    alt: []
+  - id: kant-crp-temps-i1-e1
+    sentence: "Après l'espace, l'examen du **temps** étend la thèse des formes pures de la sensibilité au-delà des choses du dehors, jusqu'à ___ les phénomènes."
+    answer: "tous"
+    alt: []
+- id: kant-crp-temps-i2
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **La question reste celle qu'ouvrait le § 2** : {amber}**que sont l'espace et le temps ?**{/amber} Le temps est-il {pink}un être réel{/pink}, {pink}un rapport des choses{/pink}, ou {green}une forme de notre intuition{/green} ? Pour {sky}Newton{/sky}, il est réel en soi ; pour {sky}Leibniz{/sky}, il est construit à partir des rapports entre les perceptions.
+
+    {coral}**Le temps**{/coral} {pink}**n'est ni appris de l'expérience ni un concept général**{/pink} {coral}**: c'est une intuition a priori, forme pure de l'intuition sensible**{/coral}, et elle seule rend compréhensibles les axiomes du temps et la théorie du mouvement.
+
+    **Que gagne la** *Critique* **à ce second examen ?** La possibilité de jugements synthétiques a priori hors de la géométrie : les axiomes du temps et la théorie générale du mouvement ont, elles aussi, besoin d'une intuition a priori. Et puisque nos états intérieurs se succèdent dans le temps, il en découlera que nous ne nous connaissons nous-mêmes que comme phénomènes (§ 6 et 8).
+
+    | Difficulté | Où elle se trouve | Réponse du texte |
+    | On ne perçoit le temps qu'à travers des événements | n° 1 | Percevoir la simultanéité ou la succession suppose déjà la représentation du temps. |
+    | Le temps et les événements pourraient se supposer l'un l'autre | n° 2 | On peut ôter les phénomènes du temps, mais non le temps lui-même. |
+    | On a bien un concept du temps | n° 4 et 5 | Les temps différents sont les parties et les limitations d'un temps unique, saisi par intuition. |
+    | Le changement unit des prédicats contradictoires | § 5 | Ils ne peuvent se rencontrer dans une même chose que successivement, dans le temps. |
+
+    ! Soutenir que le temps est une forme de notre intuition ne revient pas à nier que les changements soient réels : le § 7 répond à cette objection.
+  passage:
+    label: "Introduction"
+  points:
+  - id: kant-crp-temps-i2-1
+    sentence: "Pour **Newton**, le temps est ___ ; pour **Leibniz**, il est __construit à partir des rapports__ entre les perceptions."
+    answer: "réel en soi"
+    alt: []
+  - id: kant-crp-temps-i2-2
+    sentence: "La thèse du texte : le temps est une ___, __forme pure de l'intuition sensible__."
+    answer: "intuition a priori"
+    alt: []
+  - id: kant-crp-temps-i2-3
+    sentence: "À la difficulté qu'on ne perçoit le temps qu'à travers des événements, le **n° 1** répond que percevoir la succession ___ la représentation du temps."
+    answer: "suppose déjà"
+    alt: []
+  - id: kant-crp-temps-i2-4
+    sentence: "Le **changement** pose une difficulté parce qu'il unit dans une même chose des prédicats ___."
+    answer: "contradictoires"
+    alt: []
+  - id: kant-crp-temps-i2-e1
+    sentence: "Pour la *Critique*, le second examen étend les **jugements synthétiques a priori** au-delà de la géométrie : aux axiomes du temps et à la théorie générale du ___."
+    answer: "mouvement"
+    alt: []
+- id: kant-crp-temps-p1
+  title: "Premier argument : la succession suppose le temps"
+  notes: |-
+    **La représentation du temps n'est pas tirée de l'expérience, parce que** {coral}**toute perception d'une simultanéité ou d'une succession la suppose**{/coral}.
+
+    **Pourquoi rouvrir la preuve par une thèse négative ?** Comme pour l'espace (§ 2, n° 1), il faut d'abord fermer la voie qui tire la représentation de ce qu'on voit : tant qu'elle reste ouverte, il est vain de demander si le temps est un concept ou une intuition a priori. Les quatre numéros suivants prennent appui sur ce refus, et le premier d'entre eux devra combler la lacune qu'il laisse.
+
+    ? Concept empirique : concept formé à partir de l'expérience, en comparant des objets ou des événements pour en retenir ce qu'ils ont de commun.
+
+    **Pourquoi « retiré » ?** Un concept empirique s'obtient par abstraction : on le prélève sur des cas. {yellow}On retire le concept de rouge de la vue de plusieurs choses rouges{/yellow}. La question est de savoir si le temps peut se prélever ainsi sur des successions observées.
+
+    **Pourquoi citer la simultanéité et la succession ?** Ce sont les rapports d'où une théorie comme celle de {sky}Leibniz{/sky} prétend {red}__construire le temps__{/red}. Or {yellow}pour percevoir que le coucher du soleil vient après son lever{/yellow}, il faut déjà disposer d'un ordre où « après » ait un sens : __le rapport qu'on voulait prendre pour matériau suppose ce qu'on voulait en tirer__.
+
+    **Pourquoi « ne parviendraient pas elles-mêmes à la perception » ?** La thèse ne dit pas seulement que nous ne pourrions pas concevoir le temps : sans lui, nous ne {amber}__percevrions même pas__{/amber} que deux choses arrivent ensemble ou l'une après l'autre.
+
+    **Que précise la dernière phrase ?** Elle énumère les deux seuls cas, {green}un même temps{/green} et {green}des temps différents{/green} : dans l'un comme dans l'autre, le temps est présupposé.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | Si le temps est un concept empirique, sa représentation est tirée de celle de phénomènes simultanés et successifs. | prémisse |
+    | 2 | Si la représentation de ces phénomènes suppose celle du temps, celle-ci n'est pas tirée d'elle. | prémisse |
+    | 3 | La représentation de phénomènes simultanés et successifs suppose celle du temps. | prémisse |
+    | 4 | La représentation du temps n'est pas tirée de celle de ces phénomènes. | 2 et 3, modus ponens |
+    | 5 | Le temps n'est pas un concept empirique. | 1 et 4, modus tollens |
+
+    ! La conclusion est seulement négative : que le temps soit a priori et nécessaire reste à établir par le n° 2.
+  passage:
+    label: "§ 4, 1"
+    text: "Le temps 1. {coral}n'est pas un concept empirique{/coral} qui ait été retiré d'une quelconque expérience. Car {amber}la simultanéité ou la succession{/amber} ne parviendraient pas elles-mêmes à la perception si {coral}la représentation du temps n'intervenait a priori comme fondement{/coral}. C'est seulement sous supposition de cette représentation que l'on peut se représenter que quelque chose existe dans {yellow}un seul et même temps (simultanément){/yellow} ou dans {yellow}des temps différents (successivement){/yellow}."
+    part: "§ 4, l'exposition métaphysique : le temps est a priori"
+  points:
+  - id: kant-crp-temps-p1-1
+    fragment: "1/3"
+    sentence: "« **Le temps** 1. __n'est pas__ ___ qui ait été retiré d'une quelconque expérience. »"
+    answer: "un concept empirique"
+    alt: []
+  - id: kant-crp-temps-p1-2
+    fragment: "2/3"
+    sentence: "« Car ___ __ne parviendraient pas elles-mêmes à la perception__ si la représentation du temps n'intervenait a priori comme fondement. »"
+    answer: "la simultanéité ou la succession"
+    alt: []
+  - id: kant-crp-temps-p1-3
+    fragment: "2/3"
+    sentence: "« Car la simultanéité ou la succession ne parviendraient pas elles-mêmes à la perception __si **la représentation du temps**__ ___. »"
+    answer: "n'intervenait a priori comme fondement"
+    alt: []
+  - id: kant-crp-temps-p1-4
+    fragment: "3/3"
+    sentence: "« __C'est seulement__ ___ que l'on peut se représenter que quelque chose existe dans un seul et même temps (simultanément) ou dans des temps différents (successivement). »"
+    answer: "sous supposition de cette représentation"
+    alt: []
+  - id: kant-crp-temps-p1-5
+    sentence: "Un concept empirique est dit « **retiré** » de l'expérience : on l'obtient par ___ à partir de cas."
+    answer: "abstraction"
+    alt: []
+  - id: kant-crp-temps-p1-6
+    sentence: "Le premier argument vise la thèse de ___, qui construit le temps à partir des **rapports** de simultanéité et de succession."
+    answer: "Leibniz"
+    alt: []
+  - id: kant-crp-temps-p1-7
+    sentence: "Le raisonnement du **n° 1** : le rapport qu'on voulait prendre pour matériau ___ ce qu'on voulait en tirer."
+    answer: "suppose"
+    alt: []
+  - id: kant-crp-temps-p1-8
+    sentence: "Sans la représentation du temps, on ne ___ même pas que deux choses arrivent **ensemble** ou **l'une après l'autre**."
+    answer: "percevrait"
+    alt: []
+  - id: kant-crp-temps-p1-9
+    sentence: "Les deux cas qui supposent le temps : exister dans **un seul et même temps**, ou ___, et dans des **temps différents**, ou ___."
+    answer: "simultanément ; successivement"
+    alt: []
+  - id: kant-crp-temps-p1-10
+    sentence: "Dans la reconstruction de Hall, la prémisse décisive du premier argument est que la représentation des phénomènes simultanés et successifs ___ celle du **temps**."
+    answer: "suppose"
+    alt: []
+  - id: kant-crp-temps-p1-e1
+    sentence: "Le **premier argument** sur le temps vient en tête pour fermer la voie qui tire sa représentation de ___, avant qu'on cherche s'il est concept ou intuition."
+    answer: "l'expérience"
+    alt: []
+- id: kant-crp-temps-p2
+  title: "Deuxième argument : le temps ne se supprime pas"
+  notes: |-
+    **Le temps est** {coral}**nécessaire**{/coral} **et donné a priori, parce qu'on peut en ôter tous les phénomènes, mais non l'ôter lui-même.**
+
+    **Pourquoi ce deuxième argument est-il indispensable ?** Le premier montre que la succession suppose le temps ; il n'exclut pas que le temps suppose à son tour des choses qui se succèdent. En ôtant tous les phénomènes sans pouvoir ôter le temps, Kant __écarte cette réciprocité__ et obtient ce qui manquait : une thèse positive, l'a priori, d'où le n° 3 tirera aussitôt la possibilité d'axiomes nécessaires.
+
+    ? Nécessaire : ce qui ne peut pas ne pas être ; ici, ce dont la représentation ne se laisse pas supprimer.
+
+    **Pourquoi « toutes les intuitions », quand l'espace n'était à la base que des intuitions externes ?** La formule du § 2 disait « de toutes les intuitions externes » ; celle-ci ne met {amber}__aucune restriction__{/amber}. {yellow}Un chagrin n'est nulle part, mais il dure{/yellow}. Le § 6 en tirera que le temps conditionne tous les phénomènes, au-dehors comme au-dedans.
+
+    **Quelle est l'épreuve proposée ?** La même expérience de pensée que pour l'espace : {red}__supprimer le temps__{/red} échoue ; {green}__soustraire les phénomènes__{/green} réussit. {yellow}On peut penser une heure où rien n'arrive, non une chose qui arrive hors de tout temps{/yellow}.
+
+    **Pourquoi « à l'égard des phénomènes en général » ?** La nécessité n'est affirmée que pour ce qui nous apparaît. Rien n'est dit des {red}choses en soi{/red} : le § 6 refusera précisément de leur attribuer le temps.
+
+    ? Effectivité : l'existence réelle d'une chose, par différence avec sa seule possibilité.
+
+    **Pourquoi redire la conclusion après le « donc » ?** Les deux dernières phrases donnent la raison de la dissymétrie : le temps est la {green}**condition générale de la possibilité**{/green} des phénomènes. Une condition peut subsister sans ce qu'elle conditionne, non l'inverse.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | On peut se représenter le temps sans se représenter de phénomènes dans le temps. | prémisse |
+    | 2 | Si on le peut, la représentation du temps ne suppose pas celle de ces phénomènes. | prémisse |
+    | 3 | La représentation du temps ne suppose pas celle de ces phénomènes. | 1 et 2, modus ponens |
+    | 4 | La représentation de ces phénomènes suppose celle du temps. | premier argument |
+    | 5 | Si la représentation du temps ne suppose pas celle de ces phénomènes, mais est supposée par elle, elle est a priori et condition nécessaire de l'expérience. | prémisse |
+    | 6 | La représentation du temps est a priori et condition nécessaire de l'expérience temporelle. | 3, 4 et 5, modus ponens |
+
+    ! L'argument ne dit pas qu'il y ait dans le monde un temps vide : il porte sur ce qu'on peut penser.
+  passage:
+    label: "§ 4, 2"
+    text: "2. Le temps est {coral}une représentation nécessaire{/coral} qui joue le rôle de fondement pour toutes les intuitions. On ne peut, à l'égard des phénomènes en général, {amber}supprimer le temps lui-même{/amber}, bien que l'on puisse assurément tout à fait bien {amber}soustraire du temps les phénomènes{/amber}. {coral}Le temps est donc donné a priori.{/coral} C'est en lui seulement que {violet}toute l'effectivité des phénomènes{/violet} est possible. Ces derniers peuvent être soustraits tous ensemble, mais il ne peut lui-même (comme {amber}condition générale de leur possibilité{/amber}) être supprimé."
+    part: "§ 4, l'exposition métaphysique : le temps est a priori"
+  points:
+  - id: kant-crp-temps-p2-1
+    fragment: "1/5"
+    sentence: "« 2. **Le temps** est ___ __qui joue le rôle de fondement pour toutes les intuitions__. »"
+    answer: "une représentation nécessaire"
+    alt: []
+  - id: kant-crp-temps-p2-2
+    fragment: "2/5"
+    sentence: "« __On ne peut, à l'égard des phénomènes en général,__ ___, bien que l'on puisse assurément tout à fait bien soustraire du temps les phénomènes. »"
+    answer: "supprimer le temps lui-même"
+    alt: []
+  - id: kant-crp-temps-p2-3
+    fragment: "2/5"
+    sentence: "« On ne peut, à l'égard des phénomènes en général, supprimer le temps lui-même, __bien que l'on puisse assurément tout à fait bien__ ___. »"
+    answer: "soustraire du temps les phénomènes"
+    alt: []
+  - id: kant-crp-temps-p2-4
+    fragment: "3/5"
+    sentence: "« __Le temps est donc__ ___. »"
+    answer: "donné a priori"
+    alt: []
+  - id: kant-crp-temps-p2-5
+    fragment: "4/5"
+    sentence: "« __C'est en lui seulement que__ ___ est possible. »"
+    answer: "toute l'effectivité des phénomènes"
+    alt: []
+  - id: kant-crp-temps-p2-6
+    fragment: "5/5"
+    sentence: "« Ces derniers peuvent être soustraits tous ensemble, mais __il ne peut lui-même__ (comme ___) être supprimé. »"
+    answer: "condition générale de leur possibilité"
+    alt: []
+  - id: kant-crp-temps-p2-7
+    sentence: "Le temps joue le rôle de fondement pour **toutes** les intuitions, alors que l'espace ne fondait que les intuitions ___."
+    answer: "externes"
+    alt: []
+  - id: kant-crp-temps-p2-8
+    sentence: "L'épreuve du deuxième argument : on ne peut supprimer le **temps**, mais on peut en soustraire ___."
+    answer: "les phénomènes"
+    alt: []
+  - id: kant-crp-temps-p2-9
+    sentence: "L'**effectivité** désigne ___ d'une chose, par différence avec sa __seule possibilité__."
+    answer: "l'existence réelle"
+    alt: []
+  - id: kant-crp-temps-p2-10
+    sentence: "Le temps ne peut être supprimé parce qu'il est la ___ de la **possibilité** des phénomènes."
+    answer: "condition générale"
+    alt: []
+  - id: kant-crp-temps-p2-11
+    sentence: "La nécessité du temps n'est affirmée qu'à l'égard des **phénomènes**, et rien n'est dit des ___."
+    answer: "choses en soi"
+    alt: []
+  - id: kant-crp-temps-p2-e1
+    sentence: "Le **deuxième argument** écarte que le temps et les phénomènes se supposent ___, ce que le premier laissait possible."
+    answer: "mutuellement"
+    alt: []
+- id: kant-crp-temps-p3
+  title: "Troisième point : la nécessité fonde des axiomes du temps"
+  notes: |-
+    **De la nécessité du temps suit qu'il peut y avoir sur lui** {coral}**des principes eux-mêmes nécessaires**{/coral}.
+
+    **Pourquoi tirer cette conséquence au milieu de l'exposition métaphysique ?** Kant exploite aussitôt l'acquis du n° 2 : une représentation nécessaire a priori peut porter des propositions nécessaires. Le geste est celui d'une exposition transcendantale, comme il le reconnaîtra au § 5, qui dit avoir placé ici ce détail « pour être bref ». Sa fonction est double : confirmer l'a priori par ce qu'il rend possible, et fournir la proposition dont le n° 4 se servira pour prouver que le temps est une intuition.
+
+    ? Apodictique : qui est affirmé avec la conscience de sa nécessité.
+
+    ? Axiome : proposition première, immédiatement certaine, qui ne se déduit pas d'une autre.
+
+    **Pourquoi « aussi » ?** La nécessité de la représentation avait déjà donné l'a priori ; elle donne {amber}__en plus__{/amber} la nécessité des principes.
+
+    **Quels sont les deux axiomes ?** Que le temps {green}**n'a qu'une dimension**{/green} et que des temps différents {green}**sont successifs**{/green}. {sky}Renaut{/sky} les sépare par un point-virgule, alors que l'édition de l'Académie met deux points, qui feraient du second l'explication du premier : on voit mal comment la succession expliquerait l'unique dimension.
+
+    **Pourquoi la parenthèse sur l'espace ?** Elle oppose terme à terme les deux formes : {yellow}deux heures différentes ne sont jamais en même temps{/yellow}, {yellow}deux chambres différentes existent ensemble{/yellow}. __Chaque forme a sa manière propre de distinguer ses parties__.
+
+    ! La successivité est dite des temps différents, non des choses : deux événements distincts peuvent être simultanés, c'est-à-dire occuper un même temps.
+  passage:
+    label: "§ 4, 3"
+    text: "3. C'est sur cette nécessité a priori que se fonde aussi la possibilité de {coral}principes apodictiques{/coral} à propos des rapports temporels ou d'{violet}axiomes du temps en général{/violet}. {yellow}Il n'a qu'une dimension{/yellow} ; {yellow}différents temps ne sont pas simultanés, mais successifs{/yellow} (de même que différents espaces ne sont pas successifs, mais simultanés)."
+    part: "§ 4, l'exposition métaphysique : le temps est a priori"
+  points:
+  - id: kant-crp-temps-p3-1
+    fragment: "1/2"
+    sentence: "« 3. __C'est sur cette nécessité a priori que se fonde aussi la possibilité de__ ___ à propos des rapports temporels ou d'axiomes du temps en général. »"
+    answer: "principes apodictiques"
+    alt: []
+  - id: kant-crp-temps-p3-2
+    fragment: "1/2"
+    sentence: "« 3. C'est sur cette nécessité a priori que se fonde aussi la possibilité de principes apodictiques __à propos des rapports temporels__ ou d'___. »"
+    answer: "axiomes du temps en général"
+    alt: []
+  - id: kant-crp-temps-p3-3
+    fragment: "2/2"
+    sentence: "« __Il n'a__ ___ ; différents temps ne sont pas simultanés, mais successifs (de même que différents espaces ne sont pas successifs, mais simultanés). »"
+    answer: "qu'une dimension"
+    alt: []
+  - id: kant-crp-temps-p3-4
+    fragment: "2/2"
+    sentence: "« Il n'a qu'une dimension ; __**différents temps** ne sont__ ___ (de même que différents espaces ne sont pas successifs, mais simultanés). »"
+    answer: "pas simultanés, mais successifs"
+    alt: []
+  - id: kant-crp-temps-p3-5
+    sentence: "Les principes apodictiques sur le temps se fondent sur la ___ a priori de sa __représentation__."
+    answer: "nécessité"
+    alt: []
+  - id: kant-crp-temps-p3-6
+    sentence: "Un **axiome** est une proposition première, ___, qui ne se déduit pas d'une autre."
+    answer: "immédiatement certaine"
+    alt: []
+  - id: kant-crp-temps-p3-7
+    sentence: "Les deux **axiomes du temps** : il n'a qu'une ___, et des temps différents sont ___."
+    answer: "dimension ; successifs"
+    alt: []
+  - id: kant-crp-temps-p3-8
+    sentence: "Par opposition aux temps différents, des **espaces différents** sont ___."
+    answer: "simultanés"
+    alt: []
+  - id: kant-crp-temps-p3-9
+    sentence: "Renaut distingue par un point-virgule **deux axiomes**, là où l'édition de l'Académie met ___, qui feraient du second l'explication du premier."
+    answer: "deux points"
+    alt: []
+  - id: kant-crp-temps-p3-e1
+    sentence: "Le **n° 3** a en réalité la fonction d'une exposition ___ : Kant dira au § 5 l'avoir placé là pour être bref."
+    answer: "transcendantale"
+    alt: []
+- id: kant-crp-temps-p3b
+  title: "Les axiomes ne viennent pas de l'expérience"
+  notes: |-
+    **Les axiomes du temps ne sont pas des constats :** {coral}**ce sont des règles qui rendent l'expérience possible**{/coral}.
+
+    **À quoi sert d'insister, quand les axiomes viennent d'être fondés sur une nécessité a priori ?** Il faut interdire la lecture adverse, qui les tiendrait pour les généralisations les mieux confirmées. Sans cela, le fondement a priori serait inutile, puisque l'expérience suffirait. La dernière phrase va plus loin : en faisant des axiomes des règles de l'expérience, elle annonce l'Analytique des principes, où les Analogies de l'expérience régleront les rapports des phénomènes dans le temps.
+
+    **Pourquoi deux marques, universalité et nécessité ?** L'{sky}Introduction, II{/sky} en fait les deux critères de l'a priori. {yellow}Que tous les cygnes observés soient blancs{/yellow} n'établit ni que {red}tous{/red} le sont ni qu'ils {red}doivent{/red} l'être.
+
+    **Pourquoi « rigoureuse » universalité ?** L'induction donne une universalité {pink}supposée et comparative{/pink} : « autant que nous l'avons vu ». Une universalité {green}__rigoureuse__{/green} n'admet d'avance aucune exception.
+
+    **Pourquoi opposer « ce qu'enseigne la perception » à « ce qui doit être » ?** La différence n'est pas de degré. Accumuler les successions perçues ne transforme jamais un {amber}__fait__{/amber} en {amber}__nécessité__{/amber}.
+
+    **Pourquoi « des règles sous lesquelles des expériences sont possibles » ?** Les axiomes ne résument pas des expériences faites : ils disent à quoi toute expérience devra satisfaire. {yellow}Aucune observation ne pourrait présenter deux années différentes en même temps{/yellow}, parce qu'une telle observation serait impossible.
+
+    | Ce que donnerait l'expérience | Ce qu'ont les axiomes |
+    | une généralité supposée | une universalité rigoureuse |
+    | un constat | une certitude apodictique |
+    | un enseignement tiré d'elle | un enseignement qui la précède |
+
+    ! « Avant l'expérience » désigne une antériorité de condition : nul besoin de connaître l'axiome avant d'avoir rien vécu.
+  passage:
+    label: "§ 4, 3"
+    text: "Ces propositions fondamentales {red}ne peuvent être tirées de l'expérience{/red}, car cette dernière ne fournirait ni {amber}une rigoureuse universalité{/amber} ni {amber}une certitude apodictique{/amber}. Nous pourrions seulement dire : {red}tel est ce qu'enseigne la perception commune{/red} ; mais non pas : {coral}tel est ce qui nécessairement doit être{/coral}. Ces propositions fondamentales ont la valeur de {violet}règles{/violet} sous lesquelles en général des expériences sont possibles, et elles nous procurent leur enseignement {coral}avant l'expérience, et non par son intermédiaire{/coral}."
+    part: "§ 4, l'exposition métaphysique : le temps est a priori"
+  points:
+  - id: kant-crp-temps-p3b-1
+    fragment: "1/3"
+    sentence: "« Ces propositions fondamentales ne peuvent être tirées de l'expérience, car cette dernière ne fournirait __ni une rigoureuse universalité ni une__ ___. »"
+    answer: "certitude apodictique"
+    alt: []
+  - id: kant-crp-temps-p3b-2
+    fragment: "2/3"
+    sentence: "« Nous pourrions seulement dire : tel est ce qu'enseigne la perception commune ; __mais non pas__ : ___. »"
+    answer: "tel est ce qui nécessairement doit être"
+    alt: []
+  - id: kant-crp-temps-p3b-3
+    fragment: "3/3"
+    sentence: "« **Ces propositions fondamentales** __ont la valeur de__ ___, et elles nous procurent leur enseignement avant l'expérience, et non par son intermédiaire. »"
+    answer: "règles sous lesquelles en général des expériences sont possibles"
+    alt: []
+  - id: kant-crp-temps-p3b-4
+    fragment: "3/3"
+    sentence: "« Ces propositions fondamentales ont la valeur de règles sous lesquelles en général des expériences sont possibles, et __elles nous procurent leur enseignement__ ___. »"
+    answer: "avant l'expérience, et non par son intermédiaire"
+    alt: []
+  - id: kant-crp-temps-p3b-5
+    sentence: "L'expérience ne fournirait aux axiomes du temps ni une rigoureuse ___ ni une certitude ___."
+    answer: "universalité ; apodictique"
+    alt: []
+  - id: kant-crp-temps-p3b-6
+    sentence: "Si les axiomes venaient de l'expérience, on pourrait seulement dire : tel est ce qu'enseigne la ___."
+    answer: "perception commune"
+    alt: []
+  - id: kant-crp-temps-p3b-7
+    sentence: "L'universalité que donne l'**induction** est seulement supposée et comparative, non ___."
+    answer: "rigoureuse"
+    alt: []
+  - id: kant-crp-temps-p3b-8
+    sentence: "Les axiomes du temps procurent leur enseignement ___ l'expérience, et non __par son intermédiaire__."
+    answer: "avant"
+    alt: []
+  - id: kant-crp-temps-p3b-9
+    sentence: "Dans l'**Introduction, II**, la nécessité et l'universalité rigoureuse sont les deux marques de ___."
+    answer: "l'a priori"
+    alt: []
+  - id: kant-crp-temps-p3b-e1
+    sentence: "En faisant des axiomes des **règles** de l'expérience, le n° 3 annonce, dans l'Analytique des principes, les ___ de l'expérience, qui règlent les rapports des phénomènes dans le temps."
+    answer: "Analogies"
+    alt: []
+- id: kant-crp-temps-p4
+  title: "Quatrième point : il n'y a qu'un temps"
+  notes: |-
+    **Le temps n'est pas un concept mais** {green}**une forme pure de l'intuition sensible**{/green}**, parce qu'il n'y en a qu'un.**
+
+    **Pourquoi passer maintenant à la nature de la représentation ?** Les numéros 1 à 3 ont établi qu'elle est a priori. Or un concept aussi peut l'être, comme ceux de l'entendement : sans le n° 4, le temps pourrait relever de la Logique et non de l'Esthétique. Ce numéro correspond au troisième argument sur l'espace (§ 2, n° 3) et ouvre la preuve de l'intuition, que le n° 5 reprendra par une autre voie.
+
+    ? Concept discursif : représentation générale, qui vaut de plusieurs objets par un caractère commun et les parcourt un à un.
+
+    ? Intuition : représentation qui se rapporte immédiatement à un objet singulier.
+
+    **Pourquoi « comme l'on dit, universel » ?** Le second mot traduit le premier dans la langue courante de la logique : un concept vaut {amber}pour tous{/amber} les cas qui tombent sous lui.
+
+    **Pourquoi « forme pure de l'intuition sensible », et non « intuition pure » seulement ?** La formule dit déjà où loge le temps : dans la manière dont une {green}sensibilité{/green} reçoit ses objets. {red}Aucune sensation n'y entre{/red}, d'où « pure ».
+
+    **Que veut dire « des parties du même temps » ?** {yellow}Hier et demain{/yellow} ne sont pas deux exemplaires de l'espèce « temps », comme {yellow}deux chiens sont deux exemplaires de l'espèce chien{/yellow} : __ils prennent place sur une même ligne__. {sky}Hall{/sky} précise qu'il y a des temps **différents**, non des temps **multiples** que rien ne relierait.
+
+    **Pourquoi ce « mais » avant la dernière phrase ?** Il introduit la prémisse qui manquait : ayant dit que le temps est un seul objet, il faut dire ce qu'est une représentation d'un objet unique. C'est la {coral}__mineure d'un syllogisme__{/coral} dont la conclusion est que le temps est une intuition.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | La représentation du temps est générale ou singulière. | prémisse |
+    | 2 | Si elle est générale, elle est un concept. | prémisse |
+    | 3 | Si elle est un concept, les différents temps en sont des exemplaires et non des parties d'un même temps. | prémisse |
+    | 4 | Les différents temps sont des parties d'un temps unique. | prémisse |
+    | 5 | La représentation du temps n'est pas un concept. | 3 et 4, modus tollens |
+    | 6 | La représentation du temps n'est pas générale. | 2 et 5, modus tollens |
+    | 7 | La représentation du temps est singulière. | 1 et 6, syllogisme disjonctif |
+    | 8 | Si elle est singulière, elle est une intuition. | prémisse |
+    | 9 | La représentation du temps est une intuition. | 7 et 8, modus ponens |
+    | 10 | La représentation du temps est une intuition a priori. | 9 et deuxième argument |
+
+    ! Il existe des concepts de temps, comme ceux de simultanéité ou de succession : la thèse est que la représentation du temps lui-même n'en est pas un, et qu'ils reposent sur elle.
+  passage:
+    label: "§ 4, 4"
+    text: "4. Le temps {red}n'est pas un concept discursif ou, comme l'on dit, universel{/red}, mais {coral}une forme pure de l'intuition sensible{/coral}. {amber}Différents temps ne sont que des parties du même temps.{/amber} Mais {coral}la représentation qui ne peut être donnée que par un seul objet est une intuition{/coral}."
+    part: "§ 4, l'exposition métaphysique : le temps est une intuition"
+  points:
+  - id: kant-crp-temps-p4-1
+    fragment: "1/3"
+    sentence: "« 4. **Le temps** __n'est pas__ ___ ou, comme l'on dit, universel, mais une forme pure de l'intuition sensible. »"
+    answer: "un concept discursif"
+    alt: []
+  - id: kant-crp-temps-p4-2
+    fragment: "1/3"
+    sentence: "« 4. **Le temps** n'est pas un concept discursif ou, comme l'on dit, universel, __mais__ ___. »"
+    answer: "une forme pure de l'intuition sensible"
+    alt: []
+  - id: kant-crp-temps-p4-3
+    fragment: "2/3"
+    sentence: "« __Différents temps ne sont que__ ___. »"
+    answer: "des parties du même temps"
+    alt: []
+  - id: kant-crp-temps-p4-4
+    fragment: "3/3"
+    sentence: "« Mais __la représentation qui ne peut être donnée__ ___ est une intuition. »"
+    answer: "que par un seul objet"
+    alt: []
+  - id: kant-crp-temps-p4-5
+    fragment: "3/3"
+    sentence: "« Mais __la représentation qui ne peut être donnée que par un seul objet__ ___. »"
+    answer: "est une intuition"
+    alt: []
+  - id: kant-crp-temps-p4-6
+    sentence: "Le n° 4 refuse que le temps soit un concept **discursif** ou, comme l'on dit, ___."
+    answer: "universel"
+    alt: []
+  - id: kant-crp-temps-p4-7
+    sentence: "Les temps différents ne sont pas des **exemplaires** d'un concept, mais des ___ d'un même temps."
+    answer: "parties"
+    alt: []
+  - id: kant-crp-temps-p4-8
+    sentence: "La représentation qui ne peut être donnée que par ___ est une **intuition**."
+    answer: "un seul objet"
+    alt: []
+  - id: kant-crp-temps-p4-9
+    sentence: "Hall oppose des temps **différents**, reliés sur une même ligne, à des temps ___, que rien ne relierait."
+    answer: "multiples"
+    alt: []
+  - id: kant-crp-temps-p4-10
+    sentence: "La forme de l'intuition est dite **pure** parce qu'aucune ___ n'y entre."
+    answer: "sensation"
+    alt: []
+  - id: kant-crp-temps-p4-11
+    sentence: "Il existe bien des **concepts** de temps, comme la simultanéité, mais ils reposent sur ___ du temps."
+    answer: "l'intuition"
+    alt: []
+  - id: kant-crp-temps-p4-e1
+    sentence: "Le **n° 4** est nécessaire parce qu'une représentation a priori pourrait encore être un ___, auquel cas le temps ne relèverait pas de l'Esthétique."
+    answer: "concept"
+    alt: []
+- id: kant-crp-temps-p4b
+  title: "Une proposition synthétique, contenue dans l'intuition"
+  notes: |-
+    **L'axiome de la succession apporte une seconde preuve :** {coral}**synthétique, il ne peut venir que d'une intuition**{/coral}.
+
+    **Pourquoi revenir sur l'axiome du n° 3 ?** Le n° 3 avait montré qu'il n'est pas tiré de l'expérience ; il reste à montrer qu'il n'est pas tiré non plus {red}d'un concept{/red}. Les deux sources adverses sont alors fermées, et il ne reste que l'intuition a priori. Ce retour confirme la thèse du n° 4 par ses effets, comme la géométrie confirmait le troisième argument sur l'espace, et il complète ce que le § 5 reprendra : des connaissances synthétiques a priori sur le temps.
+
+    ? Synthétique : se dit d'un jugement dont le prédicat n'est pas contenu dans le concept du sujet.
+
+    ? Analytique : se dit d'un jugement dont le prédicat est déjà contenu dans le concept du sujet, qu'il ne fait que déplier.
+
+    **Pourquoi « elle non plus » ?** Comme le temps lui-même, qui n'est pas un concept, la proposition qui porte sur lui {amber}__ne sort pas d'un concept__{/amber}.
+
+    **Pourquoi est-elle synthétique ?** {sky}Hall{/sky} : le concept de {yellow}différence{/yellow} ne dit rien de la succession, ni celui de succession de la différence. {yellow}Deux manuels différents sont posés ensemble sur la table{/yellow} ; {yellow}le même manuel se retrouve un instant après{/yellow}. L'analyse n'unira donc jamais les deux termes.
+
+    **Pourquoi « immédiatement » ?** Aucun concept intermédiaire ne fait la liaison : il suffit de {green}__se donner le temps__{/green} pour voir que ses parties se suivent.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | Si les axiomes du temps ne se forment pas par la seule analyse des concepts, ils sont synthétiques. | prémisse |
+    | 2 | Ils ne se forment pas par la seule analyse des concepts. | prémisse |
+    | 3 | Les axiomes du temps sont synthétiques. | 1 et 2, modus ponens |
+    | 4 | S'ils sont synthétiques, ils se forment par une intuition a posteriori ou a priori du temps. | prémisse |
+    | 5 | Ils se forment par une intuition a posteriori ou a priori du temps. | 3 et 4, modus ponens |
+    | 6 | S'ils se forment par une intuition a posteriori, ils sont contingents. | prémisse |
+    | 7 | Les axiomes du temps sont nécessaires. | prémisse |
+    | 8 | Ils ne se forment pas par une intuition a posteriori. | 6 et 7, modus tollens |
+    | 9 | Ils se forment par une intuition a priori du temps. | 5 et 8, syllogisme disjonctif |
+
+    ! Hall rattache cette reconstruction à l'exposition transcendantale : le n° 3 n'établit que le caractère a priori des axiomes, la fin du n° 4 leur caractère synthétique.
+  passage:
+    label: "§ 4, 4"
+    text: "La proposition selon laquelle {yellow}différents temps ne peuvent être simultanés{/yellow} ne se pourrait pas elle non plus dériver d'un concept universel. La proposition est {coral}synthétique{/coral} et ne peut {red}seulement procéder de concepts{/red}. Elle est donc {coral}immédiatement contenue dans l'intuition{/coral} et dans la représentation du temps."
+    part: "§ 4, l'exposition métaphysique : le temps est une intuition"
+  points:
+  - id: kant-crp-temps-p4b-1
+    fragment: "2/3"
+    sentence: "« **La proposition** est ___ et __ne peut seulement procéder de concepts__. »"
+    answer: "synthétique"
+    alt: []
+  - id: kant-crp-temps-p4b-2
+    fragment: "3/3"
+    sentence: "« __Elle est donc__ ___ et dans la représentation du temps. »"
+    answer: "immédiatement contenue dans l'intuition"
+    alt: []
+  - id: kant-crp-temps-p4b-3
+    sentence: "La proposition que des temps différents ne peuvent être simultanés ne se dérive pas d'un ___."
+    answer: "concept universel"
+    alt: []
+  - id: kant-crp-temps-p4b-4
+    sentence: "Un jugement est **synthétique** quand son prédicat n'est pas ___ dans le concept du sujet."
+    answer: "contenu"
+    alt: []
+  - id: kant-crp-temps-p4b-5
+    sentence: "L'axiome est synthétique selon Hall parce que le concept de ___ ne dit rien de la **succession**."
+    answer: "différence"
+    alt: []
+  - id: kant-crp-temps-p4b-6
+    sentence: "Après que le n° 3 a fermé la voie de ___, la fin du n° 4 ferme celle des **concepts** : reste l'intuition a priori."
+    answer: "l'expérience"
+    alt: []
+  - id: kant-crp-temps-p4b-7
+    sentence: "Dans la reconstruction, des axiomes formés par une intuition **a posteriori** seraient ___."
+    answer: "contingents"
+    alt: []
+  - id: kant-crp-temps-p4b-e1
+    sentence: "Le retour sur l'axiome à la fin du n° 4 **confirme** la thèse de l'intuition en montrant qu'une proposition ___ sur le temps ne se tire pas de concepts."
+    answer: "synthétique"
+    alt: []
+- id: kant-crp-temps-p5
+  title: "Cinquième point : toute durée limite un temps unique"
+  notes: |-
+    **L'infinité du temps signifie que** {coral}**toute durée est découpée dans un temps unique, donné sans limites**{/coral}.
+
+    **Pourquoi un argument de plus, quand l'unicité a déjà conclu à l'intuition ?** Il atteint la même conclusion par la {amber}__structure des parties et du tout__{/amber}, comme le quatrième argument sur l'espace. Qui douterait qu'un objet unique ne se donne qu'à l'intuition aurait encore à expliquer comment des durées ne se pensent que découpées dans un temps déjà là. Cette première moitié pose le fait ; la suite en tire que la représentation n'est pas un concept.
+
+    ? Limitation : opération qui découpe une partie à l'intérieur d'un tout déjà donné, en y traçant des bornes.
+
+    ? Originaire : se dit de la représentation première, d'où les autres sont tirées.
+
+    **Pourquoi « pas d'autre signification que celle-ci » ?** Kant écarte l'image d'une {red}__somme infinie de durées__{/red} qu'on aurait achevée. L'infinité veut dire seulement qu'on ne découpe jamais une durée sans la prendre sur du temps qui la déborde.
+
+    **Pourquoi « toute grandeur temporelle déterminée » ?** {yellow}Le temps qu'il faut pour traverser une pièce{/yellow} est précédé et suivi d'autres moments ; {yellow}celui du premier pas{/yellow} se découpe à son tour en lui. Aucune durée ne se pense seule.
+
+    **Pourquoi « illimitée » ?** Si chaque durée est une limitation, ce qu'on limite {green}__n'a pas lui-même de limite__{/green} : sinon il serait à son tour une durée déterminée, découpée dans un temps plus vaste.
+
+    ! « Donnée comme illimitée » ne signifie pas que nous parcourions un temps infini : c'est le fond sur lequel toute durée finie se détermine.
+  passage:
+    label: "§ 4, 5"
+    text: "5. {violet}L'infinité du temps{/violet} n'a pas d'autre signification que celle-ci : toute grandeur temporelle déterminée n'est possible que par {coral}des limitations imposées à un temps unique{/coral} qui joue le rôle de fondement. Par conséquent, il faut que {coral}la représentation originaire du temps soit donnée comme illimitée{/coral}."
+    part: "§ 4, l'exposition métaphysique : le temps est une intuition"
+  points:
+  - id: kant-crp-temps-p5-1
+    fragment: "1/2"
+    sentence: "« 5. **L'infinité du temps** n'a pas d'autre signification que celle-ci : __toute grandeur temporelle déterminée n'est possible que par__ ___ qui joue le rôle de fondement. »"
+    answer: "des limitations imposées à un temps unique"
+    alt: []
+  - id: kant-crp-temps-p5-2
+    fragment: "2/2"
+    sentence: "« Par conséquent, __il faut que la représentation originaire du temps soit__ ___. »"
+    answer: "donnée comme illimitée"
+    alt: []
+  - id: kant-crp-temps-p5-3
+    sentence: "Toute **grandeur temporelle déterminée** n'est possible que par des ___ imposées à un temps unique."
+    answer: "limitations"
+    alt: []
+  - id: kant-crp-temps-p5-4
+    sentence: "La représentation **originaire** du temps doit être donnée comme ___."
+    answer: "illimitée"
+    alt: []
+  - id: kant-crp-temps-p5-5
+    sentence: "Est **originaire** la représentation ___, d'où les autres sont tirées."
+    answer: "première"
+    alt: []
+  - id: kant-crp-temps-p5-6
+    sentence: "L'infinité du temps ne désigne pas une ___ infinie de durées qu'on aurait achevée."
+    answer: "somme"
+    alt: []
+  - id: kant-crp-temps-p5-7
+    sentence: "Le temps qu'on limite ne peut avoir lui-même de **limite**, sans quoi il serait à son tour une durée découpée dans ___."
+    answer: "un temps plus vaste"
+    alt: []
+  - id: kant-crp-temps-p5-e1
+    sentence: "Le **n° 5** atteint l'intuition par une voie indépendante de l'unicité : le rapport des ___ au tout dans lequel on les découpe."
+    answer: "parties"
+    alt: []
+- id: kant-crp-temps-p5b
+  title: "Donc une intuition immédiate"
+  notes: |-
+    **Puisque les parties ne se déterminent qu'en limitant le tout,** {coral}**le tout est donné par une intuition immédiate, non par des concepts**{/coral}.
+
+    **Que referme cette phrase pour le § 4 ?** Elle réunit les deux acquis de l'exposition métaphysique, a priori (n° 1 à 3) et intuition (n° 4 et 5). La question « que sont le temps et l'espace ? » a désormais de quoi être tranchée pour les deux formes : le § 5 montrera ce que cette intuition rend possible, et le § 6 à qui elle appartient.
+
+    ? Concept : représentation générale et médiate, qui ne se rapporte à son objet que par un caractère commun.
+
+    **Pourquoi la parenthèse « représentations partielles » ?** Un concept est un {amber}caractère{/amber} que plusieurs choses ont en commun : une partie de ce que chacune est. {yellow}Le concept de rouge ne contient pas la rose entière{/yellow}. Il vient après les représentations des choses et n'en retient qu'un trait ; il ne peut donc pas donner d'emblée un tout. La première édition disait : « car alors les représentations partielles précèdent ».
+
+    **Pourquoi « immédiate » ?** Le concept va à l'objet par le détour d'un trait commun ; ici le tout doit être {green}__présent d'emblée__{/green}, avant les découpes.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | La représentation du temps est médiate ou immédiate. | prémisse |
+    | 2 | Si elle est médiate, elle est un concept. | prémisse |
+    | 3 | Si elle est un concept, son contenu ne peut pas être illimité. | prémisse |
+    | 4 | Le temps est donné comme illimité. | prémisse |
+    | 5 | La représentation du temps n'est pas un concept. | 3 et 4, modus tollens |
+    | 6 | La représentation du temps n'est pas médiate. | 2 et 5, modus tollens |
+    | 7 | La représentation du temps est immédiate. | 1 et 6, syllogisme disjonctif |
+    | 8 | Si elle est immédiate, elle est une intuition. | prémisse |
+    | 9 | La représentation du temps est une intuition. | 7 et 8, modus ponens |
+    | 10 | La représentation du temps est une intuition a priori. | 9 et deuxième argument |
+
+    **Pourquoi la troisième prémisse tient-elle ?** {sky}Hall{/sky} : un concept au contenu illimité devrait renfermer tous les moments, avec leurs traits propres et incompatibles ; il serait une représentation complète, incapable de servir de caractère commun.
+
+    ! L'étape 10 vient de Hall : à la différence de ce qu'il fait pour l'espace, Kant ne redit pas ici « a priori ».
+  passage:
+    label: "§ 4, 5"
+    text: "Mais, dès lors que les parties elles-mêmes et toute grandeur d'un objet ne peuvent être représentées de manière déterminée que par {violet}une limitation{/violet}, il faut que la représentation entière {red}ne soit pas donnée par des concepts{/red} (car ceux-ci ne contiennent que {amber}des représentations partielles{/amber}), mais {coral}une intuition immédiate doit se trouver à leur fondement{/coral}."
+    part: "§ 4, l'exposition métaphysique : le temps est une intuition"
+  points:
+  - id: kant-crp-temps-p5b-1
+    fragment: "1/1"
+    sentence: "« Mais, dès lors que les parties elles-mêmes et toute grandeur d'un objet ne peuvent être représentées de manière déterminée que par une limitation, __il faut que la représentation entière__ ___ (car ceux-ci ne contiennent que des représentations partielles), mais une intuition immédiate doit se trouver à leur fondement. »"
+    answer: "ne soit pas donnée par des concepts"
+    alt: []
+  - id: kant-crp-temps-p5b-2
+    fragment: "1/1"
+    sentence: "« Mais, dès lors que les parties elles-mêmes et toute grandeur d'un objet ne peuvent être représentées de manière déterminée que par une limitation, il faut que la représentation entière ne soit pas donnée par des concepts (__car ceux-ci ne contiennent que__ ___), mais une intuition immédiate doit se trouver à leur fondement. »"
+    answer: "des représentations partielles"
+    alt: []
+  - id: kant-crp-temps-p5b-3
+    fragment: "1/1"
+    sentence: "« Mais, dès lors que les parties elles-mêmes et toute grandeur d'un objet ne peuvent être représentées de manière déterminée que par une limitation, il faut que la représentation entière ne soit pas donnée par des concepts (car ceux-ci ne contiennent que des représentations partielles), mais ___ __doit se trouver à leur fondement__. »"
+    answer: "une intuition immédiate"
+    alt: []
+  - id: kant-crp-temps-p5b-4
+    sentence: "La représentation **entière** du temps ne peut être donnée par des ___."
+    answer: "concepts"
+    alt: []
+  - id: kant-crp-temps-p5b-5
+    sentence: "Les concepts ne peuvent donner le tout parce qu'ils ne contiennent que des représentations ___."
+    answer: "partielles"
+    alt: []
+  - id: kant-crp-temps-p5b-6
+    sentence: "Au fondement des parties du temps doit se trouver une **intuition** ___."
+    answer: "immédiate"
+    alt: []
+  - id: kant-crp-temps-p5b-7
+    sentence: "Dans la reconstruction de Hall, la prémisse propre au n° 5 est qu'un **concept** ne peut avoir un contenu ___."
+    answer: "illimité"
+    alt: []
+  - id: kant-crp-temps-p5b-8
+    sentence: "Pour Hall, un concept au contenu illimité serait une représentation ___, incapable de servir de **caractère commun**."
+    answer: "complète"
+    alt: []
+  - id: kant-crp-temps-p5b-e1
+    sentence: "La fin du § 4 réunit les deux acquis de l'exposition métaphysique : la représentation du temps est ___ et elle est une ___."
+    answer: "a priori ; intuition"
+    alt: []
+- id: kant-crp-temps-p6
+  title: "Exposition transcendantale : le changement"
+  notes: |-
+    **Sans une intuition a priori du temps,** {coral}**le changement serait incompréhensible**{/coral}**, car aucun concept ne peut unir des prédicats contradictoires.**
+
+    **Pourquoi un § 5 si bref, ajouté en 1787 ?** La seconde édition sépare, pour l'espace comme pour le temps, ce qu'est la représentation et ce qu'elle rend possible. Les axiomes ayant déjà été donnés au n° 3, Kant se contente d'y renvoyer et ajoute un second cas, le changement. L'enjeu est grand pour la suite : la science de la nature porte sur des changements, et la deuxième Analogie demandera à quelle condition nous pouvons les connaître objectivement, par la causalité.
+
+    ? Exposition transcendantale : explication d'un concept comme principe à partir duquel la possibilité d'autres connaissances synthétiques a priori peut être aperçue (§ 3).
+
+    **Pourquoi « avec lui le concept du mouvement » ?** Le mouvement est un cas du changement, le {amber}changement de lieu{/amber} : il demande l'espace, mais aussi le temps.
+
+    **Pourquoi « (interne) » ?** Le temps est la forme du sens interne (§ 2, ouverture) ; la parenthèse rappelle à quel sens appartient cette intuition.
+
+    ? Prédicats contradictoirement opposés : deux prédicats dont l'un nie exactement l'autre, comme être en ce lieu et ne pas être en ce lieu.
+
+    **Pourquoi « aucun concept, quel qu'il soit » ?** Par concepts seuls, on ne dispose que du {pink}principe de contradiction{/pink}, qui interdit d'attribuer à un même sujet un prédicat et sa négation. Le changement semble faire exactement cela : {yellow}la bille est ici et n'est pas ici{/yellow}. La logique peut seulement refuser ; il faut autre chose qu'elle pour comprendre.
+
+    ! Le texte ne dit pas que le changement est contradictoire : il dit qu'il le paraîtrait sans le temps.
+  passage:
+    label: "§ 5"
+    text: "Je peux sur ce point me réclamer du {violet}n° 3{/violet}, où pour être bref j'ai placé ce qui est proprement transcendantal sous l'intitulé d'exposition métaphysique. Ici j'ajoute encore que {coral}le concept du changement, et avec lui le concept du mouvement{/coral} (comme changement de lieu), n'est possible que par et dans la représentation du temps ; que, si cette représentation n'était pas {coral}une intuition (interne) a priori{/coral}, aucun concept, quel qu'il soit, ne pourrait rendre compréhensible la possibilité d'un changement, c'est-à-dire d'{violet}une liaison de prédicats contradictoirement opposés{/violet} (par exemple {yellow}le fait d'être dans un lieu et le fait, pour la même chose, de ne pas être dans le même lieu{/yellow}) dans un seul et même objet."
+    part: "§ 5, l'exposition transcendantale"
+  points:
+  - id: kant-crp-temps-p6-1
+    fragment: "2/2"
+    sentence: "« Ici j'ajoute encore que **le concept du changement**, et avec lui le concept du mouvement (comme changement de lieu), __n'est possible que__ ___ ; que, si cette représentation n'était pas une intuition (interne) a priori, aucun concept, quel qu'il soit, ne pourrait rendre compréhensible la possibilité d'un changement, c'est-à-dire d'une liaison de prédicats contradictoirement opposés (par exemple le fait d'être dans un lieu et le fait, pour la même chose, de ne pas être dans le même lieu) dans un seul et même objet. »"
+    answer: "par et dans la représentation du temps"
+    alt: []
+  - id: kant-crp-temps-p6-2
+    fragment: "2/2"
+    sentence: "« Ici j'ajoute encore que le concept du changement, et avec lui le concept du mouvement (comme changement de lieu), n'est possible que par et dans la représentation du temps ; que, __si cette représentation n'était pas__ ___, aucun concept, quel qu'il soit, ne pourrait rendre compréhensible la possibilité d'un changement, c'est-à-dire d'une liaison de prédicats contradictoirement opposés (par exemple le fait d'être dans un lieu et le fait, pour la même chose, de ne pas être dans le même lieu) dans un seul et même objet. »"
+    answer: "une intuition (interne) a priori"
+    alt: []
+  - id: kant-crp-temps-p6-3
+    fragment: "2/2"
+    sentence: "« Ici j'ajoute encore que le concept du changement, et avec lui le concept du mouvement (comme changement de lieu), n'est possible que par et dans la représentation du temps ; que, si cette représentation n'était pas une intuition (interne) a priori, __aucun concept, quel qu'il soit, ne pourrait__ ___, c'est-à-dire d'une liaison de prédicats contradictoirement opposés (par exemple le fait d'être dans un lieu et le fait, pour la même chose, de ne pas être dans le même lieu) dans un seul et même objet. »"
+    answer: "rendre compréhensible la possibilité d'un changement"
+    alt: []
+  - id: kant-crp-temps-p6-4
+    fragment: "2/2"
+    sentence: "« Ici j'ajoute encore que le concept du changement, et avec lui le concept du mouvement (comme changement de lieu), n'est possible que par et dans la représentation du temps ; que, si cette représentation n'était pas une intuition (interne) a priori, aucun concept, quel qu'il soit, ne pourrait rendre compréhensible __la possibilité d'un changement, c'est-à-dire__ d'___ (par exemple le fait d'être dans un lieu et le fait, pour la même chose, de ne pas être dans le même lieu) dans un seul et même objet. »"
+    answer: "une liaison de prédicats contradictoirement opposés"
+    alt: []
+  - id: kant-crp-temps-p6-5
+    sentence: "Au § 5, Kant renvoie pour les **axiomes** au ___ du § 4, où il avait placé ce qui est proprement transcendantal."
+    answer: "n° 3"
+    alt: []
+  - id: kant-crp-temps-p6-6
+    sentence: "Le concept du **changement**, et avec lui celui du ___, n'est possible que par la représentation du temps."
+    answer: "mouvement"
+    alt: []
+  - id: kant-crp-temps-p6-7
+    sentence: "Le **mouvement** est un changement de ___."
+    answer: "lieu"
+    alt: []
+  - id: kant-crp-temps-p6-8
+    sentence: "Un changement est la liaison, dans un même objet, de prédicats ___."
+    answer: "contradictoirement opposés"
+    alt: []
+  - id: kant-crp-temps-p6-9
+    sentence: "Par concepts seuls, le **principe de** ___ interdirait d'attribuer à une même chose un prédicat et sa négation."
+    answer: "contradiction"
+    alt: []
+  - id: kant-crp-temps-p6-10
+    sentence: "L'exemple du § 5 : pour une même chose, être dans un lieu et ___."
+    answer: "ne pas être dans le même lieu"
+    alt: []
+  - id: kant-crp-temps-p6-e1
+    sentence: "Le **§ 5** ajoute aux axiomes un second cas de ce que rend possible l'intuition du temps : le ___, sur lequel porte la science de la nature."
+    answer: "changement"
+    alt: []
+- id: kant-crp-temps-p6b
+  title: "La succession et la théorie du mouvement"
+  notes: |-
+    **La succession lève la contradiction, et** {coral}**le concept du temps rend ainsi possible la théorie générale du mouvement**{/coral}.
+
+    **Comment cette fin achève-t-elle la démonstration ?** La phrase précédente disait ce qu'on ne pourrait pas comprendre sans le temps ; celle-ci montre comment on le comprend avec lui, puis conclut. La première condition posée au § 3 est remplie : des connaissances synthétiques a priori découlent bien de cette représentation. Il reste à en tirer à qui appartient le temps, ce que fera le § 6.
+
+    **Pourquoi « successif » résout-il la difficulté ?** Le principe de contradiction n'interdit que d'avoir deux prédicats opposés {red}__en même temps__{/red}. {yellow}La bille est ici, puis elle n'est plus ici{/yellow} : la même chose porte les deux, {green}__l'un après l'autre__{/green}. L'Analytique des principes refusera d'ailleurs d'inscrire « en même temps » dans le principe de contradiction, qui, purement logique, ne doit rien devoir au temps.
+
+    **Pourquoi « seulement dans le temps » ?** L'espace sépare des choses ou des parties ; il ne permet pas à {amber}une même chose{/amber} de porter des états incompatibles.
+
+    ? Théorie générale du mouvement : la partie a priori de la science de la nature qui traite du mouvement, avant toute observation de corps particuliers.
+
+    **Pourquoi « n'est pas peu féconde » ?** La remarque donne du poids à la preuve : ce n'est pas une proposition isolée que le temps explique, mais tout un corps de connaissances, comme la géométrie pour l'espace.
+
+    | Forme de l'intuition | Science qu'elle rend possible | Où le texte l'établit |
+    | l'espace | la géométrie | § 3 |
+    | le temps | les axiomes du temps et la théorie générale du mouvement | § 4, n° 3, et § 5 |
+
+    ! La théorie du mouvement n'est pas l'arithmétique : le § 5 ne fonde pas ici la science des nombres sur le temps.
+  passage:
+    label: "§ 5"
+    text: "C'est seulement dans le temps que deux déterminations contradictoirement opposées peuvent se rencontrer dans une chose, à savoir {coral}de façon successive{/coral}. Ainsi notre concept du temps explique-t-il la possibilité d'autant de connaissances synthétiques a priori qu'en présente {violet}la théorie générale du mouvement{/violet}, laquelle n'est pas peu féconde."
+    part: "§ 5, l'exposition transcendantale"
+  points:
+  - id: kant-crp-temps-p6b-1
+    fragment: "1/2"
+    sentence: "« C'est seulement dans le temps que deux déterminations contradictoirement opposées __peuvent se rencontrer dans une chose, à savoir__ ___. »"
+    answer: "de façon successive"
+    alt: []
+  - id: kant-crp-temps-p6b-2
+    fragment: "2/2"
+    sentence: "« Ainsi **notre concept du temps** explique-t-il la possibilité d'__autant de connaissances synthétiques a priori qu'en présente__ ___, laquelle n'est pas peu féconde. »"
+    answer: "la théorie générale du mouvement"
+    alt: []
+  - id: kant-crp-temps-p6b-3
+    sentence: "Deux déterminations contradictoirement opposées ne se rencontrent dans une chose que ___."
+    answer: "successivement"
+    alt: []
+  - id: kant-crp-temps-p6b-4
+    sentence: "Le concept du temps explique la possibilité des connaissances ___ que présente la théorie générale du mouvement."
+    answer: "synthétiques a priori"
+    alt: []
+  - id: kant-crp-temps-p6b-5
+    sentence: "Pour l'espace la science fondée est la **géométrie** ; pour le temps, les axiomes et la théorie générale du ___."
+    answer: "mouvement"
+    alt: []
+  - id: kant-crp-temps-p6b-6
+    sentence: "L'Analytique des principes refusera d'inscrire les mots « ___ » dans le **principe de contradiction**."
+    answer: "en même temps"
+    alt: []
+  - id: kant-crp-temps-p6b-e1
+    sentence: "La dernière phrase du § 5 remplit pour le temps la **première condition** d'une exposition transcendantale : des connaissances synthétiques a priori ___ bien de sa représentation."
+    answer: "découlent"
+    alt: []
+- id: kant-crp-temps-o1
+  title: "Prolongement : les conséquences du § 6"
+  notes: |-
+    **Le § 6 tire de ces deux expositions trois conséquences** : le temps {red}n'est ni une chose ni une détermination des choses en soi{/red} ; il est {green}**la forme du sens interne**{/green} ; il est {coral}**la condition formelle a priori de tous les phénomènes en général**{/coral}.
+
+    **Pourquoi la troisième va-t-elle plus loin que pour l'espace ?** L'espace ne conditionne que les phénomènes extérieurs. Mais toute représentation, même celle d'une chose du dehors, est un état de l'esprit, et appartient au sens interne : le temps conditionne donc __immédiatement les phénomènes intérieurs, et médiatement les phénomènes extérieurs__.
+
+    ? Réalité empirique : validité du temps pour tout objet qui puisse être donné à nos sens.
+
+    ? Idéalité transcendantale : le temps n'est rien dès qu'on fait abstraction des conditions subjectives de notre intuition.
+
+    **La ligne qui représente le temps** : parce que cette intuition interne ne fournit aucune figure, {yellow}nous nous représentons la suite du temps par une ligne prolongée à l'infini{/yellow}, dont les parties, elles, sont simultanées.
+
+    | Rapport aux phénomènes | L'espace | Le temps |
+    | phénomènes extérieurs | condition immédiate | condition médiate |
+    | phénomènes intérieurs | aucune | condition immédiate |
+
+    ! Dire le temps idéal au point de vue transcendantal n'ôte rien à sa réalité pour toute expérience.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-temps-o1-1
+    sentence: "Selon le § 6, le temps est la forme du sens ___."
+    answer: "interne"
+    alt: []
+  - id: kant-crp-temps-o1-2
+    sentence: "Le temps est la **condition formelle a priori** de ___ les phénomènes en général."
+    answer: "tous"
+    alt: []
+  - id: kant-crp-temps-o1-3
+    sentence: "Le temps conditionne **immédiatement** les phénomènes ___ et **médiatement** les phénomènes ___."
+    answer: "intérieurs ; extérieurs"
+    alt: []
+  - id: kant-crp-temps-o1-4
+    sentence: "Le § 6 affirme la réalité ___ du temps et son idéalité ___."
+    answer: "empirique ; transcendantale"
+    alt: []
+  - id: kant-crp-temps-o1-5
+    sentence: "Faute de figure propre, nous nous représentons la suite du temps par une ___ prolongée à l'infini."
+    answer: "ligne"
+    alt: []
+  - id: kant-crp-temps-o1-e1
+    sentence: "Le **§ 6** achève l'examen du temps en disant ce que les deux expositions laissaient ouvert : à qui il appartient, aux choses en soi ou au ___."
+    answer: "sujet"
+    alt: []
+- id: kant-crp-temps-o2
+  title: "Prolongement : les changements sont réels"
+  notes: |-
+    **Au § 7, Kant répond à une objection qu'il dit unanime** chez des lecteurs perspicaces : {pink}il existe des changements réels{/pink}, ne serait-ce que celui de nos représentations ; les changements ne sont possibles que dans le temps ; {pink}donc le temps est réel{/pink}.
+
+    **La réponse** {green}**accorde tout l'argument**{/green} : le temps est réel, à savoir {coral}__la forme réelle de l'intuition interne__{/coral}. J'ai réellement la représentation du temps et de mes états en lui. Ce qu'on lui refuse est {red}__la réalité absolue__{/red} : un être qui m'intuitionnerait sans la condition de ma sensibilité n'y trouverait ni temps ni changement.
+
+    **Pourquoi l'objection semble-t-elle si forte, quand on conteste moins l'idéalité de l'espace ?** On tient les objets extérieurs pour douteux, à cause de l'idéalisme, mais l'objet du sens interne pour immédiatement certain dans la conscience. Or {amber}__tous deux sont des phénomènes__{/amber} : réels comme représentations, sans être des choses en soi.
+
+    **Un enjeu pour la suite** : la connaissance de soi n'a aucun privilège. La critique de la psychologie rationnelle, dans la Dialectique, et la Réfutation de l'idéalisme en dépendent.
+
+    ! Kant ne répond pas que les changements sont des illusions.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-temps-o2-1
+    sentence: "L'objection du § 7 : il existe des changements réels, or ils ne sont possibles que dans le temps, donc le temps est ___."
+    answer: "réel"
+    alt: []
+  - id: kant-crp-temps-o2-2
+    sentence: "Kant accorde que le temps est réel comme forme réelle de l'intuition ___."
+    answer: "interne"
+    alt: []
+  - id: kant-crp-temps-o2-3
+    sentence: "Kant refuse au temps la réalité ___."
+    answer: "absolue"
+    alt: []
+  - id: kant-crp-temps-o2-4
+    sentence: "On tient à tort l'objet du sens interne pour plus sûr que les objets extérieurs : l'un et les autres sont des ___."
+    answer: "phénomènes"
+    alt: []
+  - id: kant-crp-temps-o2-e1
+    sentence: "En traitant le moi intérieur comme un phénomène, le **§ 7** prépare la critique de la psychologie ___ dans la Dialectique."
+    answer: "rationnelle"
+    alt: []
