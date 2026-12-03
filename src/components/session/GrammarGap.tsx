@@ -1,7 +1,7 @@
 import { forwardRef, useEffect, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
 import type { GrammarGapExercise } from '@/engine/exercises'
-import { matchesAnswer } from '@/engine/exercises'
+import { matchesAnswer, splitGaps, typedGaps } from '@/engine/exercises'
 import type { Rating } from '@/engine/srs'
 import { Button } from '@/components/Button'
 import { greekKeysFor } from '@/lib/greekKeys'
@@ -48,6 +48,11 @@ export function GrammarGap({
   onAnswer: (correct: boolean, rating?: Rating) => void
 }) {
   const { point, bank, cue } = exercise
+  // Carte à plusieurs trous dont la réponse se répartit entre eux (« vie ;
+  // liberté ; propriété ») : chacun reçoit son terme (voir `splitGaps`).
+  const { parts, fills } = splitGaps(point.sentence, point.answer)
+  const gapCount = parts.length - 1
+  const split = gapCount > 1 && fills.every(Boolean)
   const textSize = sentenceTextSize('text-xl', point.sentence.length)
   const isDesktop = useIsDesktop()
   // Écrire par défaut sur ordinateur, révéler sur téléphone : un réglage par
@@ -124,6 +129,15 @@ export function GrammarGap({
 
   const filled = value.trim().length > 0
   const answered = checked !== null || revealed
+  const revealing = revealable && mode === 'reveal'
+
+  const typed = split ? typedGaps(value, gapCount) : [value]
+  // Aucun « ; » tapé : tout tient dans le premier trou, et s'y compare à la
+  // réponse entière.
+  const wholeInFirst = split && !value.includes(';')
+  // Réponse juste par une variante (`alt`) qui ne se découpe pas : les trous
+  // montrent alors les termes attendus.
+  const shownByGap = split && checked === true && typed.some((piece) => !piece) ? fills : typed
 
   function check(candidate: string) {
     const correct = matchesAnswer(point.answer, point.alt, candidate)
@@ -244,22 +258,22 @@ export function GrammarGap({
             </p>
           )}
           <p className={`${textSize} ${sentenceTextSizeMd(textSize)} leading-relaxed font-bold`}>
-            {/* Un seul trou compte (voir `splitGap`) : un `___` suivant, s'il
-                y en a, reste affiché tel quel, comme avant. */}
+            {/* Sans réponse répartie entre eux, seul le premier trou compte :
+                un `___` suivant reste affiché tel quel. */}
             <RichGaps
               text={point.sentence}
-              renderGap={(index) =>
-                index === 0 ? (
+              renderGap={(index) => {
+                if (index > 0 && !split) return '___'
+                const expected = split && !wholeInFirst ? fills[index]! : point.answer
+                return (
                   <Blank
-                    ref={blank}
-                    value={revealable && mode === 'reveal' ? (revealed ? point.answer : '') : value}
-                    state={revealable && mode === 'reveal' ? (revealed ? 'revealed' : null) : checked}
-                    expected={bank ? undefined : point.answer}
+                    ref={index === 0 ? blank : undefined}
+                    value={revealing ? (revealed ? (split ? fills[index]! : point.answer) : '') : (shownByGap[index] ?? '')}
+                    state={revealing ? (revealed ? 'revealed' : null) : checked}
+                    expected={bank ? undefined : expected}
                   />
-                ) : (
-                  '___'
                 )
-              }
+              }}
             />
           </p>
           {point.translation && (cue === 'translation' || answered) && (
@@ -339,6 +353,7 @@ export function GrammarGap({
             // français : c'est elle qui doit décider du clavier proposé.
             lang={learningLanguage()}
             aria-label="Forme manquante"
+            placeholder={split ? 'Séparez les réponses par « ; »' : undefined}
             className={`w-full rounded-2xl border-2 bg-paper px-4 text-lg font-bold outline-none disabled:opacity-70 md:px-5 md:py-5 md:text-xl ${
               keyboardOpen ? 'py-2.5' : 'py-4'
             } ${checked === null ? 'border-line focus:border-violet' : checked ? 'border-success' : 'border-error'}`}

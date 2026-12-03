@@ -18,6 +18,7 @@ import {
   RETRY_GAP,
   splitGap,
   splitGaps,
+  typedGaps,
   compareKeys,
   locationKey,
   sameLocationStart,
@@ -1304,6 +1305,12 @@ describe('leçon de texte', () => {
     expect(splitGaps('a ___ b ___', 'x').fills).toEqual(['x', ''])
     // Un seul trou : un « ; » éventuel reste dans la réponse.
     expect(splitGaps('a ___', 'x ; y').fills).toEqual(['x ; y'])
+  })
+
+  it('répartit la frappe entre les trous à mesure des « ; »', () => {
+    expect(typedGaps('vie', 3)).toEqual(['vie', '', ''])
+    expect(typedGaps('vie ; lib', 3)).toEqual(['vie', 'lib', ''])
+    expect(typedGaps('a ; b ; c ; d', 3)).toEqual(['a', 'b', 'c ; d'])
   })
 
   it('accepte la réponse saisie d’une carte à plusieurs trous, séparateur compris ou non', () => {

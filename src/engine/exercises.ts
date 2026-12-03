@@ -2284,6 +2284,19 @@ export function splitGaps(sentence: string, answer: string): { parts: string[]; 
   return { parts, fills }
 }
 
+/**
+ * Répartit entre les trous ce qui est en cours de frappe : chaque « ; » passe
+ * au trou suivant, sans attendre que toutes les réponses soient là
+ * (contrairement à `splitGaps`, fait pour une réponse complète). Ce qui
+ * déborde du dernier trou y reste.
+ */
+export function typedGaps(typed: string, gaps: number): string[] {
+  const pieces = typed.split(GAP_ANSWER_SEPARATOR)
+  return Array.from({ length: gaps }, (_, i) =>
+    (i === gaps - 1 ? pieces.slice(i).join(GAP_ANSWER_SEPARATOR) : (pieces[i] ?? '')).trim(),
+  )
+}
+
 /** Nombre de formes proposées (la bonne comprise) dans un QCM de conjugaison. */
 const CONJUGATION_CHOICE_SIZE = 3
 
