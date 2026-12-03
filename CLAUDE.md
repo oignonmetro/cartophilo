@@ -103,8 +103,8 @@ l'épreuve :
   - L'esthétique
   - La politique (dont, depuis le 2026-12-03, le groupe « Locke : la philosophie politique »,
     `sep-locke1` à `sep-locke5`, tiré de l'article de Tuckness dans la SEP et écrit avec
-    `cours-sep` : pas de « (SEP) » dans le titre, concepts clefs et citations de Locke en
-    anglais, avec une traduction proposée ; les leçons « Le texte », `…-tN`, donnent en entier
+    `cours-sep` : pas de « (SEP) » dans le titre, concepts clefs en français, le terme
+    anglais entre parenthèses, et citations de Locke en anglais avec une traduction proposée ; les leçons « Le texte », `…-tN`, donnent en entier
     des passages du *Second Treatise* dans la leçon de l'édition Laslett)
   - Les sciences humaines
   - L'épistémologie
