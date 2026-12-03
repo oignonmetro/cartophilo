@@ -1,0 +1,1609 @@
+# Unité de texte (voir content/textes.md) : Kant, Critique de la raison pure,
+# Esthétique transcendantale, première section, §§ 2-3 (l'espace), trad. A. Renaut
+# (GF-Flammarion). Texte et notes relevés dans le PDF de l'utilisateur. Commentaire :
+# B. Hall, The Arguments of Kant's Critique of Pure Reason (2011), dont les
+# reconstructions en prémisses sont traduites dans le vocabulaire de Renaut.
+
+id: kant-crp-espace
+title: "Kant : l'espace, forme du sens externe (1787)"
+subtitle: "*Critique de la raison pure*, Esthétique transcendantale, §§ 2-3"
+icon: page
+color: blue
+group: "Kant : textes de la Critique de la raison pure"
+depth: normale
+lessons:
+- id: kant-crp-espace-i1
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le texte ouvre la** {violet}**théorie de la sensibilité**{/violet} **de la** {sky}*Critique de la raison pure*{/sky}**.** Il appartient à l'{violet}Esthétique transcendantale{/violet}, première partie de la théorie des éléments : « esthétique » y garde le sens du grec {blue}*aisthêsis*{/blue}, la sensation ou la perception, et n'a rien à voir avec le beau. Il est donné ici dans la traduction d'{sky}Alain Renaut{/sky}, d'après la seconde édition (1787).
+
+    **Ce qui précède immédiatement** fixe la méthode : il faut {coral}__isoler la sensibilité__{/coral} (le pouvoir de recevoir des représentations parce que des objets nous affectent) en écartant ce que {red}l'entendement{/red} pense par concepts, puis en détacher {red}tout ce qui appartient à la sensation{/red}. Il doit alors rester les {green}**formes pures de l'intuition sensible**{/green}, et Kant annonce qu'il y en a {amber}deux : l'espace et le temps{/amber}.
+
+    **Le § 2 pose la question et établit par quatre arguments que l'espace est une intuition a priori ; le § 3 en tire la possibilité de la géométrie.**
+
+    | Mouvement | Lieu | Ce qui s'y joue |
+    | distinguer sens externe et sens interne, puis demander ce que sont l'espace et le temps | § 2, ouverture | Trois statuts sont possibles pour l'espace : être réel, rapport des choses en soi, ou forme de notre intuition. |
+    | montrer que l'espace n'est ni tiré de l'expérience ni contingent | § 2, 1 et 2 | La représentation de l'espace est a priori, parce que toute expérience externe la suppose et qu'on ne peut la supprimer. |
+    | montrer que l'espace n'est pas un concept | § 2, 3 et 4 | L'espace est une intuition, parce qu'il est unique et que ses parties sont en lui, en nombre infini. |
+    | remonter de la géométrie à la nature de l'espace | § 3 | Seule une intuition pure, forme du sens externe, rend possible une science à la fois synthétique et nécessaire. |
+
+    ! Ne pas lire « esthétique » au sens moderne : la théorie du beau se trouve dans la *Critique de la faculté de juger*.
+  passage:
+    label: "Introduction"
+  points:
+  - id: kant-crp-espace-i1-1
+    sentence: "Dans la *Critique de la raison pure*, l'**Esthétique transcendantale** n'est pas une théorie du beau : « esthétique » renvoie au grec *aisthêsis*, qui signifie __la sensation ou la__ ___."
+    answer: "perception"
+    alt: []
+  - id: kant-crp-espace-i1-2
+    sentence: "L'Esthétique transcendantale commence par **isoler** la ___, en écartant __tout ce que l'entendement y pense par concepts__."
+    answer: "sensibilité"
+    alt: []
+  - id: kant-crp-espace-i1-3
+    sentence: "Après avoir écarté les concepts, l'Esthétique détache de l'intuition empirique tout ce qui appartient à la ___, pour qu'il ne reste que __l'intuition pure et la simple forme des phénomènes__."
+    answer: "sensation"
+    alt: []
+  - id: kant-crp-espace-i1-4
+    sentence: "Les **deux formes pures** de l'intuition sensible, principes de la connaissance a priori, sont ___ et ___."
+    answer: "l'espace ; le temps"
+    alt: []
+  - id: kant-crp-espace-i1-5
+    sentence: "Au **§ 2**, quatre arguments établissent que l'espace est une ___."
+    answer: "intuition a priori"
+    alt: []
+  - id: kant-crp-espace-i1-6
+    sentence: "Le **§ 3** remonte d'une science, la ___, __à ce que doit être la représentation de l'espace__."
+    answer: "géométrie"
+    alt: []
+- id: kant-crp-espace-i2
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **Le texte se demande** {amber}**ce que sont l'espace et le temps**{/amber}**, et d'abord l'espace.** Deux réponses s'offrent avant {sky}Kant{/sky}. Pour {sky}Newton{/sky}, l'espace est {pink}__réel en soi__{/pink} : un contenant absolu des corps, qui existerait sans aucun sujet connaissant. Pour {sky}Leibniz{/sky}, il est {red}__construit à partir de rapports__{/red}, ceux que les perceptions des monades (des substances simples) entretiennent entre elles.
+
+    {coral}**L'espace n'est ni une chose ni un rapport des choses : c'est la forme sous laquelle un sujet sensible reçoit tout objet extérieur.**{/coral} {sky}Kant{/sky} accorde à {sky}Newton{/sky} que l'espace précède les objets qu'on y perçoit, et à {sky}Leibniz{/sky} qu'il n'est pas une chose subsistant par soi ; il refuse au premier {red}sa réalité en soi{/red}, au second {red}sa construction à partir des rapports{/red}.
+
+    Si l'espace n'est pris ni dans les choses ni dans l'expérience qu'on en fait, __comment établir ce qu'il est sans le tirer de ce qu'on voit__ ? __Par quels arguments prouver qu'une représentation est à la fois première, et sensible plutôt que conceptuelle__ ?
+
+    | Difficulté | Où elle se trouve | Réponse du texte |
+    | On ne perçoit jamais que des objets dans l'espace | argument 1 | Les situer les uns hors des autres suppose déjà la représentation de l'espace. |
+    | L'espace et les objets pourraient se supposer l'un l'autre | argument 2 | On peut penser l'espace vide d'objets, mais non l'absence d'espace. |
+    | On a bien un concept d'espace | arguments 3 et 4 | Ces concepts dérivent d'une intuition unique et infinie. |
+    | La géométrie prétend à la nécessité et étend le savoir | § 3 | Son fondement est une intuition pure, qui a son siège dans le sujet. |
+
+    ! Dire que l'espace est la forme de notre sensibilité ne revient pas à dire qu'il est une illusion : le « phénomène » n'est pas une apparence trompeuse.
+  passage:
+    label: "Introduction"
+  points:
+  - id: kant-crp-espace-i2-1
+    sentence: "Pour **Newton**, l'espace est __un contenant absolu des corps__, ___, indépendamment de tout sujet connaissant."
+    answer: "réel en soi"
+    alt: []
+  - id: kant-crp-espace-i2-2
+    sentence: "Pour **Leibniz**, l'espace est __construit à partir des__ ___ que les perceptions des monades entretiennent entre elles."
+    answer: "rapports"
+    alt: []
+  - id: kant-crp-espace-i2-3
+    sentence: "Contre **Newton** et contre **Leibniz**, Kant soutient que l'espace est __la forme sous laquelle un sujet sensible__ ___ tout objet extérieur."
+    answer: "reçoit"
+    alt: []
+  - id: kant-crp-espace-i2-4
+    sentence: "Kant accorde à **Newton** que l'espace __précède les objets qu'on y perçoit__, mais il lui refuse sa ___."
+    answer: "réalité en soi"
+    alt: []
+  - id: kant-crp-espace-i2-5
+    sentence: "Kant accorde à **Leibniz** que l'espace __n'est pas une chose subsistant par soi__, mais il refuse qu'il soit ___ entre les choses."
+    answer: "construit à partir des rapports"
+    alt: []
+  - id: kant-crp-espace-i2-6
+    sentence: "Dire que les objets sont des **phénomènes** ne signifie pas qu'ils sont des ___ : le phénomène est ce qui apparaît à __un sujet doué de sensibilité__."
+    answer: "illusions"
+    alt: []
+- id: kant-crp-espace-p1
+  title: "Sens externe et sens interne"
+  notes: |-
+    **Tout objet nous est donné comme extérieur dans l'espace, et tout état de l'esprit selon le temps** : {sky}Kant{/sky} part de {coral}**deux sens**{/coral}, avant de demander ce que sont leurs deux formes.
+
+    ? Intuition : représentation qui se rapporte immédiatement à un objet singulier, par laquelle il nous est donné ; pour un être comme nous, elle est toujours {coral}sensible{/coral}.
+
+    ? Sens externe : propriété de l'esprit par laquelle nous nous représentons des objets {coral}comme extérieurs à nous{/coral}.
+
+    **Pourquoi « une propriété de notre esprit » ?** La parenthèse place d'emblée le sens externe {amber}__du côté du sujet__{/amber} : il n'est pas question d'organes, mais d'une manière dont l'esprit se représente. La suite du texte décidera si l'espace est, lui aussi, de ce côté.
+
+    **Pourquoi « tous » dans l'espace ?** Aucun objet extérieur n'échappe à cette condition : sa {violet}figure{/violet}, sa {violet}grandeur{/violet} et ses {violet}relations{/violet} aux autres ne se déterminent que là. **Pourquoi « déterminées ou déterminables » ?** Une table a une longueur {yellow}qu'on a mesurée{/yellow} ou {yellow}qu'on pourrait mesurer{/yellow} : l'espace fixe jusqu'à ce qui n'est pas encore fixé.
+
+    ? Sens interne : intuition que l'esprit a de lui-même ou de son état intérieur, dont la forme est {coral}le temps{/coral}.
+
+    **Pourquoi refuser une intuition de l'âme comme objet ?** Je sais que {yellow}ma tristesse a succédé à ma joie{/yellow}, sans voir pour autant une chose appelée « âme » : le sens interne ne livre {red}aucun objet substantiel{/red}, seulement des états {green}__ordonnés selon le temps__{/green}. La psychologie rationnelle, qui prétend connaître l'âme, sera attaquée plus loin dans la Dialectique.
+
+    **Pourquoi ajouter la phrase croisée ?** On ne voit pas le temps dehors, on ne trouve pas l'espace au-dedans : {amber}__les deux formes ne se remplacent pas__{/amber}, et chacune demande son examen propre.
+
+    ! Le sens interne ne donne pas accès à l'âme telle qu'elle est : il ne donne que ses états, sous la forme du temps.
+  passage:
+    label: "§2 (ouverture)"
+    part: "§ 2, la question"
+    text: "Par l'intermédiaire du sens externe (une propriété de notre esprit), nous nous représentons des objets comme extérieurs à nous, et nous nous les représentons tous dans l'espace. C'est en lui que leur figure, leur grandeur et les relations réciproques qu'ils entretiennent sont déterminées ou déterminables. Le sens interne, par l'intermédiaire duquel l'esprit s'intuitionne lui-même ou intuitionne son état intérieur, ne fournit certes pas d'intuition de l'âme elle-même comme objet ; simplement s'agit-il pourtant d'une forme déterminée sous laquelle l'intuition de son état interne est seulement possible, en sorte que tout ce qui appartient aux déterminations internes est représenté selon des rapports temporels. Extérieurement, le temps ne peut être intuitionné, pas plus que l'espace ne peut l'être comme quelque chose qui soit en nous."
+  points:
+  - id: kant-crp-espace-p1-1
+    fragment: "1/3"
+    sentence: "« Par l'intermédiaire du sens externe (une propriété de notre esprit), nous nous représentons des objets comme ___, et nous nous les représentons tous dans l'espace. C'est en lui que leur figure, leur grandeur et les relations réciproques qu'ils entretiennent sont déterminées ou déterminables. »"
+    answer: "extérieurs à nous"
+    alt: []
+  - id: kant-crp-espace-p1-2
+    fragment: "1/3"
+    sentence: "« Par l'intermédiaire du sens externe (une propriété de notre esprit), nous nous représentons des objets comme extérieurs à nous, et nous nous les représentons tous dans l'espace. C'est en lui que leur figure, leur grandeur et ___ qu'ils entretiennent sont déterminées ou déterminables. »"
+    answer: "les relations réciproques"
+    alt: []
+  - id: kant-crp-espace-p1-3
+    fragment: "1/3"
+    sentence: "« Par l'intermédiaire du sens externe (une propriété de notre esprit), nous nous représentons des objets comme extérieurs à nous, et nous nous les représentons tous dans l'espace. C'est en lui que ___ sont déterminées ou déterminables. »"
+    answer: "leur figure, leur grandeur et les relations réciproques qu'ils entretiennent"
+    alt: []
+  - id: kant-crp-espace-p1-4
+    fragment: "1/3"
+    sentence: "« Par l'intermédiaire du sens externe (une propriété de notre esprit), ___ dans l'espace. C'est en lui que leur figure, leur grandeur et les relations réciproques qu'ils entretiennent sont déterminées ou déterminables. »"
+    answer: "nous nous représentons des objets comme extérieurs à nous, et nous nous les représentons tous"
+    alt: []
+  - id: kant-crp-espace-p1-5
+    fragment: "2/3"
+    sentence: "« Le sens interne, par l'intermédiaire duquel l'esprit s'intuitionne lui-même ou intuitionne son état intérieur, ne fournit certes pas d'intuition de l'âme elle-même comme objet ; simplement s'agit-il pourtant d'une forme déterminée sous laquelle l'intuition de son état interne est seulement possible, en sorte que tout ce qui appartient aux déterminations internes est représenté ___. »"
+    answer: "selon des rapports temporels"
+    alt: []
+  - id: kant-crp-espace-p1-6
+    fragment: "2/3"
+    sentence: "« Le sens interne, par l'intermédiaire duquel l'esprit s'intuitionne lui-même ou intuitionne son état intérieur, ___ ; simplement s'agit-il pourtant d'une forme déterminée sous laquelle l'intuition de son état interne est seulement possible, en sorte que tout ce qui appartient aux déterminations internes est représenté selon des rapports temporels. »"
+    answer: "ne fournit certes pas d'intuition de l'âme elle-même comme objet"
+    alt: []
+  - id: kant-crp-espace-p1-7
+    fragment: "3/3"
+    sentence: "« Extérieurement, ___, pas plus que l'espace ne peut l'être comme quelque chose qui soit en nous. »"
+    answer: "le temps ne peut être intuitionné"
+    alt: []
+  - id: kant-crp-espace-p1-8
+    sentence: "L'**intuition** est la représentation qui se rapporte ___ à un objet __singulier__, par laquelle il nous est donné."
+    answer: "immédiatement"
+    alt: []
+  - id: kant-crp-espace-p1-9
+    sentence: "L'**intuition** se rapporte __immédiatement__ à un objet ___, par lequel il nous est donné."
+    answer: "singulier"
+    alt: []
+  - id: kant-crp-espace-p1-10
+    sentence: "Le **sens externe** est la propriété de l'esprit par laquelle nous nous représentons des objets __comme__ ___ à nous."
+    answer: "extérieurs"
+    alt: []
+  - id: kant-crp-espace-p1-11
+    sentence: "En appelant le sens externe « ___ », Kant le place d'emblée __du côté du sujet__ et non des organes."
+    answer: "une propriété de notre esprit"
+    alt: []
+  - id: kant-crp-espace-p1-12
+    sentence: "Dans l'espace sont déterminées ou déterminables la ___, la ___ et les __relations réciproques__ des objets."
+    answer: "figure ; grandeur"
+    alt: []
+  - id: kant-crp-espace-p1-13
+    sentence: "Le **sens interne** est l'intuition que l'esprit a de ___ ou de son état intérieur."
+    answer: "lui-même"
+    alt: []
+  - id: kant-crp-espace-p1-14
+    sentence: "Le sens interne ne donne pas d'intuition de ___ comme **objet** : il ne livre que des états __ordonnés selon le temps__."
+    answer: "l'âme"
+    alt: []
+  - id: kant-crp-espace-p1-15
+    sentence: "La forme sous laquelle seule l'intuition de l'état interne est possible fait que ses déterminations sont représentées selon des **rapports** ___."
+    answer: "temporels"
+    alt: []
+- id: kant-crp-espace-p2
+  title: "Que sont l'espace et le temps ?"
+  notes: |-
+    **La question laisse ouvertes** {amber}**trois réponses**{/amber}**, que tout le texte va départager.**
+
+    | Hypothèse | Ce que serait l'espace | Qui la soutient |
+    | des êtres réels | une réalité subsistant par elle-même | {sky}Newton{/sky} |
+    | des déterminations ou des rapports des choses | des propriétés qu'elles garderaient sans être intuitionnées | {sky}Leibniz{/sky} |
+    | des rapports attachés à la forme de l'intuition | un trait de la constitution subjective de l'esprit | {sky}Kant{/sky} |
+
+    **Pourquoi « dès lors » ?** Puisque l'espace et le temps ne se rencontrent pas indifféremment dehors et dedans, mais chacun comme condition d'un sens, __leur statut ne va plus de soi__.
+
+    **Pourquoi « pour le moins » ?** La seconde hypothèse est {amber}un repli{/amber} : si l'espace n'est pas une chose, peut-être est-il au moins quelque chose des choses. **Pourquoi la préciser par « en soi, même s'ils n'étaient pas intuitionnés » ?** Le seul point en litige est de savoir si ces rapports {red}__subsisteraient sans aucun sujet__{/red} : un rapport qui disparaîtrait avec l'intuition relèverait déjà de la troisième réponse.
+
+    **Pourquoi « la constitution subjective de notre esprit » ?** La troisième hypothèse ne dit pas que chacun a son espace : la constitution en cause est celle de {green}**tout esprit fait comme le nôtre**{/green}. {sky}Hall{/sky} distingue pour cette raison cette subjectivité partagée de celle des {yellow}qualités secondes{/yellow} (couleurs, saveurs), qui varient d'un individu à l'autre.
+
+    ! « Subjectif » ne veut pas dire ici arbitraire ni individuel.
+  passage:
+    label: "§2 (ouverture)"
+    part: "§ 2, la question"
+    text: "Que sont dès lors l'espace et le temps ? Sont-ils des êtres réels ? Sont-ils pour le moins des déterminations ou même des rapports des choses, mais des rapports tels, en tout cas, qu'ils continueraient de les caractériser en soi, même s'ils n'étaient pas intuitionnés ? Ou bien ces rapports sont-ils tels qu'ils ne se rattachent qu'à la forme de l'intuition et par conséquent qu'à la constitution subjective de notre esprit, sans laquelle ces prédicats ne peuvent être attribués à la moindre chose ?"
+  tables:
+  - table: hypothese-ce-que-serait-l-espace-qui-la-soutient
+    exercises:
+    - {kind: bank, column: "Ce que serait l'espace"}
+    - {kind: cell, column: "Ce que serait l'espace"}
+  points:
+  - id: kant-crp-espace-p2-1
+    fragment: "1/2"
+    sentence: "« Que sont dès lors l'espace et le temps ? ___ ? Sont-ils pour le moins des déterminations ou même des rapports des choses, mais des rapports tels, en tout cas, qu'ils continueraient de les caractériser en soi, même s'ils n'étaient pas intuitionnés ? »"
+    answer: "Sont-ils des êtres réels"
+    alt: []
+  - id: kant-crp-espace-p2-2
+    fragment: "1/2"
+    sentence: "« Que sont dès lors l'espace et le temps ? Sont-ils des êtres réels ? Sont-ils pour le moins des déterminations ou même des rapports des choses, mais des rapports tels, en tout cas, qu'ils continueraient de les caractériser en soi, ___ ? »"
+    answer: "même s'ils n'étaient pas intuitionnés"
+    alt: []
+  - id: kant-crp-espace-p2-3
+    fragment: "1/2"
+    sentence: "« Que sont dès lors l'espace et le temps ? Sont-ils des êtres réels ? Sont-ils pour le moins ___, mais des rapports tels, en tout cas, qu'ils continueraient de les caractériser en soi, même s'ils n'étaient pas intuitionnés ? »"
+    answer: "des déterminations ou même des rapports des choses"
+    alt: []
+  - id: kant-crp-espace-p2-4
+    fragment: "2/2"
+    sentence: "« Ou bien ces rapports sont-ils tels qu'ils ne se rattachent qu'à ___ et par conséquent qu'à la constitution subjective de notre esprit, sans laquelle ces prédicats ne peuvent être attribués à la moindre chose ? »"
+    answer: "la forme de l'intuition"
+    alt: []
+  - id: kant-crp-espace-p2-5
+    fragment: "2/2"
+    sentence: "« Ou bien ces rapports sont-ils tels qu'ils ne se rattachent qu'à la forme de l'intuition et par conséquent qu'à ___, sans laquelle ces prédicats ne peuvent être attribués à la moindre chose ? »"
+    answer: "la constitution subjective de notre esprit"
+    alt: []
+  - id: kant-crp-espace-p2-6
+    sentence: "La **première** hypothèse fait de l'espace et du temps des ___, c'est la position de __Newton__."
+    answer: "êtres réels"
+    alt: []
+  - id: kant-crp-espace-p2-7
+    sentence: "La **deuxième** hypothèse fait de l'espace des **déterminations ou des rapports** des choses, qui les caractériseraient ___, même __sans être intuitionnés__."
+    answer: "en soi"
+    alt: []
+  - id: kant-crp-espace-p2-8
+    sentence: "La **troisième** hypothèse rattache les rapports spatiaux à la __forme de l'intuition__, donc à la ___ de notre esprit."
+    answer: "constitution subjective"
+    alt: []
+  - id: kant-crp-espace-p2-9
+    sentence: "La **troisième** hypothèse rattache les rapports spatiaux à la ___, donc à la __constitution subjective de notre esprit__."
+    answer: "forme de l'intuition"
+    alt: []
+  - id: kant-crp-espace-p2-10
+    sentence: "La thèse d'un espace fait de **rapports** subsistant entre les choses vise principalement ___."
+    answer: "Leibniz"
+    alt: []
+  - id: kant-crp-espace-p2-11
+    sentence: "La subjectivité de l'espace, **partagée** par tout esprit fait comme le nôtre, se distingue de celle des ___, qui __varient d'un individu à l'autre__."
+    answer: "qualités secondes"
+    alt: []
+- id: kant-crp-espace-p3
+  title: "Exposer le concept : une exposition métaphysique"
+  notes: |-
+    **Pour trancher, il faut d'abord** {coral}**exposer le concept d'espace**{/coral}**, et montrer ce qui le présente comme donné a priori.**
+
+    ? Exposition : représentation {coral}claire, bien que non détaillée{/coral}, de ce qui appartient à un concept ({blue}*expositio*{/blue}).
+
+    ? A priori : ce qui ne tire pas son origine de l'expérience ; son contraire, {red}a posteriori{/red}, désigne ce qui en vient.
+
+    **Pourquoi une exposition et non une définition ?** Kant ne promet pas d'épuiser le concept : la représentation sera {green}claire{/green}, {red}sans être détaillée{/red}. Il suffit de dégager les caractères qui décident entre les trois hypothèses.
+
+    **Pourquoi « métaphysique » ?** Le mot ne renvoie à aucune spéculation sur l'au-delà : l'exposition est métaphysique {amber}__quand elle contient ce qui présente le concept comme donné a priori__{/amber}. Elle regarde la représentation elle-même et en montre l'origine ; l'exposition transcendantale du § 3 regardera au contraire {coral}ce qu'elle rend possible{/coral}.
+
+    **Pourquoi parler de « concept » d'espace quand on va prouver que l'espace est une intuition ?** « Concept » désigne ici, au sens large, la représentation qu'on examine ; la question de sa nature, concept ou intuition au sens strict, est justement celle que trancheront les arguments 3 et 4.
+
+    **Les quatre arguments se répartissent deux à deux** : {sky}Hall{/sky} fait observer que les deux premiers établissent que la représentation est {amber}a priori{/amber}, les deux derniers qu'elle est {amber}une intuition{/amber}.
+
+    ! L'exposition métaphysique ne démontre pas encore que la géométrie est possible : c'est l'affaire du § 3.
+  passage:
+    label: "§2"
+    part: "§ 2, la question"
+    text: "Pour nous informer sur ces questions, nous allons d'abord exposer le concept de l'espace. J'entends en fait par exposition (expositio) la représentation claire (bien que non détaillée) de ce qui appartient à un concept, tandis que l'exposition est métaphysique quand elle contient ce qui présente le concept comme donné a priori."
+  points:
+  - id: kant-crp-espace-p3-1
+    sentence: "« Pour nous informer sur ces questions, nous allons d'abord exposer le concept de l'espace. J'entends en fait par exposition (expositio) la représentation claire (bien que non détaillée) ___, tandis que l'exposition est métaphysique quand elle contient ce qui présente le concept comme donné a priori. »"
+    answer: "de ce qui appartient à un concept"
+    alt: []
+  - id: kant-crp-espace-p3-2
+    sentence: "« Pour nous informer sur ces questions, nous allons d'abord exposer le concept de l'espace. J'entends en fait par exposition (expositio) ___ de ce qui appartient à un concept, tandis que l'exposition est métaphysique quand elle contient ce qui présente le concept comme donné a priori. »"
+    answer: "la représentation claire (bien que non détaillée)"
+    alt: []
+  - id: kant-crp-espace-p3-3
+    sentence: "« Pour nous informer sur ces questions, nous allons d'abord exposer le concept de l'espace. J'entends en fait par exposition (expositio) la représentation claire (bien que non détaillée) de ce qui appartient à un concept, tandis que l'exposition est métaphysique ___. »"
+    answer: "quand elle contient ce qui présente le concept comme donné a priori"
+    alt: []
+  - id: kant-crp-espace-p3-4
+    sentence: "Une **exposition** (*expositio*) est la représentation ___, bien que __non détaillée__, de ce qui appartient à un concept."
+    answer: "claire"
+    alt: []
+  - id: kant-crp-espace-p3-5
+    sentence: "Une exposition est **métaphysique** quand elle contient ce qui présente le concept comme donné ___."
+    answer: "a priori"
+    alt: []
+  - id: kant-crp-espace-p3-6
+    sentence: "L'exposition qui contient ce qui présente le concept comme donné __a priori__ est dite ___."
+    answer: "métaphysique"
+    alt: []
+  - id: kant-crp-espace-p3-7
+    sentence: "Est **a priori** ce qui ne tire pas son origine de ___."
+    answer: "l'expérience"
+    alt: []
+  - id: kant-crp-espace-p3-8
+    sentence: "L'exposition **métaphysique** montre __l'origine__ de la représentation, tandis que l'exposition ___ montre ce qu'elle rend possible."
+    answer: "transcendantale"
+    alt: []
+  - id: kant-crp-espace-p3-9
+    sentence: "Les **deux premiers** arguments sur l'espace établissent qu'il est ___, les deux derniers qu'il est __une intuition__."
+    answer: "a priori"
+    alt: []
+  - id: kant-crp-espace-p3-10
+    sentence: "Les arguments **3 et 4** établissent que la représentation de l'espace est une ___ et non un concept."
+    answer: "intuition"
+    alt: []
+- id: kant-crp-espace-p4
+  title: "Premier argument : situer suppose déjà l'espace"
+  notes: |-
+    **La représentation de l'espace n'est pas tirée de l'expérience, parce que** {coral}**l'expérience externe la suppose déjà**{/coral}.
+
+    ? Concept empirique : concept formé à partir de l'expérience, en comparant des objets rencontrés pour en retenir ce qu'ils ont de commun ({yellow}le concept de table{/yellow}).
+
+    **Qui est visé ?** Tous ceux qui voudraient {red}__construire l'espace à partir de rapports__{/red} entre des choses ou des perceptions, et d'abord {sky}Leibniz{/sky}.
+
+    **Pourquoi « car » ?** La thèse négative se prouve par ce que fait déjà la plus simple expérience : __rapporter une sensation à quelque chose hors de moi__, et __distinguer des choses par leur lieu__. {yellow}Pour voir un livre à gauche d'un autre{/yellow}, il faut un milieu où « à gauche » ait un sens.
+
+    **Pourquoi « non seulement comme différentes, mais comme situées en des lieux différents » ?** Deux choses peuvent différer {pink}par leurs qualités{/pink} sans aucun espace : {yellow}un son et une joie{/yellow}. La différence de lieu est {amber}__une différence d'un autre ordre__{/amber}, que les qualités ne donnent pas.
+
+    **N'est-ce pas une tautologie ?** Dire qu'on ne peut rien situer dans l'espace sans la représentation de l'espace semble vide ; pire, on prouverait de même que le concept de table est a priori, puisqu'on ne perçoit rien {yellow}comme table{/yellow} sans lui. {sky}Hall{/sky} répond que ce qui est à expliquer et ce qui l'explique diffèrent : {coral}__un rapport spatial n'est pas la même chose que l'espace__{/coral}, et l'on ne peut pas substituer indifféremment « table » aux deux termes.
+
+    ! « Intervient à la base » (l'allemand {blue}*zum Grunde liegen*{/blue}) ne dit pas que le sujet pose volontairement l'espace comme fondement : {sky}Renaut{/sky} écarte cette lecture.
+  passage:
+    label: "§2, 1"
+    part: "§ 2, premier argument : l'espace est a priori"
+    text: "1. L'espace n'est pas un concept empirique tiré d'expériences externes. Car, pour que certaines sensations puissent être rapportées à quelque chose en dehors de moi (c'est-à-dire à quelque chose qui soit dans un autre lieu de l'espace que celui où je me trouve) et, de même, pour que je puisse me les représenter comme en dehors et à côté les unes des autres, par conséquent non seulement comme différentes, mais comme situées en des lieux différents, il faut qu'intervienne déjà, à la base, la représentation de l'espace."
+  points:
+  - id: kant-crp-espace-p4-1
+    fragment: "1/2"
+    sentence: "« 1. L'espace n'est pas un ___ tiré d'expériences externes. »"
+    answer: "concept empirique"
+    alt: []
+  - id: kant-crp-espace-p4-2
+    fragment: "1/2"
+    sentence: "« 1. L'espace n'est pas un concept empirique ___. »"
+    answer: "tiré d'expériences externes"
+    alt: []
+  - id: kant-crp-espace-p4-3
+    fragment: "2/2"
+    sentence: "« Car, pour que certaines sensations puissent être rapportées à quelque chose en dehors de moi (c'est-à-dire à quelque chose qui soit dans un autre lieu de l'espace que celui où je me trouve) et, de même, pour que je puisse me les représenter comme en dehors et à côté les unes des autres, par conséquent non seulement comme différentes, mais comme situées en des lieux différents, il faut qu'intervienne déjà, à la base, ___. »"
+    answer: "la représentation de l'espace"
+    alt: []
+  - id: kant-crp-espace-p4-4
+    fragment: "2/2"
+    sentence: "« Car, pour que certaines sensations puissent être rapportées à ___ (c'est-à-dire à quelque chose qui soit dans un autre lieu de l'espace que celui où je me trouve) et, de même, pour que je puisse me les représenter comme en dehors et à côté les unes des autres, par conséquent non seulement comme différentes, mais comme situées en des lieux différents, il faut qu'intervienne déjà, à la base, la représentation de l'espace. »"
+    answer: "quelque chose en dehors de moi"
+    alt: []
+  - id: kant-crp-espace-p4-5
+    fragment: "2/2"
+    sentence: "« Car, pour que certaines sensations puissent être rapportées à quelque chose en dehors de moi (c'est-à-dire à quelque chose qui soit dans un autre lieu de l'espace que celui où je me trouve) et, de même, pour que je puisse me les représenter comme en dehors et à côté les unes des autres, par conséquent non seulement comme différentes, mais ___, il faut qu'intervienne déjà, à la base, la représentation de l'espace. »"
+    answer: "comme situées en des lieux différents"
+    alt: []
+  - id: kant-crp-espace-p4-6
+    fragment: "2/2"
+    sentence: "« Car, pour que certaines sensations puissent être rapportées à quelque chose en dehors de moi (c'est-à-dire à quelque chose qui soit dans un autre lieu de l'espace que celui où je me trouve) et, de même, pour que je puisse me les représenter ___, par conséquent non seulement comme différentes, mais comme situées en des lieux différents, il faut qu'intervienne déjà, à la base, la représentation de l'espace. »"
+    answer: "comme en dehors et à côté les unes des autres"
+    alt: []
+  - id: kant-crp-espace-p4-7
+    fragment: "2/2"
+    sentence: "« Car, pour que certaines sensations puissent être rapportées à quelque chose en dehors de moi (c'est-à-dire à quelque chose qui soit dans un autre lieu de l'espace que celui où je me trouve) et, de même, pour que je puisse me les représenter comme en dehors et à côté les unes des autres, par conséquent non seulement comme différentes, mais comme situées en des lieux différents, ___. »"
+    answer: "il faut qu'intervienne déjà, à la base, la représentation de l'espace"
+    alt: []
+  - id: kant-crp-espace-p4-8
+    fragment: "2/2"
+    sentence: "« Car, ___ (c'est-à-dire à quelque chose qui soit dans un autre lieu de l'espace que celui où je me trouve) et, de même, pour que je puisse me les représenter comme en dehors et à côté les unes des autres, par conséquent non seulement comme différentes, mais comme situées en des lieux différents, il faut qu'intervienne déjà, à la base, la représentation de l'espace. »"
+    answer: "pour que certaines sensations puissent être rapportées à quelque chose en dehors de moi"
+    alt: []
+  - id: kant-crp-espace-p4-9
+    sentence: "Le premier argument soutient que l'espace n'est pas un concept **empirique** tiré d'expériences ___."
+    answer: "externes"
+    alt: []
+  - id: kant-crp-espace-p4-10
+    sentence: "Un **concept empirique** est formé à partir de ___, en comparant des objets rencontrés pour retenir __ce qu'ils ont de commun__."
+    answer: "l'expérience"
+    alt: []
+  - id: kant-crp-espace-p4-11
+    sentence: "Rapporter des sensations à quelque chose **hors de moi**, c'est les rapporter à un ___ de l'espace que __celui où je me trouve__."
+    answer: "autre lieu"
+    alt: []
+  - id: kant-crp-espace-p4-12
+    sentence: "La raison du premier argument : pour situer les choses __en des lieux différents__, il faut qu'intervienne ___ la représentation de l'**espace**."
+    answer: "déjà"
+    alt: []
+  - id: kant-crp-espace-p4-13
+    sentence: "La raison du premier argument : pour situer les choses en des ___, il faut qu'intervienne déjà la __représentation de l'espace__."
+    answer: "lieux différents"
+    alt: []
+  - id: kant-crp-espace-p4-14
+    sentence: "La première visée de l'argument est la thèse de ___, qui construit l'espace à partir de **rapports**."
+    answer: "Leibniz"
+    alt: []
+  - id: kant-crp-espace-p4-15
+    sentence: "**Objection** : l'argument semblerait une ___, et prouverait tout aussi bien qu'un concept comme celui de __table__ est a priori."
+    answer: "tautologie"
+    alt: []
+  - id: kant-crp-espace-p4-16
+    sentence: "**Réponse** de Hall : ce qui est à expliquer, un ___, n'est pas la même chose que ce qui l'explique, __l'espace__."
+    answer: "rapport spatial"
+    alt: []
+- id: kant-crp-espace-p4b
+  title: "Premier argument : l'expérience n'est possible que par l'espace"
+  notes: |-
+    **La conclusion renverse l'ordre qu'on croyait évident** : {red}__l'espace ne se tire pas des rapports extérieurs__{/red}, {green}__ce sont eux qui ne sont éprouvés que par lui__{/green}.
+
+    **Pourquoi « en vertu de quoi » ?** La conclusion suit de ce qui précède : ce qui est requis pour faire une expérience {red}ne peut pas en être extrait{/red}.
+
+    **Pourquoi « avant tout » ?** L'antériorité n'est pas une date dans la vie d'un enfant : elle est de {amber}__condition__{/amber}. Même si l'on prenait conscience de l'espace en même temps que des objets, l'un conditionnerait l'autre.
+
+    ? Modus ponens : forme d'inférence valide : si p alors q ; or p ; donc q.
+
+    ? Modus tollens : forme d'inférence valide : si p alors q ; or non q ; donc non p.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | Si l'espace est un concept empirique tiré de l'expérience externe, sa représentation est tirée de celle d'objets en rapport dans l'espace. | prémisse |
+    | 2 | Si la représentation d'objets en rapport dans l'espace suppose celle de l'espace, celle-ci n'est pas tirée d'elle. | prémisse |
+    | 3 | La représentation d'objets en rapport dans l'espace suppose celle de l'espace. | prémisse |
+    | 4 | La représentation de l'espace n'est pas tirée de celle d'objets en rapport dans l'espace. | 2 et 3, modus ponens |
+    | 5 | L'espace n'est pas un concept empirique tiré de l'expérience externe. | 1 et 4, modus tollens |
+
+    **Où l'argument est-il fragile ?** Dans la troisième prémisse, qui porte tout. Et il laisse ouverte une possibilité : que les deux représentations {pink}__se supposent mutuellement__{/pink}. L'objection remonte à {sky}J. G. Maass{/sky} (1789) ; il revient au {coral}deuxième argument{/coral} de l'écarter.
+
+    ! La conclusion est négative : l'espace n'est pas empirique. Qu'il soit nécessaire reste à établir.
+  passage:
+    label: "§2, 1"
+    part: "§ 2, premier argument : l'espace est a priori"
+    text: "En vertu de quoi la représentation de l'espace ne peut être empruntée par expérience aux rapports qui structurent le phénomène extérieur, mais cette expérience extérieure n'est elle-même possible avant tout qu'à travers la représentation mentionnée."
+  tables:
+  - table: etape-proposition-d-ou-elle-vient
+    exercises:
+    - {kind: bank, column: "Proposition"}
+    - {kind: cell, column: "Proposition"}
+  points:
+  - id: kant-crp-espace-p4b-1
+    sentence: "« En vertu de quoi la représentation de l'espace ne peut être empruntée par expérience aux rapports qui structurent le phénomène extérieur, mais cette expérience extérieure ___ qu'à travers la représentation mentionnée. »"
+    answer: "n'est elle-même possible avant tout"
+    alt: []
+  - id: kant-crp-espace-p4b-2
+    sentence: "« En vertu de quoi la représentation de l'espace ___ aux rapports qui structurent le phénomène extérieur, mais cette expérience extérieure n'est elle-même possible avant tout qu'à travers la représentation mentionnée. »"
+    answer: "ne peut être empruntée par expérience"
+    alt: []
+  - id: kant-crp-espace-p4b-3
+    sentence: "« En vertu de quoi la représentation de l'espace ne peut être empruntée par expérience ___, mais cette expérience extérieure n'est elle-même possible avant tout qu'à travers la représentation mentionnée. »"
+    answer: "aux rapports qui structurent le phénomène extérieur"
+    alt: []
+  - id: kant-crp-espace-p4b-4
+    sentence: "« En vertu de quoi la représentation de l'espace ne peut être empruntée par expérience aux rapports qui structurent le phénomène extérieur, mais ___. »"
+    answer: "cette expérience extérieure n'est elle-même possible avant tout qu'à travers la représentation mentionnée"
+    alt: []
+  - id: kant-crp-espace-p4b-5
+    sentence: "La conclusion du premier argument : la représentation de l'espace ne peut être ___ aux **rapports** du phénomène extérieur."
+    answer: "empruntée par expérience"
+    alt: []
+  - id: kant-crp-espace-p4b-6
+    sentence: "Le premier argument **renverse** l'ordre : c'est l'___ qui n'est possible __qu'à travers la représentation de l'espace__."
+    answer: "expérience extérieure"
+    alt: []
+  - id: kant-crp-espace-p4b-7
+    sentence: "Selon le premier argument, l'expérience extérieure n'est possible qu'à travers la ___, et non __l'inverse__."
+    answer: "représentation de l'espace"
+    alt: []
+  - id: kant-crp-espace-p4b-8
+    sentence: "La priorité de l'espace sur l'expérience est une priorité de ___, non __d'apparition dans le temps__."
+    answer: "condition"
+    alt: []
+  - id: kant-crp-espace-p4b-9
+    sentence: "Le **modus ponens** : si p alors q ; or ___ ; donc ___."
+    answer: "p ; q"
+    alt: []
+  - id: kant-crp-espace-p4b-10
+    sentence: "Le **modus tollens** : si p alors q ; or ___ ; donc ___."
+    answer: "non q ; non p"
+    alt: []
+  - id: kant-crp-espace-p4b-11
+    sentence: "Dans la reconstruction de Hall, la prémisse décisive est que la représentation d'objets en rapport dans l'espace ___ __celle de l'espace__."
+    answer: "suppose"
+    alt: []
+  - id: kant-crp-espace-p4b-12
+    sentence: "Hall conclut le premier argument par un ___ : l'espace n'est pas un concept empirique."
+    answer: "modus tollens"
+    alt: []
+  - id: kant-crp-espace-p4b-13
+    sentence: "Le premier argument laisse ouverte la possibilité que la représentation de l'espace et celle des objets spatiaux ___, objection formulée par __Maass__."
+    answer: "se supposent mutuellement"
+    alt: []
+- id: kant-crp-espace-p5
+  title: "Deuxième argument : un espace vide se pense"
+  notes: |-
+    **L'espace est** {coral}**nécessaire**{/coral} **et a priori, parce qu'on peut en ôter tous les objets, mais non l'ôter lui-même.**
+
+    ? Nécessaire : ce qui ne peut pas ne pas être, ici ce dont la représentation ne se laisse pas supprimer.
+
+    **Pourquoi « nécessaire, a priori », avec une virgule ?** Les éditeurs hésitent. Celui de l'édition de l'Académie lit une seule détermination (nécessaire a priori) ; {sky}Renaut{/sky} sépare les deux, parce que la fin de l'alinéa conclut à {green}une représentation a priori qui intervient nécessairement{/green} : il y a donc bien {amber}__deux caractères à établir__{/amber}.
+
+    **Quelle est l'épreuve proposée ?** Une expérience de pensée en deux temps : {red}__supprimer l'espace__{/red} échoue ; {green}__supprimer les objets qu'il contient__{/green} réussit. {yellow}On peut vider la pièce en pensée de ses meubles, de ses murs, de tout corps : il reste l'étendue{/yellow}.
+
+    **Pourquoi cette dissymétrie prouve-t-elle quelque chose ?** Si l'espace dépendait des objets, __il disparaîtrait avec eux__. Il ne disparaît pas : sa représentation ne les suppose donc pas, ce qui répond à l'objection d'une dépendance mutuelle.
+
+    **Une réplique célèbre** : {sky}Eberhard{/sky}, disciple de {sky}Leibniz{/sky}, soutint en 1788-1789 qu'un espace vide d'objets est vide de toute intuition, donc que l'espace est de {pink}l'intelligible confus{/pink}. {sky}Kant{/sky} répondit en 1790 dans l'écrit *Sur une découverte*.
+
+    ! L'argument ne dit pas qu'il existe dans le monde un espace vide : il porte sur ce qu'on peut penser.
+  passage:
+    label: "§2, 2"
+    part: "§ 2, deuxième argument : l'espace est nécessaire"
+    text: "2. L'espace est une représentation nécessaire, a priori, qui intervient à la base de toutes les intuitions externes. On ne peut jamais construire une représentation selon laquelle il n'y aurait pas d'espace, bien que l'on puisse tout à fait bien penser qu'il ne s'y rencontre aucun objet."
+  points:
+  - id: kant-crp-espace-p5-1
+    fragment: "1/2"
+    sentence: "« 2. L'espace est ___, a priori, qui intervient à la base de toutes les intuitions externes. »"
+    answer: "une représentation nécessaire"
+    alt: []
+  - id: kant-crp-espace-p5-2
+    fragment: "1/2"
+    sentence: "« 2. L'espace est une représentation nécessaire, a priori, qui intervient ___. »"
+    answer: "à la base de toutes les intuitions externes"
+    alt: []
+  - id: kant-crp-espace-p5-3
+    fragment: "1/2"
+    sentence: "« 2. L'espace est ___. »"
+    answer: "une représentation nécessaire, a priori, qui intervient à la base de toutes les intuitions externes"
+    alt: []
+  - id: kant-crp-espace-p5-4
+    fragment: "2/2"
+    sentence: "« On ne peut jamais construire une représentation selon laquelle il n'y aurait pas d'espace, bien que l'on puisse tout à fait bien penser ___. »"
+    answer: "qu'il ne s'y rencontre aucun objet"
+    alt: []
+  - id: kant-crp-espace-p5-5
+    fragment: "2/2"
+    sentence: "« On ne peut jamais construire une représentation ___, bien que l'on puisse tout à fait bien penser qu'il ne s'y rencontre aucun objet. »"
+    answer: "selon laquelle il n'y aurait pas d'espace"
+    alt: []
+  - id: kant-crp-espace-p5-6
+    sentence: "Le deuxième argument pose que l'espace est une représentation ___, __a priori__."
+    answer: "nécessaire"
+    alt: []
+  - id: kant-crp-espace-p5-7
+    sentence: "Le deuxième argument pose que l'espace est une représentation __nécessaire__ et ___."
+    answer: "a priori"
+    alt: []
+  - id: kant-crp-espace-p5-8
+    sentence: "On **ne peut pas** se représenter qu'il n'y ait pas ___."
+    answer: "d'espace"
+    alt: []
+  - id: kant-crp-espace-p5-9
+    sentence: "On **peut** en revanche penser un espace où ne se rencontre aucun ___."
+    answer: "objet"
+    alt: []
+  - id: kant-crp-espace-p5-10
+    sentence: "La **dissymétrie** prouve que la représentation de l'espace ne ___ pas celle des __objets qu'il contient__."
+    answer: "suppose"
+    alt: []
+  - id: kant-crp-espace-p5-11
+    sentence: "Renaut sépare par une virgule « nécessaire » et « ___ » : il y a __deux caractères__ à établir."
+    answer: "a priori"
+    alt: []
+  - id: kant-crp-espace-p5-12
+    sentence: "Pour **Eberhard**, un espace vide d'objets serait vide de toute intuition, donc l'espace serait de ___, dans la ligne de __Leibniz__."
+    answer: "l'intelligible confus"
+    alt: []
+  - id: kant-crp-espace-p5-13
+    sentence: "Kant répond à **Eberhard** en 1790, dans l'écrit ___."
+    answer: "*Sur une découverte*"
+    alt: []
+- id: kant-crp-espace-p5b
+  title: "Deuxième argument : une condition, non une détermination"
+  notes: |-
+    **L'espace est donc** {green}**la condition de possibilité des phénomènes**{/green}**,** {red}**et non une propriété qui dépendrait d'eux**{/red}.
+
+    ? Phénomène : ce qui nous apparaît dans l'intuition sensible ; la chose en tant qu'elle est donnée à notre sensibilité.
+
+    **Pourquoi « donc » ?** Ce qui subsiste quand on ôte les objets {red}ne peut pas en être une détermination{/red} ; et comme aucun objet extérieur n'est donné sans lui, il en est {coral}__la condition__{/coral}.
+
+    **Pourquoi répéter « a priori » et « nécessairement » ?** La phrase recueille les deux caractères annoncés au début : l'argument est bouclé.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | On peut se représenter l'espace sans se représenter d'objets en rapport dans l'espace. | prémisse |
+    | 2 | Si on le peut, la représentation de l'espace ne suppose pas celle de ces objets. | prémisse |
+    | 3 | La représentation de l'espace ne suppose pas celle de ces objets. | 1 et 2, modus ponens |
+    | 4 | La représentation de ces objets suppose celle de l'espace. | premier argument |
+    | 5 | Si la représentation de l'espace ne suppose pas celle de ces objets, mais est supposée par elle, elle est a priori et condition nécessaire de l'expérience externe. | prémisse |
+    | 6 | La représentation de l'espace est a priori et condition nécessaire de l'expérience externe. | 3, 4 et 5, modus ponens |
+
+    **N'est-ce qu'une remarque de psychologie sur ce que nous pouvons imaginer ?** {sky}Hall{/sky} répond que toute représentation d'un rapport spatial exige celle d'un espace où ce rapport tient : sans elle, {amber}__aucune existence extérieure ne serait représentable__{/amber}. Le point touche donc la connaissance elle-même.
+
+    **Ce que les deux premiers arguments ruinent** : toute théorie qui {red}construit{/red} l'espace à partir des rapports. Il reste à décider si cette représentation a priori est un concept ou une intuition.
+
+    ! L'a priori n'est pas encore l'intuition : rien n'interdit pour l'instant que l'espace soit un concept a priori.
+  passage:
+    label: "§2, 2"
+    part: "§ 2, deuxième argument : l'espace est nécessaire"
+    text: "Il est donc considéré comme la condition de possibilité des phénomènes et non pas comme une détermination dépendant de ceux-ci, et il est une représentation a priori qui intervient nécessairement à la base des phénomènes extérieurs."
+  tables:
+  - table: etape-proposition-d-ou-elle-vient
+    exercises:
+    - {kind: bank, column: "Proposition"}
+    - {kind: cell, column: "Proposition"}
+  points:
+  - id: kant-crp-espace-p5b-1
+    sentence: "« Il est donc considéré comme la condition de possibilité des phénomènes et non pas comme une détermination dépendant de ceux-ci, et il est une représentation a priori qui ___ à la base des phénomènes extérieurs. »"
+    answer: "intervient nécessairement"
+    alt: []
+  - id: kant-crp-espace-p5b-2
+    sentence: "« Il est donc considéré comme ___ et non pas comme une détermination dépendant de ceux-ci, et il est une représentation a priori qui intervient nécessairement à la base des phénomènes extérieurs. »"
+    answer: "la condition de possibilité des phénomènes"
+    alt: []
+  - id: kant-crp-espace-p5b-3
+    sentence: "« Il est donc considéré comme la condition de possibilité des phénomènes et ___, et il est une représentation a priori qui intervient nécessairement à la base des phénomènes extérieurs. »"
+    answer: "non pas comme une détermination dépendant de ceux-ci"
+    alt: []
+  - id: kant-crp-espace-p5b-4
+    sentence: "« Il est donc considéré comme la condition de possibilité des phénomènes et non pas comme une détermination dépendant de ceux-ci, et il est ___. »"
+    answer: "une représentation a priori qui intervient nécessairement à la base des phénomènes extérieurs"
+    alt: []
+  - id: kant-crp-espace-p5b-5
+    sentence: "L'espace est considéré comme la **condition de possibilité** des ___."
+    answer: "phénomènes"
+    alt: []
+  - id: kant-crp-espace-p5b-6
+    sentence: "L'espace est considéré comme la ___ des __phénomènes__."
+    answer: "condition de possibilité"
+    alt: []
+  - id: kant-crp-espace-p5b-7
+    sentence: "L'espace n'est pas une ___ __dépendant des phénomènes__."
+    answer: "détermination"
+    alt: []
+  - id: kant-crp-espace-p5b-8
+    sentence: "Un **phénomène** est la chose en tant qu'elle est donnée à notre ___."
+    answer: "sensibilité"
+    alt: []
+  - id: kant-crp-espace-p5b-9
+    sentence: "Dans la reconstruction de Hall, la prémisse propre au deuxième argument est qu'on peut se représenter l'espace ___ se représenter d'**objets** en rapport spatial."
+    answer: "sans"
+    alt: []
+  - id: kant-crp-espace-p5b-10
+    sentence: "La **quatrième** étape de la reconstruction reprend le ___ : la représentation des objets spatiaux suppose celle de l'espace."
+    answer: "premier argument"
+    alt: []
+  - id: kant-crp-espace-p5b-11
+    sentence: "Les deux premiers arguments ruinent toute théorie qui ___ l'espace à partir de __rapports__."
+    answer: "construit"
+    alt: []
+  - id: kant-crp-espace-p5b-12
+    sentence: "Après les deux premiers arguments, reste à décider si la représentation a priori de l'espace est un ___ ou __une intuition__."
+    answer: "concept"
+    alt: []
+- id: kant-crp-espace-p6
+  title: "Troisième argument : il n'y a qu'un espace"
+  notes: |-
+    **L'espace n'est pas un concept mais** {green}**une intuition pure**{/green}**, parce qu'il n'y en a qu'un seul.**
+
+    ? Concept : représentation {coral}générale{/coral}, qui vaut de plusieurs objets par un caractère qu'ils ont en commun, et ne s'y rapporte que {coral}médiatement{/coral}.
+
+    ? Intuition pure : intuition qui ne contient rien d'emprunté à la sensation.
+
+    **Pourquoi « discursif ou, comme on dit, universel » ?** Les deux mots disent la même chose : le concept {amber}parcourt{/amber} une pluralité et s'applique à chacun. {yellow}« Manuel » vaut de ce volume, de cet autre, et ne désigne aucun en particulier{/yellow}.
+
+    **Pourquoi « de rapports des choses en général » ?** C'est la thèse leibnizienne qui est visée une seconde fois : si l'espace était un concept tiré des rapports entre choses, il serait {red}__général__{/red}.
+
+    **Pourquoi l'unicité tranche-t-elle ?** Une représentation qui ne peut porter que sur {green}__un seul objet__{/green} n'est pas générale : elle est {coral}singulière{/coral}, et la singularité est la marque de l'intuition. {yellow}Votre pupitre et le mien sont dans le même espace, sans quoi ils n'auraient aucun rapport{/yellow}.
+
+    **Et « plusieurs espaces » ?** On le dit bien ({yellow}l'espace d'une salle, celui d'un jardin{/yellow}), mais ce ne sont {red}pas des exemplaires{/red} d'une espèce « espace » : ce sont {green}des parties d'un seul{/green}.
+
+    ! Un exemplaire tombe sous un concept ; une partie est dans un tout. Tout l'argument tient à cette différence.
+  passage:
+    label: "§2, 3"
+    part: "§ 2, troisième argument : l'espace est unique"
+    text: "3. L'espace n'est pas un concept discursif ou, comme on dit, universel, de rapports des choses en général, mais c'est une intuition pure. Car, premièrement, on ne peut se représenter qu'un seul espace, et quand on parle de plusieurs espaces, on n'entend par là que des parties d'un seul et même espace unique."
+  points:
+  - id: kant-crp-espace-p6-1
+    fragment: "1/2"
+    sentence: "« 3. L'espace n'est pas un concept discursif ou, comme on dit, universel, de rapports des choses en général, mais c'est ___. »"
+    answer: "une intuition pure"
+    alt: []
+  - id: kant-crp-espace-p6-2
+    fragment: "1/2"
+    sentence: "« 3. L'espace n'est pas ___, de rapports des choses en général, mais c'est une intuition pure. »"
+    answer: "un concept discursif ou, comme on dit, universel"
+    alt: []
+  - id: kant-crp-espace-p6-3
+    fragment: "2/2"
+    sentence: "« Car, premièrement, on ne peut se représenter ___, et quand on parle de plusieurs espaces, on n'entend par là que des parties d'un seul et même espace unique. »"
+    answer: "qu'un seul espace"
+    alt: []
+  - id: kant-crp-espace-p6-4
+    fragment: "2/2"
+    sentence: "« Car, premièrement, on ne peut se représenter qu'un seul espace, et quand on parle de plusieurs espaces, on n'entend par là que ___. »"
+    answer: "des parties d'un seul et même espace unique"
+    alt: []
+  - id: kant-crp-espace-p6-5
+    sentence: "Le troisième argument soutient que l'espace n'est pas un concept **discursif** ou ___, mais une __intuition pure__."
+    answer: "universel"
+    alt: []
+  - id: kant-crp-espace-p6-6
+    sentence: "Le troisième argument soutient que l'espace n'est pas un ___ __discursif__, mais une intuition pure."
+    answer: "concept"
+    alt: []
+  - id: kant-crp-espace-p6-7
+    sentence: "Un **concept** est une représentation ___, qui vaut de plusieurs objets __par un caractère commun__."
+    answer: "générale"
+    alt: []
+  - id: kant-crp-espace-p6-8
+    sentence: "Une **intuition pure** ne contient rien d'emprunté à la ___."
+    answer: "sensation"
+    alt: []
+  - id: kant-crp-espace-p6-9
+    sentence: "La raison avancée contre le concept : on ne peut se représenter qu'___ **espace**."
+    answer: "un seul"
+    alt: []
+  - id: kant-crp-espace-p6-10
+    sentence: "Les « plusieurs espaces » dont on parle ne sont pas des **exemplaires** d'un concept, mais des ___ d'un unique espace."
+    answer: "parties"
+    alt: []
+  - id: kant-crp-espace-p6-11
+    sentence: "Les « plusieurs espaces » dont on parle sont des __parties__ d'un ___ espace."
+    answer: "unique"
+    alt: []
+  - id: kant-crp-espace-p6-12
+    sentence: "Un **exemplaire** tombe sous un concept, tandis qu'une **partie** est ___ __un tout__."
+    answer: "dans"
+    alt: []
+- id: kant-crp-espace-p6b
+  title: "Troisième argument : le tout précède les parties"
+  notes: |-
+    **L'espace unique n'est pas fait de ses parties :** {coral}**ce sont elles qui sont découpées en lui**{/coral}.
+
+    ? Limitation : opération qui découpe une partie à l'intérieur d'un tout déjà donné, en y traçant des bornes.
+
+    **Pourquoi « en outre » ?** Une objection reste possible : on pourrait n'avoir qu'un seul espace parce qu'on aurait {red}__assemblé tous les petits__{/red}. L'unicité ne suffirait alors pas, il faut montrer que {green}__le tout est premier__{/green}.
+
+    **Pourquoi « comme si elles en étaient les éléments constitutifs » ?** Un composé ordinaire suit ses éléments : {yellow}les briques existent avant le mur{/yellow}. Une portion d'espace, au contraire, ne se pense {amber}__qu'entourée d'espace__{/amber} : on la suppose en l'isolant.
+
+    **Pourquoi « le concept universel d'espaces en général » aussi ?** Kant ne nie pas qu'il y ait des concepts d'espace ({yellow}le concept de figure, celui de distance{/yellow}) : ils existent, mais {coral}__dérivent de l'intuition__{/coral}, par les bornes qu'on y pose. Le concept vient après.
+
+    ! La priorité du tout n'est pas celle d'un grand objet sur ses morceaux : l'espace n'est pas une chose divisible, mais ce dans quoi toute division se fait.
+  passage:
+    label: "§2, 3"
+    part: "§ 2, troisième argument : l'espace est unique"
+    text: "En outre, ces parties ne peuvent précéder l'espace unique qui englobe tout, comme si elles en étaient les éléments constitutifs (et qu'à partir d'elles il se puisse composer), mais au contraire est-ce seulement en lui qu'elles peuvent être pensées. Il est par essence un ; le divers en lui, par conséquent aussi le concept universel d'espaces en général, reposent purement et simplement sur des limitations."
+  points:
+  - id: kant-crp-espace-p6b-1
+    fragment: "1/2"
+    sentence: "« En outre, ces parties ne peuvent ___, comme si elles en étaient les éléments constitutifs (et qu'à partir d'elles il se puisse composer), mais au contraire est-ce seulement en lui qu'elles peuvent être pensées. »"
+    answer: "précéder l'espace unique qui englobe tout"
+    alt: []
+  - id: kant-crp-espace-p6b-2
+    fragment: "1/2"
+    sentence: "« En outre, ces parties ne peuvent précéder l'espace unique qui englobe tout, comme si elles en étaient les éléments constitutifs (et qu'à partir d'elles il se puisse composer), mais au contraire est-ce ___. »"
+    answer: "seulement en lui qu'elles peuvent être pensées"
+    alt: []
+  - id: kant-crp-espace-p6b-3
+    fragment: "2/2"
+    sentence: "« ___ ; le divers en lui, par conséquent aussi le concept universel d'espaces en général, reposent purement et simplement sur des limitations. »"
+    answer: "Il est par essence un"
+    alt: []
+  - id: kant-crp-espace-p6b-4
+    fragment: "2/2"
+    sentence: "« Il est par essence un ; le divers en lui, par conséquent aussi le concept universel d'espaces en général, reposent ___. »"
+    answer: "purement et simplement sur des limitations"
+    alt: []
+  - id: kant-crp-espace-p6b-5
+    sentence: "Les parties de l'espace ne peuvent ___ **l'espace unique** comme des __éléments constitutifs__."
+    answer: "précéder"
+    alt: []
+  - id: kant-crp-espace-p6b-6
+    sentence: "Les parties de l'espace ne peuvent être pensées que ___."
+    answer: "en lui"
+    alt: []
+  - id: kant-crp-espace-p6b-7
+    sentence: "La **limitation** découpe une partie à l'intérieur d'un tout ___."
+    answer: "déjà donné"
+    alt: []
+  - id: kant-crp-espace-p6b-8
+    sentence: "Le **concept universel d'espaces** en général repose sur des ___."
+    answer: "limitations"
+    alt: []
+  - id: kant-crp-espace-p6b-9
+    sentence: "Kant ne nie pas qu'il y ait des **concepts** d'espace : ils ___ unique."
+    answer: "dérivent de l'intuition"
+    alt: []
+  - id: kant-crp-espace-p6b-10
+    sentence: "L'argument « en outre » écarte que l'espace unique soit un ___ __de petits espaces préalables__."
+    answer: "assemblage"
+    alt: []
+- id: kant-crp-espace-p6c
+  title: "Troisième argument : la géométrie le montre"
+  notes: |-
+    **Au fond de tous nos concepts d'espace, il y a donc** {coral}**une intuition a priori**{/coral}**, et les principes de la géométrie en témoignent.**
+
+    ? Apodictique : qui est affirmé avec la conscience de sa nécessité.
+
+    **Pourquoi « de là vient » ?** Des limitations supposent {green}__quelque chose à limiter__{/green}, donné d'avance. La parenthèse « (qui n'est pas empirique) » rappelle les deux premiers arguments : cette intuition est a priori.
+
+    **Pourquoi l'exemple du triangle ?** {yellow}Que deux côtés soient ensemble plus grands que le troisième{/yellow} ne se découvre pas en analysant {red}les concepts de ligne et de triangle{/red} : il faut {green}__tracer le triangle dans l'intuition__{/green}. Et on le sait nécessairement, sans mesurer des triangles un à un.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | La représentation de l'espace est générale ou singulière. | prémisse |
+    | 2 | Si elle est générale, elle est un concept. | prémisse |
+    | 3 | Si elle est un concept, les différents espaces en sont des exemplaires et non des parties d'un espace unique. | prémisse |
+    | 4 | Les différents espaces sont des parties d'un espace unique. | prémisse |
+    | 5 | La représentation de l'espace n'est pas un concept. | 3 et 4, modus tollens |
+    | 6 | La représentation de l'espace n'est pas générale. | 2 et 5, modus tollens |
+    | 7 | La représentation de l'espace est singulière. | 1 et 6, syllogisme disjonctif |
+    | 8 | Si elle est singulière, elle est une intuition. | prémisse |
+    | 9 | La représentation de l'espace est une intuition. | 7 et 8, modus ponens |
+    | 10 | La représentation de l'espace est une intuition a priori. | 9 et deuxième argument |
+
+    ? Syllogisme disjonctif : forme d'inférence valide : p ou q ; or non p ; donc q.
+
+    ! L'exemple annonce le § 3, mais ici la géométrie illustre la thèse ; là-bas elle lui servira de point de départ.
+  passage:
+    label: "§2, 3"
+    part: "§ 2, troisième argument : l'espace est unique"
+    text: "De là vient qu'en ce qui concerne l'espace une intuition a priori (qui n'est pas empirique) intervient à la base de tous les concepts que nous en élaborons. Ainsi tous les principes géométriques, par exemple celui qui veut que, dans un triangle, deux côtés soient ensemble plus grands que le troisième, ne sont-ils eux-mêmes jamais dérivés de concepts universels de la ligne et du triangle, mais de l'intuition, et cela a priori avec une certitude apodictique."
+  tables:
+  - table: etape-proposition-d-ou-elle-vient
+    exercises:
+    - {kind: bank, column: "Proposition"}
+    - {kind: cell, column: "Proposition"}
+  points:
+  - id: kant-crp-espace-p6c-1
+    fragment: "1/2"
+    sentence: "« De là vient qu'en ce qui concerne l'espace ___ (qui n'est pas empirique) intervient à la base de tous les concepts que nous en élaborons. »"
+    answer: "une intuition a priori"
+    alt: []
+  - id: kant-crp-espace-p6c-2
+    fragment: "1/2"
+    sentence: "« De là vient qu'en ce qui concerne l'espace une intuition a priori (qui n'est pas empirique) intervient ___. »"
+    answer: "à la base de tous les concepts que nous en élaborons"
+    alt: []
+  - id: kant-crp-espace-p6c-3
+    fragment: "2/2"
+    sentence: "« Ainsi tous les principes géométriques, par exemple celui qui veut que, dans un triangle, deux côtés soient ensemble plus grands que le troisième, ne sont-ils eux-mêmes jamais dérivés de ___ de la ligne et du triangle, mais de l'intuition, et cela a priori avec une certitude apodictique. »"
+    answer: "concepts universels"
+    alt: []
+  - id: kant-crp-espace-p6c-4
+    fragment: "2/2"
+    sentence: "« Ainsi tous les principes géométriques, par exemple celui qui veut que, dans un triangle, deux côtés soient ensemble plus grands que le troisième, ne sont-ils eux-mêmes jamais dérivés de concepts universels de la ligne et du triangle, mais de l'intuition, et cela a priori ___. »"
+    answer: "avec une certitude apodictique"
+    alt: []
+  - id: kant-crp-espace-p6c-5
+    fragment: "2/2"
+    sentence: "« Ainsi tous les principes géométriques, par exemple celui qui veut que, dans un triangle, ___, ne sont-ils eux-mêmes jamais dérivés de concepts universels de la ligne et du triangle, mais de l'intuition, et cela a priori avec une certitude apodictique. »"
+    answer: "deux côtés soient ensemble plus grands que le troisième"
+    alt: []
+  - id: kant-crp-espace-p6c-6
+    fragment: "2/2"
+    sentence: "« Ainsi tous les principes géométriques, par exemple celui qui veut que, dans un triangle, deux côtés soient ensemble plus grands que le troisième, ne sont-ils eux-mêmes ___, mais de l'intuition, et cela a priori avec une certitude apodictique. »"
+    answer: "jamais dérivés de concepts universels de la ligne et du triangle"
+    alt: []
+  - id: kant-crp-espace-p6c-7
+    sentence: "Au fondement de tous nos concepts d'espace intervient une intuition ___, __non empirique__."
+    answer: "a priori"
+    alt: []
+  - id: kant-crp-espace-p6c-8
+    sentence: "Les **principes géométriques** ne sont jamais dérivés de concepts universels, mais de ___."
+    answer: "l'intuition"
+    alt: []
+  - id: kant-crp-espace-p6c-9
+    sentence: "Est **apodictique** ce qui est affirmé avec la conscience de sa ___."
+    answer: "nécessité"
+    alt: []
+  - id: kant-crp-espace-p6c-10
+    sentence: "L'exemple géométrique du troisième argument porte sur le ___ : deux côtés y sont ensemble __plus grands que le troisième__."
+    answer: "triangle"
+    alt: []
+  - id: kant-crp-espace-p6c-11
+    sentence: "Le **syllogisme disjonctif** : p ou q ; or non p ; donc ___."
+    answer: "q"
+    alt: []
+  - id: kant-crp-espace-p6c-12
+    sentence: "Dans la reconstruction de Hall, la prémisse décisive du troisième argument est que les différents espaces sont des ___ __d'un espace unique__."
+    answer: "parties"
+    alt: []
+  - id: kant-crp-espace-p6c-13
+    sentence: "La reconstruction passe de l'espace **singulier** à la conclusion qu'il est une ___."
+    answer: "intuition"
+    alt: []
+- id: kant-crp-espace-p7
+  title: "Quatrième argument : ce qu'un concept ne peut contenir"
+  notes: |-
+    **L'espace nous est donné comme** {violet}**une grandeur infinie**{/violet}**, ce qu'aucun concept ne peut être.**
+
+    ? Médiat : se dit d'une représentation qui ne se rapporte à son objet que par un détour, ici un caractère commun ; l'intuition, au contraire, est {coral}immédiate{/coral}.
+
+    **Pourquoi « donnée » ?** L'espace infini n'est pas {red}construit{/red} en ajoutant sans fin une portion à une autre : il est là d'emblée, et chaque portion se découpe sur lui.
+
+    **Pourquoi « grandeur infinie » ?** {sky}Renaut{/sky} prévient le contresens : il ne s'agit pas d'une quantité mathématique déjà déterminée comme infinie, puisque la quantité relève de l'entendement ; c'est {amber}__le fond sur lequel toute quantité particulière se détermine__{/amber}.
+
+    **Que concède « assurément » ?** Un concept a bien un rapport à l'infini : il est contenu dans une infinité de représentations possibles, dont il est {violet}la caractéristique commune{/violet}, et les contient {green}__sous lui__{/green}. {yellow}Le concept de rouge vaut pour une infinité de choses rouges{/yellow}.
+
+    **Quelle est la limite ?** Aucun concept ne contient une infinité de représentations {red}__en lui__{/red}. Son contenu est un nombre fini de caractères.
+
+    | Rapport à l'infini | Le concept | L'espace |
+    | les représentations sous lui | une infinité possible | il ne se rapporte pas à ses parties comme un caractère commun |
+    | les représentations en lui | impossible | une infinité de parties |
+
+    ! Distinguer « sous » et « en » : l'extension d'un concept peut être infinie, jamais son contenu.
+  passage:
+    label: "§2, 4"
+    part: "§ 2, quatrième argument : l'espace est infini"
+    text: "4. L'espace est représenté comme une grandeur infinie donnée. Assurément faut-il considérer chaque concept comme une représentation qui est contenue dans une foule infinie de différentes représentations possibles (comme constituant leur caractéristique commune), et qui par conséquent les contient sous lui ; mais nul concept ne peut être pensé en tant que tel comme s'il contenait en lui une foule infinie de représentations."
+  tables:
+  - table: rapport-a-l-infini-le-concept-l-espace
+    exercises:
+    - {kind: bank, column: "L'espace"}
+    - {kind: cell, column: "L'espace"}
+  points:
+  - id: kant-crp-espace-p7-1
+    fragment: "1/2"
+    sentence: "« 4. L'espace est représenté comme ___. »"
+    answer: "une grandeur infinie donnée"
+    alt: []
+  - id: kant-crp-espace-p7-2
+    fragment: "2/2"
+    sentence: "« Assurément faut-il considérer chaque concept comme une représentation qui est contenue dans une foule infinie de différentes représentations possibles (comme constituant leur caractéristique commune), et qui par conséquent ___ ; mais nul concept ne peut être pensé en tant que tel comme s'il contenait en lui une foule infinie de représentations. »"
+    answer: "les contient sous lui"
+    alt: []
+  - id: kant-crp-espace-p7-3
+    fragment: "2/2"
+    sentence: "« Assurément faut-il considérer chaque concept comme une représentation qui est contenue dans une foule infinie de différentes représentations possibles (comme constituant ___), et qui par conséquent les contient sous lui ; mais nul concept ne peut être pensé en tant que tel comme s'il contenait en lui une foule infinie de représentations. »"
+    answer: "leur caractéristique commune"
+    alt: []
+  - id: kant-crp-espace-p7-4
+    fragment: "2/2"
+    sentence: "« Assurément faut-il considérer chaque concept comme une représentation qui est contenue dans une foule infinie de différentes représentations possibles (comme constituant leur caractéristique commune), et qui par conséquent les contient sous lui ; mais nul concept ne peut être pensé en tant que tel comme s'il contenait ___. »"
+    answer: "en lui une foule infinie de représentations"
+    alt: []
+  - id: kant-crp-espace-p7-5
+    fragment: "2/2"
+    sentence: "« Assurément faut-il considérer chaque concept comme une représentation qui est contenue dans une foule infinie de différentes représentations possibles (comme constituant leur caractéristique commune), et qui par conséquent les contient sous lui ; mais ___. »"
+    answer: "nul concept ne peut être pensé en tant que tel comme s'il contenait en lui une foule infinie de représentations"
+    alt: []
+  - id: kant-crp-espace-p7-6
+    sentence: "Le quatrième argument part de ce que l'espace est représenté comme une **grandeur** ___."
+    answer: "infinie donnée"
+    alt: []
+  - id: kant-crp-espace-p7-7
+    sentence: "Une représentation **médiate** ne se rapporte à son objet que par un ___, par exemple __un caractère commun__."
+    answer: "détour"
+    alt: []
+  - id: kant-crp-espace-p7-8
+    sentence: "Un **concept** est contenu dans une infinité de représentations possibles comme leur ___."
+    answer: "caractéristique commune"
+    alt: []
+  - id: kant-crp-espace-p7-9
+    sentence: "Un concept contient les représentations ___ lui."
+    answer: "sous"
+    alt: []
+  - id: kant-crp-espace-p7-10
+    sentence: "Aucun concept ne contient __en lui__ une ___ de représentations."
+    answer: "infinité"
+    alt: []
+  - id: kant-crp-espace-p7-11
+    sentence: "L'**extension** d'un concept peut être infinie, mais non les représentations qu'il contient ___."
+    answer: "en lui"
+    alt: []
+  - id: kant-crp-espace-p7-12
+    sentence: "Selon Renaut, la **grandeur infinie** de l'espace n'est pas une quantité ___ déterminée, mais le fond sur lequel toute quantité se détermine."
+    answer: "mathématique"
+    alt: []
+- id: kant-crp-espace-p7b
+  title: "Quatrième argument : donc une intuition"
+  notes: |-
+    **L'espace contient en lui une infinité de parties simultanées :** {coral}**sa représentation originaire est une intuition a priori, non un concept**{/coral}.
+
+    ? Originaire : se dit de la représentation première, d'où les autres sont tirées.
+
+    **Pourquoi « cependant » ?** Le fait contredit la limite posée à tout concept.
+
+    **Pourquoi « toutes les parties de l'espace coexistent à l'infini » ?** Les parties ne sont pas seulement {pink}possibles les unes après les autres{/pink} : elles sont {green}__ensemble__{/green}, dans le tout. C'est ce qui interdit de les prendre pour de simples cas à venir sous un concept.
+
+    **Pourquoi « originaire » ?** Nous avons bien des concepts d'espace, qui le pensent médiatement ; mais {amber}__la représentation première dont ils sont tirés est une intuition__{/amber}.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | La représentation de l'espace est médiate ou immédiate. | prémisse |
+    | 2 | Si elle est médiate, elle est un concept. | prémisse |
+    | 3 | Si elle est un concept, son contenu ne peut pas être infiniment complexe. | prémisse |
+    | 4 | L'espace est un tout donné infiniment complexe. | prémisse |
+    | 5 | La représentation de l'espace n'est pas un concept. | 3 et 4, modus tollens |
+    | 6 | La représentation de l'espace n'est pas médiate. | 2 et 5, modus tollens |
+    | 7 | La représentation de l'espace est immédiate. | 1 et 6, syllogisme disjonctif |
+    | 8 | Si elle est immédiate, elle est une intuition. | prémisse |
+    | 9 | La représentation de l'espace est une intuition. | 7 et 8, modus ponens |
+    | 10 | La représentation de l'espace est une intuition a priori. | 9 et deuxième argument |
+
+    **Pourquoi la troisième prémisse tient-elle ?** {sky}Hall{/sky} : un concept infiniment complexe serait {red}__incompréhensible__{/red}, et, contenant tous les traits des cas particuliers, même exclusifs les uns des autres, il ne pourrait plus en désigner aucun.
+
+    **Les quatre arguments réunis** atteignent {sky}Newton{/sky} : une représentation qui est une intuition a priori semble appartenir à la sensibilité, et ne peut donc pas être une chose subsistant hors d'elle.
+
+    ! La conclusion ne dit pas encore que l'espace n'est rien en soi : Kant le tirera dans les conséquences qui suivent.
+  passage:
+    label: "§2, 4"
+    part: "§ 2, quatrième argument : l'espace est infini"
+    text: "Cependant, c'est ainsi que l'espace est pensé (car toutes les parties de l'espace coexistent à l'infini). Donc, la représentation originaire de l'espace est une intuition a priori, et non pas un concept."
+  tables:
+  - table: etape-proposition-d-ou-elle-vient
+    exercises:
+    - {kind: bank, column: "Proposition"}
+    - {kind: cell, column: "Proposition"}
+  points:
+  - id: kant-crp-espace-p7b-1
+    fragment: "1/2"
+    sentence: "« Cependant, ___ (car toutes les parties de l'espace coexistent à l'infini). »"
+    answer: "c'est ainsi que l'espace est pensé"
+    alt: []
+  - id: kant-crp-espace-p7b-2
+    fragment: "1/2"
+    sentence: "« Cependant, c'est ainsi que l'espace est pensé (car ___). »"
+    answer: "toutes les parties de l'espace coexistent à l'infini"
+    alt: []
+  - id: kant-crp-espace-p7b-3
+    fragment: "2/2"
+    sentence: "« Donc, ___ est une intuition a priori, et non pas un concept. »"
+    answer: "la représentation originaire de l'espace"
+    alt: []
+  - id: kant-crp-espace-p7b-4
+    fragment: "2/2"
+    sentence: "« Donc, la représentation originaire de l'espace est ___. »"
+    answer: "une intuition a priori, et non pas un concept"
+    alt: []
+  - id: kant-crp-espace-p7b-5
+    sentence: "L'espace se distingue de tout concept parce que toutes ses **parties** ___ __à l'infini__."
+    answer: "coexistent"
+    alt: []
+  - id: kant-crp-espace-p7b-6
+    sentence: "La conclusion des quatre arguments : la représentation **originaire** de l'espace est une ___."
+    answer: "intuition a priori"
+    alt: []
+  - id: kant-crp-espace-p7b-7
+    sentence: "La représentation originaire de l'espace est une intuition a priori, et non pas un ___."
+    answer: "concept"
+    alt: []
+  - id: kant-crp-espace-p7b-8
+    sentence: "Est **originaire** la représentation ___, d'où __les autres sont tirées__."
+    answer: "première"
+    alt: []
+  - id: kant-crp-espace-p7b-9
+    sentence: "Dans la reconstruction de Hall, la prémisse propre au quatrième argument est que, si l'espace était un concept, son contenu ne pourrait pas être ___."
+    answer: "infiniment complexe"
+    alt: []
+  - id: kant-crp-espace-p7b-10
+    sentence: "Le troisième argument oppose le **général** au **singulier**, le quatrième le **médiat** à ___."
+    answer: "l'immédiat"
+    alt: []
+  - id: kant-crp-espace-p7b-11
+    sentence: "Selon Hall, un concept infiniment complexe serait ___ et ne désignerait __aucun cas particulier__."
+    answer: "incompréhensible"
+    alt: []
+  - id: kant-crp-espace-p7b-12
+    sentence: "Les quatre arguments réunis atteignent surtout la position de ___, qui fait de l'espace une __chose subsistant par soi__."
+    answer: "Newton"
+    alt: []
+- id: kant-crp-espace-p8
+  title: "Ce qu'est une exposition transcendantale"
+  notes: |-
+    **Une seconde exposition commence :** {coral}**montrer que le concept d'espace rend possibles d'autres connaissances**{/coral}.
+
+    ? Exposition transcendantale : explication d'un concept comme principe à partir duquel la possibilité {coral}d'autres connaissances synthétiques a priori{/coral} peut être aperçue.
+
+    **Pourquoi « d'autres » connaissances ?** Il ne s'agit plus de ce que l'espace est, mais de {amber}__ce qu'on peut connaître grâce à lui__{/amber}.
+
+    **Pourquoi deux conditions ?** La première demande que {green}__ces connaissances découlent effectivement du concept__{/green} : sans elle, il ne serait le principe de rien. La seconde demande qu'elles {green}__ne soient possibles que sous cette explication-là__{/green} : sans elle, une autre théorie de l'espace ferait aussi bien l'affaire, et l'on ne prouverait rien.
+
+    **Quelle méthode est-ce ?** {sky}Hall{/sky} parle d'un argument {violet}régressif{/violet} : on accorde qu'il existe des propositions synthétiques a priori, et l'on remonte à {coral}__ce sans quoi elles seraient impossibles__{/coral}.
+
+    ! Un argument régressif ne convainc pas celui qui nie le point de départ : un sceptique sur la géométrie n'y est pas contraint.
+  passage:
+    label: "§3"
+    part: "§ 3, la possibilité de la géométrie"
+    text: "J'entends par exposition transcendantale l'explication d'un concept comme constituant un principe à partir duquel la possibilité d'autres connaissances synthétiques a priori peut être aperçue. À cette fin, il est requis 1. qu'effectivement des connaissances de ce genre découlent du concept donné, 2. que ces connaissances ne soient possibles que sous la supposition d'un type d'explication donné de ce concept."
+  points:
+  - id: kant-crp-espace-p8-1
+    fragment: "1/2"
+    sentence: "« J'entends par exposition transcendantale ___ à partir duquel la possibilité d'autres connaissances synthétiques a priori peut être aperçue. »"
+    answer: "l'explication d'un concept comme constituant un principe"
+    alt: []
+  - id: kant-crp-espace-p8-2
+    fragment: "1/2"
+    sentence: "« J'entends par exposition transcendantale l'explication d'un concept comme constituant un principe à partir duquel ___ peut être aperçue. »"
+    answer: "la possibilité d'autres connaissances synthétiques a priori"
+    alt: []
+  - id: kant-crp-espace-p8-3
+    fragment: "2/2"
+    sentence: "« À cette fin, il est requis 1. qu'effectivement des connaissances de ce genre découlent du concept donné, 2. que ces connaissances ne soient possibles que ___ d'un type d'explication donné de ce concept. »"
+    answer: "sous la supposition"
+    alt: []
+  - id: kant-crp-espace-p8-4
+    fragment: "2/2"
+    sentence: "« À cette fin, il est requis 1. qu'effectivement des connaissances de ce genre ___, 2. que ces connaissances ne soient possibles que sous la supposition d'un type d'explication donné de ce concept. »"
+    answer: "découlent du concept donné"
+    alt: []
+  - id: kant-crp-espace-p8-5
+    fragment: "2/2"
+    sentence: "« À cette fin, il est requis 1. qu'effectivement des connaissances de ce genre découlent du concept donné, 2. que ces connaissances ne soient possibles que ___. »"
+    answer: "sous la supposition d'un type d'explication donné de ce concept"
+    alt: []
+  - id: kant-crp-espace-p8-6
+    fragment: "2/2"
+    sentence: "« À cette fin, il est requis 1. ___, 2. que ces connaissances ne soient possibles que sous la supposition d'un type d'explication donné de ce concept. »"
+    answer: "qu'effectivement des connaissances de ce genre découlent du concept donné"
+    alt: []
+  - id: kant-crp-espace-p8-7
+    sentence: "Une exposition **transcendantale** explique un concept comme un ___ à partir duquel __d'autres connaissances synthétiques a priori__ deviennent compréhensibles."
+    answer: "principe"
+    alt: []
+  - id: kant-crp-espace-p8-8
+    sentence: "**Première condition** : que ces connaissances ___ effectivement du concept donné."
+    answer: "découlent"
+    alt: []
+  - id: kant-crp-espace-p8-9
+    sentence: "**Seconde condition** : qu'elles ne soient possibles que sous un ___ __donné__ de ce concept."
+    answer: "type d'explication"
+    alt: []
+  - id: kant-crp-espace-p8-10
+    sentence: "Hall nomme ___ l'argument qui part de connaissances accordées pour remonter à __ce sans quoi elles seraient impossibles__."
+    answer: "régressif"
+    alt: []
+- id: kant-crp-espace-p9
+  title: "La géométrie exige une intuition"
+  notes: |-
+    **La géométrie dit quelque chose de neuf sur l'espace, et le dit a priori :** {coral}**la représentation de l'espace doit donc être une intuition**{/coral}.
+
+    ? Synthétique : se dit d'un jugement dont le prédicat n'est pas contenu dans le concept du sujet ; un jugement {red}analytique{/red} ne fait que déplier ce concept.
+
+    **Pourquoi « et cependant » ?** Les deux caractères semblent s'exclure : on attend que {pink}ce qui étend le savoir vienne de l'expérience{/pink}, et que ce qui est a priori ne fasse qu'analyser. La géométrie fait les deux, et c'est le problème.
+
+    **Pourquoi poser la question à rebours ?** « Que doit donc être la représentation… ? » : on part de la science comme d'un fait, pour remonter à sa condition.
+
+    **Pourquoi pas un concept ?** Un simple concept ne donne que ce qu'il contient. Or la géométrie le dépasse. L'exemple de l'{sky}Introduction, V{/sky} : {yellow}le concept de ce qui est droit ne contient aucune grandeur, seulement une qualité{/yellow} ; « le plus court » s'y ajoute, et seule l'intuition permet de les joindre.
+
+    **Pourquoi « originairement » ?** Nous formons des concepts géométriques, mais le premier accès à l'espace doit être une intuition.
+
+    ! Synthétique ne veut pas dire empirique : toute la difficulté de la *Critique* est qu'il existe des jugements synthétiques a priori.
+  passage:
+    label: "§3"
+    part: "§ 3, la possibilité de la géométrie"
+    text: "La géométrie est une science qui détermine synthétiquement et cependant a priori les propriétés de l'espace. Que doit donc être la représentation de l'espace pour qu'une telle connaissance en soit possible ? Il faut qu'il soit originairement une intuition ; car à partir d'un simple concept ne se peuvent tirer des propositions qui dépassent le concept – ce qui se produit pourtant en géométrie (Introduction, V)."
+  points:
+  - id: kant-crp-espace-p9-1
+    fragment: "1/2"
+    sentence: "« La géométrie est une science qui détermine ___ les propriétés de l'espace. »"
+    answer: "synthétiquement et cependant a priori"
+    alt: []
+  - id: kant-crp-espace-p9-2
+    fragment: "1/2"
+    sentence: "« ___. »"
+    answer: "La géométrie est une science qui détermine synthétiquement et cependant a priori les propriétés de l'espace"
+    alt: []
+  - id: kant-crp-espace-p9-3
+    fragment: "2/2"
+    sentence: "« Que doit donc être la représentation de l'espace pour qu'une telle connaissance en soit possible ? Il faut qu'il soit originairement une intuition ; car ___ ne se peuvent tirer des propositions qui dépassent le concept – ce qui se produit pourtant en géométrie (Introduction, V). »"
+    answer: "à partir d'un simple concept"
+    alt: []
+  - id: kant-crp-espace-p9-4
+    fragment: "2/2"
+    sentence: "« Que doit donc être la représentation de l'espace pour qu'une telle connaissance en soit possible ? Il faut qu'il soit ___ ; car à partir d'un simple concept ne se peuvent tirer des propositions qui dépassent le concept – ce qui se produit pourtant en géométrie (Introduction, V). »"
+    answer: "originairement une intuition"
+    alt: []
+  - id: kant-crp-espace-p9-5
+    fragment: "2/2"
+    sentence: "« Que doit donc être la représentation de l'espace pour qu'une telle connaissance en soit possible ? Il faut qu'il soit originairement une intuition ; car à partir d'un simple concept ne se peuvent tirer ___ – ce qui se produit pourtant en géométrie (Introduction, V). »"
+    answer: "des propositions qui dépassent le concept"
+    alt: []
+  - id: kant-crp-espace-p9-6
+    fragment: "2/2"
+    sentence: "« Que doit donc être la représentation de l'espace pour qu'une telle connaissance en soit possible ? ___ ; car ___ – ce qui se produit pourtant en géométrie (Introduction, V). »"
+    answer: "Il faut qu'il soit originairement une intuition ; à partir d'un simple concept ne se peuvent tirer des propositions qui dépassent le concept"
+    alt: []
+  - id: kant-crp-espace-p9-7
+    sentence: "La **géométrie** détermine les propriétés de l'espace ___ et cependant __a priori__."
+    answer: "synthétiquement"
+    alt: []
+  - id: kant-crp-espace-p9-8
+    sentence: "Un jugement est **synthétique** quand le prédicat n'est pas ___ dans le concept du sujet."
+    answer: "contenu"
+    alt: []
+  - id: kant-crp-espace-p9-9
+    sentence: "Un jugement dont le __prédicat__ n'est pas contenu dans le concept du sujet est dit ___."
+    answer: "synthétique"
+    alt: []
+  - id: kant-crp-espace-p9-10
+    sentence: "Un jugement **analytique** ne fait que ___ le concept du sujet."
+    answer: "déplier"
+    alt: []
+  - id: kant-crp-espace-p9-11
+    sentence: "La représentation de l'espace doit être une **intuition**, car d'un simple ___ on ne tire pas de propositions qui le dépassent."
+    answer: "concept"
+    alt: []
+  - id: kant-crp-espace-p9-12
+    sentence: "*Critique de la raison pure*, Introduction, V : « Que la ___ soit, entre deux points, la plus courte, c'est une proposition synthétique. »"
+    answer: "ligne droite"
+    alt: []
+  - id: kant-crp-espace-p9-13
+    sentence: "*Critique de la raison pure*, Introduction, V : « Que la ligne droite soit, entre deux points, la plus courte, c'est une proposition ___. »"
+    answer: "synthétique"
+    alt: []
+  - id: kant-crp-espace-p9-14
+    sentence: "*Critique de la raison pure*, Introduction, V : « Car mon concept de ce qui est droit ne contient aucune détermination de ___, mais seulement une __qualité__. »"
+    answer: "grandeur"
+    alt: []
+- id: kant-crp-espace-p9b
+  title: "La géométrie exige une intuition pure"
+  notes: |-
+    **Cette intuition ne peut venir de l'expérience :** {coral}**la nécessité des propositions géométriques l'interdit**{/coral}.
+
+    **Pourquoi « cela dit » ?** Prouver qu'il faut une intuition ne suffit pas : une intuition peut être {red}empirique{/red}, comme {yellow}celle d'un triangle dessiné{/yellow}.
+
+    **Pourquoi « avant toute perception d'un objet » ?** C'est la définition ici de l'a priori de l'intuition : elle doit être disponible sans qu'un objet nous ait affectés.
+
+    **Pourquoi la nécessité décide-t-elle ?** L'expérience montre ce qui est, {red}__jamais ce qui ne peut être autrement__{/red}. {yellow}« L'espace n'a que trois dimensions »{/yellow} s'affirme avec la conscience de sa nécessité : ce n'est ni un constat, ni la conclusion d'une série de constats.
+
+    **Pourquoi « ni se trouver conclues à partir de tels jugements » ?** Pour fermer l'échappatoire de {amber}__l'induction__{/amber} : accumuler les cas ne produit pas la nécessité. L'{sky}Introduction, II{/sky} fait de la nécessité et de l'universalité rigoureuse les deux marques de l'a priori.
+
+    ! L'argument suppose que la géométrie est bien nécessaire et qu'elle porte sur l'espace où sont les choses : les géométries non euclidiennes rouvriront la question, que {sky}Hall{/sky} laisse de côté comme critique externe.
+  passage:
+    label: "§3"
+    part: "§ 3, la possibilité de la géométrie"
+    text: "Cela dit, cette intuition doit nécessairement se rencontrer en nous a priori, c'est-à-dire avant toute perception d'un objet : il faut par conséquent qu'elle soit intuition pure, et non pas empirique. Car les propositions géométriques sont toutes apodictiques, c'est-à-dire qu'y est adjointe la conscience de leur nécessité, comme c'est le cas par exemple pour celle selon laquelle l'espace n'a que trois dimensions ; mais de semblables propositions ne peuvent être des jugements empiriques ou d'expérience, ni se trouver conclues à partir de tels jugements (Introduction, II)."
+  points:
+  - id: kant-crp-espace-p9b-1
+    fragment: "1/2"
+    sentence: "« Cela dit, cette intuition doit nécessairement se rencontrer en nous a priori, c'est-à-dire ___ : il faut par conséquent qu'elle soit intuition pure, et non pas empirique. »"
+    answer: "avant toute perception d'un objet"
+    alt: []
+  - id: kant-crp-espace-p9b-2
+    fragment: "1/2"
+    sentence: "« Cela dit, cette intuition doit nécessairement se rencontrer en nous a priori, c'est-à-dire avant toute perception d'un objet : il faut par conséquent qu'elle soit ___. »"
+    answer: "intuition pure, et non pas empirique"
+    alt: []
+  - id: kant-crp-espace-p9b-3
+    fragment: "1/2"
+    sentence: "« Cela dit, ___, c'est-à-dire avant toute perception d'un objet : il faut par conséquent qu'elle soit intuition pure, et non pas empirique. »"
+    answer: "cette intuition doit nécessairement se rencontrer en nous a priori"
+    alt: []
+  - id: kant-crp-espace-p9b-4
+    fragment: "2/2"
+    sentence: "« Car les propositions géométriques sont toutes ___, c'est-à-dire qu'y est adjointe la conscience de leur nécessité, comme c'est le cas par exemple pour celle selon laquelle l'espace n'a que trois dimensions ; mais de semblables propositions ne peuvent être des jugements empiriques ou d'expérience, ni se trouver conclues à partir de tels jugements (Introduction, II). »"
+    answer: "apodictiques"
+    alt: []
+  - id: kant-crp-espace-p9b-5
+    fragment: "2/2"
+    sentence: "« Car les propositions géométriques sont toutes apodictiques, c'est-à-dire qu'y est adjointe ___, comme c'est le cas par exemple pour celle selon laquelle l'espace n'a que trois dimensions ; mais de semblables propositions ne peuvent être des jugements empiriques ou d'expérience, ni se trouver conclues à partir de tels jugements (Introduction, II). »"
+    answer: "la conscience de leur nécessité"
+    alt: []
+  - id: kant-crp-espace-p9b-6
+    fragment: "2/2"
+    sentence: "« Car les propositions géométriques sont toutes apodictiques, c'est-à-dire qu'y est adjointe la conscience de leur nécessité, comme c'est le cas par exemple pour celle selon laquelle ___ ; mais de semblables propositions ne peuvent être des jugements empiriques ou d'expérience, ni se trouver conclues à partir de tels jugements (Introduction, II). »"
+    answer: "l'espace n'a que trois dimensions"
+    alt: []
+  - id: kant-crp-espace-p9b-7
+    fragment: "2/2"
+    sentence: "« Car les propositions géométriques sont toutes apodictiques, c'est-à-dire qu'y est adjointe la conscience de leur nécessité, comme c'est le cas par exemple pour celle selon laquelle l'espace n'a que trois dimensions ; mais de semblables propositions ne peuvent être des jugements empiriques ou d'expérience, ___ (Introduction, II). »"
+    answer: "ni se trouver conclues à partir de tels jugements"
+    alt: []
+  - id: kant-crp-espace-p9b-8
+    sentence: "L'intuition qu'exige la géométrie doit être **pure** : elle se rencontre en nous avant toute ___ d'un objet."
+    answer: "perception"
+    alt: []
+  - id: kant-crp-espace-p9b-9
+    sentence: "La raison : les propositions géométriques sont **apodictiques**, accompagnées de la conscience de leur ___."
+    answer: "nécessité"
+    alt: []
+  - id: kant-crp-espace-p9b-10
+    sentence: "Les propositions géométriques sont ___ : elles s'accompagnent de la __conscience de leur nécessité__."
+    answer: "apodictiques"
+    alt: []
+  - id: kant-crp-espace-p9b-11
+    sentence: "L'exemple d'une proposition apodictique est que l'espace n'a que ___ **dimensions**."
+    answer: "trois"
+    alt: []
+  - id: kant-crp-espace-p9b-12
+    sentence: "Elles ne peuvent pas non plus être **conclues** de jugements d'expérience, ce qui ferme l'échappatoire de ___."
+    answer: "l'induction"
+    alt: []
+  - id: kant-crp-espace-p9b-13
+    sentence: "Dans l'Introduction, II, les deux marques de l'a priori sont la ___ et l'__universalité rigoureuse__."
+    answer: "nécessité"
+    alt: []
+- id: kant-crp-espace-p10
+  title: "Une intuition qui précède les objets : la forme du sens externe"
+  notes: |-
+    **Une intuition peut précéder les objets** {green}**si elle est la forme selon laquelle le sujet en est affecté**{/green}.
+
+    ? Forme du sens externe : la propriété du sujet qui fixe la manière dont il reçoit tout objet extérieur, avant qu'aucun ne lui soit donné.
+
+    **D'où vient la difficulté ?** Une intuition donne un objet ; une intuition {amber}__externe qui précède les objets__{/amber} semble donc contradictoire : qu'y aurait-il à intuitionner ?
+
+    **Pourquoi « uniquement » ?** Si l'intuition venait des objets, elle {red}__les suivrait__{/red}. Il ne reste qu'une place : dans le sujet. {yellow}Qui porte des lunettes bleues sait d'avance que tout lui paraîtra bleu{/yellow}, image à ne pas pousser : les lunettes s'ôtent, la forme de la sensibilité non.
+
+    **Pourquoi « formelle » ?** Le sujet n'apporte pas {red}la matière{/red}, la sensation, qui vient de l'affection ; il apporte {green}__l'ordre dans lequel elle se présente__{/green}.
+
+    **Pourquoi la conclusion « forme du sens externe en général » ?** « En général » : non tel organe ni tel individu, mais toute réceptivité faite comme la nôtre.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | Si les propositions géométriques ne se forment pas par la seule analyse des concepts, elles sont synthétiques. | prémisse |
+    | 2 | Elles ne se forment pas par la seule analyse des concepts. | prémisse |
+    | 3 | Les propositions géométriques sont synthétiques. | 1 et 2, modus ponens |
+    | 4 | Si elles sont synthétiques, elles se forment par une intuition a posteriori ou a priori de l'espace. | prémisse |
+    | 5 | Elles se forment par une intuition a posteriori ou a priori de l'espace. | 3 et 4, modus ponens |
+    | 6 | Si elles se forment par une intuition a posteriori, elles sont contingentes. | prémisse |
+    | 7 | Les propositions géométriques sont nécessaires. | prémisse |
+    | 8 | Elles ne se forment pas par une intuition a posteriori. | 6 et 7, modus tollens |
+    | 9 | Elles se forment par une intuition a priori de l'espace. | 5 et 8, syllogisme disjonctif |
+
+    ! La reconstruction s'arrête à l'intuition a priori ; le texte fait un pas de plus et la place dans le sujet.
+  passage:
+    label: "§3"
+    part: "§ 3, la possibilité de la géométrie"
+    text: "Or, comment peut-il exister dans l'esprit une intuition externe qui précède les objets eux-mêmes et en laquelle le concept de ceux-ci peut être déterminé a priori ? À l'évidence uniquement dans la mesure où elle réside dans le sujet en constituant la propriété formelle que celui-ci possède d'être affecté par des objets et d'en recevoir ainsi une représentation immédiate, c'est-à-dire une intuition, donc uniquement en tant qu'elle constitue la forme du sens externe en général."
+  tables:
+  - table: etape-proposition-d-ou-elle-vient
+    exercises:
+    - {kind: bank, column: "Proposition"}
+    - {kind: cell, column: "Proposition"}
+  points:
+  - id: kant-crp-espace-p10-1
+    fragment: "1/2"
+    sentence: "« Or, comment peut-il exister dans l'esprit une intuition externe qui précède les objets eux-mêmes et en laquelle le concept de ceux-ci peut être ___ ? »"
+    answer: "déterminé a priori"
+    alt: []
+  - id: kant-crp-espace-p10-2
+    fragment: "1/2"
+    sentence: "« Or, comment peut-il exister dans l'esprit ___ et en laquelle le concept de ceux-ci peut être déterminé a priori ? »"
+    answer: "une intuition externe qui précède les objets eux-mêmes"
+    alt: []
+  - id: kant-crp-espace-p10-3
+    fragment: "2/2"
+    sentence: "« À l'évidence uniquement dans la mesure où elle réside dans le sujet en constituant ___ que celui-ci possède d'être affecté par des objets et d'en recevoir ainsi une représentation immédiate, c'est-à-dire une intuition, donc uniquement en tant qu'elle constitue la forme du sens externe en général. »"
+    answer: "la propriété formelle"
+    alt: []
+  - id: kant-crp-espace-p10-4
+    fragment: "2/2"
+    sentence: "« À l'évidence uniquement dans la mesure où ___ en constituant la propriété formelle que celui-ci possède d'être affecté par des objets et d'en recevoir ainsi une représentation immédiate, c'est-à-dire une intuition, donc uniquement en tant qu'elle constitue la forme du sens externe en général. »"
+    answer: "elle réside dans le sujet"
+    alt: []
+  - id: kant-crp-espace-p10-5
+    fragment: "2/2"
+    sentence: "« À l'évidence uniquement dans la mesure où elle réside dans le sujet en constituant la propriété formelle que celui-ci possède d'être affecté par des objets et d'en recevoir ainsi une représentation immédiate, c'est-à-dire une intuition, donc uniquement en tant qu'elle constitue ___. »"
+    answer: "la forme du sens externe en général"
+    alt: []
+  - id: kant-crp-espace-p10-6
+    fragment: "2/2"
+    sentence: "« À l'évidence uniquement dans la mesure où elle réside dans le sujet en constituant la propriété formelle que celui-ci possède d'être affecté par des objets et d'en recevoir ainsi une représentation immédiate, c'est-à-dire une intuition, donc ___. »"
+    answer: "uniquement en tant qu'elle constitue la forme du sens externe en général"
+    alt: []
+  - id: kant-crp-espace-p10-7
+    fragment: "2/2"
+    sentence: "« À l'évidence uniquement dans la mesure où elle réside dans le sujet en constituant ___ et d'en recevoir ainsi une représentation immédiate, c'est-à-dire une intuition, donc uniquement en tant qu'elle constitue la forme du sens externe en général. »"
+    answer: "la propriété formelle que celui-ci possède d'être affecté par des objets"
+    alt: []
+  - id: kant-crp-espace-p10-8
+    sentence: "La difficulté : comment une intuition ___ peut-elle **précéder les objets** eux-mêmes ?"
+    answer: "externe"
+    alt: []
+  - id: kant-crp-espace-p10-9
+    sentence: "Réponse : elle **réside** dans le ___, comme propriété formelle d'être affecté par des objets."
+    answer: "sujet"
+    alt: []
+  - id: kant-crp-espace-p10-10
+    sentence: "Une intuition qui précède les objets réside dans le sujet comme ___ d'être __affecté par des objets__."
+    answer: "propriété formelle"
+    alt: []
+  - id: kant-crp-espace-p10-11
+    sentence: "L'espace est la **forme** du ___ en général."
+    answer: "sens externe"
+    alt: []
+  - id: kant-crp-espace-p10-12
+    sentence: "Le sujet apporte non la matière, qui vient de la sensation, mais la ___ : __l'ordre__ dans lequel elle se présente."
+    answer: "forme"
+    alt: []
+  - id: kant-crp-espace-p10-13
+    sentence: "Dans la reconstruction, des propositions formées par une intuition **a posteriori** seraient ___."
+    answer: "contingentes"
+    alt: []
+  - id: kant-crp-espace-p10-14
+    sentence: "La reconstruction conclut par un ___ que la géométrie se forme par une intuition **a priori** de l'espace."
+    answer: "syllogisme disjonctif"
+    alt: []
+- id: kant-crp-espace-p10b
+  title: "La seule explication de la géométrie"
+  notes: |-
+    **La conclusion remplit la seconde condition :** {coral}**seule cette explication rend la géométrie compréhensible**{/coral}.
+
+    **Pourquoi « ainsi seule » ?** C'est la clause d'exclusivité annoncée : une théorie qui n'explique pas la géométrie est {red}__réfutée par là__{/red}.
+
+    **Pourquoi « quelque ressemblance avec le nôtre » ?** On peut accorder que l'espace est idéal, comme {sky}Leibniz{/sky}, ou qu'il précède les corps, comme {sky}Newton{/sky}, sans expliquer pour autant la géométrie.
+
+    | La théorie de l'espace | Pourquoi la géométrie reste inexpliquée |
+    | une chose en soi connue a posteriori | ses propositions ne seraient pas nécessaires |
+    | des rapports entre des choses en soi, connus a posteriori | ses propositions ne seraient pas nécessaires |
+    | une forme de notre intuition | elle est expliquée : synthétique et nécessaire |
+
+    **Quel bénéfice pour l'argumentation ?** {sky}Hall{/sky} le relève : même si les arguments métaphysiques contre {sky}Newton{/sky} et {sky}Leibniz{/sky} échouaient, __l'exposition transcendantale donnerait une raison indépendante de rejeter leurs vues__.
+
+    ! Elle ne vaut toutefois que pour qui admet que la géométrie est synthétique et nécessaire.
+  passage:
+    label: "§3"
+    part: "§ 3, la possibilité de la géométrie"
+    text: "Ainsi seule notre explication rend-elle compréhensible la possibilité de la géométrie comme connaissance synthétique a priori. Tout type d'explication qui ne procure pas cette compréhension, quand bien même il pourrait avoir en apparence quelque ressemblance avec le nôtre, peut de la façon la plus assurée qui soit en être distingué par référence à cette caractéristique."
+  tables:
+  - table: la-theorie-de-l-espace-pourquoi-la-geometrie-reste-inexpliqu
+    exercises:
+    - {kind: bank, column: "Pourquoi la géométrie reste inexpliquée"}
+    - {kind: cell, column: "Pourquoi la géométrie reste inexpliquée"}
+  points:
+  - id: kant-crp-espace-p10b-1
+    fragment: "1/2"
+    sentence: "« Ainsi ___ rend-elle compréhensible la possibilité de la géométrie comme connaissance synthétique a priori. »"
+    answer: "seule notre explication"
+    alt: []
+  - id: kant-crp-espace-p10b-2
+    fragment: "1/2"
+    sentence: "« Ainsi seule notre explication rend-elle compréhensible la possibilité de la géométrie comme ___. »"
+    answer: "connaissance synthétique a priori"
+    alt: []
+  - id: kant-crp-espace-p10b-3
+    fragment: "1/2"
+    sentence: "« Ainsi seule notre explication rend-elle compréhensible ___. »"
+    answer: "la possibilité de la géométrie comme connaissance synthétique a priori"
+    alt: []
+  - id: kant-crp-espace-p10b-4
+    fragment: "2/2"
+    sentence: "« Tout type d'explication qui ne procure pas cette compréhension, quand bien même il pourrait avoir en apparence ___, peut de la façon la plus assurée qui soit en être distingué par référence à cette caractéristique. »"
+    answer: "quelque ressemblance avec le nôtre"
+    alt: []
+  - id: kant-crp-espace-p10b-5
+    fragment: "2/2"
+    sentence: "« Tout type d'explication ___, quand bien même il pourrait avoir en apparence quelque ressemblance avec le nôtre, peut de la façon la plus assurée qui soit en être distingué par référence à cette caractéristique. »"
+    answer: "qui ne procure pas cette compréhension"
+    alt: []
+  - id: kant-crp-espace-p10b-6
+    sentence: "Seule l'explication par la forme du sens externe rend compréhensible la **géométrie** comme connaissance ___."
+    answer: "synthétique a priori"
+    alt: []
+  - id: kant-crp-espace-p10b-7
+    sentence: "La clause d'**exclusivité** : toute explication qui ne procure pas cette compréhension se distingue de la bonne ___."
+    answer: "par référence à cette caractéristique"
+    alt: []
+  - id: kant-crp-espace-p10b-8
+    sentence: "Une théorie qui ferait de l'espace une chose connue **a posteriori** ne rendrait pas les propositions géométriques ___."
+    answer: "nécessaires"
+    alt: []
+  - id: kant-crp-espace-p10b-9
+    sentence: "Selon Hall, l'exposition transcendantale fournit contre Newton et Leibniz une raison ___ des __arguments métaphysiques__."
+    answer: "indépendante"
+    alt: []
+- id: kant-crp-espace-o1
+  title: "Prolongement : ce qui reste ouvert, l'alternative négligée"
+  notes: |-
+    **Le texte suivant tire la conséquence :** {teal}« {/teal}L'espace {teal}ne représente nulle propriété de quelconques choses en soi{/teal}, ni ces choses {teal}dans la relation qu'elles entretiennent les unes avec les autres{/teal}{teal}… »{/teal} (§ 3, « Conséquences »). Les deux adversaires sont visés à la fois : {red}la propriété{/red} et {red}le rapport{/red} en soi.
+
+    **L'objection de** {sky}**Trendelenburg**{/sky}, dite de {violet}l'alternative négligée{/violet} : l'espace ne pourrait-il être {pink}__à la fois forme de notre intuition et réel en soi__{/pink} ? Prouver le premier n'exclut pas de soi le second.
+
+    **Ce que les arguments atteignent sûrement** : {sky}Hall{/sky} sépare l'épistémologie de l'espace de sa métaphysique. Les deux premiers arguments ruinent l'idée que {green}__nous connaîtrions l'espace en le tirant de l'expérience__{/green} ; ils ne disent pas encore ce que les choses sont hors de cette connaissance.
+
+    | Position sur l'alternative | Ce qu'elle soutient |
+    | rejet | Kant a le droit de nier que l'espace soit réel en soi. |
+    | agnosticisme | Kant a seulement le droit de dire qu'on ne peut pas le savoir. |
+
+    **La réponse que propose** {sky}**Hall**{/sky} : l'agnosticisme suppose qu'on puisse au moins penser sans contradiction un espace réel en soi. Or tous nos concepts d'espace dérivent de {coral}__l'intuition a priori__{/coral} : pouvons-nous concevoir {yellow}le livre que nous tenons existant hors de tout espace{/yellow}, ou un « espace » qui ne serait plus le nôtre ? Il reconnaît qu'__inconcevable pour nous n'est pas forcément impossible__, mais juge que le seul point de vue qui compte ici est le point de vue humain.
+
+    ! Ne pas présenter la question comme réglée : le texte des §§ 2-3 ne nomme pas cette alternative.
+  passage:
+    label: "Prolongement"
+  tables:
+  - table: position-sur-l-alternative-ce-qu-elle-soutient
+    exercises:
+    - {kind: bank, column: "Ce qu'elle soutient"}
+    - {kind: cell, column: "Ce qu'elle soutient"}
+  points:
+  - id: kant-crp-espace-o1-1
+    sentence: "*Critique de la raison pure*, § 3, « Conséquences » : « L'espace ne représente nulle ___ de quelconques choses en soi, ni ces choses dans la relation qu'elles entretiennent les unes avec les autres… »"
+    answer: "propriété"
+    alt: []
+  - id: kant-crp-espace-o1-2
+    sentence: "*Critique de la raison pure*, § 3, « Conséquences » : « L'espace ne représente nulle propriété de quelconques ___, ni ces choses dans la relation qu'elles entretiennent les unes avec les autres… »"
+    answer: "choses en soi"
+    alt: []
+  - id: kant-crp-espace-o1-3
+    sentence: "*Critique de la raison pure*, § 3, « Conséquences » : « L'espace ne représente nulle propriété de quelconques choses en soi, ni ces choses ___… »"
+    answer: "dans la relation qu'elles entretiennent les unes avec les autres"
+    alt: []
+  - id: kant-crp-espace-o1-4
+    sentence: "L'objection de **l'alternative négligée** est due à ___."
+    answer: "Trendelenburg"
+    alt: []
+  - id: kant-crp-espace-o1-5
+    sentence: "Trendelenburg reproche à Kant une ___ au sujet de l'espace."
+    answer: "alternative négligée"
+    alt: []
+  - id: kant-crp-espace-o1-6
+    sentence: "Selon cette objection, l'espace pourrait être **à la fois** forme de notre intuition et ___."
+    answer: "réel en soi"
+    alt: []
+  - id: kant-crp-espace-o1-7
+    sentence: "Hall distingue l'___ de l'espace, que les premiers arguments atteignent, de sa __métaphysique__."
+    answer: "épistémologie"
+    alt: []
+  - id: kant-crp-espace-o1-8
+    sentence: "Deux positions sur l'alternative : **rejeter** la réalité de l'espace en soi, ou rester seulement ___."
+    answer: "agnostique"
+    alt: []
+  - id: kant-crp-espace-o1-9
+    sentence: "Hall répond à l'agnosticisme que tous nos concepts d'espace dérivent de l'___, de sorte qu'un espace réel en soi n'est peut-être pas __pensable pour nous__."
+    answer: "intuition a priori"
+    alt: []
+- id: kant-crp-espace-o2
+  title: "Prolongement : la main et son image dans le miroir"
+  notes: |-
+    **Hors de la** *Critique*, **les** {sky}*Prolégomènes*{/sky} **(§ 13) donnent un argument contre** {sky}**Leibniz**{/sky} **: les objets symétriques non superposables.**
+
+    ? Objets symétriques non superposables : objets dont toutes les propriétés internes concordent, et qui pourtant ne peuvent être mis à la place l'un de l'autre.
+
+    **L'exemple** : {yellow}une main droite et son image dans le miroir, qui est une main gauche{/yellow}. Chaque partie, chaque distance entre les parties se retrouve ; et le gant de l'une ne va pas à l'autre. {sky}Kant{/sky} prend aussi {yellow}deux triangles sphériques{/yellow} sur des hémisphères opposés, ayant pour base commune un arc de l'équateur.
+
+    **Pourquoi cela atteint-il** {sky}**Leibniz**{/sky} **?** Pour lui, l'entendement connaît les choses telles qu'elles sont par {violet}leurs concepts complets{/violet}. Deux objets de même concept complet {red}__devraient être substituables__{/red} ; ils ne le sont pas.
+
+    **La solution** : ces objets sont des {green}**phénomènes**{/green}, donnés dans une intuition ; leur différence tient à {coral}__leur rapport extérieur à l'espace entier__{/coral}, qui précède ses parties.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | Ces objets sont représentés tels qu'ils sont en soi ou tels qu'ils apparaissent dans l'intuition empirique. | prémisse |
+    | 2 | S'ils le sont tels qu'ils sont en soi, une différence entre leurs concepts complets doit rendre compte de leur non-superposition. | prémisse |
+    | 3 | Aucune différence entre leurs concepts complets n'en rend compte. | prémisse |
+    | 4 | Ils ne sont pas représentés tels qu'ils sont en soi. | 2 et 3, modus tollens |
+    | 5 | Ils sont représentés tels qu'ils apparaissent dans l'intuition empirique. | 1 et 4, syllogisme disjonctif |
+    | 6 | S'il en est ainsi, leur représentation suppose l'espace comme forme a priori de l'intuition empirique. | prémisse |
+    | 7 | Leur représentation suppose l'espace comme forme a priori de l'intuition empirique. | 5 et 6, modus ponens |
+    | 8 | Si elle le suppose, la différence de leurs rapports extérieurs dans l'espace rend compte de leur non-superposition. | prémisse |
+    | 9 | La différence de leurs rapports extérieurs dans l'espace rend compte de leur non-superposition. | 7 et 8, modus ponens |
+
+    **Le dilemme qui en résulte pour qui construit l'espace à partir de rapports** : s'ils sont spatiaux, __il suppose ce qu'il construit__ ; s'ils ne le sont pas, __comment en tirer la différence de la gauche et de la droite__ ?
+
+    ! Cet argument n'est pas dans les §§ 2-3 : ne pas le citer comme l'un des quatre arguments de l'exposition métaphysique.
+  passage:
+    label: "Prolongement"
+  tables:
+  - table: etape-proposition-d-ou-elle-vient
+    exercises:
+    - {kind: bank, column: "Proposition"}
+    - {kind: cell, column: "Proposition"}
+  points:
+  - id: kant-crp-espace-o2-1
+    sentence: "L'argument des objets **symétriques non superposables** se trouve dans les ___, § ___."
+    answer: "*Prolégomènes* ; 13"
+    alt: []
+  - id: kant-crp-espace-o2-2
+    sentence: "Des objets symétriques non superposables ont les mêmes propriétés ___, et ne peuvent pourtant être __mis à la place__ l'un de l'autre."
+    answer: "internes"
+    alt: []
+  - id: kant-crp-espace-o2-3
+    sentence: "L'exemple familier : une ___ droite et son image dans le ___."
+    answer: "main ; miroir"
+    alt: []
+  - id: kant-crp-espace-o2-4
+    sentence: "L'exemple géométrique : deux ___ sur des hémisphères opposés, ayant pour base commune un arc de l'équateur."
+    answer: "triangles sphériques"
+    alt: []
+  - id: kant-crp-espace-o2-5
+    sentence: "L'argument vise **Leibniz**, pour qui l'entendement connaît les choses par leurs ___."
+    answer: "concepts complets"
+    alt: []
+  - id: kant-crp-espace-o2-6
+    sentence: "La différence entre la gauche et la droite tient au rapport **extérieur** des objets à ___."
+    answer: "l'espace entier"
+    alt: []
+  - id: kant-crp-espace-o2-7
+    sentence: "Les deux mains ne sont donc pas des choses en soi, mais des ___ donnés dans __une intuition__."
+    answer: "phénomènes"
+    alt: []
+  - id: kant-crp-espace-o2-8
+    sentence: "Le **dilemme** : si les rapports dont on tire l'espace sont spatiaux, on ___ ce qu'on construit ; sinon, la différence de la gauche et de la droite reste inexplicable."
+    answer: "suppose"
+    alt: []
