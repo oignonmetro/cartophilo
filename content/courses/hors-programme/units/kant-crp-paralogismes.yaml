@@ -1,0 +1,634 @@
+# Unité de texte (voir content/textes.md) : Kant, Critique de la raison pure,
+# des paralogismes de la raison pure, édition A, trad. A. Renaut (GF-Flammarion),
+# en six fragments au plus : syllogisme 1 (A348) ; critique du premier et
+# syllogisme 2 (A350-351) ; syllogisme 3 (A361) ; syllogisme 4 (A366-367) ;
+# diagnostic d'ensemble (A402-403). Texte relevé dans le PDF de l'utilisateur.
+# Commentaire : B. Hall, The Arguments of Kant's Critique of Pure Reason (2011).
+# Critiques des paralogismes 2 à 4 résumées en prolongement. Citations 20-30 %.
+
+id: kant-crp-paralogismes
+title: "Kant : les paralogismes de la raison pure"
+subtitle: "*Critique de la raison pure*, Dialectique transcendantale, des paralogismes de la raison pure (1781)"
+icon: page
+color: blue
+group: "Kant : textes de la Critique de la raison pure"
+depth: normale
+lessons:
+- id: kant-crp-paralogismes-i1
+  title: "Les paralogismes : l'âme connue sans expérience ?"
+  notes: |-
+    **Le chapitre examine** {amber}**quatre syllogismes par lesquels la psychologie rationnelle croit connaître l'âme à partir du seul « je pense »**{/amber}. Le texte est donné dans la traduction d'{sky}Alain Renaut{/sky}, selon l'édition de {red}1781{/red}, en fragments : les quatre syllogismes, la critique du premier et le diagnostic d'ensemble.
+
+    **Quelle place dans la Critique ?** Après l'Analytique, qui borne les catégories à l'expérience, la Dialectique montre la raison franchissant la borne. Les paralogismes ouvrent ce procès par l'idée d'{green}âme{/green} ; viendront celle de monde, dans les antinomies, et celle de {sky}Dieu{/sky}. L'enjeu est l'{amber}__immortalité__{/amber}, que cette science prétendait démontrer.
+
+    ? Psychologie rationnelle : prétendue science a priori de l'âme, dont le « je pense » est l'unique texte.
+
+    | Lieu | Ce qui s'y joue |
+    | A348, premier syllogisme | L'âme serait **substance**. |
+    | A350-351, sa critique | Le **sujet logique** est pris pour un sujet réel. |
+    | A351 et A361, deuxième et troisième | L'âme serait **simple**, puis une **personne**. |
+    | A366-367, quatrième | L'existence des objets extérieurs serait **douteuse**. |
+    | A402-403, le diagnostic | Un **sophisme** par l'ambiguïté du moyen terme. |
+
+    ! La proposition « je pense » est prise en un sens problématique : on demande ce qui suit d'elle, non si elle perçoit une existence, comme le cogito de Descartes.
+  tables:
+  - table: lieu-ce-qui-s-y-joue
+    exercises:
+    - {kind: order, column: Lieu}
+    - {kind: bank, column: Lieu}
+  passage:
+    label: "Introduction"
+  points:
+  - id: kant-crp-paralogismes-i1-1
+    sentence: "La **psychologie rationnelle** prétend connaître a priori l'âme à partir du seul « je ___ »."
+    answer: "pense"
+    alt: []
+  - id: kant-crp-paralogismes-i1-2
+    sentence: "Les paralogismes sont donnés ici dans l'édition de ___."
+    answer: "1781"
+    alt: []
+  - id: kant-crp-paralogismes-i1-3
+    sentence: "Les trois idées de la Dialectique sont l'âme, le monde et ___."
+    answer: "Dieu"
+    alt: []
+  - id: kant-crp-paralogismes-i1-e1
+    sentence: "L'enjeu des paralogismes est l'___, que la psychologie rationnelle prétendait démontrer."
+    answer: "immortalité"
+    alt: []
+- id: kant-crp-paralogismes-i2
+  title: "Prolongement : la forme d'un paralogisme"
+  notes: |-
+    **Un paralogisme est un syllogisme faux par sa forme,** {coral}**où un même mot est pris en deux sens**{/coral} ; sa source est pourtant dans la nature de la raison.
+
+    **Pourquoi la raison y tombe-t-elle ?** Elle a pour maxime légitime de chercher la condition de tout conditionné ; elle suppose aussitôt que {violet}l'inconditionné est donné{/violet}. Pour la conscience de soi, ce serait une âme immatérielle, observe {sky}Hall{/sky}.
+
+    **Quel exemple d'équivoque ?** {yellow}Toute banque est un établissement financier ; certains pêchent depuis des bancs{/yellow} : en anglais, {sky}Hall{/sky} joue sur le mot « bank », la banque et la berge.
+
+    | Dans le paralogisme | Sens du concept |
+    | majeure | logique, dans une proposition analytique |
+    | conclusion | réel, dans une proposition synthétique |
+
+    **À quoi correspondent les quatre ?** Aux titres des catégories : substance pour la {amber}__relation__{/amber}, simplicité pour la qualité, personnalité pour la quantité, idéalité pour la modalité.
+
+    ? Paralogisme transcendantal : syllogisme dont la fausseté tient à la forme et le principe à la raison elle-même.
+
+    ! Les prémisses peuvent être vraies : c'est le lien entre elles qui manque.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-paralogismes-i2-1
+    sentence: "Un **paralogisme transcendantal** est un syllogisme faux par sa ___."
+    answer: "forme"
+    alt: []
+  - id: kant-crp-paralogismes-i2-2
+    sentence: "Dans la majeure le concept a un sens logique, dans la conclusion un sens ___."
+    answer: "réel"
+    alt: []
+  - id: kant-crp-paralogismes-i2-3
+    sentence: "La simplicité répond à la qualité, la personnalité à la ___."
+    answer: "quantité"
+    alt: []
+  - id: kant-crp-paralogismes-i2-e1
+    sentence: "Les quatre paralogismes suivent les titres des catégories, à commencer par la ___."
+    answer: "relation"
+    alt: []
+- id: kant-crp-paralogismes-t1
+  title: "Premier paralogisme : la substance"
+  notes: |-
+    **Ce qui n'est que sujet est substance ; or je suis le sujet absolu de mes jugements :** {coral}**donc, comme âme, je suis substance**{/coral}.
+
+    **Pourquoi commencer par la substance ?** Les autres en dépendent : de la substance pensante la psychologie tire l'immatérialité, de sa simplicité l'incorruptibilité, de son identité la personnalité, et de là {amber}__l'immortalité__{/amber}. La critique devra frapper ici d'abord.
+
+    **D'où vient la majeure ?** De la définition d'{sky}Aristote{/sky}, rappelle {sky}Hall{/sky} : ce qui reçoit des prédicats et {green}n'est prédicat de rien{/green}.
+
+    **Pourquoi la mineure semble-t-elle évidente ?** {yellow}Je pense qu'il pleut, je me souviens, je doute{/yellow} : tout cela se dit de moi, et moi de rien.
+
+    ! Aucune prémisse ne parle d'expérience : tout est tiré de la manière dont je me représente moi-même.
+  passage:
+    label: "Texte"
+    text: "{coral}Ce dont la représentation est le sujet absolu de nos jugements{/coral}, et par conséquent ne peut être utilisé comme détermination d'une autre chose, {coral}est substance{/coral}. En tant qu'être pensant, {violet}je suis le sujet absolu de tous mes jugements possibles{/violet}, et cette représentation de moi-même ne peut pas être utilisée comme {amber}prédicat{/amber} d'une quelconque autre chose. Donc, en tant qu'être pensant (âme), je suis substance."
+    part: "La substance"
+  points:
+  - id: kant-crp-paralogismes-t1-1
+    fragment: "1/3"
+    sentence: "« Ce dont la représentation est le sujet absolu de nos jugements, et par conséquent ne peut être utilisé comme détermination d'une autre chose, ___. »"
+    answer: "est substance"
+    alt: []
+  - id: kant-crp-paralogismes-t1-2
+    fragment: "1/3"
+    sentence: "« __Ce dont la représentation est__ ___, et par conséquent ne peut être utilisé comme détermination d'une autre chose, est substance. »"
+    answer: "le sujet absolu de nos jugements"
+    alt: []
+  - id: kant-crp-paralogismes-t1-3
+    fragment: "2/3"
+    sentence: "« En tant qu'être pensant, je suis le sujet absolu de tous mes jugements possibles, et cette représentation de moi-même __ne peut pas être utilisée__ ___ d'une quelconque autre chose. »"
+    answer: "comme prédicat"
+    alt: []
+  - id: kant-crp-paralogismes-t1-4
+    fragment: "2/3"
+    sentence: "« En tant qu'être pensant, __je suis le sujet absolu__ ___, et cette représentation de moi-même ne peut pas être utilisée comme prédicat d'une quelconque autre chose. »"
+    answer: "de tous mes jugements possibles"
+    alt: []
+  - id: kant-crp-paralogismes-t1-5
+    sentence: "La définition du sujet qui n'est prédicat de rien remonte à ___."
+    answer: "Aristote"
+    alt: []
+  - id: kant-crp-paralogismes-t1-6
+    sentence: "De la substance simple, la psychologie rationnelle tire l'___ de l'âme."
+    answer: "incorruptibilité"
+    alt: []
+  - id: kant-crp-paralogismes-t1-e1
+    sentence: "La critique doit frapper la substance d'abord, car les autres paralogismes en ___."
+    answer: "dépendent"
+    alt: []
+- id: kant-crp-paralogismes-t2
+  title: "Sujet logique et sujet réel"
+  notes: |-
+    **Le premier raisonnement fait passer** {coral}**le sujet logique de la pensée pour la connaissance d'un sujet réel, dont nous ne savons rien**{/coral}.
+
+    **Qu'est-ce qui précède et autorise ce verdict ?** {sky}Kant{/sky} a rappelé que la catégorie de substance ne désigne un objet que si une intuition lui est subsumée, et qu'on n'applique ce concept qu'à partir d'une {amber}__persistance__{/amber} donnée. Or aucune intuition du Moi ne demeure. La phrase suivante dira ce qu'on peut garder de la conclusion.
+
+    **Pourquoi le Moi revient-il toujours sans être permanent ?** {green}Réapparaître dans chaque pensée{/green} n'est pas {green}se montrer comme un substrat stable{/green} sous elles.
+
+    | Sujet | Ce que nous en avons |
+    | logique | la conscience qui accompagne les pensées |
+    | réel | aucune intuition, aucune connaissance |
+
+    ? Sujet réel de l'inhérence : chose subsistante en laquelle des propriétés résideraient.
+
+    ! La thèse contraire n'est pas démontrée non plus : on ne prouve pas qu'aucun sujet ne subsiste, note {sky}Hall{/sky}.
+  passage:
+    label: "Texte"
+    text: "Il s'ensuit que le premier raisonnement de la psychologie transcendantale ne vient nous apporter qu'une prétendue lumière nouvelle en {coral}faisant passer ce qui est constamment le sujet logique de l'activité de pensée pour la connaissance du sujet réel de l'inhérence{/coral} – sujet réel dont {red}nous n'avons, ni ne pouvons avoir, la moindre connaissance{/red} : la conscience est en effet la seule instance qui, de toutes nos représentations, fasse des pensées, et où par conséquent, en tant qu'elle constitue {violet}le sujet transcendantal{/violet}, doivent se rencontrer toutes nos perceptions – et, hors cette signification logique du Moi, nous n'avons aucune connaissance du sujet en soi qui, comme substrat, se trouve au fondement de ce Moi, aussi bien que de toutes les pensées."
+    part: "La substance"
+  points:
+  - id: kant-crp-paralogismes-t2-1
+    fragment: "1/4"
+    sentence: "« Il s'ensuit que le premier raisonnement de la psychologie transcendantale ne vient nous apporter qu'une prétendue lumière nouvelle en __faisant passer ce qui est constamment__ ___ de l'activité de pensée pour la connaissance du sujet réel de l'inhérence »"
+    answer: "le sujet logique"
+    alt: []
+  - id: kant-crp-paralogismes-t2-2
+    fragment: "1/4"
+    sentence: "« Il s'ensuit que le premier raisonnement de la psychologie transcendantale __ne vient nous apporter__ qu'___ en faisant passer ce qui est constamment le sujet logique de l'activité de pensée pour la connaissance du sujet réel de l'inhérence »"
+    answer: "une prétendue lumière nouvelle"
+    alt: []
+  - id: kant-crp-paralogismes-t2-3
+    fragment: "1/4"
+    sentence: "« Il s'ensuit que le premier raisonnement de la psychologie transcendantale ne vient nous apporter qu'une prétendue lumière nouvelle en faisant passer ce qui est constamment le sujet logique de l'activité de pensée __pour la connaissance__ ___ »"
+    answer: "du sujet réel de l'inhérence"
+    alt: []
+  - id: kant-crp-paralogismes-t2-4
+    fragment: "3/4"
+    sentence: "« la conscience est en effet la seule instance qui, de toutes nos représentations, fasse des pensées, et où par conséquent, __en tant qu'elle constitue__ ___, doivent se rencontrer toutes nos perceptions »"
+    answer: "le sujet transcendantal"
+    alt: []
+  - id: kant-crp-paralogismes-t2-5
+    fragment: "4/4"
+    sentence: "« – et, __hors__ ___, nous n'avons aucune connaissance du sujet en soi qui, comme substrat, se trouve au fondement de ce Moi, aussi bien que de toutes les pensées. »"
+    answer: "cette signification logique du Moi"
+    alt: []
+  - id: kant-crp-paralogismes-t2-6
+    sentence: "La catégorie de substance ne désigne un objet que si une ___ lui est subsumée."
+    answer: "intuition"
+    alt: []
+  - id: kant-crp-paralogismes-t2-7
+    sentence: "Le Moi revient dans toute pensée sans constituer une intuition stable et ___."
+    answer: "permanente"
+    alt: []
+  - id: kant-crp-paralogismes-t2-e1
+    sentence: "Le verdict repose sur ceci : on n'applique la substance qu'à partir d'une ___ donnée."
+    answer: "persistance"
+    alt: []
+- id: kant-crp-paralogismes-t3
+  title: "Une substance dans l'idée"
+  notes: |-
+    **On peut dire que l'âme est substance, pourvu qu'on n'en tire rien :** {coral}**substance dans l'idée, non dans la réalité**{/coral}.
+
+    **Pourquoi ne pas rejeter la proposition ?** La faute n'est pas dans les mots, elle est dans {amber}__l'usage__{/amber} qu'on en tire. {sky}Kant{/sky} garde le sens logique et retire ce qui intéressait : la durée après la mort. Les paralogismes suivants subiront le même partage.
+
+    **Que veut dire « ratiocinante » ?** Qui raisonne {green}à vide{/green}, sur de simples concepts.
+
+    | Ce qu'on accorde | Ce qu'on refuse |
+    | l'âme est substance dans l'idée | substance dans la réalité |
+    | le Moi est sujet de mes pensées | sa persistance après la mort |
+
+    ! Ni preuve ni réfutation de l'immortalité : la place reste libre pour la philosophie pratique.
+  passage:
+    label: "Texte"
+    text: "Cependant, {coral}on peut parfaitement conserver une validité à la proposition : l'âme est substance{/coral}, dès lors simplement que l'on se résout à admettre que le concept dont nous disposons ainsi {red}ne nous conduit pas plus loin{/red}, ni ne peut non plus nous apporter un enseignement vis-à-vis de l'une quelconque des conclusions habituelles de la doctrine ratiocinante de l'âme, comme par exemple {violet}la persistance éternelle de l'âme{/violet} à travers tous ses changements, et même après la mort de l'être humain – bref : dès lors que nous admettons qu'il désigne donc seulement {amber}une substance dans l'idée, mais non point dans la réalité{/amber}."
+    part: "La substance"
+  points:
+  - id: kant-crp-paralogismes-t3-1
+    fragment: "1/4"
+    sentence: "« Cependant, __on peut parfaitement conserver__ ___ à la proposition : l'âme est substance, »"
+    answer: "une validité"
+    alt: []
+  - id: kant-crp-paralogismes-t3-2
+    fragment: "2/4"
+    sentence: "« dès lors simplement que l'on se résout à admettre que __le concept dont nous disposons ainsi__ ___, ni ne peut non plus nous apporter un enseignement vis-à-vis de l'une quelconque des conclusions habituelles de la doctrine ratiocinante de l'âme, »"
+    answer: "ne nous conduit pas plus loin"
+    alt: []
+  - id: kant-crp-paralogismes-t3-3
+    fragment: "3/4"
+    sentence: "« __comme par exemple__ ___ à travers tous ses changements, et même après la mort de l'être humain »"
+    answer: "la persistance éternelle de l'âme"
+    alt: []
+  - id: kant-crp-paralogismes-t3-4
+    fragment: "4/4"
+    sentence: "« – bref : dès lors que nous admettons qu'il désigne donc seulement une substance dans l'idée, __mais non point__ ___. »"
+    answer: "dans la réalité"
+    alt: []
+  - id: kant-crp-paralogismes-t3-5
+    fragment: "4/4"
+    sentence: "« – bref : dès lors que nous admettons __qu'il désigne donc seulement__ ___, mais non point dans la réalité. »"
+    answer: "une substance dans l'idée"
+    alt: []
+  - id: kant-crp-paralogismes-t3-6
+    sentence: "La conclusion refusée est la persistance de l'âme même après la ___ de l'être humain."
+    answer: "mort"
+    alt: []
+  - id: kant-crp-paralogismes-t3-e1
+    sentence: "La faute n'est pas dans les mots mais dans l'___ qu'on tire de la proposition."
+    answer: "usage"
+    alt: []
+- id: kant-crp-paralogismes-t4
+  title: "Deuxième paralogisme : la simplicité"
+  notes: |-
+    **Est simple ce dont l'action ne résulte pas du concours de plusieurs agents ; or l'âme agit ainsi :** {coral}**donc elle est simple**{/coral}.
+
+    **Pourquoi** {sky}**Kant**{/sky} **y voit-il l'Achille de la psychologie pure ?** C'est le plus fort des quatre, un syllogisme qui semble {amber}__soutenir l'examen__{/amber} le plus aigu. La leçon suivante donne l'argument de la mineure et sa critique.
+
+    **Pourquoi « concours » ?** {yellow}Un saut est fait de la flexion des genoux, du balancement des bras, de la poussée des pieds{/yellow}, dit l'exemple de {sky}Hall{/sky} : l'action d'un composé compose des actions.
+
+    ? Simple : qui n'est pas un agrégat de parties, et dont l'action ne se répartit donc pas entre plusieurs.
+
+    ! La conclusion n'est pas même écrite : « Donc, etc. ».
+  passage:
+    label: "Texte"
+    text: "{coral}La chose dont l'action ne peut jamais être considérée comme le concours de plusieurs choses agissantes est simple.{/coral} Or, {violet}l'âme, autrement dit le Moi pensant{/violet}, est une telle chose. Donc, etc."
+    part: "La simplicité"
+  points:
+  - id: kant-crp-paralogismes-t4-1
+    fragment: "1/2"
+    sentence: "« La chose dont l'action ne peut jamais être considérée comme le concours de plusieurs choses agissantes ___. »"
+    answer: "est simple"
+    alt: []
+  - id: kant-crp-paralogismes-t4-2
+    fragment: "1/2"
+    sentence: "« La chose dont l'action __ne peut jamais être considérée comme__ ___ est simple. »"
+    answer: "le concours de plusieurs choses agissantes"
+    alt: []
+  - id: kant-crp-paralogismes-t4-3
+    fragment: "2/2"
+    sentence: "« Or, __l'âme, autrement dit__ ___, est une telle chose. Donc, etc. »"
+    answer: "le Moi pensant"
+    alt: []
+  - id: kant-crp-paralogismes-t4-4
+    sentence: "Parce qu'il semble résister à l'examen, ce paralogisme est nommé l'___ de la psychologie pure."
+    answer: "Achille"
+    alt: []
+  - id: kant-crp-paralogismes-t4-e1
+    sentence: "C'est le plus fort des quatre : il semble soutenir l'___ le plus aigu."
+    answer: "examen"
+    alt: []
+- id: kant-crp-paralogismes-o1
+  title: "Prolongement : le vers partagé"
+  notes: |-
+    **L'argument de la mineure :** {coral}**si un composé pensait, chacune de ses parties n'aurait qu'une partie de la pensée**{/coral}, et nulle n'aurait la pensée entière.
+
+    **Quel exemple ?** {yellow}Répartissez les mots d'un vers entre plusieurs êtres : aucun vers n'est pensé{/yellow}. Un mouvement peut se composer de ceux des parties ; la pensée, accident interne, ne le pourrait pas.
+
+    **Où est le nerf de la preuve ?** Dans la proposition que plusieurs représentations doivent être contenues dans l'{violet}unité absolue du sujet{/violet} pour faire une pensée. {sky}Kant{/sky} demande d'où on la tient.
+
+    | Source possible | Verdict |
+    | analytique | non : l'unité d'une pensée est collective |
+    | synthétique a priori par concepts | impossible |
+    | expérience | elle ne donne aucune nécessité |
+
+    **D'où vient-elle donc ?** De ce que, pour me représenter un être pensant, je {amber}__me mets à sa place__{/amber} : « je pense » est un, et je le suppose en toute pensée. La simplicité logique du Moi n'est pas la simplicité {pink}réelle{/pink} d'une chose.
+
+    ! Que des substances multiples puissent coopérer à une pensée n'est pas affirmé : cela n'est seulement pas exclu.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-paralogismes-o1-1
+    sentence: "L'exemple : les mots d'un ___ répartis entre plusieurs êtres ne font aucune pensée entière."
+    answer: "vers"
+    alt: []
+  - id: kant-crp-paralogismes-o1-2
+    sentence: "L'unité d'une pensée composée de plusieurs représentations est ___."
+    answer: "collective"
+    alt: []
+  - id: kant-crp-paralogismes-o1-3
+    sentence: "L'expérience ne peut fonder la prémisse, car elle ne fait connaître aucune ___."
+    answer: "nécessité"
+    alt: []
+  - id: kant-crp-paralogismes-o1-e1
+    sentence: "L'exigence d'unité vient de ce que, pour me représenter un être pensant, je me mets à sa ___."
+    answer: "place"
+    alt: []
+- id: kant-crp-paralogismes-t5
+  title: "Troisième paralogisme : la personnalité"
+  notes: |-
+    **Ce qui a conscience d'être numériquement le même en différents temps est une personne ; or l'âme l'a :** {coral}**donc elle est une personne**{/coral}.
+
+    **Que gagne-t-on après la simplicité ?** La durée d'un même : sans elle, une substance simple n'intéresserait pas {amber}__l'immortalité__{/amber} d'une personne. La leçon suivante dira pourquoi cette conscience ne prouve rien d'un substrat.
+
+    **Pourquoi la mineure paraît-elle sûre ?** {yellow}Quand je dis que j'ai bu un café ce matin{/yellow}, je ne précise pas qu'un autre moi l'a bu, remarque {sky}Hall{/sky}.
+
+    ? Identité numérique : le fait d'être un seul et même individu, et non deux semblables.
+
+    ! La majeure est une définition recevable : le débat porte sur ce que son sujet désigne.
+  passage:
+    label: "Texte"
+    text: "{coral}Ce qui possède une conscience de l'identité numérique de soi-même en différents temps est, comme tel, une personne.{/coral} Or, l'âme, etc. Donc {violet}elle est une personne{/violet}."
+    part: "La personnalité"
+  points:
+  - id: kant-crp-paralogismes-t5-1
+    fragment: "1/2"
+    sentence: "« Ce qui possède une conscience de l'identité numérique de soi-même en différents temps __est, comme tel,__ ___. »"
+    answer: "une personne"
+    alt: []
+  - id: kant-crp-paralogismes-t5-2
+    fragment: "1/2"
+    sentence: "« Ce qui possède une conscience de l'identité numérique __de soi-même__ ___ est, comme tel, une personne. »"
+    answer: "en différents temps"
+    alt: []
+  - id: kant-crp-paralogismes-t5-3
+    fragment: "1/2"
+    sentence: "« Ce qui possède __une conscience de__ ___ en différents temps est, comme tel, une personne. »"
+    answer: "l'identité numérique de soi-même"
+    alt: []
+  - id: kant-crp-paralogismes-t5-4
+    sentence: "L'**identité numérique** est le fait d'être un seul et même ___, non deux semblables."
+    answer: "individu"
+    alt: []
+  - id: kant-crp-paralogismes-t5-e1
+    sentence: "La personnalité ajoute la durée d'un même, sans quoi l'___ d'une personne serait sans objet."
+    answer: "immortalité"
+    alt: []
+- id: kant-crp-paralogismes-o2
+  title: "Prolongement : l'observateur et les billes"
+  notes: |-
+    **La critique accorde l'identité dans ma conscience :** {coral}**dire que tout ce temps est en moi, c'est répéter que j'en ai conscience**{/coral}, une proposition identique.
+
+    **Que verrait un autre ?** Me regardant dans {violet}son{/violet} temps, un observateur admettrait ce « je » qui accompagne mes représentations sans conclure à ma {amber}__permanence objective__{/amber}.
+
+    **Quelle image ?** Une note de {sky}Kant{/sky} : {yellow}une bille élastique communique son mouvement à une autre, et celle-ci à la suivante{/yellow}. Des substances pourraient de même se transmettre leurs représentations avec la conscience qu'elles en ont : la dernière tiendrait les états des précédentes pour les siens.
+
+    | Identité | Ce qu'elle prouve |
+    | logique, du Moi | une condition formelle de mes pensées |
+    | numérique, d'un sujet | rien n'est établi |
+
+    **Quel voisin ?** {sky}Locke{/sky}, selon {sky}Hall{/sky} : la conscience du prince passée dans le corps du savetier ; le soi dépend de la conscience, non de la substance.
+
+    ! L'ancienne thèse que tout s'écoule n'est pas réfutée par l'unité de la conscience, dès qu'on met de côté la substance.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-paralogismes-o2-1
+    sentence: "L'image de Kant : une ___ élastique transmet son mouvement à une autre."
+    answer: "bille"
+    alt: []
+  - id: kant-crp-paralogismes-o2-2
+    sentence: "L'identité de ma conscience n'est qu'une condition ___ de mes pensées."
+    answer: "formelle"
+    alt: []
+  - id: kant-crp-paralogismes-o2-3
+    sentence: "Selon Hall, le prince et le savetier viennent de ___."
+    answer: "Locke"
+    alt: []
+  - id: kant-crp-paralogismes-o2-e1
+    sentence: "Un observateur extérieur admettrait mon Moi sans conclure à ma permanence ___."
+    answer: "objective"
+    alt: []
+- id: kant-crp-paralogismes-t6
+  title: "Quatrième paralogisme : l'idéalité"
+  notes: |-
+    **Ce qu'on ne conclut que comme cause de nos perceptions est douteux ; tels sont les objets extérieurs :** {coral}**leur existence est douteuse, et c'est l'idéalisme**{/coral}.
+
+    **Pourquoi ce paralogisme détonne-t-il ?** Il parle des corps plus que de l'âme : il règle {amber}__leur rapport__{/amber}, et touche à la modalité en opposant une existence certaine, la mienne, à une existence seulement possible. {sky}Descartes{/sky} y est visé.
+
+    **Pourquoi une cause conclue est-elle douteuse ?** Le même effet peut avoir {green}plusieurs causes{/green} : {yellow}ce que je vois peut venir d'un objet comme d'un jeu de mon sens interne{/yellow}.
+
+    ? Idéalisme empirique : position qui n'admet pas qu'on connaisse les objets extérieurs par perception immédiate.
+
+    ! L'idéaliste visé ne nie pas les objets extérieurs : il nie leur certitude.
+  passage:
+    label: "Texte"
+    text: "Ce à l'existence de quoi il ne peut être conclu que {violet}comme à celle d'une cause{/violet} intervenant pour des perceptions données possède {coral}une existence seulement douteuse{/coral}. Or, tous les phénomènes extérieurs sont de telle sorte que leur existence {amber}ne peut être perçue immédiatement{/amber}, mais qu'il ne peut qu'y être conclu comme à la cause de perceptions données. Donc, {coral}l'existence de tous les objets des sens externes est douteuse{/coral}. Cette incertitude, je la nomme {violet}l'idéalité des phénomènes extérieurs{/violet}, et la doctrine de cette idéalité s'appelle l'idéalisme, par opposition comparative auquel l'affirmation d'une possible certitude concernant les objets des sens extérieurs est appelée le dualisme."
+    part: "L'idéalité"
+  points:
+  - id: kant-crp-paralogismes-t6-1
+    fragment: "1/4"
+    sentence: "« Ce à l'existence de quoi il ne peut être conclu que comme à celle d'une cause intervenant pour des perceptions données __possède__ ___. »"
+    answer: "une existence seulement douteuse"
+    alt: []
+  - id: kant-crp-paralogismes-t6-2
+    fragment: "1/4"
+    sentence: "« Ce à l'existence de quoi __il ne peut être conclu que__ ___ intervenant pour des perceptions données possède une existence seulement douteuse. »"
+    answer: "comme à celle d'une cause"
+    alt: []
+  - id: kant-crp-paralogismes-t6-3
+    fragment: "2/4"
+    sentence: "« Or, tous les phénomènes extérieurs sont de telle sorte que __leur existence ne peut être__ ___, mais qu'il ne peut qu'y être conclu comme à la cause de perceptions données. »"
+    answer: "perçue immédiatement"
+    alt: []
+  - id: kant-crp-paralogismes-t6-4
+    fragment: "4/4"
+    sentence: "« Cette incertitude, je la nomme l'idéalité des phénomènes extérieurs, et la doctrine de cette idéalité s'appelle l'idéalisme, par opposition comparative auquel l'affirmation d'une possible certitude concernant les objets des sens extérieurs __est appelée__ ___. »"
+    answer: "le dualisme"
+    alt: []
+  - id: kant-crp-paralogismes-t6-5
+    fragment: "4/4"
+    sentence: "« Cette incertitude, __je la nomme__ ___, et la doctrine de cette idéalité s'appelle l'idéalisme, par opposition comparative auquel l'affirmation d'une possible certitude concernant les objets des sens extérieurs est appelée le dualisme. »"
+    answer: "l'idéalité des phénomènes extérieurs"
+    alt: []
+  - id: kant-crp-paralogismes-t6-6
+    sentence: "Une cause conclue de son effet est incertaine, car l'effet peut avoir plusieurs ___."
+    answer: "causes"
+    alt: []
+  - id: kant-crp-paralogismes-t6-e1
+    sentence: "Le quatrième paralogisme règle le rapport de l'âme aux corps et touche à la catégorie de ___."
+    answer: "modalité"
+    alt: []
+- id: kant-crp-paralogismes-o3
+  title: "Prolongement : les corps perçus sans inférence"
+  notes: |-
+    **La réponse vise la mineure :** {coral}**les objets extérieurs ne sont à inférer que si on les tient pour des choses en soi**{/coral}.
+
+    **Quels deux couples ?** Le {violet}réaliste transcendantal{/violet} pose l'espace et le temps donnés en soi ; forcé de conclure aux objets derrière les perceptions, il finit {pink}idéaliste empirique{/pink}. L'{violet}idéaliste transcendantal{/violet} tient les corps pour des représentations dans l'espace : il peut être {amber}__réaliste empirique__{/amber} et les affirmer sans raisonnement.
+
+    | Position transcendantale | Conséquence empirique |
+    | réalisme | idéalisme, doute |
+    | idéalisme | réalisme, certitude immédiate |
+
+    **Que devient ce texte en** {red}**1787**{/red} **?** La réfutation de l'idéalisme prend sa relève, et le quatrième paralogisme est récrit : de ce que je me distingue des choses hors de moi, mon corps compris, on conclurait que je puis exister sans elles. La distinction est analytique, l'existence séparée serait synthétique, note {sky}Hall{/sky}.
+
+    ! Le problème de l'union de l'âme et du corps se change en celui de la liaison réglée des représentations internes et externes.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-paralogismes-o3-1
+    sentence: "Le réaliste transcendantal finit par être un idéaliste ___."
+    answer: "empirique"
+    alt: []
+  - id: kant-crp-paralogismes-o3-2
+    sentence: "L'idéaliste transcendantal peut être un ___ empirique."
+    answer: "réaliste"
+    alt: []
+  - id: kant-crp-paralogismes-o3-3
+    sentence: "En 1787, la réfutation de l'___ prend la relève de cette critique."
+    answer: "idéalisme"
+    alt: []
+  - id: kant-crp-paralogismes-o3-e1
+    sentence: "Les objets ne sont à inférer que si on les tient pour des choses en ___."
+    answer: "soi"
+    alt: []
+- id: kant-crp-paralogismes-t7
+  title: "La conscience hypostasiée"
+  notes: |-
+    **Le piège naturel est de tenir** {coral}**l'unité de la synthèse des pensées pour une unité perçue dans leur sujet**{/coral} **: la conscience hypostasiée.**
+
+    **Pourquoi revenir sur les quatre à la fois ?** Après les avoir réfutés un à un, {sky}Kant{/sky} cherche leur {amber}__source commune__{/amber} ; la phrase suivante lui donnera son nom logique.
+
+    **Pourquoi « naturel » ?** La faute n'est pas une maladresse : {green}l'unité de l'aperception{/green} accompagne réellement toute pensée, et se prête d'elle-même à être prise pour une chose.
+
+    ? Subreption : glissement qui fait passer subrepticement une chose pour une autre.
+
+    ? Hypostasier : faire d'une fonction ou d'une idée une chose subsistante.
+
+    ! L'illusion demeure une fois dénoncée : on cesse seulement de s'y fier.
+  passage:
+    label: "Texte"
+    text: "Cependant, rien n'est plus naturel et plus égarant que l'apparence qui conduit à tenir {coral}l'unité, dans la synthèse des pensées{/coral}, pour {coral}une unité perçue dans le sujet de ces pensées{/coral}. On pourrait l'appeler {violet}la subreption de la conscience hypostasiée{/violet} (apperceptionis substantiatae)."
+    part: "Le diagnostic d'ensemble"
+  points:
+  - id: kant-crp-paralogismes-t7-1
+    fragment: "1/2"
+    sentence: "« Cependant, rien n'est plus naturel et plus égarant que l'apparence __qui conduit à tenir__ ___, pour une unité perçue dans le sujet de ces pensées. »"
+    answer: "l'unité, dans la synthèse des pensées"
+    alt: []
+  - id: kant-crp-paralogismes-t7-2
+    fragment: "1/2"
+    sentence: "« Cependant, rien n'est plus naturel et plus égarant que l'apparence qui conduit à tenir l'unité, dans la synthèse des pensées, pour __une unité perçue__ ___. »"
+    answer: "dans le sujet de ces pensées"
+    alt: []
+  - id: kant-crp-paralogismes-t7-3
+    fragment: "1/2"
+    sentence: "« __Cependant,__ ___ que l'apparence qui conduit à tenir l'unité, dans la synthèse des pensées, pour une unité perçue dans le sujet de ces pensées. »"
+    answer: "rien n'est plus naturel et plus égarant"
+    alt: []
+  - id: kant-crp-paralogismes-t7-4
+    fragment: "2/2"
+    sentence: "« On pourrait l'appeler __la subreption de__ ___ (apperceptionis substantiatae). »"
+    answer: "la conscience hypostasiée"
+    alt: []
+  - id: kant-crp-paralogismes-t7-5
+    sentence: "**Hypostasier**, c'est faire d'une fonction ou d'une idée une chose ___."
+    answer: "subsistante"
+    alt: []
+  - id: kant-crp-paralogismes-t7-e1
+    sentence: "Après la réfutation des paralogismes un à un, Kant cherche leur source ___."
+    answer: "commune"
+    alt: []
+- id: kant-crp-paralogismes-t8
+  title: "Sophisma figurae dictionis"
+  notes: |-
+    **Aux prémisses justes, la faute est un sophisme par ambiguïté du moyen terme :** {coral}**catégorie transcendantale dans la majeure, empirique dans la mineure et la conclusion**{/coral}.
+
+    **En quoi ce diagnostic dépend-il de ce qui précède ?** Du {amber}__schématisme__{/amber} : sans condition sensible, la substance ne représente aucun objet ; pour l'appliquer à l'âme il faudrait la persistance, que le sens interne ne donne pas.
+
+    **Que veut dire** *sophisma figurae dictionis* **?** Sophisme de la forme de l'expression : {yellow}le même mot, deux concepts, donc quatre termes au lieu de trois{/yellow}.
+
+    | Prémisse | Usage de la catégorie |
+    | majeure | transcendantal, c'est-à-dire aucun |
+    | mineure et conclusion | empirique, mais sans sa condition |
+
+    **Pourquoi des prémisses justes ?** Chacune, prise en son sens, est {green}vraie{/green} ; seul le passage de l'une à l'autre est faux.
+
+    ! « Usage transcendantal » désigne ici l'application d'un concept hors des conditions sensibles : un usage vide.
+  passage:
+    label: "Texte"
+    text: "Si l'on veut donner un intitulé logique au paralogisme compris dans les raisonnements dialectiques de la doctrine rationnelle de l'âme, en tant qu'ils ont malgré tout {violet}des prémisses justes{/violet}, on peut l'apprécier comme {coral}un sophisma figurae dictionis{/coral}, où la majeure fait de la catégorie, par rapport à ses conditions, {coral}un usage purement transcendantal{/coral}, alors que la mineure et la conclusion font de la même catégorie, relativement à l'âme qui est subsumée sous cette condition, {coral}un usage empirique{/coral}. Ainsi, par exemple, le concept de la substance, dans le paralogisme de la simplicité, est un concept intellectuel pur qui, sans les conditions de l'intuition sensible, est simplement d'usage transcendantal, c'est-à-dire {red}n'a aucun usage{/red}. Dans la mineure en revanche, le même concept est appliqué à l'objet de toute expérience interne, sans que soit pourtant établie préalablement et posée comme fondement la condition de son application in concreto, à savoir {amber}la permanence de cet objet{/amber}, et c'est donc à un usage empirique de ce concept que l'on a procédé, bien qu'ici un tel usage ne soit pas admissible."
+    part: "Le diagnostic d'ensemble"
+  points:
+  - id: kant-crp-paralogismes-t8-1
+    fragment: "1/4"
+    sentence: "« Si l'on veut donner un intitulé logique au paralogisme compris dans les raisonnements dialectiques de la doctrine rationnelle de l'âme, __en tant qu'ils ont malgré tout__ ___, »"
+    answer: "des prémisses justes"
+    alt: []
+  - id: kant-crp-paralogismes-t8-2
+    fragment: "2/4"
+    sentence: "« on peut l'apprécier comme un sophisma figurae dictionis, où la majeure fait de la catégorie, par rapport à ses conditions, un usage purement transcendantal, alors que la mineure et la conclusion font de la même catégorie, relativement à l'âme qui est __subsumée sous cette condition,__ ___. »"
+    answer: "un usage empirique"
+    alt: []
+  - id: kant-crp-paralogismes-t8-3
+    fragment: "2/4"
+    sentence: "« __on peut l'apprécier comme__ ___, où la majeure fait de la catégorie, par rapport à ses conditions, un usage purement transcendantal, alors que la mineure et la conclusion font de la même catégorie, relativement à l'âme qui est subsumée sous cette condition, un usage empirique. »"
+    answer: "un sophisma figurae dictionis"
+    alt: []
+  - id: kant-crp-paralogismes-t8-4
+    fragment: "2/4"
+    sentence: "« on peut l'apprécier comme un sophisma figurae dictionis, où __la majeure fait de la catégorie, par rapport à ses conditions,__ ___, alors que la mineure et la conclusion font de la même catégorie, relativement à l'âme qui est subsumée sous cette condition, un usage empirique. »"
+    answer: "un usage purement transcendantal"
+    alt: []
+  - id: kant-crp-paralogismes-t8-5
+    fragment: "3/4"
+    sentence: "« Ainsi, par exemple, le concept de la substance, dans le paralogisme de la simplicité, est un concept intellectuel pur qui, sans les conditions de l'intuition sensible, est simplement d'usage transcendantal, __c'est-à-dire__ ___. »"
+    answer: "n'a aucun usage"
+    alt: []
+  - id: kant-crp-paralogismes-t8-6
+    fragment: "4/4"
+    sentence: "« Dans la mineure en revanche, le même concept est appliqué à l'objet de toute expérience interne, sans que soit pourtant établie préalablement et posée comme fondement la condition de son application in concreto, __à savoir__ ___, et c'est donc à un usage empirique de ce concept que l'on a procédé, bien qu'ici un tel usage ne soit pas admissible. »"
+    answer: "la permanence de cet objet"
+    alt: []
+  - id: kant-crp-paralogismes-t8-7
+    sentence: "Le sophisme met quatre termes au lieu de ___ dans le syllogisme."
+    answer: "trois"
+    alt: []
+  - id: kant-crp-paralogismes-t8-8
+    sentence: "La condition qui manque pour appliquer la substance à l'âme est la ___ de l'objet."
+    answer: "permanence"
+    alt: []
+  - id: kant-crp-paralogismes-t8-e1
+    sentence: "Le diagnostic dépend du ___ : sans condition sensible, la catégorie ne représente aucun objet."
+    answer: "schématisme"
+    alt: []
+- id: kant-crp-paralogismes-o4
+  title: "Prolongement : ce qui reste de l'âme"
+  notes: |-
+    **Les quatre conclusions partagent un sort :** {coral}**vraies du Moi comme sujet logique, non prouvées d'une âme comme chose**{/coral}.
+
+    | Paralogisme | Conclusion visée | Ce qu'on peut accorder |
+    | substantialité | l'âme est substance | le Moi est sujet de mes jugements |
+    | simplicité | l'âme est simple | le « je » de « je pense » est un |
+    | personnalité | l'âme est une personne | j'ai conscience de moi dans tout mon temps |
+    | idéalité | les corps sont douteux | je distingue le moi de ses objets |
+
+    **Est-ce nier l'immortalité ?** Non : on ne prouve {violet}ni l'âme simple et durable, ni le contraire{/violet}, car l'une et l'autre preuve passeraient l'expérience, note {sky}Hall{/sky}.
+
+    **Où va la question ?** À la {amber}__philosophie pratique__{/amber}, qui fera de l'immortalité un postulat, objet de foi rationnelle et non de savoir.
+
+    **Et** {red}**1787**{/red} **?** La seconde édition récrit tout le chapitre, en le resserrant ; la forme en syllogismes est la plus nette dans la première, que l'on a suivie.
+
+    ! Le « je pense » de l'aperception n'est pas supprimé : il reste la condition de toute connaissance, sans en être un objet.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-paralogismes-o4-1
+    sentence: "Les conclusions valent du Moi comme sujet ___, non d'une âme comme chose."
+    answer: "logique"
+    alt: []
+  - id: kant-crp-paralogismes-o4-2
+    sentence: "La philosophie pratique fera de l'immortalité un ___."
+    answer: "postulat"
+    alt: []
+  - id: kant-crp-paralogismes-o4-3
+    sentence: "La forme en syllogismes est la plus nette dans l'édition de ___."
+    answer: "1781"
+    alt: []
+  - id: kant-crp-paralogismes-o4-e1
+    sentence: "La critique ne tranche pas l'immortalité : elle renvoie la question à la philosophie ___."
+    answer: "pratique"
+    alt: []

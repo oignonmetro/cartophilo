@@ -1,0 +1,846 @@
+# Unité de texte (voir content/textes.md) : Kant, Critique de la raison pure,
+# du schématisme des concepts purs de l'entendement (A137-147 / B176-187),
+# trad. A. Renaut (GF-Flammarion), en six fragments : A137-139 (continu) ;
+# A140 ; A141 ; A141-142 ; A142-145 ; A146-147. Texte relevé dans le PDF de
+# l'utilisateur, complété au-delà des extraits de Hall.
+# Commentaire : B. Hall, The Arguments of Kant's Critique of Pure Reason (2011),
+# reconstruction traduite en tableau. Citations au taux de base (20-30 %).
+
+id: kant-crp-schematisme
+title: "Kant : le schématisme"
+subtitle: "*Critique de la raison pure*, Analytique transcendantale, du schématisme des concepts purs de l'entendement"
+icon: page
+color: blue
+group: "Kant : textes de la Critique de la raison pure"
+depth: normale
+lessons:
+- id: kant-crp-schematisme-i1
+  title: "Le schématisme : appliquer les catégories"
+  notes: |-
+    **Le chapitre demande** {amber}**comment des concepts purs, sans rien de sensible, peuvent s'appliquer à des phénomènes**{/amber}. Le texte est donné dans la traduction d'{sky}Alain Renaut{/sky}, en six fragments qui vont du problème aux limites de la solution.
+
+    **Quelle place dans la Critique ?** La déduction a établi que les catégories {green}ont le droit{/green} de valoir des objets ; elle n'a pas dit sous quelle condition sensible chacune s'applique. Le schématisme ouvre l'Analytique des principes : les axiomes, les anticipations, les analogies et les postulats {amber}__useront des catégories schématisées__{/amber}.
+
+    ? Schématisme : méthode que pratique l'entendement avec les schèmes, conditions sensibles de l'usage de ses concepts purs.
+
+    | Lieu | Ce qui s'y joue |
+    | A137-139, le problème | Catégories et intuitions sont **hétérogènes** : il faut un troisième terme. |
+    | A140-142, le schème et l'image | Le schème est la **méthode** qui procure à un concept son image. |
+    | A142-145, les schèmes | Chaque titre des catégories reçoit une **détermination du temps**. |
+    | A146-147, le bilan | Les schèmes **réalisent** les catégories et les restreignent. |
+
+    ! Le problème n'est pas de savoir si les catégories valent des objets, déjà acquis, mais comment on les y applique, remarque {sky}Hall{/sky}.
+  tables:
+  - table: lieu-ce-qui-s-y-joue
+    exercises:
+    - {kind: order, column: Lieu}
+    - {kind: bank, column: Lieu}
+  passage:
+    label: "Introduction"
+  points:
+  - id: kant-crp-schematisme-i1-1
+    sentence: "Le **schématisme** est la méthode que pratique l'entendement avec les ___."
+    answer: "schèmes"
+    alt: []
+  - id: kant-crp-schematisme-i1-2
+    sentence: "Le chapitre du schématisme ouvre l'Analytique des ___."
+    answer: "principes"
+    alt: []
+  - id: kant-crp-schematisme-i1-3
+    sentence: "La déduction a établi le droit des catégories, le schématisme cherche la condition ___ de leur application."
+    answer: "sensible"
+    alt: []
+  - id: kant-crp-schematisme-i1-e1
+    sentence: "Les principes qui suivent useront des catégories ___."
+    answer: "schématisées"
+    alt: []
+- id: kant-crp-schematisme-i2
+  title: "Prolongement : pourquoi un problème"
+  notes: |-
+    **On peut s'étonner :** {coral}**comment posséder un concept sans savoir l'appliquer**{/coral} **?** La question est celle qu'on oppose à {sky}Kant{/sky}, rapporte {sky}Hall{/sky}.
+
+    **D'où vient la difficulté ?** De la séparation des deux sources. Pour {sky}Leibniz{/sky}, la sensation n'est qu'une pensée confuse : du concept au sensible, la différence est de degré. Pour {sky}Kant{/sky}, entendement et sensibilité diffèrent {violet}en nature{/violet}, et les catégories, tirées des formes du jugement, n'ont {amber}__aucun contenu sensible__{/amber} : de là un chapitre entier, avant tout principe.
+
+    | Concept pur | Intuition |
+    | représentation générale | représentation singulière |
+    | intellectuelle | sensible |
+
+    **L'image de** {sky}**Hall**{/sky} : {yellow}la loi votée par le législateur est trop générale pour saisir seule un délit ; il faut un juge qui l'interprète{/yellow}. Le schème tiendrait ce rôle de médiation entre la règle et le cas.
+
+    ! L'image a sa limite : le juge est un homme qui juge au cas par cas, le schème une règle a priori de l'imagination.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-schematisme-i2-1
+    sentence: "Pour Leibniz, la sensation n'est qu'une pensée ___."
+    answer: "confuse"
+    alt: []
+  - id: kant-crp-schematisme-i2-2
+    sentence: "Selon Hall, la catégorie est générale et intellectuelle, l'intuition singulière et ___."
+    answer: "sensible"
+    alt: []
+  - id: kant-crp-schematisme-i2-3
+    sentence: "L'image de Hall compare le schème au ___ qui applique la loi aux délits."
+    answer: "juge"
+    alt: []
+  - id: kant-crp-schematisme-i2-e1
+    sentence: "La difficulté vient de ce que les catégories n'ont aucun ___ sensible."
+    answer: "contenu"
+    alt: []
+- id: kant-crp-schematisme-t1
+  title: "Subsumer demande une homogénéité"
+  notes: |-
+    **Ranger un objet sous un concept exige que leurs représentations soient homogènes :** {coral}**le concept doit contenir ce qui est représenté dans l'objet**{/coral}.
+
+    **Pourquoi commencer par cette règle de logique ?** Elle donne la mesure avec laquelle le problème sera posé : là où l'homogénéité existe, comme entre {yellow}l'assiette et le cercle{/yellow}, rien n'est à expliquer ; la phrase suivante montrera {amber}__qu'elle manque aux catégories__{/amber}.
+
+    ? Subsumer : ranger un objet, ou un cas, sous un concept ou sous une règle.
+
+    **Pourquoi l'exemple de l'assiette ?** La rondeur est à la fois {green}pensée{/green} dans un concept empirique et {green}intuitionnable{/green} dans la figure pure : le passage se fait sans intermédiaire.
+
+    ! L'homogénéité n'est pas la ressemblance de deux choses : c'est un contenu commun à deux représentations.
+  passage:
+    label: "Texte"
+    text: "{coral}Dans toutes les subsomptions d'un objet sous un concept, la représentation du premier doit être homogène à la seconde{/coral}, c'est-à-dire que le concept doit contenir ce qui est représenté dans l'objet à subsumer sous lui – car tel est ce que signifie précisément l'expression : un objet est contenu sous un concept. Ainsi {yellow}le concept empirique d'une assiette{/yellow} a-t-il une dimension d'homogénéité avec le concept géométrique pur d'{violet}un cercle{/violet}, en tant que la forme ronde qui est pensée dans le premier se peut intuitionner dans la seconde représentation."
+    part: "Le problème de la subsomption"
+  points:
+  - id: kant-crp-schematisme-t1-1
+    fragment: "1/2"
+    sentence: "« Dans toutes les subsomptions d'un objet sous un concept, __la représentation du premier doit être__ ___, c'est-à-dire que le concept doit contenir ce qui est représenté dans l'objet à subsumer sous lui – car tel est ce que signifie précisément l'expression : un objet est contenu sous un concept. »"
+    answer: "homogène à la seconde"
+    alt: []
+  - id: kant-crp-schematisme-t1-2
+    fragment: "1/2"
+    sentence: "« Dans toutes les subsomptions d'un objet sous un concept, la représentation du premier doit être homogène à la seconde, c'est-à-dire que __le concept doit contenir__ ___ à subsumer sous lui – car tel est ce que signifie précisément l'expression : un objet est contenu sous un concept. »"
+    answer: "ce qui est représenté dans l'objet"
+    alt: []
+  - id: kant-crp-schematisme-t1-3
+    fragment: "2/2"
+    sentence: "« Ainsi __le concept empirique d'une assiette a-t-il__ ___ avec le concept géométrique pur d'un cercle, en tant que la forme ronde qui est pensée dans le premier se peut intuitionner dans la seconde représentation. »"
+    answer: "une dimension d'homogénéité"
+    alt: []
+  - id: kant-crp-schematisme-t1-4
+    fragment: "2/2"
+    sentence: "« Ainsi le concept empirique d'une assiette a-t-il une dimension d'homogénéité avec le concept géométrique pur d'un cercle, __en tant que__ ___ qui est pensée dans le premier se peut intuitionner dans la seconde représentation. »"
+    answer: "la forme ronde"
+    alt: []
+  - id: kant-crp-schematisme-t1-5
+    sentence: "**Subsumer**, c'est ranger un objet sous un ___."
+    answer: "concept"
+    alt: []
+  - id: kant-crp-schematisme-t1-6
+    sentence: "Le concept empirique de l'assiette est homogène au concept géométrique pur du ___."
+    answer: "cercle"
+    alt: []
+  - id: kant-crp-schematisme-t1-e1
+    sentence: "La règle logique donne la mesure du problème : l'homogénéité manquera aux ___."
+    answer: "catégories"
+    alt: []
+- id: kant-crp-schematisme-t2
+  title: "Les catégories sont hétérogènes"
+  notes: |-
+    **Les concepts purs ne se trouvent dans aucune intuition :** {coral}**comment alors la catégorie s'applique-t-elle à des phénomènes**{/coral} **?**
+
+    **Que fait la question dans le chapitre ?** Elle est le moment critique : la règle posée à l'instant {amber}__semble interdire__{/amber} ce que la déduction a autorisé. {sky}Kant{/sky} ajoute que cette question rend nécessaire une doctrine de la faculté de juger ; la réponse suit aussitôt.
+
+    **Pourquoi la causalité ?** {sky}Hume{/sky} l'avait montré : {yellow}on voit une boule en toucher une autre, puis celle-ci partir{/yellow}, jamais la cause même.
+
+    **Pourquoi les autres sciences n'ont-elles pas ce souci ?** Leurs concepts généraux ne sont pas à ce point différents de ceux qui représentent {green}l'objet tel qu'il est donné{/green}.
+
+    ! L'hétérogénéité est totale pour les concepts purs seulement : un concept empirique garde de l'intuition dont il est tiré.
+  passage:
+    label: "Texte"
+    text: "Or, {coral}les concepts purs de l'entendement{/coral}, si on les compare aux intuitions empiriques (ou même, de façon générale, sensibles), {coral}leur sont totalement hétérogènes{/coral} et ne peuvent jamais se trouver dans une quelconque intuition. Comment, dans ces conditions, la subsomption des intuitions sous les concepts, par conséquent {amber}l'application de la catégorie à des phénomènes{/amber}, est-elle possible, attendu qu'en tout cas personne ne dira que cette catégorie, par exemple {violet}la causalité{/violet}, peut être aussi intuitionnée par les sens, et qu'elle est contenue dans le phénomène ?"
+    part: "Le problème de la subsomption"
+  points:
+  - id: kant-crp-schematisme-t2-1
+    fragment: "1/2"
+    sentence: "« Or, les concepts purs de l'entendement, si on les compare aux intuitions empiriques (ou même, de façon générale, sensibles), __leur sont__ ___ et ne peuvent jamais se trouver dans une quelconque intuition. »"
+    answer: "totalement hétérogènes"
+    alt: []
+  - id: kant-crp-schematisme-t2-2
+    fragment: "1/2"
+    sentence: "« __Or,__ ___, si on les compare aux intuitions empiriques (ou même, de façon générale, sensibles), leur sont totalement hétérogènes et ne peuvent jamais se trouver dans une quelconque intuition. »"
+    answer: "les concepts purs de l'entendement"
+    alt: []
+  - id: kant-crp-schematisme-t2-3
+    fragment: "2/2"
+    sentence: "« Comment, dans ces conditions, la subsomption des intuitions sous les concepts, par conséquent l'application de la catégorie à des phénomènes, est-elle possible, attendu qu'en tout cas personne ne dira que __cette catégorie, par exemple__ ___, peut être aussi intuitionnée par les sens, et qu'elle est contenue dans le phénomène ? »"
+    answer: "la causalité"
+    alt: []
+  - id: kant-crp-schematisme-t2-4
+    fragment: "2/2"
+    sentence: "« Comment, dans ces conditions, la subsomption des intuitions sous les concepts, par conséquent l'application de la catégorie à des phénomènes, est-elle possible, attendu qu'en tout cas personne ne dira que cette catégorie, par exemple la causalité, __peut être aussi__ ___, et qu'elle est contenue dans le phénomène ? »"
+    answer: "intuitionnée par les sens"
+    alt: []
+  - id: kant-crp-schematisme-t2-5
+    fragment: "2/2"
+    sentence: "« Comment, dans ces conditions, la subsomption des intuitions sous les concepts, __par conséquent__ ___, est-elle possible, attendu qu'en tout cas personne ne dira que cette catégorie, par exemple la causalité, peut être aussi intuitionnée par les sens, et qu'elle est contenue dans le phénomène ? »"
+    answer: "l'application de la catégorie à des phénomènes"
+    alt: []
+  - id: kant-crp-schematisme-t2-6
+    sentence: "Comparés aux intuitions, les concepts purs leur sont totalement ___."
+    answer: "hétérogènes"
+    alt: []
+  - id: kant-crp-schematisme-t2-7
+    sentence: "La catégorie donnée en exemple, qu'on ne voit pas par les sens, est la ___."
+    answer: "causalité"
+    alt: []
+  - id: kant-crp-schematisme-t2-e1
+    sentence: "La question est critique : la règle de l'homogénéité semble interdire ce que la ___ a autorisé."
+    answer: "déduction"
+    alt: []
+- id: kant-crp-schematisme-t3
+  title: "Un troisième terme"
+  notes: |-
+    **Il faut un troisième terme homogène à la catégorie et au phénomène,** {coral}**pur, intellectuel d'un côté et sensible de l'autre : le schème transcendantal**{/coral}.
+
+    **Qu'a-t-on à ce stade ?** Un cahier des charges, et un nom, mais {amber}__encore aucune chose__{/amber} qui le remplisse. La suite doit désigner une représentation qui satisfasse les trois exigences.
+
+    **Pourquoi « pur » ?** Un intermédiaire empirique ne pourrait porter une application {green}nécessaire{/green} et a priori.
+
+    | Exigence | Raison |
+    | pur | l'application doit valoir a priori |
+    | intellectuel | homogène à la catégorie |
+    | sensible | homogène au phénomène |
+
+    ? Schème transcendantal : représentation médiatisante, pure, à la fois intellectuelle et sensible, qui permet d'appliquer une catégorie à des phénomènes.
+
+    ! Le risque est une régression : un troisième terme n'en demande-t-il pas un quatrième ? {sky}Hall{/sky} rapporte le rapprochement avec le troisième homme du Parménide.
+  passage:
+    label: "Texte"
+    text: "Cela étant, il est clair qu'il doit y avoir {coral}un troisième terme{/coral}, qui doit entretenir une relation d'homogénéité d'un côté avec la catégorie, de l'autre avec le phénomène, et rendre possible l'application de celle-là à celui-ci. Cette représentation médiatisante doit être {amber}pure{/amber} (dépourvue de tout élément empirique) et cependant d'un côté {violet}intellectuelle{/violet}, de l'autre {violet}sensible{/violet}. Tel est {coral}le schème transcendantal{/coral}."
+    part: "Le problème de la subsomption"
+  points:
+  - id: kant-crp-schematisme-t3-1
+    fragment: "1/2"
+    sentence: "« Cela étant, __il est clair qu'il doit y avoir__ ___, qui doit entretenir une relation d'homogénéité d'un côté avec la catégorie, de l'autre avec le phénomène, et rendre possible l'application de celle-là à celui-ci. »"
+    answer: "un troisième terme"
+    alt: []
+  - id: kant-crp-schematisme-t3-2
+    fragment: "1/2"
+    sentence: "« Cela étant, il est clair qu'il doit y avoir un troisième terme, __qui doit entretenir__ ___ d'un côté avec la catégorie, de l'autre avec le phénomène, et rendre possible l'application de celle-là à celui-ci. »"
+    answer: "une relation d'homogénéité"
+    alt: []
+  - id: kant-crp-schematisme-t3-3
+    fragment: "2/2"
+    sentence: "« __Cette représentation médiatisante doit être__ ___ (dépourvue de tout élément empirique) et cependant d'un côté intellectuelle, de l'autre sensible. Tel est le schème transcendantal. »"
+    answer: "pure"
+    alt: []
+  - id: kant-crp-schematisme-t3-4
+    fragment: "2/2"
+    sentence: "« Cette représentation médiatisante doit être pure (dépourvue de tout élément empirique) et cependant d'un côté intellectuelle, de l'autre sensible. __Tel est__ ___. »"
+    answer: "le schème transcendantal"
+    alt: []
+  - id: kant-crp-schematisme-t3-5
+    fragment: "2/2"
+    sentence: "« Cette représentation médiatisante doit être pure (dépourvue de tout élément empirique) __et cependant d'un côté__ ___. Tel est le schème transcendantal. »"
+    answer: "intellectuelle, de l'autre sensible"
+    alt: []
+  - id: kant-crp-schematisme-t3-6
+    sentence: "Le troisième terme doit être homogène à la catégorie d'un côté, au ___ de l'autre."
+    answer: "phénomène"
+    alt: []
+  - id: kant-crp-schematisme-t3-7
+    sentence: "Un **schème transcendantal** est une représentation ___, à la fois intellectuelle et sensible."
+    answer: "médiatisante"
+    alt: []
+  - id: kant-crp-schematisme-t3-e1
+    sentence: "À ce stade, on a un nom et un cahier des ___, mais rien encore qui le remplisse."
+    answer: "charges"
+    alt: []
+- id: kant-crp-schematisme-t4
+  title: "Le temps fait le médiateur"
+  notes: |-
+    **Une détermination transcendantale du temps tient des deux côtés :** {coral}**réglée a priori comme la catégorie, présente en tout phénomène comme le temps, elle est le schème**{/coral}.
+
+    **Pourquoi le temps et non l'espace ?** L'espace ne contient que les phénomènes externes ; le temps, forme du sens interne, contient {amber}__toute représentation__{/amber}. Le problème est ainsi résolu en général ; reste à dire ce qu'est ce schème, et lequel revient à chaque catégorie.
+
+    **Pourquoi « détermination » du temps, et non le temps seul ?** Le temps nu offre un divers ; il faut qu'une {green}règle de l'entendement{/green} y trace une figure, succession, persistance ou simultanéité.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | Catégories et intuitions empiriques ne sont pas homogènes. | prémisse |
+    | 2 | Des schèmes, homogènes aux deux, doivent les relier. | de 1 |
+    | 3 | Les catégories sont des règles a priori de synthèse. | déductions |
+    | 4 | Tous les phénomènes sont dans le temps. | Esthétique |
+    | 5 | Les schèmes reposent sur des règles a priori de synthèse. | de 2 et 3 |
+    | 6 | Les schèmes ont un caractère temporel. | de 2 et 4 |
+    | 7 | Ils permettent de subsumer les intuitions sous les catégories. | de 5 et 6 |
+
+    ! La solution suppose acquis ce que l'Esthétique a établi : aucun phénomène hors du temps.
+  tables:
+  - table: etape-proposition-d-ou-elle-vient
+    exercises:
+    - {kind: bank, column: Proposition}
+    - {kind: cell, column: D'où elle vient}
+  passage:
+    label: "Texte"
+    text: "Le concept de l'entendement contient l'unité synthétique pure du divers en général. Le temps, comme condition formelle du divers du sens interne, donc de la liaison de toutes les représentations, contient un divers a priori dans l'intuition pure. Or, {coral}une détermination transcendantale du temps{/coral} est homogène à la catégorie (qui en constitue l'unité), en ce qu'elle est {amber}universelle{/amber} et repose sur une règle a priori. Mais elle est, d'un autre côté, homogène au phénomène, en ceci que {violet}le temps se trouve contenu dans toute représentation empirique{/violet} du divers. Par conséquent, une application de la catégorie à des phénomènes sera possible par l'intermédiaire de la détermination transcendantale du temps qui, comme schème des concepts de l'entendement, médiatise la subsomption des phénomènes sous la catégorie."
+    part: "Le problème de la subsomption"
+  points:
+  - id: kant-crp-schematisme-t4-1
+    fragment: "2/5"
+    sentence: "« Le temps, comme condition formelle du divers du sens interne, donc de la liaison de toutes les représentations, __contient__ ___ dans l'intuition pure. »"
+    answer: "un divers a priori"
+    alt: []
+  - id: kant-crp-schematisme-t4-2
+    fragment: "3/5"
+    sentence: "« Or, une détermination transcendantale du temps est homogène à la catégorie (qui en constitue l'unité), __en ce qu'elle est__ ___ et repose sur une règle a priori. »"
+    answer: "universelle"
+    alt: []
+  - id: kant-crp-schematisme-t4-3
+    fragment: "3/5"
+    sentence: "« Or, __une détermination transcendantale du temps est__ ___ (qui en constitue l'unité), en ce qu'elle est universelle et repose sur une règle a priori. »"
+    answer: "homogène à la catégorie"
+    alt: []
+  - id: kant-crp-schematisme-t4-4
+    fragment: "3/5"
+    sentence: "« __Or,__ ___ est homogène à la catégorie (qui en constitue l'unité), en ce qu'elle est universelle et repose sur une règle a priori. »"
+    answer: "une détermination transcendantale du temps"
+    alt: []
+  - id: kant-crp-schematisme-t4-5
+    fragment: "4/5"
+    sentence: "« Mais elle est, d'un autre côté, homogène au phénomène, en ceci que __le temps se trouve contenu dans__ ___. »"
+    answer: "toute représentation empirique du divers"
+    alt: []
+  - id: kant-crp-schematisme-t4-6
+    fragment: "5/5"
+    sentence: "« Par conséquent, une application de la catégorie à des phénomènes sera possible par l'intermédiaire de la détermination transcendantale du temps qui, __comme schème des concepts de l'entendement,__ ___ des phénomènes sous la catégorie. »"
+    answer: "médiatise la subsomption"
+    alt: []
+  - id: kant-crp-schematisme-t4-7
+    sentence: "Le temps est préféré à l'espace parce qu'il contient toute représentation, comme forme du sens ___."
+    answer: "interne"
+    alt: []
+  - id: kant-crp-schematisme-t4-8
+    sentence: "La détermination du temps est homogène à la catégorie parce qu'elle repose sur une règle a ___."
+    answer: "priori"
+    alt: []
+  - id: kant-crp-schematisme-t4-e1
+    sentence: "Le problème est résolu en général ; reste à dire quel schème revient à chaque ___."
+    answer: "catégorie"
+    alt: []
+- id: kant-crp-schematisme-t5
+  title: "Le schème n'est pas une image"
+  notes: |-
+    **Produit de l'imagination, le schème n'est pas une image :** {coral}**c'est la représentation d'une méthode générale pour procurer à un concept son image**{/coral}.
+
+    **Pourquoi cette distinction maintenant ?** On pourrait croire que le troisième terme demandé est {amber}__une image intermédiaire__{/amber}, à mi-chemin du concept et de la chose. Une image est particulière : elle retomberait d'un côté. La définition prépare l'examen des concepts sensibles.
+
+    **Pourquoi mille ?** {yellow}Je ne distingue pas d'un coup d'œil mille points{/yellow}, et je pense pourtant le nombre mille sans peine : je sais comment le produire.
+
+    **Pourquoi l'imagination ?** Elle a un pied dans chaque source, note {sky}Hall{/sky} : elle {green}compose du sensible{/green} selon une règle.
+
+    | | Image | Schème |
+    | caractère | particulière | général |
+    | exemple | cinq points | la méthode pour figurer un nombre |
+
+    ? Image : figure sensible particulière, produite par l'imagination.
+  passage:
+    label: "Texte"
+    text: "{coral}Le schème est toujours, en lui-même, un simple produit de l'imagination{/coral} ; mais étant donné que la synthèse qu'accomplit cette dernière n'a pour objectif aucune intuition particulière, mais seulement l'unité dans la détermination de la sensibilité, le schème doit cependant être {amber}distingué de l'image{/amber}. Ainsi, quand je place cinq points l'un derrière l'autre : ....., c'est là {yellow}une image du nombre cinq{/yellow}. En revanche, quand je me borne à penser un nombre en général, qui peut alors être cinq ou cent, cette pensée est davantage la représentation d'une méthode pour représenter, conformément à un certain concept, une multiplicité (par exemple mille) dans une image, que cette image même – laquelle, dans ce dernier cas, je pourrais difficilement embrasser du regard et comparer au concept. C'est alors {coral}cette représentation d'une méthode générale de l'imagination pour procurer à un concept son image{/coral} que j'appelle le schème correspondant à ce concept."
+    part: "Le schème et l'image"
+  points:
+  - id: kant-crp-schematisme-t5-1
+    fragment: "1/4"
+    sentence: "« Le schème est toujours, en lui-même, un simple produit de l'imagination ; mais étant donné que la synthèse qu'accomplit cette dernière n'a pour objectif aucune intuition particulière, mais seulement l'unité dans la détermination de la sensibilité, __le schème doit cependant être__ ___. »"
+    answer: "distingué de l'image"
+    alt: []
+  - id: kant-crp-schematisme-t5-2
+    fragment: "1/4"
+    sentence: "« __Le schème est toujours, en lui-même,__ ___ ; mais étant donné que la synthèse qu'accomplit cette dernière n'a pour objectif aucune intuition particulière, mais seulement l'unité dans la détermination de la sensibilité, le schème doit cependant être distingué de l'image. »"
+    answer: "un simple produit de l'imagination"
+    alt: []
+  - id: kant-crp-schematisme-t5-3
+    fragment: "2/4"
+    sentence: "« Ainsi, quand je place cinq points l'un derrière l'autre : ....., __c'est là__ ___. »"
+    answer: "une image du nombre cinq"
+    alt: []
+  - id: kant-crp-schematisme-t5-4
+    fragment: "3/4"
+    sentence: "« En revanche, quand je me borne à penser un nombre en général, qui peut alors être cinq ou cent, cette pensée est davantage la représentation d'une méthode pour représenter, conformément à un certain concept, __une multiplicité__ (___) dans une image, que cette image même – laquelle, dans ce dernier cas, je pourrais difficilement embrasser du regard et comparer au concept. »"
+    answer: "par exemple mille"
+    alt: []
+  - id: kant-crp-schematisme-t5-5
+    fragment: "4/4"
+    sentence: "« C'est alors __cette représentation__ d'___ pour procurer à un concept son image que j'appelle le schème correspondant à ce concept. »"
+    answer: "une méthode générale de l'imagination"
+    alt: []
+  - id: kant-crp-schematisme-t5-6
+    fragment: "4/4"
+    sentence: "« C'est alors __cette représentation d'une méthode générale de l'imagination__ ___ que j'appelle le schème correspondant à ce concept. »"
+    answer: "pour procurer à un concept son image"
+    alt: []
+  - id: kant-crp-schematisme-t5-7
+    sentence: "Cinq points placés l'un derrière l'autre sont une ___ du nombre cinq, non son schème."
+    answer: "image"
+    alt: []
+  - id: kant-crp-schematisme-t5-8
+    sentence: "La synthèse de l'imagination vise ici non une intuition particulière, mais l'___ dans la détermination de la sensibilité."
+    answer: "unité"
+    alt: []
+  - id: kant-crp-schematisme-t5-e1
+    sentence: "La distinction écarte l'idée que le troisième terme serait une ___ intermédiaire."
+    answer: "image"
+    alt: []
+- id: kant-crp-schematisme-t6
+  title: "Le triangle et le chien"
+  notes: |-
+    **Les concepts sensibles eux-mêmes reposent sur des schèmes :** {coral}**aucune image n'égale l'universalité du triangle ni celle du chien, qui sont des règles pour tracer des figures**{/coral}.
+
+    **Pourquoi ce détour par des concepts qui ne posaient pas problème ?** Il montre que le schème n'est pas un expédient forgé pour les catégories : {amber}__tout concept__{/amber} qui s'applique au sensible en a besoin. On mesurera par contraste ce qu'a de propre le schème d'un concept pur.
+
+    **Quel adversaire ?** {sky}Hall{/sky} : l'idée abstraite de {sky}Locke{/sky}, triangle qui vaudrait pour tous sans être aucun, que {sky}Berkeley{/sky} déclarait impossible à former en image. Un schème n'étant pas une image, {green}l'objection tombe{/green}.
+
+    | Concept | Ce que son schème règle |
+    | triangle (sensible pur) | des figures pures dans l'espace |
+    | chien (empirique) | la figure d'un quadrupède en général |
+
+    ! Le schème ne s'obtient pas en brouillant des images particulières : il les précède comme règle.
+  passage:
+    label: "Texte"
+    text: "En fait, {coral}nos concepts sensibles purs ne reposent pas sur des images des objets, mais sur des schèmes{/coral}. Pour le concept d'{violet}un triangle en général{/violet}, nulle image ne lui serait jamais adéquate. En effet, elle n'atteindrait pas l'universalité du concept, qui fait que celui-ci vaut pour tous les triangles, rectangles, à angles obliques, etc., mais elle serait toujours limitée simplement à une partie de cette sphère. Le schème du triangle ne peut jamais exister ailleurs que {amber}dans la pensée{/amber}, et signifie une règle de la synthèse de l'imagination par rapport à des figures pures dans l'espace. […] {yellow}Le concept de chien{/yellow} signifie une règle d'après laquelle mon imagination peut tracer dans sa dimension de généralité la figure d'un quadrupède, sans être limitée à quelque figure particulière que m'offre l'expérience ou encore à quelque image possible que je puisse présenter in concreto."
+    part: "Le schème et l'image"
+  points:
+  - id: kant-crp-schematisme-t6-1
+    fragment: "1/4"
+    sentence: "« En fait, nos concepts sensibles purs __ne reposent pas sur des images des objets, mais__ ___. »"
+    answer: "sur des schèmes"
+    alt: []
+  - id: kant-crp-schematisme-t6-2
+    fragment: "2/4"
+    sentence: "« Pour le concept d'un triangle en général, nulle image ne lui serait jamais adéquate. En effet, __elle n'atteindrait pas__ ___, qui fait que celui-ci vaut pour tous les triangles, rectangles, à angles obliques, etc., mais elle serait toujours limitée simplement à une partie de cette sphère. »"
+    answer: "l'universalité du concept"
+    alt: []
+  - id: kant-crp-schematisme-t6-3
+    fragment: "3/4"
+    sentence: "« Le schème du triangle __ne peut jamais exister ailleurs que__ ___, et signifie une règle de la synthèse de l'imagination par rapport à des figures pures dans l'espace. »"
+    answer: "dans la pensée"
+    alt: []
+  - id: kant-crp-schematisme-t6-4
+    fragment: "3/4"
+    sentence: "« Le schème du triangle ne peut jamais exister ailleurs que dans la pensée, __et signifie__ ___ par rapport à des figures pures dans l'espace. »"
+    answer: "une règle de la synthèse de l'imagination"
+    alt: []
+  - id: kant-crp-schematisme-t6-5
+    fragment: "4/4"
+    sentence: "« […] Le concept de chien signifie une règle d'après laquelle mon imagination peut __tracer dans sa dimension de généralité__ ___, sans être limitée à quelque figure particulière que m'offre l'expérience ou encore à quelque image possible que je puisse présenter in concreto. »"
+    answer: "la figure d'un quadrupède"
+    alt: []
+  - id: kant-crp-schematisme-t6-6
+    sentence: "Nulle image n'est adéquate au concept d'un ___ en général."
+    answer: "triangle"
+    alt: []
+  - id: kant-crp-schematisme-t6-7
+    sentence: "L'idée abstraite de triangle de Locke avait été jugée impossible à former par ___."
+    answer: "Berkeley"
+    alt: []
+  - id: kant-crp-schematisme-t6-8
+    sentence: "Le concept de ___ est une règle pour tracer la figure d'un quadrupède."
+    answer: "chien"
+    alt: []
+  - id: kant-crp-schematisme-t6-e1
+    sentence: "Le détour montre que le schème n'est pas un expédient : tout ___ appliqué au sensible en a besoin."
+    answer: "concept"
+    alt: []
+- id: kant-crp-schematisme-t7
+  title: "Un art caché"
+  notes: |-
+    **Le schématisme est un art caché dans l'âme ;** {coral}**celui d'un concept pur ne se ramène à aucune image : il est la synthèse pure réglée par la catégorie**{/coral}.
+
+    **Pourquoi cet aveu ?** {sky}Kant{/sky} renonce à décrire le mécanisme et s'en tient à ce que l'analyse peut garantir : sa nécessité et sa fonction. Il peut alors {amber}__énumérer les schèmes__{/amber} catégorie par catégorie, sans expliquer comment l'imagination s'y prend.
+
+    **Que dit-il dans le passage sauté ?** L'image est un produit du pouvoir empirique de l'imagination ; le schème des concepts sensibles est comme un {violet}monogramme{/violet} de l'imagination pure, par lequel seulement les images deviennent possibles.
+
+    ? Monogramme : tracé abrégé qui sert de règle à des images sans en être une.
+
+    **Pourquoi aucune image, ici ?** {yellow}On dessine un chien, on ne dessine pas la causalité{/yellow} : son schème ne règle que {green}l'ordre du temps{/green}.
+
+    ! Le texte coupe avant la fin de la dernière phrase, qui rattache ce produit à l'unité de l'aperception.
+  passage:
+    label: "Texte"
+    text: "{coral}Ce schématisme de notre entendement{/coral} relativement aux phénomènes et à leur simple forme est {violet}un art caché dans les profondeurs de l'âme humaine{/violet}, dont nous arracherons toujours difficilement les vrais mécanismes à la nature pour les mettre à découvert devant nos yeux. […] Au contraire, {amber}le schème d'un concept pur de l'entendement{/amber} est quelque chose qui {coral}ne peut être ramené à aucune image{/coral} : il n'est en fait que la synthèse pure accomplie conformément à une règle de l'unité d'après des concepts en général, laquelle règle est exprimée par la catégorie, et il est un produit transcendantal de l'imagination qui concerne la détermination du sens interne."
+    part: "Le schème et l'image"
+  points:
+  - id: kant-crp-schematisme-t7-1
+    fragment: "1/3"
+    sentence: "« Ce schématisme de notre entendement relativement aux phénomènes et à leur simple forme __est__ ___ dans les profondeurs de l'âme humaine, dont nous arracherons toujours difficilement les vrais mécanismes à la nature pour les mettre à découvert devant nos yeux. »"
+    answer: "un art caché"
+    alt: []
+  - id: kant-crp-schematisme-t7-2
+    fragment: "1/3"
+    sentence: "« Ce schématisme de notre entendement relativement aux phénomènes et à leur simple forme est __un art caché__ ___, dont nous arracherons toujours difficilement les vrais mécanismes à la nature pour les mettre à découvert devant nos yeux. »"
+    answer: "dans les profondeurs de l'âme humaine"
+    alt: []
+  - id: kant-crp-schematisme-t7-3
+    fragment: "2/3"
+    sentence: "« […] Au contraire, le schème d'un concept pur de l'entendement est quelque chose __qui ne peut être ramené à__ ___ : »"
+    answer: "aucune image"
+    alt: []
+  - id: kant-crp-schematisme-t7-4
+    fragment: "3/3"
+    sentence: "« il n'est en fait que la synthèse pure accomplie conformément à une règle de l'unité d'après des concepts en général, __laquelle règle est exprimée__ ___, et il est un produit transcendantal de l'imagination qui concerne la détermination du sens interne. »"
+    answer: "par la catégorie"
+    alt: []
+  - id: kant-crp-schematisme-t7-5
+    fragment: "3/3"
+    sentence: "« il n'est en fait que la synthèse pure accomplie conformément à une règle de l'unité d'après des concepts en général, laquelle règle est exprimée par la catégorie, __et il est__ ___ qui concerne la détermination du sens interne. »"
+    answer: "un produit transcendantal de l'imagination"
+    alt: []
+  - id: kant-crp-schematisme-t7-6
+    sentence: "Le schème des concepts sensibles est comme un ___ de l'imagination pure."
+    answer: "monogramme"
+    alt: []
+  - id: kant-crp-schematisme-t7-7
+    sentence: "Le schème d'un concept pur est la synthèse pure conforme à une règle que la ___ exprime."
+    answer: "catégorie"
+    alt: []
+  - id: kant-crp-schematisme-t7-e1
+    sentence: "Renonçant à décrire le mécanisme, Kant peut passer à l'___ des schèmes catégorie par catégorie."
+    answer: "énumération"
+    alt: []
+- id: kant-crp-schematisme-t8
+  title: "La grandeur : le nombre"
+  notes: |-
+    **Les images pures des grandeurs sont l'espace et le temps ;** {coral}**le schème de la grandeur est le nombre, addition successive de l'unité à l'unité**{/coral}.
+
+    **Où mène cette première application ?** Elle montre la formule à l'œuvre : une catégorie devient une {amber}__opération dans le temps__{/amber}. Les axiomes de l'intuition en tireront que tous les phénomènes sont des grandeurs extensives.
+
+    **Pourquoi le nombre et non l'espace ?** L'espace n'est qu'une image, et seulement du sens externe ; compter vaut pour {green}tout objet{/green}.
+
+    **Pourquoi « je produis le temps » ?** {yellow}Compter un, deux, trois{/yellow}, c'est ajouter des moments successifs : la suite se fait à mesure que je saisis.
+
+    ! Le nombre est ici une méthode, comme dans l'exemple des cinq points.
+  passage:
+    label: "Texte"
+    text: "L'image pure qui présente toutes les grandeurs (quantorum) au sens externe est l'espace, tandis que celle de tous les objets des sens en général est le temps. Mais {coral}le schème pur de la grandeur{/coral} (quantitatis), envisagée comme concept de l'entendement, est {coral}le nombre{/coral}, lequel est une représentation qui embrasse {violet}l'addition successive de l'unité à l'unité{/violet} (homogène). Donc, le nombre n'est autre que l'unité de la synthèse du divers compris dans une intuition homogène en général, rendue possible par le fait que {amber}je produis le temps lui-même{/amber} dans l'appréhension de l'intuition."
+    part: "Les schèmes des catégories"
+  points:
+  - id: kant-crp-schematisme-t8-1
+    fragment: "1/3"
+    sentence: "« L'image pure qui présente toutes les grandeurs (quantorum) __au sens externe est__ ___, tandis que celle de tous les objets des sens en général est le temps. »"
+    answer: "l'espace"
+    alt: []
+  - id: kant-crp-schematisme-t8-2
+    fragment: "2/3"
+    sentence: "« Mais le schème pur de la grandeur (quantitatis), __envisagée comme concept de l'entendement, est__ ___, lequel est une représentation qui embrasse l'addition successive de l'unité à l'unité (homogène). »"
+    answer: "le nombre"
+    alt: []
+  - id: kant-crp-schematisme-t8-3
+    fragment: "2/3"
+    sentence: "« Mais le schème pur de la grandeur (quantitatis), envisagée comme concept de l'entendement, est le nombre, __lequel est une représentation qui embrasse__ ___ (homogène). »"
+    answer: "l'addition successive de l'unité à l'unité"
+    alt: []
+  - id: kant-crp-schematisme-t8-4
+    fragment: "3/3"
+    sentence: "« Donc, le nombre n'est autre que l'unité de la synthèse du divers compris dans une intuition homogène en général, __rendue possible par le fait que__ ___ dans l'appréhension de l'intuition. »"
+    answer: "je produis le temps lui-même"
+    alt: []
+  - id: kant-crp-schematisme-t8-5
+    sentence: "Le schème pur de la grandeur est le ___."
+    answer: "nombre"
+    alt: []
+  - id: kant-crp-schematisme-t8-6
+    sentence: "L'image pure de tous les objets des sens en général est le ___."
+    answer: "temps"
+    alt: []
+  - id: kant-crp-schematisme-t8-e1
+    sentence: "Les axiomes de l'intuition tireront de ce schème que tous les phénomènes sont des grandeurs ___."
+    answer: "extensives"
+    alt: []
+- id: kant-crp-schematisme-t9
+  title: "La réalité : remplir le temps"
+  notes: |-
+    **La réalité répond à la sensation, la négation au vide ;** {coral}**son schème est la production continue d'un degré qui remplit plus ou moins le temps**{/coral}.
+
+    **Que prépare ce schème ?** Les {amber}__anticipations de la perception__{/amber} : sans rien savoir d'une sensation avant de l'avoir, on sait qu'elle aura un degré, entre sa présence et zéro.
+
+    **Pourquoi « continue » ?** Entre un degré donné et rien, il y a toujours {green}des degrés intermédiaires{/green} : {yellow}une lumière qu'on baisse ne saute pas à l'obscurité{/yellow}.
+
+    | Catégorie de la qualité | Dans le temps |
+    | réalité | temps rempli |
+    | négation | temps vide |
+
+    ! La phrase sautée dit que ce qui, dans les phénomènes, répond à la sensation est leur matière transcendantale.
+  passage:
+    label: "Texte"
+    text: "La réalité est, dans le concept pur de l'entendement, {coral}ce qui correspond à une sensation en général{/coral}, donc ce dont le concept indique en lui-même une existence (dans le temps) ; la négation, ce dont le concept représente une non-existence (dans le temps). L'opposition de ces deux termes intervient donc dans la distinction qui s'introduit dans le même temps, selon qu'il s'agit {violet}d'un temps rempli ou d'un temps vide{/violet}. […] le schème d'une réalité comme quantité de quelque chose, en tant que ce quelque chose remplit le temps, est précisément {coral}cette production continue et uniforme de cette réalité dans le temps{/coral}, au fil de quoi l'on descend, dans le temps, de la sensation possédant {amber}un certain degré{/amber} jusqu'à sa disparition, ou bien l'on monte progressivement de la négation de cette sensation jusqu'à la grandeur qui la caractérise."
+    part: "Les schèmes des catégories"
+  points:
+  - id: kant-crp-schematisme-t9-1
+    fragment: "1/3"
+    sentence: "« La réalité est, dans le concept pur de l'entendement, ce qui correspond à une sensation en général, donc ce dont le concept indique en lui-même une existence (dans le temps) ; __la négation, ce dont le concept représente__ ___ (dans le temps). »"
+    answer: "une non-existence"
+    alt: []
+  - id: kant-crp-schematisme-t9-2
+    fragment: "1/3"
+    sentence: "« La réalité est, dans le concept pur de l'entendement, __ce qui correspond__ ___, donc ce dont le concept indique en lui-même une existence (dans le temps) ; la négation, ce dont le concept représente une non-existence (dans le temps). »"
+    answer: "à une sensation en général"
+    alt: []
+  - id: kant-crp-schematisme-t9-3
+    fragment: "2/3"
+    sentence: "« L'opposition de ces deux termes intervient donc dans la distinction qui s'introduit dans le même temps, __selon qu'il s'agit__ ___. »"
+    answer: "d'un temps rempli ou d'un temps vide"
+    alt: []
+  - id: kant-crp-schematisme-t9-4
+    fragment: "3/3"
+    sentence: "« […] le schème d'une réalité comme quantité de quelque chose, en tant que ce quelque chose remplit le temps, est précisément cette production continue et uniforme de cette réalité dans le temps, au fil de quoi l'on descend, dans le temps, __de la sensation possédant__ ___ jusqu'à sa disparition, ou bien l'on monte progressivement de la négation de cette sensation jusqu'à la grandeur qui la caractérise. »"
+    answer: "un certain degré"
+    alt: []
+  - id: kant-crp-schematisme-t9-5
+    fragment: "3/3"
+    sentence: "« […] le schème d'une réalité comme quantité de quelque chose, en tant que ce quelque chose remplit le temps, __est précisément__ ___ de cette réalité dans le temps, au fil de quoi l'on descend, dans le temps, de la sensation possédant un certain degré jusqu'à sa disparition, ou bien l'on monte progressivement de la négation de cette sensation jusqu'à la grandeur qui la caractérise. »"
+    answer: "cette production continue et uniforme"
+    alt: []
+  - id: kant-crp-schematisme-t9-6
+    sentence: "L'opposition de la réalité et de la négation distingue un temps rempli d'un temps ___."
+    answer: "vide"
+    alt: []
+  - id: kant-crp-schematisme-t9-7
+    sentence: "Le schème de la réalité est la production continue d'un ___ dans le temps."
+    answer: "degré"
+    alt: []
+  - id: kant-crp-schematisme-t9-e1
+    sentence: "Ce schème prépare les ___ de la perception."
+    answer: "anticipations"
+    alt: []
+- id: kant-crp-schematisme-t10
+  title: "La substance : ce qui persiste"
+  notes: |-
+    **Le schème de la substance est la persistance du réel :** {coral}**un substrat qui demeure quand tout change, seul terme par rapport auquel se déterminent succession et simultanéité**{/coral}.
+
+    **Pourquoi la parenthèse ?** Elle donne déjà la {amber}__raison__{/amber} que développera la première analogie : le temps, immuable, ne se perçoit pas ; il lui faut dans le phénomène un répondant qui demeure. La relation commence ainsi par la permanence, avant la succession et la simultanéité.
+
+    **Qu'ajoute le schème à la catégorie ?** La pure substance n'est qu'un {green}sujet qui n'est prédicat de rien{/green} ; le temps lui donne de quoi la reconnaître : ce qui reste.
+
+    **Quelle image ?** {yellow}La cire fond, change de forme et d'odeur{/yellow}, et quelque chose y est tenu pour demeurer.
+
+    ! « Le temps ne s'écoule pas » : c'est ce qui s'y trouve qui passe.
+  passage:
+    label: "Texte"
+    text: "{coral}Le schème de la substance est la persistance du réel dans le temps{/coral}, c'est-à-dire la représentation de ce réel comme constituant {violet}un substrat{/violet} de la détermination empirique du temps en général : un substrat, donc, qui demeure, tandis que tout le reste change. (Le temps ne s'écoule pas, mais {amber}en lui s'écoule l'existence de ce qui est soumis au changement{/amber}. Au temps donc, qui est lui-même immuable et stable, correspond dans le phénomène ce qui est immuable dans l'existence, c'est-à-dire la substance, et c'est en elle uniquement que peuvent être déterminées la succession et la simultanéité temporelles des phénomènes.)"
+    part: "Les schèmes des catégories"
+  points:
+  - id: kant-crp-schematisme-t10-1
+    fragment: "1/3"
+    sentence: "« Le schème de la substance est la persistance du réel dans le temps, c'est-à-dire la représentation de ce réel __comme constituant__ ___ de la détermination empirique du temps en général : un substrat, donc, qui demeure, tandis que tout le reste change. »"
+    answer: "un substrat"
+    alt: []
+  - id: kant-crp-schematisme-t10-2
+    fragment: "1/3"
+    sentence: "« __Le schème de la substance est__ ___, c'est-à-dire la représentation de ce réel comme constituant un substrat de la détermination empirique du temps en général : un substrat, donc, qui demeure, tandis que tout le reste change. »"
+    answer: "la persistance du réel dans le temps"
+    alt: []
+  - id: kant-crp-schematisme-t10-3
+    fragment: "2/3"
+    sentence: "« (__Le temps__ ___, mais en lui s'écoule l'existence de ce qui est soumis au changement. »"
+    answer: "ne s'écoule pas"
+    alt: []
+  - id: kant-crp-schematisme-t10-4
+    fragment: "3/3"
+    sentence: "« Au temps donc, __qui est lui-même__ ___, correspond dans le phénomène ce qui est immuable dans l'existence, c'est-à-dire la substance, et c'est en elle uniquement que peuvent être déterminées la succession et la simultanéité temporelles des phénomènes.) »"
+    answer: "immuable et stable"
+    alt: []
+  - id: kant-crp-schematisme-t10-5
+    fragment: "3/3"
+    sentence: "« Au temps donc, qui est lui-même immuable et stable, correspond dans le phénomène ce qui est immuable dans l'existence, c'est-à-dire la substance, et c'est en elle uniquement __que peuvent être déterminées__ ___ temporelles des phénomènes.) »"
+    answer: "la succession et la simultanéité"
+    alt: []
+  - id: kant-crp-schematisme-t10-6
+    sentence: "Le schème de la substance est la ___ du réel dans le temps."
+    answer: "persistance"
+    alt: []
+  - id: kant-crp-schematisme-t10-7
+    sentence: "Le temps ne s'écoule pas ; en lui s'écoule l'existence de ce qui est soumis au ___."
+    answer: "changement"
+    alt: []
+  - id: kant-crp-schematisme-t10-e1
+    sentence: "La parenthèse donne déjà la raison que développera la première ___."
+    answer: "analogie"
+    alt: []
+- id: kant-crp-schematisme-t11
+  title: "Cause, communauté, modalités"
+  notes: |-
+    **La cause se schématise en succession réglée, la communauté en simultanéité réglée ;** {coral}**possibilité, réalité et nécessité en accord avec le temps, existence à un moment, existence en tout temps**{/coral}.
+
+    **Pourquoi la causalité importe-t-elle le plus ici ?** Elle répond à la question de départ : on ne voit pas la cause, mais on peut reconnaître {amber}__une succession qui obéit à une règle__{/amber}. La deuxième analogie prouvera que toute succession objective en est une.
+
+    **Que montre** {sky}**Hall**{/sky} **sur ce cas ?** On va du jugement hypothétique à la catégorie de cause, puis à son schème : {green}forme logique, concept pur, détermination du temps{/green}.
+
+    | Catégorie | Schème |
+    | cause | succession soumise à une règle |
+    | communauté | simultanéité réglée des déterminations |
+    | possibilité | accord avec les conditions du temps |
+    | réalité (modale) | existence dans un temps déterminé |
+    | nécessité | existence en tout temps |
+
+    ! La réalité de la modalité, l'existence, ne se confond pas avec la réalité de la qualité, ce qui répond à la sensation.
+  passage:
+    label: "Texte"
+    text: "Le schème de la cause et de la causalité d'une chose en général est le réel auquel, une fois qu'il est posé arbitrairement, {coral}quelque chose d'autre succède toujours{/coral}. Il consiste donc dans la succession du divers, en tant qu'elle est {violet}soumise à une règle{/violet}. Le schème de la communauté (action réciproque), ou de la causalité réciproque des substances relativement à leurs accidents, est {amber}la simultanéité des déterminations{/amber} de l'une avec celles de l'autre d'après une règle générale. Le schème de la possibilité est l'accord de la synthèse de différentes représentations avec les conditions du temps en général […]. Le schème de la réalité est {violet}l'existence dans un temps déterminé{/violet}. Le schème de la nécessité est {violet}l'existence d'un objet en tout temps{/violet}."
+    part: "Les schèmes des catégories"
+  points:
+  - id: kant-crp-schematisme-t11-1
+    fragment: "1/6"
+    sentence: "« Le schème de la cause et de la causalité d'une chose en général est le réel auquel, __une fois qu'il est posé arbitrairement,__ ___. »"
+    answer: "quelque chose d'autre succède toujours"
+    alt: []
+  - id: kant-crp-schematisme-t11-2
+    fragment: "2/6"
+    sentence: "« Il consiste donc dans __la succession du divers, en tant qu'elle est__ ___. »"
+    answer: "soumise à une règle"
+    alt: []
+  - id: kant-crp-schematisme-t11-3
+    fragment: "3/6"
+    sentence: "« Le schème de la communauté (action réciproque), ou de la causalité réciproque des substances __relativement à leurs accidents, est__ ___ de l'une avec celles de l'autre d'après une règle générale. »"
+    answer: "la simultanéité des déterminations"
+    alt: []
+  - id: kant-crp-schematisme-t11-4
+    fragment: "5/6"
+    sentence: "« __Le schème de la réalité est l'existence__ ___. »"
+    answer: "dans un temps déterminé"
+    alt: []
+  - id: kant-crp-schematisme-t11-5
+    fragment: "6/6"
+    sentence: "« __Le schème de la nécessité est l'existence d'un objet__ ___. »"
+    answer: "en tout temps"
+    alt: []
+  - id: kant-crp-schematisme-t11-6
+    sentence: "Le schème de la communauté est la ___ réglée des déterminations des substances."
+    answer: "simultanéité"
+    alt: []
+  - id: kant-crp-schematisme-t11-7
+    sentence: "Le schème de la ___ est l'accord de la synthèse des représentations avec les conditions du temps."
+    answer: "possibilité"
+    alt: []
+  - id: kant-crp-schematisme-t11-e1
+    sentence: "La deuxième analogie prouvera que toute succession objective est soumise à une ___."
+    answer: "règle"
+    alt: []
+- id: kant-crp-schematisme-t12
+  title: "Quatre déterminations du temps"
+  notes: |-
+    **Les schèmes sont des déterminations a priori du temps selon des règles,** {coral}**portant sur sa série, son contenu, son ordre et son ensemble**{/coral}.
+
+    **Que fait cette phrase ?** Elle {amber}__rassemble__{/amber} l'énumération sous la formule annoncée au début : la détermination transcendantale du temps. Une dernière question reste : que gagne et que perd une catégorie ainsi schématisée.
+
+    | Titre des catégories | Schème | Porte sur |
+    | quantité | le nombre | la série du temps |
+    | qualité | le remplissement du temps | le contenu du temps |
+    | relation | le rapport des perceptions selon une règle | l'ordre du temps |
+    | modalité | le temps comme corrélat de l'objet | l'ensemble du temps |
+
+    **Pourquoi quatre et non douze ?** Chaque titre a sa manière de toucher au temps ; les moments d'un titre en sont {green}les variantes{/green}.
+
+    ! L'ordre est celui de la table des catégories : le retenir donne le plan des principes.
+  passage:
+    label: "Texte"
+    text: "{coral}Les schèmes ne sont par conséquent autre chose que des déterminations a priori du temps d'après des règles{/coral}, et ces déterminations portent, en suivant l'ordre des catégories, sur {violet}la série du temps{/violet}, {violet}le contenu du temps{/violet}, {violet}l'ordre du temps{/violet} et enfin {violet}l'ensemble du temps{/violet} relativement à tous les objets possibles."
+    part: "Les schèmes des catégories"
+  points:
+  - id: kant-crp-schematisme-t12-1
+    fragment: "1/2"
+    sentence: "« Les schèmes ne sont par conséquent autre chose que des déterminations a priori __du temps__ ___, »"
+    answer: "d'après des règles"
+    alt: []
+  - id: kant-crp-schematisme-t12-2
+    fragment: "1/2"
+    sentence: "« Les schèmes ne sont par conséquent __autre chose que__ ___ d'après des règles, »"
+    answer: "des déterminations a priori du temps"
+    alt: []
+  - id: kant-crp-schematisme-t12-3
+    fragment: "2/2"
+    sentence: "« et ces déterminations portent, en suivant l'ordre des catégories, sur la série du temps, le contenu du temps, ___ et enfin l'ensemble du temps relativement à tous les objets possibles. »"
+    answer: "l'ordre du temps"
+    alt: []
+  - id: kant-crp-schematisme-t12-4
+    fragment: "2/2"
+    sentence: "« et ces déterminations portent, en suivant l'ordre des catégories, sur la série du temps, le contenu du temps, l'ordre du temps __et enfin__ ___ relativement à tous les objets possibles. »"
+    answer: "l'ensemble du temps"
+    alt: []
+  - id: kant-crp-schematisme-t12-5
+    fragment: "2/2"
+    sentence: "« et ces déterminations portent, __en suivant l'ordre des catégories, sur__ ___, le contenu du temps, l'ordre du temps et enfin l'ensemble du temps relativement à tous les objets possibles. »"
+    answer: "la série du temps"
+    alt: []
+  - id: kant-crp-schematisme-t12-6
+    fragment: "2/2"
+    sentence: "« et ces déterminations portent, en suivant l'ordre des catégories, sur la série du temps, ___, l'ordre du temps et enfin l'ensemble du temps relativement à tous les objets possibles. »"
+    answer: "le contenu du temps"
+    alt: []
+  - id: kant-crp-schematisme-t12-7
+    sentence: "Le schème de la quantité porte sur la ___ du temps, celui de la qualité sur son contenu."
+    answer: "série"
+    alt: []
+  - id: kant-crp-schematisme-t12-8
+    sentence: "Le schème de la relation porte sur l'___ du temps, celui de la modalité sur son ensemble."
+    answer: "ordre"
+    alt: []
+  - id: kant-crp-schematisme-t12-e1
+    sentence: "La formule rassemble l'énumération sous l'idée de détermination transcendantale du ___."
+    answer: "temps"
+    alt: []
+- id: kant-crp-schematisme-t13
+  title: "Les schèmes réalisent et restreignent"
+  notes: |-
+    **Seuls les schèmes donnent aux catégories un objet et un sens, donc un usage empirique :** {coral}**la sensibilité réalise l'entendement en le restreignant**{/coral}.
+
+    **Pourquoi ce bilan dépasse-t-il le chapitre ?** La solution d'un problème d'application devient une {amber}__limite de la connaissance__{/amber} : c'est la condamnation d'avance de la métaphysique qui applique substance ou cause hors de toute expérience, comme le fera la psychologie rationnelle des paralogismes.
+
+    **Que reste-t-il d'une catégorie sans schème ?** Une signification seulement {violet}logique{/violet} : la substance ne serait plus qu'un quelque chose pensé comme sujet sans être prédicat. {yellow}De cette représentation je ne peux rien faire{/yellow}.
+
+    **Quelle formule latine ?** Le schème n'est que le phénomène d'un objet en accord avec la catégorie : le nombre est la quantité comme phénomène, le persistant la substance comme phénomène.
+
+    | Catégorie | Avec schème | Sans schème |
+    | usage | empirique | logique seulement |
+    | objet | oui | aucun |
+
+    ! Restreindre n'est pas détruire : on peut encore penser par les catégories ce qu'on ne peut pas connaître.
+  passage:
+    label: "Texte"
+    text: "{coral}Les schèmes des concepts purs de l'entendement sont donc les vraies et uniques conditions permettant de procurer à ceux-ci une relation à des objets, par conséquent une signification{/coral}, et les catégories n'ont ainsi, finalement, pas d'autre usage que {amber}leur possible usage empirique{/amber}. […] Donc, {violet}les catégories, sans schèmes{/violet}, sont seulement des fonctions de l'entendement relativement à des concepts, mais ne représentent aucun objet. Cette signification leur vient de la sensibilité, {coral}qui réalise l'entendement tout en le restreignant{/coral}."
+    part: "Réaliser et restreindre"
+  points:
+  - id: kant-crp-schematisme-t13-1
+    fragment: "1/3"
+    sentence: "« Les schèmes des concepts purs de l'entendement sont donc les vraies et uniques conditions permettant de procurer à ceux-ci une relation à des objets, par conséquent une signification, et les catégories n'ont ainsi, finalement, __pas d'autre usage que__ ___. »"
+    answer: "leur possible usage empirique"
+    alt: []
+  - id: kant-crp-schematisme-t13-2
+    fragment: "1/3"
+    sentence: "« Les schèmes des concepts purs de l'entendement sont donc les vraies et uniques conditions __permettant de procurer à ceux-ci__ ___, par conséquent une signification, et les catégories n'ont ainsi, finalement, pas d'autre usage que leur possible usage empirique. »"
+    answer: "une relation à des objets"
+    alt: []
+  - id: kant-crp-schematisme-t13-3
+    fragment: "2/3"
+    sentence: "« […] Donc, les catégories, sans schèmes, sont seulement des fonctions de l'entendement __relativement à des concepts, mais__ ___. »"
+    answer: "ne représentent aucun objet"
+    alt: []
+  - id: kant-crp-schematisme-t13-4
+    fragment: "3/3"
+    sentence: "« __Cette signification leur vient__ ___, qui réalise l'entendement tout en le restreignant. »"
+    answer: "de la sensibilité"
+    alt: []
+  - id: kant-crp-schematisme-t13-5
+    fragment: "3/3"
+    sentence: "« Cette signification leur vient de la sensibilité, ___. »"
+    answer: "qui réalise l'entendement tout en le restreignant"
+    alt: []
+  - id: kant-crp-schematisme-t13-6
+    sentence: "Sans schèmes, les catégories ne gardent qu'une signification ___."
+    answer: "logique"
+    alt: []
+  - id: kant-crp-schematisme-t13-7
+    sentence: "Sans la persistance, la substance serait un quelque chose pensé comme sujet sans être ___."
+    answer: "prédicat"
+    alt: []
+  - id: kant-crp-schematisme-t13-8
+    sentence: "Restreindre les catégories ne détruit pas : on peut encore ___ par elles ce qu'on ne connaît pas."
+    answer: "penser"
+    alt: []
+  - id: kant-crp-schematisme-t13-e1
+    sentence: "La solution d'un problème d'application devient une limite de la ___."
+    answer: "connaissance"
+    alt: []
