@@ -22,51 +22,93 @@ interface Cited {
   words: string[]
   /** Positions des mots demandés par la carte. */
   asked: Set<number>
+  /** Positions où reprend la citation après une coupure (`[...]`, nouveaux guillemets). */
+  cuts: Set<number>
 }
 
-function wordsOf(text: string): string[] {
-  return text.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? []
-}
-
+/**
+ * Les mots cités d'une carte, trous remplis. Quand la carte met sa citation
+ * entre guillemets, seul ce qu'ils enferment compte : l'amorce (« Du jugement
+ * par lequel… Kant dit : », « La définition de l'agréable : ») et la référence
+ * varient d'une carte à l'autre sans changer la citation. Une coupure `[...]`
+ * sépare deux morceaux ; un ajout entre crochets (`[l'utile et le bon]`)
+ * n'est pas du texte cité.
+ */
 function cited(point: GrammarPoint): Cited {
   const { parts, fills } = splitGaps(point.sentence, point.answer)
+  const quoted = /[«»]/.test(point.sentence)
   const words: string[] = []
   const asked = new Set<number>()
-  parts.forEach((part, index) => {
-    words.push(...wordsOf(part.replaceAll(GAP, ' ')))
-    if (index >= parts.length - 1) return
-    for (const word of wordsOf(fills[index] ?? '')) {
-      asked.add(words.length)
-      words.push(word)
+  const cuts = new Set<number>()
+  let inQuote = !quoted
+  let inBracket = false
+  const read = (text: string, isAsked: boolean) => {
+    for (const [token] of text.matchAll(/«|»|\[(?:\.\.\.|…)\]|\[|\]|[\p{L}\p{N}]+/gu)) {
+      if (token === '«') {
+        inQuote = true
+        cuts.add(words.length)
+      } else if (token === '»') inQuote = !quoted
+      else if (token.startsWith('[') && token.length > 1) cuts.add(words.length)
+      else if (token === '[') inBracket = true
+      else if (token === ']') inBracket = false
+      else if (inQuote && !inBracket) {
+        if (isAsked) asked.add(words.length)
+        words.push(token.toLowerCase())
+      }
     }
+  }
+  parts.forEach((part, index) => {
+    read(part.replaceAll(GAP, ' '), false)
+    if (index < parts.length - 1) read(fills[index] ?? '', true)
   })
-  return { id: point.id, fragment: point.fragment ?? '', words, asked }
+  return { id: point.id, fragment: point.fragment ?? '', words, asked, cuts }
 }
 
-/** Rang où `part` commence dans `whole`, mot pour mot ; -1 s'il n'y est pas. */
-function offsetIn(whole: readonly string[], part: readonly string[]): number {
-  for (let start = 0; start + part.length <= whole.length; start++) {
+/** Rang où `part` commence dans `whole` à partir de `from`, mot pour mot ; -1 s'il n'y est pas. */
+function offsetIn(whole: readonly string[], part: readonly string[], from = 0): number {
+  for (let start = from; start + part.length <= whole.length; start++) {
     if (part.every((word, index) => whole[start + index] === word)) return start
   }
   return -1
 }
 
 /**
+ * Où tombent, dans `big`, les mots de `small` : chacun de ses morceaux s'y
+ * retrouve mot pour mot, dans l'ordre. `null` si `small` n'est pas dans `big`.
+ */
+function embed(small: Cited, big: Cited): number[] | null {
+  const starts = [...new Set([0, ...small.cuts])].filter((at) => at < small.words.length).sort((a, b) => a - b)
+  const map: number[] = []
+  let from = 0
+  starts.forEach((start, index) => {
+    if (from === -1) return
+    const piece = small.words.slice(start, starts[index + 1] ?? small.words.length)
+    const at = offsetIn(big.words, piece, from)
+    if (at === -1) {
+      from = -1
+      return
+    }
+    piece.forEach((_, offset) => (map[start + offset] = at + offset))
+    from = at + piece.length
+  })
+  return from === -1 ? null : map
+}
+
+/**
  * `member` est-il un morceau de `whole` ? Les deux cartes citent le même texte
- * (l'une pouvant en citer plus long), et tout ce que la première demande est
- * demandé par la seconde, qui demande davantage. La place compte : le même mot
- * ailleurs dans la citation n'en fait pas un membre.
+ * (l'une pouvant en citer plus long, ou l'abréger d'un `[...]`), et tout ce que
+ * la première demande est demandé par la seconde, qui demande davantage. La
+ * place compte : le même mot ailleurs dans la citation n'en fait pas un membre.
  */
 function isMember(member: Cited, whole: Cited): boolean {
   if (member.fragment !== whole.fragment) return false
   if (member.asked.size === 0 || member.asked.size >= whole.asked.size) return false
-  let shift = offsetIn(whole.words, member.words)
-  if (shift === -1) {
-    const back = offsetIn(member.words, whole.words)
-    if (back === -1) return false
-    shift = -back
-  }
-  return [...member.asked].every((position) => whole.asked.has(position + shift))
+  const into = embed(member, whole)
+  if (into) return [...member.asked].every((position) => whole.asked.has(into[position]!))
+  const back = embed(whole, member)
+  if (!back) return false
+  const covered = new Set([...whole.asked].map((position) => back[position]))
+  return [...member.asked].every((position) => covered.has(position))
 }
 
 /** Les cartes-citation composées d'une leçon, avec leurs membres. */
