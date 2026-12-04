@@ -49,7 +49,6 @@ import {
   definitionRefs,
   definitionText,
   expandDefinitions,
-  sharedGreek,
   termsOf,
   type DefinitionSource,
 } from '../../src/content/definitions.ts'
@@ -467,9 +466,6 @@ function withDefinitions(course: Course, dir: string): Course {
           if (unit.lessons.length > 0 && unit.status !== 'archived' && !definitions.has(unit.id)) {
             warn(`entrée "${unit.id}"`, 'pas de définition dans definitions.yaml : absente du survol et du grand exercice')
           }
-        }
-        for (const greek of sharedGreek(units, sources)) {
-          warn(`piste "${track.id}"`, `le terme grec « ${greek} » est porté par plusieurs notions : le grand exercice ne le leur demande pas`)
         }
         const live = units.filter((unit) => unit.status !== 'archived')
         const terms = termsOf(live, sources)

@@ -79,13 +79,3 @@ export function termsOf(units: readonly Unit[], sources: ReadonlyMap<string, Def
     return greek !== undefined && !shared.has(greek) ? { ...rest, greek, order } : { ...rest, order }
   })
 }
-
-/** Les termes grecs que deux notions se disputent (voir `termsOf`). */
-export function sharedGreek(units: readonly Unit[], sources: ReadonlyMap<string, DefinitionSource>): string[] {
-  const greeks = units.flatMap((unit) => {
-    const source = sources.get(unit.id)
-    if (source === undefined) return []
-    return [(typeof source === 'object' && source.grec) || splitTermTitle(unit.title).greek].filter(Boolean) as string[]
-  })
-  return [...new Set(greeks.filter((greek, index) => greeks.indexOf(greek) !== index))]
-}

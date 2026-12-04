@@ -363,6 +363,11 @@ describe('philosophyContentRemarks', () => {
     expect(philosophyContentRemarks('la-vie', lessons('La ___ (*the highest good*).'))).toHaveLength(1)
   })
 
+  it('laisse passer le terme anglais donné entre parenthèses, en bleu, après la notion', () => {
+    const notes = "L'état de nature ({blue}*state of nature*{/blue}) précède le gouvernement."
+    expect(philosophyContentRemarks('hors-programme', lessons('La ___.', notes))).toEqual([])
+  })
+
   it('laisse passer le titre anglais d\'un ouvrage cité avec son année', () => {
     const notes = "Selon Jamie Dow (*Passions and Persuasion in Aristotle's Rhetoric*, 2015), les émotions *sont* des affections."
     expect(philosophyContentRemarks('la-vie', lessons('La ___.', notes))).toEqual([])

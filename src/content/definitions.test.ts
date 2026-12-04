@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Unit } from './schema'
-import { definitionRefs, expandDefinitions, sharedGreek, splitTermTitle, termsOf } from './definitions'
+import { definitionRefs, expandDefinitions, splitTermTitle, termsOf } from './definitions'
 
 const unit = (id: string, title: string) => ({ id, title, lessons: [] }) as unknown as Unit
 
@@ -34,6 +34,5 @@ describe('les définitions du glossaire', () => {
     expect(terms.map((term) => term.id)).toEqual(['g-un', 'g-unite', 'g-vie'])
     expect(terms[0]).toEqual({ id: 'g-un', title: 'Un', definition: 'le premier principe', order: 0 })
     expect(terms[2]).toEqual({ id: 'g-vie', title: 'Vie', greek: 'zôê', definition: "l'activité des âmes", order: 2 })
-    expect(sharedGreek(units, sources)).toEqual(['hen'])
   })
 })

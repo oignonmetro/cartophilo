@@ -479,8 +479,12 @@ const MARKED_SPANS = /`([^`\n]+)`|(?<!\*)\*(?![\s*])([^*\n]+?)(?<!\s)\*(?!\*)/gu
 // pleins en portent une ; une glose (*the organism as a whole*) n'en a pas.
 const isEnglishTitle = (span: string) =>
   /^\p{Lu}/u.test(span) && span.split(/[\s:,]+/).filter((word) => word.length >= 4).every((word) => /^\p{Lu}/u.test(word))
+// Le terme anglais d'un auteur anglophone, donné après la notion française,
+// entre parenthèses et en bleu comme tout terme étranger (cours sur Locke) :
+// « état de nature ({blue}*state of nature*{/blue}) ». Cette forme est voulue.
+const PARENTHESIZED_FOREIGN_TERM = /\(\{blue\}\*[^*\n]+\*\{\/blue\}\)/gu
 const hasEnglishGlossInMarkup = (text: string) =>
-  [...text.matchAll(MARKED_SPANS)].some((match) => {
+  [...text.replace(PARENTHESIZED_FOREIGN_TERM, '').matchAll(MARKED_SPANS)].some((match) => {
     const span = match[1] ?? match[2]
     return ENGLISH_FUNCTION_WORD.test(span) && !isEnglishTitle(span)
   })
