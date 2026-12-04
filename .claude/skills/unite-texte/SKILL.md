@@ -41,8 +41,8 @@ Ce qu'elles ont en commun, et qu'on reprend :
 
 - **Première introduction** : le texte situé (œuvre, traduction, ce qui le
   précède immédiatement), la progression en une phrase, puis le tableau
-  `Lieu | Ce qui s'y joue` et un piège (`n1863-i1`,
-  `t34c13-i1`).
+  `Lieu | Ce qui s'y joue` (modèle : `hobbes-leviathan-13-i1`) et un piège
+  (`n1863-i1`, `t34c13-i1`).
 - **Seconde introduction** : la question, la réponse qu'elle écarte, la
   thèse, la problématique, puis le tableau des difficultés avec la réponse du
   texte. Pour la manière d'énoncer, suivre `n1863-i2` et le § 3 : les
@@ -474,10 +474,28 @@ suivent alors le commentaire (§ 6, « Tout le commentaire »).
 **Le plan du texte**, dans la première leçon d'introduction : deux ou trois
 phrases qui disent la progression, chaque groupe de lignes en gras avec son verbe
 (« **Les lignes 412b17-25 refont l'expérience sur l'œil** »), puis un tableau de
-structure à **deux colonnes**, `Lieu | Ce qui s'y joue`, sur le modèle de
-`kant-crp-espace-i1`. Une ligne par mouvement argumentatif ; un seul repère
-dans la colonne Lieu. Pas de colonne « Mouvement » (jugée en trop par
-l'utilisateur, 2026-12-03).
+structure à **deux colonnes**, `Lieu | Ce qui s'y joue`. **Modèle :
+`hobbes-leviathan-13-i1`** (Léviathan, XIII), donné en exemple par
+l'utilisateur le 2026-12-05 ; s'y conformer avant tout autre. Une ligne par
+mouvement argumentatif ; un seul repère dans la colonne Lieu. Pas de colonne
+« Mouvement » (jugée en trop par l'utilisateur, 2026-12-03).
+
+Ce que ce modèle a de bon, et qu'on reprend à chaque ligne :
+
+- **Une thèse par ligne, dite clairement** : une phrase simple, qu'on comprend
+  sans avoir lu le texte (« Sans loi, **rien n'est injuste**, et il n'y a ni
+  propriété ni tien ni mien »), sans jargon ni allusion.
+- **L'enchaînement se lit d'une ligne à l'autre** : chaque ligne reprend ce
+  que la précédente a établi et dit ce qu'elle en tire (« L'égalité des
+  aptitudes donne l'égalité des espérances », « De la défiance naît
+  l'anticipation », « Cette guerre ne laisse… »). Lue de haut en bas, la
+  colonne déroule la logique argumentative du texte, pas une liste de sujets.
+- **Le mot clef en gras**, un (au plus deux) par ligne : la notion qui porte
+  la thèse du lieu (**égaux**, **anticipation**, **gloire**, **puissance
+  commune**), pour guider la lecture du tableau d'un coup d'œil.
+- La raison ou l'exemple qui porte la thèse, brièvement, entre parenthèses ou
+  après deux points (« par le corps (le plus faible peut tuer le plus
+  fort) »).
 
 - **Lieu**, à gauche : le repère seul, dans une forme que le moteur reconnaît.
   Une portion sans numéro propre se nomme en toutes lettres (« § 2, première
