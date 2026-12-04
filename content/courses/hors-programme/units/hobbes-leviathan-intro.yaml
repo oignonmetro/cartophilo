@@ -10,109 +10,432 @@ color: "red"
 group: "Hobbes : l'État et la multitude"
 depth: "normale"
 lessons:
+- id: "hobbes-leviathan-intro-i1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Ces pages ouvrent le** {sky}*Léviathan*{/sky} **(1651) : elles disent ce qu'est l'**{violet}**État**{/violet} **et comment on peut le connaître.** {sky}Hobbes{/sky} écrit l'ouvrage à Paris, en exil, pendant la {yellow}guerre civile anglaise{/yellow} ; la dédicace est datée d'avril 1651. Le texte est cité dans la traduction de {sky}Gérard Mairet{/sky} (Gallimard).
+
+    **Pourquoi une introduction plutôt qu'un premier chapitre ?** L'édition de 1651 la place en tête de la première partie, « De l'homme », mais elle vaut pour tout l'ouvrage (Mairet, note 1) : elle en fixe {amber}__l'objet__{/amber}, l'État pensé comme {coral}**un homme artificiel**{/coral}, et {amber}__la méthode__{/amber}, lire en soi-même les passions de tous. Tout le reste en découle : si l'État est fabriqué avec des hommes, il faut d'abord connaître l'homme, sa {violet}matière{/violet} et son {violet}artisan{/violet}, ce que font les chapitres I à XVI ; c'est seulement ensuite (XVII) que l'État est construit.
+
+    **Le § 1 bâtit l'analogie de l'art et de la nature jusqu'à l'État ; le § 2 en tire le plan de l'ouvrage ; les § 3 et 4 disent comment on connaît la matière de l'État, l'homme.**
+
+    | Lieu | Ce qui s'y joue |
+    | § 1 | La **nature** étant l'art de Dieu et la **vie** un simple mouvement, l'art humain peut fabriquer un animal, puis un **homme artificiel**, l'État, dont chaque institution répond à un organe. |
+    | § 2 | La description de l'État suit l'ordre de sa fabrication : sa **matière** et son **artisan** (l'homme), sa **génération** et ses droits, l'**État chrétien**, le **royaume des ténèbres**. |
+    | § 3 | La maxime **« lis en toi-même »** enseigne que la similitude des **passions** permet de connaître celles des autres en regardant les siennes, mais non leurs **objets**. |
+    | § 4 | Le souverain doit **déchiffrer le genre humain** ; Hobbes livre sa propre lecture, que chacun vérifiera en lui-même, sans autre démonstration. |
+
+    ! Le Léviathan n'est pas un monstre que Hobbes dénonce : c'est le nom qu'il donne lui-même à l'État, pour dire sa puissance.
+  passage:
+    label: "Introduction"
+  tables:
+  - table: lieu-ce-qui-s-y-joue
+    exercises:
+    - {kind: order, column: Lieu}
+    - {kind: bank, column: Lieu}
+  points:
+  - id: "hobbes-leviathan-intro-i1-1"
+    sentence: "Le *Léviathan* de Hobbes paraît en ___, pendant la guerre civile anglaise."
+    answer: "1651"
+    alt: []
+  - id: "hobbes-leviathan-intro-i1-2"
+    sentence: "L'introduction du *Léviathan* fixe l'**objet** de l'ouvrage, l'État pensé comme __un__ ___ __artificiel__."
+    answer: "homme"
+    alt: []
+  - id: "hobbes-leviathan-intro-i1-3"
+    sentence: "L'introduction du *Léviathan* fixe la **méthode** de l'ouvrage : __lire en soi-même__ les ___ de tous les hommes."
+    answer: "passions"
+    alt: []
+  - id: "hobbes-leviathan-intro-i1-4"
+    sentence: "Le **Léviathan**, nom que Hobbes donne à l'État, est le __monstre marin__ du livre de ___ (chapitre 41)."
+    answer: "Job"
+    alt: []
+  - id: "hobbes-leviathan-intro-i1-e1"
+    sentence: "Puisque l'État est fabriqué avec des hommes, le *Léviathan* étudie __sa matière et son artisan__, l'___, avant de construire l'État au chapitre XVII."
+    answer: "homme"
+    alt: []
 - id: "hobbes-leviathan-intro-p1"
   title: "La vie des automates"
-  notes: ""
+  notes: |-
+    {coral}**La vie n'étant qu'un mouvement, l'art humain peut fabriquer un vivant :**{/coral} **l'**{violet}**automate**{/violet} **a une** {amber}**vie artificielle**{/amber}**.**
+
+    **Pourquoi commencer l'ouvrage par la montre, et non par l'État ?** {sky}Hobbes{/sky} veut appeler l'État {amber}un homme artificiel{/amber} (§ 1, plus bas) sans que ce soit une simple image. Il lui faut donc établir d'abord, sur le cas le plus simple, que {coral}__l'art peut produire de la vie__{/coral} : l'automate est la première marche d'une gradation qui montera jusqu'à l'homme, puis jusqu'à l'État. Sans cette première phrase, la description du corps politique, organe par organe, ne serait qu'une métaphore.
+
+    ? Art : la production humaine selon un dessein, la fabrication ; pour Hobbes, {coral}la nature elle-même en est une{/coral}, celle de Dieu.
+
+    **Pourquoi dire la nature « l'art pratiqué par Dieu » ?** Si la nature est déjà une fabrication, il n'y a plus de différence {red}de nature{/red} entre ce que Dieu fait et ce que l'homme fait, mais {green}une différence de degré{/green}. La formule renverse en silence celle d'{sky}Aristote{/sky}, pour qui l'art imite une nature qu'il ne saurait égaler : chez Hobbes, imiter la nature, c'est {amber}fabriquer comme elle{/amber}.
+
+    **Pourquoi « puisqu'en effet » ?** La conclusion (les automates vivent) repose sur une définition : {teal}« {/teal}la vie {teal}n'est qu'un mouvement des membres »{/teal}, dont le principe est {amber}__interne__{/amber}. Tout est dans le « ne… que » : la vie {red}n'est rien de plus{/red}, ni âme, ni fin. Or une {yellow}montre{/yellow} a bien un mouvement dont l'origine est en elle, son ressort.
+
+    ? Automate : une machine qui a {coral}en elle-même le principe de son mouvement{/coral}, comme une montre mue par des ressorts et des roues.
+
+    **Pourquoi une question plutôt qu'une affirmation ?** La forme interrogative met le lecteur au défi de trouver une différence : si la vie n'est que mouvement à principe interne, {amber}on ne peut refuser la vie à l'automate{/amber} sans renier la définition.
+
+    ! « Vie artificielle » ne veut pas dire fausse vie : c'est la même chose que la vie naturelle, produite par un autre artisan.
   passage:
     label: "§1"
     text: "La nature, qui est l'art pratiqué par Dieu pour fabriquer le monde et le gouverner, est imitée par l'*art* de l'homme, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet la vie n'est qu'un mouvement des membres, dont l'origine est dans quelque partie interne, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont une vie artificielle ?"
     part: "L'art imite la nature : l'homme artificiel"
-  points: [{id: hobbes-leviathan-intro-p1-p1, sentence: "« La nature, qui est ___ pour fabriquer le monde et le gouverner, est imitée par l'*art* de l'homme, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet la vie n'est qu'un mouvement des membres, dont l'origine est dans quelque partie interne, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont une vie artificielle ? »", answer: "l'art pratiqué par Dieu", alt: []}, {id: hobbes-leviathan-intro-p1-p2, sentence: "« La nature, qui est l'art pratiqué par Dieu pour fabriquer le monde et le gouverner, est ___, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet la vie n'est qu'un mouvement des membres, dont l'origine est dans quelque partie interne, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont une vie artificielle ? »", answer: "imitée par l'*art* de l'homme", alt: []}, {id: hobbes-leviathan-intro-p1-p3, sentence: "« La nature, qui est l'art pratiqué par Dieu pour fabriquer le monde et le gouverner, est imitée par l'*art* de l'homme, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet ___ n'est qu'un mouvement des membres, dont l'origine est dans quelque partie interne, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont une vie artificielle ? »", answer: "la vie", alt: []}, {id: hobbes-leviathan-intro-p1-p4, sentence: "« La nature, qui est l'art pratiqué par Dieu pour fabriquer le monde et le gouverner, est imitée par l'*art* de l'homme, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet la vie n'est qu'un mouvement des membres, dont l'origine est dans quelque partie interne, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont ___ ? »", answer: "une vie artificielle", alt: []}, {id: hobbes-leviathan-intro-p1-p5, sentence: "« La nature, qui est l'art pratiqué par Dieu pour fabriquer le monde et le gouverner, est imitée par l'*art* de l'homme, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet ___, dont l'origine est dans quelque partie interne, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont une vie artificielle ? »", answer: "la vie n'est qu'un mouvement des membres", alt: []}, {id: hobbes-leviathan-intro-p1-p6, sentence: "« La nature, qui est l'art pratiqué par Dieu pour fabriquer le monde et le gouverner, est imitée par l'*art* de l'homme, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet la vie n'est qu'un mouvement des membres, dont l'origine est dans quelque ___, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont une vie artificielle ? »", answer: "partie interne", alt: []}]
+  points:
+  - id: "hobbes-leviathan-intro-p1-p1"
+    sentence: "« La nature, qui est ___ pour fabriquer le monde et le gouverner, est imitée par l'*art* de l'homme, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet la vie n'est qu'un mouvement des membres, dont l'origine est dans quelque partie interne, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont une vie artificielle ? »"
+    answer: "l'art pratiqué par Dieu"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1-p2"
+    sentence: "« La nature, qui est l'art pratiqué par Dieu pour fabriquer le monde et le gouverner, est ___, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet la vie n'est qu'un mouvement des membres, dont l'origine est dans quelque partie interne, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont une vie artificielle ? »"
+    answer: "imitée par l'*art* de l'homme"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1-p3"
+    sentence: "« La nature, qui est l'art pratiqué par Dieu pour fabriquer le monde et le gouverner, est imitée par l'*art* de l'homme, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet ___ n'est qu'un mouvement des membres, dont l'origine est dans quelque partie interne, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont une vie artificielle ? »"
+    answer: "la vie"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1-p4"
+    sentence: "« La nature, qui est l'art pratiqué par Dieu pour fabriquer le monde et le gouverner, est imitée par l'*art* de l'homme, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet la vie n'est qu'un mouvement des membres, dont l'origine est dans quelque partie interne, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont ___ ? »"
+    answer: "une vie artificielle"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1-p5"
+    sentence: "« La nature, qui est l'art pratiqué par Dieu pour fabriquer le monde et le gouverner, est imitée par l'*art* de l'homme, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet ___, dont l'origine est dans quelque partie interne, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont une vie artificielle ? »"
+    answer: "la vie n'est qu'un mouvement des membres"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1-p6"
+    sentence: "« La nature, qui est l'art pratiqué par Dieu pour fabriquer le monde et le gouverner, est imitée par l'*art* de l'homme, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet la vie n'est qu'un mouvement des membres, dont l'origine est dans quelque ___, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont une vie artificielle ? »"
+    answer: "partie interne"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1-p7"
+    sentence: "« La nature, qui est l'art pratiqué par Dieu pour fabriquer le monde et le gouverner, est imitée par l'*art* de l'homme, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet la vie n'est qu'un mouvement des membres, ___, pourquoi ne pourrait-on dire que tous les *automates* (ces machines mues par des ressorts et des roues comme dans une montre) ont une vie artificielle ? »"
+    answer: "dont l'origine est dans quelque partie interne"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1-p8"
+    sentence: "« La nature, qui est l'art pratiqué par Dieu pour fabriquer le monde et le gouverner, est imitée par l'*art* de l'homme, qui peut, ici comme en beaucoup d'autres domaines, fabriquer un animal artificiel. Puisqu'en effet la vie n'est qu'un mouvement des membres, dont l'origine est dans quelque partie interne, pourquoi ne pourrait-on dire que tous les ___ (ces machines mues par des ressorts et des roues comme dans une montre) ont une vie artificielle ? »"
+    answer: "*automates*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1-x1"
+    sentence: "En faisant de la nature __l'art de Dieu__, Hobbes ne laisse entre le naturel et l'artificiel qu'une différence de ___."
+    answer: "degré"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1-x2"
+    sentence: "Pour Hobbes, la **vie** n'est qu'un mouvement des membres dont le principe est ___ : __ni âme ni fin__."
+    answer: "interne"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1-x3"
+    sentence: "Un **automate** a une vie artificielle parce qu'il a __en lui-même__ le ___ de son mouvement, comme une montre."
+    answer: "principe"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1-e1"
+    sentence: "Le *Léviathan* s'ouvre sur l'**automate** pour établir que l'art peut produire __de la vie__, première marche d'une gradation qui monte jusqu'à l'___."
+    answer: "État"
+    alt: []
 - id: "hobbes-leviathan-intro-p1b"
   title: "Le cœur, les nerfs, les articulations"
-  notes: ""
+  notes: |-
+    {coral}**Le corps vivant se décrit pièce par pièce comme une machine, et l'art, en imitant l'homme, imite le plus haut de la nature.**{/coral}
+
+    **Pourquoi cette phrase après la définition ?** La première phrase disait que la vie {amber}peut{/amber} être mécanique ; celle-ci le montre sur le corps : chaque organe {coral}__trouve son équivalent__{/coral} dans la montre. La gradation monte ensuite d'un cran : de l'animal artificiel à {violet}l'homme{/violet}, qui prépare l'État.
+
+    **Pourquoi le cœur, les nerfs, les articulations ?** Ce sont les trois fonctions d'une machine : {yellow}le cœur-ressort{/yellow} donne l'impulsion, {yellow}les nerfs-courroies{/yellow} la transmettent, {yellow}les articulations-roues{/yellow} la convertissent en mouvement des membres. Rien n'échappe à cette description : le corps n'a pas besoin d'une âme pour se mouvoir.
+
+    **Pourquoi « selon l'intention de l'artisan » ?** Le dessein n'est pas dans la machine mais {amber}chez celui qui l'a faite{/amber} : Dieu pour le corps naturel, l'homme pour l'automate. La finalité {red}ne sort pas de la nature des choses{/red} ; elle vient d'un {green}fabricant{/green}. C'est ce qui permettra de dire que l'État a pour fin ce que ses fabricants ont voulu, leur {violet}défense{/violet}.
+
+    **Pourquoi « l'œuvre raisonnable et la plus excellente » ?** L'homme est le sommet de la nature parce qu'il est {coral}raisonnable{/coral} : imiter l'homme, c'est imiter jusqu'à la raison. Hobbes annonce ainsi que l'État aura {amber}une raison et une volonté artificielles{/amber}, les lois.
+
+    ! L'analogie ne réduit pas seulement le corps à une machine : elle prépare l'idée inverse, qu'une machine bien faite peut avoir ce qu'a l'homme, jusqu'à une raison.
   passage:
     label: "§1"
     text: "Car, qu'est-ce que le *cœur,* sinon un *ressort,* les *nerfs,* sinon autant de *courroies* et les *articulations* autant de *roues,* toutes choses qui, selon l'intention de l'artisan, impriment le mouvement à tout le corps ? Mais l'*art* va plus loin en imitant l'œuvre raisonnable et la plus excellente de la nature : l'*homme.*"
     part: "L'art imite la nature : l'homme artificiel"
   points:
-    - id: "hobbes-leviathan-intro-p1b-p1"
-      sentence: "« Car, qu'est-ce que le *cœur,* sinon un *ressort,* les *nerfs,* sinon autant de *courroies* et les *articulations* autant de *roues,* toutes choses qui, selon l'intention de l'artisan, impriment ___ à tout le corps ? Mais l'*art* va plus loin en imitant l'œuvre raisonnable et la plus excellente de la nature : l'*homme.* »"
-      answer: "le mouvement"
-      alt: []
-    - id: "hobbes-leviathan-intro-p1b-p2"
-      sentence: "« Car, qu'est-ce que le *cœur,* sinon un *ressort,* les *nerfs,* sinon autant de *courroies* et les *articulations* autant de *roues,* toutes choses qui, selon l'intention de l'artisan, impriment le mouvement à tout le corps ? Mais l'*art* va plus loin en imitant l'œuvre raisonnable et la plus excellente de la nature : ___ »"
-      answer: "l'*homme.*"
-      alt: []
-    - id: "hobbes-leviathan-intro-p1b-p3-c1"
-      sentence: "« Car, qu'est-ce que le *cœur,* sinon un *ressort,* les *nerfs,* sinon autant de *courroies* et les *articulations* autant de *roues,* toutes choses qui, selon l'intention de l'artisan, impriment le mouvement à tout le corps ? Mais l'*art* va plus loin en imitant ___ et la plus excellente de la nature : l'*homme.* »"
-      answer: "l'œuvre raisonnable"
-      alt: []
-    - id: "hobbes-leviathan-intro-p1b-p3"
-      sentence: "« Car, qu'est-ce que le *cœur,* sinon un *ressort,* les *nerfs,* sinon autant de *courroies* et les *articulations* autant de *roues,* toutes choses qui, selon l'intention de l'artisan, impriment le mouvement à tout le corps ? Mais l'*art* va plus loin en imitant ___ : l'*homme.* »"
-      answer: "l'œuvre raisonnable et la plus excellente de la nature"
-      alt: []
+  - id: "hobbes-leviathan-intro-p1b-p1"
+    sentence: "« Car, qu'est-ce que le *cœur,* sinon un *ressort,* les *nerfs,* sinon autant de *courroies* et les *articulations* autant de *roues,* toutes choses qui, selon l'intention de l'artisan, impriment ___ à tout le corps ? Mais l'*art* va plus loin en imitant l'œuvre raisonnable et la plus excellente de la nature : l'*homme.* »"
+    answer: "le mouvement"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1b-p2"
+    sentence: "« Car, qu'est-ce que le *cœur,* sinon un *ressort,* les *nerfs,* sinon autant de *courroies* et les *articulations* autant de *roues,* toutes choses qui, selon l'intention de l'artisan, impriment le mouvement à tout le corps ? Mais l'*art* va plus loin en imitant l'œuvre raisonnable et la plus excellente de la nature : ___ »"
+    answer: "l'*homme.*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1b-p3-c1"
+    sentence: "« Car, qu'est-ce que le *cœur,* sinon un *ressort,* les *nerfs,* sinon autant de *courroies* et les *articulations* autant de *roues,* toutes choses qui, selon l'intention de l'artisan, impriment le mouvement à tout le corps ? Mais l'*art* va plus loin en imitant ___ et la plus excellente de la nature : l'*homme.* »"
+    answer: "l'œuvre raisonnable"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1b-p3"
+    sentence: "« Car, qu'est-ce que le *cœur,* sinon un *ressort,* les *nerfs,* sinon autant de *courroies* et les *articulations* autant de *roues,* toutes choses qui, selon l'intention de l'artisan, impriment le mouvement à tout le corps ? Mais l'*art* va plus loin en imitant ___ : l'*homme.* »"
+    answer: "l'œuvre raisonnable et la plus excellente de la nature"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1b-p4"
+    sentence: "« Car, qu'est-ce que ___ les *nerfs,* sinon autant de *courroies* et les *articulations* autant de *roues,* toutes choses qui, selon l'intention de l'artisan, impriment le mouvement à tout le corps ? Mais l'*art* va plus loin en imitant l'œuvre raisonnable et la plus excellente de la nature : l'*homme.* »"
+    answer: "le *cœur,* sinon un *ressort,*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1b-p5"
+    sentence: "« Car, qu'est-ce que le *cœur,* sinon un *ressort,* ___ et les *articulations* autant de *roues,* toutes choses qui, selon l'intention de l'artisan, impriment le mouvement à tout le corps ? Mais l'*art* va plus loin en imitant l'œuvre raisonnable et la plus excellente de la nature : l'*homme.* »"
+    answer: "les *nerfs,* sinon autant de *courroies*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1b-x1"
+    sentence: "Dans l'analogie de l'introduction, le **cœur** est un ressort, les **nerfs** des courroies et les **articulations** des ___."
+    answer: "roues"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1b-x2"
+    sentence: "Chez Hobbes, la finalité d'une machine, naturelle ou artificielle, vient de ___ __de l'artisan__, non de la nature des choses."
+    answer: "l'intention"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1b-x3"
+    sentence: "L'homme est « l'œuvre la plus excellente de la nature » parce qu'il est ___ : l'imiter, c'est imiter __jusqu'à la raison__."
+    answer: "raisonnable"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1b-e1"
+    sentence: "La phrase sur le cœur et les nerfs fait monter la gradation de l'animal artificiel à l'___ artificiel, qui prépare l'État."
+    answer: "homme"
+    alt: []
 - id: "hobbes-leviathan-intro-p1c"
   title: "Le Léviathan, homme artificiel"
-  notes: ""
+  notes: |-
+    {coral}**L'État est un homme artificiel, plus grand et plus fort que l'homme naturel, fait pour le protéger.**{/coral}
+
+    **Pourquoi l'État arrive-t-il seulement maintenant ?** La gradation l'exigeait : l'art fabrique un animal, imite l'homme, et {amber}crée{/amber} enfin l'État. Le mot « crée » est fort : il prépare la fin du § 1, où les pactes seront comparés au {violet}*fiat*{/violet} de Dieu. Toute la suite de l'ouvrage explique comment cet artifice est produit (chapitre XVII) et comment il vit et meurt.
+
+    **Pourquoi trois noms : Léviathan, République, État ?** {violet}LÉVIATHAN{/violet} est le monstre marin du livre de {sky}Job{/sky} (chapitre 41) : {coral}rien sur terre n'égale sa puissance{/coral} (Mairet, note 2). {violet}RÉPUBLIQUE{/violet} et {violet}ÉTAT{/violet}, et le latin {blue}*CIVITAS*{/blue}, disent la chose en termes politiques. L'image dit {amber}ce qu'il est pour ses sujets{/amber}, les noms disent {amber}ce qu'il est{/amber}.
+
+    **Pourquoi « de stature et de force plus grandes » ?** L'État doit pouvoir {coral}__ce qu'aucun individu ne peut__{/coral} : tenir tous les autres en respect. On verra au chapitre XIII que les hommes, égaux par nature, ne peuvent se protéger eux-mêmes : il faut une {violet}puissance commune{/violet} supérieure à chacun.
+
+    **Pourquoi « pour la défense et la protection » ?** C'est {green}la fin{/green} de l'artifice, voulue par ses artisans. L'État {red}n'a pas sa fin en lui-même{/red} : il est fait pour l'homme naturel, et il n'a de raison d'être que s'il le protège.
+
+    ! L'image du monstre ne dit pas que l'État est mauvais : elle dit qu'il est irrésistible, et c'est ce qu'on attend de lui.
   passage:
     label: "§1"
     text: "C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu."
     part: "L'art imite la nature : l'homme artificiel"
-  points: [{id: hobbes-leviathan-intro-p1c-p1, sentence: "« C'est l'art, en effet, qui crée ___, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »", answer: "ce grand LÉVIATHAN", alt: []}, {id: hobbes-leviathan-intro-p1c-p2, sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé ___ (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »", answer: "RÉPUBLIQUE OU ÉTAT", alt: []}, {id: hobbes-leviathan-intro-p1c-p3, sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un ___, quoique de stature et de force plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »", answer: "homme artificiel", alt: []}, {id: hobbes-leviathan-intro-p1c-p4, sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique ___ plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »", answer: "de stature et de force", alt: []}, {id: hobbes-leviathan-intro-p1c-p5, sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes que celles de ___, pour la défense et la protection duquel il a été conçu. »", answer: "l'homme naturel", alt: []}, {id: hobbes-leviathan-intro-p1c-p6, sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes que celles de l'homme naturel, pour ___ duquel il a été conçu. »", answer: "la défense et la protection", alt: []}, {id: hobbes-leviathan-intro-p1c-p7, sentence: "« C'est l'art, en effet, qui ___, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »", answer: "crée ce grand LÉVIATHAN", alt: []}, {id: hobbes-leviathan-intro-p1c-p8, sentence: "« C'est l'art, en effet, qui crée ___ (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »", answer: "ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT", alt: []}, {id: hobbes-leviathan-intro-p1c-p9, sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui ___, quoique de stature et de force plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »", answer: "n'est autre chose qu'un homme artificiel", alt: []}, {id: hobbes-leviathan-intro-p1c-p10, sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, ___ que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »", answer: "quoique de stature et de force plus grandes", alt: []}, {id: hobbes-leviathan-intro-p1c-p11, sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes ___, pour la défense et la protection duquel il a été conçu. »", answer: "que celles de l'homme naturel", alt: []}]
+  points:
+  - id: "hobbes-leviathan-intro-p1c-p1"
+    sentence: "« C'est l'art, en effet, qui crée ___, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »"
+    answer: "ce grand LÉVIATHAN"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1c-p2"
+    sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé ___ (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »"
+    answer: "RÉPUBLIQUE OU ÉTAT"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1c-p3"
+    sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un ___, quoique de stature et de force plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »"
+    answer: "homme artificiel"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1c-p4"
+    sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique ___ plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »"
+    answer: "de stature et de force"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1c-p5"
+    sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes que celles de ___, pour la défense et la protection duquel il a été conçu. »"
+    answer: "l'homme naturel"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1c-p6"
+    sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes que celles de l'homme naturel, pour ___ duquel il a été conçu. »"
+    answer: "la défense et la protection"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1c-p7"
+    sentence: "« C'est l'art, en effet, qui ___, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »"
+    answer: "crée ce grand LÉVIATHAN"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1c-p8"
+    sentence: "« C'est l'art, en effet, qui crée ___ (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »"
+    answer: "ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1c-p9"
+    sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui ___, quoique de stature et de force plus grandes que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »"
+    answer: "n'est autre chose qu'un homme artificiel"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1c-p10"
+    sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, ___ que celles de l'homme naturel, pour la défense et la protection duquel il a été conçu. »"
+    answer: "quoique de stature et de force plus grandes"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1c-p11"
+    sentence: "« C'est l'art, en effet, qui crée ce grand LÉVIATHAN, appelé RÉPUBLIQUE OU ÉTAT (CIVITAS en latin) qui n'est autre chose qu'un homme artificiel, quoique de stature et de force plus grandes ___, pour la défense et la protection duquel il a été conçu. »"
+    answer: "que celles de l'homme naturel"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1c-x1"
+    sentence: "Le nom latin que Hobbes donne à la République ou État est ___."
+    answer: "*civitas*"
+    alt: ["civitas"]
+  - id: "hobbes-leviathan-intro-p1c-x2"
+    sentence: "L'État est **plus grand et plus fort** que l'homme naturel parce qu'il doit pouvoir __tenir en respect__ ce qu'aucun ___ ne peut contenir."
+    answer: "individu"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1c-x3"
+    sentence: "La **fin** de l'homme artificiel, voulue par ses artisans, est __la défense et la protection__ de l'___."
+    answer: "homme naturel"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1c-e1"
+    sentence: "En disant que l'art « crée » l'État, l'introduction prépare la comparaison des pactes avec le ___ __de Dieu__."
+    answer: "*fiat*"
+    alt: ["fiat"]
 - id: "hobbes-leviathan-intro-p1d"
   title: "Les parties du corps politique"
-  notes: ""
+  notes: |-
+    {coral}**Chaque institution de l'État répond à un organe du corps :**{/coral} **la souveraineté en est l'**{violet}**âme**{/violet}**, la concorde la** {green}**santé**{/green}**, la guerre civile la** {red}**mort**{/red}**.**
+
+    **À quoi sert ce long inventaire ?** Il remplit l'analogie {amber}terme à terme{/amber}, et ce faisant donne d'avance le sommaire de la deuxième partie : la souveraineté, les ministres publics, les peines et les récompenses, les conseillers, les lois, les maladies de l'État. Chaque terme sera repris dans un chapitre.
+
+    | Institution | Organe |
+    | la souveraineté | l'âme |
+    | les magistrats et officiers | les articulations |
+    | la récompense et le châtiment | les nerfs |
+    | l'opulence et la richesse des membres | la force |
+    | la sécurité du peuple | l'affaire |
+    | les conseillers | la mémoire |
+    | l'équité et les lois | la raison et la volonté |
+    | la concorde ; la sédition ; la guerre civile | la santé ; la maladie ; la mort |
+
+    **Pourquoi la souveraineté est-elle l'âme ?** Parce qu'elle {coral}__donne vie et mouvement au corps tout entier__{/coral} : comme le principe interne de l'automate, elle est {amber}l'origine du mouvement{/amber}. Sans souveraineté, les membres restent des individus épars.
+
+    **Pourquoi les peines et les récompenses sont-elles les nerfs ?** Elles {coral}transmettent le mouvement{/coral} : on obéit par espoir et par crainte. Hobbes annonce ainsi que l'obéissance repose sur les {violet}passions{/violet}, non sur la vertu.
+
+    ? Salus populi : en latin, {coral}le salut ou la sécurité du peuple{/coral}, la fin même de l'État, qui est son « affaire ».
+
+    **Pourquoi finir par la santé, la maladie et la mort ?** C'est {amber}la seule partie qui ne décrit pas un organe mais un état{/amber} : l'État peut se porter bien, tomber malade, mourir. La {yellow}guerre civile{/yellow} que traverse l'Angleterre est cette mort, et tout l'ouvrage cherche à l'empêcher.
+
+    ! La raison et la volonté de l'État sont « artificielles » : ce sont ses lois, non la raison ou la volonté d'un homme en particulier.
   passage:
     label: "§1"
     text: "En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.*"
     part: "L'art imite la nature : l'homme artificiel"
+  tables:
+  - table: institution-organe
+    exercises:
+    - {kind: bank, column: Organe}
+    - {kind: cell, column: Organe}
   points:
-    - id: "hobbes-leviathan-intro-p1d-p1"
-      sentence: "« En lui, ___ est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
-      answer: "la *souveraineté*"
-      alt: []
-    - id: "hobbes-leviathan-intro-p1d-p2"
-      sentence: "« En lui, la *souveraineté* est ___, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
-      answer: "une *âme* artificielle"
-      alt: []
-    - id: "hobbes-leviathan-intro-p1d-p3"
-      sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car ___ au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
-      answer: "elle donne vie et mouvement"
-      alt: []
-    - id: "hobbes-leviathan-intro-p1d-p4"
-      sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des ___ ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
-      answer: "*articulations* artificielles"
-      alt: []
-    - id: "hobbes-leviathan-intro-p1d-p5"
-      sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont ___ ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
-      answer: "la *force*"
-      alt: []
-    - id: "hobbes-leviathan-intro-p1d-p6-c1"
-      sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *___ (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
-      answer: "salus populi"
-      alt: []
-    - id: "hobbes-leviathan-intro-p1d-p6"
-      sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; ___ ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
-      answer: "la *salus populi (sécurité du peuple*) est son *affaire*"
-      alt: []
-    - id: "hobbes-leviathan-intro-p1d-p7"
-      sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont ___ ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
-      answer: "une *raison* et une *volonté* artificielles"
-      alt: []
-    - id: "hobbes-leviathan-intro-p1d-p8"
-      sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; ___ sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
-      answer: "l'équité* et les *lois*"
-      alt: []
-    - id: "hobbes-leviathan-intro-p1d-p9"
-      sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; ___ est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
-      answer: "la *concorde*"
-      alt: []
-    - id: "hobbes-leviathan-intro-p1d-p10"
-      sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et ___ sa *mort.* »"
-      answer: "la *guerre civile*"
-      alt: []
+  - id: "hobbes-leviathan-intro-p1d-p1"
+    sentence: "« En lui, ___ est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
+    answer: "la *souveraineté*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-p2"
+    sentence: "« En lui, la *souveraineté* est ___, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
+    answer: "une *âme* artificielle"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-p3"
+    sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car ___ au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
+    answer: "elle donne vie et mouvement"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-p4"
+    sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des ___ ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
+    answer: "*articulations* artificielles"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-p5"
+    sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont ___ ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
+    answer: "la *force*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-p6-c1"
+    sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *___ (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
+    answer: "salus populi"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-p6"
+    sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; ___ ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
+    answer: "la *salus populi (sécurité du peuple*) est son *affaire*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-p7"
+    sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont ___ ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
+    answer: "une *raison* et une *volonté* artificielles"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-p8"
+    sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; ___ sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
+    answer: "l'équité* et les *lois*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-p9"
+    sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; ___ est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.* »"
+    answer: "la *concorde*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-p10"
+    sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; la *concorde* est sa *santé,* la *sédition* sa *maladie* et ___ sa *mort.* »"
+    answer: "la *guerre civile*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-p11"
+    sentence: "« En lui, la *souveraineté* est une *âme* artificielle, car elle donne vie et mouvement au corps tout entier ; les *magistrats* et les autres *officiers* judiciaires et d'exécution sont des *articulations* artificielles ; la *récompense* et le *châtiment* par où la souveraineté, attachant à son service chaque articulation et chaque membre, met ceux-ci en mouvement pour accomplir leur devoir, sont les *nerfs,* tout comme cela se produit dans le corps naturel, l'*opulence* et la *richesse* de tous les membres particuliers, sont la *force* ; la *salus populi (sécurité du peuple*) est son *affaire* ; les *conseillers,* qui suggèrent les choses qu'il lui est utile de savoir, sont la *mémoire ; l'équité* et les *lois* sont une *raison* et une *volonté* artificielles ; ___ »"
+    answer: "la *concorde* est sa *santé,* la *sédition* sa *maladie* et la *guerre civile* sa *mort.*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-x1"
+    sentence: "Dans le corps politique, la **souveraineté** est l'âme parce qu'elle __donne vie et__ ___ au corps tout entier."
+    answer: "mouvement"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-x2"
+    sentence: "Dans le corps politique, la **récompense** et le **châtiment** sont les ___ : __ils transmettent le mouvement__."
+    answer: "nerfs"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-x3"
+    sentence: "Dans le corps politique, les **conseillers** sont la ___."
+    answer: "mémoire"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-x4"
+    sentence: "Dans le corps politique, l'**équité** et les **lois** sont une ___ et une volonté artificielles."
+    answer: "raison"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-x5"
+    sentence: "*Salus populi* signifie la ___ __du peuple__, « affaire » de l'État."
+    answer: "sécurité"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1d-e1"
+    sentence: "L'inventaire des organes du corps politique donne d'avance le sommaire de la ___ partie du *Léviathan*, sur l'État."
+    answer: "deuxième"
+    alt: []
 - id: "hobbes-leviathan-intro-p1e"
   title: "Le fiat de la création"
-  notes: ""
+  notes: |-
+    {coral}**Les pactes qui forment l'État sont l'équivalent humain de la parole créatrice de Dieu.**{/coral}
+
+    **Pourquoi « enfin » ?** L'inventaire a décrit le corps une fois fait ; il reste à dire {amber}ce qui l'a fait{/amber}. Cette dernière phrase du § 1 annonce l'objet du chapitre XVII (la génération de l'État) et la place des {violet}conventions{/violet}, que le chapitre XIV définira.
+
+    ? Pacte, convention : un accord par lequel des hommes {coral}transfèrent leur droit{/coral} en se faisant confiance pour l'avenir (défini au chapitre XIV, § 12).
+
+    **Pourquoi le *fiat* ?** Dans la *Genèse*, Dieu dit « Que la lumière soit » ({blue}*fiat lux*{/blue}) et « Faisons l'homme » : {coral}__sa parole suffit à faire exister__{/coral}. Les pactes sont de même {amber}des paroles qui font être{/amber} : avant eux, il n'y a pas de corps politique, seulement des individus. L'État ne naît donc ni de la nature ni de la force, mais {green}d'un acte de langage{/green}.
+
+    **Pourquoi « fabriquées, mises ensemble et réunies » ?** Trois temps : les hommes deviennent des {violet}parties{/violet} (chacun se lie), on les {violet}assemble{/violet}, on les {violet}unit{/violet} en un seul corps. L'unité de l'État {red}ne préexiste pas{/red} aux pactes.
+
+    ! La comparaison avec Dieu ne fait pas de l'État une institution divine : elle dit que l'homme, ici, crée comme Dieu crée, par la parole.
   passage:
     label: "§1"
     text: "Enfin, les *pactes* et *conventions* à partir desquels les parties de ce corps politique ont été originairement fabriquées, mises ensemble et réunies, sont pareils au *fiat* ou à ce *faisons l'homme* que Dieu prononça lors de la création."
     part: "L'art imite la nature : l'homme artificiel"
-  points: [{id: hobbes-leviathan-intro-p1e-p1, sentence: "« Enfin, les *pactes* et *conventions* à partir desquels les parties de ce corps politique ont été originairement fabriquées, mises ensemble et réunies, sont pareils au *___* ou à ce *faisons l'homme* que Dieu prononça lors de la création. »", answer: "fiat", alt: []}, {id: hobbes-leviathan-intro-p1e-p2, sentence: "« Enfin, ___ à partir desquels les parties de ce corps politique ont été originairement fabriquées, mises ensemble et réunies, sont pareils au *fiat* ou à ce *faisons l'homme* que Dieu prononça lors de la création. »", answer: "les *pactes* et *conventions*", alt: []}, {id: hobbes-leviathan-intro-p1e-p3, sentence: "« Enfin, les *pactes* et *conventions* à partir desquels les parties de ce corps politique ont été originairement fabriquées, ___, sont pareils au *fiat* ou à ce *faisons l'homme* que Dieu prononça lors de la création. »", answer: "mises ensemble et réunies", alt: []}, {id: hobbes-leviathan-intro-p1e-p4, sentence: "« Enfin, les *pactes* et *conventions* à partir desquels ___ ont été originairement fabriquées, mises ensemble et réunies, sont pareils au *fiat* ou à ce *faisons l'homme* que Dieu prononça lors de la création. »", answer: "les parties de ce corps politique", alt: []}, {id: hobbes-leviathan-intro-p1e-p5, sentence: "« Enfin, les *pactes* et *conventions* à partir desquels ___, mises ensemble et réunies, sont pareils au *fiat* ou à ce *faisons l'homme* que Dieu prononça lors de la création. »", answer: "les parties de ce corps politique ont été originairement fabriquées", alt: []}]
+  points:
+  - id: "hobbes-leviathan-intro-p1e-p1"
+    sentence: "« Enfin, les *pactes* et *conventions* à partir desquels les parties de ce corps politique ont été originairement fabriquées, mises ensemble et réunies, sont pareils au *___* ou à ce *faisons l'homme* que Dieu prononça lors de la création. »"
+    answer: "fiat"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1e-p2"
+    sentence: "« Enfin, ___ à partir desquels les parties de ce corps politique ont été originairement fabriquées, mises ensemble et réunies, sont pareils au *fiat* ou à ce *faisons l'homme* que Dieu prononça lors de la création. »"
+    answer: "les *pactes* et *conventions*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1e-p3"
+    sentence: "« Enfin, les *pactes* et *conventions* à partir desquels les parties de ce corps politique ont été originairement fabriquées, ___, sont pareils au *fiat* ou à ce *faisons l'homme* que Dieu prononça lors de la création. »"
+    answer: "mises ensemble et réunies"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1e-p4"
+    sentence: "« Enfin, les *pactes* et *conventions* à partir desquels ___ ont été originairement fabriquées, mises ensemble et réunies, sont pareils au *fiat* ou à ce *faisons l'homme* que Dieu prononça lors de la création. »"
+    answer: "les parties de ce corps politique"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1e-p5"
+    sentence: "« Enfin, les *pactes* et *conventions* à partir desquels ___, mises ensemble et réunies, sont pareils au *fiat* ou à ce *faisons l'homme* que Dieu prononça lors de la création. »"
+    answer: "les parties de ce corps politique ont été originairement fabriquées"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1e-x1"
+    sentence: "Les **pactes** qui forment l'État sont comparés au *fiat* parce que, comme la parole de Dieu dans la *Genèse*, __ils font__ ___ ce qu'ils disent."
+    answer: "exister"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1e-x2"
+    sentence: "Chez Hobbes, l'État ne naît ni de la nature ni de la force, mais d'un __acte de__ ___ : les pactes."
+    answer: "langage"
+    alt: []
+  - id: "hobbes-leviathan-intro-p1e-e1"
+    sentence: "La dernière phrase du § 1 de l'introduction annonce que l'État naîtra de **conventions**, définies au chapitre ___ du *Léviathan*."
+    answer: "XIV"
+    alt: []
 - id: "hobbes-leviathan-intro-p2"
   title: "Matière, fabrication, État chrétien, ténèbres"
-  notes: ""
+  notes: |-
+    {coral}**L'ouvrage décrit l'État dans l'ordre où on le fabrique :**{/coral} **sa matière, sa génération, puis deux formes que lui donne la religion.**
+
+    **Pourquoi un plan ici ?** L'analogie du § 1 dicte l'ordre : pour connaître une machine, on commence par {amber}ce dont elle est faite{/amber} et {amber}qui la fait{/amber}, puis {amber}comment{/amber} on l'assemble. Le plan suit la {violet}génération{/violet} de l'État ; c'est la méthode même de {sky}Hobbes{/sky}, qui connaît une chose en connaissant comment elle se produit.
+
+    **Pourquoi l'homme est-il à la fois matière et artisan ?** Parce que l'État n'est fait {coral}__que d'hommes, et par des hommes__{/coral}. D'où l'ordre : la première partie, « De l'homme », étudie les sensations, la raison, les passions, puis la condition naturelle des hommes (chapitre XIII) ; la deuxième, « De l'État », sa construction, ses droits, ses maladies.
+
+    **Pourquoi « par quoi il se conserve et se dissout » ?** Parce qu'il est un artifice, l'État {red}peut mourir{/red} : en connaître les causes, c'est savoir le {green}conserver{/green}.
+
+    **Pourquoi l'État chrétien et le royaume des ténèbres ?** Les deux dernières parties portent sur la {violet}religion{/violet} : la troisième montre comment un État chrétien peut être souverain sans que l'Église le dispute à lui ; la quatrième dénonce le {yellow}royaume des ténèbres{/yellow}, les doctrines fausses (la scolastique, la démonologie) qui obscurcissent la raison et divisent le pouvoir.
+
+    ! « Pouvoir » traduit ici *authority* (Mairet, note 4) : il s'agit du droit d'agir au nom d'autrui, que le chapitre XVI définira, et non de la seule force.
   passage:
     label: "§2"
     part: "Le plan de l'ouvrage"
@@ -126,45 +449,349 @@ lessons:
       Troisièmement, ce qu'est un *État chrétien.*
 
       Enfin, ce qu'est le *royaume des ténèbres.*
-  points: []
+  points:
+  - id: "hobbes-leviathan-intro-p2-p1"
+    sentence: "« Pour décrire la nature de cet homme artificiel, je considérerai :\n\nPremièrement, ___ qui sont l'*homme.*\n\nDeuxièmement, *comment* et selon quelles *conventions* il est fabriqué ; quels sont les *droits* et *juste puissance* ou *pouvoir* [*authority*] d'un *souverain* ; et par quoi il se *conserve* et se *dissout.*\n\nTroisièmement, ce qu'est un *État chrétien.*\n\nEnfin, ce qu'est le *royaume des ténèbres.* »"
+    answer: "sa *matière* et son *artisan,*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p2-p2"
+    sentence: "« Pour décrire la nature de cet homme artificiel, je considérerai :\n\nPremièrement, sa *matière* et son *artisan,* qui sont l'*homme.*\n\nDeuxièmement, *comment* et selon quelles *conventions* il est fabriqué ; quels sont les *droits* et *juste puissance* ou *pouvoir* [*authority*] d'un *souverain* ; et par quoi il se *conserve* et se *dissout.*\n\nTroisièmement, ce qu'est un ___\n\nEnfin, ce qu'est le *royaume des ténèbres.* »"
+    answer: "*État chrétien.*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p2-p3"
+    sentence: "« Pour décrire la nature de cet homme artificiel, je considérerai :\n\nPremièrement, sa *matière* et son *artisan,* qui sont l'*homme.*\n\nDeuxièmement, *comment* et selon quelles *conventions* il est fabriqué ; quels sont les *droits* et *juste puissance* ou *pouvoir* [*authority*] d'un *souverain* ; et par quoi il se *conserve* et se *dissout.*\n\nTroisièmement, ce qu'est un *État chrétien.*\n\nEnfin, ce qu'est le ___ »"
+    answer: "*royaume des ténèbres.*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p2-x1"
+    sentence: "Le plan du *Léviathan* suit la ___ de l'État : sa matière, puis comment on l'assemble."
+    answer: "génération"
+    alt: []
+  - id: "hobbes-leviathan-intro-p2-x2"
+    sentence: "La première partie du *Léviathan* s'intitule « ___ »."
+    answer: "De l'homme"
+    alt: []
+  - id: "hobbes-leviathan-intro-p2-x3"
+    sentence: "La deuxième partie du *Léviathan* étudie comment l'État est fabriqué, ses droits, et __par quoi il se conserve et se__ ___."
+    answer: "dissout"
+    alt: []
+  - id: "hobbes-leviathan-intro-p2-e1"
+    sentence: "L'homme est à la fois la **matière** et l'**artisan** de l'État : c'est pourquoi le *Léviathan* commence par une partie sur l'___."
+    answer: "homme"
+    alt: []
 - id: "hobbes-leviathan-intro-p3"
   title: "La sagesse lue dans les hommes"
-  notes: ""
+  notes: |-
+    {coral}**Lire dans les hommes plutôt que dans les livres, comme on le fait aujourd'hui, ne mène qu'à la médisance :**{/coral} **il faut une autre maxime.**
+
+    **Pourquoi ce détour par un proverbe ?** Le plan a dit que la matière de l'État est l'homme ; il faut maintenant dire {amber}comment on connaît l'homme{/amber}. {sky}Hobbes{/sky} écarte d'abord une fausse méthode, qui a l'air de la sienne : comme lui, elle se détourne des {red}livres{/red} (la scolastique, que l'ouvrage combat) ; mais elle lit les autres {red}de l'extérieur{/red}.
+
+    **Pourquoi l'usage du proverbe est-il « très douteux » ?** Ceux qui l'invoquent {coral}n'en tirent que des jugements sur autrui{/coral}, et des jugements malveillants : ils se dénigrent {yellow}derrière leur dos{/yellow}. Lire dans les hommes devient {red}un prétexte à la critique{/red}, et ne prouve aucune sagesse : c'est le seul titre qu'ils puissent faire valoir.
+
+    **Pourquoi « une autre maxime » ?** Hobbes ne rejette pas l'idée de lire dans les hommes ; il en change {amber}le lieu{/amber}. La maxime ancienne, qu'il va nommer, apprend à {coral}__lire mutuellement en soi__{/coral} : chacun connaîtra les autres par lui-même.
+
+    ! Hobbes ne recommande pas les livres contre l'expérience : il reproche aux lecteurs d'hommes de lire mal, de l'extérieur et avec malveillance.
   passage:
     label: "§3"
     text: "En ce qui concerne le premier point, ces derniers temps on a souvent fait un usage très douteux d'un proverbe disant que la *sagesse* s'acquiert en lisant dans les *hommes,* non dans les *livres*. Il s'ensuit que la plupart des personnes qui disent cela sont incapables de donner une autre preuve de leur propre sagesse, et elles prennent plaisir à montrer ce qu'elles pensent avoir lu dans les hommes en se dénigrant peu charitablement derrière leur dos, les unes les autres. Mais il y a une autre maxime qui, elle, est comprise depuis longtemps, et qui pourrait vraiment apprendre à ces personnes à lire mutuellement en elles, pour autant qu'elles veuillent bien s'en donner la peine."
     part: "Lis en toi-même"
-  points: [{id: hobbes-leviathan-intro-p3-p1, sentence: "« En ce qui concerne le premier point, ces derniers temps on a souvent fait un usage très douteux d'un proverbe disant que la *sagesse* s'acquiert en lisant dans les *hommes,* non dans les *livres*. Il s'ensuit que la plupart des personnes qui disent cela sont incapables de donner une autre preuve de leur propre sagesse, et elles prennent plaisir à montrer ce qu'elles pensent avoir lu dans les hommes en se dénigrant peu charitablement derrière leur dos, les unes les autres. Mais il y a une autre maxime qui, elle, est comprise depuis longtemps, et qui pourrait vraiment apprendre à ces personnes à ___, pour autant qu'elles veuillent bien s'en donner la peine. »", answer: "lire mutuellement en elles", alt: []}]
+  points:
+  - id: "hobbes-leviathan-intro-p3-p1"
+    sentence: "« En ce qui concerne le premier point, ces derniers temps on a souvent fait un usage très douteux d'un proverbe disant que la *sagesse* s'acquiert en lisant dans les *hommes,* non dans les *livres*. Il s'ensuit que la plupart des personnes qui disent cela sont incapables de donner une autre preuve de leur propre sagesse, et elles prennent plaisir à montrer ce qu'elles pensent avoir lu dans les hommes en se dénigrant peu charitablement derrière leur dos, les unes les autres. Mais il y a une autre maxime qui, elle, est comprise depuis longtemps, et qui pourrait vraiment apprendre à ces personnes à ___, pour autant qu'elles veuillent bien s'en donner la peine. »"
+    answer: "lire mutuellement en elles"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3-p2"
+    sentence: "« En ce qui concerne le premier point, ces derniers temps on a souvent fait un usage très douteux d'un proverbe disant que la *sagesse* s'acquiert en lisant dans les ___ non dans les ___. Il s'ensuit que la plupart des personnes qui disent cela sont incapables de donner une autre preuve de leur propre sagesse, et elles prennent plaisir à montrer ce qu'elles pensent avoir lu dans les hommes en se dénigrant peu charitablement derrière leur dos, les unes les autres. Mais il y a une autre maxime qui, elle, est comprise depuis longtemps, et qui pourrait vraiment apprendre à ces personnes à lire mutuellement en elles, pour autant qu'elles veuillent bien s'en donner la peine. »"
+    answer: "*hommes,* ; *livres*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3-x1"
+    sentence: "Ceux qui disent que la sagesse s'acquiert en lisant dans les hommes en tirent surtout l'occasion de se ___ les uns les autres derrière leur dos."
+    answer: "dénigrer"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3-x2"
+    sentence: "Hobbes ne rejette pas l'idée de lire dans les hommes : il en change __le lieu__, en proposant de lire en ___."
+    answer: "soi-même"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3-e1"
+    sentence: "Après le plan, le § 3 de l'introduction pose la question de la **méthode** : comment connaître l'___, matière de l'État ?"
+    answer: "homme"
+    alt: []
 - id: "hobbes-leviathan-intro-p3c"
   title: "La similitude des pensées et des passions"
-  notes: ""
+  notes: |-
+    {coral}**« Lis en toi-même » enseigne que, nos pensées et nos passions étant semblables, regarder en soi fait connaître les autres.**{/coral}
+
+    **Pourquoi cette maxime est-elle la clef de la méthode ?** Elle fonde la possibilité d'une {violet}science de l'homme{/violet}, donc d'une science politique : si les passions sont les mêmes en tous, {amber}l'expérience intérieure de chacun vaut pour tous{/amber}. C'est ce qu'exploitera le chapitre XIII, quand il demandera au lecteur de s'observer lui-même verrouillant ses coffres.
+
+    ? Nosce teipsum : en latin, « connais-toi toi-même », la maxime du temple de Delphes ; {sky}Hobbes{/sky} la traduit par {coral}« lis en toi-même »{/coral}.
+
+    **Pourquoi traduire par « lis » ?** Le verbe reprend l'image du § 3 (lire dans les hommes, dans les livres) : l'homme est un {yellow}texte{/yellow} à déchiffrer, et le seul exemplaire qu'on puisse lire de près, c'est soi-même.
+
+    **Quels mauvais usages écarte-t-il ?** Deux, symétriques : {red}la barbarie des puissants{/red} envers les inférieurs, {pink}l'arrogance des humbles{/pink} envers les meilleurs. Chacun se prévaut d'une connaissance de soi pour s'estimer supérieur. La vraie maxime enseigne au contraire {green}__la similitude__{/green} : elle ne distingue personne.
+
+    **Pourquoi l'énumération « pense, réfléchit, raisonne, espère, craint » ?** Elle couvre {amber}l'entendement et les passions{/amber}, ce qu'étudient les chapitres I à XI. Et « sur quels fondements » : il ne suffit pas de voir ce qu'on fait, il faut en voir {coral}les causes{/coral}.
+
+    ! La maxime ne dit pas que les autres pensent la même chose que moi, mais qu'ils pensent et désirent de la même manière, « dans les mêmes occasions ».
   passage:
     label: "§3"
     text: "C'est *nosce teipsum, lis en toi-même,* maxime dont la signification ne permettait pas, comme dans l'emploi qu'on en fait maintenant, d'approuver ou bien la barbarie de ceux qui sont au pouvoir vis-à-vis de ceux qui leur sont inférieurs, ou bien d'encourager les hommes de basse condition à affecter de prendre une attitude arrogante face à ceux qui sont meilleurs qu'eux, mais de nous enseigner que, par la similitude même des pensées et des passions d'un homme avec les pensées et passions d'un autre, quiconque regarde en soi-même et considère ce qu'il fait quand il *pense, réfléchit, raisonne, espère, craint,* etc., et sur quels fondements, celui-là lira et connaîtra, par cela même, les pensées et passions des autres humains, dans les mêmes occasions."
     part: "Lis en toi-même"
-  points: [{id: hobbes-leviathan-intro-p3c-p1, sentence: "« C'est *nosce teipsum, lis en toi-même,* maxime dont la signification ne permettait pas, comme dans l'emploi qu'on en fait maintenant, d'approuver ou bien la barbarie de ceux qui sont au pouvoir vis-à-vis de ceux qui leur sont inférieurs, ou bien d'encourager les hommes de basse condition à affecter de prendre une attitude arrogante face à ceux qui sont meilleurs qu'eux, mais de nous enseigner que, par la similitude même des pensées et des passions d'un homme avec les pensées et passions d'un autre, quiconque regarde en soi-même et considère ce qu'il fait quand il *pense, réfléchit, raisonne, espère, craint,* etc., et sur quels fondements, celui-là lira et connaîtra, par cela même, ___ des autres humains, dans les mêmes occasions. »", answer: "les pensées et passions", alt: []}, {id: hobbes-leviathan-intro-p3c-p2, sentence: "« C'est *nosce teipsum, lis en toi-même,* maxime dont la signification ne permettait pas, comme dans l'emploi qu'on en fait maintenant, d'approuver ou bien la barbarie de ceux qui sont au pouvoir vis-à-vis de ceux qui leur sont inférieurs, ou bien d'encourager les hommes de basse condition à affecter de prendre une attitude arrogante face à ceux qui sont meilleurs qu'eux, mais de nous enseigner que, par la similitude même des pensées et des passions d'un homme avec les pensées et passions d'un autre, quiconque regarde en soi-même et considère ce qu'il fait quand il *pense, réfléchit, raisonne, espère, craint,* etc., et sur quels fondements, ___, par cela même, les pensées et passions des autres humains, dans les mêmes occasions. »", answer: "celui-là lira et connaîtra", alt: []}, {id: hobbes-leviathan-intro-p3c-p3, sentence: "« C'est *nosce teipsum, lis en toi-même,* maxime dont la signification ne permettait pas, comme dans l'emploi qu'on en fait maintenant, d'approuver ou bien la barbarie de ceux qui sont au pouvoir vis-à-vis de ceux qui leur sont inférieurs, ou bien d'encourager les hommes de basse condition à affecter de prendre une attitude arrogante face à ceux qui sont meilleurs qu'eux, mais de nous enseigner que, par la similitude même des pensées et des passions d'un homme avec les pensées et passions d'un autre, quiconque regarde en soi-même et considère ce qu'il fait quand il *pense, réfléchit, raisonne, espère, craint,* etc., et sur quels fondements, celui-là lira et connaîtra, par cela même, ___, dans les mêmes occasions. »", answer: "les pensées et passions des autres humains", alt: []}]
+  points:
+  - id: "hobbes-leviathan-intro-p3c-p1"
+    sentence: "« C'est *nosce teipsum, lis en toi-même,* maxime dont la signification ne permettait pas, comme dans l'emploi qu'on en fait maintenant, d'approuver ou bien la barbarie de ceux qui sont au pouvoir vis-à-vis de ceux qui leur sont inférieurs, ou bien d'encourager les hommes de basse condition à affecter de prendre une attitude arrogante face à ceux qui sont meilleurs qu'eux, mais de nous enseigner que, par la similitude même des pensées et des passions d'un homme avec les pensées et passions d'un autre, quiconque regarde en soi-même et considère ce qu'il fait quand il *pense, réfléchit, raisonne, espère, craint,* etc., et sur quels fondements, celui-là lira et connaîtra, par cela même, ___ des autres humains, dans les mêmes occasions. »"
+    answer: "les pensées et passions"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3c-p2"
+    sentence: "« C'est *nosce teipsum, lis en toi-même,* maxime dont la signification ne permettait pas, comme dans l'emploi qu'on en fait maintenant, d'approuver ou bien la barbarie de ceux qui sont au pouvoir vis-à-vis de ceux qui leur sont inférieurs, ou bien d'encourager les hommes de basse condition à affecter de prendre une attitude arrogante face à ceux qui sont meilleurs qu'eux, mais de nous enseigner que, par la similitude même des pensées et des passions d'un homme avec les pensées et passions d'un autre, quiconque regarde en soi-même et considère ce qu'il fait quand il *pense, réfléchit, raisonne, espère, craint,* etc., et sur quels fondements, ___, par cela même, les pensées et passions des autres humains, dans les mêmes occasions. »"
+    answer: "celui-là lira et connaîtra"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3c-p3"
+    sentence: "« C'est *nosce teipsum, lis en toi-même,* maxime dont la signification ne permettait pas, comme dans l'emploi qu'on en fait maintenant, d'approuver ou bien la barbarie de ceux qui sont au pouvoir vis-à-vis de ceux qui leur sont inférieurs, ou bien d'encourager les hommes de basse condition à affecter de prendre une attitude arrogante face à ceux qui sont meilleurs qu'eux, mais de nous enseigner que, par la similitude même des pensées et des passions d'un homme avec les pensées et passions d'un autre, quiconque regarde en soi-même et considère ce qu'il fait quand il *pense, réfléchit, raisonne, espère, craint,* etc., et sur quels fondements, celui-là lira et connaîtra, par cela même, ___, dans les mêmes occasions. »"
+    answer: "les pensées et passions des autres humains"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3c-p4"
+    sentence: "« C'est ___ maxime dont la signification ne permettait pas, comme dans l'emploi qu'on en fait maintenant, d'approuver ou bien la barbarie de ceux qui sont au pouvoir vis-à-vis de ceux qui leur sont inférieurs, ou bien d'encourager les hommes de basse condition à affecter de prendre une attitude arrogante face à ceux qui sont meilleurs qu'eux, mais de nous enseigner que, par la similitude même des pensées et des passions d'un homme avec les pensées et passions d'un autre, quiconque regarde en soi-même et considère ce qu'il fait quand il *pense, réfléchit, raisonne, espère, craint,* etc., et sur quels fondements, celui-là lira et connaîtra, par cela même, les pensées et passions des autres humains, dans les mêmes occasions. »"
+    answer: "*nosce teipsum, lis en toi-même,*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3c-p5"
+    sentence: "« C'est *nosce teipsum, lis en toi-même,* maxime dont la signification ne permettait pas, comme dans l'emploi qu'on en fait maintenant, d'approuver ou bien la barbarie de ceux qui sont au pouvoir vis-à-vis de ceux qui leur sont inférieurs, ou bien d'encourager les hommes de basse condition à affecter de prendre une attitude arrogante face à ceux qui sont meilleurs qu'eux, mais de nous enseigner que, par la ___ même des pensées et des passions d'un homme avec les pensées et passions d'un autre, quiconque regarde en soi-même et considère ce qu'il fait quand il *pense, réfléchit, raisonne, espère, craint,* etc., et sur quels fondements, celui-là lira et connaîtra, par cela même, les pensées et passions des autres humains, dans les mêmes occasions. »"
+    answer: "similitude"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3c-p6"
+    sentence: "« C'est *nosce teipsum, lis en toi-même,* maxime dont la signification ne permettait pas, comme dans l'emploi qu'on en fait maintenant, d'approuver ou bien la barbarie de ceux qui sont au pouvoir vis-à-vis de ceux qui leur sont inférieurs, ou bien d'encourager les hommes de basse condition à affecter de prendre une attitude arrogante face à ceux qui sont meilleurs qu'eux, mais de nous enseigner que, par la ___ d'un homme avec les pensées et passions d'un autre, quiconque regarde en soi-même et considère ce qu'il fait quand il *pense, réfléchit, raisonne, espère, craint,* etc., et sur quels fondements, celui-là lira et connaîtra, par cela même, les pensées et passions des autres humains, dans les mêmes occasions. »"
+    answer: "similitude même des pensées et des passions"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3c-x1"
+    sentence: "*Nosce teipsum*, que Hobbes traduit par « lis en toi-même », est la maxime du temple de ___."
+    answer: "Delphes"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3c-x2"
+    sentence: "Contre l'usage courant de *nosce teipsum*, Hobbes refuse qu'elle justifie la **barbarie** des puissants comme l'**___** des humbles."
+    answer: "arrogance"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3c-x3"
+    sentence: "Si les passions sont les mêmes en tous, l'**expérience intérieure** de chacun permet une ___ __de l'homme__."
+    answer: "science"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3c-e1"
+    sentence: "La maxime **lis en toi-même** fonde la méthode du *Léviathan* : le chapitre ___ demandera au lecteur de s'observer verrouillant ses coffres."
+    answer: "XIII"
+    alt: []
 - id: "hobbes-leviathan-intro-p3d"
   title: "Les passions, non leurs objets"
-  notes: ""
+  notes: |-
+    {coral}**Les passions sont les mêmes en tous ; leurs objets diffèrent, et ils sont si brouillés que Dieu seul peut les lire.**{/coral}
+
+    **Pourquoi cette restriction juste après la maxime ?** Sans elle, la méthode prouverait trop : on croirait connaître {red}ce que{/red} chacun désire en regardant ce que l'on désire soi-même. {sky}Hobbes{/sky} borne la science de l'homme à {green}__la forme des passions__{/green}, ce qui suffit à la politique : savoir que tous craignent la mort, sans savoir ce que chacun aime.
+
+    | Ce qui est semblable | Ce qui diffère |
+    | les passions : désir, peur, crainte | leurs objets : les choses désirées, craintes, espérées |
+    | par nature | par la constitution et l'éducation |
+
+    **Pourquoi les objets diffèrent-ils ?** Deux causes : {amber}la constitution{/amber} (le corps de chacun) et {amber}l'éducation{/amber}. Et un obstacle de plus : {yellow}les caractères inscrits dans les cœurs{/yellow} sont {red}souillés{/red} par des doctrines {red}frauduleuses{/red} et {red}erronées{/red}. L'image poursuit celle de la lecture : le texte est raturé.
+
+    **Pourquoi « celui qui sonde les cœurs » ?** C'est la formule biblique pour {violet}Dieu{/violet} : lui seul lit les intentions particulières. L'homme, lui, ne lit que le genre.
+
+    ! Ce n'est pas un aveu d'impuissance : la politique n'a pas besoin de connaître les désirs de chacun, seulement les passions de tous.
   passage:
     label: "§3"
     text: "Je parle de la similitude des *passions,* qui sont identiques chez tous les humains, *désir, peur, crainte,* etc., non de la similitude des *objets* de ces mêmes passions, qui sont les choses *désirées, craintes, espérées,* etc. ; car la constitution des individus et leur éducation particulière varient tellement par rapport à celles-ci, et il est si aisé de nous les faire ignorer, que les caractères inscrits dans les cœurs, souillés et mélangés comme ils le sont par des doctrines frauduleuses, mensongères, frelatées et erronées, ne sont lisibles que par celui qui sonde les cœurs."
     part: "Lis en toi-même"
-  points: [{id: hobbes-leviathan-intro-p3d-p1, sentence: "« Je parle de la similitude des *passions,* qui sont identiques chez tous les humains, *désir, peur, crainte,* etc., non de la similitude des *objets* de ces mêmes passions, qui sont les choses *désirées, craintes, espérées,* etc. ; car la constitution des individus et leur éducation particulière varient tellement par rapport à celles-ci, et il est si aisé de nous les faire ignorer, que les caractères inscrits dans les cœurs, souillés et mélangés comme ils le sont par des doctrines frauduleuses, mensongères, frelatées et erronées, ne sont lisibles que par ___. »", answer: "celui qui sonde les cœurs", alt: []}]
+  tables:
+  - table: ce-qui-est-semblable-ce-qui-differe
+    exercises:
+    - {kind: cell, column: Ce qui diffère}
+  points:
+  - id: "hobbes-leviathan-intro-p3d-p1"
+    sentence: "« Je parle de la similitude des *passions,* qui sont identiques chez tous les humains, *désir, peur, crainte,* etc., non de la similitude des *objets* de ces mêmes passions, qui sont les choses *désirées, craintes, espérées,* etc. ; car la constitution des individus et leur éducation particulière varient tellement par rapport à celles-ci, et il est si aisé de nous les faire ignorer, que les caractères inscrits dans les cœurs, souillés et mélangés comme ils le sont par des doctrines frauduleuses, mensongères, frelatées et erronées, ne sont lisibles que par ___. »"
+    answer: "celui qui sonde les cœurs"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3d-p2"
+    sentence: "« Je parle de ___ qui sont identiques chez tous les humains, *désir, peur, crainte,* etc., non de la similitude des *objets* de ces mêmes passions, qui sont les choses *désirées, craintes, espérées,* etc. ; car la constitution des individus et leur éducation particulière varient tellement par rapport à celles-ci, et il est si aisé de nous les faire ignorer, que les caractères inscrits dans les cœurs, souillés et mélangés comme ils le sont par des doctrines frauduleuses, mensongères, frelatées et erronées, ne sont lisibles que par celui qui sonde les cœurs. »"
+    answer: "la similitude des *passions,*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3d-p3"
+    sentence: "« Je parle de la similitude des *passions,* qui sont identiques chez tous les humains, *désir, peur, crainte,* etc., ___ de ces mêmes passions, qui sont les choses *désirées, craintes, espérées,* etc. ; car la constitution des individus et leur éducation particulière varient tellement par rapport à celles-ci, et il est si aisé de nous les faire ignorer, que les caractères inscrits dans les cœurs, souillés et mélangés comme ils le sont par des doctrines frauduleuses, mensongères, frelatées et erronées, ne sont lisibles que par celui qui sonde les cœurs. »"
+    answer: "non de la similitude des *objets*"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3d-x1"
+    sentence: "Pour Hobbes, ce qui est identique chez tous les hommes, ce sont les **passions**, non leurs ___."
+    answer: "objets"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3d-x2"
+    sentence: "Les objets des passions varient selon la __constitution__ des individus et leur ___."
+    answer: "éducation"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3d-x3"
+    sentence: "« Celui qui sonde les cœurs » désigne ___, seul à lire les intentions particulières."
+    answer: "Dieu"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3d-e1"
+    sentence: "En limitant la ressemblance aux **passions**, Hobbes borne la science de l'homme à ce dont la ___ a besoin."
+    answer: "politique"
+    alt: []
 - id: "hobbes-leviathan-intro-p3e"
   title: "Déchiffrer sans clé"
-  notes: ""
+  notes: |-
+    {coral}**Juger des autres par leurs actions, sans les comparer aux siennes, c'est déchiffrer sans clé.**{/coral}
+
+    **Pourquoi cette phrase après la restriction ?** On pourrait objecter qu'on connaît les autres {red}par leurs actes{/red}, sans avoir besoin de regarder en soi. {sky}Hobbes{/sky} répond que les actes {amber}ne parlent pas d'eux-mêmes{/amber} : il faut les comparer aux nôtres, {coral}en tenant compte des circonstances{/coral}.
+
+    **Pourquoi l'image de la clé ?** Un message chiffré ne se lit qu'avec {yellow}sa clé{/yellow}. La clé de l'action d'autrui, c'est {green}__notre propre expérience__{/green} des passions qui font agir ainsi. Sans elle, on devine.
+
+    **Pourquoi l'échec vient-il de « trop de confiance ou trop de méfiance » ?** Celui qui lit sans clé projette son caractère : {pink}l'homme bon{/pink} se fie trop, {red}le méchant{/red} se méfie trop. La lecture devient {amber}un portrait du lecteur{/amber}.
+
+    ! L'introspection n'est pas un retrait loin des autres : elle est la condition pour comprendre leurs actes.
   passage:
     label: "§3"
     part: "Lis en toi-même"
-    text: |-
-      Et, quand bien même les actions des humains nous font parfois découvrir leur dessein, il reste que le faire sans comparer celles-ci avec les nôtres, en distinguant toutes les circonstances susceptibles de modifier le cas, cela revient à déchiffrer sans clé et, la plupart du temps, à courir à l'échec, par trop de confiance ou par trop de méfiance, dans la mesure où celui qui lit est lui-même bon ou méchant.
-  points: []
+    text: "Et, quand bien même les actions des humains nous font parfois découvrir leur dessein, il reste que le faire sans comparer celles-ci avec les nôtres, en distinguant toutes les circonstances susceptibles de modifier le cas, cela revient à déchiffrer sans clé et, la plupart du temps, à courir à l'échec, par trop de confiance ou par trop de méfiance, dans la mesure où celui qui lit est lui-même bon ou méchant."
+  points:
+  - id: "hobbes-leviathan-intro-p3e-p1"
+    sentence: "« Et, quand bien même les actions des humains nous font parfois découvrir leur dessein, il reste que le faire sans comparer celles-ci avec les nôtres, en distinguant toutes les circonstances susceptibles de modifier le cas, cela revient à ___ et, la plupart du temps, à courir à l'échec, par trop de confiance ou par trop de méfiance, dans la mesure où celui qui lit est lui-même bon ou méchant. »"
+    answer: "déchiffrer sans clé"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3e-x1"
+    sentence: "Lire les actions d'autrui sans les comparer aux nôtres revient à déchiffrer sans ___ : __notre expérience des passions__ en tient lieu."
+    answer: "clé"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3e-x2"
+    sentence: "Faute de clé, on échoue par trop de **confiance** si l'on est bon, par trop de ___ si l'on est méchant."
+    answer: "méfiance"
+    alt: []
+  - id: "hobbes-leviathan-intro-p3e-e1"
+    sentence: "La fin du § 3 de l'introduction répond à une objection : on ne connaît pas les autres par leurs seules ___."
+    answer: "actions"
+    alt: []
 - id: "hobbes-leviathan-intro-p4"
   title: "Déchiffrer le genre humain"
-  notes: ""
+  notes: |-
+    {coral}**Gouverner exige de déchiffrer le genre humain, tâche ardue ; Hobbes en livre sa lecture, que chacun vérifiera en lui-même.**{/coral}
+
+    **Pourquoi finir sur le souverain ?** Le § 3 parlait de la connaissance d'autrui dans le {red}cercle étroit{/red} de nos relations ; or l'objet de l'ouvrage est l'État. Celui qui gouverne {amber}une nation entière{/amber} ne peut connaître chacun : il doit connaître {coral}__le genre humain__{/coral}, ce qui est en tout homme. C'est exactement ce que livre la maxime « lis en toi-même ».
+
+    **Pourquoi « plus ardue que d'apprendre une langue ou une science » ?** Une langue ou une science s'apprend {red}dans des livres{/red} ; le genre humain se lit {green}en soi{/green}, à travers ce qui brouille les cœurs. La tâche est ardue, mais {amber}elle n'est pas impossible{/amber}.
+
+    **Pourquoi « aucune autre démonstration » ?** Une fois que {sky}Hobbes{/sky} aura mis ses lectures en ordre, chacun pourra {coral}les retrouver en lui-même{/coral} : la preuve de la doctrine est {amber}l'expérience de chaque lecteur{/amber}. C'est le contrat de lecture de tout l'ouvrage, que le chapitre XIII mettra à l'épreuve.
+
+    ! « Aucune autre démonstration » ne veut pas dire sans preuve : la preuve est l'introspection, que chacun peut refaire.
   passage:
     label: "§4"
     text: "Mais qu'un humain lise aussi parfaitement que possible dans les actions d'un autre, cela ne lui sert seulement que dans le cercle de ses connaissances, qui sont peu nombreuses. Celui qui gouverne une nation entière doit lire en lui-même, non en celui-ci en particulier ou en celui-là. Mais il doit déchiffrer le genre humain ; ce qui est une tâche ardue, plus ardue que celle consistant à apprendre quelque langue ou science que ce soit. Néanmoins, quand j'aurai ordonné le détail précis de mes propres lectures, alors il ne restera à un autre qu'à se donner la peine de trouver la même chose en lui-même – car cette sorte de doctrine ne requiert aucune autre démonstration."
     part: "Déchiffrer le genre humain"
-  points: [{id: hobbes-leviathan-intro-p4-p1, sentence: "« Mais qu'un humain lise aussi parfaitement que possible dans les actions d'un autre, cela ne lui sert seulement que dans le cercle de ses connaissances, qui sont peu nombreuses. Celui qui gouverne une nation entière doit ___, non en celui-ci en particulier ou en celui-là. »", answer: "lire en lui-même", alt: [], fragment: 1/2}, {id: hobbes-leviathan-intro-p4-p2, sentence: "« Mais qu'un humain lise aussi parfaitement que possible dans les actions d'un autre, cela ne lui sert seulement que dans le cercle de ses connaissances, qui sont peu nombreuses. Celui qui ___ doit lire en lui-même, non en celui-ci en particulier ou en celui-là. »", answer: "gouverne une nation entière", alt: [], fragment: 1/2}, {id: hobbes-leviathan-intro-p4-p3, sentence: "« Mais qu'un humain lise aussi parfaitement que possible dans les actions d'un autre, cela ne lui sert seulement que dans le cercle de ses connaissances, qui sont peu nombreuses. ___, non en celui-ci en particulier ou en celui-là. »", answer: "Celui qui gouverne une nation entière doit lire en lui-même", alt: [], fragment: 1/2}, {id: hobbes-leviathan-intro-p4b-p1, sentence: "« Mais il doit ___ ; ce qui est une tâche ardue, plus ardue que celle consistant à apprendre quelque langue ou science que ce soit. Néanmoins, quand j'aurai ordonné le détail précis de mes propres lectures, alors il ne restera à un autre qu'à se donner la peine de trouver la même chose en lui-même – car cette sorte de doctrine ne requiert aucune autre démonstration. »", answer: "déchiffrer le genre humain", alt: [], fragment: 2/2}, {id: hobbes-leviathan-intro-p4b-p2, sentence: "« Mais il doit déchiffrer le genre humain ; ce qui est ___, plus ardue que celle consistant à apprendre quelque langue ou science que ce soit. Néanmoins, quand j'aurai ordonné le détail précis de mes propres lectures, alors il ne restera à un autre qu'à se donner la peine de trouver la même chose en lui-même – car cette sorte de doctrine ne requiert aucune autre démonstration. »", answer: "une tâche ardue", alt: [], fragment: 2/2}]
+  points:
+  - id: "hobbes-leviathan-intro-p4-p1"
+    sentence: "« Mais qu'un humain lise aussi parfaitement que possible dans les actions d'un autre, cela ne lui sert seulement que dans le cercle de ses connaissances, qui sont peu nombreuses. Celui qui gouverne une nation entière doit ___, non en celui-ci en particulier ou en celui-là. »"
+    answer: "lire en lui-même"
+    alt: []
+    fragment: "1/2"
+  - id: "hobbes-leviathan-intro-p4-p2"
+    sentence: "« Mais qu'un humain lise aussi parfaitement que possible dans les actions d'un autre, cela ne lui sert seulement que dans le cercle de ses connaissances, qui sont peu nombreuses. Celui qui ___ doit lire en lui-même, non en celui-ci en particulier ou en celui-là. »"
+    answer: "gouverne une nation entière"
+    alt: []
+    fragment: "1/2"
+  - id: "hobbes-leviathan-intro-p4-p3"
+    sentence: "« Mais qu'un humain lise aussi parfaitement que possible dans les actions d'un autre, cela ne lui sert seulement que dans le cercle de ses connaissances, qui sont peu nombreuses. ___, non en celui-ci en particulier ou en celui-là. »"
+    answer: "Celui qui gouverne une nation entière doit lire en lui-même"
+    alt: []
+    fragment: "1/2"
+  - id: "hobbes-leviathan-intro-p4b-p1"
+    sentence: "« Mais il doit ___ ; ce qui est une tâche ardue, plus ardue que celle consistant à apprendre quelque langue ou science que ce soit. Néanmoins, quand j'aurai ordonné le détail précis de mes propres lectures, alors il ne restera à un autre qu'à se donner la peine de trouver la même chose en lui-même – car cette sorte de doctrine ne requiert aucune autre démonstration. »"
+    answer: "déchiffrer le genre humain"
+    alt: []
+    fragment: "2/2"
+  - id: "hobbes-leviathan-intro-p4b-p2"
+    sentence: "« Mais il doit déchiffrer le genre humain ; ce qui est ___, plus ardue que celle consistant à apprendre quelque langue ou science que ce soit. Néanmoins, quand j'aurai ordonné le détail précis de mes propres lectures, alors il ne restera à un autre qu'à se donner la peine de trouver la même chose en lui-même – car cette sorte de doctrine ne requiert aucune autre démonstration. »"
+    answer: "une tâche ardue"
+    alt: []
+    fragment: "2/2"
+  - id: "hobbes-leviathan-intro-p4-p4"
+    sentence: "« Mais il doit déchiffrer le genre humain ; ce qui est une tâche ardue, plus ardue que celle consistant à ___ que ce soit. Néanmoins, quand j'aurai ordonné le détail précis de mes propres lectures, alors il ne restera à un autre qu'à se donner la peine de trouver la même chose en lui-même – car cette sorte de doctrine ne requiert aucune autre démonstration. »"
+    answer: "apprendre quelque langue ou science"
+    alt: []
+    fragment: "2/2"
+  - id: "hobbes-leviathan-intro-p4-p5"
+    sentence: "« Mais il doit déchiffrer le genre humain ; ce qui est une tâche ardue, plus ardue que celle consistant à apprendre quelque langue ou science que ce soit. Néanmoins, quand j'aurai ordonné le détail précis de mes propres lectures, alors il ne restera à un autre qu'à se donner la peine de trouver la même chose en lui-même – car cette sorte de doctrine ___. »"
+    answer: "ne requiert aucune autre démonstration"
+    alt: []
+    fragment: "2/2"
+  - id: "hobbes-leviathan-intro-p4-x1"
+    sentence: "Celui qui gouverne une nation entière ne peut connaître chacun : il doit déchiffrer le ___."
+    answer: "genre humain"
+    alt: []
+  - id: "hobbes-leviathan-intro-p4-x2"
+    sentence: "La doctrine du *Léviathan* ne requiert pas d'autre démonstration que l'___ de chaque lecteur."
+    answer: "expérience"
+    alt: []
+  - id: "hobbes-leviathan-intro-p4-e1"
+    sentence: "Le § 4 de l'introduction fixe le **contrat de lecture** de l'ouvrage : chacun devra retrouver __en lui-même__ ce que Hobbes aura ___."
+    answer: "ordonné"
+    alt: []
+- id: "hobbes-leviathan-intro-o1"
+  title: "Portées : la vie comme mouvement, l'État comme artifice"
+  notes: |-
+    **L'introduction engage une thèse sur** {violet}**la vie**{/violet} **et une thèse sur** {violet}**la politique**{/violet}**, liées par la même analogie.**
+
+    **Que dit-elle de la vie ?** En définissant la vie comme {coral}__un mouvement des membres dont l'origine est interne__{/coral}, {sky}Hobbes{/sky} garde de la tradition l'idée que le vivant a {amber}en lui-même le principe de son mouvement{/amber}, mais il en retire {red}toute âme et toute fin{/red} : le principe interne n'est qu'un {yellow}ressort{/yellow}. Le vivant ne diffère plus de la machine {pink}en nature{/pink}, seulement {green}en complexité{/green} ; et la frontière entre le naturel et l'artificiel tombe, puisque la nature est déjà un art. C'est ce qui permet de parler sans métaphore lâche d'une {coral}**vie artificielle**{/coral}, et donc d'une vie, d'une santé, d'une maladie et d'une mort de l'État.
+
+    **Que dit-elle de la politique ?** Si l'État est un {violet}artifice{/violet}, il {red}n'existe pas par nature{/red} : il faut qu'on le fasse, par des {violet}pactes{/violet}, et il peut se défaire. D'où une mortalité de l'État, que Mairet souligne : le « dieu mortel » de Hobbes est {amber}sujet à la finitude{/amber} parce qu'il est artificiel (note 2). La {yellow}guerre civile{/yellow}, mort du corps politique, n'est pas une figure de style : c'est ce que l'art doit empêcher.
+
+    | Plan | Ce que pose l'introduction | Ce qui s'en suit |
+    | la vie | un mouvement à principe interne, sans âme ni fin | le vivant est une machine plus complexe |
+    | l'art | la nature est l'art de Dieu | l'artificiel peut vivre |
+    | l'État | un homme artificiel, fait par pactes | il peut mourir, de guerre civile |
+    | la connaissance | lire en soi les passions de tous | une science de l'homme fonde la science politique |
+
+    ! La comparaison de l'État à un corps n'est pas l'organicisme d'une cité naturelle : chez Hobbes le corps politique est fabriqué, et c'est pour cela qu'on peut le connaître et le réparer.
+  passage:
+    label: "Prolongement"
+  tables:
+  - table: plan-ce-que-pose-l-introduction-ce-qui-s-en-suit
+    exercises:
+    - {kind: bank, column: Ce que pose l'introduction}
+    - {kind: cell, column: Ce qui s'en suit}
+  points:
+  - id: "hobbes-leviathan-intro-o1-1"
+    sentence: "En définissant la vie comme un mouvement à principe interne, Hobbes ne distingue plus le vivant de la machine __en nature__, mais seulement en ___."
+    answer: "complexité"
+    alt: []
+  - id: "hobbes-leviathan-intro-o1-2"
+    sentence: "Parce qu'il est **artificiel**, l'État est chez Hobbes un « dieu ___ » : __il peut mourir__."
+    answer: "mortel"
+    alt: []
+  - id: "hobbes-leviathan-intro-o1-3"
+    sentence: "Pour Hobbes, la **science politique** repose sur une __science des__ ___, « déchiffrage » du genre humain."
+    answer: "passions"
+    alt: []
+- id: "hobbes-leviathan-intro-o2"
+  title: "Confrontations : Aristote et Descartes"
+  notes: |-
+    **L'introduction se lit contre** {sky}**Aristote**{/sky} **et à côté de** {sky}**Descartes**{/sky}**.**
+
+    **Contre Aristote, sur l'art et sur la cité.** Pour {sky}Aristote{/sky}, {teal}« {/teal}l'art {teal}imite la nature »{/teal} (*Physique*, II, 2) : la nature est première et l'art la suit, sans pouvoir produire un vivant. Hobbes garde la formule mais fait de la nature {amber}un art, celui de Dieu{/amber} : imiter la nature devient fabriquer comme elle. Surtout, pour Aristote, {teal}« {/teal}l'être humain est par nature {teal}un animal politique »{/teal} (*Politiques*, I, 2) et la cité existe par nature ; chez Hobbes, elle est {red}un artifice{/red}, et la nature, on le verra au chapitre XIII, {coral}dissocie les hommes{/coral} au lieu de les unir (Mairet, note 5 du chapitre XIII).
+
+    **À côté de Descartes, sur l'animal-machine.** Comme {sky}Descartes{/sky}, Hobbes explique les corps vivants par des {yellow}ressorts{/yellow} et des {yellow}roues{/yellow}. Mais Descartes réserve à l'homme une âme pensante distincte du corps ; Hobbes, matérialiste, n'en garde aucune : {coral}la pensée elle-même est mouvement{/coral}, et c'est pourquoi l'analogie peut monter jusqu'à l'homme, puis jusqu'à l'État.
+
+    | Auteur | La nature | La cité |
+    | Aristote | première, l'art l'imite | naturelle : l'homme est un animal politique |
+    | Hobbes | l'art de Dieu, que l'homme imite en fabriquant | artificielle : un homme fait par pactes |
+
+    ! Hobbes ne contredit pas la lettre de la formule d'Aristote : il en change le sens, en faisant de la nature elle-même une fabrication.
+  passage:
+    label: "Prolongement"
+  tables:
+  - table: auteur-la-nature-la-cite
+    exercises:
+    - {kind: bank, column: La cité}
+  points:
+  - id: "hobbes-leviathan-intro-o2-1"
+    sentence: "*Physique*, II, 2 : « l'art ___ la nature ». Hobbes garde la formule d'Aristote mais fait de la nature __l'art de Dieu__."
+    answer: "imite"
+    alt: []
+  - id: "hobbes-leviathan-intro-o2-2"
+    sentence: "Contre la thèse d'**Aristote** (*Politiques*, I, 2) selon laquelle l'homme est __par nature__ un ___, Hobbes fait de la cité un artifice."
+    answer: "animal politique"
+    alt: []
+  - id: "hobbes-leviathan-intro-o2-3"
+    sentence: "À la différence de **Descartes**, Hobbes ne réserve à l'homme aucune ___ distincte du corps : __la pensée elle-même est mouvement__."
+    answer: "âme"
+    alt: []
