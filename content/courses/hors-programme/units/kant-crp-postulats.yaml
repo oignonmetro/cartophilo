@@ -1,0 +1,961 @@
+# Unité de texte (voir content/textes.md) : Kant, Critique de la raison pure,
+# Analytique des principes, postulats de la pensée empirique (énoncés, début de
+# l'éclaircissement), Réfutation de l'idéalisme (1787) et sa correction dans la
+# préface, trad. A. Renaut (GF-Flammarion). Texte relevé dans le PDF de
+# l'utilisateur (« concience » y corrigé en « conscience »). Commentaire :
+# B. Hall, The Arguments of Kant's Critique of Pure Reason (2011). Citations au
+# taux de base (20-30 %).
+
+id: kant-crp-postulats
+title: "Kant : les postulats et la réfutation de l'idéalisme (1787)"
+subtitle: "*Critique de la raison pure*, Analytique des principes"
+icon: page
+color: blue
+group: "Kant : textes de la Critique de la raison pure"
+depth: normale
+lessons:
+- id: kant-crp-postulats-i1
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le texte réunit les trois** {violet}**postulats de la pensée empirique**{/violet}, le début de leur éclaircissement et la {violet}**Réfutation de l'idéalisme**{/violet} ajoutée en 1787, dans la traduction d'{sky}Alain Renaut{/sky}. Il ferme le système des principes de l'entendement pur.
+
+    **Pourquoi la modalité vient-elle en dernier ?** Les axiomes, les anticipations et les analogies ont dit ce que tout objet d'expérience doit être et comment il est lié aux autres. Il ne reste plus rien à ajouter à l'objet : il reste à demander quel rapport il a avec notre pouvoir de connaître, s'il est possible, réel ou nécessaire. La Réfutation s'insère au deuxième postulat, parce que l'idéalisme conteste justement qu'on puisse connaître la réalité des choses hors de nous.
+
+    ? Modalité : la quatrième rubrique de la table des catégories (possibilité, existence, nécessité), qui dit comment un objet se rapporte au sujet qui juge.
+
+    | Lieu | Ce qui s'y joue |
+    | Les trois postulats | Possible, réel, nécessaire se définissent par leur rapport aux **conditions de l'expérience**. |
+    | Éclaircissement | La modalité __n'ajoute rien au concept__ et restreint les catégories à l'usage empirique. |
+    | Réfutation, les adversaires | L'idéalisme **problématique** de Descartes et l'idéalisme **dogmatique** de Berkeley. |
+    | Réfutation, le théorème | La conscience de moi dans le temps __prouve__ l'existence des objets dans l'espace. |
+    | Préface de 1787 | Kant récrit la phrase de la preuve sur l'**élément permanent**. |
+
+    ! Un « postulat » n'est pas ici une proposition qu'on demande d'accorder sans preuve : {sky}Kant{/sky} offre de ces principes un éclaircissement, non une démonstration.
+  tables:
+  - table: lieu-ce-qui-s-y-joue
+    exercises:
+    - {kind: order, column: Lieu}
+    - {kind: bank, column: Lieu}
+  passage:
+    label: "Introduction"
+  points:
+  - id: kant-crp-postulats-i1-1
+    sentence: "Les **postulats de la pensée empirique** répondent aux catégories de la ___."
+    answer: "modalité"
+    alt: []
+  - id: kant-crp-postulats-i1-2
+    sentence: "Les trois catégories de la modalité sont la possibilité, l'existence et la ___."
+    answer: "nécessité"
+    alt: []
+  - id: kant-crp-postulats-i1-3
+    sentence: "La **Réfutation de l'idéalisme** a été ajoutée dans l'édition de ___."
+    answer: "1787"
+    alt: []
+  - id: kant-crp-postulats-i1-4
+    sentence: "La Réfutation de l'idéalisme s'insère à propos du ___ postulat, celui de la réalité."
+    answer: "deuxième"
+    alt: []
+  - id: kant-crp-postulats-i1-5
+    sentence: "Des postulats, Kant offre un ___ et non une démonstration."
+    answer: "éclaircissement"
+    alt: []
+  - id: kant-crp-postulats-i1-e1
+    sentence: "Avec les postulats se ferme le système des ___ de l'entendement pur."
+    answer: "principes"
+    alt: []
+- id: kant-crp-postulats-i2
+  title: "Un scandale pour la philosophie"
+  notes: |-
+    **Quand une chose est entièrement déterminée par son concept, on peut encore demander si elle est possible, réelle ou nécessaire** : {amber}__qu'ajoute-t-on alors, et à quoi le reconnaît-on ?__{/amber}
+
+    {coral}**La modalité n'ajoute rien à l'objet : elle dit son rapport à l'expérience, par sa forme, par la sensation, ou par la loi qui le lie au réel**{/coral}.
+
+    **Pourquoi une réfutation au milieu de définitions ?** La préface de la seconde édition donne la mesure de l'enjeu : {teal}« {/teal}cela reste toujours un {teal}scandale de la philosophie{/teal} et de la raison humaine universelle que de devoir admettre simplement {teal}sous la forme d'une croyance l'existence des choses en dehors de nous{/teal}{teal} »{/teal}. {sky}Kant{/sky} y présente cette nouvelle réfutation comme la seule véritable addition de 1787, encore ne touche-t-elle que la manière de prouver.
+
+    **Quel besoin de réfuter ?** {sky}Hall{/sky} rappelle que les premiers lecteurs ont accusé {sky}Kant{/sky} de répéter {sky}Berkeley{/sky} : prouver l'existence des choses dans l'espace, c'est aussi s'en démarquer.
+
+    | Question | Réponse du texte |
+    | un objet possible ? | il s'accorde avec les conditions formelles de l'expérience |
+    | un objet réel ? | il est lié à la sensation |
+    | un objet nécessaire ? | il est lié au réel selon les conditions générales de l'expérience |
+    | des choses hors de moi ? | la conscience de moi dans le temps les suppose |
+
+    ! Il ne s'agit nulle part de la possibilité ou de la nécessité seulement logiques, qui ne regardent que la forme de la pensée.
+  passage:
+    label: "Introduction"
+  points:
+  - id: kant-crp-postulats-i2-1
+    sentence: "La préface de la seconde édition appelle ___ de la philosophie le fait de n'admettre que par croyance l'existence des choses hors de nous."
+    answer: "scandale"
+    alt: []
+  - id: kant-crp-postulats-i2-2
+    sentence: "Kant présente la nouvelle réfutation de l'idéalisme comme la seule véritable ___ de la seconde édition."
+    answer: "addition"
+    alt: []
+  - id: kant-crp-postulats-i2-3
+    sentence: "Selon Hall, des lecteurs avaient accusé Kant de répéter l'idéalisme de ___."
+    answer: "Berkeley"
+    alt: []
+  - id: kant-crp-postulats-i2-4
+    sentence: "Les postulats ne portent pas sur la possibilité simplement ___, qui regarde la seule forme de la pensée."
+    answer: "logique"
+    alt: []
+  - id: kant-crp-postulats-i2-e1
+    sentence: "La Réfutation répond à un enjeu : n'admettre l'existence des choses extérieures que par ___."
+    answer: "croyance"
+    alt: []
+- id: kant-crp-postulats-p1
+  title: "Possible, réel, nécessaire"
+  notes: |-
+    **Chacune des trois modalités est définie** {coral}**par un rapport de la chose aux conditions de l'expérience**{/coral}.
+
+    **Que fait cet énoncé à cet endroit du système ?** Il reprend tout ce qui précède sous le nom de conditions : les formes de l'intuition viennent de l'Esthétique, les concepts de l'Analytique, la sensation des anticipations, les liaisons des analogies. Les modalités n'apportent aucune condition nouvelle ; elles disent {amber}__à laquelle un objet satisfait__{/amber}.
+
+    ? Conditions formelles de l'expérience : l'intuition (espace et temps) et les concepts, tout ce qu'un objet doit respecter avant d'être donné.
+
+    ? Conditions matérielles de l'expérience : la sensation, par laquelle quelque chose est effectivement donné.
+
+    | Modalité | Condition | Objet |
+    | possible | formelle : intuition et concepts | s'accorde avec elle |
+    | réel | matérielle : sensation | est cohérent avec elle |
+    | nécessaire | générales | est lié au réel suivant elles |
+
+    **Pourquoi la nécessité renvoie-t-elle au réel ?** Rien n'est nécessaire {red}à partir de son seul concept{/red} : il faut partir d'une existence donnée et passer à une autre par une loi.
+
+    **Que fait remarquer** {sky}**Hall**{/sky} **?** Les trois postulats portent sur les mêmes objets sans avoir le même sens : {yellow}qu'un éléphant rose soit possible, réel ou nécessaire{/yellow}, le concept d'éléphant rose ne change pas.
+
+    ! Le possible n'est pas ce qui est seulement exempt de contradiction.
+  passage:
+    label: "Les postulats"
+    text: "1. Ce qui s'accorde avec les {violet}conditions formelles{/violet} de l'expérience (quant à l'intuition et aux concepts) est {coral}possible{/coral}. 2. Ce qui est cohérent avec les {violet}conditions matérielles{/violet} de l'expérience (de la sensation) est {coral}réel{/coral}. 3. Ce dont la relation de cohérence qu'il entretient avec le réel est déterminé suivant les {amber}conditions générales{/amber} de l'expérience est {coral}nécessaire{/coral} (existe nécessairement)."
+    part: "Les trois postulats"
+  points:
+  - id: kant-crp-postulats-p1-1
+    fragment: "1/3"
+    sentence: "« 1. __Ce qui s'accorde avec les__ ___ (quant à l'intuition et aux concepts) est possible. »"
+    answer: "conditions formelles de l'expérience"
+    alt: []
+  - id: kant-crp-postulats-p1-2
+    fragment: "1/3"
+    sentence: "« 1. ___ (quant à l'intuition et aux concepts) __est possible.__ »"
+    answer: "Ce qui s'accorde avec les conditions formelles de l'expérience"
+    alt: []
+  - id: kant-crp-postulats-p1-3
+    fragment: "2/3"
+    sentence: "« 2. Ce qui est cohérent avec les conditions matérielles de l'expérience __(de la sensation) est__ ___. »"
+    answer: "réel"
+    alt: []
+  - id: kant-crp-postulats-p1-4
+    fragment: "2/3"
+    sentence: "« 2. __Ce qui est cohérent avec les__ ___ de l'expérience (de la sensation) est réel. »"
+    answer: "conditions matérielles"
+    alt: []
+  - id: kant-crp-postulats-p1-5
+    fragment: "3/3"
+    sentence: "« 3. Ce dont la relation de cohérence qu'il entretient avec le réel est déterminé suivant les conditions générales __de l'expérience est__ ___ (existe nécessairement). »"
+    answer: "nécessaire"
+    alt: []
+  - id: kant-crp-postulats-p1-6
+    fragment: "3/3"
+    sentence: "« 3. Ce dont la relation de cohérence qu'il entretient avec le réel __est déterminé suivant__ ___ est nécessaire (existe nécessairement). »"
+    answer: "les conditions générales de l'expérience"
+    alt: []
+  - id: kant-crp-postulats-p1-7
+    sentence: "Est **possible** ce qui s'accorde avec les conditions ___ de l'expérience."
+    answer: "formelles"
+    alt: []
+  - id: kant-crp-postulats-p1-8
+    sentence: "Les conditions **matérielles** de l'expérience sont celles de la ___."
+    answer: "sensation"
+    alt: []
+  - id: kant-crp-postulats-p1-9
+    sentence: "Est **nécessaire** ce dont la liaison avec le ___ est déterminée suivant les conditions générales de l'expérience."
+    answer: "réel"
+    alt: []
+  - id: kant-crp-postulats-p1-10
+    sentence: "Selon Hall, les trois modalités portent sur les mêmes ___ sans avoir le même sens."
+    answer: "objets"
+    alt: []
+  - id: kant-crp-postulats-p1-e1
+    sentence: "Les postulats n'apportent aucune condition nouvelle : ils disent à laquelle un objet ___."
+    answer: "satisfait"
+    alt: []
+- id: kant-crp-postulats-p2
+  title: "Un prédicat qui n'accroît pas le concept"
+  notes: |-
+    **Les catégories de la modalité** {coral}**n'ajoutent aucune détermination à l'objet : elles expriment son rapport au pouvoir de connaître**{/coral}.
+
+    **Pourquoi commencer l'éclaircissement par ce trait ?** Il explique pourquoi ces principes ne se démontrent pas comme les précédents : ils ne disent rien de neuf sur les objets. Il prépare aussi, dans la Dialectique, la critique de la preuve ontologique, qui traite l'existence comme une perfection ajoutée au concept ; {sky}Renaut{/sky} le signale dans une note.
+
+    ? Détermination : prédicat qui ajoute quelque chose au contenu du concept, comme « rouge » à « rose ».
+
+    **Pourquoi « adjointes comme prédicats » ?** La grammaire trompe : « possible » ou « réel » se placent comme « rouge », {amber}__sans jouer le même rôle__{/amber}.
+
+    **Qu'est-ce que le « pouvoir de connaître » ?** Le sujet avec ses facultés : {yellow}ce qui change entre le projet d'une maison et la maison bâtie, ce n'est pas le plan, c'est que la seconde peut être perçue{/yellow}.
+
+    ! La modalité n'est pas pour autant arbitraire : le rapport qu'elle exprime se règle sur les conditions de l'expérience.
+  passage:
+    label: "Éclaircissement"
+    text: "Les {violet}catégories de la modalité{/violet} ont ceci de particulier qu'elles {red}n'accroissent pas le moins du monde{/red}, sous la forme d'une détermination de l'objet, le concept auquel elles sont adjointes comme prédicats, mais qu'elles ne font qu'{coral}exprimer le rapport au pouvoir de connaître{/coral}."
+    part: "Éclaircissement : ce que la modalité n'ajoute pas"
+  points:
+  - id: kant-crp-postulats-p2-1
+    fragment: "1/1"
+    sentence: "« Les catégories de la modalité __ont ceci de particulier qu'elles__ ___, sous la forme d'une détermination de l'objet, le concept auquel elles sont adjointes comme prédicats, mais qu'elles ne font qu'exprimer le rapport au pouvoir de connaître. »"
+    answer: "n'accroissent pas le moins du monde"
+    alt: []
+  - id: kant-crp-postulats-p2-2
+    fragment: "1/1"
+    sentence: "« Les catégories de la modalité ont ceci de particulier qu'elles n'accroissent pas le moins du monde, sous la forme d'une détermination de l'objet, le concept auquel elles sont adjointes comme prédicats, __mais qu'elles ne font qu'exprimer__ ___. »"
+    answer: "le rapport au pouvoir de connaître"
+    alt: []
+  - id: kant-crp-postulats-p2-3
+    fragment: "1/1"
+    sentence: "« Les catégories de la modalité __ont ceci de particulier qu'elles__ ___ auquel elles sont adjointes comme prédicats, mais qu'elles ne font qu'exprimer le rapport au pouvoir de connaître. »"
+    answer: "n'accroissent pas le moins du monde, sous la forme d'une détermination de l'objet, le concept"
+    alt: []
+  - id: kant-crp-postulats-p2-4
+    sentence: "Les catégories de la modalité n'ajoutent aucune ___ à l'objet."
+    answer: "détermination"
+    alt: []
+  - id: kant-crp-postulats-p2-5
+    sentence: "La modalité n'exprime que le rapport de l'objet au pouvoir de ___."
+    answer: "connaître"
+    alt: []
+  - id: kant-crp-postulats-p2-6
+    sentence: "Une **détermination** est un prédicat qui ajoute quelque chose au contenu du ___."
+    answer: "concept"
+    alt: []
+  - id: kant-crp-postulats-p2-e1
+    sentence: "En disant que la modalité n'ajoute rien au concept, l'éclaircissement prépare la critique de la preuve ___."
+    answer: "ontologique"
+    alt: []
+- id: kant-crp-postulats-p3
+  title: "La question qui reste quand le concept est complet"
+  notes: |-
+    **Un concept complet laisse encore une question :** {coral}**quel rapport l'objet, avec toutes ses déterminations, a-t-il avec nos facultés ?**{/coral}
+
+    **Qu'apporte cette phrase à la précédente ?** Elle la prouve par une expérience de pensée : si la question modale reste ouverte quand rien ne manque au concept, c'est qu'elle ne porte pas sur le concept. Elle distribue ensuite les trois facultés auxquelles la suite rapporte les trois postulats.
+
+    | Modalité | Faculté en rapport |
+    | possibilité | l'entendement et son usage empirique |
+    | réalité | la faculté de juger empirique |
+    | nécessité | la raison dans son application à l'expérience |
+
+    La correspondance suit l'ordre des deux énumérations ; le texte ne l'écrit pas en toutes lettres.
+
+    **Pourquoi « simplement » possible ?** La réalité contient la possibilité et y ajoute {amber}__un rapport, non une propriété__{/amber}. {yellow}Cent thalers possibles et cent thalers réels{/yellow} ont le même concept : c'est l'exemple que reprendra la Dialectique.
+
+    ! « Nulle détermination supplémentaire » ne veut pas dire que savoir une chose réelle ne nous apprend rien : cela nous l'apprend sur son rapport à nous.
+  passage:
+    label: "Éclaircissement"
+    text: "Quand le concept d'une chose est déjà {amber}tout à fait complet{/amber}, je peux cependant demander encore, à propos de cet objet, s'il est simplement {violet}possible{/violet} ou s'il est aussi {violet}réel{/violet}, ou bien, dans ce dernier cas, s'il est également {violet}nécessaire{/violet}. Par là, {red}nulle détermination supplémentaire{/red} ne se trouve pensée dans l'objet lui-même, mais la question se pose simplement de savoir {coral}quel rapport cet objet (muni de toutes ses déterminations) entretient avec l'entendement et son usage empirique, avec la faculté de juger empirique et avec la raison{/coral} (dans son application à l'expérience)."
+    part: "Éclaircissement : ce que la modalité n'ajoute pas"
+  points:
+  - id: kant-crp-postulats-p3-1
+    fragment: "1/2"
+    sentence: "« __Quand le concept d'une chose est déjà__ ___, je peux cependant demander encore, à propos de cet objet, s'il est simplement possible ou s'il est aussi réel, ou bien, dans ce dernier cas, s'il est également nécessaire. »"
+    answer: "tout à fait complet"
+    alt: []
+  - id: kant-crp-postulats-p3-2
+    fragment: "1/2"
+    sentence: "« Quand le concept d'une chose est déjà tout à fait complet, je peux cependant demander encore, __à propos de cet objet,__ ___, ou bien, dans ce dernier cas, s'il est également nécessaire. »"
+    answer: "s'il est simplement possible ou s'il est aussi réel"
+    alt: []
+  - id: kant-crp-postulats-p3-3
+    fragment: "2/2"
+    sentence: "« Par là, ___ __ne se trouve pensée dans l'objet lui-même__, mais la question se pose simplement de savoir quel rapport cet objet (muni de toutes ses déterminations) entretient avec l'entendement et son usage empirique, avec la faculté de juger empirique et avec la raison (dans son application à l'expérience). »"
+    answer: "nulle détermination supplémentaire"
+    alt: []
+  - id: kant-crp-postulats-p3-4
+    fragment: "2/2"
+    sentence: "« Par là, nulle détermination supplémentaire ne se trouve pensée dans l'objet lui-même, mais __la question se pose simplement de savoir__ ___ (muni de toutes ses déterminations) entretient avec l'entendement et son usage empirique, avec la faculté de juger empirique et avec la raison (dans son application à l'expérience). »"
+    answer: "quel rapport cet objet"
+    alt: []
+  - id: kant-crp-postulats-p3-5
+    sentence: "Quand le concept d'une chose est complet, on peut encore demander s'il est possible, réel ou ___."
+    answer: "nécessaire"
+    alt: []
+  - id: kant-crp-postulats-p3-6
+    sentence: "La réalité est mise en rapport avec la faculté de ___ empirique."
+    answer: "juger"
+    alt: []
+  - id: kant-crp-postulats-p3-7
+    sentence: "L'exemple des cent ___ illustrera dans la Dialectique que le réel n'a pas un concept plus riche que le possible."
+    answer: "thalers"
+    alt: []
+  - id: kant-crp-postulats-p3-e1
+    sentence: "La question modale reste ouverte quand rien ne manque au concept : elle ne porte donc pas sur le ___."
+    answer: "concept"
+    alt: []
+- id: kant-crp-postulats-p4
+  title: "Des restrictions à l'usage empirique"
+  notes: |-
+    **Les postulats ne sont que** {coral}**des éclaircissements, et du même coup des restrictions : les catégories n'ont qu'un usage empirique**{/coral}.
+
+    **Pourquoi cette conclusion est-elle celle de toute l'Analytique ?** En définissant le possible par les conditions de l'expérience, les postulats interdisent d'appeler « choses possibles » ce que la pensée forge hors d'elle. Le dernier chapitre de l'Analytique, sur les phénomènes et les noumènes, en tire la limite de la connaissance, et la Dialectique juge à cette aune les objets de la métaphysique.
+
+    ? Usage empirique et usage transcendantal : le premier rapporte une catégorie à des objets d'une expérience possible, le second prétend la rapporter aux choses en général et en soi.
+
+    **Pourquoi « éclaircissements » ?** Ils ne prouvent pas une propriété des objets, ils disent {green}ce que veulent dire{/green} possible, réel et nécessaire quand on parle de choses.
+
+    **Pourquoi « en même temps » ?** La définition et la restriction sont {amber}__un seul geste__{/amber} : dire que le possible est ce qui s'accorde avec l'expérience, c'est refuser tout autre possible réel.
+
+    ! La restriction vise « toutes les catégories », non les trois de la modalité seulement.
+  passage:
+    label: "Éclaircissement"
+    text: "C'est là précisément ce qui fait que les principes de la modalité ne sont rien d'autre que des {violet}éclaircissements{/violet} des concepts de la possibilité, de la réalité et de la nécessité, dans leur {amber}usage empirique{/amber}, et par là en même temps {coral}des restrictions limitant toutes les catégories à l'usage simplement empirique{/coral}, sans que s'en trouve permis ou admis {red}l'usage transcendantal{/red}."
+    part: "Éclaircissement : ce que la modalité n'ajoute pas"
+  points:
+  - id: kant-crp-postulats-p4-1
+    fragment: "1/1"
+    sentence: "« C'est là précisément ce qui fait que __les principes de la modalité ne sont rien d'autre que des__ ___ des concepts de la possibilité, de la réalité et de la nécessité, dans leur usage empirique, et par là en même temps des restrictions limitant toutes les catégories à l'usage simplement empirique, sans que s'en trouve permis ou admis l'usage transcendantal. »"
+    answer: "éclaircissements"
+    alt: []
+  - id: kant-crp-postulats-p4-2
+    fragment: "1/1"
+    sentence: "« C'est là précisément ce qui fait que les principes de la modalité ne sont rien d'autre que des éclaircissements des concepts de la possibilité, de la réalité et de la nécessité, dans leur usage empirique, __et par là en même temps__ ___ limitant toutes les catégories à l'usage simplement empirique, sans que s'en trouve permis ou admis l'usage transcendantal. »"
+    answer: "des restrictions"
+    alt: []
+  - id: kant-crp-postulats-p4-3
+    fragment: "1/1"
+    sentence: "« C'est là précisément ce qui fait que les principes de la modalité ne sont rien d'autre que des éclaircissements des concepts de la possibilité, de la réalité et de la nécessité, dans leur usage empirique, et par là en même temps des restrictions limitant toutes les catégories à l'usage simplement empirique, __sans que s'en trouve permis ou admis__ ___. »"
+    answer: "l'usage transcendantal"
+    alt: []
+  - id: kant-crp-postulats-p4-4
+    fragment: "1/1"
+    sentence: "« C'est là précisément ce qui fait que les principes de la modalité ne sont rien d'autre que des éclaircissements des concepts de la possibilité, de la réalité et de la nécessité, dans leur usage empirique, __et par là en même temps__ ___, sans que s'en trouve permis ou admis l'usage transcendantal. »"
+    answer: "des restrictions limitant toutes les catégories à l'usage simplement empirique"
+    alt: []
+  - id: kant-crp-postulats-p4-5
+    sentence: "Les principes de la modalité sont en même temps des ___ limitant toutes les catégories à l'usage empirique."
+    answer: "restrictions"
+    alt: []
+  - id: kant-crp-postulats-p4-6
+    sentence: "L'usage ___ d'une catégorie prétend la rapporter aux choses en général et en soi."
+    answer: "transcendantal"
+    alt: []
+  - id: kant-crp-postulats-p4-7
+    sentence: "L'usage ___ d'une catégorie la rapporte aux objets d'une expérience possible."
+    answer: "empirique"
+    alt: []
+  - id: kant-crp-postulats-p4-e1
+    sentence: "La restriction à l'usage empirique prépare le chapitre sur les phénomènes et les ___."
+    answer: "noumènes"
+    alt: []
+- id: kant-crp-postulats-r1
+  title: "L'idéalisme matériel et Descartes"
+  notes: |-
+    **L'adversaire est défini :** {coral}**l'idéalisme matériel, qui tient l'existence des objets dans l'espace pour douteuse ou pour impossible**{/coral}.
+
+    **Pourquoi préciser « matériel » ?** {sky}Kant{/sky} se dit lui-même idéaliste, d'un idéalisme {green}transcendantal{/green}, ou formel : l'espace et le temps sont des formes de notre intuition. Sans la précision, la réfutation semblerait se retourner contre l'Esthétique.
+
+    ? Idéalisme matériel : doctrine qui met en cause l'existence même des choses dans l'espace.
+
+    ? Idéalisme problématique : celui qui la tient pour douteuse, faute de pouvoir la démontrer.
+
+    **Pourquoi** {sky}**Descartes**{/sky} **ici ?** Il n'accorde comme indubitable que {amber}__le « Je suis »__{/amber}. La preuve partira donc de là : tout ce qu'elle tirera de la conscience de soi, il ne pourra le refuser. {sky}Hall{/sky} en fait la cible principale.
+
+    **Pourquoi « assertio » ?** Renaut garde le mot latin : une affirmation posée comme vraie, ici une seule, et tirée de l'expérience interne.
+
+    ! Douter de l'existence des choses n'est pas la nier : les deux idéalismes ne se réfutent pas de la même façon.
+  passage:
+    label: "Réfutation de l'idéalisme"
+    text: "L'idéalisme (j'entends {violet}l'idéalisme matériel{/violet}) est la théorie qui déclare l'existence des objets dans l'espace hors de nous, soit simplement {amber}douteuse et indémontrable{/amber}, soit {red}fausse et impossible{/red} ; le premier cas correspond à {violet}l'idéalisme problématique{/violet} de {sky}Descartes{/sky}, qui ne déclare indubitable qu'une unique affirmation empirique (assertio), à savoir : {coral}Je suis{/coral} ;"
+    part: "Réfutation : l'idéalisme et ses deux formes"
+  points:
+  - id: kant-crp-postulats-r1-1
+    fragment: "1/2"
+    sentence: "« L'idéalisme (j'entends l'idéalisme matériel) est la théorie qui déclare l'existence des objets dans l'espace hors de nous, __soit simplement__ ___, soit fausse et impossible ; »"
+    answer: "douteuse et indémontrable"
+    alt: []
+  - id: kant-crp-postulats-r1-2
+    fragment: "1/2"
+    sentence: "« L'idéalisme (j'entends l'idéalisme matériel) __est la théorie qui déclare__ ___, soit simplement douteuse et indémontrable, soit fausse et impossible ; »"
+    answer: "l'existence des objets dans l'espace hors de nous"
+    alt: []
+  - id: kant-crp-postulats-r1-3
+    fragment: "2/2"
+    sentence: "« __le premier cas correspond à l'idéalisme__ ___ de Descartes, qui ne déclare indubitable qu'une unique affirmation empirique (assertio), à savoir : Je suis ; »"
+    answer: "problématique"
+    alt: []
+  - id: kant-crp-postulats-r1-4
+    fragment: "2/2"
+    sentence: "« le premier cas correspond à l'idéalisme problématique de Descartes, qui ne déclare indubitable qu'__une unique affirmation empirique (assertio), à savoir :__ ___ ; »"
+    answer: "Je suis"
+    alt: []
+  - id: kant-crp-postulats-r1-5
+    sentence: "L'idéalisme que Kant réfute est l'idéalisme ___, qui met en cause l'existence des choses dans l'espace."
+    answer: "matériel"
+    alt: []
+  - id: kant-crp-postulats-r1-6
+    sentence: "L'idéalisme problématique est celui de ___."
+    answer: "Descartes"
+    alt: []
+  - id: kant-crp-postulats-r1-7
+    sentence: "Descartes ne déclare indubitable qu'une affirmation empirique : « ___ »."
+    answer: "Je suis"
+    alt: []
+  - id: kant-crp-postulats-r1-e1
+    sentence: "En précisant « matériel », Kant évite que la réfutation vise son propre idéalisme ___."
+    answer: "transcendantal"
+    alt: []
+- id: kant-crp-postulats-r2
+  title: "Berkeley, déjà ruiné par l'Esthétique"
+  notes: |-
+    **L'idéalisme dogmatique tient les choses dans l'espace pour des fictions ;** {coral}**l'Esthétique en a déjà supprimé le fondement**{/coral}.
+
+    **Pourquoi l'écarter en trois phrases ?** Son argument supposait que l'espace, s'il existe, soit une propriété des choses en soi, et il le montrait impossible comme tel. Qui fait de l'espace une forme de l'intuition n'a plus à répondre : la preuve peut se consacrer au seul {amber}Descartes{/amber}.
+
+    ? Idéalisme dogmatique : celui qui déclare fausse et impossible l'existence des choses dans l'espace.
+
+    **Pourquoi est-il « inévitable » pour qui met l'espace dans les choses en soi ?** On retrouve l'argument du § 7 contre {sky}Newton{/sky} : un espace subsistant en soi serait un non-être, et {pink}tout ce qu'il conditionne le suivrait{/pink}.
+
+    **Que dit** {sky}**Hall**{/sky} **de plus ?** Que prouver que les choses extérieures existent réfute aussi, par surcroît, celui qui les disait impossibles : {amber}__le réel est possible__{/amber}.
+
+    | Idéalisme | Ce qu'il dit des choses dans l'espace | Réponse |
+    | problématique (Descartes) | douteuses, indémontrables | la Réfutation |
+    | dogmatique (Berkeley) | fausses, impossibles | l'Esthétique |
+
+    ! Que {sky}Kant{/sky} donne de {sky}Berkeley{/sky} un portrait fidèle est une autre question, que ce texte ne discute pas.
+  passage:
+    label: "Réfutation de l'idéalisme"
+    text: "le second cas correspond à {violet}l'idéalisme dogmatique{/violet} de {sky}Berkeley{/sky}, qui fait de l'espace, avec toutes les choses auxquelles il est attaché comme une condition inséparable, {red}quelque chose d'impossible en soi{/red} et tient donc aussi les choses inscrites dans l'espace pour {amber}de simples fictions{/amber}. L'idéalisme dogmatique est inévitable si l'on considère l'espace comme {coral}une propriété qui doit être attribuée aux choses en soi{/coral} ; car il est alors, avec tout ce à quoi il sert de condition, un non-être. Le soubassement d'un tel idéalisme, nous l'avons toutefois supprimé dans {green}l'Esthétique transcendantale{/green}."
+    part: "Réfutation : l'idéalisme et ses deux formes"
+  points:
+  - id: kant-crp-postulats-r2-1
+    fragment: "1/2"
+    sentence: "« le second cas correspond à l'idéalisme dogmatique de Berkeley, qui fait de l'espace, avec toutes les choses auxquelles il est attaché comme une condition inséparable, quelque chose d'impossible en soi et __tient donc aussi les choses inscrites dans l'espace pour__ ___. »"
+    answer: "de simples fictions"
+    alt: []
+  - id: kant-crp-postulats-r2-2
+    fragment: "1/2"
+    sentence: "« le second cas correspond à l'idéalisme dogmatique de Berkeley, qui fait de l'espace, avec toutes les choses auxquelles il est attaché __comme une condition inséparable,__ ___ et tient donc aussi les choses inscrites dans l'espace pour de simples fictions. »"
+    answer: "quelque chose d'impossible en soi"
+    alt: []
+  - id: kant-crp-postulats-r2-3
+    fragment: "2/2"
+    sentence: "« L'idéalisme dogmatique est inévitable si l'on considère l'espace comme une propriété qui doit être attribuée aux choses en soi ; car il est alors, avec tout ce à quoi il sert de condition, un non-être. Le soubassement d'un tel idéalisme, __nous l'avons toutefois supprimé__ ___. »"
+    answer: "dans l'Esthétique transcendantale"
+    alt: []
+  - id: kant-crp-postulats-r2-4
+    fragment: "2/2"
+    sentence: "« L'idéalisme dogmatique est inévitable si l'on considère l'espace __comme une propriété qui doit être attribuée__ ___ ; car il est alors, avec tout ce à quoi il sert de condition, un non-être. Le soubassement d'un tel idéalisme, nous l'avons toutefois supprimé dans l'Esthétique transcendantale. »"
+    answer: "aux choses en soi"
+    alt: []
+  - id: kant-crp-postulats-r2-5
+    sentence: "L'idéalisme dogmatique est celui de ___, qui fait de l'espace quelque chose d'impossible en soi."
+    answer: "Berkeley"
+    alt: []
+  - id: kant-crp-postulats-r2-6
+    sentence: "L'idéalisme dogmatique est inévitable si l'espace est une propriété des choses ___."
+    answer: "en soi"
+    alt: []
+  - id: kant-crp-postulats-r2-7
+    sentence: "Le soubassement de l'idéalisme dogmatique est supprimé par l'___ transcendantale."
+    answer: "Esthétique"
+    alt: []
+  - id: kant-crp-postulats-r2-e1
+    sentence: "Berkeley écarté par l'Esthétique, la preuve peut se consacrer au seul ___."
+    answer: "Descartes"
+    alt: []
+- id: kant-crp-postulats-r3
+  title: "Un doute légitime, une preuve à fournir"
+  notes: |-
+    **Le doute cartésien est reconnu** {coral}**rationnel : il refuse de juger avant qu'on ait une preuve suffisante**{/coral}.
+
+    **Pourquoi cet éloge avant de réfuter ?** Il fixe la charge : on ne répondra pas à ce doute en invoquant le sens commun ou la croyance, que la préface appelle un scandale. {amber}__Il faut une preuve__{/amber}, et la phrase suivante en dira la forme.
+
+    **Que concède exactement** {sky}**Kant**{/sky} **à cet idéaliste ?** Une exigence de méthode, {red}non sa thèse{/red}. Celui-ci {teal}« n'affirme rien »{/teal} : il constate qu'aucune expérience immédiate ne lui montre une autre existence que la sienne.
+
+    **Sur quel mot portera l'attaque ?** Sur {violet}« immédiate »{/violet} : la preuve soutiendra que la conscience des choses extérieures l'est, contre toute attente.
+
+    ! Rationnel ne veut pas dire vrai : le doute est légitime tant que la preuve manque.
+  passage:
+    label: "Réfutation de l'idéalisme"
+    text: "L'idéalisme problématique, qui n'affirme rien à cet égard, mais met seulement en avant l'impuissance à démontrer par expérience immédiate une existence en dehors de la nôtre, est {green}rationnel{/green} et conforme à une manière de penser profonde et philosophique, à savoir : {coral}ne permettre, avant qu'une preuve suffisante ait été trouvée, aucun jugement prétendant décider{/coral}."
+    part: "Réfutation : l'idéalisme et ses deux formes"
+  points:
+  - id: kant-crp-postulats-r3-1
+    fragment: "1/1"
+    sentence: "« L'idéalisme problématique, qui n'affirme rien à cet égard, mais met seulement en avant l'impuissance à démontrer par expérience immédiate __une existence en dehors de la nôtre, est__ ___ et conforme à une manière de penser profonde et philosophique, à savoir : ne permettre, avant qu'une preuve suffisante ait été trouvée, aucun jugement prétendant décider. »"
+    answer: "rationnel"
+    alt: []
+  - id: kant-crp-postulats-r3-2
+    fragment: "1/1"
+    sentence: "« L'idéalisme problématique, qui n'affirme rien à cet égard, mais met seulement en avant __l'impuissance à démontrer__ ___ une existence en dehors de la nôtre, est rationnel et conforme à une manière de penser profonde et philosophique, à savoir : ne permettre, avant qu'une preuve suffisante ait été trouvée, aucun jugement prétendant décider. »"
+    answer: "par expérience immédiate"
+    alt: []
+  - id: kant-crp-postulats-r3-3
+    fragment: "1/1"
+    sentence: "« L'idéalisme problématique, qui n'affirme rien à cet égard, mais met seulement en avant l'impuissance à démontrer par expérience immédiate une existence en dehors de la nôtre, est rationnel et conforme à une manière de penser profonde et philosophique, à savoir : ne permettre, __avant qu'une preuve suffisante ait été trouvée,__ ___. »"
+    answer: "aucun jugement prétendant décider"
+    alt: []
+  - id: kant-crp-postulats-r3-4
+    fragment: "1/1"
+    sentence: "« L'idéalisme problématique, qui n'affirme rien à cet égard, mais met seulement en avant l'impuissance à démontrer par expérience immédiate une existence en dehors de la nôtre, est rationnel et conforme à __une manière de penser profonde et philosophique, à savoir :__ ___. »"
+    answer: "ne permettre, avant qu'une preuve suffisante ait été trouvée, aucun jugement prétendant décider"
+    alt: []
+  - id: kant-crp-postulats-r3-5
+    sentence: "L'idéalisme problématique n'affirme rien : il met en avant l'impuissance à démontrer une existence hors de la nôtre par expérience ___."
+    answer: "immédiate"
+    alt: []
+  - id: kant-crp-postulats-r3-6
+    sentence: "Kant juge l'idéalisme problématique ___ et conforme à une manière de penser profonde."
+    answer: "rationnel"
+    alt: []
+  - id: kant-crp-postulats-r3-7
+    sentence: "Contre le doute cartésien, ni le sens commun ni la croyance ne suffisent : il faut une ___."
+    answer: "preuve"
+    alt: []
+  - id: kant-crp-postulats-r3-e1
+    sentence: "L'éloge du doute fixe la charge qui incombe à Kant : fournir une ___ de l'existence des choses extérieures."
+    answer: "preuve"
+    alt: []
+- id: kant-crp-postulats-r4
+  title: "Ce que la preuve doit montrer"
+  notes: |-
+    **La preuve devra montrer que** {coral}**l'expérience interne, indubitable pour Descartes, n'est possible que si l'on suppose l'expérience externe**{/coral}.
+
+    **Pourquoi ce détour par l'intérieur ?** Prouver directement une chose extérieure serait la conclure de nos représentations, inférence que l'idéaliste tient pour toujours incertaine. En remontant de ce qu'il accorde à sa condition, {sky}Kant{/sky} annonce un argument {violet}transcendantal{/violet}, que le théorème énonce aussitôt.
+
+    **Pourquoi opposer « expérience » et « imagination » ?** On peut imaginer des choses dehors sans qu'il y en ait. {amber}__Avoir l'expérience__{/amber}, c'est les percevoir comme existantes.
+
+    **Quel renversement s'annonce ?** L'ordre cartésien allait {pink}du moi certain aux choses douteuses{/pink} ; il s'agit de montrer que {green}le premier dépend des secondes{/green}. {sky}Renaut{/sky} y voit l'enjeu pour la théorie du sujet : pas de conscience de soi sans conscience d'objet.
+
+    ! « Expérience interne » ne désigne pas le simple « Je pense », mais la conscience de moi comme existant à travers des états dans le temps.
+  passage:
+    label: "Réfutation de l'idéalisme"
+    text: "La preuve réclamée doit donc faire voir que, des choses extérieures, nous avons aussi {coral}l'expérience, et non pas seulement l'imagination{/coral} – ce qui, sans doute, ne peut intervenir autrement que si l'on peut démontrer que {amber}notre expérience interne elle-même{/amber}, indubitable pour {sky}Descartes{/sky}, n'est possible {coral}que sous la supposition de l'expérience externe{/coral}."
+    part: "Réfutation : l'idéalisme et ses deux formes"
+  points:
+  - id: kant-crp-postulats-r4-1
+    fragment: "1/1"
+    sentence: "« La preuve réclamée doit donc faire voir que, des choses extérieures, nous avons aussi l'expérience, et non pas seulement l'imagination – ce qui, sans doute, ne peut intervenir autrement que si l'on peut démontrer que __notre expérience interne elle-même,__ ___, n'est possible que sous la supposition de l'expérience externe. »"
+    answer: "indubitable pour Descartes"
+    alt: []
+  - id: kant-crp-postulats-r4-2
+    fragment: "1/1"
+    sentence: "« La preuve réclamée doit donc faire voir que, des choses extérieures, nous avons aussi l'expérience, et non pas seulement l'imagination – ce qui, sans doute, ne peut intervenir autrement que si l'on peut démontrer que notre expérience interne elle-même, indubitable pour Descartes, __n'est possible__ ___. »"
+    answer: "que sous la supposition de l'expérience externe"
+    alt: []
+  - id: kant-crp-postulats-r4-3
+    fragment: "1/1"
+    sentence: "« La preuve réclamée doit donc faire voir que, des choses extérieures, nous avons aussi l'expérience, et non pas seulement l'imagination – ce qui, sans doute, ne peut intervenir autrement que si l'on peut démontrer que notre expérience interne elle-même, __indubitable pour Descartes,__ ___. »"
+    answer: "n'est possible que sous la supposition de l'expérience externe"
+    alt: []
+  - id: kant-crp-postulats-r4-4
+    sentence: "La preuve doit montrer que des choses extérieures nous avons l'___ et non seulement l'imagination."
+    answer: "expérience"
+    alt: []
+  - id: kant-crp-postulats-r4-5
+    sentence: "Il faut démontrer que l'expérience ___ n'est possible que sous la supposition de l'expérience externe."
+    answer: "interne"
+    alt: []
+  - id: kant-crp-postulats-r4-6
+    sentence: "Selon Renaut, l'enjeu est qu'il n'y a pas de conscience de soi sans conscience d'___."
+    answer: "objet"
+    alt: []
+  - id: kant-crp-postulats-r4-e1
+    sentence: "En partant de ce que Descartes accorde pour remonter à sa condition, Kant annonce un argument ___."
+    answer: "transcendantal"
+    alt: []
+- id: kant-crp-postulats-r5
+  title: "Le théorème, et les deux premières prémisses"
+  notes: |-
+    **Le théorème est posé, puis deux prémisses :** {coral}**j'ai conscience d'exister d'une manière déterminée dans le temps, et toute détermination de temps suppose un permanent perçu**{/coral}.
+
+    **D'où viennent ces deux prémisses ?** La première est ce que {sky}Descartes{/sky} accorde, précisé : non pas seulement que je suis, mais que mes états se rangent dans le temps. La seconde est {amber}__la première analogie__{/amber}, acquise plus haut. La Réfutation ne tient donc qu'à un fil tendu entre le cartésien et le système des principes.
+
+    ? Conscience empiriquement déterminée : conscience de moi comme existant à tel moment, avec tels états, et non la seule représentation « Je suis ».
+
+    **Pourquoi « simple, mais empiriquement déterminée » ?** « Simple » : on ne suppose rien d'autre. « Déterminée » : sans cela, la seconde prémisse n'aurait pas de prise.
+
+    **Pourquoi un permanent « dans la perception » ?** Le temps lui-même n'est pas perçu : il faut {green}quelque chose de perçu qui demeure{/green}, {yellow}comme la rive qui permet de voir couler{/yellow}.
+
+    ! Le théorème ne prouve pas que chaque chose que je me représente existe.
+  passage:
+    label: "Réfutation de l'idéalisme"
+    text: "{violet}Théorème{/violet}. {coral}La simple conscience, mais empiriquement déterminée, de ma propre existence prouve l'existence des objets dans l'espace hors de moi.{/coral} {violet}Preuve{/violet}. J'ai conscience de mon existence comme {amber}déterminée dans le temps{/amber}. Toute détermination de temps suppose {amber}quelque chose de permanent{/amber} dans la perception."
+    part: "Réfutation : le théorème et la preuve"
+  points:
+  - id: kant-crp-postulats-r5-1
+    fragment: "1/3"
+    sentence: "« Théorème. La simple conscience, mais empiriquement déterminée, de ma propre existence __prouve__ ___. »"
+    answer: "l'existence des objets dans l'espace hors de moi"
+    alt: []
+  - id: kant-crp-postulats-r5-2
+    fragment: "1/3"
+    sentence: "« Théorème. ___ __prouve l'existence des objets__ dans l'espace hors de moi. »"
+    answer: "La simple conscience, mais empiriquement déterminée, de ma propre existence"
+    alt: []
+  - id: kant-crp-postulats-r5-3
+    fragment: "1/3"
+    sentence: "« __Théorème.__ ___ »"
+    answer: "La simple conscience, mais empiriquement déterminée, de ma propre existence prouve l'existence des objets dans l'espace hors de moi."
+    alt: []
+  - id: kant-crp-postulats-r5-4
+    fragment: "2/3"
+    sentence: "« Preuve. __J'ai conscience de mon existence comme__ ___. »"
+    answer: "déterminée dans le temps"
+    alt: []
+  - id: kant-crp-postulats-r5-5
+    fragment: "3/3"
+    sentence: "« __Toute détermination de temps suppose__ ___ dans la perception. »"
+    answer: "quelque chose de permanent"
+    alt: []
+  - id: kant-crp-postulats-r5-6
+    sentence: "Le théorème part de la simple conscience, mais ___ déterminée, de ma propre existence."
+    answer: "empiriquement"
+    alt: []
+  - id: kant-crp-postulats-r5-7
+    sentence: "La première prémisse : j'ai conscience de mon existence comme déterminée dans le ___."
+    answer: "temps"
+    alt: []
+  - id: kant-crp-postulats-r5-8
+    sentence: "La prémisse selon laquelle toute détermination de temps suppose un permanent vient de la première ___."
+    answer: "analogie"
+    alt: []
+  - id: kant-crp-postulats-r5-e1
+    sentence: "La preuve tient au lien entre ce que Descartes accorde et la ___ analogie."
+    answer: "première"
+    alt: []
+- id: kant-crp-postulats-r6
+  title: "Le permanent n'est pas en moi"
+  notes: |-
+    **Le permanent ne peut être en moi, donc** {coral}**il faut une chose hors de moi, et non la simple représentation d'une chose**{/coral}.
+
+    **Pourquoi est-ce le pas le plus contesté ?** Tout le reste est accordé ou acquis ; ici se décide qu'on sort de la conscience. La raison donnée est brève, au point que {sky}Kant{/sky} récrira cette phrase dans la préface de la même édition, que la leçon suivant la preuve donne.
+
+    **Pourquoi rien en moi ne demeure-t-il ?** Au sens interne je ne trouve que des représentations qui se succèdent. {sky}Hall{/sky} accorde ici à {sky}Hume{/sky} qu'on n'y rencontre aucune substance simple qui dure, et propose une image : {yellow}un fleuve ne s'écoule que par rapport à un lit qui ne coule pas ; si le lit faisait partie du courant, il n'y aurait plus de fleuve{/yellow}.
+
+    **Pourquoi « et non pas la simple représentation » ?** Une représentation de chose est encore un de mes états, {pink}__emporté dans la succession qu'il devrait mesurer__{/pink}.
+
+    ! « Hors de moi » veut dire dans l'espace, distinct de mes états : non hors de toute expérience, comme une chose en soi.
+  passage:
+    label: "Réfutation de l'idéalisme"
+    text: "Mais cet élément permanent {red}ne peut pas être quelque chose en moi{/red}, puisque justement mon existence dans le temps ne peut être déterminée que par l'intermédiaire d'un tel élément permanent. Donc, la perception de cette dimension de permanence n'est possible que par l'intermédiaire d'{green}une chose hors de moi{/green}, et non pas au moyen de la simple {pink}représentation{/pink} d'une chose hors de moi."
+    part: "Réfutation : le théorème et la preuve"
+  points:
+  - id: kant-crp-postulats-r6-1
+    fragment: "1/2"
+    sentence: "« __Mais cet élément permanent__ ___, puisque justement mon existence dans le temps ne peut être déterminée que par l'intermédiaire d'un tel élément permanent. »"
+    answer: "ne peut pas être quelque chose en moi"
+    alt: []
+  - id: kant-crp-postulats-r6-2
+    fragment: "2/2"
+    sentence: "« Donc, la perception de cette dimension de permanence n'est possible que par l'intermédiaire d'une chose hors de moi, __et non pas au moyen de__ ___ d'une chose hors de moi. »"
+    answer: "la simple représentation"
+    alt: []
+  - id: kant-crp-postulats-r6-3
+    fragment: "2/2"
+    sentence: "« Donc, la perception de cette dimension de permanence __n'est possible que par l'intermédiaire__ ___, et non pas au moyen de la simple représentation d'une chose hors de moi. »"
+    answer: "d'une chose hors de moi"
+    alt: []
+  - id: kant-crp-postulats-r6-4
+    sentence: "L'élément permanent requis ne peut pas être quelque chose en ___."
+    answer: "moi"
+    alt: []
+  - id: kant-crp-postulats-r6-5
+    sentence: "Chez Hall, le courant de la conscience est comparé à un ___ qui ne coule que par rapport à un lit immobile."
+    answer: "fleuve"
+    alt: []
+  - id: kant-crp-postulats-r6-6
+    sentence: "Hall accorde à ___ qu'on ne rencontre au sens interne aucune substance simple qui dure."
+    answer: "Hume"
+    alt: []
+  - id: kant-crp-postulats-r6-7
+    sentence: "La simple représentation d'une chose ne peut servir de permanent, puisqu'elle est un de mes ___."
+    answer: "états"
+    alt: []
+  - id: kant-crp-postulats-r6-e1
+    sentence: "Le refus de placer le permanent en moi est le pas par lequel la preuve ___ de la conscience."
+    answer: "sort"
+    alt: []
+- id: kant-crp-postulats-r7
+  title: "La conclusion : des choses réelles hors de moi"
+  notes: |-
+    **La conscience de ma propre existence est** {coral}**en même temps une conscience immédiate de l'existence d'autres choses hors de moi**{/coral}.
+
+    **Qu'ajoute la fin à la conclusion déjà obtenue ?** La première phrase donnait une condition réelle ; la suite la porte jusqu'à la conscience elle-même, pour que le cartésien ne puisse répondre qu'il l'ignore. Le mot « immédiate » solde la dette annoncée : l'expérience externe n'est pas {pink}inférée{/pink}. Le deuxième postulat peut alors conclure sans crainte à des objets non perçus.
+
+    **L'argument mis en forme par** {sky}**Hall**{/sky} :
+
+    | Étape | Proposition | D'où elle vient |
+    | 1 | J'ai conscience de mon existence comme déterminée dans le temps. | accordé à Descartes |
+    | 2 | Alors quelque chose, en moi ou hors de moi, persiste. | prémisse |
+    | 3 | Ce permanent ne peut être en moi. | les représentations en exigent un distinct d'elles |
+    | 4 | C'est donc une chose hors de moi, non sa représentation. | de 2 et 3 |
+    | 5 | La conscience de mon existence prouve l'existence d'objets dans l'espace. | de 1 et 4 |
+
+    **Pourquoi « d'autres choses » ?** Elles sont distinctes de moi {amber}__et pourtant données avec moi__{/amber} dans une même conscience.
+
+    ! La preuve n'établit pas que telle perception précise est véridique : la troisième remarque y revient.
+  tables:
+  - table: etape-proposition-d-ou-elle-vient
+    exercises:
+    - {kind: bank, column: Proposition}
+    - {kind: cell, column: D'où elle vient}
+  passage:
+    label: "Réfutation de l'idéalisme"
+    text: "Par conséquent, la détermination de mon existence dans le temps n'est possible qu'à travers {coral}l'existence de choses réelles que je perçois hors de moi{/coral}. Or la conscience, dans le temps, est nécessairement liée à la conscience de la possibilité de cette détermination de temps : donc, elle est aussi liée nécessairement à l'existence des choses hors de moi, comme condition de la détermination de temps ; ce qui revient à dire que {green}la conscience de ma propre existence est en même temps une conscience immédiate de l'existence d'autres choses hors de moi{/green}."
+    part: "Réfutation : le théorème et la preuve"
+  points:
+  - id: kant-crp-postulats-r7-1
+    fragment: "1/3"
+    sentence: "« Par conséquent, la détermination de mon existence dans le temps __n'est possible qu'à travers l'existence de__ ___ que je perçois hors de moi. »"
+    answer: "choses réelles"
+    alt: []
+  - id: kant-crp-postulats-r7-2
+    fragment: "1/3"
+    sentence: "« Par conséquent, la détermination de mon existence dans le temps __n'est possible qu'à travers__ ___. »"
+    answer: "l'existence de choses réelles que je perçois hors de moi"
+    alt: []
+  - id: kant-crp-postulats-r7-3
+    fragment: "3/3"
+    sentence: "« ce qui revient à dire que la conscience de ma propre existence __est en même temps__ ___ de l'existence d'autres choses hors de moi. »"
+    answer: "une conscience immédiate"
+    alt: []
+  - id: kant-crp-postulats-r7-4
+    fragment: "3/3"
+    sentence: "« __ce qui revient à dire que__ ___ est en même temps une conscience immédiate de l'existence d'autres choses hors de moi. »"
+    answer: "la conscience de ma propre existence"
+    alt: []
+  - id: kant-crp-postulats-r7-5
+    fragment: "3/3"
+    sentence: "« __ce qui revient à dire que__ ___. »"
+    answer: "la conscience de ma propre existence est en même temps une conscience immédiate de l'existence d'autres choses hors de moi"
+    alt: []
+  - id: kant-crp-postulats-r7-6
+    sentence: "La conscience de ma propre existence est en même temps une conscience ___ de l'existence d'autres choses hors de moi."
+    answer: "immédiate"
+    alt: []
+  - id: kant-crp-postulats-r7-7
+    sentence: "Dans la preuve, l'expérience externe n'est pas ___ à partir de mes représentations."
+    answer: "inférée"
+    alt: []
+  - id: kant-crp-postulats-r7-8
+    sentence: "Chez Hall, de ce que le permanent n'est pas en moi, on conclut qu'il est une chose hors de moi et non sa ___."
+    answer: "représentation"
+    alt: []
+  - id: kant-crp-postulats-r7-e1
+    sentence: "Avec le mot « immédiate », la conclusion permet au ___ postulat de conclure sans crainte à des objets non perçus."
+    answer: "deuxième"
+    alt: []
+- id: kant-crp-postulats-c1
+  title: "La phrase récrite dans la préface"
+  notes: |-
+    **La préface remplace la phrase sur le permanent :** {coral}**tout ce qui en moi pourrait déterminer mon existence est représentation, et réclame un permanent distinct**{/coral}.
+
+    **Pourquoi cette correction ?** {sky}Kant{/sky} trouve {teal}« quelque obscurité »{/teal} dans la façon dont la preuve est exprimée à cet endroit et prie de la modifier. La première version disait que mon existence ne se détermine que par un tel permanent, ce qui ne montrait pas {amber}__pourquoi il ne pourrait se trouver en moi__{/amber}. La nouvelle donne la raison manquante ; {sky}Hall{/sky} l'intègre au texte de la preuve.
+
+    | Version | Pourquoi le permanent n'est pas en moi |
+    | texte de la preuve | mon existence dans le temps ne se détermine que par lui |
+    | préface | tout ce qui est en moi est représentation, et en demande un distinct |
+
+    **Pourquoi « intuition » à la place de « quelque chose » ?** La précision vise ce qui seul pourrait servir : {green}un permanent intuitionné{/green}. La représentation « Je » n'en est pas un.
+
+    ! La correction ne change ni le théorème ni la conclusion : elle porte sur une prémisse.
+  passage:
+    label: "Préface de la seconde édition"
+    text: "Or cet élément permanent {red}ne peut être une intuition en moi{/red}. Car tous les principes de détermination de mon existence qui peuvent être trouvés en moi sont {violet}des représentations{/violet} et ont besoin eux-mêmes, en tant que représentations, d'{coral}un élément permanent qui s'en distingue{/coral}, par rapport auquel leur changement et, par conséquent, mon existence dans le temps où ces représentations changent puissent être déterminés."
+    part: "La correction de 1787"
+  points:
+  - id: kant-crp-postulats-c1-1
+    fragment: "1/2"
+    sentence: "« __Or cet élément permanent ne peut être__ ___. »"
+    answer: "une intuition en moi"
+    alt: []
+  - id: kant-crp-postulats-c1-2
+    fragment: "2/2"
+    sentence: "« Car tous les principes de détermination de mon existence __qui peuvent être trouvés en moi sont__ ___ et ont besoin eux-mêmes, en tant que représentations, d'un élément permanent qui s'en distingue, par rapport auquel leur changement et, par conséquent, mon existence dans le temps où ces représentations changent puissent être déterminés. »"
+    answer: "des représentations"
+    alt: []
+  - id: kant-crp-postulats-c1-3
+    fragment: "2/2"
+    sentence: "« Car tous les principes de détermination de mon existence qui peuvent être trouvés en moi sont des représentations et ont besoin eux-mêmes, __en tant que représentations,__ d'___, par rapport auquel leur changement et, par conséquent, mon existence dans le temps où ces représentations changent puissent être déterminés. »"
+    answer: "un élément permanent qui s'en distingue"
+    alt: []
+  - id: kant-crp-postulats-c1-4
+    sentence: "Dans la préface, Kant récrit la phrase de la Réfutation parce qu'il y trouve quelque ___."
+    answer: "obscurité"
+    alt: []
+  - id: kant-crp-postulats-c1-5
+    sentence: "Selon la correction, tout ce qui en moi pourrait déterminer mon existence consiste en ___."
+    answer: "représentations"
+    alt: []
+  - id: kant-crp-postulats-c1-6
+    sentence: "Les représentations ont besoin d'un élément permanent qui s'en ___."
+    answer: "distingue"
+    alt: []
+  - id: kant-crp-postulats-c1-e1
+    sentence: "La correction de la préface fournit la raison qui manquait à la prémisse sur le ___."
+    answer: "permanent"
+    alt: []
+- id: kant-crp-postulats-o1
+  title: "Prolongement : le possible et ses chimères"
+  notes: |-
+    **L'absence de contradiction ne suffit pas :** {coral}**la possibilité d'une chose demande que son concept s'accorde avec les conditions formelles de l'expérience**{/coral}.
+
+    **Quel exemple le montre ?** {yellow}Une figure comprise entre deux lignes droites{/yellow} : le concept n'enferme aucune contradiction, l'impossibilité tient à la construction dans l'espace. La non-contradiction est donc une condition {amber}nécessaire{/amber}, {red}« largement insuffisante »{/red}.
+
+    **Et les concepts de substance, de cause, de communauté ?** Pris seuls, ils sont des synthèses arbitraires. Leur réalité objective vient de ce qu'ils expriment a priori les rapports des perceptions dans toute expérience.
+
+    **Quelles chimères sont visées ?** Des concepts forgés à partir de la perception sans l'expérience de leur liaison : {yellow}une substance présente dans l'espace sans le remplir, une faculté de voir l'avenir, une communauté de pensée entre des hommes éloignés{/yellow}. Ils ne se contredisent pas, et rien ne permet de les dire possibles.
+
+    **Le triangle ne se connaît-il pas possible par son seul concept ?** Nous pouvons le construire a priori ; mais il ne resterait qu'un produit de l'imagination si la synthèse qui le construit n'était pas {green}la même que celle par laquelle nous appréhendons un phénomène{/green}, ce qu'ont montré les axiomes.
+
+    | Concept | Contradiction | Possibilité réelle |
+    | figure entre deux droites | aucune | non : l'espace l'exclut |
+    | prévision directe de l'avenir | aucune | sans fondement dans l'expérience |
+    | triangle | aucune | oui : sa construction vaut des phénomènes |
+
+    ! {sky}Kant{/sky} ne déclare pas ces chimères impossibles par démonstration : il leur refuse tout titre à la possibilité.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-postulats-o1-1
+    sentence: "Le concept d'une figure comprise entre deux lignes ___ n'enferme pas de contradiction, et pourtant la figure est impossible."
+    answer: "droites"
+    alt: []
+  - id: kant-crp-postulats-o1-2
+    sentence: "L'absence de contradiction est une condition ___ nécessaire mais largement insuffisante de la possibilité."
+    answer: "logique"
+    alt: []
+  - id: kant-crp-postulats-o1-3
+    sentence: "Une faculté de voir l'___ à l'avance est un concept sans fondement, faute d'appui dans l'expérience."
+    answer: "avenir"
+    alt: []
+  - id: kant-crp-postulats-o1-4
+    sentence: "La possibilité du triangle tient à ce que la synthèse qui le construit est celle par laquelle nous ___ un phénomène."
+    answer: "appréhendons"
+    alt: []
+  - id: kant-crp-postulats-o1-e1
+    sentence: "Le postulat de la possibilité ferme la porte aux concepts forgés sans l'expérience, qui ne sont que de pures ___."
+    answer: "chimères"
+    alt: []
+- id: kant-crp-postulats-o2
+  title: "Prolongement : réalité et nécessité"
+  notes: |-
+    **Le réel exige un lien avec la perception, non la perception de l'objet même ; le nécessaire n'est que** {coral}**l'effet relativement à sa cause**{/coral}.
+
+    **Le concept contient-il l'existence ?** {red}Jamais{/red} : {teal}« {/teal}dans le {teal}simple concept{/teal} d'une chose ne saurait être trouvé {teal}nul caractère de son existence{/teal}{teal} »{/teal}. La perception est le seul caractère de la réalité.
+
+    **Peut-on connaître réel ce qu'on ne perçoit pas ?** Oui, en suivant les analogies. {yellow}La limaille de fer attirée par l'aimant{/yellow} fait connaître une matière magnétique que nos organes trop grossiers ne perçoivent pas. {sky}Hall{/sky} traduit : un champ magnétique.
+
+    **De quoi connaît-on la nécessité ?** Ni des concepts ni des substances, seulement des {amber}états{/amber} qui suivent d'autres états donnés selon la causalité. C'est une nécessité {violet}matérielle{/violet} et {violet}hypothétique{/violet}, non logique.
+
+    ? Nécessité hypothétique : nécessité d'une chose sous la condition d'une autre déjà donnée.
+
+    **Quelles lois en sortent ?** {teal}« Rien n'arrive par un hasard aveugle »{/teal} ({blue}*in mundo non datur casus*{/blue}), et aucune nécessité de la nature n'est aveugle, elle est conditionnée et intelligible ({blue}*non datur fatum*{/blue}).
+
+    | Ce qu'on exclut | Formule latine | Ce qui reste |
+    | le hasard aveugle | *non datur casus* | tout événement a sa cause |
+    | le destin aveugle | *non datur fatum* | la nécessité est conditionnée, intelligible |
+
+    ! La nécessité ne porte pas sur l'existence des substances : elles ne naissent pas comme des effets.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-postulats-o2-1
+    sentence: "La perception, qui procure au concept sa matière, est le seul caractère de la ___."
+    answer: "réalité"
+    alt: []
+  - id: kant-crp-postulats-o2-2
+    sentence: "L'exemple de la limaille de fer fait connaître une matière ___ que nous ne percevons pas."
+    answer: "magnétique"
+    alt: []
+  - id: kant-crp-postulats-o2-3
+    sentence: "La nécessité n'est connue que des ___ qui suivent d'autres états selon la causalité, non des substances."
+    answer: "états"
+    alt: []
+  - id: kant-crp-postulats-o2-4
+    sentence: "Tout ce qui arrive est ___ nécessaire."
+    answer: "hypothétiquement"
+    alt: []
+  - id: kant-crp-postulats-o2-5
+    sentence: "*In mundo non datur casus* : rien n'arrive par un ___ aveugle."
+    answer: "hasard"
+    alt: []
+  - id: kant-crp-postulats-o2-6
+    sentence: "*Non datur fatum* : aucune ___ de la nature n'est aveugle."
+    answer: "nécessité"
+    alt: []
+  - id: kant-crp-postulats-o2-e1
+    sentence: "Le deuxième postulat permet d'affirmer le réel non perçu en prenant pour fil conducteur les ___ de l'expérience."
+    answer: "analogies"
+    alt: []
+- id: kant-crp-postulats-o3
+  title: "Prolongement : les trois remarques de la Réfutation"
+  notes: |-
+    **Trois remarques suivent la preuve :** {coral}**le jeu de l'idéalisme est retourné, le seul permanent disponible est la matière, et le rêve n'est pas une objection**{/coral}.
+
+    **Comment le jeu est-il retourné ?** L'idéaliste tenait l'expérience interne pour seule immédiate et concluait de là, incertainement, à des causes extérieures. La preuve montre que {green}l'expérience externe est immédiate{/green} et que {amber}l'expérience interne est médiate{/amber} : elle n'est possible que par l'autre. La représentation « Je suis » contient bien l'existence d'un sujet, mais n'en donne aucune connaissance, faute d'intuition.
+
+    **Pourquoi la matière ?** Nous ne percevons le temps que par le changement des rapports extérieurs, {yellow}le mouvement du Soleil par rapport aux objets de la Terre{/yellow}, et nous n'avons rien de permanent à placer sous le concept de substance, sinon la matière. La représentation « Je » est {red}purement intellectuelle{/red} : aucun prédicat intuitif ne lui permet de durer pour le sens interne.
+
+    **Et les rêves ?** Toute représentation d'une chose dehors n'en enveloppe pas l'existence : rêves et délires sont de l'imagination. Mais ils reproduisent d'anciennes perceptions externes, possibles seulement par l'expérience externe. Pour savoir si telle expérience est imaginée, on examine ses déterminations et son accord avec les critères de toute expérience réelle. {sky}Hall{/sky} ajoute que les objets du rêve ne durent qu'autant qu'on les rêve, et ne pourraient donc fournir le permanent.
+
+    ! La Réfutation prouve qu'il y a une expérience externe, non que chacune de mes perceptions soit véridique.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-postulats-o3-1
+    sentence: "Selon la première remarque, c'est l'expérience ___ qui est proprement immédiate."
+    answer: "externe"
+    alt: []
+  - id: kant-crp-postulats-o3-2
+    sentence: "L'expérience interne elle-même n'est possible que ___, par l'intermédiaire de l'expérience externe."
+    answer: "médiatement"
+    alt: []
+  - id: kant-crp-postulats-o3-3
+    sentence: "Nous n'avons rien de permanent à placer sous le concept de substance, si ce n'est la ___."
+    answer: "matière"
+    alt: []
+  - id: kant-crp-postulats-o3-4
+    sentence: "La représentation « Je » est une représentation simplement ___ de la spontanéité d'un sujet pensant."
+    answer: "intellectuelle"
+    alt: []
+  - id: kant-crp-postulats-o3-5
+    sentence: "Les rêves ne sont possibles que par la reproduction d'anciennes ___ externes."
+    answer: "perceptions"
+    alt: []
+  - id: kant-crp-postulats-o3-e1
+    sentence: "Les remarques achèvent le retournement : le jeu que pratiquait l'___ est retourné contre lui."
+    answer: "idéalisme"
+    alt: []
+- id: kant-crp-postulats-o4
+  title: "Prolongement : et l'idéalisme transcendantal ?"
+  notes: |-
+    **La Réfutation semble menacer la doctrine qu'elle sert :** {amber}__si les choses dans l'espace existent hors de mes représentations, ne sont-elles pas des choses en soi, et sinon, en quoi diffèrent-elles de mes représentations ?__{/amber} La question est posée par {sky}Hall{/sky}, après plusieurs commentateurs.
+
+    **Pourquoi le dilemme est-il serré ?** Si les choses prouvées sont {red}en soi{/red}, l'Esthétique tombe, qui faisait de l'espace une forme de notre intuition. Si elles sont {pink}de simples représentations{/pink}, la phrase qui les distingue d'elles tombe, et avec elle la preuve.
+
+    | Les choses prouvées seraient | Ce qui s'effondre |
+    | des choses en soi | l'idéalité transcendantale de l'espace |
+    | de simples représentations | la preuve, qui exige une chose et non sa représentation |
+
+    **Quelle sortie** {sky}**Hall**{/sky} **propose-t-il ?** Les sujets et les objets phénoménaux dépendraient les uns des autres : l'objet n'est représenté que par l'activité du sujet, comme le montrait la Déduction, et le sujet ne se saisit comme existant dans le temps que par des objets persistants, comme le montre la Réfutation. C'est une {amber}interprétation{/amber}, qu'il présente comme telle.
+
+    **Que retenir pour une copie ?** Que {violet}« hors de moi »{/violet} peut s'entendre de ce qui est dans l'espace, distinct de mes états, sans être pour autant indépendant de toute forme de l'intuition : le réalisme {green}empirique{/green} va avec l'idéalisme {green}transcendantal{/green}.
+
+    ! Cette difficulté reste discutée : on ne la présentera pas comme résolue par le texte.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: kant-crp-postulats-o4-1
+    sentence: "Si les choses prouvées par la Réfutation étaient des choses en soi, c'est l'idéalité transcendantale de l'___ qui tomberait."
+    answer: "espace"
+    alt: []
+  - id: kant-crp-postulats-o4-2
+    sentence: "Hall propose que sujets et objets phénoménaux ___ les uns des autres."
+    answer: "dépendent"
+    alt: []
+  - id: kant-crp-postulats-o4-3
+    sentence: "L'Esthétique unit un réalisme ___ à un idéalisme transcendantal."
+    answer: "empirique"
+    alt: []
+  - id: kant-crp-postulats-o4-e1
+    sentence: "La Réfutation fait difficulté pour l'idéalisme ___ : les choses prouvées sont-elles en soi ?"
+    answer: "transcendantal"
+    alt: []
