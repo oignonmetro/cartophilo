@@ -183,7 +183,11 @@ lessons:
   `passage.text` est le paragraphe tel qu'il est cité, sans guillemets autour ;
   une ligne vide y sépare deux alinéas. **Dans un dialogue** (Platon, Plotin),
   chaque réplique, ouverte par son tiret, fait son propre alinéa (2026-12-04) ;
-  les tirets d'incise restent dans la phrase.
+  les tirets d'incise restent dans la phrase. Quand l'édition nomme le
+  personnage (Brisson : « SOCRATE », « CRITON », « [LOIS] »), son nom en
+  capitales est suivi de deux-points : « SOCRATE : … », « LES LOIS : … »
+  (2026-12-05, `m7`, `p1`) ; les cartes-citation, sur une ligne, gardent ces
+  noms et ces deux-points.
 - **`fragment`** (« 1/3 ») ne sert que lorsqu'un paragraphe est trop long pour
   tenir sur une carte et se cite en plusieurs morceaux. Il s'affiche en tête de
   carte (« §1 · 1/3 »), jamais dans `sentence`. Une carte-citation porte le

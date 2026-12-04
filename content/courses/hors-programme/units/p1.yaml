@@ -1,145 +1,963 @@
-# Apologie et Criton (Platon) : importés depuis un jeu de cartes Quizlet
-# préexistant, en test de calibrage de la production de leçons de
-# philosophie (voir CLAUDE.md et content/philosophie.md).
+# Unité de texte (voir content/textes.md) : Platon, Criton, 50a-54e, la
+# prosopopée des Lois, dans la traduction de L. Brisson (Platon, Œuvres
+# complètes, Flammarion), où les répliques des Lois sont marquées « [LOIS] ».
+# Anciennement unité classique importée d'un jeu Quizlet (« Apologie et
+# Criton ») ; refondue en unité de texte le 2026-12-05. Les cartes d'origine
+# gardent leur identifiant (p1-l1-…, p1-l2-…, p1-l3-…), réécrites et
+# réparties entre les leçons. Passages retenus : 50a-c, 50e-52a, 52b-e,
+# 54b-e ; 53a-54b est résumé dans le rappel de 54b-c.
 
-id: p1
+id: "p1"
 title: "Le Criton : l'obligation politique"
-subtitle: "La prosopopée des Lois d'Athènes : persuader ou obéir"
-icon: column
-color: red
+subtitle: "Platon, *Criton*, 50a-54e : la prosopopée des Lois"
+icon: "page"
+color: "red"
+group: "Socrate : la politique"
+depth: "normale"
 lessons:
-- id: p1-l1
-  title: "La prosopopée des Lois d'Athènes"
-  notes: |
-    Le raisonnement qui précède (voir le cours « La morale ») aboutit à une
-    **deuxième conclusion** du {sky}Criton{/sky} : {green}on doit respecter ses accords, à{/green}
-    {green}condition qu'ils soient **justes**{/green}.
+- id: "p1-l1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Dans la prosopopée des Lois** {sky}(*Criton*, 50a-54d){/sky}**, Socrate fait parler les** {violet}**Lois d'Athènes**{/violet} **pour trancher la seule question restée ouverte :** {amber}**s'évader sans l'assentiment de la cité serait-il juste ?**{/amber}
 
-    Reste à savoir si l'évasion respecterait, précisément, un accord juste
-    envers la cité. Pour trancher, Socrate imagine un procédé rhétorique : que
-    les {violet}**Lois d'Athènes**{/violet} (grec `οἱ Νόμοι`), personnifiées, viennent
-    l'interroger et lui exposer les raisons pour lesquelles il leur doit
-    obéissance. Cette {violet}**prosopopée**{/violet} occupe l'ensemble de la section
-    {sky}**50a-54d**{/sky} et constitue, dans l'économie du dialogue, l'instance qui doit
-    trancher la question laissée en suspens en 48b-c.
+    **Pourquoi faire parler les Lois, à cet endroit ?** Les principes sont acquis (voir l'unité « Le Criton : l'argument moral ») : ce qui importe n'est pas de vivre, mais de bien vivre, c'est-à-dire justement {sky}(48b){/sky} ; il ne faut jamais commettre l'injustice, même en retour {sky}(49c-d){/sky}. Vient alors une {green}deuxième conclusion{/green} {sky}(49e){/sky} : quand on est convenu d'une chose __à condition qu'elle soit **juste**__, {green}il faut la faire{/green}. Socrate l'applique aussitôt : partir sans avoir persuadé la cité, est-ce faire du tort {amber}à ceux à qui l'on en doit le moins{/amber}, et manquer à un accord juste ? Criton {red}ne comprend pas la question{/red} {sky}(50a){/sky}. Les principes ne suffisent plus : il faut montrer {coral}qu'il y a bien un accord, qu'il est juste, et que l'évasion le viole{/coral}. C'est ce que font les Lois.
+
+    ? Prosopopée : figure qui fait parler un absent, un mort ou une abstraction ; ici les {violet}Lois{/violet} ({blue}*hoi Nomoi*{/blue}) et l'État, dressés devant Socrate au moment où il va s'évader.
+
+    **Les Lois montrent d'abord que l'évasion les détruirait, puis fondent l'obligation de Socrate sur leurs bienfaits et sur son accord, avant de conclure qu'en fuyant il rendrait l'injustice pour l'injustice.**
+
+    | Lieu | Ce qui s'y joue |
+    | 49e-50a | Socrate applique le principe : s'en aller **sans l'assentiment** de la cité, est-ce faire du tort à ceux à qui l'on en doit le moins ? |
+    | 50a-c | S'évader, c'est vouloir **détruire les Lois**, car un État où les jugements restent sans force ne subsiste pas ; l'injustice du jugement n'y change rien, puisque Socrate était convenu de les tenir pour valables. |
+    | 50d-51c | Les Lois l'ont fait naître et l'ont éduqué : il n'y a donc pas entre elles et lui **égalité de droits**, la patrie est plus vénérable qu'un père, et il faut la persuader ou lui obéir. |
+    | 51c-52a | Tout Athénien est libre de partir ; qui reste est **d'accord** pour obéir, et la désobéissance qui ne cherche pas à persuader est coupable à trois titres. |
+    | 52b-53a | Socrate, plus que tout autre, a consenti **dans les faits** : il n'est jamais parti, il a eu ses enfants à Athènes, il a refusé l'exil au procès, et il a eu soixante-dix ans pour réfléchir. |
+    | 53a-54b | L'évasion ne profiterait à personne : ses amis seraient menacés, lui passerait pour un **corrupteur des lois**, et ses enfants n'y gagneraient rien. |
+    | 54b-d | Condamné injustement **par les hommes**, non par les Lois, Socrate rendrait en s'évadant l'injustice pour l'injustice ; Criton n'a rien à répondre. |
+
+    ! La prosopopée {red}n'est pas un ornement{/red} qui remplacerait l'argument : {green}elle est l'argument{/green}, mené par questions et réponses {sky}(50c){/sky}, et Socrate s'y range comme à un raisonnement.
+  passage:
+    label: "Introduction"
+  tables:
+  - table: lieu-ce-qui-s-y-joue
+    exercises:
+    - {kind: order, column: Lieu}
+    - {kind: bank, column: Lieu}
   points:
-  - id: p1-l1-p1
-    sentence: "La **deuxième conclusion du Criton** est qu'on doit respecter ses accords, à condition __qu'ils soient__ ___"
+  - id: "p1-l1-p1"
+    sentence: "Dans le *Criton* (49e), la **deuxième conclusion** est qu'il faut tenir ses accords, __à condition qu'ils soient__ ___."
     answer: "justes"
     alt: []
-  - id: p1-l1-p2
-    sentence: "Criton 50a-54d : persuader ou obéir (ἢ πείθειν ἢ ποιεῖν ἃ ἂν κελεύῃ) Contexte. Après avoir établi en 48b qu'il faut se soucier non de vivre mais de bien vivre, c'est-à-dire de vivre justement, Socrate propose d'examiner si l'**évasion serait un acte juste envers la cité**. Pour mener cet examen, __il imagine que les__ ___, personnifiées, viennent l'interroger et lui exposer les raisons pour lesquelles il leur doit obéissance. Cette prosopopée occupe l'ensemble de la section 50a-54d et constitue, dans l'économie du dialogue, l'instance qui doit trancher la question laissée en suspens en 48b-c."
-    answer: "Lois d'Athènes (οἱ Νόμοι)"
-    alt: []
-  - id: p1-l1-p3
-    sentence: "Criton 50a-54d : persuader ou obéir (ἢ πείθειν ἢ ποιεῖν ἃ ἂν κελεύῃ) Contexte. Après avoir établi en 48b qu'il faut se soucier non de vivre mais de bien vivre, c'est-à-dire de vivre justement, Socrate propose d'examiner si l'évasion serait un acte juste envers la cité. Pour mener cet examen, il imagine que les Lois d'Athènes (οἱ Νόμοι), personnifiées, viennent l'interroger et lui exposer les raisons pour lesquelles il leur doit obéissance. Cette **prosopopée** __occupe l'ensemble de la section__ ___ et constitue, dans l'économie du dialogue, l'instance qui doit trancher la question laissée en suspens en 48b-c."
-    answer: "50a-54d"
-    alt: []
-
-- id: p1-l2
-  title: "Persuader ou obéir : le principe, son application, et le dilemme final"
-  notes: |
-    Les Lois personnifiées énoncent d'abord un principe général (51b-c) : un
-    citoyen mécontent d'un ordre ou d'un jugement de la cité dispose d'une
-    alternative stricte : soit il la persuade (`πείθειν`) de son erreur par
-    les voies légitimes, soit, à défaut de l'avoir persuadée, il doit faire ce
-    qu'elle lui ordonne (`ποιεῖν ἃ ἂν κελεύῃ`), quand bien même elle le
-    condamnerait à mort ou le priverait de ses biens. Ce principe repose sur
-    une analogie développée juste avant ({sky}**50e-51a**{/sky}) entre la cité et les
-    parents : de même qu'on ne rend pas coup pour coup à son père si celui-ci
-    nous frappe, on ne doit pas non plus, envers la patrie, opposer la
-    violence à la violence.
-
-    Les Lois appliquent ensuite ce principe au cas de Socrate (51e-52a,
-    52c-53a) : en demeurant à Athènes toute sa vie plutôt que de s'exiler, en
-    y étant élevé, en s'y mariant, en y ayant des enfants, et en n'ayant
-    jamais quitté la cité sauf en expédition militaire, il a donné son
-    {violet}**accord tacite**{/violet} (`ὁμολογία`) à vivre selon ses lois. {amber}Elles insistent{/amber}
-    {amber}particulièrement{/amber} sur le fait qu'{coral}il n'a jamais **manifesté{/coral}
-    {coral}d'insatisfaction** envers elles pendant les soixante-dix ans qu'il y a{/coral}
-    {coral}vécu{/coral}, alors qu'il aurait eu toute liberté de **s'exiler** s'il les jugeait
-    mauvaises.
-
-    Le discours des Lois se referme sur la formulation la plus dure du
-    principe (54c-d) : si Socrate s'évade sans les avoir persuadées qu'elles
-    agissent injustement envers lui, {red}il commettra une action ni sainte ni{/red}
-    {red}juste{/red}, à la fois envers lui-même, envers ses proches, envers la cité et
-    envers les lois elles-mêmes, et s'exposera à leur colère ainsi qu'à celle
-    de leurs sœurs, les **lois de l'Hadès**. Le dialogue se clôt aussitôt :
-    Criton avoue n'avoir rien à répondre (`οὐκ ἔχω`, 54d), et Socrate conclut
-    qu'il faut suivre la voie que le dieu leur montre.
-
-    ! Cette absence de réponse de Criton ne marque pas une aporie du
-    dialogue : elle fonctionne comme l'acceptation silencieuse de la
-    conclusion pratique à laquelle tout le raisonnement antérieur devait
-    conduire.
-  points:
-  - id: p1-l2-p1
-    sentence: "Criton 50a-54d : persuader ou obéir (ἢ πείθειν ἢ ποιεῖν ἃ ἂν κελεύῃ) Contexte. Après avoir établi en 48b qu'il faut se soucier non de vivre mais de bien vivre, c'est-à-dire de vivre justement, Socrate propose d'examiner si l'évasion serait un acte juste envers la cité. Pour mener cet examen, il imagine que les Lois d'Athènes (οἱ Νόμοι), personnifiées, viennent l'interroger et lui exposer les raisons pour lesquelles il leur doit obéissance. __Cette__ ___ occupe l'**ensemble de la section 50a-54d** et constitue, dans l'économie du dialogue, l'instance qui doit trancher la question laissée en suspens en 48b-c."
+  - id: "p1-l1-p2"
+    sentence: "Dans la prosopopée du *Criton*, __Socrate fait parler les__ ___, personnifiées, au moment de s'évader."
+    answer: "Lois d'Athènes"
+    alt: ["Lois", "Lois et l'État"]
+  - id: "p1-l2-p1"
+    sentence: "Le procédé par lequel Socrate fait parler les **Lois d'Athènes** __est une__ ___."
     answer: "prosopopée"
     alt: []
-  - id: p1-l2-p2
-    sentence: "Criton 50a-54d : persuader ou obéir (ἢ πείθειν ἢ ποιεῖν ἃ ἂν κελεύῃ Le principe énoncé (51b-c). Les Lois affirment qu'un citoyen mécontent d'un ordre ou d'un jugement de la cité dispose d'une alternative stricte : soit il la persuade (πείθειν) de son erreur par les voies légitimes, soit, à défaut de l'avoir persuadée, il doit faire ce qu'elle lui ordonne (ποιεῖν ἃ ἂν κελεύῃ), quand bien même elle le condamnerait à mort ou le priverait de ses biens. Ce principe repose sur une __analogie développée juste avant__ (___) entre la **cité et les parents** : de même qu'on ne rend pas coup pour coup à son père si celui-ci nous frappe, on ne doit pas non plus, envers la patrie, opposer la violence à la violence."
+  - id: "p1-l1-p3"
+    sentence: "La **prosopopée des Lois** __occupe, dans le *Criton*, la section__ ___."
+    answer: "50a-54d"
+    alt: []
+  - id: "p1-l1-e1"
+    sentence: "Les principes du *Criton* ne suffisent pas à trancher : __il faut encore montrer que l'évasion viole un **accord**__ ___, ce que fait la prosopopée."
+    answer: "juste"
+    alt: []
+- id: "p1-i2"
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **Le texte se demande si** {amber}**un homme injustement condamné peut se soustraire à sa peine**{/amber}**.** De fait, la sentence est injuste, et Socrate ne le nie pas {sky}(50c){/sky} ; la réponse de Criton, qui est celle du {pink}grand nombre{/pink}, va de soi : contre une injustice, la fuite est permise, et même due aux amis et aux enfants.
+
+    {coral}**S'évader serait commettre une injustice envers les Lois, car on leur doit la vie, l'éducation et un accord librement donné.**{/coral} L'injustice du jugement {red}ne délie pas{/red} de l'obéissance : elle est le fait {pink}des hommes{/pink}, non {green}des Lois{/green} {sky}(54c){/sky}, et le citoyen n'a qu'une alternative, {green}__persuader ou obéir__{/green}.
+
+    __Dès lors, comment l'obéissance à une sentence injuste peut-elle être juste, quand rien ne doit passer avant la justice ?__
+
+    | Difficulté | Où elle se trouve | Réponse du texte |
+    | Le jugement est injuste | 50c | Socrate était convenu de tenir pour valables les jugements de la cité, quels qu'ils fussent. |
+    | On peut rendre coup pour coup | 50e-51a | Il n'y a pas entre le citoyen et les Lois égalité de droits, pas plus qu'avec un père. |
+    | L'obéissance serait servile | 51b-52a | Le citoyen peut toujours persuader la cité ; il n'est tenu d'obéir qu'à défaut. |
+    | Socrate n'a rien signé | 51c-52e | Libre de partir pendant soixante-dix ans, il est resté : il a consenti dans les faits. |
+    | La fuite sauverait les siens | 53a-54b | Elle ne profiterait ni à ses amis, ni à ses enfants, ni à lui. |
+
+    ! Les Lois ne disent pas que {red}la sentence est juste{/red} : elles disent que {green}la fuir serait injuste{/green}.
+  passage:
+    label: "Introduction"
+  tables:
+  - table: difficulte-ou-elle-se-trouve-reponse-du-texte
+    exercises:
+    - {kind: bank, column: Où elle se trouve}
+    - {kind: bank, column: Difficulté}
+  points:
+  - id: "p1-i2-1"
+    sentence: "La réponse de **Criton** à la condamnation est __celle du__ ___ : contre une injustice, la fuite est permise."
+    answer: "grand nombre"
+    alt: []
+  - id: "p1-i2-2"
+    sentence: "**Socrate** ne conteste pas que sa condamnation soit ___ : __il conteste qu'elle autorise à fuir__."
+    answer: "injuste"
+    alt: []
+  - id: "p1-i2-e1"
+    sentence: "La prosopopée répond à l'objection de l'**injustice du jugement** __en montrant qu'elle n'autorise pas à__ ___, puisque ce serait rendre l'injustice pour l'injustice."
+    answer: "s'évader"
+    alt: ["fuir", "s'enfuir"]
+- id: "p1-p1"
+  title: "Les Lois se dressent : l'évasion les détruirait"
+  notes: |-
+    **Les Lois posent d'abord ce que serait l'évasion : non une simple fuite, mais une tentative de** {red}**détruire**{/red} {violet}**les Lois et l'État**{/violet}**, car** {coral}**un État ne subsiste pas si les jugements rendus y restent sans force**{/coral}**.**
+
+    **Pourquoi commencer par la destruction des Lois ?** Socrate vient de demander si s'en aller sans l'assentiment de la cité, c'est faire du tort {amber}à ceux à qui l'on en doit le moins{/amber} {sky}(49e-50a){/sky}, et Criton n'a pas compris. Il faut d'abord rendre visible la victime : l'évasion ne lèse pas seulement des juges, {coral}elle atteint ce qui fait tenir la cité{/coral}. Tout le reste en dépend : si fuir ne touchait pas les Lois, aucune dette envers elles ne serait en jeu.
+
+    **Pourquoi « peu importe le nom qu'il faille donner à cet acte » ?** Criton parlait de « partir » ; Socrate refuse de juger d'après le mot : {coral}c'est l'acte qui compte, non son nom{/coral}.
+
+    **Pourquoi « autant qu'il est en ton pouvoir » ?** Un seul évadé ne renverse pas Athènes. Mais l'acte {amber}vaut par sa règle{/amber} : si chaque condamné pouvait {yellow}annuler pour lui-même le jugement{/yellow}, les jugements seraient {red}sans force{/red}, et l'État {yellow}chavirerait{/yellow}. Le fugitif fait, à sa mesure, ce qui détruirait l'État si tous le faisaient.
+
+    ! Les Lois ne prétendent pas que Socrate {red}renverserait la cité{/red} : elles disent que {green}son acte, à sa mesure, tend à la détruire{/green}.
+  passage:
+    label: "50a-b"
+    part: "Les Lois et les jugements"
+    text: |-
+      SOCRATE : Eh bien, considère la chose sous le jour que voici. Suppose que, au moment où nous allons nous évader d'ici – peu importe le nom qu'il faille donner à cet acte –, viennent se dresser devant nous les Lois et l'État et qu'ils nous posent cette question :
+
+      LES LOIS : Dis-moi, Socrate, qu'as-tu l'intention de faire ? Ce que tu entreprends de faire, est-ce autre chose que de tramer notre perte à nous, les Lois et l'État, autant qu'il est en ton pouvoir ? Crois-tu vraiment qu'un État arrive à subsister et à ne pas chavirer, lorsque les jugements rendus y restent sans force, et que les particuliers se permettent d'en saper l'autorité et d'en tramer la perte ?
+  points:
+  - id: "p1-p1-c1"
+    fragment: "1/2"
+    sentence: "« SOCRATE : Eh bien, considère la chose sous le jour que voici. Suppose que, au moment où nous allons nous évader d'ici – peu importe le nom qu'il faille donner à cet acte –, __viennent se dresser devant nous__ ___ et qu'ils nous posent cette question : »"
+    answer: "les Lois et l'État"
+    alt: []
+  - id: "p1-p1-c2"
+    fragment: "2/2"
+    sentence: "« LES LOIS : Dis-moi, Socrate, qu'as-tu l'intention de faire ? Ce que tu entreprends de faire, est-ce autre chose que de ___ à nous, les Lois et l'État, autant qu'il est en ton pouvoir ? Crois-tu vraiment qu'un État arrive à subsister et à ne pas chavirer, lorsque les jugements rendus y restent sans force, et que les particuliers se permettent d'en saper l'autorité et d'en tramer la perte ? »"
+    answer: "tramer notre perte"
+    alt: []
+  - id: "p1-p1-c3"
+    fragment: "2/2"
+    sentence: "« LES LOIS : Dis-moi, Socrate, qu'as-tu l'intention de faire ? Ce que tu entreprends de faire, est-ce autre chose que de tramer notre perte à nous, les Lois et l'État, autant qu'il est en ton pouvoir ? Crois-tu vraiment qu'un État arrive à ___, lorsque les jugements rendus y restent sans force, et que les particuliers se permettent d'en saper l'autorité et d'en tramer la perte ? »"
+    answer: "subsister et à ne pas chavirer"
+    alt: []
+  - id: "p1-p1-c4"
+    fragment: "2/2"
+    sentence: "« LES LOIS : Dis-moi, Socrate, qu'as-tu l'intention de faire ? Ce que tu entreprends de faire, est-ce autre chose que de tramer notre perte à nous, les Lois et l'État, autant qu'il est en ton pouvoir ? Crois-tu vraiment qu'un État arrive à **subsister et à ne pas chavirer**, lorsque ___, et que les particuliers se permettent d'en saper l'autorité et d'en tramer la perte ? »"
+    answer: "les jugements rendus y restent sans force"
+    alt: []
+  - id: "p1-p1-c5"
+    fragment: "2/2"
+    sentence: "« LES LOIS : Dis-moi, Socrate, qu'as-tu l'intention de faire ? Ce que tu entreprends de faire, est-ce autre chose que de tramer notre perte à nous, les Lois et l'État, autant qu'il est en ton pouvoir ? Crois-tu vraiment qu'un État arrive à subsister et à ne pas chavirer, lorsque les jugements rendus y restent sans force, et que ___ et d'en tramer la perte ? »"
+    answer: "les particuliers se permettent d'en saper l'autorité"
+    alt: []
+  - id: "p1-p1-1"
+    sentence: "Dans le *Criton*, l'évasion vaut par sa règle : __si chaque condamné pouvait annuler pour lui-même le jugement__, les jugements seraient ___ et l'État chavirerait."
+    answer: "sans force"
+    alt: []
+  - id: "p1-p1-e1"
+    sentence: "La prosopopée commence par montrer que l'évasion atteint les **Lois** elles-mêmes : __sans ce point, il n'y aurait envers elles aucune__ ___ en jeu."
+    answer: "dette"
+    alt: ["obligation"]
+- id: "p1-p2"
+  title: "La chose jugée et ce qui était convenu"
+  notes: |-
+    **À l'objection qui vient d'elle-même,** {pink}**« la cité a commis contre nous une injustice »**{/pink}**, les Lois répondent par** {violet}**l'accord**{/violet} **: Socrate était convenu de tenir pour valables** {green}**les jugements de la cité, quels qu'ils fussent**{/green}**.**
+
+    **Pourquoi cette objection maintenant ?** C'est la seule raison sérieuse de fuir : Criton ne l'avait pas formulée, mais il l'adopte aussitôt ({teal}« {/teal}C'est cela même, {teal}par Zeus »{/teal}). Les Lois doivent la lever dès le début, sinon tout ce qui suit tomberait devant elle. Leur réponse annonce le second fondement de l'obligation, {violet}l'accord{/violet}, que {sky}51c-52e{/sky} développera.
+
+    ? Chose jugée : la décision d'un tribunal qui, une fois rendue, ne se rediscute plus et s'exécute ; une loi d'Athènes lui donne une {coral}autorité souveraine{/coral}.
+
+    **Pourquoi « par un orateur entre autres » ?** La défense de la chose jugée est un lieu commun du tribunal : il n'est pas besoin de philosophie pour la soutenir. Mais Socrate ne s'en tient pas là : l'orateur plaiderait {yellow}l'utilité{/yellow} (l'État s'effondre), les Lois plaideront {green}la justice{/green} (un accord a été passé).
+
+    **Pourquoi « quels qu'ils fussent » ?** {coral}Obéir aux seuls jugements qu'on approuve, ce n'est pas obéir{/coral} : chaque condamné serait juge en dernier ressort de sa propre cause. Mais un accord qui couvre aussi les jugements injustes est-il **juste**, comme l'exigeait {sky}49e{/sky} ? La suite doit l'établir, par {violet}ce que les Lois ont donné{/violet} à Socrate et par {violet}la liberté{/violet} qu'elles lui laissaient de les persuader ou de partir.
+
+    ! L'injustice du jugement {red}n'est pas niée{/red} : elle est {green}jugée hors de propos{/green}, puisque l'accord portait sur tous les jugements.
+  passage:
+    label: "50b-c"
+    part: "Les Lois et les jugements"
+    text: |-
+      SOCRATE : À cela, et à d'autres propos du même genre, que répondrons-nous, Criton ? Combien de raisons ne pourraient être avancées – par un orateur entre autres – pour plaider contre l'abolition de cette loi qui prescrit que la chose jugée a une autorité souveraine. Allons-nous rétorquer aux Lois : “La cité a commis contre nous une injustice et le jugement qu'elle a posé va contre le bon droit.” Est-ce là ce que nous dirons, ou quoi ?
+
+      CRITON : C'est cela même, par Zeus, Socrate.
+
+      SOCRATE : Mais supposons qu'alors les Lois répliquent :
+
+      LES LOIS : Socrate, est-ce là ce qui était convenu entre nous et toi ? n'est-ce pas plutôt que tu tiendrais pour valables les jugements de la cité, quels qu'ils fussent ?
+  points:
+  - id: "p1-p2-c1"
+    fragment: "1/2"
+    sentence: "« SOCRATE : À cela, et à d'autres propos du même genre, que répondrons-nous, Criton ? Combien de raisons ne pourraient être avancées – par un orateur entre autres – pour plaider contre l'abolition de __cette loi qui prescrit que__ ___. Allons-nous rétorquer aux Lois : “La cité a commis contre nous une injustice et le jugement qu'elle a posé va contre le bon droit.” Est-ce là ce que nous dirons, ou quoi ? »"
+    answer: "la chose jugée a une autorité souveraine"
+    alt: []
+  - id: "p1-p2-c2"
+    fragment: "1/2"
+    sentence: "« SOCRATE : À cela, et à d'autres propos du même genre, que répondrons-nous, Criton ? Combien de raisons ne pourraient être avancées – par un orateur entre autres – pour plaider contre l'abolition de cette loi qui prescrit que la chose jugée a une autorité souveraine. Allons-nous rétorquer aux Lois : “___ et le jugement qu'elle a posé va contre le bon droit.” Est-ce là ce que nous dirons, ou quoi ? »"
+    answer: "La cité a commis contre nous une injustice"
+    alt: []
+  - id: "p1-p2-c3"
+    fragment: "2/2"
+    sentence: "« CRITON : C'est cela même, par Zeus, Socrate. SOCRATE : Mais supposons qu'alors les Lois répliquent : LES LOIS : Socrate, est-ce là ___ ? n'est-ce pas plutôt que tu tiendrais pour valables les jugements de la cité, quels qu'ils fussent ? »"
+    answer: "ce qui était convenu entre nous et toi"
+    alt: []
+  - id: "p1-p2-c4"
+    fragment: "2/2"
+    sentence: "« CRITON : C'est cela même, par Zeus, Socrate. SOCRATE : Mais supposons qu'alors les Lois répliquent : LES LOIS : Socrate, est-ce là ce qui était convenu entre nous et toi ? n'est-ce pas plutôt que tu tiendrais ___ les jugements de la cité, quels qu'ils fussent ? »"
+    answer: "pour valables"
+    alt: []
+  - id: "p1-p2-c5"
+    fragment: "2/2"
+    sentence: "« CRITON : C'est cela même, par Zeus, Socrate. SOCRATE : Mais supposons qu'alors les Lois répliquent : LES LOIS : Socrate, est-ce là **ce qui était convenu** entre nous et toi ? n'est-ce pas plutôt que ___ ? »"
+    answer: "tu tiendrais pour valables les jugements de la cité, quels qu'ils fussent"
+    alt: []
+  - id: "p1-p2-1"
+    sentence: "La décision d'un tribunal qui, une fois rendue, ne se rediscute plus et s'exécute s'appelle la ___."
+    answer: "chose jugée"
+    alt: []
+  - id: "p1-p2-2"
+    sentence: "À l'objection de l'**injustice du jugement**, les Lois du *Criton* répondent par l'___ : __Socrate était convenu de tenir pour valables tous les jugements__."
+    answer: "accord"
+    alt: []
+  - id: "p1-p2-e1"
+    sentence: "L'objection de l'**injustice du jugement** doit être levée __dès le début de la prosopopée__, parce qu'elle est la seule raison sérieuse de ___."
+    answer: "fuir"
+    alt: ["s'évader"]
+- id: "p1-p3"
+  title: "Rejetons et esclaves : l'inégalité des droits"
+  notes: |-
+    **De ce qu'elles ont fait pour Socrate, le faire naître, l'élever, l'éduquer, les Lois tirent que** {coral}**ni lui ni ses parents ne sont leurs égaux**{/coral} **: ils sont leurs** {yellow}**rejetons**{/yellow} **et leurs** {yellow}**esclaves**{/yellow}**.**
+
+    **Pourquoi rappeler les mariages et l'éducation ?** Juste avant {sky}(50d){/sky}, les Lois ont demandé à Socrate s'il blâmait celles d'entre elles qui règlent les mariages, et celles qui prescrivaient à son père de l'élever par {yellow}la gymnastique et la musique{/yellow} ; il a répondu qu'elles étaient bonnes. Ce sont des {violet}bienfaits{/violet}, et des bienfaits {amber}reconnus par Socrate lui-même{/amber}. C'est le premier fondement de l'obligation ; la suite y ajoutera l'accord.
+
+    **Pourquoi « rejetons et esclaves » ?** Deux mots pour deux dépendances : {yellow}rejetons{/yellow}, parce qu'on leur doit d'exister (elles ont marié les parents) ; {yellow}esclaves{/yellow}, parce qu'on leur doit d'avoir été formé et qu'elles commandent. Le mot d'esclave choque : il ne dit pas que les Lois sont des maîtres arbitraires, mais que {coral}la relation n'est pas réciproque{/coral}.
+
+    **Pourquoi l'égalité de droits ?** C'est ce que supposerait la riposte : on ne rend le coup qu'à un égal. Si la relation n'est pas égale, {red}ce qu'elles peuvent faire à Socrate{/red}, {green}il ne peut le leur faire en retour{/green}.
+
+    ! Les Lois {red}ne revendiquent pas le droit de mal faire{/red} : elles nient seulement que le citoyen ait le droit de leur rendre ce qu'elles lui font.
+  passage:
+    label: "50e"
+    part: "Les Lois, parents et éducatrices"
+    text: |-
+      LES LOIS : Bien, et une fois que tu as été mis au monde, que tu as été élevé et que tu as été éduqué, tu aurais le culot de prétendre que vous n'êtes pas toi, aussi bien que tes parents, à la fois nos rejetons et nos esclaves ! Et s'il en va bien ainsi, t'imagines-tu qu'il y ait entre toi et nous égalité de droits, t'imagines-tu que ce que nous pouvons entreprendre de te faire, tu puisses, toi, en toute justice entreprendre de nous le faire en retour ?
+  points:
+  - id: "p1-p3-c1"
+    fragment: "1/2"
+    sentence: "« LES LOIS : Bien, et une fois que tu as été mis au monde, que tu as été élevé et que tu as été éduqué, tu aurais le culot de prétendre que vous n'êtes pas toi, __aussi bien que tes parents__, à la fois ___ ! »"
+    answer: "nos rejetons et nos esclaves"
+    alt: []
+  - id: "p1-p3-c2"
+    fragment: "2/2"
+    sentence: "« Et s'il en va bien ainsi, t'imagines-tu qu'il y ait entre toi et nous ___, t'imagines-tu que ce que nous pouvons entreprendre de te faire, tu puisses, toi, en toute justice entreprendre de nous le faire en retour ? »"
+    answer: "égalité de droits"
+    alt: []
+  - id: "p1-p3-c3"
+    fragment: "2/2"
+    sentence: "« Et s'il en va bien ainsi, t'imagines-tu qu'il y ait entre toi et nous égalité de droits, t'imagines-tu que ce que nous pouvons entreprendre de te faire, tu puisses, toi, ___ entreprendre de nous le faire en retour ? »"
+    answer: "en toute justice"
+    alt: []
+  - id: "p1-p3-c4"
+    fragment: "2/2"
+    sentence: "« Et s'il en va bien ainsi, t'imagines-tu qu'il y ait entre toi et nous **égalité de droits**, t'imagines-tu que ce que nous pouvons entreprendre de te faire, tu puisses, toi, ___ ? »"
+    answer: "en toute justice entreprendre de nous le faire en retour"
+    alt: []
+  - id: "p1-p3-1"
+    sentence: "Avant 50e, Socrate reconnaît bonnes les lois qui prescrivaient à son père de fonder son éducation sur la gymnastique et la ___."
+    answer: "musique"
+    alt: []
+  - id: "p1-p3-2"
+    sentence: "Les Lois du *Criton* fondent d'abord l'obligation sur leurs ___ : __la naissance, l'élevage, l'éducation__."
+    answer: "bienfaits"
+    alt: []
+  - id: "p1-p3-e1"
+    sentence: "Le rappel des **mariages** et de l'**éducation** (50d-e) fournit le premier fondement de l'obligation, les bienfaits ; __le second sera__ l'___."
+    answer: "accord"
+    alt: []
+- id: "p1-p3b"
+  title: "Ni coup pour coup envers un père, ni envers la cité"
+  notes: |-
+    **Rendre injure pour injure, coup pour coup, n'est pas permis envers un père ni envers un maître ;** {coral}**cela l'est moins encore envers la cité**{/coral}**, et l'appeler juste serait une ironie pour qui a souci de la vertu.**
+
+    **Pourquoi cette comparaison, ici ?** Elle tire la conséquence de l'inégalité qui vient d'être posée. Elle reprend surtout le principe de {sky}49c-d{/sky} : {green}il ne faut pas répondre à l'injustice par l'injustice{/green}. Les Lois n'ont pas à prouver que leur jugement est juste : même s'il ne l'était pas, {red}la riposte{/red} resterait interdite. Elles redoublent ainsi le principe par l'inégalité : {coral}même entre égaux on ne rend pas le mal, et Socrate n'est pas leur égal{/coral}.
+
+    **Pourquoi « si par hasard tu en avais un » ?** Socrate n'a pas de maître : la comparaison vaut pour quiconque en a un. Interdite dans les dépendances les plus ordinaires, la riposte l'est {amber}à plus forte raison{/amber} envers ce qui les règle toutes.
+
+    **Pourquoi « toi qui as de la vertu un souci véritable » ?** L'ironie vise une contradiction : Socrate, qui a passé sa vie à exhorter les Athéniens à se soucier de leur âme plutôt que de leurs richesses {sky}(*Apologie*, 29d-e){/sky}, détruirait la cité {red}au nom de la justice{/red}.
+
+    ! La riposte n'est pas interdite parce que {red}les Lois seraient plus fortes{/red}, mais parce que {green}la relation n'est pas égale{/green}, et que, de toute façon, on ne rend pas l'injustice.
+  passage:
+    label: "50e-51a"
+    part: "Les Lois, parents et éducatrices"
+    text: |-
+      Quoi, tu serais égal en droit à ton père et à ton maître, si par hasard tu en avais un, et cela te permettrait de lui faire subir en retour ce qu'il t'aurait fait subir, de lui rendre injure pour injure, coup pour coup, etc. À l'égard de la cité et à l'égard des Lois, en revanche, cela te serait permis, de sorte que, si nous entreprenons de te faire périr parce que nous estimons que cela est juste, tu pourrais, toi, entreprendre, dans la mesure de tes moyens, de nous faire périr, nous, les Lois, et ta cité, et, en agissant de la sorte, tu pourrais dire que ce que tu fais est juste, toi qui as de la vertu un souci véritable !
+  points:
+  - id: "p1-p3b-c1"
+    fragment: "1/2"
+    sentence: "« Quoi, tu serais égal en droit à ton père et à ton maître, si par hasard tu en avais un, et cela te permettrait de lui faire subir en retour ce qu'il t'aurait fait subir, de lui rendre injure pour injure, ___, etc. »"
+    answer: "coup pour coup"
+    alt: []
+  - id: "p1-p3b-c2"
+    fragment: "1/2"
+    sentence: "« Quoi, tu serais égal en droit à **ton père et à ton maître**, si par hasard tu en avais un, et cela te permettrait de lui faire subir en retour ce qu'il t'aurait fait subir, ___, etc. »"
+    answer: "de lui rendre injure pour injure, coup pour coup"
+    alt: []
+  - id: "p1-p3b-c3"
+    fragment: "2/2"
+    sentence: "« À l'égard de la cité et à l'égard des Lois, en revanche, cela te serait permis, de sorte que, si nous entreprenons de te faire périr parce que nous estimons que cela est juste, tu pourrais, toi, entreprendre, dans la mesure de tes moyens, de nous faire périr, nous, les Lois, et ta cité, et, en agissant de la sorte, ___, toi qui as de la vertu un souci véritable ! »"
+    answer: "tu pourrais dire que ce que tu fais est juste"
+    alt: []
+  - id: "p1-p3b-c4"
+    fragment: "2/2"
+    sentence: "« À l'égard de la cité et à l'égard des Lois, en revanche, cela te serait permis, de sorte que, si nous entreprenons de te faire périr parce que nous estimons que cela est juste, tu pourrais, toi, entreprendre, dans la mesure de tes moyens, de nous faire périr, nous, les Lois, et ta cité, et, en agissant de la sorte, tu pourrais dire que ce que tu fais est juste, ___ ! »"
+    answer: "toi qui as de la vertu un souci véritable"
+    alt: []
+  - id: "p1-l2-p2"
+    sentence: "L'analogie entre la **cité et les parents**, __par laquelle les Lois refusent au citoyen le droit de leur rendre coup pour coup__, se trouve en ___."
     answer: "50e-51a"
     alt: []
-  - id: p1-l2-p3
-    sentence: "Criton 50a-54d : persuader ou obéir (ἢ πείθειν ἢ ποιεῖν ἃ ἂν κελεύῃ) L'application au cas de Socrate (51e-52a, 52c-53a). Les Lois rappellent ensuite que Socrate, en demeurant à Athènes toute sa vie plutôt que de s'exiler, en y étant élevé, en s'y mariant, en y ayant des enfants, et en n'ayant jamais quitté la cité pour un autre pays sauf en expédition militaire, a donné son accord tacite (ὁμολογία) à vivre selon ses lois. Elles insistent particulièrement sur le fait qu'__il n'a jamais__ ___ envers elles pendant les **soixante-dix ans** qu'il y a vécu, alors qu'il aurait eu toute liberté de s'exiler s'il les jugeait mauvaises."
-    answer: "manifesté d'insatisfaction"
+  - id: "p1-p3b-1"
+    sentence: "En 50e-51a, les Lois retournent contre l'évasion le principe de 49c-d : __il ne faut pas répondre à l'injustice__ ___."
+    answer: "par l'injustice"
     alt: []
-  - id: p1-l2-p4
-    sentence: "Criton 50a-54d : **persuader ou obéir** (ἢ πείθειν ἢ ποιεῖν ἃ ἂν κελεύῃ __Le principe énoncé__ (___). Les Lois affirment qu'un citoyen mécontent d'un ordre ou d'un jugement de la cité dispose d'une alternative stricte : soit il la persuade (πείθειν) de son erreur par les voies légitimes, soit, à défaut de l'avoir persuadée, il doit faire ce qu'elle lui ordonne (ποιεῖν ἃ ἂν κελεύῃ), quand bien même elle le condamnerait à mort ou le priverait de ses biens. Ce principe repose sur une analogie développée juste avant (50e-51a) entre la cité et les parents : de même qu'on ne rend pas coup pour coup à son père si celui-ci nous frappe, on ne doit pas non plus, envers la patrie, opposer la violence à la violence."
+  - id: "p1-p3b-e1"
+    sentence: "La comparaison avec le **père** et le **maître** (50e-51a) __redouble le principe de 49c-d par__ ___ : même entre égaux on ne rend pas le mal, et le citoyen n'est pas l'égal des Lois."
+    answer: "l'inégalité"
+    alt: []
+- id: "p1-p4"
+  title: "La patrie, plus vénérable qu'un père"
+  notes: |-
+    **La** {violet}**patrie**{/violet} **est** {coral}**plus vénérable qu'une mère, qu'un père et que tous les ancêtres**{/coral}**, aux yeux des dieux comme à ceux des hommes sensés.**
+
+    **Pourquoi « un savoir » ?** {sky}Socrate{/sky} est l'homme qui examine tout et n'obéit qu'au raisonnement {sky}(46b){/sky}. Les Lois lui demandent si ce savoir lui a fait {red}oublier{/red} ce que {green}tout le monde sait{/green} : on n'oppose pas la science à la piété la plus élémentaire.
+
+    **Pourquoi passer du père à la patrie ?** C'est un {amber}argument *a fortiori*{/amber} : si l'on ne frappe pas son père, à plus forte raison ne détruit-on pas ce qui est {yellow}plus honorable, plus vénérable, plus digne d'une sainte crainte{/yellow}. La gradation tient à ce que la patrie {coral}précède les parents{/coral} : ce sont ses lois qui les ont mariés et qui règlent les familles {sky}(50d){/sky}.
+
+    ? Patrie : la cité considérée comme ce dont on descend et qu'on doit honorer au-dessus des parents ; le mot fait de l'obligation politique une forme de {violet}piété{/violet}.
+
+    **Pourquoi « des dieux » et « des hommes sensés » ?** Deux juges, et non le grand nombre : les Lois en appellent à ceux dont l'avis compte, conformément au principe de l'expert {sky}(47a-48a){/sky}.
+
+    ! La patrie n'est pas plus vénérable parce qu'elle {red}serait plus puissante{/red}, mais parce qu'elle est {green}l'origine même des familles{/green}.
+  passage:
+    label: "51a-b"
+    part: "Les Lois, parents et éducatrices"
+    text: |-
+      Posséderais-tu un savoir qui te ferait oublier que, en regard d'une mère et d'un père et de la totalité des ancêtres, la patrie est chose plus honorable, plus vénérable, plus digne d'une sainte crainte et placée à un rang plus élevé, tant aux yeux des dieux qu'à ceux des hommes sensés ;
+  points:
+  - id: "p1-p4-c1"
+    sentence: "« Posséderais-tu un savoir qui te ferait oublier que, en regard d'une mère et d'un père et de la totalité des ancêtres, la patrie est chose plus honorable, ___, plus digne d'une sainte crainte et placée à un rang plus élevé, tant aux yeux des dieux qu'à ceux des hommes sensés ; »"
+    answer: "plus vénérable"
+    alt: []
+  - id: "p1-p4-c2"
+    sentence: "« Posséderais-tu un savoir qui te ferait oublier que, en regard d'une mère et d'un père et de la totalité des ancêtres, la patrie est chose plus honorable, plus vénérable, ___ et placée à un rang plus élevé, tant aux yeux des dieux qu'à ceux des hommes sensés ; »"
+    answer: "plus digne d'une sainte crainte"
+    alt: []
+  - id: "p1-p4-c3"
+    sentence: "« Posséderais-tu un savoir qui te ferait oublier que, en regard d'une mère et d'un père et de la totalité des ancêtres, ___, tant aux yeux des dieux qu'à ceux des hommes sensés ; »"
+    answer: "la patrie est chose plus honorable, plus vénérable, plus digne d'une sainte crainte et placée à un rang plus élevé"
+    alt: []
+  - id: "p1-p4-c4"
+    sentence: "« Posséderais-tu un savoir qui te ferait oublier que, en regard d'une mère et d'un père et de ___, la patrie est chose plus honorable, plus vénérable, plus digne d'une sainte crainte et placée à un rang plus élevé, tant aux yeux des dieux qu'à ceux des hommes sensés ; »"
+    answer: "la totalité des ancêtres"
+    alt: []
+  - id: "p1-p4-c5"
+    sentence: "« Posséderais-tu un savoir qui te ferait oublier que, ___, **la patrie** est chose plus honorable, plus vénérable, plus digne d'une sainte crainte et placée à un rang plus élevé, tant aux yeux des dieux qu'à ceux des hommes sensés ; »"
+    answer: "en regard d'une mère et d'un père et de la totalité des ancêtres"
+    alt: []
+  - id: "p1-p4-1"
+    sentence: "Contre l'évasion, les Lois raisonnent **a fortiori** : __si l'on ne frappe pas son__ ___, à plus forte raison ne détruit-on pas sa patrie."
+    answer: "père"
+    alt: []
+  - id: "p1-p4-2"
+    sentence: "Dans le *Criton*, la patrie est plus vénérable que les parents __aux yeux des dieux et à ceux des__ ___."
+    answer: "hommes sensés"
+    alt: []
+  - id: "p1-p4-e1"
+    sentence: "En plaçant la **patrie** au-dessus du père et de la mère (51a-b), les Lois font de l'obligation politique une forme de ___."
+    answer: "piété"
+    alt: []
+- id: "p1-l2"
+  title: "Persuader ou obéir"
+  notes: |-
+    **D'où le principe :** {green}__il faut ou bien faire ce qu'ordonne la cité, ou bien l'amener à changer d'idée__{/green}**, « au combat, au tribunal, partout » ;** {red}**se dérober**{/red} **n'est jamais permis.**
+
+    **Pourquoi ce principe ici ?** Il conclut tout ce qui précède (l'inégalité des droits, la patrie plus vénérable qu'un père) et donne la règle que les Lois appliqueront à Socrate {sky}(51e-52a){/sky}. C'est le cœur de la prosopopée, la formule {blue}*ê peithein ê poiein ha an keleuêi*{/blue} : persuader, ou faire ce qu'elle ordonne.
+
+    **Pourquoi deux branches ?** Sans la première, l'obéissance serait {pink}servile{/pink} : le citoyen peut toujours {yellow}plaider, convaincre l'assemblée ou le tribunal{/yellow}, « en lui montrant en quoi consiste la justice ». Sans la seconde, chacun ferait ce qu'il juge bon. L'alternative fait de l'obéissance {coral}le prix d'une persuasion manquée{/coral}, non une soumission muette.
+
+    **Pourquoi « au combat, au tribunal » ?** Les deux cas sont choisis : {yellow}le soldat{/yellow} ne quitte pas son poste au péril de sa vie, et Socrate l'a fait lui-même {sky}(*Apologie*, 28e){/sky} ; {yellow}le condamné{/yellow}, c'est le cas présent. {amber}Le tribunal est mis au rang du champ de bataille{/amber} : fuir sa peine, c'est déserter.
+
+    ? Impiété : faute envers ce qu'on doit vénérer, les dieux, les parents ; faire violence à la patrie en est une, et plus grave encore.
+
+    ! Le principe n'impose pas {red}d'approuver{/red} ce que la cité ordonne, ni de se taire : il interdit seulement {green}de s'y soustraire sans l'avoir persuadée{/green}.
+  passage:
+    label: "51b-c"
+    part: "Les Lois, parents et éducatrices"
+    text: |-
+      qu'il faut donc vénérer sa patrie, lui obéir et lui donner des marques de soumission plus qu'à un père, en l'amenant à changer d'idée ou en faisant ce qu'elle ordonne et en supportant sans se révolter le traitement qu'elle prescrit de subir, que ce soit d'être frappé, d'être enchaîné, d'aller au combat pour y être blessé ou pour y trouver la mort ; oui, cela il faut le faire, car c'est en cela que réside la justice ; et on ne doit ni se dérober, ni reculer, ni abandonner son poste, mais il faut, au combat, au tribunal, partout, ou bien faire ce qu'ordonne la cité, c'est-à-dire la patrie, ou bien l'amener à changer d'idée en lui montrant en quoi consiste la justice. N'est-ce pas au contraire une chose impie que de faire violence à une mère, à un père, et l'impiété serait-elle moindre lorsqu'il s'agit de la patrie ?
+  points:
+  - id: "p1-l2-c1"
+    fragment: "1/2"
+    sentence: "« qu'il faut donc vénérer sa patrie, lui obéir et lui donner ___ plus qu'à un père, en l'amenant à changer d'idée ou en faisant ce qu'elle ordonne et en supportant sans se révolter le traitement qu'elle prescrit de subir, que ce soit d'être frappé, d'être enchaîné, d'aller au combat pour y être blessé ou pour y trouver la mort ; oui, cela il faut le faire, car c'est en cela que réside la justice ; »"
+    answer: "des marques de soumission"
+    alt: []
+  - id: "p1-l2-c2"
+    fragment: "1/2"
+    sentence: "« qu'il faut donc ___, en l'amenant à changer d'idée ou en faisant ce qu'elle ordonne et en supportant sans se révolter le traitement qu'elle prescrit de subir, que ce soit d'être frappé, d'être enchaîné, d'aller au combat pour y être blessé ou pour y trouver la mort ; oui, cela il faut le faire, car c'est en cela que réside la justice ; »"
+    answer: "vénérer sa patrie, lui obéir et lui donner des marques de soumission plus qu'à un père"
+    alt: []
+  - id: "p1-l2-c3"
+    fragment: "1/2"
+    sentence: "« qu'il faut donc vénérer sa patrie, lui obéir et lui donner des marques de soumission plus qu'à un père, en l'amenant à ___ ou en faisant ce qu'elle ordonne et en supportant sans se révolter le traitement qu'elle prescrit de subir, que ce soit d'être frappé, d'être enchaîné, d'aller au combat pour y être blessé ou pour y trouver la mort ; oui, cela il faut le faire, car c'est en cela que réside la justice ; »"
+    answer: "changer d'idée"
+    alt: []
+  - id: "p1-l2-c4"
+    fragment: "1/2"
+    sentence: "« qu'il faut donc vénérer sa patrie, lui obéir et lui donner des marques de soumission plus qu'à un père, ___ et en supportant sans se révolter le traitement qu'elle prescrit de subir, que ce soit d'être frappé, d'être enchaîné, d'aller au combat pour y être blessé ou pour y trouver la mort ; oui, cela il faut le faire, car c'est en cela que réside la justice ; »"
+    answer: "en l'amenant à changer d'idée ou en faisant ce qu'elle ordonne"
+    alt: []
+  - id: "p1-l2-c5"
+    fragment: "1/2"
+    sentence: "« qu'il faut donc vénérer sa patrie, lui obéir et lui donner des marques de soumission plus qu'à un père, en l'amenant à changer d'idée ou en faisant ce qu'elle ordonne et en supportant sans se révolter le traitement qu'elle prescrit de subir, que ce soit d'être frappé, d'être enchaîné, d'aller au combat pour y être blessé ou pour y trouver la mort ; oui, cela il faut le faire, car ___ ; »"
+    answer: "c'est en cela que réside la justice"
+    alt: []
+  - id: "p1-l2-c6"
+    fragment: "2/2"
+    sentence: "« et on ne doit ni se dérober, ni reculer, ni abandonner son poste, mais il faut, ___, ou bien faire ce qu'ordonne la cité, c'est-à-dire la patrie, ou bien l'amener à changer d'idée en lui montrant en quoi consiste la justice. N'est-ce pas au contraire une chose impie que de faire violence à une mère, à un père, et l'impiété serait-elle moindre lorsqu'il s'agit de la patrie ? »"
+    answer: "au combat, au tribunal, partout"
+    alt: []
+  - id: "p1-l2-c7"
+    fragment: "2/2"
+    sentence: "« et on ne doit ni se dérober, ni reculer, ni abandonner son poste, mais il faut, au combat, au tribunal, partout, ou bien faire ce qu'ordonne la cité, c'est-à-dire la patrie, ou bien l'amener à changer d'idée ___. N'est-ce pas au contraire une chose impie que de faire violence à une mère, à un père, et l'impiété serait-elle moindre lorsqu'il s'agit de la patrie ? »"
+    answer: "en lui montrant en quoi consiste la justice"
+    alt: []
+  - id: "p1-l2-c8"
+    fragment: "2/2"
+    sentence: "« et on ne doit ni se dérober, ni reculer, ni abandonner son poste, mais il faut, au combat, au tribunal, partout, ___. N'est-ce pas au contraire une chose impie que de faire violence à une mère, à un père, et l'impiété serait-elle moindre lorsqu'il s'agit de la patrie ? »"
+    answer: "ou bien faire ce qu'ordonne la cité, c'est-à-dire la patrie, ou bien l'amener à changer d'idée en lui montrant en quoi consiste la justice"
+    alt: []
+  - id: "p1-l2-c9"
+    fragment: "2/2"
+    sentence: "« et on ne doit ni se dérober, ni reculer, ni abandonner son poste, mais il faut, au combat, au tribunal, partout, ou bien faire ce qu'ordonne la cité, c'est-à-dire la patrie, ou bien l'amener à changer d'idée en lui montrant en quoi consiste la justice. N'est-ce pas au contraire ___ que de faire violence à une mère, à un père, et l'impiété serait-elle moindre lorsqu'il s'agit de la patrie ? »"
+    answer: "une chose impie"
+    alt: []
+  - id: "p1-l2-p4"
+    sentence: "Le principe **persuader ou obéir** (*ê peithein ê poiein*) __est énoncé dans le *Criton* en__ ___."
     answer: "51b-c"
     alt: []
-  - id: p1-l2-p5
-    sentence: "Criton 50a-54d : persuader ou obéir (ἢ πείθειν ἢ ποιεῖν ἃ ἂν κελεύῃ) L'application au cas de Socrate (51e-52a, 52c-53a). Les Lois rappellent ensuite que Socrate, en demeurant à Athènes toute sa vie plutôt que de s'exiler, en y étant élevé, en s'y mariant, en y ayant des enfants, et en n'ayant jamais quitté la cité pour un autre pays sauf en expédition militaire, a donné son accord tacite (ὁμολογία) à vivre selon ses lois. Elles insistent particulièrement sur le fait qu'il n'a jamais manifesté d'insatisfaction envers elles pendant les soixante-dix ans qu'il y a vécu, alors qu'il aurait eu __toute liberté de__ ___ s'il **les jugeait mauvaises**."
-    answer: "s'exiler"
+  - id: "p1-l2-n1"
+    sentence: "Selon les Lois du *Criton*, l'obéissance est __le prix d'une__ ___ manquée."
+    answer: "persuasion"
     alt: []
+  - id: "p1-l2-n2"
+    sentence: "Faire violence à sa patrie est, selon les Lois du *Criton*, une ___ __plus grave que de faire violence à ses parents__."
+    answer: "impiété"
+    alt: []
+  - id: "p1-l2-e1"
+    sentence: "L'alternative **persuader ou obéir** (51b-c) donne la règle __dont la désobéissance fera un coupable__ à ___ titres (51e)."
+    answer: "trois"
+    alt: []
+- id: "p1-p6"
+  title: "Libre de partir : qui reste est d'accord"
+  notes: |-
+    **Les Lois laissent à tout Athénien majeur la liberté de partir avec ses biens ;** {coral}**qui reste, après avoir vu comment elles jugent et gouvernent, est d'accord pour leur obéir**{/coral}**.**
 
-- id: p1-l3
-  title: "Les fondements de l'obligation politique, et la postérité du dialogue"
-  notes: |
-    Pour établir l'obligation de Socrate envers elles, les Lois personnifiées
-    s'appuient au total sur {amber}**deux arguments**{/amber} : **l'accord** tacite de vivre
-    à Athènes, et **les bienfaits** qu'il a reçus d'elles (éducation,
-    protection, cadre de toute une vie). Selon elles, {green}l'obligation de Socrate{/green}
-    {green}envers elles est même plus forte que celle qu'il a envers **ses parents**{/green}.
+    **Pourquoi la liberté de partir, juste après la piété ?** L'argument des bienfaits fait de l'obéissance une {violet}dette{/violet} ; il ne dit pas qu'elle a été {amber}consentie{/amber}. Or le principe de {sky}49e{/sky} exige un accord, et un accord juste. Les Lois apportent la pièce qui manquait : {green}un accord libre{/green}, puisque rien n'empêchait de partir. Elles le disent en reprenant leurs bienfaits ({yellow}« mis au monde, nourri, instruit »{/yellow}) : {amber}malgré{/amber} tout ce qu'on leur doit, elles ne retiennent personne.
 
-    Cette conclusion, obéir à la cité en toutes choses, semble pourtant
-    entrer en tension avec une promesse faite dans l'{sky}**Apologie**{/sky}, où Socrate
-    annonçait qu'il continuerait à philosopher même si le tribunal le lui
-    interdisait, quitte à lui désobéir. C'est {sky}**Grote**{/sky}, historien du XIXe
-    siècle, qui le premier a relevé cette tension entre les deux dialogues.
+    **Pourquoi « expérience faite » ?** L'accord n'est pas donné {red}à l'aveugle{/red} : majeur, on a eu le temps de voir {yellow}les tribunaux et l'administration{/yellow} de la cité. Rester, c'est {coral}approuver en connaissance de cause{/coral}.
 
-    Faute de trouver, en matière de bien et de mal, un expert comparable au
-    médecin pour le corps, Socrate doit finalement **trancher seul**, la
-    prosopopée des Lois ayant servi à instruire sa décision, non à s'y
-    substituer.
+    ? Accord tacite : consentement donné non par une parole, mais par une conduite (ici, rester quand on peut partir) ; les Lois parlent d'{blue}*homologia*{/blue}, accord.
+
+    **Pourquoi « en emportant ce qui est à lui » ?** Partir ne coûte pas ses biens : la liberté n'est pas de façade, et le choix de rester {green}n'est pas forcé{/green}.
+
+    ! L'accord n'est pas {red}un contrat signé{/red} : il est {green}déduit d'une conduite{/green}, ce que les Lois prouveront, pour Socrate, par toute sa vie {sky}(52b-e){/sky}.
+  passage:
+    label: "51c-e"
+    part: "L'accord"
+    text: |-
+      Nous qui t'avons mis au monde, nourri, instruit, nous qui vous avons, toi et tous les autres citoyens, fait bénéficier de la bonne organisation que nous étions en mesure d'assurer, nous proclamons pourtant, qu'il est possible à tout Athénien qui le souhaite, après qu'il a été mis en possession de ses droits civiques et qu'il a fait l'expérience de la vie publique et pris connaissance de nous, les Lois, de quitter la cité, à supposer que nous ne lui plaisions pas, en emportant ce qui est à lui, et aller là où il le souhaite. [...] Mais si quelqu'un de vous reste ici, expérience faite de la façon dont nous rendons la justice et dont nous administrons la cité, celui-là, nous déclarons que désormais il est vraiment d'accord avec nous pour faire ce que nous pourrions lui ordonner de faire.
   points:
-  - id: p1-l3-p1
-    sentence: "Criton 50a-54d : persuader ou obéir (ἢ πείθειν ἢ ποιεῖν ἃ ἂν κελεύῃ) Le dilemme final (54c-d) et son absence de réponse. Le discours des Lois se referme sur la formulation la plus dure du principe : si Socrate s'évade sans __les__ avoir persuadées qu'elles agissent injustement envers lui, il commettra une action ni sainte ni juste, à la fois envers lui-même, envers ses proches, envers la cité et envers les lois elles-mêmes, et s'exposera à leur **colère** ainsi qu'à celle de leurs sœurs, les ___. Le dialogue se clôt aussitôt : Criton avoue n'avoir rien à répondre (οὐκ ἔχω, 54d), et Socrate conclut qu'il faut suivre la voie que le dieu leur montre. L'absence de réponse de Criton ne marque donc pas une aporie du dialogue, mais fonctionne comme l'acceptation silencieuse de la conclusion pratique à laquelle tout le raisonnement antérieur devait conduire."
+  - id: "p1-p6-c1"
+    fragment: "1/2"
+    sentence: "« Nous qui t'avons mis au monde, nourri, instruit, nous qui vous avons, toi et tous les autres citoyens, fait bénéficier de la bonne organisation que nous étions en mesure d'assurer, nous proclamons pourtant, qu'il est possible à tout Athénien qui le souhaite, après qu'il a été mis en possession de ses droits civiques et qu'il a fait l'expérience de la vie publique et pris connaissance de nous, les Lois, de ___, à supposer que nous ne lui plaisions pas, en emportant ce qui est à lui, et aller là où il le souhaite. »"
+    answer: "quitter la cité"
+    alt: []
+  - id: "p1-p6-c2"
+    fragment: "1/2"
+    sentence: "« Nous qui t'avons mis au monde, nourri, instruit, nous qui vous avons, toi et tous les autres citoyens, fait bénéficier de la bonne organisation que nous étions en mesure d'assurer, nous proclamons pourtant, qu'il est possible à **tout Athénien qui le souhaite**, après qu'il a été mis en possession de ses droits civiques et qu'il a fait l'expérience de la vie publique et pris connaissance de nous, les Lois, ___, en emportant ce qui est à lui, et aller là où il le souhaite. »"
+    answer: "de quitter la cité, à supposer que nous ne lui plaisions pas"
+    alt: []
+  - id: "p1-p6-c3"
+    fragment: "2/2"
+    sentence: "« [...] Mais si quelqu'un de vous reste ici, ___ de la façon dont nous rendons la justice et dont nous administrons la cité, celui-là, nous déclarons que désormais il est vraiment d'accord avec nous pour faire ce que nous pourrions lui ordonner de faire. »"
+    answer: "expérience faite"
+    alt: []
+  - id: "p1-p6-c4"
+    fragment: "2/2"
+    sentence: "« [...] Mais si quelqu'un de vous reste ici, expérience faite de la façon dont nous rendons la justice et dont nous administrons la cité, celui-là, nous déclarons que désormais il est ___ pour faire ce que nous pourrions lui ordonner de faire. »"
+    answer: "vraiment d'accord avec nous"
+    alt: []
+  - id: "p1-p6-c5"
+    fragment: "2/2"
+    sentence: "« [...] Mais si quelqu'un de vous reste ici, expérience faite de la façon dont nous rendons la justice et dont nous administrons la cité, celui-là, nous déclarons que désormais ___. »"
+    answer: "il est vraiment d'accord avec nous pour faire ce que nous pourrions lui ordonner de faire"
+    alt: []
+  - id: "p1-l2-p5"
+    sentence: "Les Lois du *Criton* soulignent que Socrate aurait eu __toute liberté de__ ___ s'il les jugeait mauvaises."
+    answer: "s'exiler"
+    alt: ["partir", "quitter la cité"]
+  - id: "p1-p6-1"
+    sentence: "Un consentement donné non par une parole, mais par une **conduite**, comme rester dans une cité qu'on est libre de quitter, __s'appelle un accord__ ___."
+    answer: "tacite"
+    alt: []
+  - id: "p1-p6-e1"
+    sentence: "L'argument de la **liberté de partir** (51c-e) apporte ce que les bienfaits ne donnaient pas : __un accord__ ___."
+    answer: "libre"
+    alt: ["consenti"]
+- id: "p1-p7"
+  title: "Coupable à trois titres"
+  notes: |-
+    **Qui reste et désobéit est** {coral}**coupable à trois titres**{/coral} **: envers celles qui l'ont mis au monde, envers celles qui l'ont élevé, et envers l'accord qu'il a donné ; surtout, il n'a pas usé de l'alternative qu'on lui laissait,** {green}**convaincre ou obéir**{/green}**.**
+
+    **Pourquoi trois titres ?** Ils récapitulent les deux fondements : les deux premiers, {violet}la naissance{/violet} et {violet}l'éducation{/violet}, viennent des bienfaits {sky}(50d-51c){/sky} ; le troisième, {violet}l'accord{/violet}, vient de {sky}51c-e{/sky}. La faute est triple, et chaque titre suffirait à la constituer.
+
+    **Pourquoi insister sur l'alternative ?** C'est elle qui rend l'accord **juste**, comme l'exige {sky}49e{/sky} : les Lois ne {red}« prescrivent pas brutalement »{/red}, elles {green}laissent le choix{/green}. Un ordre qu'on ne pourrait ni discuter ni fuir serait une contrainte ; {coral}un ordre qu'on peut faire changer, dans une cité qu'on peut quitter, oblige{/coral}.
+
+    **Pourquoi « s'il arrive que nous ne nous conduisions pas comme il faut » ?** Les Lois admettent qu'elles peuvent se tromper. L'aveu est décisif : l'obligation {amber}ne suppose pas des lois parfaites{/amber}, elle suppose qu'on puisse les corriger en les persuadant.
+
+    ! Le coupable n'est pas {red}celui qui désapprouve{/red} les Lois, mais {green}celui qui ne fait ni l'un ni l'autre{/green} : ni persuader, ni obéir.
+  passage:
+    label: "51e-52a"
+    part: "L'accord"
+    text: |-
+      Et nous affirmons que, s'il n'obéit pas, il est coupable à trois titres : parce qu'il se révolte contre nous qui l'avons mis au monde, parce que nous l'avons élevé, et enfin parce que, ayant convenu de nous obéir, il ne nous obéit pas, sans même chercher à nous faire changer d'avis, s'il arrive que nous ne nous conduisions pas comme il faut, et donc que, même si nous lui proposons cette alternative au lieu de prescrire brutalement de faire ce que nous prescrivons de faire, même si nous lui laissons le choix entre les deux possibilités suivantes : nous convaincre ou nous obéir, il ne se résout ni à l'une ni à l'autre.
+  points:
+  - id: "p1-p7-c1"
+    fragment: "1/2"
+    sentence: "« Et nous affirmons que, s'il n'obéit pas, il est ___ : parce qu'il se révolte contre nous qui l'avons mis au monde, parce que nous l'avons élevé, et enfin parce que, ayant convenu de nous obéir, il ne nous obéit pas, sans même chercher à nous faire changer d'avis, s'il arrive que nous ne nous conduisions pas comme il faut, »"
+    answer: "coupable à trois titres"
+    alt: []
+  - id: "p1-p7-c2"
+    fragment: "1/2"
+    sentence: "« Et nous affirmons que, s'il n'obéit pas, il est coupable à trois titres : parce qu'il se révolte contre nous qui l'avons mis au monde, parce que nous l'avons élevé, et enfin parce que, ___, sans même chercher à nous faire changer d'avis, s'il arrive que nous ne nous conduisions pas comme il faut, »"
+    answer: "ayant convenu de nous obéir, il ne nous obéit pas"
+    alt: []
+  - id: "p1-p7-c3"
+    fragment: "2/2"
+    sentence: "« et donc que, même si nous lui proposons cette alternative au lieu de prescrire brutalement de faire ce que nous prescrivons de faire, même si nous lui laissons le choix entre les deux possibilités suivantes : ___, il ne se résout ni à l'une ni à l'autre. »"
+    answer: "nous convaincre ou nous obéir"
+    alt: []
+  - id: "p1-p7-c4"
+    fragment: "2/2"
+    sentence: "« et donc que, même si nous lui proposons cette alternative au lieu de prescrire brutalement de faire ce que nous prescrivons de faire, même si nous lui laissons le choix entre les deux possibilités suivantes : **nous convaincre ou nous obéir**, ___. »"
+    answer: "il ne se résout ni à l'une ni à l'autre"
+    alt: []
+  - id: "p1-p7-1"
+    sentence: "Des **trois titres** de culpabilité (51e), les deux premiers viennent des bienfaits des Lois, __la naissance et l'éducation__ ; le troisième vient de l'___."
+    answer: "accord"
+    alt: []
+  - id: "p1-p7-2"
+    sentence: "Les Lois du *Criton* rendent l'accord juste __en laissant le choix__ au lieu de ___."
+    answer: "prescrire brutalement"
+    alt: []
+  - id: "p1-p7-3"
+    sentence: "En 51e, les Lois admettent qu'elles peuvent __ne pas se conduire comme il faut__ : l'obligation ne suppose donc pas des lois ___."
+    answer: "parfaites"
+    alt: []
+  - id: "p1-p7-e1"
+    sentence: "La règle générale de 51e-52a s'applique à Socrate, __qui a pris cet engagement__ à un degré ___ (52a)."
+    answer: "tout particulier"
+    alt: []
+- id: "p1-p8"
+  title: "Les preuves de l'accord : une vie à Athènes"
+  notes: |-
+    **Socrate a prouvé par sa vie entière que la cité et ses lois lui plaisaient :** {coral}**il n'en est presque jamais sorti, il n'a pas cherché à connaître d'autres lois, il y a eu ses enfants**{/coral}**.**
+
+    **Pourquoi des preuves ?** L'accord tacite se déduit d'une conduite ; il faut donc montrer cette conduite. {amber}Le général devient le particulier{/amber} : de « tout Athénien » {sky}(51d){/sky}, les Lois passent à Socrate, qui a pris cet engagement {amber}« à un degré tout particulier »{/amber} {sky}(52a){/sky}.
+
+    **Pourquoi les sorties ?** Chaque exception renforce la règle : {yellow}une fois à l'Isthme{/yellow}, pour les jeux Isthmiques, l'une des quatre grandes fêtes de la Grèce, sur l'isthme de Corinthe ; {yellow}l'expédition militaire{/yellow}, c'est-à-dire un départ ordonné par la cité, non choisi. Le {sky}*Phèdre*{/sky} (230c) montre de même un Socrate qui ne sort guère des murs.
+
+    **Pourquoi les enfants ?** Avoir ses enfants dans une cité, c'est {coral}en vouloir les lois pour eux{/coral} : la décision la plus engageante d'une vie vaut consentement. Les Lois préparent ainsi leur réponse à l'argument de Criton sur les enfants {sky}(54a-b){/sky}.
+
+    ! L'accord {red}ne se mesure pas aux paroles{/red} de Socrate, qui vante volontiers d'autres constitutions {sky}(52e){/sky} : il se mesure à {green}ce qu'il a fait{/green}.
+  passage:
+    label: "52b-c"
+    part: "L'accord"
+    text: |-
+      LES LOIS : Socrate, des preuves sérieuses peuvent être invoquées qui montrent que nous te plaisions, nous et la cité. En effet, si la cité ne t'avait pas tellement plu, tu n'y serais pas resté plus longtemps que tous les autres Athéniens, sans jamais en sortir ni pour aller à une fête, sinon une fois à l'Isthme, ni pour aller dans aucun pays étranger, sauf dans le cadre d'une expédition militaire, ni pour entreprendre un voyage, comme le font les autres gens ; tu n'as même pas conçu le désir de prendre connaissance d'une autre cité et d'autres lois, pleinement satisfait que tu étais de nous et de la cité qui est la nôtre. Ta prédilection à notre égard était si grande, ton accord pour vivre dans la cité en conformité avec nous était si fort, que, entre autres choses, c'est dans cette cité que tu as fait tes enfants, prouvant par là à quel point cette cité te plaisait.
+  points:
+  - id: "p1-p8-c1"
+    fragment: "1/2"
+    sentence: "« LES LOIS : Socrate, des preuves sérieuses peuvent être invoquées qui montrent que nous te plaisions, nous et la cité. En effet, si la cité ne t'avait pas tellement plu, tu n'y serais pas resté ___, sans jamais en sortir ni pour aller à une fête, sinon une fois à l'Isthme, ni pour aller dans aucun pays étranger, sauf dans le cadre d'une expédition militaire, ni pour entreprendre un voyage, comme le font les autres gens ; »"
+    answer: "plus longtemps que tous les autres Athéniens"
+    alt: []
+  - id: "p1-p8-c2"
+    fragment: "1/2"
+    sentence: "« LES LOIS : Socrate, des preuves sérieuses peuvent être invoquées qui montrent que nous te plaisions, nous et la cité. En effet, si la cité ne t'avait pas tellement plu, tu n'y serais pas resté plus longtemps que tous les autres Athéniens, sans jamais en sortir ni pour aller à une fête, sinon une fois à l'Isthme, ni pour aller dans aucun pays étranger, ___, ni pour entreprendre un voyage, comme le font les autres gens ; »"
+    answer: "sauf dans le cadre d'une expédition militaire"
+    alt: []
+  - id: "p1-p8-c3"
+    fragment: "2/2"
+    sentence: "« tu n'as même pas conçu le désir de prendre connaissance d'___, pleinement satisfait que tu étais de nous et de la cité qui est la nôtre. Ta prédilection à notre égard était si grande, ton accord pour vivre dans la cité en conformité avec nous était si fort, que, entre autres choses, c'est dans cette cité que tu as fait tes enfants, prouvant par là à quel point cette cité te plaisait. »"
+    answer: "une autre cité et d'autres lois"
+    alt: []
+  - id: "p1-p8-c4"
+    fragment: "2/2"
+    sentence: "« tu n'as même pas conçu le désir de prendre connaissance d'une autre cité et d'autres lois, pleinement satisfait que tu étais de nous et de la cité qui est la nôtre. Ta prédilection à notre égard était si grande, ton accord pour vivre dans la cité en conformité avec nous était si fort, que, entre autres choses, c'est dans cette cité que tu as fait ___, prouvant par là à quel point cette cité te plaisait. »"
+    answer: "tes enfants"
+    alt: []
+  - id: "p1-p8-c5"
+    fragment: "2/2"
+    sentence: "« tu n'as même pas conçu le désir de prendre connaissance d'une autre cité et d'autres lois, pleinement satisfait que tu étais de nous et de la cité qui est la nôtre. Ta prédilection à notre égard était si grande, **ton accord pour vivre dans la cité** en conformité avec nous était si fort, que, entre autres choses, ___, prouvant par là à quel point cette cité te plaisait. »"
+    answer: "c'est dans cette cité que tu as fait tes enfants"
+    alt: []
+  - id: "p1-p8-1"
+    sentence: "L'**accord tacite** de Socrate se prouve __non par ses paroles, mais par sa__ ___."
+    answer: "conduite"
+    alt: ["vie"]
+  - id: "p1-p8-2"
+    sentence: "Les jeux **de l'Isthme**, __seule fête pour laquelle Socrate ait quitté Athènes__, se célébraient sur l'isthme de ___."
+    answer: "Corinthe"
+    alt: []
+  - id: "p1-p8-e1"
+    sentence: "En 52b, les Lois passent de la **preuve générale** de l'accord (51d-e) __au cas de__ ___."
+    answer: "Socrate"
+    alt: []
+- id: "p1-p9"
+  title: "L'exil refusé au procès"
+  notes: |-
+    **Au procès, Socrate pouvait proposer** {violet}**l'exil**{/violet} **comme peine de substitution ; il a déclaré** {green}**préférer la mort**{/green}**. Fuir aujourd'hui, ce serait faire** {red}**sans l'assentiment de la cité**{/red} **ce qu'il pouvait faire** {green}**avec**{/green}**, et renier ses propres paroles.**
+
+    **Pourquoi l'exil au procès ?** C'est l'argument le plus fort, parce qu'il {amber}ôte à la fuite toute excuse{/amber} : la cité offrait une issue légale. Après le verdict, l'accusé proposait lui-même une peine contre celle de l'accusation ; Socrate a écarté l'exil {sky}(*Apologie*, 37c-e){/sky}. La fuite n'est donc pas la seule voie de salut, mais {pink}la seule illégale{/pink}.
+
+    **Pourquoi « l'esclave le plus vil » ?** L'esclave fugitif {yellow}rompt l'engagement qui le lie{/yellow} : c'est l'image de qui viole un contrat. Elle annonce aussi le {yellow}déguisement{/yellow} d'esclave en fuite que Socrate devrait revêtir {sky}(53d){/sky}.
+
+    **Pourquoi « sans rougir de ces propos » ?** Le reproche est celui d'une {coral}contradiction entre les paroles et les actes{/coral} : celui qui affrontait la mort sans irritation la fuirait maintenant.
+
+    ! L'exil n'était pas interdit à Socrate : ce qui serait injuste, c'est de {red}le prendre lui-même{/red}, au lieu de {green}le recevoir de la cité{/green}.
+  passage:
+    label: "52c-d"
+    part: "L'accord"
+    text: |-
+      Il y a plus. Pendant ton procès, tu pouvais, si tu le souhaitais, proposer l'exil comme peine de substitution ; ainsi, ce que précisément aujourd'hui tu projettes de faire contre son assentiment, tu l'aurais alors fait avec l'assentiment de la cité. Mais alors tu te donnais le beau rôle de celui qui affronte la mort sans en concevoir aucune irritation, et tu déclarais préférer la mort à l'exil, tandis qu'aujourd'hui, sans rougir de ces propos et sans montrer aucune considération pour nous, les Lois, tu projettes de nous détruire, en entreprenant de faire ce que précisément ferait l'esclave le plus vil, puisque tu projettes de t'enfuir en violant les contrats et les engagements que tu as pris envers nous de vivre comme citoyen.
+  points:
+  - id: "p1-p9-c1"
+    fragment: "1/2"
+    sentence: "« Il y a plus. Pendant ton procès, tu pouvais, si tu le souhaitais, ___ ; ainsi, ce que précisément aujourd'hui tu projettes de faire contre son assentiment, tu l'aurais alors fait avec l'assentiment de la cité. »"
+    answer: "proposer l'exil comme peine de substitution"
+    alt: []
+  - id: "p1-p9-c2"
+    fragment: "1/2"
+    sentence: "« Il y a plus. Pendant ton procès, tu pouvais, si tu le souhaitais, proposer l'exil comme peine de substitution ; ainsi, ce que précisément aujourd'hui tu projettes de faire contre son assentiment, tu l'aurais alors fait ___. »"
+    answer: "avec l'assentiment de la cité"
+    alt: []
+  - id: "p1-p9-c3"
+    fragment: "2/2"
+    sentence: "« Mais alors tu te donnais le beau rôle de celui qui affronte la mort sans en concevoir aucune irritation, et ___, tandis qu'aujourd'hui, sans rougir de ces propos et sans montrer aucune considération pour nous, les Lois, tu projettes de nous détruire, en entreprenant de faire ce que précisément ferait l'esclave le plus vil, puisque tu projettes de t'enfuir en violant les contrats et les engagements que tu as pris envers nous de vivre comme citoyen. »"
+    answer: "tu déclarais préférer la mort à l'exil"
+    alt: []
+  - id: "p1-p9-c4"
+    fragment: "2/2"
+    sentence: "« Mais alors tu te donnais le beau rôle de celui qui affronte la mort sans en concevoir aucune irritation, et tu déclarais préférer la mort à l'exil, tandis qu'aujourd'hui, sans rougir de ces propos et sans montrer aucune considération pour nous, les Lois, tu projettes de nous détruire, en entreprenant de faire ___, puisque tu projettes de t'enfuir en violant les contrats et les engagements que tu as pris envers nous de vivre comme citoyen. »"
+    answer: "ce que précisément ferait l'esclave le plus vil"
+    alt: []
+  - id: "p1-p9-1"
+    sentence: "Au procès, Socrate écarte l'**exil** comme peine de substitution (*Apologie*, ___)."
+    answer: "37c-e"
+    alt: []
+  - id: "p1-p9-2"
+    sentence: "La fuite serait, selon les Lois, __une contradiction entre__ ___ et les actes de Socrate."
+    answer: "les paroles"
+    alt: []
+  - id: "p1-p9-e1"
+    sentence: "L'argument de l'**exil refusé au procès** (52c) ôte à la fuite toute excuse : __la cité offrait une issue__ ___."
+    answer: "légale"
+    alt: []
+- id: "p1-p10"
+  title: "Un accord dans les faits, soixante-dix ans pour y réfléchir"
+  notes: |-
+    **Socrate s'est engagé** {green}**« non pas en paroles, mais dans les faits »**{/green}**, et cet engagement est valide : il ne l'a pris ni** {red}**contraint**{/red}**, ni** {red}**trompé**{/red}**, ni** {red}**pressé**{/red}**, puisqu'il a eu soixante-dix ans pour y réfléchir.**
+
+    **Pourquoi faire convenir Criton ?** La prosopopée reste un dialogue : les Lois font reconnaître {amber}le fait de l'accord{/amber} avant d'en tirer la conclusion. Criton, qui voulait la fuite, accorde la prémisse décisive : {teal}« {/teal}Force est {teal}d'en convenir »{/teal}.
+
+    ? Contrat : engagement réciproque qui lie deux parties ; les Lois parlent de {blue}*sunthêkai*{/blue}, contrats, et d'{blue}*homologiai*{/blue}, accords.
+
+    **Pourquoi trois conditions ?** Ce sont les trois vices qui rendent un engagement nul : la {violet}contrainte{/violet}, la {violet}tromperie{/violet}, la {violet}précipitation{/violet}. Les écarter, c'est montrer que l'accord est {green}juste{/green} au sens de {sky}49e{/sky} : {coral}libre, informé, réfléchi{/coral}.
+
+    **Pourquoi soixante-dix ans ?** C'est l'âge de Socrate {sky}(*Apologie*, 17d){/sky} : toute sa vie compte comme réflexion. Les Lois ajoutent qu'il n'a choisi ni {yellow}Lacédémone{/yellow} ni {yellow}la Crète{/yellow}, dont il vante pourtant la constitution {sky}(52e){/sky} : {coral}son éloge en paroles ne pèse rien contre son choix dans les faits{/coral}, car {teal}« {/teal}comment {teal}une cité plairait-elle à qui n'aimerait pas ses lois ? »{/teal} {sky}(53a){/sky}.
+
+    ! L'argument ne prouve pas que {red}Socrate approuve tout{/red} dans les lois d'Athènes : il prouve qu'il {green}a consenti à vivre sous elles{/green}.
+  passage:
+    label: "52d-e"
+    part: "L'accord"
+    text: |-
+      Cela posé, réponds-nous sur ce premier point : disons-nous, oui ou non, la vérité, lorsque nous déclarons que tu t'es engagé à vivre sous notre autorité non pas en paroles, mais dans les faits ?
+
+      SOCRATE : Que répondre à cela, Criton ? Est-il possible de n'en point convenir ?
+
+      CRITON : Force est d'en convenir, Socrate.
+
+      SOCRATE : Sur ce, les Lois diraient :
+
+      LES LOIS : Dans ces conditions, tu transgresses les contrats et les engagements que tu as pris avec nous, des accords et des engagements que tu as conclus sans y avoir été contraint, sans avoir été trompé par une ruse ni avoir été forcé de prendre une décision précipitée, puisque, effectivement, tu as eu pour y réfléchir soixante-dix ans, pendant lesquels il t'était permis de t'en aller, si nous ne te plaisions pas et si nos accords ne te paraissaient pas justifiés.
+  points:
+  - id: "p1-p10-c1"
+    fragment: "1/2"
+    sentence: "« Cela posé, réponds-nous sur ce premier point : disons-nous, oui ou non, la vérité, lorsque nous déclarons que tu t'es engagé à vivre sous notre autorité ___ ? SOCRATE : Que répondre à cela, Criton ? Est-il possible de n'en point convenir ? CRITON : Force est d'en convenir, Socrate. »"
+    answer: "non pas en paroles, mais dans les faits"
+    alt: []
+  - id: "p1-p10-c2"
+    fragment: "2/2"
+    sentence: "« SOCRATE : Sur ce, les Lois diraient : LES LOIS : Dans ces conditions, tu transgresses les contrats et les engagements que tu as pris avec nous, des accords et des engagements que tu as conclus ___, sans avoir été trompé par une ruse ni avoir été forcé de prendre une décision précipitée, puisque, effectivement, tu as eu pour y réfléchir soixante-dix ans, pendant lesquels il t'était permis de t'en aller, si nous ne te plaisions pas et si nos accords ne te paraissaient pas justifiés. »"
+    answer: "sans y avoir été contraint"
+    alt: []
+  - id: "p1-p10-c3"
+    fragment: "2/2"
+    sentence: "« SOCRATE : Sur ce, les Lois diraient : LES LOIS : Dans ces conditions, tu transgresses les contrats et les engagements que tu as pris avec nous, des accords et des engagements que tu as conclus sans y avoir été contraint, ___ ni avoir été forcé de prendre une décision précipitée, puisque, effectivement, tu as eu pour y réfléchir soixante-dix ans, pendant lesquels il t'était permis de t'en aller, si nous ne te plaisions pas et si nos accords ne te paraissaient pas justifiés. »"
+    answer: "sans avoir été trompé par une ruse"
+    alt: []
+  - id: "p1-p10-c4"
+    fragment: "2/2"
+    sentence: "« SOCRATE : Sur ce, les Lois diraient : LES LOIS : Dans ces conditions, tu transgresses les contrats et les engagements que tu as pris avec nous, des accords et des engagements que tu as conclus sans y avoir été contraint, sans avoir été trompé par une ruse ni avoir été forcé de prendre une décision précipitée, puisque, effectivement, __tu as eu pour y réfléchir__ ___, pendant lesquels il t'était permis de t'en aller, si nous ne te plaisions pas et si nos accords ne te paraissaient pas justifiés. »"
+    answer: "soixante-dix ans"
+    alt: []
+  - id: "p1-l2-p3"
+    sentence: "Les Lois soulignent que Socrate, pendant **soixante-dix ans**, __n'a jamais__ ___ envers elles alors qu'il était libre de partir."
+    answer: "manifesté d'insatisfaction"
+    alt: []
+  - id: "p1-p10-1"
+    sentence: "Dans le *Criton*, les Lois parlent de **contrats** (*sunthêkai*) __et d'__ ___ (*homologiai*)."
+    answer: "accords"
+    alt: []
+  - id: "p1-p10-2"
+    sentence: "Socrate vante la constitution de Lacédémone et de la ___, __mais n'a jamais choisi d'y vivre__."
+    answer: "Crète"
+    alt: []
+  - id: "p1-p10-e1"
+    sentence: "En écartant la **contrainte**, la **tromperie** et la **précipitation** (52e), les Lois montrent que l'accord de Socrate est ___, comme l'exigeait 49e."
+    answer: "juste"
+    alt: []
+- id: "p1-p11"
+  title: "Condamné par les hommes, non par les Lois"
+  notes: |-
+    **Les Lois concluent : Socrate,** {green}**condamné injustement par les hommes, non par elles**{/green}**, ne doit rien mettre** {coral}**au-dessus de la justice**{/coral}**, ni ses enfants ni sa vie ; s'il s'évade, il rendra** {red}**l'injustice pour l'injustice**{/red}**.**
+
+    **Que s'est-il passé depuis 52e ?** Les Lois ont montré que l'évasion {pink}ne profiterait à personne{/pink} {sky}(53a-54b){/sky} : ses amis risqueraient l'exil ou la confiscation ; à {yellow}Thèbes ou à Mégare{/yellow}, cités aux bonnes lois, Socrate arriverait {red}en corrupteur des lois{/red}, et confirmerait ses juges ; en {yellow}Thessalie{/yellow}, chez les hôtes de Criton, il vivrait {yellow}déguisé, en flatteur{/yellow}, et ses discours sur la justice n'auraient plus de sens ; ses enfants, enfin, ne seraient pas mieux soignés par ses amis s'il vivait au loin que s'il mourait. Les raisons de Criton {sky}(44b-46a){/sky} sont ainsi reprises une à une.
+
+    **Pourquoi « non pas par nous, les Lois, mais par les hommes » ?** C'est la réponse définitive à l'objection de {sky}50c{/sky} : l'injustice est dans {pink}l'application{/pink}, non dans {green}la loi{/green}. Socrate subit l'injustice des juges sans que les Lois aient tort ; l'évasion, elle, frapperait les Lois, qui ne lui ont rien fait.
+
+    **Pourquoi « à l'injustice par l'injustice et au mal par le mal » ?** Les Lois reprennent le principe de {sky}49c-d{/sky} : la prosopopée {amber}se referme sur la morale qui l'avait rendue nécessaire{/amber}. Le tort tomberait sur {amber}ceux à qui l'on en doit le moins{/amber} {sky}(49e-50a){/sky} : soi-même, ses amis, sa cité, les Lois.
+
+    **Pourquoi l'Hadès ?** Les {yellow}lois de l'Hadès{/yellow}, « nos sœurs », prolongent le jugement au-delà de la mort : {coral}l'injustice se paie aussi là-bas{/coral}, comme dans les mythes du {sky}*Gorgias*{/sky} et du {sky}*Phédon*{/sky}.
+
+    ! Les Lois ne disent pas que {red}Socrate mérite sa peine{/red} : elles disent qu'{green}il la subit injustement, et qu'il doit pourtant la subir{/green}.
+  passage:
+    label: "54b-c"
+    part: "Le verdict des Lois"
+    text: |-
+      Allons, Socrate, fais-nous confiance à nous, les Lois qui t'avons élevé, ne mets ni tes enfants, ni ta vie, ni quoi que ce soit d'autre au-dessus de la justice, afin de pouvoir, à ton arrivée dans l'Hadès, alléguer tout cela pour ta défense devant ceux qui là-bas gouvernent. [...] Mais en l'état actuel des choses si tu t'en vas, tu t'en iras condamné injustement, non pas par nous, les Lois, mais par les hommes, tandis que, si tu t'évades en répondant de façon aussi répréhensible à l'injustice par l'injustice et au mal par le mal, en transgressant les engagements et les contrats que tu avais toi-même pris envers nous, et en faisant du tort à ceux à qui tu dois le moins en faire, à toi-même, à tes amis, à ta cité et à nous, tu susciteras contre toi notre courroux durant cette vie, et là-bas, les lois en vigueur dans l'Hadès et qui sont nos sœurs ne te feront pas bon accueil, en apprenant que, pour ta part, tu as entrepris de nous détruire nous aussi. Non, ne te laisse pas convaincre par Criton de faire ce qu'il propose, laisse-toi plutôt convaincre par nous.
+  points:
+  - id: "p1-p11-c1"
+    fragment: "1/3"
+    sentence: "« Allons, Socrate, fais-nous confiance à nous, les Lois qui t'avons élevé, ne mets ni tes enfants, ni ta vie, ni quoi que ce soit d'autre ___, afin de pouvoir, à ton arrivée dans l'Hadès, alléguer tout cela pour ta défense devant ceux qui là-bas gouvernent. »"
+    answer: "au-dessus de la justice"
+    alt: []
+  - id: "p1-p11-c2"
+    fragment: "1/3"
+    sentence: "« Allons, Socrate, fais-nous confiance à nous, les Lois qui t'avons élevé, ___, afin de pouvoir, à ton arrivée dans l'Hadès, alléguer tout cela pour ta défense devant ceux qui là-bas gouvernent. »"
+    answer: "ne mets ni tes enfants, ni ta vie, ni quoi que ce soit d'autre au-dessus de la justice"
+    alt: []
+  - id: "p1-p11-c3"
+    fragment: "2/3"
+    sentence: "« [...] Mais en l'état actuel des choses si tu t'en vas, tu t'en iras condamné injustement, non pas par nous, les Lois, ___, tandis que, si tu t'évades en répondant de façon aussi répréhensible à l'injustice par l'injustice et au mal par le mal, en transgressant les engagements et les contrats que tu avais toi-même pris envers nous, et en faisant du tort à ceux à qui tu dois le moins en faire, à toi-même, à tes amis, à ta cité et à nous, »"
+    answer: "mais par les hommes"
+    alt: []
+  - id: "p1-p11-c4"
+    fragment: "2/3"
+    sentence: "« [...] Mais en l'état actuel des choses si tu t'en vas, tu t'en iras ___, tandis que, si tu t'évades en répondant de façon aussi répréhensible à l'injustice par l'injustice et au mal par le mal, en transgressant les engagements et les contrats que tu avais toi-même pris envers nous, et en faisant du tort à ceux à qui tu dois le moins en faire, à toi-même, à tes amis, à ta cité et à nous, »"
+    answer: "condamné injustement, non pas par nous, les Lois, mais par les hommes"
+    alt: []
+  - id: "p1-p11-c5"
+    fragment: "2/3"
+    sentence: "« [...] Mais en l'état actuel des choses si tu t'en vas, tu t'en iras condamné injustement, non pas par nous, les Lois, mais par les hommes, tandis que, si tu t'évades en répondant de façon aussi répréhensible à l'injustice par l'injustice et ___, en transgressant les engagements et les contrats que tu avais toi-même pris envers nous, et en faisant du tort à ceux à qui tu dois le moins en faire, à toi-même, à tes amis, à ta cité et à nous, »"
+    answer: "au mal par le mal"
+    alt: []
+  - id: "p1-p11-c6"
+    fragment: "2/3"
+    sentence: "« [...] Mais en l'état actuel des choses si tu t'en vas, tu t'en iras condamné injustement, non pas par nous, les Lois, mais par les hommes, tandis que, si tu t'évades en répondant de façon aussi répréhensible ___, en transgressant les engagements et les contrats que tu avais toi-même pris envers nous, et en faisant du tort à ceux à qui tu dois le moins en faire, à toi-même, à tes amis, à ta cité et à nous, »"
+    answer: "à l'injustice par l'injustice et au mal par le mal"
+    alt: []
+  - id: "p1-p11-c7"
+    fragment: "3/3"
+    sentence: "« tu susciteras contre toi notre courroux durant cette vie, et là-bas, ___ ne te feront pas bon accueil, en apprenant que, pour ta part, tu as entrepris de nous détruire nous aussi. Non, ne te laisse pas convaincre par Criton de faire ce qu'il propose, laisse-toi plutôt convaincre par nous. »"
+    answer: "les lois en vigueur dans l'Hadès et qui sont nos sœurs"
+    alt: []
+  - id: "p1-p11-1"
+    sentence: "À Thèbes ou à Mégare, Socrate évadé __passerait pour un__ ___ des lois, et confirmerait ses juges."
+    answer: "corrupteur"
+    alt: []
+  - id: "p1-l3-p1"
+    sentence: "En s'évadant, Socrate __s'exposerait au courroux des Lois et de leurs sœurs__, les ___."
     answer: "lois de l'Hadès"
     alt: []
-  - id: p1-l3-p2
-    sentence: "Pour établir l'obligation de Socrate envers elles, les Lois personnifiées __s'appuient sur deux arguments :__ ___ tacite de vivre à Athènes, et les **bienfaits** qu'il a reçus d'elles"
+  - id: "p1-p11-2"
+    sentence: "Les raisons de **Criton** (44b-46a) sont reprises une à une par les Lois en ___, __qui montrent que l'évasion ne profiterait à personne__."
+    answer: "53a-54b"
+    alt: []
+  - id: "p1-p11-e1"
+    sentence: "La prosopopée se referme sur le principe de ___ : __ne pas répondre à l'injustice par l'injustice__."
+    answer: "49c-d"
+    alt: []
+- id: "p1-p12"
+  title: "Les Corybantes : Criton n'a rien à dire"
+  notes: |-
+    **Socrate n'entend plus que la voix des Lois, comme les** {yellow}**Corybantes**{/yellow} **entendent la flûte ; Criton** {green}**n'a rien à dire**{/green}**, et Socrate restera,** {coral}**puisque c'est de ce côté que conduit le dieu**{/coral}**.**
+
+    **Pourquoi les Corybantes ?** Les {yellow}Corybantes{/yellow}, prêtres de Cybèle, entraient en transe au son de l'{blue}*aulos*{/blue}, sorte de hautbois, et croyaient l'entendre encore ensuite. L'image dit {amber}la force{/amber} du discours : il occupe tout l'esprit. Mais elle avoue aussi qu'il ne s'agit {pink}pas d'une démonstration{/pink} au sens strict : c'est ce que Socrate {amber}« croit entendre »{/amber}, « pour autant [qu'il] en puisse juger ».
+
+    **Pourquoi Criton n'a-t-il rien à dire ?** Son silence {red}ne marque pas une aporie{/red} : il {green}accepte la conclusion pratique{/green} à laquelle tout le raisonnement devait conduire. Socrate lui a pourtant offert la parole ({teal}« {/teal}si tu t'imagines pouvoir prendre l'avantage, {teal}parle »{/teal}) : l'examen reste ouvert jusqu'au bout.
+
+    **Pourquoi « le dieu » ?** Le dialogue s'achève comme il a commencé, par un signe divin, le songe de Socrate {sky}(44a-b){/sky} : la décision rationnelle et l'obéissance au dieu {coral}vont dans le même sens{/coral}, comme dans l'{sky}*Apologie*{/sky}.
+
+    ! La fin {red}ne remet pas la décision aux Lois{/red} : c'est Socrate qui juge que leur discours l'emporte ; elles ont {green}instruit{/green} sa décision, sans s'y substituer.
+  passage:
+    label: "54d-e"
+    part: "Le verdict des Lois"
+    text: |-
+      SOCRATE : Voilà, sache-le bien, mon cher ami Criton, ce que moi je crois entendre, à l'instar des Corybantes qui croient entendre des auloí ; et, en moi, le son de ces paroles bourdonne et m'empêche d'en entendre d'autres. Sache-le bien toutefois, pour autant que j'en puisse juger, tout ce que tu pourras alléguer là-contre sera peine perdue. Pourtant, si tu t'imagines pouvoir prendre l'avantage, parle.
+
+      CRITON : Non, Socrate, je n'ai rien à dire.
+
+      SOCRATE : Qu'il en soit ainsi, Criton, et faisons comme je dis, puisque c'est de ce côté-là que nous conduit le dieu.
+  points:
+  - id: "p1-p12-c1"
+    fragment: "1/2"
+    sentence: "« SOCRATE : Voilà, sache-le bien, mon cher ami Criton, ce que moi je crois entendre, à l'instar des ___ qui croient entendre des auloí ; et, en moi, le son de ces paroles bourdonne et m'empêche d'en entendre d'autres. Sache-le bien toutefois, pour autant que j'en puisse juger, tout ce que tu pourras alléguer là-contre sera peine perdue. Pourtant, si tu t'imagines pouvoir prendre l'avantage, parle. »"
+    answer: "Corybantes"
+    alt: []
+  - id: "p1-p12-c2"
+    fragment: "1/2"
+    sentence: "« SOCRATE : Voilà, sache-le bien, mon cher ami Criton, ce que moi je crois entendre, ___ ; et, en moi, le son de ces paroles bourdonne et m'empêche d'en entendre d'autres. Sache-le bien toutefois, pour autant que j'en puisse juger, tout ce que tu pourras alléguer là-contre sera peine perdue. Pourtant, si tu t'imagines pouvoir prendre l'avantage, parle. »"
+    answer: "à l'instar des Corybantes qui croient entendre des auloí"
+    alt: []
+  - id: "p1-p12-c3"
+    fragment: "2/2"
+    sentence: "« CRITON : Non, Socrate, ___. SOCRATE : Qu'il en soit ainsi, Criton, et faisons comme je dis, puisque c'est de ce côté-là que nous conduit le dieu. »"
+    answer: "je n'ai rien à dire"
+    alt: []
+  - id: "p1-p12-c4"
+    fragment: "2/2"
+    sentence: "« CRITON : Non, Socrate, je n'ai rien à dire. SOCRATE : Qu'il en soit ainsi, Criton, et faisons comme je dis, puisque ___. »"
+    answer: "c'est de ce côté-là que nous conduit le dieu"
+    alt: []
+  - id: "p1-p12-1"
+    sentence: "Les **Corybantes**, auxquels Socrate se compare à la fin du *Criton*, __étaient les prêtres de__ ___."
+    answer: "Cybèle"
+    alt: []
+  - id: "p1-p12-2"
+    sentence: "Le silence de **Criton** à la fin du dialogue __ne marque pas une__ ___ : il accepte la conclusion pratique."
+    answer: "aporie"
+    alt: []
+  - id: "p1-p12-e1"
+    sentence: "Le *Criton* s'achève, comme il a commencé avec le ___ de Socrate, __sur un signe divin__."
+    answer: "songe"
+    alt: []
+- id: "p1-l3"
+  title: "Les fondements de l'obligation politique"
+  notes: |-
+    **Les Lois fondent l'obligation de Socrate sur** {amber}**deux arguments**{/amber} **:** {violet}**les bienfaits**{/violet} **reçus d'elles (naissance, éducation, cadre de toute une vie) et** {violet}**l'accord**{/violet} **tacite de vivre à Athènes ; cette obligation est** {green}**plus forte encore que celle qu'on a envers ses parents**{/green}**.**
+
+    **Ce que la prosopopée démontre.** Elle tient la promesse de {sky}49e{/sky} : l'évasion violerait un accord, et un accord {green}juste{/green}, parce que {coral}libre, informé, réfléchi{/coral} {sky}(51c-52e){/sky}, et parce que la cité laisse toujours la voie de la {green}persuasion{/green} {sky}(51b-52a){/sky}. Elle montre aussi que fuir serait {red}rendre l'injustice pour l'injustice{/red} {sky}(54c){/sky}, ce qu'interdisait {sky}49c-d{/sky}.
+
+    **Ce qu'elle laisse sans preuve.** Les deux fondements n'ont pas la même force. L'argument des {violet}bienfaits{/violet} vaut pour tout Athénien, mais il fait du citoyen un {pink}« rejeton » et un « esclave »{/pink}, et ne dit pas pourquoi une dette autoriserait la cité à condamner injustement. L'argument de {violet}l'accord{/violet} suppose qu'on {amber}pouvait partir{/amber} : il vaut pour {yellow}Socrate{/yellow}, qui a eu soixante-dix ans et l'exil à portée, moins pour qui n'a ni biens ni ailleurs.
+
+    **Qui tranche ?** Faute de trouver, en matière de juste et d'injuste, un expert comparable au {yellow}médecin{/yellow} pour le corps {sky}(47a-48a){/sky}, Socrate doit finalement {coral}trancher seul{/coral} : la prosopopée a servi à {green}instruire{/green} sa décision, non à {red}s'y substituer{/red}.
+
+    ! Le *Criton* ne prône pas {red}l'obéissance à tout ordre{/red} : il interdit de {green}se soustraire à la peine{/green} sans avoir persuadé.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "p1-l3-p2"
+    sentence: "Pour établir l'obligation de Socrate envers elles, __les Lois s'appuient sur deux arguments :__ ___ tacite de vivre à Athènes, et les **bienfaits** reçus d'elles."
     answer: "l'accord"
     alt: []
   - id: "p1-l3-p2b"
-    sentence: "Pour établir l'obligation de Socrate envers elles, __les Lois personnifiées s'appuient sur deux arguments : **l'accord** ___ de vivre à Athènes__, et les **bienfaits** qu'il a reçus d'elles"
+    sentence: "Pour établir l'obligation de Socrate envers elles, __les Lois s'appuient sur deux arguments : **l'accord** ___ de vivre à Athènes__, et les **bienfaits** reçus d'elles."
     answer: "tacite"
     alt: []
-  - id: p1-l3-p3
-    sentence: "Pour établir l'obligation de Socrate envers elles, les Lois personnifiées s'appuient sur **deux arguments** : __l'accord tacite de vivre à Athènes, et__ ___ qu'il a reçus d'elles"
+  - id: "p1-l3-p3"
+    sentence: "Pour établir l'obligation de Socrate envers elles, les Lois s'appuient sur **deux arguments** : __l'accord tacite de vivre à Athènes, et__ ___ reçus d'elles."
     answer: "les bienfaits"
     alt: []
-  - id: p1-l3-p4
-    sentence: "Selon les Lois personnifiées du Criton, l'**obligation de Socrate** envers elles est __plus forte encore que celle qu'il a envers__ ___"
+  - id: "p1-l3-p4"
+    sentence: "Selon les Lois du *Criton*, l'**obligation de Socrate** envers elles est __plus forte encore que celle qu'il a envers__ ___."
     answer: "ses parents"
     alt: []
-  - id: p1-l3-p5
-    sentence: "La conclusion des Lois personnifiées (obéir à la cité en toutes choses) semble contredire la promesse faite dans l'Apologie de désobéir au tribunal ; __c'est__ ___ qui, le premier, a relevé cette **tension**"
+  - id: "p1-l3-n1"
+    sentence: "L'argument de l'**accord** suppose __qu'on__ ___ : il vaut pour Socrate plus que pour qui n'a ni biens ni ailleurs."
+    answer: "pouvait partir"
+    alt: []
+  - id: "p1-l3-p6"
+    sentence: "Dans le *Criton*, faute de trouver un **expert comparable au médecin** pour juger du bien et du mal, __Socrate doit finalement__ ___."
+    answer: "trancher seul"
+    alt: []
+- id: "p1-o2"
+  title: "L'Apologie, Locke, Rousseau, Hume : obéir et consentir"
+  notes: |-
+    **La conclusion des Lois semble contredire l'**{sky}*Apologie*{/sky}**, où Socrate promettait de** {red}**désobéir**{/red} **si on lui interdisait de philosopher ; elle a aussi fondé l'idée d'un** {violet}**consentement tacite**{/violet} **par la résidence, que** {sky}Locke{/sky} **et** {sky}Rousseau{/sky} **reprennent et que** {sky}Hume{/sky} **critique.**
+
+    **La tension avec l'**{sky}*Apologie*{/sky}**.** Au tribunal, Socrate déclare : {teal}« {/teal}j'obéirai {teal}au dieu plutôt qu'à vous{/teal} ; jusqu'à mon dernier souffle et tant que j'en serai capable, {teal}je continuerai de philosopher »{/teal} {sky}(*Apologie*, 29d){/sky}. C'est {sky}**Grote**{/sky}, historien du XIXe siècle, qui le premier a relevé cette tension entre les deux dialogues. Elle se réduit si l'on distingue {pink}désobéir à un ordre injuste{/pink} et {green}se soustraire à la peine{/green}. Sous les Trente, Socrate a refusé d'aller chercher {yellow}Léon de Salamine{/yellow} pour qu'on le mette à mort, faisant voir {teal}« {/teal}non en paroles, mais en actes, [...] que {teal}ma préoccupation première était de ne commettre aucun acte injuste ou impie »{/teal} {sky}(*Apologie*, 32c-d){/sky} ; il n'a pas fui pour autant. L'alternative {green}« persuader ou obéir »{/green} laisse place à ce refus, pourvu qu'on en réponde devant la cité.
+
+    **Le consentement par la résidence.** {sky}Locke{/sky} : tout homme qui possède ou qui jouit d'une partie des domaines d'un gouvernement {teal}« {/teal}donne par là son {teal}consentement tacite{/teal}, et il est tenu d'{teal}obéir aux lois de ce gouvernement{/teal}, tant que dure cette {teal}jouissance »{/teal} [doth thereby give his tacit Consent, and is as far forth obliged to Obedience to the Laws of that Government, during such Enjoyment], ne serait-ce qu'en voyageant librement sur la grand-route {sky}(*Second Traité*, §119){/sky}. {sky}Rousseau{/sky} : {teal}« {/teal}Quand l'État est institué, {teal}le consentement est dans la résidence{/teal} ; habiter le territoire, {teal}c'est se soumettre à la souveraineté »{/teal} {sky}(*Du contrat social*, IV, 2){/sky}.
+
+    **L'objection de Hume.** Le consentement par la résidence suppose qu'on {amber}pouvait partir{/amber}. {teal}« {/teal}Peut-on dire sérieusement qu'{teal}un pauvre paysan ou artisan a le libre choix de quitter son pays{/teal}, quand il ne connaît ni langue ni mœurs étrangères, et vit au jour le jour du maigre salaire qu'il gagne ?{teal} »{/teal} Autant dire qu'{teal}« {/teal}un homme, {teal}en restant sur un navire{/teal}, consent librement à l'autorité du capitaine, bien qu'{teal}on l'y ait porté pendant son sommeil »{/teal} [Can we seriously say, that a poor peasant or artizan has a free choice to leave his country ; carried on board while asleep] {sky}(Hume, « Du contrat originel », traduction faite pour le cours){/sky}. L'objection porte moins contre Socrate, qui avait de quoi partir et l'exil à portée, que contre l'extension de son cas à tous.
+
+    ! Le *Criton* ne fonde pas l'obligation sur {red}le seul consentement{/red}, comme Locke : {green}les bienfaits{/green} et {green}la piété envers la patrie{/green} y pèsent autant.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "p1-l3-p5"
+    sentence: "La conclusion des Lois du *Criton* (obéir à la cité) semble contredire la promesse faite dans l'*Apologie* de désobéir au tribunal ; __c'est__ ___ qui, le premier, a relevé cette **tension**."
     answer: "Grote"
     alt: []
-  - id: p1-l3-p6
-    sentence: "Dans le Criton, faute de trouver un **expert comparable au médecin** pour juger du bien et du mal, __Socrate doit finalement__ ___"
-    answer: "trancher seul"
+  - id: "p1-o2-1"
+    sentence: "*Apologie*, 29d : « j'obéirai ___ ; jusqu'à mon dernier souffle et tant que j'en serai capable, je continuerai de philosopher »"
+    answer: "au dieu plutôt qu'à vous"
+    alt: []
+  - id: "p1-o2-2"
+    sentence: "*Apologie*, 29d : « j'obéirai au dieu plutôt qu'à vous ; jusqu'à mon dernier souffle et tant que j'en serai capable, ___ »"
+    answer: "je continuerai de philosopher"
+    alt: []
+  - id: "p1-o2-3"
+    sentence: "*Apologie*, ___ : « j'obéirai au dieu plutôt qu'à vous ; jusqu'à mon dernier souffle et tant que j'en serai capable, je continuerai de philosopher »"
+    answer: "29d"
+    alt: []
+  - id: "p1-o2-4"
+    sentence: "La tension entre l'*Apologie* et le *Criton* se réduit si l'on distingue **désobéir à un ordre injuste** __et se soustraire à la__ ___."
+    answer: "peine"
+    alt: []
+  - id: "p1-o2-5"
+    sentence: "Sous les Trente, Socrate refusa d'aller chercher ___ __de Salamine__ pour qu'on le mette à mort (*Apologie*, 32c-d)."
+    answer: "Léon"
+    alt: []
+  - id: "p1-o2-6"
+    sentence: "Chez **Locke**, jouir d'une partie des domaines d'un gouvernement, __ne serait-ce qu'en voyageant sur la grand-route__, c'est donner son ___."
+    answer: "consentement tacite"
+    alt: []
+  - id: "p1-o2-7"
+    sentence: "Le consentement tacite par la jouissance d'un territoire est exposé dans le *Second Traité* de Locke, au ___."
+    answer: "§119"
+    alt: []
+  - id: "p1-o2-8"
+    sentence: "*Du contrat social*, IV, 2 : « Quand l'État est institué, ___ ; habiter le territoire, c'est se soumettre à la souveraineté »"
+    answer: "le consentement est dans la résidence"
+    alt: []
+  - id: "p1-o2-9"
+    sentence: "*Du contrat social*, IV, 2 : « Quand l'État est institué, le consentement est dans la résidence ; habiter le territoire, ___ »"
+    answer: "c'est se soumettre à la souveraineté"
+    alt: []
+  - id: "p1-o2-10"
+    sentence: "*Du contrat social*, ___ : « Quand l'État est institué, le consentement est dans la résidence ; habiter le territoire, c'est se soumettre à la souveraineté »"
+    answer: "IV, 2"
+    alt: []
+  - id: "p1-o2-11"
+    sentence: "Contre le consentement par la résidence, **Hume** demande si __un pauvre paysan ou artisan a__ ___."
+    answer: "le libre choix de quitter son pays"
+    alt: []
+  - id: "p1-o2-12"
+    sentence: "Pour **Hume**, celui qui reste dans son pays ressemble à __un homme qui reste sur un navire__ où on l'a porté ___."
+    answer: "pendant son sommeil"
     alt: []

@@ -164,7 +164,8 @@ pas seulement Glossaire et Repérage.
 - Dialogues (2026-12-04) : dans tout texte cité de Platon ou de Plotin
   (`passage.text`) qui prend la forme d'un dialogue, chaque réplique, ouverte
   par son tiret, commence à la ligne (une ligne vide avant elle). Les tirets
-  d'incise restent dans la phrase.
+  d'incise restent dans la phrase. Quand l'édition nomme le personnage, son
+  nom en capitales est suivi de deux-points (« SOCRATE : … », 2026-12-05).
 - Unité-œuvre (se repérer dans une œuvre entière : où se trouve chaque idée,
   fil rouge, relations entre chapitres) : localiser, associer, remettre dans
   l'ordre ; format et consignes dans `content/oeuvres.md`. On n'y écrit que
