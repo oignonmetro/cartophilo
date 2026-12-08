@@ -1,7 +1,11 @@
-# Unité de texte (voir content/textes.md) : Plotin, traité 45 (III, 7), Sur l'éternité et le temps,
-# chapitre 11, traduction GF (éd. L. Brisson et J.-F. Pradeau). Découpage seul :
-# rappels et cartes à écrire. Les numéros de ligne sont estimés d'après les
-# repères de cinq en cinq de la GF.
+# Unité de texte (voir content/textes.md) : Plotin, traité 45 (III, 7), L'éternité et le temps,
+# chapitre 11, traduction GF (dir. L. Brisson et J.-F. Pradeau). Remplie le 2026-12-07,
+# niveau approfondi : rappels écrits d'après la notice, le plan détaillé et les notes
+# 364-419 de la GF, recoupés sur les chapitres 3 à 7, 12 et 13 du traité et sur les
+# renvois de la GF (traités 6, 10, 27, 36, 50 ; Aristote, Physique IV, 11 et 14,
+# Œuvres complètes, Flammarion). Repères de lignes d'après les marques [5], [10]...
+# de la GF ; mouvements d'après son plan détaillé. Citations : 2026-12-08, part mesurée 33 %
+# après réduction vers le taux de base (voir couverture.mjs).
 
 id: "t45c11"
 title: "La naissance du temps (45 [III, 7], 11)"
@@ -9,167 +13,1399 @@ subtitle: "Traité 45 (*Sur l'éternité et le temps*), chap. 11"
 group: "Traité 45 (III, 7) : Sur l'éternité et le temps"
 icon: "page"
 color: "coral"
-depth: "normale"
+depth: "approfondie"
 lessons:
+- id: "t45c11-i1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le chapitre 11 est l'exposé positif du** {sky}**traité 45 (III, 7)**{/sky}, {sky}***L'éternité et le temps***{/sky} **(268) : après avoir écarté toutes les définitions anciennes, Plotin y dit** {amber}**d'où vient le temps et ce qu'il est**{/amber}**,** {coral}**la vie de l'âme**{/coral}**.**
+
+    **Pourquoi ce chapitre vient-il si tard ?** Le traité suit {amber}l'ordre de la réalité elle-même{/amber} : d'abord l'{violet}éternité{/violet} (chap. 2 à 6), puis le {violet}temps{/violet} (chap. 7 à 13), qui en est l'image, donc une réalité {pink}dérivée et affaiblie{/pink}. L'éternité y a reçu ses définitions : {teal}« {/teal}une vie {teal}qui demeure dans l'identité parce que le tout lui est toujours présent »{/teal} (chap. 3, 16-17), {teal}« {/teal}une vie {teal}d'emblée illimitée »{/teal} (chap. 5, 26). Puis le chapitre 7 a fixé la route : {teal}« {/teal}il nous faut donc {teal}descendre de l'éternité pour aller vers le temps »{/teal}, {teal}« {/teal}sans descendre jusqu'au fond et {teal}en nous arrêtant là où le temps est descendu »{/teal}. Avant de la prendre, les chapitres 8 à 10 ont passé en revue les définitions des anciens, rangées en trois groupes : le temps serait {red}le mouvement{/red}, {red}ce qui est mû{/red} (la sphère du ciel), ou {red}quelque chose du mouvement{/red} ({sky}stoïciens{/sky} : son intervalle ; {sky}Aristote{/sky} : son nombre ou sa mesure ; {sky}Épicure{/sky} : ce qui l'accompagne). Toutes ont le même défaut : elles cherchent le temps {red}dans le mouvement sensible{/red} et __n'en disent qu'un accident__ (le mouvement peut cesser sans que le temps cesse ; être mesuré lui arrive, mais n'est pas ce qu'il est).
+
+    **Le chapitre 11 prend donc la route du chapitre 7** : {coral}il part de l'éternité et descend avec l'âme{/coral}. Les chapitres 12 et 13 en tireront les conséquences : si l'âme revenait à l'unité, le temps cesserait ; le ciel {green}rend visible et mesure{/green} le temps, il {red}ne le produit pas{/red} ; le temps est dans toute âme.
+
+    **Les lignes 1-11 posent la méthode, les lignes 12-27 racontent la chute du temps, les lignes 27-35 en tirent la temporalité du monde, les lignes 35-45 la déduisent et définissent le temps, les lignes 45-62 le comparent à l'éternité.**
+
+    | Lieu | Ce qui s'y joue |
+    | 11, 1-11 | Pour savoir ce qu'est le temps, il faut partir de l'**éternité**, où il n'était pas, et l'engendrer par la pensée, puisque nul témoin n'a vu sa naissance. |
+    | 11, 12-27 | Le temps naît quand une puissance de l'âme, **affairée**, veut plus que le présent et refuse le tout d'un bloc : comme une semence qui se déploie, elle s'affaiblit en s'étendant. |
+    | 11, 27-35 | En produisant le monde, l'âme **se temporalise** d'abord elle-même ; le monde, qui n'a d'autre lieu qu'elle, se meut ensuite dans son temps. |
+    | 11, 35-45 | Ses activités se succédant, la vie de l'âme devient autre, et cette **altérité** implique le temps : le temps est la vie de l'âme qui passe d'un état à un autre. |
+    | 11, 45-59 | Image de l'éternité, le temps est une **autre vie**, l'envers de la première trait pour trait, qui l'imite pourtant en acquérant sans cesse. |
+    | 11, 59-62 | Le temps est **dans l'âme** comme l'éternité est dans l'être : ni hors d'elle, ni un accompagnement de son mouvement. |
+
+    ! Les deux parties du traité ne se lisent pas séparément : la définition du temps se calque sur celle de l'éternité (une {violet}vie{/violet} dans les deux cas), et chacun de ses traits est l'envers d'un trait de l'éternité.
+  tables:
+  - table: lieu-ce-qui-s-y-joue
+    exercises:
+    - {kind: order, column: Lieu}
+    - {kind: bank, column: Lieu}
+    - {kind: cell, column: Lieu, row: "11, 35-45"}
+  passage:
+    label: "Introduction"
+  points:
+  - id: "t45c11-i1-1"
+    sentence: "Le traité 45 (III, 7), *L'éternité et le temps*, examine d'abord ___ (chap. 2 à 6), __puis le temps (chap. 7 à 13), réalité dérivée__."
+    answer: "l'éternité"
+    alt: ["éternité"]
+  - id: "t45c11-i1-2"
+    sentence: "Le traité 45 étudie l'éternité avant le temps parce qu'il suit __l'ordre de la ___ elle-même__ : le temps n'est qu'une image."
+    answer: "réalité"
+    alt: []
+  - id: "t45c11-i1-3"
+    sentence: "Au chapitre 3 du traité 45, l'**éternité** est « une vie qui demeure dans l'identité parce que ___ »."
+    answer: "le tout lui est toujours présent"
+    alt: []
+  - id: "t45c11-i1-4"
+    sentence: "Au chapitre 5 du traité 45, l'**éternité** est « une vie d'emblée ___ »."
+    answer: "illimitée"
+    alt: []
+  - id: "t45c11-i1-5"
+    sentence: "Pour chercher ce qu'est le temps, dit le chapitre 7 du traité 45, « il nous faut donc ___ de l'éternité pour aller vers le temps »."
+    answer: "descendre"
+    alt: []
+  - id: "t45c11-i1-6"
+    sentence: "Le chapitre 7 du traité 45 range les définitions du temps en trois groupes : __le mouvement, ce qui est mû, et__ ___."
+    answer: "quelque chose qui se rattache au mouvement"
+    alt: ["quelque chose du mouvement"]
+  - id: "t45c11-i1-7"
+    sentence: "Dans le traité 45, la définition du temps comme **intervalle du mouvement** est celle des ___."
+    answer: "stoïciens"
+    alt: []
+  - id: "t45c11-i1-8"
+    sentence: "Dans le traité 45, la définition du temps comme **nombre** ou **mesure du mouvement** est celle d'___."
+    answer: "Aristote"
+    alt: []
+  - id: "t45c11-i1-9"
+    sentence: "Dans le traité 45, la définition du temps comme **accompagnement du mouvement** est celle d'___."
+    answer: "Épicure"
+    alt: ["Epicure", "épicuriens"]
+  - id: "t45c11-i1-10"
+    sentence: "Toutes les définitions anciennes du temps le cherchent dans le **mouvement** ___, __et n'en disent qu'un accident__."
+    answer: "sensible"
+    alt: []
+  - id: "t45c11-i1-10b"
+    sentence: "__Toutes les définitions anciennes du temps le cherchent dans le **mouvement sensible**, et n'en disent qu'un__ ___ : le mouvement peut cesser sans que le temps cesse."
+    answer: "accident"
+    alt: []
+  - id: "t45c11-i1-11"
+    sentence: "« Image de l'éternité » : la définition du temps que le traité 45 commente vient du *___* de Platon (37d)."
+    answer: "Timée"
+    alt: []
+  - id: "t45c11-i1-e1"
+    sentence: "Après le chapitre 11, les chapitres 12 et 13 du traité 45 montrent que __le ciel ne produit pas le temps__ : il le ___ et le mesure."
+    answer: "rend visible"
+    alt: ["manifeste"]
+- id: "t45c11-i2"
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **Le texte se demande** {amber}**ce qu'est le temps, s'il n'est rien du mouvement des corps**{/amber}**, et comment il peut naître de l'éternité, qui ne connaît ni avant ni après.** De fait, le temps ne semble se montrer que dans ce qui bouge : {yellow}la course du soleil, l'aiguille, le sable du sablier{/yellow}, et tous les prédécesseurs de Plotin l'ont défini à partir du mouvement. Mais le traité a montré que {coral}le mouvement peut s'arrêter sans que le temps s'arrête{/coral} : il faut chercher ailleurs.
+
+    {coral}**Le temps est la vie de l'âme qui passe d'un état à un autre, née du désir d'une puissance de l'âme qui n'a pas voulu posséder le tout d'un bloc.**{/coral} Il n'est {red}ni dans les corps{/red} {red}ni hors de l'âme{/red} : il est {green}la manière dont l'âme vit quand elle a quitté l'éternité{/green}, et le monde se meut en lui parce qu'il se meut en elle.
+
+    __Dès lors, comment ce qui ne connaît ni avant ni après peut-il donner naissance au temps, et comment un temps né d'un refus de l'éternité peut-il en être l'image ?__
+
+    | Difficulté | Où elle se trouve | Réponse du texte |
+    | raconter la naissance de ce qui fonde tout « avant » | 11, 4-14 | un récit engendré par la pensée, une prosopopée : l'ordre de dépendance, non une histoire |
+    | qui produit le temps : la Nature, nos âmes, « nous » ? | 11, 15-22 | une puissance de l'âme principielle, qui devient âme du monde |
+    | un temps né d'une chute, qui imite pourtant l'éternité | 11, 17-20 et 56-59 | il en diffère en tout, mais l'imite en acquérant sans cesse |
+    | le temps, une vie : n'est-ce pas le confondre avec ce qui est dans le temps ? | 11, 43-62 | la vie de l'âme, non un cadre : en elle comme l'éternité dans l'être |
+
+    **Qu'est-ce qui se joue dans cette question ?** Une rupture : Plotin est le premier à rapporter {amber}l'essence du temps à l'âme{/amber}, sans aucune référence au mouvement physique, ce que la notice de la GF appelle une {violet}« psychologisation »{/violet} du temps. Et un renversement : on mesure d'ordinaire la vie par le temps (une vie courte, une vie longue) ; ici {coral}c'est la vie qui définit le temps{/coral}, et l'éternité elle-même est une vie.
+
+    ! « Psychologisation » ne veut pas dire {red}subjectivité humaine{/red} : l'âme dont le temps est la vie est {green}d'abord l'âme du monde{/green}, et le temps n'est en chacune de nos âmes que parce qu'elles sont une avec elle (chap. 13, 66-69).
+  tables:
+  - table: difficulte-ou-elle-se-trouve-reponse-du-texte
+    exercises:
+    - {kind: bank, column: Réponse du texte}
+  passage:
+    label: "Introduction"
+  points:
+  - id: "t45c11-i2-1"
+    sentence: "Le chapitre 11 du traité 45 cherche ce qu'est le temps, __s'il n'est rien du__ ___ __des corps__."
+    answer: "mouvement"
+    alt: []
+  - id: "t45c11-i2-2"
+    sentence: "Pour Plotin, le **temps** est la ___ de l'âme, __qui passe d'un état à un autre__."
+    answer: "vie"
+    alt: []
+  - id: "t45c11-i2-3"
+    sentence: "Le temps naît d'une **puissance de l'âme** __qui n'a pas voulu posséder le tout__ ___."
+    answer: "d'un bloc"
+    alt: []
+  - id: "t45c11-i2-4"
+    sentence: "Le temps n'est ni dans les corps ni ___ : __il est la manière dont l'âme vit quand elle a quitté l'éternité__."
+    answer: "hors de l'âme"
+    alt: []
+  - id: "t45c11-i2-5"
+    sentence: "**Problème** du chapitre 11 : __comment un temps né d'un__ ___ __de l'éternité peut-il en être l'image ?__"
+    answer: "refus"
+    alt: []
+  - id: "t45c11-i2-6"
+    sentence: "La notice de la GF appelle **« ___ » du temps** __le geste de Plotin : rapporter l'essence du temps à l'âme__, sans référence au mouvement physique."
+    answer: "psychologisation"
+    alt: []
+  - id: "t45c11-i2-7"
+    sentence: "Dans le traité 45, l'âme dont le temps est la vie est d'abord ___, __non la conscience de chacun__."
+    answer: "l'âme du monde"
+    alt: ["âme du monde"]
+  - id: "t45c11-i2-e1"
+    sentence: "Le traité 45 fait de **la vie** __le terme commun de l'éternité et du temps__ : l'éternité est la vie de l'___, le temps celle de l'âme."
+    answer: "Intellect"
+    alt: ["être", "intelligible"]
 - id: "t45c11-p1"
   title: "La vie inébranlable de l'éternité"
-  notes: ""
+  notes: |-
+    **Pour comprendre le temps, il faut d'abord** {amber}**remonter à l'éternité**{/amber}**, dont la phrase rassemble toutes les définitions :** {coral}**une vie inébranlable, tout entière ensemble, d'emblée illimitée, en repos dans l'Un et tournée vers lui**{/coral}**.**
+
+    **Pourquoi ouvrir le chapitre du temps sur l'éternité ?** C'est la méthode annoncée au chapitre 7 (descendre de l'éternité vers le temps), et la leçon de l'échec des chapitres 8 à 10 : ceux qui sont partis du mouvement sensible ont manqué le temps ; puisqu'il est une {violet}image{/violet}, on ne le comprend qu'à partir de son {violet}modèle{/violet}. La phrase fournit surtout {amber}la liste dont le temps sera l'envers{/amber} : aux lignes 49-56, chacun de ses traits niera un trait d'ici (« inébranlable » deviendra « ce qui ne demeure pas dans l'identité », « tout entière ensemble » deviendra « parties par parties », « d'emblée illimitée » deviendra « sans limites vers le moment ultérieur »).
+
+    **Pourquoi « donc » ?** Le chapitre 10 vient de conclure qu'il est inutile d'examiner d'autres définitions par le mouvement. {coral}Puisqu'on ne trouve pas le temps en bas, il faut partir d'en haut.{/coral} « Nous-mêmes » marque le changement de régime : après la revue des anciens, Plotin parle en son nom ; et il peut remonter parce que {amber}nous avons part à l'éternité{/amber} (chap. 7, 1-5).
+
+    ? Éternité (*aiôn*) : non pas un temps sans fin, mais une vie qui possède tout à la fois, sans passé ni avenir. Plotin tire le mot de {teal}« ce qui est toujours »{/teal} (*aei ôn*, chap. 4, 42-43).
+
+    **Pourquoi « inébranlable » ?** Le mot ({blue}*atremês*{/blue}) reprend le chapitre 5 : {teal}« {/teal}l'être, {teal}inébranlable et identique à lui-même »{/teal}. {coral}Rien ne peut l'ébranler{/coral}, ni du dehors, puisqu'il n'y a rien hors du tout, ni du dedans, puisqu'il ne lui manque rien qui le pousserait à changer.
+
+    **Pourquoi « tout entière ensemble » ?** Ce qui fait l'éternité, ce n'est pas de durer, c'est que {green}toutes ses déterminations sont présentes à la fois{/green} : {yellow}un paysage vu d'un seul regard, au lieu d'être parcouru pas à pas{/yellow}.
+
+    **Pourquoi « d'emblée illimitée » ?** {violet}Illimité{/violet} ne veut pas dire {red}étendu sans fin{/red} : {teal}« {/teal}Être illimité, en effet, {teal}c'est ne jamais manquer de rien »{/teal} (chap. 5, 23-24). « D'emblée » dit que cette plénitude est {green}en acte{/green}, et non à acquérir. Le temps sera illimité en un autre sens : il ne finira jamais d'acquérir.
+
+    **Pourquoi « qui ne s'incline absolument pas » ?** ({blue}*aklinês*{/blue}) : l'éternité ne penche vers rien d'autre qu'elle. Le mot prépare son contraire : l'âme, elle, {pink}s'inclinera{/pink} vers ce qui vient après (voir [[g-neusis|inclinaison]]).
+
+    **Pourquoi « dans l'Un et orientée vers l'Un » ?** Platon dit de l'éternité qu'elle « demeure dans l'un » (*Timée*, 37d). Plotin l'entend de l'{violet}Un{/violet}, premier principe (chap. 6, 1-11) : l'éternité est {teal}« {/teal}l'acte d'une vie {teal}qui par elle-même demeure tournée vers l'Un et en lui »{/teal}. Sa stabilité lui vient de ce regard : {coral}tant qu'une vie regarde son principe, elle ne s'en écarte pas{/coral}. Le temps naîtra précisément d'un regard qui se détourne.
+
+    ! L'éternité n'est pas {red}une durée infinie{/red}, qui s'étendrait encore : elle est {green}« absolument dépourvue d'extension »{/green} (chap. 3, 37-38).
   passage:
-    label: "chap. 11, l. 1-8"
-    part: "Remonter jusqu'à l'éternité"
+    label: "11, 1-11"
+    part: "Remonter à l'éternité, engendrer le temps par la pensée"
     text: |-
       Il nous faut donc remonter nous-mêmes jusqu'à cette disposition dont nous avons dit qu'elle appartient à l'éternité, à cette vie qui est inébranlable, tout entière ensemble et d'emblée illimitée, qui ne s'incline absolument pas et qui demeure en repos dans l'Un et orientée vers l'Un.
-  points: []
+  points:
+  - id: "t45c11-p1-1"
+    sentence: "« Il nous faut donc ___ nous-mêmes jusqu'à cette disposition dont nous avons dit qu'elle appartient à l'éternité, à cette vie qui est inébranlable, tout entière ensemble et d'emblée illimitée, qui ne s'incline absolument pas et qui demeure en repos dans l'Un et orientée vers l'Un. »"
+    answer: "remonter"
+    alt: []
+  - id: "t45c11-p1-2"
+    sentence: "« Il nous faut donc remonter nous-mêmes jusqu'à cette disposition dont nous avons dit qu'elle appartient à l'éternité, à cette vie qui est ___, tout entière ensemble et ___, qui ne s'incline absolument pas et qui demeure en repos dans l'Un et orientée vers l'Un. »"
+    answer: "inébranlable ; d'emblée illimitée"
+    alt: []
+  - id: "t45c11-p1-3"
+    sentence: "« Il nous faut donc remonter nous-mêmes jusqu'à cette disposition dont nous avons dit qu'elle appartient à l'éternité, à cette vie qui est ___, qui ne s'incline absolument pas et qui demeure en repos dans l'Un et orientée vers l'Un. »"
+    answer: "inébranlable, tout entière ensemble et d'emblée illimitée"
+    alt: []
+  - id: "t45c11-p1-4"
+    sentence: "« Il nous faut donc remonter nous-mêmes jusqu'à cette disposition dont nous avons dit qu'elle appartient à l'éternité, à cette vie qui est inébranlable, tout entière ensemble et d'emblée illimitée, qui ne s'incline absolument pas et qui ___. »"
+    answer: "demeure en repos dans l'Un et orientée vers l'Un"
+    alt: []
+  - id: "t45c11-p1-5"
+    sentence: "Plotin tire le mot **éternité** (*aiôn*) de « ___ » (*aei ôn*), __au chapitre 4 du traité 45__."
+    answer: "ce qui est toujours"
+    alt: []
+  - id: "t45c11-p1-6"
+    sentence: "« Inébranlable », dit de l'**éternité** en 45 (III, 7), 11, traduit le grec ___."
+    answer: "atremês"
+    alt: ["atremes"]
+  - id: "t45c11-p1-7"
+    sentence: "Dans le traité 45, **être illimité**, « c'est ___ » (chap. 5) : __non pas s'étendre sans fin__."
+    answer: "ne jamais manquer de rien"
+    alt: []
+  - id: "t45c11-p1-8"
+    sentence: "« D'emblée illimitée » : l'éternité possède sa plénitude ___, __et non à acquérir__."
+    answer: "en acte"
+    alt: []
+  - id: "t45c11-p1-9"
+    sentence: "« Qui ne s'incline absolument pas », dit de l'éternité, traduit le grec ___ : __l'éternité ne penche vers rien d'autre qu'elle__."
+    answer: "aklinês"
+    alt: ["aklines"]
+  - id: "t45c11-p1-10"
+    sentence: "Platon dit de l'éternité qu'elle « demeure dans l'un » (*Timée*, 37d) ; Plotin l'entend de l'**Un**, ___."
+    answer: "premier principe"
+    alt: ["le premier principe"]
+  - id: "t45c11-p1-11"
+    sentence: "Au chapitre 6 du traité 45, l'**éternité** est « l'acte d'une vie qui par elle-même ___ »."
+    answer: "demeure tournée vers l'Un et en lui"
+    alt: []
+  - id: "t45c11-p1-12"
+    sentence: "L'éternité n'est pas une **durée infinie** : elle est « absolument dépourvue d'___ » (traité 45, chap. 3)."
+    answer: "extension"
+    alt: []
+  - id: "t45c11-p1-e1"
+    sentence: "Le chapitre 11 du traité 45 s'ouvre sur l'éternité parce que __le temps, étant une image, ne se comprend qu'à partir de son__ ___."
+    answer: "modèle"
+    alt: []
+  - id: "t45c11-p1-e2"
+    sentence: "La définition de l'éternité qui ouvre le chapitre 11 fournit la liste dont __chaque trait du temps sera l'___ (l. 49-56)__."
+    answer: "envers"
+    alt: ["inverse", "négation"]
 - id: "t45c11-p2"
   title: "Engendrer le temps par la pensée"
-  notes: ""
+  notes: |-
+    {coral}**Le temps n'appartient pas aux intelligibles : il faut donc l'engendrer par la pensée**{/coral}**, en suivant la nature de ce qui vient après eux.**
+
+    **Pourquoi poser cette absence avant de rien raconter ?** Pour prévenir l'objection qui ruinerait le récit suivant : on ne peut pas raconter dans le temps {red}le commencement du temps{/red}. Plotin dit d'avance {amber}ce que sera son récit{/amber} : une genèse construite par la pensée. Et il en fixe le lieu : la naissance du temps se joue {green}à la jonction de l'intelligible et de ce qui vient après lui{/green}, l'âme. C'est aussi ce qui rend pensable l'expérience du chapitre 12, 4-22 : si cette puissance de l'âme remontait, le temps cesserait.
+
+    ? Intelligible : ce que seule la pensée saisit, par opposition au sensible ; chez Plotin, l'Intellect et les Formes qu'il contient, et l'Âme en tant qu'elle les contemple. Tout y est présent à la fois, hors du temps.
+
+    **Pourquoi « ou du moins » ?** C'est le mot décisif. « N'existait pas encore » parle {red}en termes de temps{/red} : il y aurait eu une époque sans temps. Plotin se reprend aussitôt : {green}le temps « n'appartenait pas aux intelligibles »{/green}, ce qui n'est plus une date mais {amber}une relation d'appartenance{/amber}. La correction montre la difficulté de tout le chapitre : la langue ne dispose que de mots temporels pour dire ce qui n'est pas dans le temps.
+
+    **Que désignent « les intelligibles » ?** La GF précise qu'il s'agit des réalités intelligibles {amber}et en particulier de l'Âme{/amber}, qui va ensuite se « temporaliser » (l. 30). __L'âme qui engendre le temps n'est donc pas d'abord dans le temps__ : elle était parmi les intelligibles, et c'est en elle que le temps va naître.
+
+    **Pourquoi « engendrer le temps par la pensée » ?** Parce que le temps n'a pas de naissance réelle, au sens d'un premier instant ; on la reconstruit {amber}pour faire voir une dépendance{/amber}. Plotin le dit des mythes en général : {teal}« Il faut que les mythes, s'ils doivent être vraiment des mythes, à la fois morcellent en différents moments ce qu'ils disent »{/teal}, et {teal}« {/teal}même les discours rationnels {teal}inventent aussi des naissances pour les êtres inengendrés »{/teal} (traité 50 (III, 5), 9, 24-28). Le récit du temps est donc, selon le mot de F. Ferrari que cite la GF, un {violet}mythe paradigmatique{/violet} : tout mythe présente sous forme temporelle ce qui ne l'est pas, celui-ci raconte l'origine même de cette forme.
+
+    **Pourquoi « selon la nature de ce qui vient après les intelligibles » ?** La genèse n'est pas arbitraire : elle doit suivre {coral}ce qu'est l'âme{/coral}, son mouvement, son désir. {yellow}Comme on démonte une horloge pour montrer comment chaque roue entraîne la suivante{/yellow}, le récit déploie en étapes ce qui découle de la nature de l'âme. Le monde, de même, {teal}« {/teal}ne peut avoir eu {teal}un commencement dans le temps »{/teal} (chap. 6, 52-53).
+
+    ! « Pas encore » ne date rien : il n'y eut {red}pas d'époque sans temps{/red} ; {green}le temps dépend de l'éternité sans lui succéder{/green}.
   passage:
-    label: "chap. 11, l. 1-8"
-    part: "Remonter jusqu'à l'éternité"
+    label: "11, 1-11"
+    part: "Remonter à l'éternité, engendrer le temps par la pensée"
     text: |-
-      Le temps, certes, n'existait pas encore, ou du moins il n'appartenait pas aux intelligibles; cela veut dire que nous devons engendrer le temps par la pensée et selon la nature de ce qui vient après les intelligibles.
-  points: []
+      Le temps, certes, n'existait pas encore, ou du moins il n'appartenait pas aux intelligibles ; cela veut dire que nous devons engendrer le temps par la pensée et selon la nature de ce qui vient après les intelligibles.
+  points:
+  - id: "t45c11-p2-1"
+    sentence: "« Le temps, certes, n'existait pas encore, ou du moins ___ ; cela veut dire que nous devons engendrer le temps par la pensée et selon la nature de ce qui vient après les intelligibles. »"
+    answer: "il n'appartenait pas aux intelligibles"
+    alt: []
+  - id: "t45c11-p2-2"
+    sentence: "« Le temps, certes, n'existait pas encore, ou du moins il n'appartenait pas aux intelligibles ; cela veut dire que nous devons ___ et selon la nature de ce qui vient après les intelligibles. »"
+    answer: "engendrer le temps par la pensée"
+    alt: []
+  - id: "t45c11-p2-4"
+    sentence: "En 45 (III, 7), 11, « ou du moins » corrige un langage **temporel** (« n'existait pas encore ») __par une relation d'___ (« n'appartenait pas aux intelligibles »)__."
+    answer: "appartenance"
+    alt: []
+  - id: "t45c11-p2-5"
+    sentence: "Parmi les intelligibles auxquels le temps n'appartient pas, la GF compte en particulier l'___, __qui va ensuite se « temporaliser »__."
+    answer: "Âme"
+    alt: ["âme"]
+  - id: "t45c11-p2-6"
+    sentence: "« Il faut que les mythes, s'ils doivent être vraiment des mythes, à la fois ___ ce qu'ils disent » (traité 50 (III, 5), 9)."
+    answer: "morcellent en différents moments"
+    alt: []
+  - id: "t45c11-p2-7"
+    sentence: "Traité 50 (III, 5), 9 : « même les discours rationnels inventent aussi des naissances pour ___ »."
+    answer: "les êtres inengendrés"
+    alt: []
+  - id: "t45c11-p2-8"
+    sentence: "Selon F. Ferrari, cité par la GF, le récit de la naissance du temps est un **mythe ___** : __il raconte l'origine de la forme temporelle de tout mythe__."
+    answer: "paradigmatique"
+    alt: []
+  - id: "t45c11-p2-9"
+    sentence: "Traité 45, chap. 6 : le monde « ne peut avoir eu ___ »."
+    answer: "un commencement dans le temps"
+    alt: []
+  - id: "t45c11-p2-e1"
+    sentence: "En annonçant qu'il faut **engendrer le temps par la pensée**, Plotin prévient l'objection qu'__on ne peut raconter dans le temps le__ ___ __du temps__."
+    answer: "commencement"
+    alt: []
 - id: "t45c11-p3"
   title: "Les Muses n'existaient pas encore"
-  notes: ""
+  notes: |-
+    **Aucun témoin ne peut raconter la naissance du temps :** {coral}**les Muses, filles de Mémoire, la supposent**{/coral}**. Seul le temps lui-même, une fois advenu, pourrait dire comment il est né.**
+
+    **Pourquoi ce détour par les Muses, au milieu d'une démonstration ?** Il justifie {amber}la forme de ce qui suit{/amber}. Puisque la naissance du temps ne peut être {red}un souvenir{/red}, il faut la tirer de la nature même du temps : d'où la parole donnée au temps, à la ligne suivante. Le ton, presque enjoué, souligne l'impossibilité d'un {red}récit historique{/red}, que la leçon précédente avait écarté en principe.
+
+    **Pourquoi « puisque ces réalités demeurent tranquillement en elles-mêmes » ?** La {violet}tranquillité{/violet} ({blue}*hêsukhia*{/blue}) est le mot de l'Intellect : il produit {teal}« {/teal}toutes choses {teal}en demeurant calme et tranquille »{/teal} (traité 47 (III, 2), 2). Là où rien ne bouge, {coral}rien n'arrive, donc rien ne se raconte{/coral}. Le mot annonce son contraire, l'{pink}affairement{/pink} de la ligne 15, qui causera la chute.
+
+    **Pourquoi invoquer les Muses ?** C'est le geste des poètes qui veulent dire une origine : {sky}Hésiode{/sky} leur demande, au début de la *Théogonie* (v. 108-115), comment naquirent les dieux ; {sky}Homère{/sky}, dans l'*Iliade* (XVI, 113), comment le feu tomba d'abord sur les nefs, formule que {sky}Platon{/sky} imite pour la naissance de la discorde dans la cité (*République*, VIII, 545d-e). D'où l'expression {teal}« la chute initiale du temps »{/teal} : {amber}le temps est une chute{/amber}, et non un commencement glorieux.
+
+    **Pourquoi les Muses « n'existaient pas encore » ?** Parce qu'elles sont les filles de {violet}Mémoire{/violet} (*Mnémosyne*), et que {coral}la mémoire suppose le temps{/coral} : se souvenir, c'est retenir un passé. Le témoin d'une naissance doit lui être antérieur ; {pink}aucun témoin ne précède le temps{/pink}.
+
+    ? Prosopopée : figure qui fait parler un absent, un mort ou une chose. La GF y voit ici une prosopopée {amber}au style indirect{/amber} (« ce qu'il nous dirait de lui »), comme celle de la Nature au traité 30 (III, 8), 4.
+
+    **Pourquoi « nous pourrions peut-être nous adresser au temps lui-même » ?** Le raisonnement est ironique : à supposer les Muses présentes, il vaudrait encore mieux interroger le temps. Le seul témoin possible de la naissance du temps est {green}le temps lui-même{/green}, c'est-à-dire {coral}ce que sa nature fait voir{/coral} : la suite déduit son origine de ce qu'il est.
+
+    ! Les Muses ne sont pas écartées {red}par mépris de la poésie{/red} : elles le sont parce qu'{green}elles supposent la mémoire, donc le temps{/green}.
   passage:
-    label: "chap. 11, l. 7-15"
-    part: "Interroger le temps lui-même"
+    label: "11, 1-11"
+    part: "Remonter à l'éternité, engendrer le temps par la pensée"
     text: |-
       Puisque ces réalités demeurent tranquillement en elles-mêmes, on ne pourra sans doute pas invoquer les Muses pour qu'elles nous disent comment advint la chute initiale du temps, puisque, alors, elles n'existaient pas encore. Si les Muses avaient existé alors, nous pourrions peut-être nous adresser au temps lui-même, une fois advenu, pour qu'il nous dise comment il est apparu et advenu.
-  points: []
+  points:
+  - id: "t45c11-p3-1"
+    fragment: "1/2"
+    sentence: "« Puisque ces réalités ___ en elles-mêmes, on ne pourra sans doute pas invoquer les Muses pour qu'elles nous disent comment advint la chute initiale du temps, puisque, alors, elles n'existaient pas encore. »"
+    answer: "demeurent tranquillement"
+    alt: []
+  - id: "t45c11-p3-2"
+    fragment: "1/2"
+    sentence: "« Puisque ces réalités demeurent tranquillement en elles-mêmes, on ne pourra sans doute pas ___ pour qu'elles nous disent comment advint ___, puisque, alors, elles n'existaient pas encore. »"
+    answer: "invoquer les Muses ; la chute initiale du temps"
+    alt: []
+  - id: "t45c11-p3-3"
+    fragment: "2/2"
+    sentence: "« Si les Muses avaient existé alors, nous pourrions peut-être ___, une fois advenu, pour qu'il nous dise comment il est apparu et advenu. »"
+    answer: "nous adresser au temps lui-même"
+    alt: []
+  - id: "t45c11-p3-4"
+    sentence: "En 45 (III, 7), 11, la **tranquillité** de l'intelligible traduit le grec ___ ; __elle s'oppose à l'affairement qui causera la chute__."
+    answer: "hêsukhia"
+    alt: ["hesukhia", "hèsukhia"]
+  - id: "t45c11-p3-5"
+    sentence: "Les **Muses** ne peuvent raconter la naissance du temps parce qu'elles sont les filles de ___, __qui suppose le temps__."
+    answer: "Mémoire"
+    alt: ["Mnémosyne", "la Mémoire"]
+  - id: "t45c11-p3-6"
+    sentence: "« La chute initiale du temps » fait écho à l'*Iliade* (XVI, 113), qui demande aux Muses comment le feu tomba d'abord __sur les nefs__, formule que Platon imite dans la *___* (VIII, 545d-e)."
+    answer: "République"
+    alt: []
+  - id: "t45c11-p3-7"
+    sentence: "Hésiode demande aux Muses, au début de la *___*, comment naquirent les dieux."
+    answer: "Théogonie"
+    alt: []
+  - id: "t45c11-p3-8"
+    sentence: "On appelle ___ __la figure qui fait parler un absent ou une chose__ : en 45 (III, 7), 11, le temps « nous dirait » comment il est né."
+    answer: "prosopopée"
+    alt: []
+  - id: "t45c11-p3-9"
+    sentence: "La **prosopopée du temps** (45 (III, 7), 11) est __au style ___ __, comme celle de la Nature au traité 30 (III, 8), 4__."
+    answer: "indirect"
+    alt: []
+  - id: "t45c11-p3-e1"
+    sentence: "L'impossible invocation des Muses justifie la forme du récit suivant : __le seul témoin de la naissance du temps est__ ___, __c'est-à-dire ce que sa nature fait voir__."
+    answer: "le temps lui-même"
+    alt: []
 - id: "t45c11-p4"
   title: "Ce que dirait le temps"
-  notes: ""
+  notes: |-
+    **Avant d'être le temps, ce qui allait le devenir** {coral}**reposait dans l'être avec l'éternité**{/coral}**, et n'était pas le temps.**
+
+    **À quoi sert ce premier mot du temps ?** Il pose {amber}l'état initial{/amber} dont la phrase suivante racontera la perte : un repos dans l'éternité. Tout le chapitre en dépend : si le temps est une chute, il faut savoir d'où il tombe. Et cet état reste {green}celui auquel l'âme pourrait revenir{/green} : le chapitre 12 suppose ce retour et en conclut que le temps cesserait.
+
+    **Pourquoi « avant » se reprend-il aussitôt ?** La GF relève un {violet}jeu de mots{/violet} : le premier « avant » parle d'un moment où le temps n'avait {teal}« {/teal}pas encore engendré {teal}cet « avant »{/teal} ». {coral}Avant la naissance du temps, il n'y a pas d'avant.{/coral} La parenthèse corrige le langage au moment même où elle l'emploie, comme le « ou du moins » de la ligne 5 : Plotin parle en termes de temps de ce qui ne l'est pas, et le dit.
+
+    **Pourquoi « pas encore besoin d'un « après » » ?** Le mot décisif est {amber}« besoin »{/amber}. On n'a besoin d'un après que s'il vous manque quelque chose qu'on attend. Or {teal}« {/teal}les êtres premiers et bienheureux, eux, {teal}n'ont pas même de désir de l'avenir, car ils sont déjà la totalité »{/teal} (chap. 4, 33-35). {coral}__Le temps naît d'un manque__{/coral} : tant que rien ne manque, aucun « après » n'est requis.
+
+    **Que désigne « il » ?** Non pas {red}un temps déjà là, qui attendrait de s'écouler{/red}, mais {green}ce qui deviendra le temps{/green} : la vie de l'âme encore unie à l'éternité. « Avec l'éternité », « dans l'éternité » : la GF rapporte les deux pronoms grecs à l'éternité. Le temps « se reposait dans l'être » comme {yellow}la chaleur d'un foyer avant qu'elle ne rayonne au-dehors{/yellow} : déjà là comme puissance de l'âme, pas encore comme temps.
+
+    **Pourquoi « car il n'était pas le temps » ?** La phrase donne la raison du repos : {coral}le temps n'est pas une chose qui pourrait exister au repos{/coral}. Être le temps, c'est se mouvoir ; une vie qui demeure n'est pas du temps, elle est de l'éternité. Le temps n'est donc {amber}pas une substance{/amber} qui changerait d'état, mais {green}une manière de vivre{/green}.
+
+    ! Ne pas imaginer {red}un temps immobile qui attendait de s'écouler{/red} : avant la chute, {green}il n'y avait pas de temps du tout{/green}.
   passage:
-    label: "chap. 11, l. 7-15"
-    part: "Interroger le temps lui-même"
+    label: "11, 12-27"
+    part: "La chute du temps"
     text: |-
-      Voici, sans doute, ce qu'il nous dirait de lui. Avant – quand il n'avait pas encore engendré cet « avant » et qu'il n'avait pas encore besoin d'un « après » –, il se reposait dans l'être avec l'éternité, car il n'était pas le temps: il demeurait au contraire lui aussi tranquillement dans l'éternité.
-  points: []
+      Voici, sans doute, ce qu'il nous dirait de lui. Avant – quand il n'avait pas encore engendré cet « avant » et qu'il n'avait pas encore besoin d'un « après » –, il se reposait dans l'être avec l'éternité, car il n'était pas le temps : il demeurait au contraire lui aussi tranquillement dans l'éternité.
+  points:
+  - id: "t45c11-p4-1"
+    sentence: "« Voici, sans doute, ce qu'il nous dirait de lui. Avant – quand ___ et qu'il n'avait pas encore besoin d'un « après » –, il se reposait dans l'être avec l'éternité, car il n'était pas le temps : il demeurait au contraire lui aussi tranquillement dans l'éternité. »"
+    answer: "il n'avait pas encore engendré cet « avant »"
+    alt: []
+  - id: "t45c11-p4-2"
+    sentence: "« Voici, sans doute, ce qu'il nous dirait de lui. Avant – quand il n'avait pas encore engendré cet « avant » et ___ –, il se reposait dans l'être avec l'éternité, car il n'était pas le temps : il demeurait au contraire lui aussi tranquillement dans l'éternité. »"
+    answer: "qu'il n'avait pas encore besoin d'un « après »"
+    alt: []
+  - id: "t45c11-p4-4"
+    sentence: "En 45 (III, 7), 11, le **jeu de mots** sur « avant » montre qu'__avant la naissance du temps__, il n'y a ___."
+    answer: "pas d'avant"
+    alt: ["pas encore d'avant"]
+  - id: "t45c11-p4-5"
+    sentence: "Traité 45, chap. 4 : « les êtres premiers et bienheureux, eux, n'ont pas même ___, car ils sont déjà la totalité »."
+    answer: "de désir de l'avenir"
+    alt: []
+  - id: "t45c11-p4-6"
+    sentence: "« Pas encore **besoin** d'un « après » » : __le temps naît d'un__ ___ ; tant que rien ne manque, aucun après n'est requis."
+    answer: "manque"
+    alt: []
+  - id: "t45c11-p4-7"
+    sentence: "« Il n'était pas le temps » : __le temps n'est pas une chose qui pourrait exister au repos__, mais une manière de ___."
+    answer: "vivre"
+    alt: []
+  - id: "t45c11-p4-e1"
+    sentence: "La prosopopée du temps pose d'abord l'**état initial** dont la chute est la perte, __et auquel l'âme pourrait revenir__ : le chapitre 12 en conclut que, ce retour fait, le temps ___."
+    answer: "cesserait"
+    alt: ["s'arrêterait"]
 - id: "t45c11-p5"
   title: "Une nature affairée se met en mouvement"
-  notes: ""
+  notes: |-
+    {coral}**Le temps naît d'un mouvement de l'âme, et ce mouvement naît d'un désir**{/coral} **: se gouverner soi-même, s'appartenir, rechercher plus que le présent.**
+
+    **Pourquoi « Mais » ?** Il rompt le repos que la phrase précédente vient de décrire : c'est {amber}la cause du temps{/amber}, et elle n'est {red}pas un événement physique{/red} (une révolution des astres, un premier mouvement des corps) mais {green}un choix de l'âme{/green}. Là se joue tout le traité : les anciens cherchaient l'origine du temps dans les corps, Plotin la trouve dans un désir. Et la théorie du temps rejoint celle de la {violet}descente de l'âme{/violet} (traité 6 (IV, 8), traité 10 (V, 1)) : le temps est une conséquence de cette descente.
+
+    **Quelle est cette « nature » ?** Le grec ({blue}*phusis*{/blue}) pourrait faire croire à la {red}Nature au sens restreint{/red}, la partie végétative de l'âme du monde. La GF l'écarte : la syntaxe fait d'« affairée » une épithète qui détermine un mot vague (« une réalité », « une puissance ») ; le mot a jusqu'ici ce sens vague dans le traité ; surtout, {coral}la Nature naît avec le monde sensible et avec le temps, elle ne peut donc pas les avoir engendrés{/coral}. C'est {green}une puissance de l'âme principielle{/green}, qui devient âme du monde et Nature en tombant et en produisant le monde.
+
+    **Pourquoi « affairée » ?** ({blue}*polupragmôn*{/blue}) : qui s'occupe de beaucoup de choses, s'agite et se mêle de tout. C'est le contraire exact de la {violet}tranquillité{/violet} des lignes 6 et 14. Le traité 6 décrit ainsi l'âme qui se sépare du tout : elle {teal}« {/teal}s'isole, {teal}s'affaiblit, s'affaire »{/teal} (IV, 8, 4, 14-15).
+
+    **Pourquoi « se gouverner elle-même et de s'appartenir à elle-même » ?** C'est le désir d'{violet}autonomie{/violet}, cause de toute descente : {teal}« {/teal}L'origine du mal pour elles, c'est bien {teal}l'audace, la génération, l'altérité première et le fait de vouloir s'appartenir à elles-mêmes »{/teal} (traité 10 (V, 1), 1, 3-5 ; voir [[g-tolma|audace]]). {yellow}Un héritier qui, plutôt que de jouir du domaine commun, veut un champ à lui, et passe sa vie à le gérer{/yellow} : il gagne une propriété, il perd le tout.
+
+    **Pourquoi « rechercher plus que le présent » ?** Le paradoxe est voulu. Le « présent », ici, c'est {green}le tout, présent d'un bloc{/green} : vouloir plus que le tout, c'est {pink}vouloir autre chose que le tout{/pink}, donc moins. La notice nomme ce triple désir : de {amber}nouveauté{/amber}, d'{amber}autonomie{/amber}, d'{amber}acquisition{/amber}.
+
+    **Pourquoi « se mit elle-même en mouvement » ?** Le verbe grec, un aoriste passif, a ici un sens moyen : l'âme {coral}se meut de soi{/coral}, rien ne la pousse. Ce mouvement s'oppose à « demeurer » ({blue}*menein*{/blue}), le mot de l'Intellect.
+
+    **Pourquoi « et le temps, lui aussi » ?** Le temps ne vient pas {red}après{/red} le mouvement de l'âme comme son effet : {green}il se met en mouvement avec elle{/green}, parce qu'il n'est rien d'autre que ce mouvement de sa vie (l. 43-45).
+
+    ! Le temps n'est pas {red}la punition{/red} de l'âme qui descend : {green}il est sa nouvelle manière de vivre{/green}. Et la descente n'est pas seulement une faute : c'est aussi par elle que le monde est produit et gouverné.
   passage:
-    label: "chap. 11, l. 15-24"
-    part: "La chute initiale du temps"
+    label: "11, 12-27"
+    part: "La chute du temps"
     text: |-
       Mais une nature affairée, parce qu'elle avait choisi de se gouverner elle-même et de s'appartenir à elle-même, en prenant le parti de rechercher plus que le présent, se mit elle-même en mouvement, et le temps, lui aussi, se mit en mouvement.
-  points: []
+  points:
+  - id: "t45c11-p5-1"
+    sentence: "« Mais ___, parce qu'elle avait choisi de se gouverner elle-même et de s'appartenir à elle-même, en prenant le parti de rechercher plus que le présent, se mit elle-même en mouvement, et le temps, lui aussi, se mit en mouvement. »"
+    answer: "une nature affairée"
+    alt: []
+  - id: "t45c11-p5-2"
+    sentence: "« Mais une nature affairée, parce qu'elle avait choisi ___, en prenant le parti de rechercher plus que le présent, se mit elle-même en mouvement, et le temps, lui aussi, se mit en mouvement. »"
+    answer: "de se gouverner elle-même et de s'appartenir à elle-même"
+    alt: []
+  - id: "t45c11-p5-3"
+    sentence: "« Mais une nature affairée, parce qu'elle avait choisi de se gouverner elle-même et de s'appartenir à elle-même, en prenant le parti de ___, se mit elle-même en mouvement, et le temps, lui aussi, se mit en mouvement. »"
+    answer: "rechercher plus que le présent"
+    alt: []
+  - id: "t45c11-p5-5"
+    sentence: "En 45 (III, 7), 11, la « nature affairée » n'est pas la **Nature au sens restreint**, __car celle-ci naît avec le monde sensible et avec le__ ___."
+    answer: "temps"
+    alt: []
+  - id: "t45c11-p5-6"
+    sentence: "La « nature affairée » qui engendre le temps est __une puissance de l'âme__ ___, __qui devient âme du monde en produisant le monde__."
+    answer: "principielle"
+    alt: []
+  - id: "t45c11-p5-7"
+    sentence: "« Affairée » traduit le grec ___ : __qui s'occupe de beaucoup de choses__, le contraire de la tranquillité."
+    answer: "polupragmôn"
+    alt: ["polupragmon", "poluprágmôn"]
+  - id: "t45c11-p5-8"
+    sentence: "Traité 6 (IV, 8), 4 : séparée du tout, l'âme « s'isole, s'affaiblit, ___ »."
+    answer: "s'affaire"
+    alt: []
+  - id: "t45c11-p5-9"
+    sentence: "Traité 10 (V, 1), 1 : « L'origine du mal pour elles, c'est bien l'audace, la génération, l'altérité première et ___ »."
+    answer: "le fait de vouloir s'appartenir à elles-mêmes"
+    alt: []
+  - id: "t45c11-p5-10"
+    sentence: "« Rechercher plus que le présent » : le présent étant le tout, vouloir plus que le tout, c'est __vouloir autre chose que le tout, donc__ ___."
+    answer: "moins"
+    alt: []
+  - id: "t45c11-p5-11"
+    sentence: "La notice de la GF voit dans la chute du temps un **triple désir** : de nouveauté, d'___ et d'acquisition."
+    answer: "autonomie"
+    alt: []
+  - id: "t45c11-p5-12"
+    sentence: "« Et le temps, lui aussi, se mit en mouvement » : le temps ne vient pas après le mouvement de l'âme, __il se meut__ ___."
+    answer: "avec elle"
+    alt: ["en même temps qu'elle"]
+  - id: "t45c11-p5-e1"
+    sentence: "En 45 (III, 7), 11, l'origine du temps n'est pas un événement physique mais un ___ __de l'âme__ : la théorie du temps devient une conséquence de la descente de l'âme."
+    answer: "désir"
+    alt: ["choix"]
 - id: "t45c11-p6"
   title: "Nous avons produit le temps comme image de l'éternité"
-  notes: ""
+  notes: |-
+    **Ce mouvement vers ce qui vient ensuite, toujours autre,** {coral}**produit le temps comme une image de l'éternité**{/coral}**.**
+
+    **Pourquoi la formule de Platon arrive-t-elle ici ?** C'est la première fois que le chapitre la cite : le récit rejoint {sky}la définition du *Timée*{/sky} (37d), annoncée dès le chapitre 1 et que les lignes 45-49 justifieront. Mais la GF le souligne : à ce stade, Plotin montre seulement {amber}en quoi le temps diffère de l'éternité{/amber} (ce qui ne reste jamais le même) ; {green}en quoi il l'imite{/green} ne viendra qu'aux lignes 56-59.
+
+    **Qui est ce « nous » ?** La GF ne lit pas les âmes humaines, mais {green}nous qui menons la recherche{/green}, comme à la ligne 5 (« nous devons engendrer le temps par la pensée ») : en évoquant la descente de l'âme, nous avons, dans le discours, reconstitué la naissance du temps. D'autres traducteurs ({sky}McGuire et Strange{/sky}, {sky}H. Jonas{/sky}) comprennent que {red}les âmes individuelles produisent le temps{/red} ; la GF l'écarte, parce que le traité 28 (IV, 4), 15, 12-13 le contredit. L'enjeu est grand : selon la première lecture, le temps est {coral}l'œuvre de l'âme universelle{/coral}, non de nos consciences.
+
+    **Pourquoi « toujours mus vers « l'ensuite » » ?** L'« ensuite », c'est ce qui vient après, le suivant ; la phrase le définit : {teal}« {/teal}ce qui {teal}ne reste jamais le même{/teal} mais qui {teal}devient au contraire toujours autre »{/teal}. Le mouvement qui fait le temps a pour objet {violet}l'autre{/violet}, la nouveauté. {yellow}Celui qui lit un livre page après page vit dans l'« ensuite » ; celui qui le saurait tout entier d'un regard n'en aurait pas besoin.{/yellow}
+
+    **Pourquoi « une certaine partie du chemin » ?** Le chemin va {amber}de l'éternité vers le temps{/amber}, à l'inverse de celui qui monte vers les choses d'en haut (chap. 7, 9-10) ; et on ne le parcourt pas jusqu'au bout : le chapitre 7 demandait de s'arrêter {teal}« {/teal}là où {teal}le temps est descendu »{/teal}, sans aller jusqu'aux corps. {coral}Le temps est à mi-pente{/coral} : au niveau de l'âme, non de la matière.
+
+    **Pourquoi « produit » ?** Le verbe grec, à la voix moyenne, dit qu'on produit {amber}pour soi{/amber} : le temps est le produit d'une activité, non {red}un donné qu'on trouverait{/red}.
+
+    ? Image (*eikôn*) : réalité qui dépend de son modèle, lui ressemble et lui est inférieure ; elle n'existe que par rapport à lui (voir [[g-eikon|image]]).
+
+    ! L'image n'est pas {red}une copie fidèle{/red} : à ce point du texte, le temps est image de l'éternité {green}par ce qui l'en sépare{/green}, l'autre et le toujours nouveau.
   passage:
-    label: "chap. 11, l. 15-24"
-    part: "La chute initiale du temps"
+    label: "11, 12-27"
+    part: "La chute du temps"
     text: |-
       Et nous, toujours mus vers « l'ensuite », vers ce qui ne reste jamais le même mais qui devient au contraire toujours autre, nous avons parcouru une certaine partie du chemin et nous avons ainsi produit le temps comme une image de l'éternité.
-  points: []
+  points:
+  - id: "t45c11-p6-1"
+    sentence: "« Et nous, toujours mus vers ___, vers ce qui ne reste jamais le même mais qui devient au contraire toujours autre, nous avons parcouru une certaine partie du chemin et nous avons ainsi produit le temps comme une image de l'éternité. »"
+    answer: "« l'ensuite »"
+    alt: ["l'ensuite"]
+  - id: "t45c11-p6-3"
+    sentence: "« Et nous, toujours mus vers « l'ensuite », vers ce qui ne reste jamais le même mais qui devient au contraire toujours autre, nous avons parcouru une certaine partie du chemin et nous avons ainsi ___. »"
+    answer: "produit le temps comme une image de l'éternité"
+    alt: []
+  - id: "t45c11-p6-4"
+    sentence: "Le temps est « une **image de l'éternité** » : la formule vient du *Timée*, ___."
+    answer: "37d"
+    alt: []
+  - id: "t45c11-p6-5"
+    sentence: "Selon la GF, le « nous » de 45 (III, 7), 11, 20 désigne __non les âmes humaines, mais__ ___."
+    answer: "nous qui menons la recherche"
+    alt: ["ceux qui mènent la recherche"]
+  - id: "t45c11-p6-6"
+    sentence: "Contre la GF, McGuire et Strange, ainsi que H. Jonas, comprennent que __le temps est produit par les âmes__ ___."
+    answer: "individuelles"
+    alt: ["humaines"]
+  - id: "t45c11-p6-7"
+    sentence: "« Une certaine partie du chemin » : le temps naît __à mi-pente, au niveau de l'___, non des corps__."
+    answer: "âme"
+    alt: []
+  - id: "t45c11-p6-8"
+    sentence: "À ce stade du chapitre 11, le temps n'est image de l'éternité __que par ce qui l'en__ ___ ; en quoi il l'imite viendra aux lignes 56-59."
+    answer: "sépare"
+    alt: ["distingue"]
+  - id: "t45c11-p6-e1"
+    sentence: "En citant pour la première fois le temps « **image de l'éternité** », le récit de la chute rejoint la définition du ___, __que les lignes 45-49 justifieront__."
+    answer: "Timée"
+    alt: []
 - id: "t45c11-p7"
   title: "Une puissance de l'âme qui n'est pas tranquille"
-  notes: ""
+  notes: |-
+    **« En effet » donne la raison de la chute :** {coral}**une puissance de l'âme ne supportait pas d'avoir le tout présent d'un bloc**{/coral}**, et voulait sans cesse l'échanger contre autre chose.**
+
+    **Pourquoi revenir sur la cause ?** Les lignes 15-20 ont dit « une nature » ; celle-ci la nomme : {violet}l'une des puissances de l'âme{/violet}, celle qui va devenir l'âme du monde (GF). Elle prépare la définition de la ligne 49 : {teal}« Le temps est la vie de cette puissance de l'âme »{/teal}. Et elle donne la cause en termes de {amber}disposition{/amber} : une impatience, un refus.
+
+    **Pourquoi « l'une des puissances » ?** Toute l'âme ne descend pas. Une partie reste auprès de l'Intellect et le contemple (voir [[g-ame-non-descendue|l'âme non descendue]]) ; c'est elle qui explique que, dans le temps, {green}nous puissions encore connaître l'éternité{/green}, la question du chapitre 7.
+
+    ? Puissance (*dunamis*) de l'âme : l'une de ses capacités d'agir (nourrir le corps, sentir, raisonner, contempler), qui sont autant de manières de vivre (voir [[g-dunamis|puissance]]).
+
+    **Pourquoi « n'était pas tranquille » ?** C'est la négation exacte de ce que l'intelligible fait {teal}« tranquillement »{/teal} (l. 6 et 14). L'agitation n'est pas un accident de cette puissance : {coral}c'est sa définition{/coral}.
+
+    **Que veut-elle échanger ?** {teal}« {/teal}ce qu'elle {teal}voyait là-bas »{/teal}, c'est-à-dire l'intelligible. {sky}J. Igal{/sky} comprend que l'« autre chose » est {red}la matière{/red} ; la GF y lit plutôt une préférence : {green}à la contemplation du même, l'âme préfère l'altérité et le changement{/green}. Or il n'y a rien hors du tout : __ce qui est autre que le tout ne peut être que le tout lui-même, repris morceau par morceau__. {coral}Vouloir autre chose que le tout donne la succession.{/coral} Voilà, en germe, toute la déduction du temps.
+
+    **Pourquoi « d'un bloc » ?** Le mot ({blue}*athroos*{/blue}) reviendra aux lignes 55 et 57 pour dire ce que le temps n'est pas. Avoir {green}tout d'un bloc{/green}, c'est la possession simultanée ; la refuser, c'est vouloir {pink}avoir les choses une à une{/pink}, pour les avoir {amber}à soi{/amber}. {yellow}Devant un tableau qu'il voit en entier, l'impatient ne peut s'empêcher de passer d'un détail à l'autre : il croit voir davantage, il ne voit plus le tableau.{/yellow}
+
+    ! « Là-bas » n'est pas {red}un lieu{/red} : {green}c'est l'intelligible{/green}, auquel cette puissance appartenait.
   passage:
-    label: "chap. 11, l. 15-24"
-    part: "La chute initiale du temps"
+    label: "11, 12-27"
+    part: "La chute du temps"
     text: |-
       Il y avait en effet l'une des puissances de l'âme qui n'était pas tranquille, qui voulait sans cesse échanger contre autre chose ce qu'elle voyait là-bas, et qui n'acceptait pas que ce tout lui fût présent tout d'un bloc.
-  points: []
+  points:
+  - id: "t45c11-p7-1"
+    sentence: "« Il y avait en effet ___, qui voulait sans cesse échanger contre autre chose ce qu'elle voyait là-bas, et qui n'acceptait pas que ce tout lui fût présent tout d'un bloc. »"
+    answer: "l'une des puissances de l'âme qui n'était pas tranquille"
+    alt: []
+  - id: "t45c11-p7-3"
+    sentence: "« Il y avait en effet l'une des puissances de l'âme qui n'était pas tranquille, qui voulait sans cesse échanger contre autre chose ce qu'elle voyait là-bas, et qui n'acceptait pas que ce tout lui fût présent ___. »"
+    answer: "tout d'un bloc"
+    alt: []
+  - id: "t45c11-p7-4"
+    sentence: "« Il y avait en effet l'une des puissances de l'âme qui n'était pas tranquille, qui voulait sans cesse échanger contre autre chose ce qu'elle voyait là-bas, et ___. »"
+    answer: "qui n'acceptait pas que ce tout lui fût présent tout d'un bloc"
+    alt: []
+  - id: "t45c11-p7-5"
+    sentence: "Selon la GF, la puissance de l'âme qui n'était pas tranquille est celle qui va devenir ___."
+    answer: "l'âme du monde"
+    alt: ["âme du monde"]
+  - id: "t45c11-p7-6"
+    sentence: "« D'un bloc », en 45 (III, 7), 11, traduit le grec ___ : __la possession simultanée du tout__."
+    answer: "athroos"
+    alt: ["athróos"]
+  - id: "t45c11-p7-7"
+    sentence: "J. Igal comprend que l'« autre chose » contre laquelle l'âme veut échanger l'intelligible est ___ ; __la GF y lit plutôt l'altérité et le changement__."
+    answer: "la matière"
+    alt: ["matière"]
+  - id: "t45c11-p7-8"
+    sentence: "Ce qui est autre que le tout ne peut être que __le tout lui-même, repris__ ___ : vouloir autre chose que le tout donne la succession."
+    answer: "morceau par morceau"
+    alt: ["partie par partie"]
+  - id: "t45c11-p7-9"
+    sentence: "Une partie de l'âme ne descend pas : c'est elle qui explique que, dans le temps, __nous puissions encore connaître__ ___."
+    answer: "l'éternité"
+    alt: ["éternité"]
+  - id: "t45c11-p7-e1"
+    sentence: "En nommant « l'une des puissances de l'âme », la ligne 20 prépare la **définition** de la ligne 49 : « Le temps est la vie de ___ »."
+    answer: "cette puissance de l'âme"
+    alt: []
 - id: "t45c11-p8"
   title: "La raison formelle qui s'étend"
-  notes: ""
+  notes: |-
+    {coral}**S'étendre, c'est s'affaiblir**{/coral} **: comme la raison formelle qui sort d'une semence, l'âme qui se déploie croit gagner la multiplicité, et perd son unité.**
+
+    **À quoi sert cette comparaison ?** Elle fait comprendre {amber}le paradoxe des lignes précédentes{/amber} : vouloir plus et obtenir moins. Et elle prépare le « De même » de la ligne 26 : l'âme produira le monde comme la semence produit l'arbre. {coral}La descente est à la fois production et perte{/coral}, et la comparaison tient les deux ensemble. Elle rattache aussi le temps à la théorie des raisons formelles (traité 47 (III, 2), 2, 18-23).
+
+    ? Raison formelle (*logos*) : principe intelligible qui, présent dans un vivant, en commande la forme et le développement ; dans la semence, elle contient d'avance tout le vivant à venir (voir [[g-logos-spermatikos|raison séminale]]).
+
+    **Pourquoi « au repos » ?** Dans la semence, tout est {green}ensemble et en repos{/green}, comme dans l'éternité : {yellow}le chêne entier, racines, tronc et feuilles, est dans le gland, sans que rien y soit séparé{/yellow}.
+
+    **Pourquoi « à ce qu'elle croit » ?** C'est le mot décisif : {pink}une illusion{/pink}. La raison croit {red}progresser{/red} en se développant, comme l'âme croyait gagner en voulant plus que le présent. Elle {green}régresse{/green}.
+
+    **Pourquoi la multiplicité est-elle « détruite » au moment où elle est atteinte ?** Parce qu'il y a deux multiplicités. Dans la semence, la multiplicité est {green}unie{/green} : chaque partie est en toutes. Développée, elle est {red}divisée{/red} : {yellow}les branches du chêne sont hors les unes des autres{/yellow}. La division {coral}détruit la multiplicité comme multiplicité-en-un{/coral}, la seule véritable.
+
+    **Pourquoi « prodiguant » ?** Le verbe ({blue}*dapanân*{/blue}, seul emploi dans les traités) dit dépenser, gaspiller : {yellow}un héritage qu'on dilapide{/yellow}. L'unité se dépense en s'étendant.
+
+    **Pourquoi « d'une unité qui est en elle à une unité qui n'est plus en elle » ?** L'unité de la semence est {green}intérieure{/green} : elle est la semence. Celle de l'arbre est {red}extérieure{/red} : un rassemblement de parties qui se touchent, une unité qu'il a sans l'être. Ce sera l'{violet}unité de continuité{/violet} du temps (l. 53).
+
+    **Pourquoi « une étendue qui l'affaiblit » ?** L'éternité était {green}sans extension{/green} (chap. 3, 37) ; le temps sera une {pink}vie qui s'étend{/pink} (l. 41). La comparaison pose la loi : {coral}__ce qui s'étend perd en force ce qu'il gagne en étendue__{/coral}.
+
+    ! La croissance n'est pas {red}un enrichissement{/red} : {green}c'est une dispersion{/green}. L'arbre a plus de parties que le gland, il a moins d'unité.
   passage:
-    label: "chap. 11, l. 23-36"
-    part: "La semence et le monde sensible"
+    label: "11, 12-27"
+    part: "La chute du temps"
     text: |-
-      Il en va comme pour une raison formelle qui sort d'une semence au repos: en se développant, elle progresse, à ce qu'elle croit, vers la multiplicité, tout en détruisant cette multiplicité du fait qu'elle la divise; et, prodiguant son unité en passant d'une unité qui est en elle à une unité qui n'est plus en elle, elle procède vers une étendue qui l'affaiblit.
-  points: []
+      Il en va comme pour une raison formelle qui sort d'une semence au repos : en se développant, elle progresse, à ce qu'elle croit, vers la multiplicité, tout en détruisant cette multiplicité du fait qu'elle la divise ; et, prodiguant son unité en passant d'une unité qui est en elle à une unité qui n'est plus en elle, elle procède vers une étendue qui l'affaiblit.
+  points:
+  - id: "t45c11-p8-1"
+    sentence: "« Il en va comme pour ___ : en se développant, elle progresse, à ce qu'elle croit, vers la multiplicité, tout en détruisant cette multiplicité du fait qu'elle la divise ; et, prodiguant son unité en passant d'une unité qui est en elle à une unité qui n'est plus en elle, elle procède vers une étendue qui l'affaiblit. »"
+    answer: "une raison formelle qui sort d'une semence au repos"
+    alt: []
+  - id: "t45c11-p8-3"
+    sentence: "« Il en va comme pour une raison formelle qui sort d'une semence au repos : en se développant, elle progresse, à ce qu'elle croit, vers la multiplicité, tout en détruisant cette multiplicité du fait qu'elle la divise ; et, ___ en passant d'une unité qui est en elle à une unité qui n'est plus en elle, elle procède vers ___. »"
+    answer: "prodiguant son unité ; une étendue qui l'affaiblit"
+    alt: []
+  - id: "t45c11-p8-4"
+    sentence: "On appelle ___ (*logos*) __le principe intelligible qui, dans un vivant, commande sa forme et son développement__."
+    answer: "raison formelle"
+    alt: ["raison séminale"]
+  - id: "t45c11-p8-5"
+    sentence: "« À ce qu'elle croit » : la raison formelle croit progresser vers la multiplicité, __c'est une__ ___."
+    answer: "illusion"
+    alt: []
+  - id: "t45c11-p8-6"
+    sentence: "Dans la semence, la multiplicité est **unie** ; développée, elle est ___, __ce qui la détruit comme multiplicité-en-un__."
+    answer: "divisée"
+    alt: []
+  - id: "t45c11-p8-7"
+    sentence: "« Prodiguant » traduit le grec ___, __seul emploi du verbe dans les traités de Plotin__."
+    answer: "dapanân"
+    alt: ["dapanan"]
+  - id: "t45c11-p8-8"
+    sentence: "L'unité de la semence est **intérieure** ; celle du vivant développé est ___ : __un rassemblement de parties__."
+    answer: "extérieure"
+    alt: []
+  - id: "t45c11-p8-9"
+    sentence: "Loi que pose la comparaison de la semence : __ce qui s'étend perd en__ ___ __ce qu'il gagne en étendue__."
+    answer: "force"
+    alt: ["unité"]
+  - id: "t45c11-p8-e1"
+    sentence: "La comparaison de la semence prépare le « De même » de la ligne 26 : __l'âme produira le monde comme la semence produit__ ___, la descente étant à la fois production et perte."
+    answer: "l'arbre"
+    alt: ["le vivant", "la plante"]
 - id: "t45c11-p9"
   title: "L'âme se temporalise elle-même"
-  notes: ""
+  notes: |-
+    {coral}**En produisant le monde sensible, l'âme s'est d'abord temporalisée elle-même**{/coral} **: le temps de l'âme précède celui du monde.**
+
+    **Pourquoi ce « d'abord » est-il le pivot du chapitre ?** Il ouvre un ordre : {green}d'abord l'âme, ensuite le monde{/green} (l. 30-35). C'est la thèse que tous les prédécesseurs ont manquée : {red}le temps n'est pas d'abord celui des corps{/red} ; le monde n'est temporel que {amber}secondairement{/amber}, parce qu'il est produit par une âme déjà temporelle. Le chapitre 13 (l. 30-66) le prouvera en remontant de chaque mouvement sensible au mouvement d'âme qui le cause.
+
+    **Pourquoi « à l'imitation de celui de là-bas » ?** Le {violet}monde sensible{/violet} est l'image du {violet}monde intelligible{/violet}, comme l'univers du *Timée* est fait sur le modèle du vivant éternel. L'âme produit en regardant un modèle.
+
+    **Il y a donc un mouvement « là-bas » ?** Oui, et c'est un point à ne pas manquer : l'intelligible n'est {red}pas une immobilité morte{/red}. Sa vie est mouvement, au sens où le {violet}Mouvement{/violet} est l'un des genres de l'être (chap. 3, 9-11 : on le nomme {teal}« « mouvement »{/teal} dans la mesure où {teal}l'on considère sa vie »{/teal}). Mais ce mouvement est {green}atemporel{/green} : il ne passe pas d'un état à un autre. Le monde se meut {teal}« {/teal}d'un mouvement {teal}qui n'est pas celui de là-bas{/teal}, mais {teal}qui ressemble à celui de là-bas »{/teal} : la GF précise que {coral}le mouvement sensible imite le mouvement atemporel des intelligibles{/coral}.
+
+    **Pourquoi « qui veut être une image » ?** Le monde {amber}veut{/amber} : comme l'âme, il est porté par un désir, celui de ressembler à ce qu'il imite. Ce désir sera développé aux lignes 56-59, et le chapitre 4 l'avait annoncé (l'univers {teal}« se hâte vers l'avenir »{/teal}).
+
+    **Pourquoi « s'est temporalisée elle-même » ?** Le verbe ({blue}*khronoun*{/blue}) est un {violet}hapax{/violet}, un mot qui n'apparaît qu'ici dans les traités : Plotin le forge pour une idée neuve. Le réfléchi « elle-même » est décisif : {coral}l'âme n'entre pas dans un temps qui l'attendait, elle se fait temporelle{/coral}. Le temps est {green}une modification de l'âme{/green}, non un milieu.
+
+    **Pourquoi « au lieu de l'éternité » ?** Le temps {amber}remplace{/amber} l'éternité dans la vie de cette puissance : la même vie, qui était éternelle, devient temps. D'où la définition à venir : le temps est une vie.
+
+    ! L'âme ne se met pas {red}dans un temps qui préexisterait{/red} : {green}elle se fait temporelle, et c'est cela, le temps{/green}.
   passage:
-    label: "chap. 11, l. 23-36"
-    part: "La semence et le monde sensible"
+    label: "11, 27-35"
+    part: "L'âme temporalisée et le monde"
     text: |-
       De même, en produisant, à l'imitation de celui de là-bas, le monde sensible, qui se meut d'un mouvement qui n'est pas celui de là-bas, mais qui ressemble à celui de là-bas et qui veut être une image de celui-là, l'âme, d'abord, s'est temporalisée elle-même, en produisant le temps au lieu de l'éternité.
-  points: []
+  points:
+  - id: "t45c11-p9-1"
+    sentence: "« De même, en produisant, ___, le monde sensible, qui se meut d'un mouvement qui n'est pas celui de là-bas, mais qui ressemble à celui de là-bas et qui veut être une image de celui-là, l'âme, d'abord, s'est temporalisée elle-même, en produisant le temps au lieu de l'éternité. »"
+    answer: "à l'imitation de celui de là-bas"
+    alt: []
+  - id: "t45c11-p9-3"
+    sentence: "« De même, en produisant, à l'imitation de celui de là-bas, le monde sensible, qui se meut d'un mouvement qui n'est pas celui de là-bas, mais qui ressemble à celui de là-bas et qui veut être une image de celui-là, l'âme, d'abord, ___, en produisant le temps au lieu de l'éternité. »"
+    answer: "s'est temporalisée elle-même"
+    alt: []
+  - id: "t45c11-p9-4"
+    sentence: "« De même, en produisant, à l'imitation de celui de là-bas, le monde sensible, qui se meut d'un mouvement qui n'est pas celui de là-bas, mais qui ressemble à celui de là-bas et qui veut être une image de celui-là, l'âme, d'abord, s'est temporalisée elle-même, ___. »"
+    answer: "en produisant le temps au lieu de l'éternité"
+    alt: []
+  - id: "t45c11-p9-5"
+    sentence: "« Temporaliser » traduit le grec ___, __seul emploi du verbe dans les traités de Plotin__."
+    answer: "khronoun"
+    alt: ["chronoun"]
+  - id: "t45c11-p9-6"
+    sentence: "Selon la GF, en 45 (III, 7), 11, le mouvement des choses sensibles imite __le mouvement__ ___ __des intelligibles__."
+    answer: "atemporel"
+    alt: []
+  - id: "t45c11-p9-7"
+    sentence: "Traité 45, chap. 3 : la nature intelligible se nomme « « mouvement » dans la mesure où l'on considère ___ »."
+    answer: "sa vie"
+    alt: []
+  - id: "t45c11-p9-8"
+    sentence: "« S'est temporalisée **elle-même** » : l'âme n'entre pas dans un temps qui l'attendait ; __le temps est une__ ___ __de l'âme, non un milieu__."
+    answer: "modification"
+    alt: []
+  - id: "t45c11-p9-e1"
+    sentence: "Le « d'abord » de 45 (III, 7), 11, 30 pose que __le temps est d'abord celui de l'âme__, et que le monde n'est temporel que ___."
+    answer: "secondairement"
+    alt: ["ensuite"]
 - id: "t45c11-p10"
   title: "Le monde dans le temps de l'âme"
-  notes: ""
+  notes: |-
+    {coral}**Le monde est dans le temps parce qu'il est dans l'âme**{/coral}**, et que l'âme est temporelle.**
+
+    **À quoi sert cette seconde étape ?** « Ensuite » achève l'ordre ouvert par « d'abord » : après l'âme, {amber}le monde{/amber}. Elle explique ce que les anciens prenaient pour l'essence du temps : les {yellow}révolutions des astres{/yellow} sont bien dans le temps, mais {green}parce que l'âme les y a inscrites{/green}. {coral}Ils ont pris l'effet pour la cause.{/coral} Les chapitres 12 et 13 en tireront que le ciel ne fait que rendre le temps visible et mesurable.
+
+    **Pourquoi « toutes ses révolutions » ?** La GF y lit {amber}tous les mouvements sensibles{/amber}, et en particulier ceux des astres, dont le *Timée* (36d-e) décrit la mise en place. Rien dans le monde n'échappe au temps, {coral}parce que rien dans le monde n'échappe à l'âme{/coral}.
+
+    **Pourquoi « De fait » ?** Il donne la preuve, en un raisonnement serré : __le monde se meut dans l'âme__ ; __l'âme a son temps__ ; donc {coral}le monde se meut dans le temps de l'âme{/coral}. La prémisse implicite : {amber}ce qui se meut à l'intérieur d'une chose se meut dans le temps de cette chose{/amber}, comme {yellow}le passager d'un navire vit au rythme du voyage{/yellow}.
+
+    **Pourquoi « notre univers, en effet, n'a pas d'autre lieu que l'âme » ?** C'est la prémisse surprenante. On imagine {red}l'âme du monde dans le corps du monde{/red}, comme notre âme dans notre corps ; c'est l'inverse : {green}le corps du monde est dans l'âme{/green}, qui l'enveloppe ({sky}Platon{/sky}, *Timée*, 34b et 36d-e). Le traité 27 (IV, 3), 9 le dit du monde : {teal}« {/teal}il se trouve {teal}dans une âme qui le soutient »{/teal}, et le compare à {yellow}un filet jeté dans l'eau{/yellow}, la mer qui le porte sans qu'il la retienne. L'âme n'étant pas un corps, elle n'a pas de lieu : {coral}c'est elle qui est le lieu du monde{/coral}.
+
+    **Pourquoi « doit » ?** C'est une {amber}nécessité{/amber}, non un fait constaté : le temps du monde se déduit de sa place dans l'âme. La temporalité du monde est {green}dérivée{/green} (GF), ce que le chapitre 13 opposera à ceux qui définissent le temps à partir du mouvement du monde.
+
+    ! {red}Le temps n'est pas dans le monde{/red} : {green}c'est le monde qui est dans le temps{/green}, parce qu'il est dans l'âme.
   passage:
-    label: "chap. 11, l. 23-36"
-    part: "La semence et le monde sensible"
+    label: "11, 27-35"
+    part: "L'âme temporalisée et le monde"
     text: |-
       Ensuite, elle a donné au monde qu'elle a engendré d'être également soumis au temps, parce qu'elle a fait qu'il se retrouvât tout entier dans le temps, en inscrivant dans le temps toutes ses révolutions. De fait, puisque ce monde se meut dans l'âme – notre univers, en effet, n'a pas d'autre lieu que l'âme – c'est également dans le temps qui appartient à cette âme qu'il doit se mouvoir lui aussi.
-  points: []
+  points:
+  - id: "t45c11-p10-1"
+    fragment: "1/2"
+    sentence: "« Ensuite, elle a donné au monde qu'elle a engendré d'être également soumis au temps, parce qu'elle a fait qu'il se retrouvât tout entier dans le temps, ___. »"
+    answer: "en inscrivant dans le temps toutes ses révolutions"
+    alt: []
+  - id: "t45c11-p10-2"
+    fragment: "2/2"
+    sentence: "« De fait, puisque ce monde se meut dans l'âme – notre univers, en effet, ___ – c'est également dans le temps qui appartient à cette âme qu'il doit se mouvoir lui aussi. »"
+    answer: "n'a pas d'autre lieu que l'âme"
+    alt: []
+  - id: "t45c11-p10-4"
+    sentence: "Les « révolutions » que l'âme inscrit dans le temps sont, selon la GF, __tous les mouvements sensibles, et en particulier ceux des__ ___."
+    answer: "astres"
+    alt: []
+  - id: "t45c11-p10-5"
+    sentence: "Comme le *Timée* (34b, 36d-e), Plotin soutient que __ce n'est pas l'âme du monde qui est dans le corps du monde__, mais ___."
+    answer: "le corps du monde qui est dans l'âme"
+    alt: ["l'inverse"]
+  - id: "t45c11-p10-6"
+    sentence: "Traité 27 (IV, 3), 9 : le monde « se trouve dans une âme qui ___ »."
+    answer: "le soutient"
+    alt: []
+  - id: "t45c11-p10-7"
+    sentence: "Traité 27 (IV, 3), 9 : le monde dans l'âme est comparé à un ___ __jeté dans l'eau__."
+    answer: "filet"
+    alt: []
+  - id: "t45c11-p10-8"
+    sentence: "Prémisse implicite de 45 (III, 7), 11, 33-35 : __ce qui se meut dans une chose se meut dans le__ ___ __de cette chose__."
+    answer: "temps"
+    alt: []
+  - id: "t45c11-p10-e1"
+    sentence: "En faisant du temps du monde une conséquence du temps de l'âme, Plotin montre que __les anciens, qui définissaient le temps par les révolutions célestes, ont pris l'effet pour__ ___."
+    answer: "la cause"
+    alt: ["cause"]
 - id: "t45c11-p11"
   title: "Une activité après l'autre"
-  notes: ""
+  notes: |-
+    {coral}**En exerçant ses activités l'une après l'autre, l'âme engendre avec elles la succession.**{/coral}
+
+    **Pourquoi « En effet » ?** La ligne 35 a affirmé que le monde se meut {teal}« dans le temps qui appartient à cette âme »{/teal} ; il faut maintenant montrer {amber}en quoi l'âme est temporelle{/amber}. Le récit cède la place à l'argument : les lignes 35-45 {green}déduisent{/green} le temps de la manière dont l'âme agit, et aboutissent à la définition. C'est l'équivalent de la déduction du chapitre 4, qui tirait l'atemporalité de l'éternité de sa perfection.
+
+    **Pourquoi « une activité, puis une autre, puis une autre encore » ?** Le rythme de la phrase {yellow}imite ce qu'elle dit{/yellow} : la reprise de « puis » fait entendre la succession. L'âme ne fait pas tout à la fois : {coral}elle a plusieurs actes, et ils ne peuvent coexister{/coral}. L'Intellect, lui, est d'un coup tout ce qu'il pense.
+
+    ? Activité (*energeia*) : l'exercice effectif d'une puissance, l'acte par lequel elle s'accomplit (voir [[g-energeia|acte]]).
+
+    **L'âme est-elle donc dans le temps ?** Pas comme une chose qui naît et meurt. La GF renvoie au traité 3 (III, 1), 1 : il y a des réalités {green}impérissables{/green} qui, comme l'âme, {pink}ne produisent pas toujours les mêmes actes{/pink}. {coral}L'âme est impérissable, mais ses actes se succèdent{/coral} : c'est sa vie, non son être, qui s'étend (voir [[g-atemporel|atemporel]]).
+
+    **Pourquoi « en même temps que ses activités » ?** C'est le mot décisif. La succession {red}ne préexiste pas{/red} aux actes, comme {yellow}une suite de cases vides{/yellow} qu'ils viendraient remplir : {green}elle naît avec eux{/green}. Le chapitre 13 le redit : ce mouvement {teal}« {/teal}de même qu'il engendre chacune de ses activités, {teal}engendre aussi leur succession »{/teal} (l. 39-40).
+
+    ! La succession {red}n'est pas un cadre{/red} où l'âme placerait ses actes : {green}elle est engendrée avec eux{/green}.
   passage:
-    label: "chap. 11, l. 35-44"
-    part: "La succession et la vie de l'âme"
+    label: "11, 35-45"
+    part: "La succession, vie de l'âme"
     text: |-
       En effet, puisque l'âme exerce une activité, puis une autre, puis une autre encore qui succède à la précédente, elle a engendré, en même temps que ses activités, la succession.
-  points: []
+  points:
+  - id: "t45c11-p11-1"
+    sentence: "« En effet, puisque l'âme exerce ___ qui succède à la précédente, elle a engendré, en même temps que ses activités, la succession. »"
+    answer: "une activité, puis une autre, puis une autre encore"
+    alt: []
+  - id: "t45c11-p11-2"
+    sentence: "« En effet, puisque l'âme exerce une activité, puis une autre, puis une autre encore qui succède à la précédente, elle a engendré, ___, la succession. »"
+    answer: "en même temps que ses activités"
+    alt: []
+  - id: "t45c11-p11-3"
+    sentence: "Selon le traité 3 (III, 1), 1, l'âme est **impérissable**, __mais elle ne produit pas toujours__ ___."
+    answer: "les mêmes actes"
+    alt: []
+  - id: "t45c11-p11-4"
+    sentence: "Traité 45, chap. 13 : le mouvement de l'âme, « de même qu'il engendre chacune de ses activités, engendre aussi ___ »."
+    answer: "leur succession"
+    alt: []
+  - id: "t45c11-p11-5"
+    sentence: "Dans l'âme, la succession ne préexiste pas aux actes comme un cadre : __elle naît__ ___."
+    answer: "avec eux"
+    alt: ["en même temps qu'eux"]
+  - id: "t45c11-p11-e1"
+    sentence: "Aux lignes 35-45, le chapitre 11 passe du récit à l'argument : il ___ __le temps de la manière dont l'âme agit__, comme le chapitre 4 tirait l'atemporalité de la perfection de l'être."
+    answer: "déduit"
+    alt: []
 - id: "t45c11-p12"
   title: "Altérité de la vie, altérité du temps"
-  notes: ""
+  notes: |-
+    {coral}**Une vie qui devient autre implique un temps autre**{/coral} **: deux états différents d'une même vie ne peuvent être ensemble, ils occupent donc des moments différents.**
+
+    **Que fait cette phrase de plus que la précédente ?** La ligne 37 parlait des {amber}activités{/amber} ; celle-ci passe à {amber}la vie{/amber} tout entière : ce n'est pas seulement un acte qui succède à un autre, c'est la vie de l'âme qui {pink}n'est plus la même{/pink}. Elle fournit le maillon décisif, {coral}de l'altérité à la temporalité{/coral}, sans lequel la définition des lignes 43-45 ne suivrait pas.
+
+    **Pourquoi « un acte de pensée » ?** Le mot ({blue}*dianoia*{/blue}) désigne la {violet}pensée discursive{/violet}, l'acte par excellence de l'âme temporalisée, par opposition à l'{violet}intellection{/violet} atemporelle de l'Intellect (voir [[g-dianoia|pensée discursive]], [[g-noesis|intellection]]).
+
+    ? Pensée discursive (*dianoia*) : la pensée qui va d'une chose à une autre, des prémisses à la conclusion ; {yellow}un raisonnement se parcourt pas à pas, alors qu'une intuition voit tout ensemble{/yellow}.
+
+    **Qu'est-ce qui « n'existait pas auparavant » ?** La GF hésite entre deux sens : {amber}la nouveauté{/amber} (la pensée nouvelle) ou {amber}le temps lui-même{/amber}, qui n'existait pas avant la chute. Elle préfère le premier, parce que le verbe ({blue}*sumproienai*{/blue}, « avancer, apparaître en même temps », seul emploi dans les traités) trouve un écho dans le « elle avance » de la ligne 42. {coral}Penser successivement, c'est faire apparaître du nouveau.{/coral}
+
+    **Pourquoi « n'était pas encore actualisée » ?** L'âme a des pensées {violet}en puissance{/violet}, qu'elle actualise l'une après l'autre. L'Intellect, {teal}« {/teal}une vie {teal}d'emblée illimitée »{/teal}, est tout {green}en acte{/green}. Or ce qui n'est qu'en puissance, tant qu'il ne s'actualise pas, {pink}n'est pas{/pink} : le temps est la condition d'un être qui n'est pas encore tout ce qu'il est.
+
+    **Quelle « vie d'avant » ?** La GF, avec {sky}H. Jonas{/sky}, comprend : {green}l'état précédent de la vie de l'âme elle-même{/green}. {sky}W. Beierwaltes{/sky}, suivi par {sky}F. Ferrari{/sky}, y voit au contraire {red}la vie de l'intelligible, « antérieure » au sens ontologique{/red}. Tout le chapitre, qui parle ici des états successifs de l'âme descendue, va dans le sens de la première lecture.
+
+    **Pourquoi « donc » ?** La prémisse implicite : {amber}__deux vies différentes ne peuvent être simultanées dans le même être__{/amber}. Une même chose ne peut être à la fois ceci et autre chose : elle ne peut l'être qu'{coral}à des moments différents{/coral}. La GF y entend le {sky}*Parménide*{/sky} : {teal}« {/teal}c'est {teal}à un moment qu'il a part à l'être et à un autre moment qu'il n'y a point part »{/teal} (155e). D'où : {coral}l'altérité de la vie implique un temps autre{/coral}.
+
+    ? Altérité : le fait d'être autre ; dans l'Intellect, elle est intégrée à l'identité (les Formes sont autres les unes que les autres, toutes ensemble) ; dans l'âme, elle devient changement.
+
+    ! Le temps {red}n'est pas le changement{/red} : il est ce que le changement de la vie {green}implique{/green}.
   passage:
-    label: "chap. 11, l. 35-44"
-    part: "La succession et la vie de l'âme"
+    label: "11, 35-45"
+    part: "La succession, vie de l'âme"
     text: |-
       Et à mesure qu'un acte de pensée succède à un autre, apparaît en même temps ce qui n'existait pas auparavant, parce que cette pensée n'était pas encore actualisée et que la vie de l'âme à un moment donné n'est pas non plus semblable à celle d'avant. La vie de l'âme est donc sujette à l'altérité, et cette altérité implique, du même coup, un temps autre.
-  points: []
+  points:
+  - id: "t45c11-p12-1"
+    fragment: "1/2"
+    sentence: "« Et à mesure qu'un acte de pensée succède à un autre, apparaît en même temps ___, parce que cette pensée n'était pas encore actualisée et que la vie de l'âme à un moment donné n'est pas non plus semblable à celle d'avant. »"
+    answer: "ce qui n'existait pas auparavant"
+    alt: []
+  - id: "t45c11-p12-3"
+    fragment: "2/2"
+    sentence: "« La vie de l'âme est donc sujette à ___, et cette altérité implique, du même coup, ___. »"
+    answer: "l'altérité ; un temps autre"
+    alt: []
+  - id: "t45c11-p12-4"
+    fragment: "2/2"
+    sentence: "« ___, et cette altérité implique, du même coup, un temps autre. »"
+    answer: "La vie de l'âme est donc sujette à l'altérité"
+    alt: []
+  - id: "t45c11-p12-5"
+    sentence: "En 45 (III, 7), 11, « acte de pensée » traduit ___, __la pensée discursive, par opposition à l'intellection atemporelle__."
+    answer: "dianoia"
+    alt: ["diánoia"]
+  - id: "t45c11-p12-6"
+    sentence: "« Ce qui n'existait pas auparavant » : la GF y lit plutôt __la nouveauté__ que ___."
+    answer: "le temps"
+    alt: []
+  - id: "t45c11-p12-7"
+    sentence: "Pour la GF, avec H. Jonas, « la vie d'avant » est __l'état précédent de la vie de l'âme__ ; pour W. Beierwaltes et F. Ferrari, c'est __la vie de l'___, antérieure au sens ontologique__."
+    answer: "intelligible"
+    alt: ["Intellect"]
+  - id: "t45c11-p12-8"
+    sentence: "Prémisse implicite de 45 (III, 7), 11, 40-41 : __deux vies différentes ne peuvent être__ ___ __dans le même être__."
+    answer: "simultanées"
+    alt: []
+  - id: "t45c11-p12-9"
+    sentence: "*Parménide*, 155e : « c'est à un moment qu'il a part à l'être et ___ »."
+    answer: "à un autre moment qu'il n'y a point part"
+    alt: []
+  - id: "t45c11-p12-10"
+    sentence: "L'âme a des pensées **en puissance**, qu'elle actualise l'une après l'autre ; l'Intellect est tout ___."
+    answer: "en acte"
+    alt: []
+  - id: "t45c11-p12-e1"
+    sentence: "La ligne 40 fournit le maillon décisif de la déduction du temps : __le passage de l'___ __de la vie à la temporalité__."
+    answer: "altérité"
+    alt: []
 - id: "t45c11-p13"
   title: "La vie qui s'étend implique le temps"
-  notes: ""
+  notes: |-
+    {coral}**La vie, en s'étendant, implique le temps**{/coral} **: son avancée implique le temps qui vient, sa part passée le temps passé.**
+
+    **Pourquoi ce second « donc » ?** Il {amber}généralise{/amber} : l'altérité d'un état à l'autre devient l'{violet}extension{/violet} de toute la vie, et le temps reçoit ses dimensions, l'avancée (le présent qui se porte vers ce qui vient) et le {violet}passé{/violet}. La définition n'a plus qu'à être énoncée, ce que fait la phrase suivante.
+
+    **Pourquoi « en s'étendant » ?** L'éternité était {green}« absolument dépourvue d'extension »{/green} (chap. 3, 37-38). La vie de l'âme s'étend : elle se distribue en parties successives, {yellow}comme un fil qu'on déroule{/yellow}. La notice parle d'une {violet}« distension »{/violet} ({blue}*diastasis*{/blue}) de la vie psychique, débitée entre passé, présent et avenir. C'est l'{pink}« étendue qui l'affaiblit »{/pink} de la semence (l. 26) : la comparaison trouve ici son sens.
+
+    **Pourquoi « implique » ?** Le verbe grec ({blue}*ekhein*{/blue}, « avoir ») peut se lire de deux façons : {amber}logiquement{/amber} (« impliquer ») ou {amber}localement{/amber} (« occuper », comme on occupe un lieu). La GF choisit le premier sens, et le choix engage toute la doctrine : si la vie {red}occupait{/red} le temps, le temps serait {red}un cadre{/red} qu'elle remplirait, ce que la fin du chapitre refuse ({teal}« {/teal}ce n'est pas {teal}hors de l'âme qu'il faut saisir le temps »{/teal}). {green}Le temps est ce que l'extension de la vie emporte avec elle.{/green}
+
+    **Pourquoi « la vie qui est passée implique le temps passé » ?** Le passé est {coral}de la vie passée{/coral}. Le temps n'est donc pas un néant : contre ceux qui le réduisent à ce qui n'est plus et à ce qui n'est pas encore, le chapitre 13 dira que celui qui parle ainsi {teal}« {/teal}dit {teal}quelque chose de faux quand il dit « était » et « sera » »{/teal} (l. 49-51). {yellow}Ma jeunesse n'est plus, mais elle a été ma vie : le temps passé, c'est elle.{/yellow}
+
+    ! « Implique » n'est pas « occupe » : le temps n'est pas {red}un espace que la vie remplirait{/red}, {green}il est l'extension même de cette vie{/green}.
   passage:
-    label: "chap. 11, l. 35-44"
-    part: "La succession et la vie de l'âme"
+    label: "11, 35-45"
+    part: "La succession, vie de l'âme"
     text: |-
-      La vie, en s'étendant, implique donc le temps; le fait qu'elle avance sans cesse implique sans cesse le temps et la vie qui est passée implique le temps passé.
-  points: []
+      La vie, en s'étendant, implique donc le temps ; le fait qu'elle avance sans cesse implique sans cesse le temps et la vie qui est passée implique le temps passé.
+  points:
+  - id: "t45c11-p13-1"
+    sentence: "« ___ ; le fait qu'elle avance sans cesse implique sans cesse le temps et la vie qui est passée implique le temps passé. »"
+    answer: "La vie, en s'étendant, implique donc le temps"
+    alt: []
+  - id: "t45c11-p13-3"
+    sentence: "La notice de la GF parle d'une « ___ » (*diastasis*) __de la vie psychique, débitée entre passé, présent et avenir__."
+    answer: "distension"
+    alt: []
+  - id: "t45c11-p13-4"
+    sentence: "En 45 (III, 7), 11, 41-43, la GF donne au verbe grec un sens **logique**, « impliquer », __plutôt qu'un sens__ ___, « occuper »."
+    answer: "locatif"
+    alt: ["local"]
+  - id: "t45c11-p13-5"
+    sentence: "Si la vie « occupait » le temps, __le temps serait un__ ___ __qu'elle remplirait__, ce que la fin du chapitre 11 refuse."
+    answer: "cadre"
+    alt: ["contenant", "lieu"]
+  - id: "t45c11-p13-6"
+    sentence: "Traité 45, chap. 13 : celui qui dit que le temps n'existe pas « dit quelque chose de faux quand il dit ___ »."
+    answer: "« était » et « sera »"
+    alt: ["était et sera"]
+  - id: "t45c11-p13-e1"
+    sentence: "La ligne 41 **généralise** la déduction : l'altérité d'un état à l'autre devient l'___ __de toute la vie, et le temps reçoit ses dimensions__."
+    answer: "extension"
+    alt: []
 - id: "t45c11-p14"
   title: "Le temps comme vie de l'âme qui passe d'un état à un autre"
-  notes: ""
+  notes: |-
+    {coral}**Le temps est la vie de l'âme que son mouvement fait passer d'un état à un autre**{/coral} **: c'est la définition que tout le traité cherchait.**
+
+    **Pourquoi la définition vient-elle maintenant ?** Elle {amber}conclut la déduction{/amber} (« ainsi ») : succession des activités, altérité de la vie, extension de la vie. Elle répond à la question posée au chapitre 7, et elle est construite comme celle de l'éternité : la GF note que la formule (« Si l'on disait… ne dirait-on pas… ? ») est la même qu'au chapitre 5, 25-28. {green}Deux vies, deux définitions parallèles.{/green} Surtout, elle ne contient {coral}aucune référence au monde ni aux corps{/coral} : c'est, pour la notice, le point essentiel, qui l'oppose à toutes les définitions des chapitres 8 à 10.
+
+    **Pourquoi une question ?** Ce n'est pas un doute, mais une {amber}prudence{/amber} : Plotin propose une formule, que les lignes suivantes vont éprouver par la définition de Platon (l. 45-49). La forme interrogative invite aussi à comparer avec la définition de l'éternité.
+
+    **Pourquoi « vie » et « état » ?** Le grec distingue deux mots que le français confond :
+
+    | Mot grec | Traduction | Ce qu'il désigne |
+    | *zôê* | « vie » | la vie comme mode d'être, ce qui distingue le vivant de l'inanimé |
+    | *bios* | « état » | le contenu d'une vie, variable, ce qu'on y fait et ce qu'on y est |
+
+    {green}La vie est une, ses états changent.{/green} {yellow}Une même vie d'homme passe par l'enfance, l'âge adulte et la vieillesse : on ne dit pas qu'elle devient une autre vie.{/yellow} Le temps n'est {red}ni chacun de ces états{/red}, {red}ni leur liste{/red} : {green}il est la vie qui passe de l'un à l'autre{/green}.
+
+    **Pourquoi « que son mouvement fait passer » ?** Le mouvement est {coral}celui de l'âme{/coral}, non des corps : les anciens rattachaient le temps au mouvement, Plotin aussi, mais à un autre mouvement, {amber}celui d'une vie{/amber}. Ce mouvement est {green}continu{/green} (chap. 12, 1-3 : {teal}« {/teal}son activité {teal}s'étend de manière continue »{/teal}).
+
+    ! {red}Le temps n'est pas la suite des états{/red} : {green}il est la vie qui les traverse{/green}.
+  tables:
+  - table: mot-grec-traduction-ce-qu-il-designe
+    exercises:
+    - {kind: bank, column: Traduction}
   passage:
-    label: "chap. 11, l. 43-60"
-    part: "Le temps, vie de l'âme"
+    label: "11, 35-45"
+    part: "La succession, vie de l'âme"
     text: |-
       Si l'on disait, ainsi, que le temps est la vie de l'âme que son mouvement fait passer d'un état à un autre, ne dirait-on pas quelque chose de sensé ?
-  points: []
+  points:
+  - id: "t45c11-p14-1"
+    sentence: "« Si l'on disait, ainsi, que le temps est ___ que son mouvement fait passer d'un état à un autre, ne dirait-on pas quelque chose de sensé ? »"
+    answer: "la vie de l'âme"
+    alt: []
+  - id: "t45c11-p14-2"
+    sentence: "« Si l'on disait, ainsi, que le temps est la vie de l'âme ___, ne dirait-on pas quelque chose de sensé ? »"
+    answer: "que son mouvement fait passer d'un état à un autre"
+    alt: []
+  - id: "t45c11-p14-3"
+    sentence: "« Si l'on disait, ainsi, que ___, ne dirait-on pas quelque chose de sensé ? »"
+    answer: "le temps est la vie de l'âme que son mouvement fait passer d'un état à un autre"
+    alt: []
+  - id: "t45c11-p14-4"
+    sentence: "Dans la définition du temps (45 (III, 7), 11, 43-45), « vie » traduit ___, __la vie comme mode d'être__."
+    answer: "zôê"
+    alt: ["zoè", "zoê", "zôè"]
+  - id: "t45c11-p14-5"
+    sentence: "Dans la définition du temps (45 (III, 7), 11, 43-45), « état » traduit ___, __le contenu variable d'une vie__."
+    answer: "bios"
+    alt: []
+  - id: "t45c11-p14-6"
+    sentence: "La définition du temps est construite comme celle de **l'éternité**, au chapitre ___ du traité 45 (« Si l'on disait… »)."
+    answer: "5"
+    alt: ["cinq"]
+  - id: "t45c11-p14-7"
+    sentence: "Pour la notice de la GF, le point essentiel de la définition du temps est qu'elle ne contient __aucune référence au monde ni aux__ ___."
+    answer: "corps"
+    alt: ["choses sensibles"]
+  - id: "t45c11-p14-e1"
+    sentence: "La définition des lignes 43-45 **conclut la déduction** et répond à la question posée au chapitre ___ du traité 45 : qu'est-ce que le temps ?"
+    answer: "7"
+    alt: ["sept"]
 - id: "t45c11-p15"
   title: "Une autre vie, homonyme de celle de là-bas"
-  notes: ""
+  notes: |-
+    {coral}**Si l'éternité est une vie et le temps son image, le temps est une autre vie, homonyme de la première.**{/coral}
+
+    **Pourquoi « Car » ?** Il justifie la définition, qui pouvait surprendre (le temps, une vie ?), en la tirant de deux thèses déjà acquises : la définition de l'éternité (chap. 3 et 5) et celle de Platon (*Timée*, 37d). {amber}La définition n'est pas une invention{/amber} : elle découle de ce qu'on savait. Ainsi s'ouvre la section 45-59, qui dit {green}en quel sens le temps est une image{/green}.
+
+    **Le raisonnement**, en trois temps :
+    - __l'éternité est une vie__ en repos, identique, immuable, d'emblée illimitée ;
+    - __le temps est une image de l'éternité__ ;
+    - or {amber}l'image d'une vie ne peut être qu'une vie{/amber}, mais dégradée ; donc {coral}le temps est une autre vie{/coral}.
+
+    La prémisse implicite est la troisième : {yellow}le portrait d'un homme est encore un homme, en image, et non un arbre{/yellow}. L'image garde {green}le genre de son modèle{/green} en perdant {pink}sa perfection{/pink}.
+
+    **Pourquoi « tout comme cet univers est une image de celui de là-bas » ?** Le parallèle fixe la proportion : {green}temps / éternité = monde sensible / monde intelligible{/green}. Il en tire la conséquence que la ligne 30 annonçait : le monde et son temps sont produits ensemble, par la même âme.
+
+    ? Homonymie : deux choses sont homonymes quand elles portent le même nom sans admettre la même définition. Aristote ouvre les *Catégories* par cet exemple ; la GF prend celui de {yellow}la clef et la clavicule{/yellow}, dites du même mot grec ({blue}*kleis*{/blue}).
+
+    **Pourquoi « comme homonyme » ?** Chez Plotin, l'homonymie dit plus que chez Aristote : un {coral}rapport hiérarchique{/coral}. La vie de l'âme descendue et la vie de l'intelligible ne sont pas {pink}vie au même degré{/pink} : la première est {green}une image affaiblie{/green} de la seconde. Le traité 46 (I, 4), 3 le montre de la vie en général : la vie véritable est celle de l'intelligible, et les autres n'en sont que des images.
+
+    ! Homonyme ne veut pas dire {red}sans rapport{/red} : chez Plotin, {green}l'homonyme est l'image dégradée de ce dont il porte le nom{/green}.
   passage:
-    label: "chap. 11, l. 43-60"
-    part: "Le temps, vie de l'âme"
+    label: "11, 45-59"
+    part: "Le temps, image de l'éternité"
     text: |-
       Car si l'éternité est une vie en repos, qui demeure dans l'identité, immuable et d'emblée illimitée, et si le temps doit être pour sa part une image de l'éternité – tout comme cet univers est une image de celui de là-bas –, alors, au lieu d'être la vie de là-bas, il faut dire que le temps est une autre vie, comme homonyme de celle-là.
-  points: []
+  points:
+  - id: "t45c11-p15-1"
+    sentence: "« Car si l'éternité est ___, qui demeure dans l'identité, immuable et d'emblée illimitée, et si le temps doit être pour sa part une image de l'éternité – tout comme cet univers est une image de celui de là-bas –, alors, au lieu d'être la vie de là-bas, il faut dire que le temps est une autre vie, comme homonyme de celle-là. »"
+    answer: "une vie en repos"
+    alt: []
+  - id: "t45c11-p15-3"
+    sentence: "« Car si l'éternité est une vie en repos, qui demeure dans l'identité, immuable et d'emblée illimitée, et si le temps doit être pour sa part une image de l'éternité – tout comme cet univers est une image de celui de là-bas –, alors, au lieu d'être la vie de là-bas, il faut dire que le temps est une autre vie, ___. »"
+    answer: "comme homonyme de celle-là"
+    alt: []
+  - id: "t45c11-p15-4"
+    sentence: "« Car si l'éternité est une vie en repos, qui demeure dans l'identité, immuable et d'emblée illimitée, et si le temps doit être pour sa part une image de l'éternité – tout comme cet univers est une image de celui de là-bas –, alors, au lieu d'être la vie de là-bas, il faut dire que ___. »"
+    answer: "le temps est une autre vie, comme homonyme de celle-là"
+    alt: []
+  - id: "t45c11-p15-5"
+    sentence: "Prémisse implicite de 45 (III, 7), 11, 45-49 : __l'image d'une vie ne peut être__ ___, mais dégradée."
+    answer: "qu'une vie"
+    alt: ["une vie"]
+  - id: "t45c11-p15-6"
+    sentence: "Deux choses sont **homonymes** quand elles portent ___ __sans admettre la même définition__."
+    answer: "le même nom"
+    alt: []
+  - id: "t45c11-p15-7"
+    sentence: "Exemple d'homonymie de la GF : **la clef et la clavicule**, dites du même mot grec ___."
+    answer: "kleis"
+    alt: ["kleís"]
+  - id: "t45c11-p15-8"
+    sentence: "Chez Plotin, à la différence d'Aristote, l'homonymie implique __un rapport__ ___ : la vie de l'âme est une image affaiblie de celle de l'intelligible."
+    answer: "hiérarchique"
+    alt: []
+  - id: "t45c11-p15-9"
+    sentence: "Le parallèle des lignes 47-48 pose la proportion : __temps / éternité = monde sensible /__ ___."
+    answer: "monde intelligible"
+    alt: ["intelligible"]
+  - id: "t45c11-p15-e1"
+    sentence: "« Car » justifie la définition du temps en la tirant de la définition de l'éternité et de celle du ___ : __elle n'est pas une invention__."
+    answer: "Timée"
+    alt: []
 - id: "t45c11-p16"
   title: "Le temps n'est pas l'éternité"
-  notes: ""
+  notes: |-
+    {coral}**Le temps est la vie de cette puissance de l'âme, et chacun de ses traits est l'envers d'un trait de l'éternité**{/coral}**.**
+
+    **À quoi servent ces cinq « il n'est pas… mais » ?** Ils {amber}déplient « une autre vie »{/amber}. Chaque antithèse reprend un terme de la définition de l'éternité (l. 1-4 et 45-46) et le renverse : la phrase est {green}le portrait du temps en négatif{/green}. Les lignes 56-59 en donneront le côté positif : chacune de ces privations est aussi une manière d'imiter.
+
+    | Ce que le temps n'est pas | Ce qu'il est |
+    | le mouvement de l'intellection | le mouvement d'une certaine partie de l'âme |
+    | l'identité, ce qui demeure en soi | ce qui ne demeure pas, aux actes toujours différents |
+    | l'inétendu et l'un | une image de l'unité : la continuité |
+    | d'emblée illimité et total | ce qui tend sans limites vers le moment ultérieur |
+    | un tout d'un bloc | un tout par parties, dont la totalisation est à venir |
+
+    **Quelle « certaine partie » ?** Celle qui a voulu quitter l'intelligible (l. 20-21). Le temps n'est pas {red}le mouvement de l'intellection{/red}, la vie de l'Intellect, qui est l'éternité : {green}il est le mouvement d'une partie de l'âme{/green}, celle qui se consacre au monde sensible.
+
+    **Pourquoi « une image de l'unité, l'unité qui consiste dans la continuité » ?** Le temps n'est pas sans unité : il a {violet}l'unité du continu{/violet}, où {yellow}chaque instant touche le suivant sans intervalle, comme les points d'une ligne{/yellow}. C'est l'{pink}unité extérieure{/pink} de la semence développée (l. 26) : une unité qu'on a, non qu'on est. De quelle unité est-elle l'image ? {sky}P. Aubenque{/sky} lit {red}l'Un, premier principe{/red}, et en tire que le temps s'apparenterait davantage à l'Un que l'Intellect. La GF répond que {green}c'est l'unité de l'Intellect{/green} : la même ligne parle de l'{teal}« inétendu »{/teal}, trait distinctif de l'éternité dans tout le traité.
+
+    ? Continuité : unité de ce dont les parties se suivent sans interruption.
+
+    **Pourquoi « sans limites » ne contredit-il pas « illimité » ?** Il y a deux infinis. L'éternité est illimitée {green}en acte{/green} : elle ne manque de rien. Le temps est illimité {pink}parce qu'il n'est jamais achevé{/pink} : il {teal}« tend toujours et sans limites vers le moment ultérieur »{/teal}, {yellow}comme la suite des nombres, à laquelle on peut toujours ajouter un de plus{/yellow}. {coral}L'infini du temps est un manque, celui de l'éternité une plénitude.{/coral}
+
+    **Pourquoi « la totalisation sera toujours à venir » ?** La GF garde ici un futur (*esomenon*) que d'autres éditeurs suppriment. Il dit l'essentiel : {coral}le temps n'est jamais tout{/coral}. Le chapitre 4 l'avait dit des choses engendrées : leur être va {teal}« {/teal}depuis le premier instant de leur naissance {teal}jusqu'à ce qu'elles soient parvenues à leur dernier moment »{/teal} (l. 24-26) ; une réalité temporelle n'est complète {pink}qu'au moment où elle n'est plus{/pink}.
+
+    ! La continuité n'est pas {red}une forme supérieure de l'unité, proche de l'Un{/red} : {green}elle est l'image affaiblie de l'unité de l'Intellect{/green}.
+  tables:
+  - table: ce-que-le-temps-n-est-pas-ce-qu-il-est
+    exercises:
+    - {kind: bank, column: Ce qu'il est}
+    - {kind: cell, column: Ce que le temps n'est pas}
   passage:
-    label: "chap. 11, l. 43-60"
-    part: "Le temps, vie de l'âme"
+    label: "11, 45-59"
+    part: "Le temps, image de l'éternité"
     text: |-
-      Le temps est la vie de cette puissance de l'âme: il n'est pas le mouvement de l'intellection, mais celui d'une certaine partie de l'âme; il n'est pas l'identité, l'immuabilité et ce qui demeure en soi, mais ce qui ne demeure pas dans l'identité et dont les actes sont toujours différents; il n'est pas quelque chose d'inétendu et d'un, mais une image de l'unité, l'unité qui consiste dans la continuité; il n'est pas d'emblée illimité et total, mais il tend toujours et sans limites vers le moment ultérieur; il n'est pas un tout qui existe d'un bloc, mais un tout qui existera parties par parties et dont la totalisation sera toujours à venir.
-  points: []
+      Le temps est la vie de cette puissance de l'âme : il n'est pas le mouvement de l'intellection, mais celui d'une certaine partie de l'âme ; il n'est pas l'identité, l'immuabilité et ce qui demeure en soi, mais ce qui ne demeure pas dans l'identité et dont les actes sont toujours différents ; il n'est pas quelque chose d'inétendu et d'un, mais une image de l'unité, l'unité qui consiste dans la continuité ; il n'est pas d'emblée illimité et total, mais il tend toujours et sans limites vers le moment ultérieur ; il n'est pas un tout qui existe d'un bloc, mais un tout qui existera parties par parties et dont la totalisation sera toujours à venir.
+  points:
+  - id: "t45c11-p16-1"
+    fragment: "1/2"
+    sentence: "« Le temps est ___ : il n'est pas le mouvement de l'intellection, mais celui d'une certaine partie de l'âme ; il n'est pas l'identité, l'immuabilité et ce qui demeure en soi, mais ce qui ne demeure pas dans l'identité et dont les actes sont toujours différents ; »"
+    answer: "la vie de cette puissance de l'âme"
+    alt: []
+  - id: "t45c11-p16-2"
+    fragment: "1/2"
+    sentence: "« Le temps est la vie de cette puissance de l'âme : il n'est pas ___, mais celui ___ ; il n'est pas l'identité, l'immuabilité et ce qui demeure en soi, mais ce qui ne demeure pas dans l'identité et dont les actes sont toujours différents ; »"
+    answer: "le mouvement de l'intellection ; d'une certaine partie de l'âme"
+    alt: []
+  - id: "t45c11-p16-4"
+    fragment: "2/2"
+    sentence: "« il n'est pas quelque chose d'inétendu et d'un, mais une image de l'unité, l'unité qui consiste ___ ; il n'est pas d'emblée illimité et total, mais il tend toujours et sans limites vers le moment ultérieur ; il n'est pas un tout qui existe d'un bloc, mais un tout qui existera parties par parties et dont la totalisation sera toujours à venir. »"
+    answer: "dans la continuité"
+    alt: []
+  - id: "t45c11-p16-5"
+    fragment: "2/2"
+    sentence: "« il n'est pas quelque chose d'inétendu et d'un, mais ___ ; il n'est pas d'emblée illimité et total, mais il tend toujours et sans limites vers le moment ultérieur ; il n'est pas un tout qui existe d'un bloc, mais un tout qui existera parties par parties et dont la totalisation sera toujours à venir. »"
+    answer: "une image de l'unité, l'unité qui consiste dans la continuité"
+    alt: []
+  - id: "t45c11-p16-6"
+    fragment: "2/2"
+    sentence: "« il n'est pas quelque chose d'inétendu et d'un, mais une image de l'unité, l'unité qui consiste dans la continuité ; il n'est pas d'emblée illimité et total, mais ___ ; il n'est pas un tout qui existe d'un bloc, mais un tout qui existera parties par parties et dont la totalisation sera toujours à venir. »"
+    answer: "il tend toujours et sans limites vers le moment ultérieur"
+    alt: []
+  - id: "t45c11-p16-7"
+    fragment: "2/2"
+    sentence: "« il n'est pas quelque chose d'inétendu et d'un, mais une image de l'unité, l'unité qui consiste dans la continuité ; il n'est pas d'emblée illimité et total, mais il tend toujours et sans limites vers le moment ultérieur ; il n'est pas un tout qui existe d'un bloc, mais un tout qui existera ___ et ___. »"
+    answer: "parties par parties ; dont la totalisation sera toujours à venir"
+    alt: []
+  - id: "t45c11-p16-8"
+    sentence: "En 45 (III, 7), 11, l'unité dont le temps est l'image est, selon P. Aubenque, ___ ; __selon la GF, l'unité de l'Intellect__."
+    answer: "l'Un"
+    alt: ["l'Un, premier principe", "Un"]
+  - id: "t45c11-p16-9"
+    sentence: "La GF lit dans l'« image de l'unité » __l'unité de l'Intellect__, parce que la même ligne parle de l'« ___ », trait distinctif de l'éternité."
+    answer: "inétendu"
+    alt: []
+  - id: "t45c11-p16-10"
+    sentence: "L'éternité est illimitée **en acte**, car elle ne manque de rien ; le temps est illimité __parce qu'il n'est jamais__ ___."
+    answer: "achevé"
+    alt: ["complet"]
+  - id: "t45c11-p16-11"
+    sentence: "Traité 45, chap. 4 : l'être des choses engendrées va « depuis le premier instant de leur naissance jusqu'à ___ »."
+    answer: "ce qu'elles soient parvenues à leur dernier moment"
+    alt: []
+  - id: "t45c11-p16-e1"
+    sentence: "Les cinq antithèses des lignes 49-56 déplient « **une autre vie** » : chacune reprend un terme de la définition de l'___ __et le renverse__."
+    answer: "éternité"
+    alt: []
 - id: "t45c11-p17"
   title: "Imiter ce qui est d'un bloc"
-  notes: ""
+  notes: |-
+    {coral}**En acquérant sans cesse de nouvelles déterminations, le temps imite ce qui possède tout d'un bloc**{/coral}**.**
+
+    **Pourquoi cette phrase après la liste des différences ?** Elle répond au {amber}problème du chapitre{/amber} : comment ce qui naît d'un refus de l'éternité peut-il encore en être l'image ? Les lignes 49-56 ont dit en quoi le temps {pink}n'est pas{/pink} l'éternité ; celles-ci disent {green}en quoi il lui ressemble{/green}, comme la note de la GF l'annonçait dès la ligne 20. Elles reprennent le chapitre 4 : l'univers {teal}« {/teal}se hâte vers l'avenir {teal}sans vouloir rester immobile, et tire à lui l'être qui est le sien »{/teal}, {teal}« {/teal}sous l'impulsion {teal}d'une sorte de désir de la réalité »{/teal} (l. 29-31).
+
+    **Pourquoi « s'il désire être dans l'être » ?** Le temps est porté par {violet}un désir{/violet} : non plus le désir d'autre chose qui l'a fait naître, mais {green}le désir de l'être{/green}, de la plénitude perdue. {coral}Le temps naît d'un refus de l'éternité et vit d'un désir de la retrouver.{/coral} C'est le paradoxe que la notice souligne : la temporalité se conçoit {amber}indissociablement{/amber} à partir de ce refus et de ce désir.
+
+    **Comment acquérir sans cesse, est-ce imiter ?** Ce qui ne peut avoir {green}tout à la fois{/green} cherche à l'avoir {pink}tout, une chose après l'autre{/pink}. La somme ne s'achève jamais, mais elle {amber}tend{/amber} vers le tout : {yellow}celui qui ne peut voir un paysage d'un regard le parcourt sans fin, pour en avoir au moins tout, l'un après l'autre{/yellow}. L'illimité du temps (sans fin) imite l'illimité de l'éternité (sans manque) ; sa continuité imite son unité.
+
+    **Pourquoi « son être, ainsi, imitera bien l'être de l'intelligible » ?** Le temps a donc {coral}de l'être{/coral}, celui d'une image : {pink}moins{/pink} que l'éternité, qui possède tout, mais {green}non un néant{/green}, puisqu'il est la vie même de l'âme.
+
+    ! L'imitation {red}n'abolit pas la différence{/red} : le temps {green}ne rejoint jamais{/green} l'éternité, et sa totalisation reste à venir.
   passage:
-    label: "chap. 11, l. 43-60"
-    part: "Le temps, vie de l'âme"
+    label: "11, 45-59"
+    part: "Le temps, image de l'éternité"
     text: |-
       De cette façon, en effet – c'est-à-dire s'il désire être dans l'être en acquérant sans cesse de nouvelles déterminations – le temps imitera bien ce qui est d'emblée total, d'un bloc, et d'emblée illimité. Car son être, ainsi, imitera bien l'être de l'intelligible.
-  points: []
+  points:
+  - id: "t45c11-p17-1"
+    fragment: "1/2"
+    sentence: "« De cette façon, en effet – c'est-à-dire s'il désire être dans l'être ___ – le temps imitera bien ce qui est d'emblée total, d'un bloc, et d'emblée illimité. »"
+    answer: "en acquérant sans cesse de nouvelles déterminations"
+    alt: []
+  - id: "t45c11-p17-3"
+    fragment: "1/2"
+    sentence: "« De cette façon, en effet – c'est-à-dire s'il désire être dans l'être en acquérant sans cesse de nouvelles déterminations – le temps imitera bien ___. »"
+    answer: "ce qui est d'emblée total, d'un bloc, et d'emblée illimité"
+    alt: []
+  - id: "t45c11-p17-4"
+    sentence: "Traité 45, chap. 4 : l'univers « se hâte vers l'avenir sans vouloir rester immobile, et tire à lui ___ »."
+    answer: "l'être qui est le sien"
+    alt: []
+  - id: "t45c11-p17-5"
+    sentence: "Selon la notice de la GF, la temporalité se conçoit indissociablement à partir du refus de l'éternité et du ___ __de s'y réassimiler__."
+    answer: "désir"
+    alt: []
+  - id: "t45c11-p17-6"
+    sentence: "L'illimité du temps, **sans fin**, imite l'illimité de l'éternité, ___."
+    answer: "sans manque"
+    alt: []
+  - id: "t45c11-p17-7"
+    sentence: "Le temps a **l'être d'une image** : moins que l'éternité, mais __non un__ ___."
+    answer: "néant"
+    alt: ["non-être"]
+  - id: "t45c11-p17-e1"
+    sentence: "Après la liste des différences, les lignes 56-59 répondent au problème du chapitre : __comment un temps né d'un refus de l'éternité peut-il encore l'___ ?__"
+    answer: "imiter"
+    alt: []
 - id: "t45c11-p18"
   title: "Ni hors de l'âme, ni après elle"
-  notes: ""
+  notes: |-
+    {coral}**Le temps est dans l'âme comme l'éternité est dans l'être**{/coral} **: il lui appartient, il n'est ni hors d'elle, ni à sa suite.**
+
+    **Pourquoi finir sur cette analogie ?** Elle {amber}referme le chapitre et unifie le traité{/amber} : la GF la dit {violet}stricte{/violet}, {green}éternité / être = temps / âme{/green}. Chacun des deux termes est inhérent au sien, sans intermédiaire. Elle désigne aussi, d'un mot, {red}l'erreur commune de tous les prédécesseurs{/red} : avoir cherché le temps {red}hors de l'âme{/red}, dans le mouvement des corps (chap. 8-10). Les chapitres 12 et 13 en tireront les conséquences sur le ciel, qui ne fait que manifester le temps.
+
+    **Pourquoi « un accompagnement » ?** Le mot ({blue}*parakolouthêma*{/blue}) vient de la définition {sky}épicurienne{/sky} du temps, écartée au chapitre 10 ({teal}« {/teal}ce qui {teal}accompagne le mouvement »{/teal}). Son préfixe dit {red}une relation extrinsèque{/red} : marcher à côté. La GF l'oppose au verbe du chapitre 3, 5 ({blue}*epakolouthein*{/blue}, « appartenir à »), qui dit {green}l'inhérence{/green}. {yellow}L'ombre accompagne le promeneur ; la marche lui appartient.{/yellow} Le temps n'est pas l'ombre de la vie de l'âme : {coral}il est cette vie{/coral}.
+
+    **Pourquoi « ni ne lui est postérieur » ?** Le temps n'est pas {red}un effet{/red} qui suivrait l'âme : il naît {green}en même temps que son mouvement{/green} (l. 17 : « et le temps, lui aussi, se mit en mouvement »), comme l'éternité n'est pas un produit de l'être.
+
+    **Pourquoi « se manifeste dans l'âme elle-même » ?** Le mot ({blue}*enorômenon*{/blue}) est celui que le chapitre 3, 6 employait pour l'éternité, une nature {teal}« qui se manifeste en elles »{/teal}, dans les choses de là-bas. Le parallèle est voulu jusque dans le vocabulaire.
+
+    **Dans quelle âme ?** D'abord {green}l'âme du monde{/green}, dans laquelle l'univers se meut. Mais le chapitre 13 l'étend : le temps est {teal}« {/teal}dans toute âme de cette sorte, {teal}qu'il est de façon similaire en chacune d'elles, et que toutes sont une »{/teal} (l. 66-67). {coral}Le temps est en nous parce que nos âmes ne font qu'une avec celle du monde{/coral}, et il ne se disperse pas pour autant.
+
+    ! « Dans l'âme » ne veut pas dire {red}dans ma conscience{/red} : {green}le temps est dans l'âme du monde, et, de façon semblable, en chaque âme{/green}.
   passage:
-    label: "chap. 11, l. 59-64"
+    label: "11, 59-62"
     part: "Le temps est dans l'âme"
     text: |-
-      Et ce n'est pas hors de l'âme qu'il faut saisir le temps, non plus qu'il ne faut, là-bas, saisir l'éternité hors de l'être; il n'est pas un accompagnement de l'âme ni ne lui est postérieur, pas plus que l'éternité ne l'est là-bas; il faut le concevoir, au contraire, comme ce qui se manifeste dans l'âme elle-même, comme ce qui est en elle et qui lui appartient, ainsi qu'il en va pour l'éternité.
-  points: []
+      Et ce n'est pas hors de l'âme qu'il faut saisir le temps, non plus qu'il ne faut, là-bas, saisir l'éternité hors de l'être ; il n'est pas un accompagnement de l'âme ni ne lui est postérieur, pas plus que l'éternité ne l'est là-bas ; il faut le concevoir, au contraire, comme ce qui se manifeste dans l'âme elle-même, comme ce qui est en elle et qui lui appartient, ainsi qu'il en va pour l'éternité.
+  points:
+  - id: "t45c11-p18-1"
+    sentence: "« Et ce n'est pas ___ qu'il faut saisir le temps, non plus qu'il ne faut, là-bas, saisir l'éternité hors de l'être ; il n'est pas un accompagnement de l'âme ni ne lui est postérieur, pas plus que l'éternité ne l'est là-bas ; il faut le concevoir, au contraire, comme ce qui se manifeste dans l'âme elle-même, comme ce qui est en elle et qui lui appartient, ainsi qu'il en va pour l'éternité. »"
+    answer: "hors de l'âme"
+    alt: []
+  - id: "t45c11-p18-2"
+    sentence: "« Et ce n'est pas hors de l'âme qu'il faut saisir le temps, non plus qu'il ne faut, là-bas, saisir l'éternité hors de l'être ; il n'est pas ___ ni ne lui est postérieur, pas plus que l'éternité ne l'est là-bas ; il faut le concevoir, au contraire, comme ce qui se manifeste dans l'âme elle-même, comme ce qui est en elle et qui lui appartient, ainsi qu'il en va pour l'éternité. »"
+    answer: "un accompagnement de l'âme"
+    alt: []
+  - id: "t45c11-p18-3"
+    sentence: "« Et ce n'est pas hors de l'âme qu'il faut saisir le temps, non plus qu'il ne faut, là-bas, saisir l'éternité hors de l'être ; il n'est pas un accompagnement de l'âme ni ne lui est postérieur, pas plus que l'éternité ne l'est là-bas ; il faut le concevoir, au contraire, comme ___, comme ce qui est en elle et qui lui appartient, ainsi qu'il en va pour l'éternité. »"
+    answer: "ce qui se manifeste dans l'âme elle-même"
+    alt: []
+  - id: "t45c11-p18-5"
+    sentence: "La fin du chapitre 11 pose une **analogie stricte** : __l'éternité est à l'être ce que le temps est à__ ___."
+    answer: "l'âme"
+    alt: ["âme"]
+  - id: "t45c11-p18-6"
+    sentence: "« Accompagnement » traduit le grec ___, __mot de la définition épicurienne du temps__."
+    answer: "parakolouthêma"
+    alt: ["parakolouthema"]
+  - id: "t45c11-p18-7"
+    sentence: "Le préfixe de *parakolouthêma* dit une relation ___, __à la différence d'*epakolouthein*, « appartenir à », qui dit l'inhérence__."
+    answer: "extrinsèque"
+    alt: ["extérieure"]
+  - id: "t45c11-p18-8"
+    sentence: "Traité 45, chap. 13 : le temps est « dans toute âme de cette sorte, qu'il est de façon similaire en chacune d'elles, et que ___ »."
+    answer: "toutes sont une"
+    alt: []
+  - id: "t45c11-p18-e1"
+    sentence: "La fin du chapitre 11 désigne l'erreur commune des prédécesseurs de Plotin : __avoir cherché le temps__ ___, dans le mouvement des corps."
+    answer: "hors de l'âme"
+    alt: []
+- id: "t45c11-o1"
+  title: "Le temps, la vie et la mort"
+  notes: |-
+    **Le chapitre 11 renverse le rapport ordinaire de la vie et du temps :** {red}**on mesure d'ordinaire la vie par le temps**{/red} **(une vie longue, une vie brève) ;** {green}**Plotin définit le temps par la vie**{/green}**.** La vie est première, le temps n'en est qu'une manière : la vie de ce qui ne possède pas tout à la fois.
+
+    **La vie se dit en deux sens.** L'éternité est une {violet}vie{/violet}, le temps une {violet}vie{/violet} {amber}homonyme{/amber}. La vie n'est donc pas d'abord celle des corps : sa forme pleine est {green}la vie de l'Intellect{/green}, possédée tout entière ; la vie temporelle, celle de l'âme et de tout ce qu'elle anime, en est {pink}l'image dispersée{/pink}. {coral}Vivre dans le temps, c'est vivre moins.{/coral}
+
+    **La vie bonne ne se mesure pas à sa durée.** Le traité 36 (I, 5), 7 en tire la conséquence éthique : {teal}« {/teal}De manière générale, {teal}la durée temporelle implique la dispersion de l'unité »{/teal} ; le bonheur, vie de ce qui est, ne s'additionne pas : {teal}« {/teal}Il ne faut donc pas {teal}mesurer cette vie à l'aune du temps, mais à celle de l'éternité »{/teal}. {coral}Une vie plus longue n'est pas plus heureuse.{/coral}
+
+    **Le vivant temporel n'est complet qu'à sa mort.** Une réalité engendrée reçoit son être {yellow}morceau par morceau{/yellow}, du premier instant de sa naissance à son dernier moment ; {teal}« {/teal}si on le leur retirait, {teal}leur vie s'en trouverait écourtée, et leur être, par conséquent, s'en trouverait aussi diminué »{/teal} (traité 45, chap. 4, 26-28). D'où un paradoxe de la mort : {pink}la totalisation d'une vie temporelle n'arrive qu'au moment où elle cesse{/pink}. Le temps, un tout {teal}« {/teal}dont la totalisation {teal}sera toujours à venir »{/teal}, est la forme même de cette incomplétude.
+
+    **La croissance est une dispersion.** L'image de la semence (l. 22-26) pense le développement du vivant à rebours de l'intuition : {yellow}l'arbre a plus de parties que le gland, il a moins d'unité{/yellow}. La croissance déploie dans l'étendue une {violet}raison formelle{/violet} qui, ramassée, était plus forte.
+
+    **Vivre dans le temps, c'est désirer.** Le temps naît d'un désir (plus que le présent) et vit d'un désir (être dans l'être). {coral}Toute vie temporelle est tension vers ce qui lui manque{/coral}, alors que {teal}« {/teal}les êtres premiers et bienheureux, eux, {teal}n'ont pas même de désir de l'avenir »{/teal} (chap. 4, 33-34).
+
+    **Nous vivons des deux vies.** {teal}« Il faut donc bien que nous-mêmes ayons part à l'éternité »{/teal} (chap. 7, 4-5) : par la partie de l'âme qui n'est pas descendue, nous vivons aussi hors du temps. Celui qui contemplerait l'éternité sans se lasser {teal}« {/teal}ne va-t-il pas s'élancer lui-même vers l'éternité, {teal}sans se détourner d'elle en aucune façon, et devenir ainsi semblable à elle et éternel »{/teal} (chap. 5, 8-11) ? {green}Le sens de la vie est de remonter de la vie qui s'étend à la vie qui demeure.{/green}
+
+    | Question sur la vie | Ce que le traité 45 en fait penser |
+    | qu'est-ce que vivre ? | une activité, possédée tout entière (éternité) ou étendue (temps) |
+    | une vie longue vaut-elle mieux ? | non : le bonheur se mesure à l'éternité, non à la durée |
+    | quand une vie est-elle complète ? | jamais dans le temps, sinon à son terme, quand elle n'est plus |
+    | croître, est-ce gagner ? | c'est disperser l'unité de la semence |
+
+    ! L'éternité n'est pas {red}l'immortalité comme survie sans fin{/red} : {green}c'est une vie qui ne s'étend pas{/green}. Vivre toujours, dans le temps, ce serait encore manquer.
+  tables:
+  - table: question-sur-la-vie-ce-que-le-traite-45-en-fait-penser
+    exercises:
+    - {kind: bank, column: Ce que le traité 45 en fait penser}
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "t45c11-o1-1"
+    sentence: "Plotin renverse le rapport ordinaire : __on mesure d'ordinaire la vie par le temps__ ; lui définit le temps par ___."
+    answer: "la vie"
+    alt: ["vie"]
+  - id: "t45c11-o1-2"
+    sentence: "Pour Plotin, la forme pleine de la **vie** est __la vie de l'___, possédée tout entière__ ; la vie temporelle en est l'image dispersée."
+    answer: "Intellect"
+    alt: ["intelligible"]
+  - id: "t45c11-o1-3"
+    sentence: "Traité 36 (I, 5), 7 : « De manière générale, la durée temporelle implique ___ »."
+    answer: "la dispersion de l'unité"
+    alt: []
+  - id: "t45c11-o1-4"
+    sentence: "Traité 36 (I, 5), 7 : « Il ne faut donc pas mesurer cette vie à l'aune du temps, mais ___ »."
+    answer: "à celle de l'éternité"
+    alt: []
+  - id: "t45c11-o1-5"
+    sentence: "Traité 45, chap. 4 : si l'on retirait aux choses engendrées leur avenir, « leur vie s'en trouverait écourtée, et leur être, par conséquent, ___ »."
+    answer: "s'en trouverait aussi diminué"
+    alt: []
+  - id: "t45c11-o1-6"
+    sentence: "Paradoxe de la mort chez Plotin : __la totalisation d'une vie temporelle n'arrive qu'au moment où__ ___."
+    answer: "elle cesse"
+    alt: ["elle n'est plus"]
+  - id: "t45c11-o1-7"
+    sentence: "Selon l'image de la semence (45 (III, 7), 11), la **croissance** du vivant n'est pas un enrichissement mais une ___."
+    answer: "dispersion"
+    alt: []
+  - id: "t45c11-o1-8"
+    sentence: "Traité 45, chap. 7 : « Il faut donc bien que nous-mêmes ayons part ___ »."
+    answer: "à l'éternité"
+    alt: []
+  - id: "t45c11-o1-9"
+    sentence: "Traité 45, chap. 5 : celui qui contemplerait l'éternité sans se lasser ne va-t-il pas « devenir ainsi ___ » ?"
+    answer: "semblable à elle et éternel"
+    alt: []
+  - id: "t45c11-o1-10"
+    sentence: "L'**éternité** n'est pas l'immortalité comme survie sans fin, mais __une vie qui ne__ ___."
+    answer: "s'étend pas"
+    alt: []
+- id: "t45c11-o2"
+  title: "Plotin parmi les penseurs du temps"
+  notes: |-
+    **Plotin rompt avec toute la tradition en rapportant le temps à l'âme, non au mouvement des corps ; il hérite pourtant de Platon, s'oppose point par point à Aristote, et annonce Augustin.**
+
+    **Platon, le *Timée*.** Le temps est {teal}« {/teal}une {teal}image mobile »{/teal} de l'éternité (37d), né {teal}« {/teal}en même temps {teal}que le ciel »{/teal} (38b), et les astres sont faits pour le mesurer. Plotin garde {green}l'image{/green} et le {green}rapport à l'éternité{/green}, mais déplace la ressemblance. Pour Platon, elle tient à {sky}la régularité mathématique des cycles astraux{/sky} : le temps avance {pink}« selon le nombre »{/pink}, fin de la formule que Plotin, note la notice d'après F. Ferrari, se garde de citer. Pour Plotin, elle tient à {green}l'effort d'acquérir sans cesse{/green}. Et l'origine change : chez Platon, le temps vient de ce que {amber}le démiurge ne peut produire une copie aussi parfaite que son modèle{/amber} ; chez Plotin, {coral}d'un refus de l'éternité par l'âme{/coral}, suivi d'un désir de la rejoindre. Le chapitre 12 relit le *Timée* en ce sens : le ciel est né avec le temps parce que {coral}la même vie de l'âme produit l'un et l'autre{/coral}, et les astres sont nés {teal}« {/teal}afin de {teal}rendre manifeste »{/teal} le temps, sans le produire (chap. 12, 26-27).
+
+    **Les stoïciens et Épicure.** Le temps, {red}intervalle du mouvement{/red} ({sky}Zénon{/sky}, {sky}Chrysippe{/sky}) ou {red}accompagnement du mouvement{/red} ({sky}Épicure{/sky}) : ces définitions énoncent au mieux un {pink}accident{/pink} du temps, ou tournent en rond (chap. 8 et 10). La fin du chapitre 11 reprend le mot d'Épicure pour le nier : le temps {green}n'est pas un accompagnement{/green}.
+
+    **Aristote, *Physique* IV.** Le temps est {teal}« {/teal}le nombre d'un mouvement {teal}selon l'antérieur et le postérieur »{/teal} (IV, 11, 219b1-2). Plotin lui oppose deux reproches. D'abord, il {red}renverse la mesure{/red} : {teal}« {/teal}Une mesure, dis-je, du temps, {teal}car le temps lui-même n'est pas mesure »{/teal} (chap. 12, 35-36) ; c'est le mouvement du ciel qui mesure le temps, et celui-ci {teal}« {/teal}n'est point {teal}engendré par cette révolution, mais manifesté par elle »{/teal} (chap. 12, 49-50). Ensuite, être mesuré n'est qu'{pink}un accident{/pink} : si tout mouvement des corps cessait, le temps resterait ce qu'il est. Aristote rencontrait pourtant l'âme : {teal}« {/teal}l'on pourrait se demander {teal}si, à supposer qu'il n'y ait pas d'âme, le temps existerait ou non »{/teal}, puisque seule l'âme peut nombrer (IV, 14, 223a21-26). {amber}Pour Aristote, l'âme compte le temps ; pour Plotin, le temps est la vie de l'âme.{/amber}
+
+    **Augustin, *Confessions*, XI.** La notice rapproche les deux auteurs : comme lui, Plotin part de la notion obscure que chacun a du temps (Augustin : {blue}*si nemo ex me quaerat, scio*{/blue}, XI, 14, 17). Augustin, qui avait lu des « livres des platoniciens » (VII, 9, 13), définit le temps comme une {violet}distension de l'âme{/violet} ({blue}*distentio animi*{/blue}, XI, 26, 33), écho de la vie qui s'étend. Mais son âme est {amber}l'esprit humain{/amber}, qui mesure les temps par la mémoire, l'attention et l'attente ; celle de Plotin est {green}d'abord l'âme du monde{/green}, et le temps est cosmique avant d'être vécu.
+
+    **Kant, *Critique de la raison pure*.** Le temps est la {violet}forme du sens interne{/violet}, une condition {amber}a priori{/amber} de notre intuition. Plotin et Kant refusent l'un et l'autre de {red}tirer le temps de l'expérience des choses qui bougent{/red}. Mais le temps de Kant est {pink}une forme de la représentation humaine{/pink}, celui de Plotin {green}la vie réelle d'une âme qui produit le monde{/green}.
+
+    | Auteur | Ce qu'est le temps | Ce que Plotin en garde ou en refuse |
+    | Platon | une image mobile de l'éternité, réglée par le nombre des astres | garde l'image, refuse le nombre comme ressemblance |
+    | Aristote | le nombre du mouvement selon l'avant et l'après | refuse : un accident, et une mesure renversée |
+    | Épicure | l'accompagnement du mouvement | refuse : une relation extérieure |
+    | Augustin | une distension de l'âme humaine | annonce la distension, mais dans l'âme du monde |
+
+    ! Ne pas faire de Plotin {red}un penseur du temps vécu{/red} au sens moderne : son âme est {green}une réalité cosmique{/green}, et le temps est dans nos âmes parce qu'elles sont une avec elle.
+  tables:
+  - table: auteur-ce-qu-est-le-temps-ce-que-plotin-en-garde-ou-en-refus
+    exercises:
+    - {kind: bank, column: Ce qu'est le temps}
+    - {kind: cell, column: Auteur}
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "t45c11-o2-1"
+    sentence: "*Timée*, 37d : le temps est « une image ___ » de l'éternité."
+    answer: "mobile"
+    alt: []
+  - id: "t45c11-o2-2"
+    sentence: "Selon la notice de la GF, d'après F. Ferrari, Plotin se garde de citer la fin de la formule du *Timée* : le temps avance « ___ »."
+    answer: "selon le nombre"
+    alt: []
+  - id: "t45c11-o2-3"
+    sentence: "Pour Platon, le temps ressemble à l'éternité par __la régularité mathématique des__ ___ ; pour Plotin, par l'effort d'acquérir sans cesse."
+    answer: "cycles astraux"
+    alt: ["révolutions des astres"]
+  - id: "t45c11-o2-4"
+    sentence: "Chez Platon, le temps vient de ce que __le démiurge ne peut produire une copie aussi parfaite que son modèle__ ; chez Plotin, d'un ___ __de l'éternité par l'âme__."
+    answer: "refus"
+    alt: []
+  - id: "t45c11-o2-5"
+    sentence: "Aristote, *Physique*, IV, 11 : le temps est « le nombre d'un mouvement ___ »."
+    answer: "selon l'antérieur et le postérieur"
+    alt: []
+  - id: "t45c11-o2-6"
+    sentence: "Traité 45, chap. 12 : « Une mesure, dis-je, du temps, car ___ »."
+    answer: "le temps lui-même n'est pas mesure"
+    alt: []
+  - id: "t45c11-o2-7"
+    sentence: "Traité 45, chap. 12 : le temps « n'est point engendré par cette révolution, mais ___ »."
+    answer: "manifesté par elle"
+    alt: []
+  - id: "t45c11-o2-8"
+    sentence: "Aristote, *Physique*, IV, 14 : « l'on pourrait se demander si, à supposer qu'il n'y ait pas d'___, le temps existerait ou non »."
+    answer: "âme"
+    alt: []
+  - id: "t45c11-o2-9"
+    sentence: "Pour Aristote, l'âme **compte** le temps ; pour Plotin, le temps est ___ __de l'âme__."
+    answer: "la vie"
+    alt: ["vie"]
+  - id: "t45c11-o2-10"
+    sentence: "Augustin définit le temps comme une **distension de l'âme**, *___* (*Confessions*, XI, 26, 33)."
+    answer: "distentio animi"
+    alt: []
+  - id: "t45c11-o2-11"
+    sentence: "L'âme dont le temps est la distension est, chez Augustin, __l'esprit humain__ ; chez Plotin, d'abord ___."
+    answer: "l'âme du monde"
+    alt: ["âme du monde"]
+  - id: "t45c11-o2-12"
+    sentence: "Chez Kant, le temps est la **forme du sens** ___, une condition a priori de notre intuition."
+    answer: "interne"
+    alt: []
+  - id: "t45c11-o2-13"
+    sentence: "Le temps de Kant est une forme de la représentation humaine ; celui de Plotin, __la vie réelle d'une âme qui produit__ ___."
+    answer: "le monde"
+    alt: []
