@@ -546,6 +546,37 @@ la laisser grossir.
 > la lesson voisine la plus proche par le sujet, plutôt que de rester seule
 > et de faire échouer la validation.
 
+## Ce que les retouches sur la sensibilité chez Descartes ont fixé (2026-12-10)
+
+Tiré des retouches de l'utilisateur sur `desc-sens1` et `desc-sens2`. Ce sont
+des écarts que le premier jet avait commis : à relire avant de rendre tout
+cours tiré d'un commentaire.
+
+- **La phrase d'ouverture en gras se colore par morceaux** : l'œuvre en
+  `sky`, la notion en `violet`, la thèse en `amber`, ce qui est nié en `pink`
+  (« **Dans la** {sky}**Seconde Méditation**{/sky}**,** {violet}**sentir**{/violet}
+  **est d'abord** {amber}**un acte de l'âme**{/amber}**, qui** {pink}**ne suppose
+  aucun corps**{/pink} »). Un gras d'un seul tenant, sans couleur, ne guide pas
+  l'œil.
+- **`green` ne marque pas toute thèse** : seulement la thèse retenue face à une
+  thèse rejetée, dans la même phrase (« {red}autonomie du vivant{/red} » /
+  « {green}lois génériques de la matière{/green} »). Une thèse ou un acquis
+  isolé prend `coral` ou `amber`.
+- **Les longues citations** : le teal sur les guillemets et les seuls membres
+  décisifs, jamais sur toute la citation (voir `teal` plus haut).
+- **Le souligné sur la proposition qui porte l'argument**, prémisse ou
+  conséquence, entière s'il le faut (« __le corps n'est que l'élément signalé
+  par la conscience…__ »).
+- **Pas de pagination d'édition** (FA, AT, OC) quand l'œuvre a sa propre
+  division ou une date : « *Méditations*, II », « *Principes*, I, art. 9 »,
+  « *Discours*, V », « *Lettre à More*, 5 février 1649 ». Seul `AT` reste pour
+  un texte sans division (*L'Homme*, AT XI, 120). Et **jamais de carte qui
+  demande une pagination** (« FA II, 416 »).
+- **Dans les cartes** : pas de souligné sur la phrase entière (le gras sur la
+  notion interrogée suffit) ; le trou prend la locution entière (« équivocité du
+  sentir », non « sentir ») ; une carte vague ou qui redit sa voisine
+  (« la nature du ___ capable de sentir », réponse « sujet ») se supprime.
+
 ## Faire comprendre, pas seulement résumer (repris de `cours-traite`)
 
 Les règles qui suivent viennent des retouches de l'utilisateur sur les cours
