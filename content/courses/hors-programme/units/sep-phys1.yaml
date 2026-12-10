@@ -1,0 +1,789 @@
+# Cours tiré de l'article « Spinoza's Physical Theory » de la Stanford
+# Encyclopedia of Philosophy (Richard Manning ; première publication 2006,
+# révision substantielle du 24 avril 2021). Sections 1 (Sources et contexte),
+# 2 (Vue d'ensemble), 3.1 (Accords et divergences) et 3.2 (Le principe de la
+# moindre mutation modale).
+#
+# Citations de Spinoza : Éthique, trad. Ch. Appuhn (GF), relevées dans le PDF
+# de l'utilisateur, au mot près, jamais retraduites de l'anglais de l'article.
+# Citations de Descartes : lettre à Clerselier du 17 février 1645, relevée dans
+# les Œuvres complètes (PDF de l'utilisateur) ; Principes, II, 23 et 25, trad.
+# Picot, relevés dans les Œuvres et lettres (Bridoux, Pléiade).
+#
+# Les Principes de la philosophie de Descartes de Spinoza (abrégés ici en
+# « Principes de Descartes ») ne sont pas cités : pas de traduction française
+# vérifiée sous la main pour la deuxième partie ; propositions données en
+# paraphrase, avec leur numéro.
+#
+# Au-delà de l'article : Éthique, II, proposition 6 et proposition 7, I,
+# proposition 32, corollaire 1, et l'appendice de la partie I cités en entier
+# ou par fragments, là où l'article ne donne que leurs numéros.
+
+id: sep-phys1
+title: "Une physique cartésienne sans le Dieu de Descartes"
+subtitle: "Sources, vue d'ensemble, causes finales, lois du choc, moindre changement"
+icon: "wave"
+color: "teal"
+group: "Spinoza : la physique"
+lessons:
+- id: "sep-phys1-l1"
+  title: "Spinoza n'a pas écrit de physique"
+  notes: |-
+    **Descartes et Leibniz furent des physiciens et des mathématiciens de premier rang ; Spinoza non. Il n'a jamais exposé de {violet}physique{/violet} pour elle-même : ce qu'il en dit sert toujours d'autres fins, et c'est de ces fins qu'il faut la reconstruire.**
+
+    Sa contribution à l'histoire de la physique est minime, et ce n'est pas qu'on ait rejeté ou négligé sa théorie : {coral}il n'en a présenté aucune comme telle{/coral}. Ce qu'il écrit sur la nature physique sert trois fins :
+    - une fin {amber}exégétique{/amber} : exposer la philosophie de Descartes ;
+    - une fin {amber}métaphysique{/amber} : dire comment {violet}Dieu ou la Nature{/violet}, substance unique, se rapporte aux choses finies, qui en sont les {violet}modes{/violet} ;
+    - une fin {amber}psychologique{/amber} : expliquer l'âme humaine comme {amber}idée d'un corps particulièrement complexe{/amber}, et la béatitude dont elle est capable.
+
+    **Trois sources, chacune biaisée à sa façon.**
+
+    | Source | Ce qu'elle donne |
+    | *Principes de la philosophie de Descartes* | la physique la plus détaillée, donnée pour celle de Descartes |
+    | *Éthique*, parties I et II | la physique qu'exigent Dieu, l'âme et ses affections |
+    | correspondance | réponses aux objections, examen des sciences du temps |
+
+    **Aucune n'est un exposé de sa physique.** Les {sky}*Principes de la philosophie de Descartes*{/sky} (1663) sont le texte le plus suivi sur la physique proprement dite, mais ils exposent officiellement Descartes. L'{sky}*Éthique*{/sky} ne développe la physique que dans la mesure où l'exigent ses fins : la nature de Dieu, puis la nature et l'origine de l'âme humaine et de ses affections. Les {sky}lettres{/sky} éclairent souvent, mais elles répondent à des questions, ou examinent les expériences et les théories du temps pour montrer qu'elles sont fausses ou qu'elles s'accordent avec ses vues.
+
+    **D'où la méthode : partir de Descartes.** Les questions que pose la physique de Spinoza naissent de ce qu'il reprend à la physique cartésienne et de ce qu'il en refuse les fondements. On les abordera donc par les *Principes de Descartes*, puis par l'*Éthique*, avant de juger, pour finir, de son rapport à la science expérimentale et mathématique.
+
+    ! Les *Principes de la philosophie de Descartes* {red}ne sont pas un exposé de la physique de Spinoza{/red} : c'est par {green}les écarts de ses démonstrations{/green} avec celles de Descartes qu'on y lit sa pensée propre.
+  points:
+  - id: "sep-phys1-l1-p1"
+    sentence: "__Pourquoi la contribution de Spinoza à l'histoire de la physique est-elle minime ?__ Non qu'on ait rejeté sa théorie, mais parce qu'il n'a **___**."
+    answer: "jamais présenté de physique comme telle"
+    alt: ["présenté aucune physique comme telle", "jamais exposé de physique pour elle-même"]
+  - id: "sep-phys1-l1-p2"
+    sentence: "__Ce que Spinoza écrit sur la physique sert trois fins__ : exégétique, métaphysique et **___**."
+    answer: "psychologique"
+    alt: []
+  - id: "sep-phys1-l1-p3"
+    sentence: "__La fin exégétique de ses écrits physiques__ : **exposer la philosophie de ___**."
+    answer: "Descartes"
+    alt: []
+  - id: "sep-phys1-l1-p4"
+    sentence: "__La fin métaphysique de ses écrits physiques__ : dire comment **Dieu ou la Nature**, substance unique, se rapporte aux choses finies, qui en sont les **___**."
+    answer: "modes"
+    alt: []
+  - id: "sep-phys1-l1-p5"
+    sentence: "__La fin psychologique de ses écrits physiques__ : expliquer l'âme humaine comme **idée d'un ___**."
+    answer: "corps particulièrement complexe"
+    alt: ["corps très complexe"]
+  - id: "sep-phys1-l1-p6"
+    sentence: "__Le texte de Spinoza le plus détaillé sur la physique proprement dite__, mais donné officiellement pour un exposé de Descartes : les **___** (1663)."
+    answer: "Principes de la philosophie de Descartes"
+    alt: ["Principes de Descartes"]
+  - id: "sep-phys1-l1-p7"
+    sentence: "__La physique de l'*Éthique* se trouve dans__ les parties **___**."
+    answer: "I et II"
+    alt: ["1 et 2", "première et deuxième"]
+  - id: "sep-phys1-l1-p8"
+    sentence: "__L'*Éthique* ne développe la physique que dans la mesure où l'exigent ses fins__ : la nature de Dieu, puis la nature et l'origine de **___**."
+    answer: "l'âme humaine et de ses affections"
+    alt: ["l'âme humaine"]
+  - id: "sep-phys1-l1-p9"
+    sentence: "__Ce que font, sur la physique, les lettres de Spinoza__ : répondre à des objections, ou examiner les expériences et théories du temps pour montrer qu'elles sont **___**."
+    answer: "fausses ou en accord avec ses vues"
+    alt: ["fausses ou compatibles avec ses vues"]
+  - id: "sep-phys1-l1-p10"
+    sentence: "__Comment lire sa pensée propre dans les *Principes de Descartes*__ : par **les écarts de ses ___** avec celles de Descartes."
+    answer: "démonstrations"
+    alt: []
+  - id: "sep-phys1-l1-p11"
+    sentence: "__Par quoi aborder les questions que pose la physique de Spinoza__ : par ce qu'il reprend à **la physique de ___** et ce qu'il en refuse les fondements."
+    answer: "Descartes"
+    alt: []
+  - id: "sep-phys1-l1-p12"
+    sentence: "__Les deux grands rationalistes qui furent, à la différence de Spinoza, des physiciens et des mathématiciens de premier rang__ : **Descartes** et **___**."
+    answer: "Leibniz"
+    alt: []
+  - id: "sep-phys1-l1-p13"
+    sentence: "__Ce que Spinoza ne fut pas non plus, outre physicien de premier rang__ : un **expérimentateur ___**."
+    answer: "systématique"
+    alt: []
+  - id: "sep-phys1-l1-p14"
+    sentence: "__Le rapport que la métaphysique de Spinoza doit éclaircir__ : celui de **Dieu ou la Nature**, substance unique, aux **choses ___**."
+    answer: "finies"
+    alt: []
+  - id: "sep-phys1-l1-p15"
+    sentence: "__Ce dont l'âme humaine est capable, et que la fin psychologique de ses écrits physiques doit aussi expliquer__ : la **___**."
+    answer: "béatitude"
+    alt: []
+  - id: "sep-phys1-l1-p16"
+    sentence: "__La date des *Principes de la philosophie de Descartes*__ : **___**."
+    answer: "1663"
+    alt: []
+  - id: "sep-phys1-l1-p17"
+    sentence: "__Ce que présentent officiellement les *Principes de la philosophie de Descartes*__ : **un exposé de ___**."
+    answer: "Descartes"
+    alt: ["la philosophie de Descartes"]
+  - id: "sep-phys1-l1-p18"
+    sentence: "__Les deux objets de l'*Éthique* qui commandent jusqu'où elle développe la physique__ : la **nature de Dieu**, puis l'**âme humaine et ses ___**."
+    answer: "affections"
+    alt: []
+  - id: "sep-phys1-l1-p19"
+    sentence: "__Ce que font souvent les lettres de Spinoza sur la physique, malgré leur caractère de réponse__ : elles **___**."
+    answer: "éclairent"
+    alt: ["éclairent sa pensée"]
+  - id: "sep-phys1-l1-p20"
+    sentence: "__L'ordre du parcours__ : les *Principes de Descartes*, puis l'*Éthique*, enfin le rapport de Spinoza à la **science expérimentale et ___**."
+    answer: "mathématique"
+    alt: []
+  - id: "sep-phys1-l1-p21"
+    sentence: "__Ce qu'aucune des trois sources n'est__ : **un exposé de ___**."
+    answer: "sa physique"
+    alt: ["la physique de Spinoza"]
+  - id: "sep-phys1-l1-p22"
+    sentence: "__Pourquoi on ne peut lire les *Principes de Descartes* comme l'expression directe de la pensée de Spinoza__ : leur but avoué est d'**exposer la pensée de ___**."
+    answer: "Descartes"
+    alt: []
+- id: "sep-phys1-l2"
+  title: "Ce que l'Éthique impose à la physique"
+  notes: |-
+    **Avant d'entrer dans le détail, le tableau d'ensemble : ce que la métaphysique de l'*Éthique* impose à toute physique spinoziste. Il pose quatre questions, qui commandent tout le cours.**
+
+    **1. Les corps sont des modes.** {violet}Dieu ou la Nature{/violet} est l'unique substance, d'une puissance infinie, constituée d'une infinité d'attributs. Les choses finies n'en sont que des modifications, non des êtres indépendants ; {green}les corps sont des modes de la substance conçue sous l'attribut de l'{violet}Étendue{/violet}{/green}.
+
+    **2. La nature n'a pas de fins.** La puissance de Dieu ne s'exerce pas par un entendement qui conçoit un dessein et une volonté qui le réalise : {teal}« Dieu ne produit pas ses effets{/teal} {teal}par la liberté de la volonté »{/teal} (*Éthique*, I, proposition 32, corollaire 1). Donc {coral}la nature n'est pas un système téléologique, et toute causalité entre modes est efficiente, jamais finale{/coral}.
+
+    **3. Pas de causalité d'un attribut à l'autre.** {teal}« Les modes de chaque attribut ont pour cause Dieu{/teal} {teal}en tant seulement qu'il est considéré sous l'attribut dont ils sont des modes{/teal} et non en tant qu'il est considéré sous un autre attribut. » (*Éthique*, II, proposition 6). {coral}Les corps ne peuvent causer d'idées, ni les idées de mouvements des corps.{/coral}
+
+    **4. Le domaine physique est clos.** Une chose finie n'existe et n'agit que si elle est {teal}« déterminée à exister et à produire cet effet{/teal} {teal}par une autre cause qui est elle-même finie et a une existence déterminée »{/teal}, et ainsi à l'infini (*Éthique*, I, proposition 28). D'où un domaine physique {amber}fermé{/amber} : imperméable aux modes des autres attributs comme à toute intervention d'une volonté divine, et {amber}entièrement déterministe{/amber}.
+
+    **5. Le parallélisme.** {teal}« L'ordre et la connexion des idées{/teal} {teal}sont les mêmes que l'ordre et la connexion des choses. »{/teal} (*Éthique*, II, proposition 7). À chaque modification de l'Étendue répond une modification de la Pensée, et l'âme est l'{amber}idée du corps{/amber}. L'ordre des idées est aussi clos et nécessaire que celui des corps.
+
+    **6. L'individu et son effort.** Les corps se distinguent {teal}« par rapport au mouvement et au repos »{/teal}, non par la substance (lemme I après la proposition 13 de la partie II) ; un corps reste le même tant que ses parties gardent le même {amber}rapport de mouvement et de repos{/amber}. Et {teal}« chaque chose, autant qu'il est en elle,{/teal} {teal}s'efforce de persévérer dans son être »{/teal} (*Éthique*, III, proposition 6). Ce qui accroît cette puissance est {green}action{/green}, ce qui la diminue {pink}passion{/pink} : le déterminisme le plus strict laisse place, chez Spinoza, à la différence entre agir et pâtir.
+
+    **Les quatre questions.**
+    - Comment concevoir les {amber}corps{/amber}, s'ils ne sont pas des substances ?
+    - Que sont le {amber}mouvement et le repos{/amber}, pour que les corps se distinguent par eux ?
+    - D'où viennent l'{amber}inertie{/amber} et les {amber}lois du choc{/amber}, si on ne peut les fonder sur la volonté immuable de Dieu ?
+    - Qu'est-ce que l'{amber}effort{/amber} des corps, et comment s'accorde-t-il avec le déterminisme de l'Étendue ?
+
+    ! Ces quatre questions {red}ne se traitent pas séparément{/red} : chaque réponse engage les autres.
+  points:
+  - id: "sep-phys1-l2-p1"
+    sentence: "__Ce que sont les corps dans l'*Éthique*__ : des **modes de la substance** conçue sous l'attribut de **l'___**."
+    answer: "Étendue"
+    alt: ["étendue"]
+  - id: "sep-phys1-l2-p2"
+    sentence: "*Éthique*, I, proposition 32, corollaire 1 : « Dieu ne produit pas ses effets ___. »"
+    answer: "par la liberté de la volonté"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l2-p3"
+    sentence: "« Dieu ne produit pas ses effets par la liberté de la volonté. » (*Éthique*, I, ___)"
+    answer: "proposition 32, corollaire 1"
+    alt: ["proposition 32, corollaire", "proposition 32"]
+    citation: true
+  - id: "sep-phys1-l2-p4"
+    sentence: "__Puisque Dieu n'agit pas par volonté__, toute causalité entre modes est **efficiente, jamais ___**."
+    answer: "finale"
+    alt: []
+  - id: "sep-phys1-l2-p5"
+    sentence: "*Éthique*, II, proposition 6 : « Les modes de chaque attribut ont pour cause Dieu ___ et non en tant qu'il est considéré sous un autre attribut. »"
+    answer: "en tant seulement qu'il est considéré sous l'attribut dont ils sont des modes"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l2-p6"
+    sentence: "« Les modes de chaque attribut ont pour cause Dieu en tant seulement qu'il est considéré sous l'attribut dont ils sont des modes et non en tant qu'il est considéré sous un autre attribut. » (*Éthique*, II, ___)"
+    answer: "proposition 6"
+    alt: ["6"]
+    citation: true
+  - id: "sep-phys1-l2-p7"
+    sentence: "__Conséquence de l'absence de causalité d'un attribut à l'autre__ : les corps ne peuvent causer d'idées, ni **les idées de ___**."
+    answer: "mouvements des corps"
+    alt: ["modifications des corps"]
+  - id: "sep-phys1-l2-p8"
+    sentence: "*Éthique*, I, proposition 28 : une chose singulière ne peut exister et produire un effet, si elle n'est « déterminée à exister et à produire cet effet ___ »."
+    answer: "par une autre cause qui est elle-même finie et a une existence déterminée"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l2-p9"
+    sentence: "__Ce que fait du domaine physique la proposition 28 de la partie I__ : un domaine **fermé**, imperméable aux autres attributs et à la volonté divine, et **entièrement ___**."
+    answer: "déterministe"
+    alt: []
+  - id: "sep-phys1-l2-p10"
+    sentence: "*Éthique*, II, proposition 7 : « L'ordre et la connexion des idées ___. »"
+    answer: "sont les mêmes que l'ordre et la connexion des choses"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l2-p11"
+    sentence: "« L'ordre et la connexion des idées sont les mêmes que l'ordre et la connexion des choses. » (*Éthique*, II, ___)"
+    answer: "proposition 7"
+    alt: ["7"]
+    citation: true
+  - id: "sep-phys1-l2-p12"
+    sentence: "__Ce qu'est l'âme selon le parallélisme__ : l'**idée du ___**."
+    answer: "corps"
+    alt: []
+  - id: "sep-phys1-l2-p13"
+    sentence: "__Ce par quoi les corps se distinguent, selon le lemme I de la partie II__ : **par rapport au ___**, non par la substance."
+    answer: "mouvement et au repos"
+    alt: ["mouvement et repos"]
+  - id: "sep-phys1-l2-p14"
+    sentence: "__Ce qui fait qu'un corps reste le même__ : ses parties gardent **le même rapport de ___**."
+    answer: "mouvement et de repos"
+    alt: []
+  - id: "sep-phys1-l2-p15"
+    sentence: "*Éthique*, III, proposition 6 : « Chaque chose, autant qu'il est en elle, ___. »"
+    answer: "s'efforce de persévérer dans son être"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l2-p16"
+    sentence: "« Chaque chose, autant qu'il est en elle, s'efforce de persévérer dans son être. » (*Éthique*, III, ___)"
+    answer: "proposition 6"
+    alt: ["6"]
+    citation: true
+  - id: "sep-phys1-l2-p17"
+    sentence: "__Ce que le déterminisme le plus strict laisse subsister chez Spinoza__ : **la différence entre ___**."
+    answer: "agir et pâtir"
+    alt: ["action et passion"]
+  - id: "sep-phys1-l2-p18"
+    sentence: "__Première des quatre questions__ : comment concevoir les corps, **s'ils ne sont pas des ___** ?"
+    answer: "substances"
+    alt: []
+  - id: "sep-phys1-l2-p19"
+    sentence: "__Troisième des quatre questions__ : d'où viennent l'inertie et les lois du choc, si on ne peut les fonder sur **la volonté ___ de Dieu** ?"
+    answer: "immuable"
+    alt: []
+  - id: "sep-phys1-l2-p20"
+    sentence: "__Quatrième des quatre questions__ : qu'est-ce que **l'effort des corps**, et comment s'accorde-t-il avec **le ___ de l'Étendue** ?"
+    answer: "déterminisme"
+    alt: []
+  - id: "sep-phys1-l2-p21"
+    sentence: "__Les trois caractères de Dieu ou la Nature dans l'*Éthique*__ : substance unique, d'une puissance **infinie**, constituée d'une infinité d'**___**."
+    answer: "attributs"
+    alt: []
+  - id: "sep-phys1-l2-p22"
+    sentence: "__Ce que ne sont pas les choses finies__ : des **êtres ___**."
+    answer: "indépendants"
+    alt: []
+  - id: "sep-phys1-l2-p23"
+    sentence: "__Les deux facultés par lesquelles la puissance de Dieu ne s'exerce pas__ : un **entendement** qui conçoit un dessein et une **___** qui le réalise."
+    answer: "volonté"
+    alt: []
+  - id: "sep-phys1-l2-p24"
+    sentence: "__Ce que n'est pas la nature, puisque Dieu n'agit pas par volonté__ : **un système ___**."
+    answer: "téléologique"
+    alt: []
+  - id: "sep-phys1-l2-p25"
+    sentence: "__Ce à quoi est imperméable le domaine physique clos__ : aux modes des autres attributs et à toute intervention d'**une ___**."
+    answer: "volonté divine"
+    alt: []
+  - id: "sep-phys1-l2-p26"
+    sentence: "__Ce qui répond, par le parallélisme, à chaque modification de l'Étendue__ : **une modification de la ___**."
+    answer: "Pensée"
+    alt: ["pensée"]
+  - id: "sep-phys1-l2-p27"
+    sentence: "__Ce que l'ordre des idées est, comme celui des corps__ : **clos et ___**."
+    answer: "nécessaire"
+    alt: []
+  - id: "sep-phys1-l2-p28"
+    sentence: "__Deuxième des quatre questions__ : que sont **le mouvement et le repos**, pour que **les corps ___** ?"
+    answer: "se distinguent par eux"
+    alt: []
+  - id: "sep-phys1-l2-p29"
+    sentence: "__Pourquoi les quatre questions ne se traitent pas séparément__ : **chaque réponse ___**."
+    answer: "engage les autres"
+    alt: []
+- id: "sep-phys1-l3"
+  title: "Les causes finales : le même rejet, pour d'autres raisons"
+  notes: |-
+    **Spinoza accorde à Descartes l'essentiel de sa physique. Mais leurs désaccords métaphysiques descendent jusqu'aux fondements de ce qu'ils partagent : bien des accords {amber}ne sont qu'en surface{/amber}. Le rejet des causes finales le montre d'abord.**
+
+    **Ce que Spinoza reprend à Descartes.**
+    - le corps comme {blue}*res extensa*{/blue}, {violet}chose étendue{/violet} : conçu nécessairement et entièrement par l'étendue ;
+    - le {violet}plein{/violet} : comme Descartes, il nie qu'un {pink}vide{/pink} soit intelligible ;
+    - presque toutes ses {amber}lois cinématiques{/amber}, celles qui décrivent le cours des phénomènes (la correspondance l'atteste) ;
+    - le refus de concevoir la nature comme un système téléologique et de faire appel aux {pink}causes finales{/pink} en physique.
+
+    **Ce qu'il refuse.** Le {pink}dualisme des substances étendue et pensante{/pink}, au profit du {green}monisme{/green} ; et avec lui l'{pink}interaction de l'âme et du corps{/pink}.
+
+    **Le même rejet des causes finales n'a pas la même raison.**
+
+    | | Pourquoi pas de causes finales en physique |
+    | Descartes | notre entendement fini ne peut connaître les fins de Dieu |
+    | Spinoza | Dieu n'a pas de volonté : la nature n'a pas de fins |
+
+    Pour {sky}Descartes{/sky}, la nature physique {amber}a peut-être des fins{/amber} : mais notre entendement fini ne peut espérer comprendre la volonté divine, ni donc saisir les desseins dont elle a empreint la nature. Le refus est {amber}épistémologique{/amber}. Pour {sky}Spinoza{/sky}, il est {coral}métaphysique{/coral} : la cause divine du monde n'a pas de volonté et ne crée pas selon un plan ; {green}la nature n'est tout simplement pas un système téléologique{/green}.
+
+    **L'appendice de la partie I va jusqu'au bout.** La doctrine des causes finales {teal}« renverse totalement la Nature.{/teal} Car {teal}elle considère comme effet ce qui, en réalité, est cause,{/teal} {teal}et vice versa. »{/teal} Ce n'est pas une ignorance à avouer : c'est une illusion à détruire.
+
+    ! Descartes {red}n'affirme pas que la nature est sans fins{/red} : il dit seulement que {green}nous ne pouvons pas les connaître{/green}.
+  points:
+  - id: "sep-phys1-l3-p1"
+    sentence: "__Ce que montrent les désaccords métaphysiques de Spinoza avec Descartes__ : bien de leurs accords en physique ne sont **qu'en ___**."
+    answer: "surface"
+    alt: []
+  - id: "sep-phys1-l3-p2"
+    sentence: "__La conception cartésienne du corps que reprend Spinoza__ : le corps comme ***res ___***, chose étendue."
+    answer: "extensa"
+    alt: []
+  - id: "sep-phys1-l3-p3"
+    sentence: "__Comme Descartes, Spinoza tient pour le plein__ : il nie qu'un **___** soit intelligible."
+    answer: "vide"
+    alt: []
+  - id: "sep-phys1-l3-p4"
+    sentence: "__Les lois de Descartes que Spinoza accepte presque toutes__, celles qui décrivent le cours des phénomènes : ses **lois ___**."
+    answer: "cinématiques"
+    alt: []
+  - id: "sep-phys1-l3-p5"
+    sentence: "__Ce que Spinoza oppose au dualisme cartésien des substances__ : le **___**."
+    answer: "monisme"
+    alt: ["monisme de la substance"]
+  - id: "sep-phys1-l3-p6"
+    sentence: "__La thèse cartésienne que Spinoza rejette avec le dualisme__ : **l'___ de l'âme et du corps**."
+    answer: "interaction"
+    alt: []
+  - id: "sep-phys1-l3-p7"
+    sentence: "__Pourquoi Descartes écarte les causes finales de la physique__ : notre entendement fini **ne peut connaître ___**."
+    answer: "les fins de Dieu"
+    alt: ["la volonté de Dieu", "les desseins de Dieu"]
+  - id: "sep-phys1-l3-p8"
+    sentence: "__Le refus cartésien des causes finales est d'ordre__ **___**."
+    answer: "épistémologique"
+    alt: []
+  - id: "sep-phys1-l3-p9"
+    sentence: "__Le refus spinoziste des causes finales est d'ordre__ **___**."
+    answer: "métaphysique"
+    alt: []
+  - id: "sep-phys1-l3-p10"
+    sentence: "__Pourquoi, selon Spinoza, la nature n'a pas de fins__ : la cause divine du monde **n'a pas de ___** et ne crée pas selon un plan."
+    answer: "volonté"
+    alt: []
+  - id: "sep-phys1-l3-p11"
+    sentence: "*Éthique*, I, appendice : la doctrine des causes finales « ___. »"
+    answer: "renverse totalement la Nature"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l3-p12"
+    sentence: "*Éthique*, I, appendice : la doctrine des causes finales « renverse totalement la Nature. Car ___, et vice versa. »"
+    answer: "elle considère comme effet ce qui, en réalité, est cause"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l3-p13"
+    sentence: "« Cette doctrine finaliste renverse totalement la Nature. Car elle considère comme effet ce qui, en réalité, est cause, et vice versa. » (*Éthique*, I, ___)"
+    answer: "appendice"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l3-p14"
+    sentence: "__Ce que Descartes n'affirme pas__ : que la nature soit sans fins ; il dit seulement que **nous ne pouvons pas ___**."
+    answer: "les connaître"
+    alt: []
+  - id: "sep-phys1-l3-p15"
+    sentence: "__Ce que veut dire concevoir le corps comme chose étendue__ : le concevoir **nécessairement et entièrement par ___**."
+    answer: "l'étendue"
+    alt: []
+  - id: "sep-phys1-l3-p16"
+    sentence: "__Ce qui atteste que Spinoza accepte presque toutes les lois cinématiques de Descartes__ : **sa ___**."
+    answer: "correspondance"
+    alt: []
+  - id: "sep-phys1-l3-p17"
+    sentence: "__Ce que la nature a peut-être, selon Descartes, quoique nous ne puissions les connaître__ : **des ___**."
+    answer: "fins"
+    alt: []
+  - id: "sep-phys1-l3-p18"
+    sentence: "__Ce que la doctrine des causes finales n'est pas, pour Spinoza__ : **une ignorance à avouer** ; c'est **une ___ à détruire**."
+    answer: "illusion"
+    alt: []
+  - id: "sep-phys1-l3-p19"
+    sentence: "__Ce que crée Dieu, selon Spinoza, en l'absence de volonté__ : rien **selon ___**."
+    answer: "un plan"
+    alt: []
+- id: "sep-phys1-l4"
+  title: "Le choc oblique et le système clos"
+  notes: |-
+    **Les lois du choc, que Spinoza accepte, sont le deuxième exemple d'un accord de surface. Pourquoi a-t-il voulu les étendre aux chocs obliques, quand Descartes s'en tenait aux chocs en ligne droite ? Parce que pour lui seul {amber}la nature étendue est un système entièrement clos{/amber}.**
+
+    **Le fait.** Les {violet}règles du choc{/violet} de Descartes ne valent que pour un cas particulier : {yellow}deux corps qui se meuvent sur une seule et même ligne{/yellow}. Dans les *Principes de Descartes* (II, proposition 27, scolie), Spinoza explique que la {blue}*determinatio*{/blue} cartésienne signifie non seulement la {amber}direction{/amber} d'un mouvement, mais aussi une {amber}force{/amber} de mouvement selon cette direction ; puis il tente d'étendre les règles aux {yellow}chocs obliques{/yellow}, en décomposant cette force selon la règle du {violet}parallélogramme{/violet}. La tentative est confuse et échoue. L'intéressant est ailleurs : le cas oblique est le plus ordinaire, et l'on veut des lois générales ; {amber}__**pourquoi Descartes ne les a-t-il pas cherchées, et pourquoi Spinoza s'y est-il cru obligé ?**__{/amber}
+
+    **Descartes : la quantité de mouvement se conserve, la direction non.** Pour Descartes, la {violet}quantité de mouvement{/violet}, produit de la {amber}vitesse{/amber} et de la {amber}grandeur{/amber} du corps, se conserve dans toutes les interactions. Une âme peut donc agir sur un corps, pourvu qu'elle ne change que la {amber}direction{/amber} de son mouvement. Mais alors {coral}il ne peut y avoir de lois du choc entièrement générales{/coral} : l'état d'un système physique ne se déduit pas de son état antérieur et des lois de la nature. En ce sens, {green}Descartes n'est pas déterministe en physique{/green}, et il pouvait se contenter d'illustrer ses règles sur les cas les plus simples.
+
+    **Spinoza : tout, direction comprise, vient d'autres corps.** Il rejette l'interaction : {coral}toutes les déterminations d'un corps, la direction comme la quantité de mouvement, s'expliquent entièrement par l'action d'autres corps, jointe à la nature du corps lui-même{/coral}. C'est la proposition 28 de la partie I : rien de fini n'est déterminé à produire un effet sinon {teal}« par une autre cause{/teal} qui est elle-même finie et {teal}a une existence déterminée »{/teal}. Et puisque Dieu n'est cause des modes de l'Étendue {teal}« en tant seulement qu'il est considéré sous l'attribut dont ils sont des modes »{/teal} (*Éthique*, II, proposition 6), toute détermination d'un corps vient d'autres corps, et d'eux seuls. {green}Spinoza devait donc sentir plus vivement que Descartes le besoin de lois du choc d'application entièrement générale.{/green}
+
+    | | Ce que règlent les lois physiques |
+    | Descartes | la quantité de mouvement, pas la direction |
+    | Spinoza | tout, direction comprise |
+
+    ! Pour Descartes, l'âme {red}n'ajoute ni ne retranche de mouvement{/red} : elle {green}en change seulement la direction{/green}.
+  points:
+  - id: "sep-phys1-l4-p1"
+    sentence: "__Le seul cas que règlent les règles du choc de Descartes__ : deux corps qui se meuvent **sur ___**."
+    answer: "une seule et même ligne"
+    alt: ["une même ligne", "une seule ligne"]
+  - id: "sep-phys1-l4-p2"
+    sentence: "__Le terme cartésien que Spinoza interprète dans les *Principes de Descartes* (II, 27, scolie)__ : la ***___***."
+    answer: "determinatio"
+    alt: ["détermination"]
+  - id: "sep-phys1-l4-p3"
+    sentence: "__Ce que signifie la *determinatio*, selon Spinoza__ : non seulement la direction d'un mouvement, mais aussi **une ___ selon cette direction**."
+    answer: "force de mouvement"
+    alt: ["force"]
+  - id: "sep-phys1-l4-p4"
+    sentence: "__Les chocs auxquels Spinoza tente d'étendre les règles de Descartes__ : les **chocs ___**."
+    answer: "obliques"
+    alt: []
+  - id: "sep-phys1-l4-p5"
+    sentence: "__La règle par laquelle Spinoza décompose la force de mouvement__ : la règle du **___**."
+    answer: "parallélogramme"
+    alt: []
+  - id: "sep-phys1-l4-p6"
+    sentence: "__Ce qui se conserve dans toutes les interactions, selon Descartes__ : la **___**."
+    answer: "quantité de mouvement"
+    alt: []
+  - id: "sep-phys1-l4-p7"
+    sentence: "__La quantité de mouvement cartésienne est le produit__ de la **vitesse** et de la **___** du corps."
+    answer: "grandeur"
+    alt: ["taille", "masse"]
+  - id: "sep-phys1-l4-p8"
+    sentence: "__Ce qu'une âme peut changer au mouvement d'un corps, selon Descartes__ : seulement **sa ___**."
+    answer: "direction"
+    alt: []
+  - id: "sep-phys1-l4-p9"
+    sentence: "__Conséquence de l'action possible de l'âme sur la direction des corps__ : il ne peut y avoir de **lois du choc entièrement ___**."
+    answer: "générales"
+    alt: []
+  - id: "sep-phys1-l4-p10"
+    sentence: "__En ce sens, Descartes n'est pas__ **___ en physique** : l'état d'un système ne se déduit pas de son état antérieur et des lois."
+    answer: "déterministe"
+    alt: []
+  - id: "sep-phys1-l4-p11"
+    sentence: "__Ce par quoi s'expliquent entièrement, selon Spinoza, les déterminations d'un corps__ : l'action **d'autres corps**, jointe à **la ___**."
+    answer: "nature du corps lui-même"
+    alt: ["nature de ce corps"]
+  - id: "sep-phys1-l4-p12"
+    sentence: "__Les déterminations d'un corps qui viennent, selon Spinoza, d'autres corps__ : la quantité de mouvement, et aussi **la ___**."
+    answer: "direction"
+    alt: []
+  - id: "sep-phys1-l4-p13"
+    sentence: "__Les deux textes de l'*Éthique* qui ferment le domaine physique__ : I, proposition 28 et II, proposition **___**."
+    answer: "6"
+    alt: ["six"]
+  - id: "sep-phys1-l4-p14"
+    sentence: "__Ce que Spinoza devait sentir plus vivement que Descartes__ : le besoin de **lois du choc d'application ___**."
+    answer: "entièrement générale"
+    alt: ["générale"]
+  - id: "sep-phys1-l4-p15"
+    sentence: "__Le deuxième exemple d'un accord de surface entre Spinoza et Descartes, après les causes finales__ : **les lois du ___**."
+    answer: "choc"
+    alt: []
+  - id: "sep-phys1-l4-p16"
+    sentence: "__Ce que fait Spinoza dans les *Principes de Descartes* (II, 27, scolie), après avoir interprété la *determinatio*__ : il tente d'**étendre les règles ___**."
+    answer: "aux chocs obliques"
+    alt: []
+  - id: "sep-phys1-l4-p17"
+    sentence: "__Ce que vaut la tentative de Spinoza sur les chocs obliques__ : **elle est confuse et ___**."
+    answer: "échoue"
+    alt: []
+  - id: "sep-phys1-l4-p18"
+    sentence: "__Pourquoi l'absence de règles pour les chocs obliques surprend__ : le cas oblique est **le plus ___**."
+    answer: "ordinaire"
+    alt: []
+  - id: "sep-phys1-l4-p19"
+    sentence: "__La question que pose la tentative de Spinoza__ : pourquoi Descartes n'a-t-il pas cherché des **lois générales**, et pourquoi Spinoza **s'y est-il ___** ?"
+    answer: "cru obligé"
+    alt: []
+  - id: "sep-phys1-l4-p20"
+    sentence: "__Ce sur quoi peut agir une âme, selon Descartes__ : **sur un ___**."
+    answer: "corps"
+    alt: []
+  - id: "sep-phys1-l4-p21"
+    sentence: "__Ce dont l'état d'un système physique ne se déduit pas, chez Descartes__ : de **son état antérieur et des ___**."
+    answer: "lois de la nature"
+    alt: ["lois"]
+  - id: "sep-phys1-l4-p22"
+    sentence: "__Pourquoi Descartes pouvait se contenter d'illustrer ses règles sur les cas les plus simples__ : l'intervention possible de l'âme **exclut des lois ___**."
+    answer: "entièrement générales"
+    alt: ["générales"]
+  - id: "sep-phys1-l4-p23"
+    sentence: "__La thèse cartésienne que Spinoza rejette, et qui permettait à l'âme de changer la direction des corps__ : **l'___**."
+    answer: "interaction"
+    alt: ["interactionnisme"]
+  - id: "sep-phys1-l4-p24"
+    sentence: "__Ce que dit de Dieu la proposition 6 de la partie II, appliquée aux corps__ : il n'est cause des modes de l'Étendue qu'**en tant qu'il est considéré sous l'attribut ___**."
+    answer: "de l'Étendue"
+    alt: ["Étendue"]
+  - id: "sep-phys1-l4-p25"
+    sentence: "__Ce qui vient d'autres corps, et d'eux seuls, selon Spinoza__ : **toute ___ d'un corps**."
+    answer: "détermination"
+    alt: []
+- id: "sep-phys1-l5"
+  title: "Sur quoi fonder la conservation du mouvement ?"
+  notes: |-
+    **Le besoin de lois générales ne pouvait être satisfait, sans que Spinoza le sût, qu'en {pink}rejetant la loi cartésienne de conservation{/pink}. Il l'accepte, semble-t-il ; mais il ne peut en accepter le fondement. Le problème de toute sa physique se pose ici : {amber}__**quelle raison donner des lois de la nature, si ce n'est plus la volonté de Dieu ?**__{/amber}**
+
+    **Spinoza ne met nulle part en question la loi de conservation**, et son accord avec les règles du choc de Descartes donne fortement à penser qu'il l'acceptait.
+
+    **Le fondement cartésien.** Pour {sky}Descartes{/sky}, les substances dépendent à chaque instant, pour exister, de l'{violet}action créatrice concourante{/violet} de Dieu. Comme la volonté de Dieu est {amber}constante{/amber}, il recrée à chaque instant le monde étendu avec {coral}exactement la même quantité de mouvement qu'il y a mise au commencement{/coral}. Toutes les lois du mouvement de Descartes sont ainsi fondées sur l'{amber}immutabilité de la volonté divine{/amber}.
+
+    **Ce fondement est fermé à Spinoza.**
+    - son Dieu {pink}n'a pas de volonté{/pink} : il {teal}« ne produit pas ses effets par la liberté de la volonté »{/teal} (*Éthique*, I, proposition 32, corollaire 1) ;
+    - le monde {pink}n'est pas créé{/pink}, au sens où une création suivrait d'une décision d'agir selon une conception formée dans l'entendement.
+
+    **Et pourtant il faut une raison.** Le rationalisme de Spinoza, qui veut que tout ait sa raison, exige qu'il y en ait une de la conservation du mouvement. {coral}Spinoza garde les lois de Descartes et perd leur fondement : il lui faut en trouver un autre dans la nature même des corps.{/coral}
+
+    | | Fondement des lois du mouvement |
+    | Descartes | l'immutabilité de la volonté divine |
+    | Spinoza | à trouver dans la nature des corps |
+
+    ! Le problème {red}n'est pas que Spinoza rejette les lois de Descartes{/red} : il {green}les garde sans pouvoir garder ce qui les fonde{/green}.
+  points:
+  - id: "sep-phys1-l5-p1"
+    sentence: "__Ce qu'aurait seul permis le besoin de lois du choc générales, sans que Spinoza le sût__ : **rejeter la loi cartésienne de ___**."
+    answer: "conservation"
+    alt: ["conservation du mouvement", "conservation de la quantité de mouvement"]
+  - id: "sep-phys1-l5-p2"
+    sentence: "__Ce qui donne à penser que Spinoza acceptait la loi de conservation__ : son accord avec **les règles du ___ de Descartes**."
+    answer: "choc"
+    alt: []
+  - id: "sep-phys1-l5-p3"
+    sentence: "__Ce dont dépendent à chaque instant les substances, selon Descartes__ : **l'action créatrice ___ de Dieu**."
+    answer: "concourante"
+    alt: ["continuée"]
+  - id: "sep-phys1-l5-p4"
+    sentence: "__Pourquoi Dieu recrée le monde avec la même quantité de mouvement, selon Descartes__ : parce que **sa volonté est ___**."
+    answer: "constante"
+    alt: ["immuable"]
+  - id: "sep-phys1-l5-p5"
+    sentence: "__Le fondement de toutes les lois du mouvement chez Descartes__ : **l'___ de la volonté divine**."
+    answer: "immutabilité"
+    alt: []
+  - id: "sep-phys1-l5-p6"
+    sentence: "__Premier obstacle au fondement cartésien chez Spinoza__ : son Dieu **n'a pas de ___**."
+    answer: "volonté"
+    alt: []
+  - id: "sep-phys1-l5-p7"
+    sentence: "__Second obstacle__ : le monde **n'est pas ___**, au sens d'une décision d'agir selon une conception formée dans l'entendement."
+    answer: "créé"
+    alt: []
+  - id: "sep-phys1-l5-p8"
+    sentence: "__Ce qu'exige néanmoins le rationalisme de Spinoza__ : qu'il y ait **une raison de la ___**."
+    answer: "conservation du mouvement"
+    alt: ["conservation"]
+  - id: "sep-phys1-l5-p9"
+    sentence: "__Où Spinoza doit chercher le fondement des lois du mouvement__ : dans **la nature ___**."
+    answer: "même des corps"
+    alt: ["des corps"]
+  - id: "sep-phys1-l5-p10"
+    sentence: "__Le problème de toute la physique de Spinoza__ : quelle **raison donner des lois de la nature**, si ce n'est plus **la ___** ?"
+    answer: "volonté de Dieu"
+    alt: ["volonté divine"]
+  - id: "sep-phys1-l5-p11"
+    sentence: "__Ce que Spinoza ne fait nulle part, malgré ce qui suit de ses vues__ : **mettre en question la loi de ___**."
+    answer: "conservation"
+    alt: []
+  - id: "sep-phys1-l5-p12"
+    sentence: "__Avec quelle quantité de mouvement Dieu recrée le monde à chaque instant, selon Descartes__ : **exactement celle qu'il y a mise ___**."
+    answer: "au commencement"
+    alt: []
+  - id: "sep-phys1-l5-p13"
+    sentence: "__Ce qui suivrait, dans une création au sens propre__ : une **décision d'agir** selon **une conception formée dans ___**."
+    answer: "l'entendement"
+    alt: []
+  - id: "sep-phys1-l5-p14"
+    sentence: "*Éthique*, I, proposition 32, corollaire 1 : Dieu « ne produit pas ses effets ___ »"
+    answer: "par la liberté de la volonté"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l5-p15"
+    sentence: "__Ce qu'exige le rationalisme de Spinoza, pour toute chose__ : **qu'elle ait sa ___**."
+    answer: "raison"
+    alt: []
+  - id: "sep-phys1-l5-p16"
+    sentence: "__La situation de Spinoza à l'égard des lois de Descartes__ : il **garde les lois** et **perd leur ___**."
+    answer: "fondement"
+    alt: []
+  - id: "sep-phys1-l5-p17"
+    sentence: "__Ce que ne fait pas Spinoza, malgré la perte du fondement cartésien__ : **rejeter les lois de ___**."
+    answer: "Descartes"
+    alt: []
+- id: "sep-phys1-l6"
+  title: "Le principe du moindre changement"
+  notes: |-
+    **Un second ajout de Spinoza à Descartes montre ce qui est en jeu dans le fondement des lois : il démontre un principe que Descartes avait seulement énoncé, et le démontre par l'{violet}inertie{/violet}. Mais l'inertie, entendue à la manière de Descartes, n'y suffit pas.**
+
+    **Le principe, chez Descartes.** Dans une lettre à {sky}Clerselier{/sky}, Descartes ramène toutes ses règles du choc à un seul principe : elles {teal}« ne dépendent que d'un seul principe, qui est que lorsque deux corps se rencontrent{/teal} qui ont en eux {teal}des modes incompatibles,{/teal} il se doit véritablement faire quelque changement en ces modes pour les rendre compatibles, mais que {teal}ce changement est toujours le moindre qui puisse être »{/teal} (lettre à Clerselier, 17 février 1645). {sky}Gabbey{/sky} l'appelle le {violet}principe de la moindre mutation modale{/violet}. Descartes ne le mentionne pas dans ses *Principes*, et ne le justifie nulle part.
+
+    ? Principe de la moindre mutation modale : quand deux corps se rencontrent avec des modes incompatibles, ces modes changent assez pour devenir compatibles, et pas plus.
+
+    **Spinoza l'ajoute, et le démontre.** Les *Principes de Descartes* l'énoncent (II, proposition 23) : quand les modes d'un corps sont contraints de varier, la variation est toujours {amber}la moindre possible{/amber}. La démonstration fait appel à une seule proposition (II, 14), la version spinoziste de l'{violet}inertie{/violet} cartésienne : {amber}chaque chose, en tant qu'elle est simple et indivise et considérée en elle seule, persévère toujours dans le même état autant qu'il est en elle{/amber}.
+
+    **Le passage ne va pas de soi.**
+    - la proposition 14 parle d'un corps {amber}considéré en lui-même, simple et indivis{/amber} ; la proposition 23, de corps {amber}contraints de varier par d'autres{/amber}, et qui ne sont pas forcément simples ;
+    - même appliquée aux corps qui en rencontrent d'autres, l'inertie ne dit pas {pink}ce qui arrive alors{/pink} : la variation totale la plus petite pourrait exiger de chacun un changement plus grand que celui qu'il subirait s'il persévérait seul autant qu'il peut ;
+    - la clause {amber}« autant qu'il est en elle »{/amber} devrait signifier *autant qu'elle peut, sous l'action des corps extérieurs* : mais on ne sait comment ces corps agissent qu'une fois connues les lois du choc, que la proposition 23 devait justement fonder.
+
+    ! Le principe du moindre changement {red}n'est pas dans les *Principes* de Descartes{/red} : il est dans {green}sa lettre à Clerselier{/green}, et Spinoza l'ajoute à son exposé.
+  points:
+  - id: "sep-phys1-l6-p1"
+    sentence: "__Le correspondant à qui Descartes ramène toutes ses règles du choc à un seul principe__ : **___** (lettre du 17 février 1645)."
+    answer: "Clerselier"
+    alt: []
+  - id: "sep-phys1-l6-p2"
+    sentence: "Descartes, lettre à Clerselier : les règles du choc « ne dépendent que d'un seul principe, qui est que lorsque deux corps se rencontrent qui ont en eux ___, il se doit véritablement faire quelque changement en ces modes pour les rendre compatibles »."
+    answer: "des modes incompatibles"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l6-p3"
+    sentence: "Descartes, lettre à Clerselier : « il se doit véritablement faire quelque changement en ces modes pour les rendre compatibles, mais que ce changement est toujours ___ »."
+    answer: "le moindre qui puisse être"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l6-p4"
+    sentence: "« Lorsque deux corps se rencontrent qui ont en eux des modes incompatibles, il se doit véritablement faire quelque changement en ces modes pour les rendre compatibles, mais [...] ce changement est toujours le moindre qui puisse être. » (Descartes, ___)"
+    answer: "lettre à Clerselier"
+    alt: ["lettre à Clerselier du 17 février 1645"]
+    citation: true
+  - id: "sep-phys1-l6-p5"
+    sentence: "__Le commentateur qui nomme le principe de la moindre mutation modale__ : **___**."
+    answer: "Gabbey"
+    alt: []
+  - id: "sep-phys1-l6-p6"
+    sentence: "__Le nom que donne Gabbey au principe de la lettre à Clerselier__ : le **principe de la moindre ___**."
+    answer: "mutation modale"
+    alt: []
+  - id: "sep-phys1-l6-p7"
+    sentence: "__Ce que Descartes ne fait pas pour ce principe__ : il ne le mentionne pas dans ses *Principes*, et **ne le ___ nulle part**."
+    answer: "justifie"
+    alt: ["démontre"]
+  - id: "sep-phys1-l6-p8"
+    sentence: "__La proposition des *Principes de Descartes* qui énonce le moindre changement__ : II, proposition **___**."
+    answer: "23"
+    alt: []
+  - id: "sep-phys1-l6-p9"
+    sentence: "__La proposition sur laquelle Spinoza fonde, seule, le moindre changement__ : la version spinoziste de **l'___** (*Principes de Descartes*, II, 14)."
+    answer: "inertie"
+    alt: ["inertie cartésienne"]
+  - id: "sep-phys1-l6-p10"
+    sentence: "__L'inertie selon les *Principes de Descartes*, II, 14__ : chaque chose, en tant qu'elle est **simple et indivise** et considérée en elle seule, **persévère toujours dans ___** autant qu'il est en elle."
+    answer: "le même état"
+    alt: []
+  - id: "sep-phys1-l6-p11"
+    sentence: "__Premier écart entre les propositions 14 et 23__ : l'une parle d'un corps considéré en lui-même, l'autre de corps **contraints de varier ___**."
+    answer: "par d'autres"
+    alt: ["par d'autres corps"]
+  - id: "sep-phys1-l6-p12"
+    sentence: "__Ce que devrait signifier la clause « autant qu'il est en elle »__ pour fonder le moindre changement : autant qu'elle peut, **sous l'action des ___**."
+    answer: "corps extérieurs"
+    alt: []
+  - id: "sep-phys1-l6-p13"
+    sentence: "__Pourquoi cette lecture de la clause tourne en rond__ : on ne sait comment agissent les corps extérieurs qu'une fois connues **les lois du ___**, que la proposition 23 devait fonder."
+    answer: "choc"
+    alt: []
+  - id: "sep-phys1-l6-p14"
+    sentence: "__Ce que Spinoza démontre, et que Descartes avait seulement énoncé__ : le **principe du moindre ___**."
+    answer: "changement"
+    alt: ["changement modal"]
+  - id: "sep-phys1-l6-p15"
+    sentence: "__Ce que doit faire, selon la lettre à Clerselier, le changement des modes incompatibles__ : **les rendre ___**."
+    answer: "compatibles"
+    alt: []
+  - id: "sep-phys1-l6-p16"
+    sentence: "__Ce que dit la proposition 23 de la deuxième partie des *Principes de Descartes*__ : quand les modes d'un corps sont contraints de varier, la variation est toujours **la ___**."
+    answer: "moindre possible"
+    alt: []
+  - id: "sep-phys1-l6-p17"
+    sentence: "__Ce que ne sont pas forcément les corps dont parle la proposition 23__ : **simples et ___**."
+    answer: "indivis"
+    alt: []
+  - id: "sep-phys1-l6-p18"
+    sentence: "__Ce que la variation totale la plus petite pourrait exiger de chaque corps__ : un changement **plus grand que celui qu'il subirait ___**."
+    answer: "s'il persévérait seul"
+    alt: ["seul"]
+  - id: "sep-phys1-l6-p19"
+    sentence: "__Ce que Descartes ne fait pas du principe de la lettre à Clerselier, dans ses *Principes*__ : **le ___**."
+    answer: "mentionner"
+    alt: []
+  - id: "sep-phys1-l6-p20"
+    sentence: "__La clause de l'inertie qui devrait servir à passer au moindre changement__ : « **autant qu'il est ___** »."
+    answer: "en elle"
+    alt: []
+  - id: "sep-phys1-l6-p21"
+    sentence: "__Ce qu'on ne connaît qu'une fois connues les lois du choc__ : **comment agissent les corps ___**."
+    answer: "extérieurs"
+    alt: []
+- id: "sep-phys1-l7"
+  title: "L'inertie de l'Éthique"
+  notes: |-
+    **Les *Principes de Descartes* fondaient le moindre changement sur une inertie qui ne pouvait le fonder. L'*Éthique* donne de l'inertie une version propre, sans volonté divine. Suffit-elle ?**
+
+    **L'inertie de l'*Éthique*.** Spinoza ne peut fonder l'inertie, comme Descartes, sur la volonté divine. Il en donne sa version propre : {teal}« un corps en mouvement se meut{/teal} {teal}jusqu'à ce qu'il soit déterminé par un autre à s'arrêter{/teal} et qu'un corps en repos reste aussi en repos {teal}jusqu'à ce qu'il soit déterminé au mouvement par un autre »{/teal} (*Éthique*, II, lemme III après la proposition 13, corollaire). La preuve ne fait appel qu'à la raison causale : {teal}« Quand je suppose, en effet, qu'un corps, soit par exemple A, est en repos{/teal} et que je n'ai pas égard à d'autres corps qui seraient en mouvement, {teal}je ne pourrai rien dire du corps A, sinon qu'il est en repos. »{/teal} Si A se met en mouvement, {teal}« cela n'a certainement pu provenir de ce qu'il était en repos »{/teal} : il y faut une {coral}cause extérieure{/coral}. Spinoza dit cela {teal}« connu de soi »{/teal}, sans citer d'axiome ni de proposition.
+
+    **Une inertie sans raison ne suffirait pas.** Prendre l'inertie comme un fait primitif, sans raison dans la nature des corps, ce serait accepter le principe de Descartes sans son fondement et sans rien mettre à la place : {pink}contraire à tout le rationalisme de Spinoza{/pink}. Ce serait aussi expliciter le principe du moindre changement pour le fonder sur une inertie qui, entendue comme Descartes l'entend, ne peut le fonder. {green}Si Spinoza croit que ce principe suit de l'inertie, c'est qu'il conçoit autrement que Descartes la nature et le fondement de l'inertie.{/green}
+
+    ! L'inertie de l'*Éthique* {red}ne repose pas sur la volonté de Dieu{/red} : Spinoza la dit {green}« connue de soi »{/green}, par la seule raison causale.
+  points:
+  - id: "sep-phys1-l7-p1"
+    sentence: "*Éthique*, II, lemme III, corollaire : « un corps en mouvement se meut ___ et qu'un corps en repos reste aussi en repos jusqu'à ce qu'il soit déterminé au mouvement par un autre »."
+    answer: "jusqu'à ce qu'il soit déterminé par un autre à s'arrêter"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l7-p2"
+    sentence: "« Un corps en mouvement se meut jusqu'à ce qu'il soit déterminé par un autre à s'arrêter et [...] un corps en repos reste aussi en repos jusqu'à ce qu'il soit déterminé au mouvement par un autre. » (*Éthique*, II, ___)"
+    answer: "lemme III, corollaire"
+    alt: ["lemme 3, corollaire", "lemme III"]
+    citation: true
+  - id: "sep-phys1-l7-p3"
+    sentence: "*Éthique*, II, lemme III, corollaire : « Quand je suppose, en effet, qu'un corps, soit par exemple A, est en repos et que je n'ai pas égard à d'autres corps qui seraient en mouvement, ___. »"
+    answer: "je ne pourrai rien dire du corps A, sinon qu'il est en repos"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l7-p4"
+    sentence: "*Éthique*, II, lemme III, corollaire : si A se met en mouvement, « cela n'a certainement pu provenir ___ »."
+    answer: "de ce qu'il était en repos"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l7-p5"
+    sentence: "__Ce qu'il faut donc pour que A, en repos, se mette en mouvement__ : une **cause ___**."
+    answer: "extérieure"
+    alt: []
+  - id: "sep-phys1-l7-p6"
+    sentence: "__Comment Spinoza qualifie son principe d'inertie dans l'*Éthique*__, sans citer d'axiome ni de proposition : « **connu ___** »."
+    answer: "de soi"
+    alt: []
+  - id: "sep-phys1-l7-p7"
+    sentence: "__Pourquoi Spinoza ne peut pas prendre l'inertie comme un fait primitif__ : ce serait garder le principe de Descartes sans son fondement, contre tout **son ___**."
+    answer: "rationalisme"
+    alt: []
+  - id: "sep-phys1-l7-p8"
+    sentence: "__Ce que montre la conviction de Spinoza que le moindre changement suit de l'inertie__ : il conçoit autrement que Descartes **la nature et le ___ de l'inertie**."
+    answer: "fondement"
+    alt: []
+  - id: "sep-phys1-l7-p9"
+    sentence: "__Ce sur quoi Spinoza ne peut fonder l'inertie, à la différence de Descartes__ : **la volonté ___**."
+    answer: "divine"
+    alt: []
+  - id: "sep-phys1-l7-p10"
+    sentence: "__Ce sur quoi repose seule la preuve de l'inertie dans l'*Éthique*__ : **la raison ___**."
+    answer: "causale"
+    alt: []
+  - id: "sep-phys1-l7-p11"
+    sentence: "*Éthique*, II, lemme III, corollaire : si A est supposé en mouvement, « nous n'en pourrons rien affirmer sinon ___ »"
+    answer: "qu'il se meut"
+    alt: []
+    citation: true
+  - id: "sep-phys1-l7-p12"
+    sentence: "__Ce que Spinoza ne cite pas pour prouver l'inertie dans l'*Éthique*__ : **ni axiome ni ___**."
+    answer: "proposition"
+    alt: []
+  - id: "sep-phys1-l7-p13"
+    sentence: "__Ce que serait l'inertie, prise comme un fait primitif__ : une tendance des corps **sans raison dans ___**."
+    answer: "leur nature"
+    alt: ["la nature des corps"]
+  - id: "sep-phys1-l7-p14"
+    sentence: "__Ce que Spinoza aurait fait, avec une inertie sans raison__ : expliciter le moindre changement pour le fonder **sur ce qui ne peut ___**."
+    answer: "le fonder"
+    alt: []
+  - id: "sep-phys1-l7-p15"
+    sentence: "__Ce que conçoit Spinoza autrement que Descartes, s'il croit que le moindre changement suit de l'inertie__ : **la ___ de l'inertie**, et son fondement."
+    answer: "nature"
+    alt: []
+  - id: "sep-phys1-l7-p16"
+    sentence: "__Ce que serait accepter une inertie sans raison__ : garder le principe de Descartes **sans son fondement**, et **sans rien ___**."
+    answer: "mettre à la place"
+    alt: []
+  - id: "sep-phys1-l7-p17"
+    sentence: "__Ce que dit la démonstration de l'inertie, si A, en repos, se met à se mouvoir__ : cela **n'a pu provenir de ce qu'il ___**."
+    answer: "était en repos"
+    alt: []

@@ -1,0 +1,826 @@
+# Cours tiré de l'article « Spinoza's Physical Theory » de la Stanford
+# Encyclopedia of Philosophy (Richard Manning ; première publication 2006,
+# révision substantielle du 24 avril 2021). Sections 5 (L'individuation des
+# corps et la variété de la matière), 5.1 (L'intermède physique) et 5.2
+# (Interpréter « mouvement et repos »).
+#
+# Citations de Spinoza : Éthique, trad. Ch. Appuhn (GF), au mot près ; les
+# axiomes, lemmes et la définition qui suivent la proposition 13 de la
+# partie II sont désignés comme dans Appuhn (« lemme I », « définition après
+# l'axiome 2 »). Citations de Descartes : Principes, II, 23 et 25, trad. Picot,
+# relevés dans les Œuvres et lettres (Bridoux, Pléiade).
+#
+# La lettre 83, à Tschirnhaus, et la proposition 22 de la deuxième partie des
+# Principes de la philosophie de Descartes restent en paraphrase : pas de
+# traduction française vérifiée sous la main. Les phrases des commentateurs
+# (Klever, Gabbey, Matson, Viljanen) sont traduites pour le cours, l'anglais
+# entre crochets pour les plus importantes.
+#
+# Au-delà de l'article : les lemmes IV à VII et le scolie du lemme VII cités,
+# là où l'article ne fait que les mentionner.
+
+id: sep-phys3
+title: "Qu'est-ce qui distingue un corps d'un autre ?"
+subtitle: "Le cercle de Descartes, l'intermède physique, mouvement et repos, champs et puissances"
+icon: "wave"
+color: "teal"
+group: "Spinoza : la physique"
+lessons:
+- id: "sep-phys3-l1"
+  title: "Le cercle de Descartes"
+  notes: |-
+    **Si les corps ne sont pas des substances, qu'est-ce qui les distingue les uns des autres ? Descartes, qui en fait pourtant des substances, ne s'en sert pas pour les distinguer : il les distingue par le mouvement. Et sa réponse tourne en rond.**
+
+    **La variété de la matière dépend du mouvement.** {teal}« Toute la diversité des formes{/teal} qui s'y rencontrent {teal}dépend du mouvement local. »{/teal} (Descartes, *Principes de la philosophie*, II, 23). Les corps se distinguent donc par des différences de mouvement entre régions de l'étendue.
+
+    **Mais le mouvement se définit par les corps.** Le mouvement {amber}« selon la vérité »{/amber}, c'est {teal}« le transport d'une partie de la matière, ou d'un corps,{/teal} {teal}du voisinage de ceux qui le touchent immédiatement,{/teal} et que nous considérons comme en repos, {teal}dans le voisinage de quelques autres. »{/teal} (Descartes, *Principes de la philosophie*, II, 25).
+
+    **Le cercle.** {coral}La diversité des corps dépend du mouvement ; mais le mouvement suppose une distinction préalable entre les corps{/coral}, puisqu'il est le changement de place d'un corps par rapport à ceux qui le touchent. Le cercle est manifeste, et {pink}ruineux{/pink}.
+
+    **Spinoza l'a vu.** Dans la {sky}lettre 83{/sky}, à {sky}Tschirnhaus{/sky}, l'une de ses dernières, il répond à la question de savoir si l'on peut démontrer {amber}a priori{/amber} la variété des choses à partir du seul concept de l'étendue : il pense avoir assez montré que c'est {pink}impossible{/pink}, que Descartes a donc tort de définir la matière par l'étendue, et qu'{green}il faut l'expliquer par un attribut qui exprime une essence éternelle et infinie{/green}. Il espère vivre assez pour traiter de ces questions plus clairement, faute d'avoir pu jusque-là les mettre en ordre. Il meurt avant d'en avoir l'occasion.
+
+    | | La variété des corps |
+    | Descartes | dépend du mouvement, défini par les corps : cercle |
+    | Spinoza, lettre 83 | s'explique par un attribut, essence éternelle et infinie |
+
+    ! Descartes tient les corps pour des substances, mais {red}ce n'est pas par là qu'il les distingue{/red} : {green}c'est par le mouvement{/green}.
+  points:
+  - id: "sep-phys3-l1-p1"
+    sentence: "Descartes, *Principes de la philosophie*, II, 23 : « toute la diversité des formes qui s'y rencontrent dépend ___ »."
+    answer: "du mouvement local"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l1-p2"
+    sentence: "« Toute la diversité des formes qui s'y rencontrent dépend du mouvement local. » (Descartes, *Principes de la philosophie*, ___)"
+    answer: "II, 23"
+    alt: ["II, article 23", "2, 23"]
+    citation: true
+  - id: "sep-phys3-l1-p3"
+    sentence: "Descartes, *Principes de la philosophie*, II, 25 : le mouvement selon la vérité est « ___ du voisinage de ceux qui le touchent immédiatement, et que nous considérons comme en repos, dans le voisinage de quelques autres »."
+    answer: "le transport d'une partie de la matière, ou d'un corps"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l1-p4"
+    sentence: "Descartes, *Principes de la philosophie*, II, 25 : le mouvement est le transport d'un corps « ___, et que nous considérons comme en repos, dans le voisinage de quelques autres »."
+    answer: "du voisinage de ceux qui le touchent immédiatement"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l1-p5"
+    sentence: "« [Le mouvement] est le transport d'une partie de la matière, ou d'un corps, du voisinage de ceux qui le touchent immédiatement, et que nous considérons comme en repos, dans le voisinage de quelques autres. » (Descartes, *Principes de la philosophie*, ___)"
+    answer: "II, 25"
+    alt: ["II, article 25", "2, 25"]
+    citation: true
+  - id: "sep-phys3-l1-p6"
+    sentence: "__Le cercle de Descartes__ : la diversité des corps dépend du mouvement, mais le mouvement suppose **une distinction préalable ___**."
+    answer: "entre les corps"
+    alt: ["des corps"]
+  - id: "sep-phys3-l1-p7"
+    sentence: "__La lettre où Spinoza reconnaît le problème de Descartes__ : la **lettre ___**, à Tschirnhaus."
+    answer: "83"
+    alt: []
+  - id: "sep-phys3-l1-p8"
+    sentence: "__Le destinataire de la lettre 83__ : **___**."
+    answer: "Tschirnhaus"
+    alt: []
+  - id: "sep-phys3-l1-p9"
+    sentence: "__Ce que Spinoza juge impossible dans la lettre 83__ : démontrer a priori **la variété des choses** à partir du seul concept de **l'___**."
+    answer: "étendue"
+    alt: ["Étendue"]
+  - id: "sep-phys3-l1-p10"
+    sentence: "__L'erreur de Descartes selon la lettre 83__ : **définir la matière par ___**."
+    answer: "l'étendue"
+    alt: []
+  - id: "sep-phys3-l1-p11"
+    sentence: "__Par quoi il faut expliquer la matière, selon la lettre 83__ : par un attribut qui exprime **une essence ___**."
+    answer: "éternelle et infinie"
+    alt: []
+  - id: "sep-phys3-l1-p12"
+    sentence: "__Ce que Descartes ne fait pas de sa thèse que les corps sont des substances__ : **s'en servir pour les ___**."
+    answer: "distinguer"
+    alt: ["individuer"]
+  - id: "sep-phys3-l1-p13"
+    sentence: "__Par quoi les corps se distinguent donc, selon Descartes__ : par des **différences de mouvement** entre **___**."
+    answer: "régions de l'étendue"
+    alt: ["régions"]
+  - id: "sep-phys3-l1-p14"
+    sentence: "__Le sens du mouvement que Descartes définit à l'article 25, contre l'usage commun__ : le mouvement **« selon la ___ »**."
+    answer: "vérité"
+    alt: []
+  - id: "sep-phys3-l1-p15"
+    sentence: "__Ce que Descartes dit être le mouvement, à l'article 25 : non la force qui transporte, mais__ **le ___**."
+    answer: "transport"
+    alt: []
+  - id: "sep-phys3-l1-p16"
+    sentence: "__Le qualificatif qui dit ce que le cercle cartésien fait à sa théorie de l'individuation__ : il est **___**."
+    answer: "ruineux"
+    alt: []
+  - id: "sep-phys3-l1-p17"
+    sentence: "__La place de la lettre 83 dans la correspondance__ : l'une des **___ lettres** de Spinoza."
+    answer: "dernières"
+    alt: []
+  - id: "sep-phys3-l1-p18"
+    sentence: "__Ce qui a manqué à Spinoza, selon la lettre 83, pour traiter ces questions clairement__ : l'occasion de **les mettre en ___**."
+    answer: "ordre"
+    alt: []
+  - id: "sep-phys3-l1-p19"
+    sentence: "__Ce qui empêcha Spinoza de reprendre ces questions__ : **sa ___**."
+    answer: "mort"
+    alt: []
+- id: "sep-phys3-l2"
+  title: "L'intermède physique : le même cercle ?"
+  notes: |-
+    **Spinoza a peut-être donné tous les éléments d'une réponse, quoique dans un ordre impropre : dans l'{violet}intermède physique{/violet} qui suit la proposition 13 de la partie II, son exposé le plus détaillé sur les corps. À première vue, il n'aide guère.**
+
+    ? Intermède physique : les axiomes, lemmes, définition et postulats que Spinoza insère après le scolie de la proposition 13 de la partie II, pour poser « quelques prémisses au sujet de la nature des corps ».
+
+    **Premier défaut.** La lettre 83 demandait d'expliquer la variété de la matière par un attribut qui exprime une essence éternelle et infinie. {pink}L'intermède ne fait appel ni à l'infinité, ni à l'éternité, ni au caractère expressif de l'étendue{/pink}.
+
+    **Second défaut : il tourne dans le cercle de Descartes.** Le mouvement y distingue les corps : {teal}« Les corps se distinguent les uns des autres{/teal} {teal}par rapport au mouvement et au repos, à la vitesse et à la lenteur,{/teal} {teal}et non par rapport à la substance. »{/teal} (*Éthique*, II, lemme I). Puis la {violet}définition{/violet} du corps composé, l'{violet}Individu{/violet}, suppose une pluralité de corps : {teal}« Quand quelques corps de la même grandeur ou de grandeur différente{/teal} subissent de la part des autres corps une pression qui les maintient appliqués les uns sur les autres ou, s'ils se meuvent avec le même degré ou des degrés différents de vitesse, {teal}les fait se communiquer les uns aux autres leur mouvement suivant un certain rapport,{/teal} nous disons que ces corps sont unis entre eux et que tous composent ensemble {teal}un même corps, c'est-à-dire un Individu{/teal} qui se distingue des autres par le moyen de cette union de corps. » (*Éthique*, II, définition après l'axiome 2 qui suit le lemme III).
+
+    **Une définition par récurrence, sans base.** Si le corps se définit par des relations entre corps, la définition n'est au mieux que le pas récursif d'une {amber}définition par récurrence{/amber}. La base serait les {violet}corps les plus simples{/violet}. Mais eux aussi se distinguent par le mouvement : ce sont {teal}« ceux qui ne se distinguent entre eux{/teal} {teal}que par le mouvement et le repos, la vitesse et la lenteur »{/teal} (*Éthique*, II, après l'axiome 2 qui suit le lemme III).
+
+    **D'où le cercle.** {coral}Le mouvement et le repos semblent d'abord des déterminations des corps ; s'ils distinguent les corps, il faut que les corps soient déjà distingués pour se mouvoir.{/coral}
+
+    | Corps | Ce qui le distingue |
+    | les corps les plus simples | seulement le mouvement et le repos |
+    | l'Individu | l'union de corps qui se communiquent leur mouvement |
+
+    ! Le lemme I ne dit pas que les corps {red}ne diffèrent en rien{/red} ; il dit qu'ils ne se distinguent {green}pas par la substance{/green}.
+  points:
+  - id: "sep-phys3-l2-p1"
+    sentence: "__Le nom qu'on donne aux axiomes, lemmes et postulats insérés après la proposition 13 de la partie II__ : l'**___**."
+    answer: "intermède physique"
+    alt: ["interlude physique"]
+  - id: "sep-phys3-l2-p2"
+    sentence: "__Premier défaut de l'intermède physique__ : il ne fait appel ni à l'infinité, ni à l'éternité, ni au caractère **___ de l'étendue**."
+    answer: "expressif"
+    alt: []
+  - id: "sep-phys3-l2-p3"
+    sentence: "*Éthique*, II, lemme I : « Les corps se distinguent les uns des autres ___, et non par rapport à la substance. »"
+    answer: "par rapport au mouvement et au repos, à la vitesse et à la lenteur"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l2-p4"
+    sentence: "*Éthique*, II, lemme I : « Les corps se distinguent les uns des autres par rapport au mouvement et au repos, à la vitesse et à la lenteur, et ___. »"
+    answer: "non par rapport à la substance"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l2-p5"
+    sentence: "« Les corps se distinguent les uns des autres par rapport au mouvement et au repos, à la vitesse et à la lenteur, et non par rapport à la substance. » (*Éthique*, II, ___)"
+    answer: "lemme I"
+    alt: ["lemme 1"]
+    citation: true
+  - id: "sep-phys3-l2-p6"
+    sentence: "*Éthique*, II, définition de l'Individu : des corps qui subissent une pression qui les maintient appliqués, ou que cette pression « ___ suivant un certain rapport »."
+    answer: "fait se communiquer les uns aux autres leur mouvement"
+    alt: ["les fait se communiquer les uns aux autres leur mouvement"]
+    citation: true
+  - id: "sep-phys3-l2-p7"
+    sentence: "*Éthique*, II, définition de l'Individu : ces corps sont unis entre eux et « tous composent ensemble ___ qui se distingue des autres par le moyen de cette union de corps »."
+    answer: "un même corps, c'est-à-dire un Individu"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l2-p8"
+    sentence: "__Ce qui distingue l'Individu des autres corps__ : **l'___ de corps** qui le composent."
+    answer: "union"
+    alt: []
+  - id: "sep-phys3-l2-p9"
+    sentence: "__Ce que présuppose la définition de l'Individu__ : **une ___ de corps**."
+    answer: "pluralité"
+    alt: []
+  - id: "sep-phys3-l2-p10"
+    sentence: "__Ce qu'est au mieux la définition de l'Individu, si elle vaut pour tous les corps__ : le pas récursif d'une **définition par ___**."
+    answer: "récurrence"
+    alt: ["induction"]
+  - id: "sep-phys3-l2-p11"
+    sentence: "__La base candidate de cette définition par récurrence__ : les **corps ___**."
+    answer: "les plus simples"
+    alt: []
+  - id: "sep-phys3-l2-p12"
+    sentence: "*Éthique*, II, après l'axiome 2 qui suit le lemme III : les corps les plus simples sont « ceux qui ne se distinguent entre eux ___ »."
+    answer: "que par le mouvement et le repos, la vitesse et la lenteur"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l2-p13"
+    sentence: "__Pourquoi l'intermède retombe dans le cercle__ : le mouvement et le repos semblent d'abord **des ___ des corps**."
+    answer: "déterminations"
+    alt: []
+  - id: "sep-phys3-l2-p14"
+    sentence: "__Où Spinoza a peut-être donné tous les éléments d'une réponse__ : dans l'intermède physique, mais **dans un ordre ___**."
+    answer: "impropre"
+    alt: []
+  - id: "sep-phys3-l2-p15"
+    sentence: "__La proposition de la partie II après laquelle s'insère l'intermède physique__ : la **proposition ___**."
+    answer: "13"
+    alt: ["treize"]
+  - id: "sep-phys3-l2-p16"
+    sentence: "__Ce que l'intermède physique est, parmi les textes de Spinoza sur les corps__ : **son exposé le plus ___**."
+    answer: "détaillé"
+    alt: []
+  - id: "sep-phys3-l2-p17"
+    sentence: "__Ce que pose l'intermède physique, selon Spinoza lui-même__ : « quelques prémisses au sujet de **la nature ___** »."
+    answer: "des corps"
+    alt: []
+  - id: "sep-phys3-l2-p18"
+    sentence: "__Ce que demandait la lettre 83, et que l'intermède ne fait pas__ : expliquer la variété de la matière **par un ___** qui exprime une essence éternelle et infinie."
+    answer: "attribut"
+    alt: []
+  - id: "sep-phys3-l2-p19"
+    sentence: "__Ce que le lemme I nie que les corps aient pour se distinguer__ : **la ___**."
+    answer: "substance"
+    alt: []
+  - id: "sep-phys3-l2-p20"
+    sentence: "__Le nom que Spinoza donne au corps composé__ : un **___**."
+    answer: "Individu"
+    alt: ["individu"]
+  - id: "sep-phys3-l2-p21"
+    sentence: "__Les deux manières dont des corps composent un Individu, selon la définition__ : ou bien **une pression les maintient appliqués** les uns sur les autres, ou bien **ils se communiquent leur ___** suivant un certain rapport."
+    answer: "mouvement"
+    alt: []
+  - id: "sep-phys3-l2-p22"
+    sentence: "__Ce qui ne compte pas, selon la définition de l'Individu, parmi les corps qui le composent__ : qu'ils soient **de la même grandeur ou de grandeur ___**."
+    answer: "différente"
+    alt: []
+  - id: "sep-phys3-l2-p23"
+    sentence: "__Ce qui manque à la définition de l'Individu prise comme définition par récurrence__ : **une ___**."
+    answer: "base"
+    alt: []
+  - id: "sep-phys3-l2-p24"
+    sentence: "__Ce que semblent d'abord le mouvement et le repos, et qui fait le cercle__ : des déterminations **des ___**."
+    answer: "corps"
+    alt: []
+  - id: "sep-phys3-l2-p25"
+    sentence: "__Ce qu'il faut, pour que des corps se meuvent, si le mouvement est une détermination des corps__ : que les corps soient **déjà ___**."
+    answer: "distingués"
+    alt: []
+- id: "sep-phys3-l3"
+  title: "Garder sa forme à travers le changement"
+  notes: |-
+    **L'intermède physique ne dit pas seulement ce qui distingue les corps : il dit à quelles conditions un Individu {amber}reste le même{/amber}. Ses lemmes IV à VII sont les conditions de la persistance d'un corps, et c'est d'eux que partira l'interprétation par l'essence.**
+
+    **La forme de l'Individu, c'est l'union de ses corps.** Lemme IV : si des corps se séparent d'un Individu et que d'autres, {amber}en nombre égal et de même nature{/amber}, prennent leur place, {teal}« l'Individu retiendra sa nature{/teal} telle qu'auparavant {teal}sans aucun changement dans sa forme. »{/teal} Car {teal}« ce qui constitue la forme d'un Individu{/teal} {teal}consiste (Déf. précéd.) en une union de corps »{/teal} (*Éthique*, II, lemme IV, démonstration). {yellow}Les parties d'un corps vivant se renouvellent sans cesse{/yellow} : il reste le même.
+
+    **Ce qui peut changer.**
+    - lemme V : la {amber}taille{/amber} des parties, pourvu que toutes continuent {teal}« de soutenir entre elles le même rapport »{/teal} à l'égard du mouvement et du repos ;
+    - lemme VI : la {amber}direction{/amber} de leurs mouvements, pourvu qu'elles puissent continuer de se les communiquer {amber}suivant le même rapport{/amber} ;
+    - lemme VII : le mouvement ou le repos du {amber}tout{/amber}, pourvu que {teal}« chaque partie conserve son mouvement{/teal} {teal}et le communique aux autres comme avant. »{/teal}
+
+    {coral}Ce qui fait l'identité d'un Individu n'est donc ni sa matière, ni sa taille, ni sa place : c'est un {violet}rapport{/violet} constant de mouvement et de repos entre ses parties.{/coral}
+
+    | Lemme | Ce qui peut changer sans que l'Individu change |
+    | IV | les corps qui le composent, remplacés par d'autres |
+    | V | la taille des parties |
+    | VI | la direction de leurs mouvements |
+    | VII | le mouvement ou le repos du tout |
+
+    **Jusqu'à la Nature entière.** Un Individu composé d'Individus peut être affecté de plus de manières encore sans changer de forme ; et ainsi de suite : {teal}« Et, continuant ainsi à l'Infini,{/teal} {teal}nous concevrons que la Nature entière est un seul Individu{/teal} dont les parties, c'est-à-dire tous les corps varient d'une infinité de manières, {teal}sans aucun changement de l'Individu total. »{/teal} (*Éthique*, II, lemme VII, scolie).
+
+    ! Le lemme IV {red}ne dit pas que l'Individu change{/red} quand ses parties changent : {green}il retient sa nature, tant qu'est retenue l'union qui fait sa forme{/green}.
+  points:
+  - id: "sep-phys3-l3-p1"
+    sentence: "__Ce que donnent les lemmes IV à VII de la partie II__ : les conditions auxquelles un Individu **___**."
+    answer: "reste le même"
+    alt: ["persiste"]
+  - id: "sep-phys3-l3-p2"
+    sentence: "__La condition du lemme IV__ : les corps qui se séparent de l'Individu sont remplacés par d'autres **en nombre égal et ___**."
+    answer: "de même nature"
+    alt: []
+  - id: "sep-phys3-l3-p3"
+    sentence: "*Éthique*, II, lemme IV : si des corps sont remplacés par d'autres en nombre égal et de même nature, « l'Individu retiendra sa nature telle qu'auparavant ___ »."
+    answer: "sans aucun changement dans sa forme"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l3-p4"
+    sentence: "*Éthique*, II, lemme IV, démonstration : « ce qui constitue la forme d'un Individu consiste (Déf. précéd.) ___ »."
+    answer: "en une union de corps"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l3-p5"
+    sentence: "« Ce qui constitue la forme d'un Individu consiste (Déf. précéd.) en une union de corps. » (*Éthique*, II, ___)"
+    answer: "lemme IV, démonstration"
+    alt: ["lemme 4, démonstration", "lemme IV"]
+    citation: true
+  - id: "sep-phys3-l3-p6"
+    sentence: "__Ce que le lemme V permet de changer__ : **la ___ des parties**, pourvu qu'elles gardent entre elles le même rapport."
+    answer: "taille"
+    alt: ["grandeur"]
+  - id: "sep-phys3-l3-p7"
+    sentence: "*Éthique*, II, lemme V : les parties deviennent plus grandes ou plus petites, mais toutes, à l'égard du mouvement et du repos, continuent « ___ qu'auparavant »."
+    answer: "de soutenir entre elles le même rapport"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l3-p8"
+    sentence: "__Ce que le lemme VI permet de changer__ : **la ___ des mouvements** des parties."
+    answer: "direction"
+    alt: []
+  - id: "sep-phys3-l3-p9"
+    sentence: "__Ce que le lemme VII permet de changer__ : **le mouvement ou le repos ___**."
+    answer: "du tout"
+    alt: ["de l'Individu entier"]
+  - id: "sep-phys3-l3-p10"
+    sentence: "*Éthique*, II, lemme VII : l'Individu retient sa nature, qu'il se meuve en totalité ou soit en repos, « pourvu que ___ et le communique aux autres comme avant »."
+    answer: "chaque partie conserve son mouvement"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l3-p11"
+    sentence: "__Ce qui fait l'identité d'un Individu__, ni sa matière, ni sa taille, ni sa place : un **___ constant de mouvement et de repos** entre ses parties."
+    answer: "rapport"
+    alt: []
+  - id: "sep-phys3-l3-p12"
+    sentence: "*Éthique*, II, lemme VII, scolie : « Et, continuant ainsi à l'Infini, nous concevrons que ___ dont les parties, c'est-à-dire tous les corps varient d'une infinité de manières, sans aucun changement de l'Individu total. »"
+    answer: "la Nature entière est un seul Individu"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l3-p13"
+    sentence: "*Éthique*, II, lemme VII, scolie : la Nature entière est un seul Individu dont les parties varient d'une infinité de manières, « ___ »."
+    answer: "sans aucun changement de l'Individu total"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l3-p14"
+    sentence: "« Nous concevrons que la Nature entière est un seul Individu dont les parties, c'est-à-dire tous les corps varient d'une infinité de manières, sans aucun changement de l'Individu total. » (*Éthique*, II, ___)"
+    answer: "lemme VII, scolie"
+    alt: ["lemme 7, scolie"]
+    citation: true
+  - id: "sep-phys3-l3-p15"
+    sentence: "__Ce que disent les lemmes IV à VII, outre ce qui distingue les corps__ : à quelles conditions un Individu **reste ___**."
+    answer: "le même"
+    alt: []
+  - id: "sep-phys3-l3-p16"
+    sentence: "__L'interprétation qui partira des lemmes IV à VII__ : l'interprétation **par ___**."
+    answer: "l'essence"
+    alt: []
+  - id: "sep-phys3-l3-p17"
+    sentence: "__L'exemple d'un corps qui reste le même alors que ses parties se renouvellent sans cesse__ : **un corps ___**."
+    answer: "vivant"
+    alt: []
+  - id: "sep-phys3-l3-p18"
+    sentence: "__Ce que ne fait pas l'identité d'un Individu, d'après les lemmes IV à VII__ : ni **sa matière**, ni **sa taille**, ni **sa ___**."
+    answer: "place"
+    alt: []
+  - id: "sep-phys3-l3-p19"
+    sentence: "__Ce que peut, plus encore qu'un Individu composé des corps les plus simples, un Individu composé d'Individus__ : **être affecté de plus de ___** sans changer de forme."
+    answer: "manières"
+    alt: []
+  - id: "sep-phys3-l3-p20"
+    sentence: "__Jusqu'où Spinoza prolonge la composition des Individus__ : **à ___**."
+    answer: "l'Infini"
+    alt: ["l'infini"]
+  - id: "sep-phys3-l3-p21"
+    sentence: "__Ce que sont, dans la Nature entière prise comme Individu, ses parties__ : **tous les ___**."
+    answer: "corps"
+    alt: []
+- id: "sep-phys3-l4"
+  title: "La matière en mouvement, le dégel"
+  notes: |-
+    **Pour sortir du cercle, plusieurs commentateurs refusent de prendre « mouvement et repos » au sens ordinaire. Première manière : faire du mouvement l'origine de la matière ({sky}Klever{/sky}), puis faire des corps des apparences dans un {violet}champ{/violet} ({sky}Bennett{/sky}).**
+
+    **Klever : la matière comme conséquence du mouvement.** Pour {sky}Klever{/sky} (1988), la nature physique n'est pas une étendue infinie qu'on mettrait ensuite en mouvement, mais d'emblée de la {amber}matière en mouvement{/amber}, {blue}*moles in motu*{/blue}. « Le mouvement et le repos dans l'étendue sont des exemples de production immédiate par Dieu, tandis que la face de l'univers, avec ses variations infinies, est un exemple des effets médiats, qui sont à leur tour un produit du mouvement. » Spinoza conçoit ainsi {coral}« la matière comme conséquence du mouvement »{/coral} [matter as consequence of motion]. La lecture répond à la lettre 83 : si Dieu créait la matière, puis la mettait en mouvement par un second acte, l'étendue ne suffirait pas à exprimer une essence éternelle et infinie.
+
+    **Mais alors « mouvement et repos » ne sont plus le mouvement et le repos ordinaires des corps : que sont-ils ?** {sky}Klever{/sky} reste vague, et anachronique : Spinoza annoncerait la physique moderne, {pink}qui tient la masse pour un produit de l'énergie{/pink} ({sky}Hampshire{/sky}, 1987, dit des choses semblables).
+
+    **Bennett : le mouvement comme dégel.** {sky}Bennett{/sky} accorde que la physique de Spinoza annonce les vues d'aujourd'hui, et que « mouvement et repos » n'y ont pas leur sens ordinaire. Mais au lieu de les identifier à l'énergie, il en fait de simples {amber}tenant-lieu{/amber} d'une qualité physique fondamentale, inconnue de Spinoza.
+    - l'Étendue est, au fond, un {violet}champ à quatre dimensions{/violet}, dont les régions diffèrent par la répartition et le degré de cette qualité ;
+    - les corps sont les {amber}apparences{/amber} des chemins continus que tracent, dans ce champ, des configurations locales relativement constantes de cette qualité ;
+    - le mouvement d'un corps se comprend comme {yellow}un dégel qui traverse un paysage{/yellow} : quand la limite des neiges recule, {coral}aucune chose ne change de place{/coral} ; ce qui change, c'est quelles régions ont la qualité d'être enneigées, et ce changement décrit un chemin continu.
+
+    **L'analogie convainc mal.** Le dégel n'a lieu que parce que {pink}des corps, cristaux de glace et amas de cristaux, fondent{/pink} quand la température monte, et que leurs limites reculent sur un paysage tout corporel ; dégeler, c'est passer du solide au liquide, et la solidité est la marque même du corporel. {green}Retirez de l'analogie ce qu'elle a de corporel, on ne voit plus ce qu'elle explique{/green}, ni donc comment des variations qualitatives d'un champ expliqueraient l'apparence des corps.
+
+    ! L'exemple du dégel {red}ne se passe pas de corps{/red} : {green}il présuppose ce qu'il devait expliquer{/green}.
+  points:
+  - id: "sep-phys3-l4-p1"
+    sentence: "__La formule latine par laquelle Klever caractérise la matière chez Spinoza__ : ***___***, la matière en mouvement."
+    answer: "moles in motu"
+    alt: []
+  - id: "sep-phys3-l4-p2"
+    sentence: "__Ce que sont le mouvement et le repos dans l'étendue, selon Klever__ : des exemples de **production ___ par Dieu**."
+    answer: "immédiate"
+    alt: []
+  - id: "sep-phys3-l4-p3"
+    sentence: "__Ce que Spinoza conçoit, selon Klever (1988)__ : **la matière comme ___ du mouvement**."
+    answer: "conséquence"
+    alt: []
+  - id: "sep-phys3-l4-p4"
+    sentence: "__Pourquoi cette lecture répond à la lettre 83__ : si Dieu mettait la matière en mouvement par un second acte, **l'étendue ne suffirait pas à exprimer ___**."
+    answer: "une essence éternelle et infinie"
+    alt: []
+  - id: "sep-phys3-l4-p5"
+    sentence: "__Ce que Spinoza annoncerait selon Klever__ : la physique moderne, qui tient **la masse pour un produit de ___**."
+    answer: "l'énergie"
+    alt: []
+  - id: "sep-phys3-l4-p6"
+    sentence: "__Ce que sont « mouvement et repos » selon Bennett__ : de simples **___** d'une qualité physique fondamentale inconnue de Spinoza."
+    answer: "tenant-lieu"
+    alt: ["substituts"]
+  - id: "sep-phys3-l4-p7"
+    sentence: "__Ce qu'est l'Étendue, au fond, selon Bennett__ : un **champ à ___ dimensions**."
+    answer: "quatre"
+    alt: ["4"]
+  - id: "sep-phys3-l4-p8"
+    sentence: "__Ce que sont les corps selon Bennett__ : les **___** des chemins continus que tracent des configurations locales de la qualité fondamentale."
+    answer: "apparences"
+    alt: []
+  - id: "sep-phys3-l4-p9"
+    sentence: "__L'analogie de Bennett pour le mouvement d'un corps__ : **un ___ qui traverse un paysage**."
+    answer: "dégel"
+    alt: []
+  - id: "sep-phys3-l4-p10"
+    sentence: "__Ce qui se passe, selon l'analogie, quand la limite des neiges recule__ : **aucune chose ___** ; seules changent les régions enneigées."
+    answer: "ne change de place"
+    alt: []
+  - id: "sep-phys3-l4-p11"
+    sentence: "__L'objection à l'analogie du dégel__ : il n'a lieu que parce que **des ___ fondent**."
+    answer: "corps"
+    alt: ["cristaux de glace"]
+  - id: "sep-phys3-l4-p12"
+    sentence: "__Ce que présuppose donc l'exemple du dégel__ : **ce qu'il devait ___**."
+    answer: "expliquer"
+    alt: []
+  - id: "sep-phys3-l4-p13"
+    sentence: "__Ce que refusent plusieurs commentateurs pour sortir du cercle__ : prendre « mouvement et repos » **au sens ___**."
+    answer: "ordinaire"
+    alt: []
+  - id: "sep-phys3-l4-p14"
+    sentence: "__La date de l'interprétation de Klever__ : **___**."
+    answer: "1988"
+    alt: []
+  - id: "sep-phys3-l4-p15"
+    sentence: "__Ce que la nature physique n'est pas, selon Klever__ : une **étendue infinie qu'on mettrait ensuite ___**."
+    answer: "en mouvement"
+    alt: []
+  - id: "sep-phys3-l4-p16"
+    sentence: "__Ce qui est, selon Klever, un exemple des effets médiats de Dieu, produits à leur tour par le mouvement__ : **la face de ___**."
+    answer: "l'univers"
+    alt: []
+  - id: "sep-phys3-l4-p17"
+    sentence: "__Ce que Klever refuse de voir dans le mouvement__ : **une qualité ___** de la matière."
+    answer: "reçue"
+    alt: []
+  - id: "sep-phys3-l4-p18"
+    sentence: "__Ce que serait l'action de Dieu si la matière était créée puis mise en mouvement__ : **un second ___**."
+    answer: "acte"
+    alt: []
+  - id: "sep-phys3-l4-p19"
+    sentence: "__Les deux reproches faits à Klever sur le sens de « mouvement et repos »__ : il reste **vague** et **___**."
+    answer: "anachronique"
+    alt: []
+  - id: "sep-phys3-l4-p20"
+    sentence: "__Le commentateur qui fait des remarques semblables à celles de Klever (1987)__ : **___**."
+    answer: "Hampshire"
+    alt: []
+  - id: "sep-phys3-l4-p21"
+    sentence: "__Ce que Bennett accorde à Klever__ : la physique de Spinoza **annonce les vues ___**."
+    answer: "d'aujourd'hui"
+    alt: ["contemporaines"]
+  - id: "sep-phys3-l4-p22"
+    sentence: "__Ce que Bennett refuse de faire de « mouvement et repos »__ : **les identifier à ___**."
+    answer: "l'énergie"
+    alt: []
+  - id: "sep-phys3-l4-p23"
+    sentence: "__Ce par quoi diffèrent les régions du champ de Bennett__ : la **répartition** et le **___** de la qualité fondamentale."
+    answer: "degré"
+    alt: []
+  - id: "sep-phys3-l4-p24"
+    sentence: "__Ce qui change, dans l'analogie du dégel__ : **quelles régions ont la qualité d'être ___**."
+    answer: "enneigées"
+    alt: []
+  - id: "sep-phys3-l4-p25"
+    sentence: "__Ce que décrit le changement des régions enneigées__ : **un chemin ___**."
+    answer: "continu"
+    alt: []
+  - id: "sep-phys3-l4-p26"
+    sentence: "__Ce qu'est dégeler__ : passer **du solide au ___**."
+    answer: "liquide"
+    alt: []
+  - id: "sep-phys3-l4-p27"
+    sentence: "__Ce qu'est la solidité, et ce qui ruine l'analogie__ : **la marque même du ___**."
+    answer: "corporel"
+    alt: []
+- id: "sep-phys3-l5"
+  title: "Garrett : des forces qui présupposent les corps"
+  notes: |-
+    **Deux autres lecteurs gardent le champ de {sky}Bennett{/sky} et tentent de donner un sens précis à « mouvement et repos » : comme des forces ({sky}Garrett{/sky}), comme des degrés de puissance ({sky}Viljanen{/sky}). Aucune des deux ne rend compte de la persistance des corps.**
+
+    **Garrett : des quantités de force.** {sky}Garrett{/sky} (1994) s'appuie sur une remarque des *Principes de Descartes* (II, après la proposition 22) : dans les corps en mouvement, on entend par force une {amber}quantité de mouvement{/amber} ; dans les corps en repos, par force de résister, une {amber}quantité de repos{/amber}. « Mouvement » et « repos » voudraient donc dire une quantité de {coral}force qui meut{/coral} et une quantité de {coral}force qui résiste{/coral} au mouvement imposé ; et ces quantités se diraient des {green}régions de l'étendue{/green}, non des corps : le cercle cartésien serait évité.
+
+    **Objections.**
+    - le texte attribue chaque fois la force ou la résistance {pink}à un corps{/pink} : la force {amber}« dans »{/amber} les corps en mouvement, la résistance dans les corps en repos ;
+    - même attribuées aux régions, ce sont des puissances de {pink}mouvoir des corps ou de les ralentir{/pink} : loin de montrer comment les corps naîtraient d'un champ de forces, ces forces présupposent les corps. {coral}Le cercle demeure.{/coral}
+
+    **La persistance reste inexpliquée.** Les corps ont une stabilité propre : ils résistent à ce qui les détruirait, ils tendent à garder leur configuration et leur mouvement. Si les corps sont des configurations persistantes d'une qualité, il faut que {amber}quelque chose dans ces configurations{/amber} rende compte de cette stabilité. Dira-t-on que rien n'en rend compte, et que la durée d'un corps est le temps pendant lequel un certain rapport de mouvement et de repos se trouve {pink}de fait{/pink} caractériser des régions contiguës ? Alors rien, dans une {amber}tranche temporelle{/amber} de la configuration, n'explique qu'elle se retrouve dans la région voisine : chaque tranche serait {pink}entièrement passive{/pink} à l'égard de la persistance du tout. Or Spinoza parle de l'individu en termes manifestement actifs : {teal}« J'entends par Affections les affections du Corps{/teal} {teal}par lesquelles la puissance d'agir de ce Corps est accrue ou diminuée,{/teal} secondée ou réduite, et en même temps les idées de ces affections. » (*Éthique*, III, définition 3). Et la proposition 6, sur laquelle repose toute la psychologie de l'*Éthique*, dit que les choses {amber}s'efforcent{/amber}. Pour des rapports qui se trouvent seulement durer, {pink}cela n'aurait aucun sens{/pink}.
+
+    ! Pour Garrett, mouvement et repos se disent {red}des régions{/red} ; mais le texte les attribue {green}aux corps{/green}.
+  points:
+  - id: "sep-phys3-l5-p1"
+    sentence: "__Le commentateur qui fait de « mouvement et repos » des quantités de force (1994)__ : **___**."
+    answer: "Garrett"
+    alt: []
+  - id: "sep-phys3-l5-p2"
+    sentence: "__Ce qu'on entend par force dans les corps en mouvement__ (*Principes de Descartes*, II, après la proposition 22) : une **quantité de ___**."
+    answer: "mouvement"
+    alt: []
+  - id: "sep-phys3-l5-p3"
+    sentence: "__Ce qu'on entend par force de résister dans les corps en repos__ : une **quantité de ___**."
+    answer: "repos"
+    alt: []
+  - id: "sep-phys3-l5-p4"
+    sentence: "__À quoi Garrett attribue ces quantités de force, pour éviter le cercle__ : **aux ___**, non aux corps."
+    answer: "régions de l'étendue"
+    alt: ["régions"]
+  - id: "sep-phys3-l5-p5"
+    sentence: "__Première objection à Garrett__ : le texte attribue chaque fois la force ou la résistance **à ___**."
+    answer: "un corps"
+    alt: ["des corps"]
+  - id: "sep-phys3-l5-p6"
+    sentence: "__Seconde objection à Garrett__ : même attribuées aux régions, ces forces sont des puissances de mouvoir ou de ralentir des corps ; elles **___ les corps**."
+    answer: "présupposent"
+    alt: []
+  - id: "sep-phys3-l5-p7"
+    sentence: "__Ce qu'il faut expliquer, outre la distinction des corps__ : leur **___**, leur résistance à ce qui les détruirait."
+    answer: "stabilité"
+    alt: ["persistance"]
+  - id: "sep-phys3-l5-p8"
+    sentence: "__Ce que serait une tranche temporelle d'une configuration qui dure seulement de fait__ : **entièrement ___** à l'égard de la persistance du tout."
+    answer: "passive"
+    alt: []
+  - id: "sep-phys3-l5-p9"
+    sentence: "*Éthique*, III, définition 3 : « J'entends par Affections les affections du Corps ___, secondée ou réduite, et en même temps les idées de ces affections. »"
+    answer: "par lesquelles la puissance d'agir de ce Corps est accrue ou diminuée"
+    alt: []
+    citation: true
+  - id: "sep-phys3-l5-p10"
+    sentence: "« J'entends par Affections les affections du Corps par lesquelles la puissance d'agir de ce Corps est accrue ou diminuée, secondée ou réduite, et en même temps les idées de ces affections. » (*Éthique*, III, ___)"
+    answer: "définition 3"
+    alt: ["3"]
+    citation: true
+  - id: "sep-phys3-l5-p11"
+    sentence: "__Les deux commentateurs qui gardent le champ de Bennett et donnent un sens précis à « mouvement et repos »__ : **Garrett** et **___**."
+    answer: "Viljanen"
+    alt: []
+  - id: "sep-phys3-l5-p12"
+    sentence: "__La date de l'interprétation de Garrett__ : **___**."
+    answer: "1994"
+    alt: []
+  - id: "sep-phys3-l5-p13"
+    sentence: "__Ce que signifierait « mouvement », selon Garrett__ : une quantité de **force qui ___**."
+    answer: "meut"
+    alt: []
+  - id: "sep-phys3-l5-p14"
+    sentence: "__Ce que signifierait « repos », selon Garrett__ : une quantité de force qui **résiste au ___**."
+    answer: "mouvement imposé"
+    alt: ["mouvement"]
+  - id: "sep-phys3-l5-p15"
+    sentence: "__Ce que Garrett pense éviter en attribuant ces forces aux régions__ : **le cercle ___**."
+    answer: "cartésien"
+    alt: ["de Descartes"]
+  - id: "sep-phys3-l5-p16"
+    sentence: "__Le petit mot du texte qui attribue la force aux corps__ : la force **« ___ »** les corps en mouvement."
+    answer: "dans"
+    alt: []
+  - id: "sep-phys3-l5-p17"
+    sentence: "__Ce que montrent, loin d'expliquer les corps, des forces qui meuvent ou ralentissent__ : **le cercle ___**."
+    answer: "demeure"
+    alt: []
+  - id: "sep-phys3-l5-p18"
+    sentence: "__Ce que tendent à garder les corps, du fait de leur stabilité__ : **leur configuration et leur ___**."
+    answer: "mouvement"
+    alt: []
+  - id: "sep-phys3-l5-p19"
+    sentence: "__La réponse qu'on pourrait faire à la question de la stabilité__ : **rien n'en ___**."
+    answer: "rend compte"
+    alt: []
+  - id: "sep-phys3-l5-p20"
+    sentence: "__Ce qu'est alors la durée d'un corps__ : le temps pendant lequel un rapport de mouvement et de repos se trouve **de fait** caractériser des **régions ___**."
+    answer: "contiguës"
+    alt: []
+  - id: "sep-phys3-l5-p21"
+    sentence: "__Ce que rien, dans une tranche temporelle, n'expliquerait__ : qu'elle **se retrouve dans ___**."
+    answer: "la région voisine"
+    alt: []
+  - id: "sep-phys3-l5-p22"
+    sentence: "__La proposition sur laquelle repose toute la psychologie de l'*Éthique*, et qui dit que les choses s'efforcent__ : III, proposition **___**."
+    answer: "6"
+    alt: ["six"]
+  - id: "sep-phys3-l5-p23"
+    sentence: "__Ce que n'aurait, pour des rapports qui se trouvent seulement durer, le langage de l'effort__ : **aucun ___**."
+    answer: "sens"
+    alt: []
+  - id: "sep-phys3-l5-p24"
+    sentence: "__Ce que fait la définition 3 de la partie III aux affections du Corps__ : elle les définit par **la puissance d'agir** qu'elles **accroissent ou ___**."
+    answer: "diminuent"
+    alt: []
+- id: "sep-phys3-l6"
+  title: "Viljanen : une puissance qui n'explique rien"
+  notes: |-
+    **{sky}Garrett{/sky} échouait à rendre compte de la persistance des corps, que Spinoza décrit en termes d'effort. {sky}Viljanen{/sky} prend ce langage au mot : il fait des corps des degrés de {violet}puissance{/violet}. La lecture est-elle plus heureuse ?**
+
+    **Viljanen : un champ de puissance.** {sky}Viljanen{/sky} (2007) fait du champ un champ de {violet}puissance{/violet} : les corps sont des différences d'intensité de cette puissance, le mouvement une redistribution de ses intensifications ; les corps les plus simples, des {amber}« quanta de puissance étendus »{/amber} qui changent sans cesse de place. Mais puissance {amber}de quoi{/amber} ? Pas de mouvoir ou de résister à des corps, on l'a vu. De persévérer dans son être ? Alors à la question {yellow}pourquoi ce degré de puissance persévère-t-il ?{/yellow}, on répond : {yellow}à cause du degré de puissance de persévérer qui le constitue{/yellow}. {pink}C'est nommer le problème, non l'expliquer.{/pink}
+
+    **Deux objections encore.** Si un corps n'est qu'un degré de puissance qui change de lieu :
+    - rien n'explique qu'il se déplace de façon {amber}continue{/amber} plutôt que par sauts ;
+    - partout où ce degré se trouve, ce même corps serait : il pourrait être {pink}tout entier en plusieurs lieux{/pink}.
+
+    | Lecture | « Mouvement et repos » | Objection |
+    | Garrett | force qui meut, force qui résiste | ces forces présupposent les corps |
+    | Viljanen | intensités d'un champ de puissance | vide, ou sauts et bilocation |
+
+    ! La difficulté n'est pas seulement le cercle : c'est que {red}rien, dans une configuration qui dure de fait, n'explique qu'elle dure{/red}, alors que Spinoza fait des corps {green}des centres d'effort{/green}.
+  points:
+  - id: "sep-phys3-l6-p1"
+    sentence: "__Le commentateur qui fait du champ un champ de puissance (2007)__ : **___**."
+    answer: "Viljanen"
+    alt: []
+  - id: "sep-phys3-l6-p2"
+    sentence: "__Ce que sont les corps les plus simples selon Viljanen__ : des « **quanta de ___** » qui changent sans cesse de place."
+    answer: "puissance étendus"
+    alt: ["puissance"]
+  - id: "sep-phys3-l6-p3"
+    sentence: "__Pourquoi la lecture de Viljanen est vide__ : à la question de savoir pourquoi un degré de puissance persévère, elle répond : à cause du degré de **puissance de ___** qui le constitue."
+    answer: "persévérer"
+    alt: []
+  - id: "sep-phys3-l6-p4"
+    sentence: "__Ce que la lecture de Viljanen n'explique pas dans le mouvement des corps__ : qu'il soit **___** plutôt que par sauts."
+    answer: "continu"
+    alt: []
+  - id: "sep-phys3-l6-p5"
+    sentence: "__L'autre conséquence absurde de la lecture de Viljanen__ : un même corps pourrait être **tout entier ___**."
+    answer: "en plusieurs lieux"
+    alt: []
+  - id: "sep-phys3-l6-p6"
+    sentence: "__Ce que Viljanen prend au mot dans le texte de Spinoza__ : **le langage de ___**."
+    answer: "l'effort"
+    alt: []
+  - id: "sep-phys3-l6-p7"
+    sentence: "__La date de l'interprétation de Viljanen__ : **___**."
+    answer: "2007"
+    alt: []
+  - id: "sep-phys3-l6-p8"
+    sentence: "__Ce que sont les corps, selon Viljanen__ : des **différences d'___** de la puissance."
+    answer: "intensité"
+    alt: []
+  - id: "sep-phys3-l6-p9"
+    sentence: "__Ce qu'est le mouvement, selon Viljanen__ : une **___** des intensifications de la puissance."
+    answer: "redistribution"
+    alt: []
+  - id: "sep-phys3-l6-p10"
+    sentence: "__La question qu'on pose à Viljanen__ : puissance **de ___** ?"
+    answer: "quoi"
+    alt: ["faire quoi"]
+  - id: "sep-phys3-l6-p11"
+    sentence: "__Ce que ne peuvent être les puissances de Viljanen, puisque cela présupposerait les corps__ : des puissances de **mouvoir ou de résister à ___**."
+    answer: "des corps"
+    alt: []
+  - id: "sep-phys3-l6-p12"
+    sentence: "__La réponse la plus spinoziste à la question « puissance de quoi ? »__ : puissance **de persévérer dans ___**."
+    answer: "son être"
+    alt: []
+  - id: "sep-phys3-l6-p13"
+    sentence: "__Ce qu'on fait en répondant ainsi, selon l'objection__ : **nommer le ___**, non l'expliquer."
+    answer: "problème"
+    alt: []
+  - id: "sep-phys3-l6-p14"
+    sentence: "__Ce que font les corps, à la différence d'un degré de puissance qui changerait de lieu__ : ils se déplacent **de façon ___**."
+    answer: "continue"
+    alt: []
+  - id: "sep-phys3-l6-p15"
+    sentence: "__Le nom de l'absurdité d'un corps tout entier en plusieurs lieux__ : la **___**."
+    answer: "bilocation"
+    alt: []
+- id: "sep-phys3-l7"
+  title: "Ni l'imagination, ni le nombre ?"
+  notes: |-
+    **Les doutes qui précèdent reposent peut-être sur l'{violet}imagination{/violet} : nous ne pouvons pas nous figurer comment un champ produirait des corps. Mais Spinoza ne s'en étonnerait pas. Reste alors à savoir par quel acte de l'entendement on le comprendrait : par la mesure ?**
+
+    **L'échec de l'imagination ne prouve rien.** Pour Spinoza, notre connaissance du corps par l'imagination est {pink}inadéquate par nature{/pink} : nos idées des corps se bornent aux idées des affections de notre propre corps, qui ne reflètent que d'une manière confuse et partielle la nature des corps qui nous affectent et la nôtre (II, 16 à 31). {coral}Que l'imagination ne voie pas le lien entre la base de la variété de la matière et cette variété même, c'est ce qu'il fallait attendre.{/coral} {sky}Schliesser{/sky} (2017) le souligne : pour Spinoza, situer les choses en un temps et un lieu, c'est toujours rester dans l'imagination.
+
+    **Alors, la mesure ?** Dans la philosophie cartésienne, la clarté des idées {amber}mathématiques{/amber} s'oppose à la confusion de l'imagination ; et la physique d'aujourd'hui, que Spinoza aurait annoncée, doit son succès à ses lois mathématiques plus qu'à des images : {yellow}masses ponctuelles, courbure de l'espace-temps, paquets d'ondes{/yellow} passent notre imagination, mais se mettent en équations. Le critère d'une théorie spinoziste de l'individuation serait donc la {amber}quantifiabilité{/amber} de ses notions de base.
+
+    **Gabbey : rien de mesurable.** Parler de corps qui gardent « le même rapport de mouvement et de repos », écrit {sky}Gabbey{/sky} (1996), {pink}ne dit rien d'effectif{/pink} tant qu'on ne donne ni le compte mathématique de ces rapports et des mesures dont ils sont formés, ni les lois qui en garantissent l'invariance ; or Spinoza ne donne ni ces lois, ni l'expression mathématique de ces rapports. La théorie {pink}« manque d'ancrage quantitatif »{/pink} [lacks quantitative anchoring], et elle est trop vague pour qu'on juge de ce qu'elle affirme.
+
+    **Ceux qui veulent la mettre en nombres.**
+    - {sky}Garrett{/sky} reconnaît que le « rapport » doit être une configuration plutôt qu'une proportion numérique, mais assure que toute configuration de ce genre {amber}pourrait s'exprimer par une formule mathématique{/amber} ;
+    - {sky}Matson{/sky} (1990) prend pour modèle le {amber}numéro atomique{/amber} : être l'élément n° 16 {yellow}« appartient à l'essence » du soufre{/yellow}, être jaune et malodorant non ; on peut « imaginer » le soufre par sa couleur et son odeur, mais on ne le comprend qu'en le rapportant à l'attribut, comme le fait le numéro atomique, spécification d'un « rapport de mouvement et de repos » ; pour le vivant, l'analogue serait le {yellow}code génétique{/yellow}.
+
+    **Ces tentatives** veulent rendre la physique de Spinoza actuelle, et répondre à la fois à Gabbey et aux difficultés de l'imagination. Mais outre leur flou et leur anachronisme ({pink}Spinoza annonçant Mendeleïev, et Watson et Crick ?{/pink}), {coral}toute mise en nombres des principes de la physique va peut-être contre l'attitude même de Spinoza{/coral}.
+
+    ! L'échec de l'imagination {red}ne réfute pas{/red} les lectures par le champ : pour Spinoza, {green}l'imagination ne saisit jamais la nature des corps{/green}.
+  points:
+  - id: "sep-phys3-l7-p1"
+    sentence: "__Ce qu'est, pour Spinoza, notre connaissance du corps par l'imagination__ : **___ par nature**."
+    answer: "inadéquate"
+    alt: []
+  - id: "sep-phys3-l7-p2"
+    sentence: "__À quoi se bornent nos idées imaginatives des corps__ : aux idées **des affections de ___**."
+    answer: "notre propre corps"
+    alt: ["notre corps"]
+  - id: "sep-phys3-l7-p3"
+    sentence: "__Les propositions de la partie II où Spinoza établit l'inadéquation de l'imagination__ : II, propositions 16 à **___**."
+    answer: "31"
+    alt: []
+  - id: "sep-phys3-l7-p4"
+    sentence: "__Le commentateur pour qui situer les choses en un temps et un lieu, c'est rester dans l'imagination (2017)__ : **___**."
+    answer: "Schliesser"
+    alt: []
+  - id: "sep-phys3-l7-p5"
+    sentence: "__Le critère que suggère la physique moderne pour une théorie spinoziste de l'individuation__ : la **___ de ses notions de base**."
+    answer: "quantifiabilité"
+    alt: []
+  - id: "sep-phys3-l7-p6"
+    sentence: "__Le commentateur pour qui parler de « rapport de mouvement et de repos » ne dit rien d'effectif (1996)__ : **___**."
+    answer: "Gabbey"
+    alt: []
+  - id: "sep-phys3-l7-p7"
+    sentence: "__Ce que Spinoza ne donne pas, selon Gabbey__ : ni l'expression mathématique des rapports, ni **les lois qui en garantissent ___**."
+    answer: "l'invariance"
+    alt: []
+  - id: "sep-phys3-l7-p8"
+    sentence: "__Le défaut de la théorie spinoziste de l'individuation selon Gabbey__ : elle « **manque d'ancrage ___** »."
+    answer: "quantitatif"
+    alt: []
+  - id: "sep-phys3-l7-p9"
+    sentence: "__Ce que Garrett assure de toute configuration de mouvement et de repos__ : elle pourrait s'exprimer par **une ___**."
+    answer: "formule mathématique"
+    alt: []
+  - id: "sep-phys3-l7-p10"
+    sentence: "__Le modèle que prend Matson (1990) pour le rapport de mouvement et de repos__ : le **___**."
+    answer: "numéro atomique"
+    alt: []
+  - id: "sep-phys3-l7-p11"
+    sentence: "__L'exemple de Matson__ : être l'élément n° 16 « appartient à l'essence » **du ___**, être jaune et malodorant non."
+    answer: "soufre"
+    alt: []
+  - id: "sep-phys3-l7-p12"
+    sentence: "__L'analogue du numéro atomique pour le vivant, selon Matson__ : **le ___**."
+    answer: "code génétique"
+    alt: ["génome"]
+  - id: "sep-phys3-l7-p13"
+    sentence: "__Ce qui menace toute mise en nombres de la physique de Spinoza__, outre le flou et l'anachronisme : elle va peut-être contre **___**."
+    answer: "l'attitude même de Spinoza"
+    alt: []
+  - id: "sep-phys3-l7-p14"
+    sentence: "__Sur quoi reposent peut-être les doutes sur les lectures par le champ__ : **sur ___**."
+    answer: "l'imagination"
+    alt: []
+  - id: "sep-phys3-l7-p15"
+    sentence: "__Ce que nous ne pouvons pas nous figurer__ : comment **un champ produirait ___**."
+    answer: "des corps"
+    alt: []
+  - id: "sep-phys3-l7-p16"
+    sentence: "__Ce que reflètent seulement, d'une manière confuse et partielle, les idées des affections de notre corps__ : la nature des corps **qui nous affectent** et **la ___**."
+    answer: "nôtre"
+    alt: []
+  - id: "sep-phys3-l7-p17"
+    sentence: "__Ce que ne saisit jamais, pour Spinoza, l'imagination__ : **la nature des ___**."
+    answer: "corps"
+    alt: []
+  - id: "sep-phys3-l7-p18"
+    sentence: "__Ce que voit encore moins l'imagination__ : le lien entre **la base de la variété de la matière** et **cette ___**."
+    answer: "variété même"
+    alt: ["variété"]
+  - id: "sep-phys3-l7-p19"
+    sentence: "__Ce qui s'oppose, dans la philosophie cartésienne, à la confusion de l'imagination__ : la **clarté des idées ___**."
+    answer: "mathématiques"
+    alt: []
+  - id: "sep-phys3-l7-p20"
+    sentence: "__Ce à quoi la physique d'aujourd'hui doit son succès, plus qu'à des images__ : **ses lois ___**."
+    answer: "mathématiques"
+    alt: []
+  - id: "sep-phys3-l7-p21"
+    sentence: "__Ce qu'on peut faire de notions qui passent notre imagination, comme la courbure de l'espace-temps__ : **les mettre en ___**."
+    answer: "équations"
+    alt: []
+  - id: "sep-phys3-l7-p22"
+    sentence: "__La date du jugement de Gabbey__ : **___**."
+    answer: "1996"
+    alt: []
+  - id: "sep-phys3-l7-p23"
+    sentence: "__Ce que dit, selon Gabbey, la théorie de l'individuation par le rapport de mouvement et de repos__ : **rien d'___**."
+    answer: "effectif"
+    alt: []
+  - id: "sep-phys3-l7-p24"
+    sentence: "__Ce qui manque encore, selon Gabbey, outre le compte mathématique des rapports__ : le compte **des mesures** de mouvement et de repos **dont ils sont ___**."
+    answer: "formés"
+    alt: []
+  - id: "sep-phys3-l7-p25"
+    sentence: "__Ce que Garrett reconnaît que doit être le rapport__ : **une configuration**, plutôt qu'une **proportion ___**."
+    answer: "numérique"
+    alt: []
+  - id: "sep-phys3-l7-p26"
+    sentence: "__La date de la lecture de Matson__ : **___**."
+    answer: "1990"
+    alt: []
+  - id: "sep-phys3-l7-p27"
+    sentence: "__Ce par quoi on peut seulement « imaginer » le soufre, selon Matson__ : **sa couleur et son ___**."
+    answer: "odeur"
+    alt: []
+  - id: "sep-phys3-l7-p28"
+    sentence: "__Ce que ne fait que l'imagination, et que fait le numéro atomique, selon Matson__ : rapporter le soufre **à ___**."
+    answer: "l'attribut"
+    alt: []
+  - id: "sep-phys3-l7-p29"
+    sentence: "__Ce que veulent ces tentatives de mise en nombres__ : rendre la physique de Spinoza **___**."
+    answer: "actuelle"
+    alt: []
+  - id: "sep-phys3-l7-p30"
+    sentence: "__Les deux savants que Spinoza annoncerait, ironiquement, avec le code génétique__ : **Watson et ___**."
+    answer: "Crick"
+    alt: []

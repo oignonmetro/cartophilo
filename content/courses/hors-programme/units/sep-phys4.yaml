@@ -1,0 +1,1234 @@
+# Cours tiré de l'article « Spinoza's Physical Theory » de la Stanford
+# Encyclopedia of Philosophy (Richard Manning ; première publication 2006,
+# révision substantielle du 24 avril 2021). Sections 5.3 (L'individuation par
+# l'essence), 6.1 (L'observation), 6.2 (L'expérimentation), 6.3 (La science
+# mathématique) et 7 (Conclusion).
+#
+# Citations de Spinoza : Éthique, trad. Ch. Appuhn (GF, PDF de l'utilisateur,
+# traduction de référence), au mot près ; Traité de la réforme de
+# l'entendement, trad. Ch. Appuhn (Wikisource), paragraphes numérotés selon
+# l'usage (Bruder), le numéro d'Appuhn entre parenthèses dans le rappel.
+#
+# Les lettres 6, 11, 12 et 27, et l'aphorisme 100 du Novum Organum de Bacon,
+# restent en paraphrase : pas de traduction française vérifiée sous la main.
+# Pour la lettre 12 (mesure, temps et nombre, auxiliaires de l'imagination),
+# le cours cite à la place le scolie de I, 15, qui dit la même chose des deux
+# manières de concevoir la quantité. Les phrases des commentateurs (Gabbey,
+# Schliesser) sont traduites pour le cours.
+#
+# Au-delà de l'article : Éthique, III, proposition 4 et sa démonstration,
+# III, proposition 6, démonstration, IV, préface, et I, proposition 15,
+# scolie, cités plus longuement que dans l'article.
+
+id: sep-phys4
+title: "L'essence des corps, et la science"
+subtitle: "Individuation par l'essence, observation, expérience, mesure, une physique hybride"
+icon: "wave"
+color: "teal"
+group: "Spinoza : la physique"
+lessons:
+- id: "sep-phys4-l1"
+  title: "L'essence de l'individu, c'est sa forme"
+  notes: |-
+    **Si « mouvement et repos » ne suffisent pas à individuer les corps, il faut chercher ailleurs : dans l'{violet}essence{/violet} singulière de chaque individu. Première étape : montrer qu'essence, nature et forme sont, chez Spinoza, une seule et même chose, celle dont la persistance fait l'identité de l'individu.**
+
+    **Une essence propre à chaque individu.** {teal}« Je dis que cela appartient à l'essence d'une chose{/teal} {teal}qu'il suffit qui soit donné, pour que la chose soit posée nécessairement,{/teal} et {teal}qu'il suffit qui soit ôté, pour que la chose soit ôtée nécessairement{/teal} ; ou encore ce sans quoi la chose ne peut ni être ni être conçue, et qui vice versa ne peut sans la chose être ni être conçu. » (*Éthique*, II, définition 2). La définition parle des choses ; les individus sont des choses. Si ce qui appartient à l'essence d'un individu est donné, l'individu l'est aussi. {coral}L'essence d'un individu lui est donc propre{/coral} : sinon, elle pourrait être donnée par un autre individu de même essence, sans que celui-ci soit posé.
+
+    **Essence et forme.** {teal}« Si je dis que quelqu'un passe d'une moindre à une plus grande perfection,{/teal} ou inversement, {teal}je n'entends point par là que d'une essence ou forme il se mue en une autre.{/teal} Un cheval, par exemple, est détruit aussi bien s'il se mue en homme que s'il se mue en insecte ; {teal}c'est sa puissance d'agir,{/teal} en tant qu'elle est ce qu'on entend par sa nature, {teal}que nous concevons comme accrue ou diminuée. »{/teal} (*Éthique*, IV, préface). Spinoza écrit comme si l'{amber}essence{/amber} et la {amber}forme{/amber} d'un corps étaient une même chose.
+
+    **Nature et forme.** Les lemmes IV à VII de la partie II disent qu'un Individu {amber}« retiendra sa nature »{/amber} {amber}« sans aucun changement dans sa forme »{/amber} : nature et forme y sont équivalentes. {green}Forme = nature = essence{/green} : ce dont la persistance fait que l'individu reste le même.
+
+    **Ce qui détruit vient du dehors.** {teal}« Nulle chose ne peut être détruite{/teal} {teal}sinon par une cause extérieure. »{/teal} (*Éthique*, III, proposition 4). Pour {sky}Garrett{/sky} (2002), « extérieur » ne s'oppose pas à « au-dedans », mais à {amber}« inhérent »{/amber} : est inhérent à une chose ce qui lui appartient en vertu de son essence, l'essence et ce qui en suit. Une chose a aussi des propriétés {pink}accidentelles{/pink}, qui sont « en » elle comme ce qui se dit d'elle, ou comme une région entourée par une autre, sans lui être inhérentes : celles-là peuvent la détruire. D'où la démonstration : {teal}« Aussi longtemps donc que nous avons égard seulement à la chose elle-même{/teal} et non à des causes extérieures, {teal}nous ne pourrons rien trouver en elle qui la puisse détruire. »{/teal} Avoir égard à la chose elle-même, c'est avoir égard à son essence, à ce qu'affirme sa définition. {coral}Une chose existante est son essence amenée à l'existence ; tant qu'elle garde cette essence, elle reste le même individu.{/coral}
+
+    | Mot | Où Spinoza l'emploie pour la persistance |
+    | forme | lemmes IV à VII ; IV, préface |
+    | nature | lemmes IV à VII ; III, propositions 4 à 7 |
+    | essence | II, définition 2 ; IV, préface ; III, 7 |
+
+    ! Chez Garrett, « extérieur » {red}ne veut pas dire hors du corps{/red} : il veut dire {green}non inhérent{/green}, non compris dans l'essence.
+  points:
+  - id: "sep-phys4-l1-p1"
+    sentence: "__Où chercher ce qui individue les corps, si le mouvement et le repos n'y suffisent pas__ : dans leur **___ singulière**."
+    answer: "essence"
+    alt: []
+  - id: "sep-phys4-l1-p2"
+    sentence: "*Éthique*, II, définition 2 : « Je dis que cela appartient à l'essence d'une chose ___, et qu'il suffit qui soit ôté, pour que la chose soit ôtée nécessairement »."
+    answer: "qu'il suffit qui soit donné, pour que la chose soit posée nécessairement"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l1-p3"
+    sentence: "*Éthique*, II, définition 2 : appartient aussi à l'essence d'une chose « ce sans quoi la chose ___, et qui vice versa ne peut sans la chose être ni être conçu »."
+    answer: "ne peut ni être ni être conçue"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l1-p4"
+    sentence: "« Je dis que cela appartient à l'essence d'une chose qu'il suffit qui soit donné, pour que la chose soit posée nécessairement, et qu'il suffit qui soit ôté, pour que la chose soit ôtée nécessairement. » (*Éthique*, II, ___)"
+    answer: "définition 2"
+    alt: ["2"]
+    citation: true
+  - id: "sep-phys4-l1-p5"
+    sentence: "__Ce que montre la définition 2 de la partie II, appliquée aux individus__ : l'essence d'un individu **lui est ___**."
+    answer: "propre"
+    alt: ["singulière"]
+  - id: "sep-phys4-l1-p6"
+    sentence: "*Éthique*, IV, préface : « si je dis que quelqu'un passe d'une moindre à une plus grande perfection, ou inversement, je n'entends point par là que ___ »."
+    answer: "d'une essence ou forme il se mue en une autre"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l1-p7"
+    sentence: "*Éthique*, IV, préface : un cheval est détruit aussi bien « s'il se mue en homme que s'il se mue ___ »."
+    answer: "en insecte"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l1-p8"
+    sentence: "*Éthique*, IV, préface : « c'est ___, en tant qu'elle est ce qu'on entend par sa nature, que nous concevons comme accrue ou diminuée »."
+    answer: "sa puissance d'agir"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l1-p9"
+    sentence: "« Je n'entends point par là que d'une essence ou forme il se mue en une autre. » (*Éthique*, IV, ___)"
+    answer: "préface"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l1-p10"
+    sentence: "__Ce qu'établissent ensemble la préface de la partie IV et les lemmes IV à VII__ : forme = nature = **___**."
+    answer: "essence"
+    alt: []
+  - id: "sep-phys4-l1-p11"
+    sentence: "*Éthique*, III, proposition 4 : « Nulle chose ne peut être détruite ___. »"
+    answer: "sinon par une cause extérieure"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l1-p12"
+    sentence: "« Nulle chose ne peut être détruite sinon par une cause extérieure. » (*Éthique*, III, ___)"
+    answer: "proposition 4"
+    alt: ["4"]
+    citation: true
+  - id: "sep-phys4-l1-p13"
+    sentence: "__Ce à quoi s'oppose « extérieur » dans la proposition 4 de la partie III, selon Garrett (2002)__ : à **« ___ »**, non à « au-dedans »."
+    answer: "inhérent"
+    alt: []
+  - id: "sep-phys4-l1-p14"
+    sentence: "__Ce qui est inhérent à une chose, selon Garrett__ : **son essence et ___**."
+    answer: "ce qui en suit"
+    alt: ["les propriétés qui en suivent"]
+  - id: "sep-phys4-l1-p15"
+    sentence: "__Les propriétés qui sont « en » une chose sans lui être inhérentes, et qui peuvent la détruire__ : ses propriétés **___**."
+    answer: "accidentelles"
+    alt: []
+  - id: "sep-phys4-l1-p16"
+    sentence: "*Éthique*, III, proposition 4, démonstration : « Aussi longtemps donc que nous avons égard seulement à la chose elle-même et non à des causes extérieures, ___. »"
+    answer: "nous ne pourrons rien trouver en elle qui la puisse détruire"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l1-p17"
+    sentence: "__Ce qu'est une chose existante, d'après cette lecture__ : **son essence amenée ___**."
+    answer: "à l'existence"
+    alt: []
+  - id: "sep-phys4-l1-p18"
+    sentence: "__Ce qui appartient aussi à l'essence d'une chose, selon II, définition 2__ : ce sans quoi elle **ne peut ni être ni être conçue**, et qui **ne peut sans elle ___**."
+    answer: "être ni être conçu"
+    alt: []
+  - id: "sep-phys4-l1-p19"
+    sentence: "__Ce que Spinoza entend par « donné », dans la définition 2 de la partie II__ : **posé comme ___**."
+    answer: "existant"
+    alt: []
+  - id: "sep-phys4-l1-p20"
+    sentence: "__Ce qui pourrait arriver si l'essence d'un individu n'était pas propre__ : elle serait donnée par **un autre individu** de même essence, **sans que celui-ci ___**."
+    answer: "soit posé"
+    alt: []
+  - id: "sep-phys4-l1-p21"
+    sentence: "__Ce que Spinoza ne veut pas dire quand quelqu'un passe à une plus grande perfection__ : qu'il **change d'___**."
+    answer: "essence"
+    alt: ["essence ou forme"]
+  - id: "sep-phys4-l1-p22"
+    sentence: "__Ce qui arrive à un cheval qui se mue en homme, selon la préface de la partie IV__ : il **est ___**."
+    answer: "détruit"
+    alt: []
+  - id: "sep-phys4-l1-p23"
+    sentence: "__Ce qui est accru ou diminué, quand on passe à une perfection plus grande ou moindre__ : **la puissance ___**."
+    answer: "d'agir"
+    alt: []
+  - id: "sep-phys4-l1-p24"
+    sentence: "__Ce que retient un Individu, selon les lemmes IV à VII, quand ses parties changent sous certaines conditions__ : **sa ___**."
+    answer: "nature"
+    alt: []
+  - id: "sep-phys4-l1-p25"
+    sentence: "__Ce que fait l'individu tant qu'il garde son essence-forme__ : il **reste le même ___**."
+    answer: "individu"
+    alt: []
+  - id: "sep-phys4-l1-p26"
+    sentence: "__Ce que sont les propriétés qui suivent de l'essence, selon Garrett__ : **« en »** la chose, et **___** à elle."
+    answer: "inhérentes"
+    alt: []
+  - id: "sep-phys4-l1-p27"
+    sentence: "__Les deux sens dans lesquels une propriété accidentelle est « en » une chose sans lui être inhérente__ : comme **ce qui se dit d'elle**, ou comme **une région entourée par ___**."
+    answer: "une autre"
+    alt: []
+  - id: "sep-phys4-l1-p28"
+    sentence: "__Ce qu'est avoir égard à la chose elle-même, dans la démonstration de III, 4__ : avoir égard à **ce qu'affirme sa ___**."
+    answer: "définition"
+    alt: []
+  - id: "sep-phys4-l1-p29"
+    sentence: "__Ce que fait la définition d'une chose, selon la démonstration de III, 4__ : elle **pose**, mais **n'ôte pas, l'___** de la chose."
+    answer: "essence"
+    alt: []
+- id: "sep-phys4-l2"
+  title: "L'essence comme effort"
+  notes: |-
+    **Si l'essence fait l'individu, il reste à dire ce qu'elle est. La réponse de la partie III : une {violet}puissance{/violet}, un {violet}effort{/violet}. Elle rend compte de la persistance robuste des corps, et du même coup de l'inertie et des lois du choc.**
+
+    **Les choses expriment la puissance de Dieu.** Pour démontrer le *conatus*, Spinoza dit que les choses singulières sont {teal}« des modes par où les attributs de Dieu{/teal} {teal}s'expriment d'une manière certaine et déterminée »{/teal}, {teal}« c'est-à-dire (Prop. 34, p. I) des choses qui expriment la puissance de Dieu,{/teal} {teal}par laquelle il est et agit, d'une manière certaine et déterminée »{/teal} (*Éthique*, III, proposition 6, démonstration). Le mot « choses » occupe ici la place active : {coral}les choses expriment la puissance ; elles ne sont pas seulement ce par quoi elle s'exprime{/coral}. Parce que l'expression est active, la chose ne se contente pas de traverser les changements venus du dehors : {green}elle s'oppose à ceux qui la détruiraient{/green}, c'est-à-dire qui l'empêcheraient d'exprimer la puissance de Dieu de la manière qui constitue son essence. {teal}« Elle est opposée à tout ce qui peut ôter son existence »{/teal} (même démonstration).
+
+    **L'effort est l'essence.** {teal}« L'effort par lequel chaque chose s'efforce de persévérer dans son être{/teal} n'est rien en dehors de {teal}l'essence actuelle de cette chose. »{/teal} (*Éthique*, III, proposition 7).
+
+    **D'où la thèse.** {coral}La forme ou essence d'une chose, qui l'individue et dont la persistance fait son identité, n'est autre que sa puissance, inhérente et individuelle, de s'efforcer de garder cette forme, et donc de résister à ce qui la diminuerait et la détruirait.{/coral} Pour un corps, cet effort est la {amber}tendance active d'une configuration de mouvement et de repos de ses parties, au sens ordinaire, à persister{/amber}.
+
+    **Le corps existant, entre essence et accidents.** La configuration est déterminée dans son existence par le dehors, de manière passagère : {yellow}tantôt ainsi, tantôt autrement ; tantôt plus grande, tantôt plus petite ; tantôt plus vive, tantôt plus lente ; tantôt avec ces parties, tantôt avec d'autres{/yellow}. Ces déterminations extérieures peuvent lui donner des propriétés accidentelles qui {pink}contrarient la puissance d'agir qu'elle tient de ce qui lui est inhérent{/pink}, et la limitent.
+
+    **Ce que la thèse permet encore.** Si l'essence est un effort actif, la {green}nature du corps{/green} donne un fondement à l'{violet}inertie{/violet} ; et l'inertie ainsi comprise pouvait fonder le {violet}principe du moindre changement{/violet}, dont les lois du choc avaient besoin.
+
+    | Ce qu'il fallait expliquer | Ce qu'en dit l'essence comme effort |
+    | l'identité du corps | la persistance de son essence-forme |
+    | sa résistance à la destruction | l'effort, qui s'oppose à ce qui l'ôte |
+    | l'inertie et le moindre changement | l'activité propre du corps |
+
+    ! Dans la démonstration de III, 6, les choses {red}ne sont pas de simples expressions{/red} de la puissance de Dieu : {green}ce sont elles qui l'expriment{/green}.
+  points:
+  - id: "sep-phys4-l2-p1"
+    sentence: "*Éthique*, III, proposition 6, démonstration : « Les choses singulières en effet sont ___ d'une manière certaine et déterminée »."
+    answer: "des modes par où les attributs de Dieu s'expriment"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l2-p2"
+    sentence: "*Éthique*, III, proposition 6, démonstration : les choses singulières sont « des choses qui expriment ___, par laquelle il est et agit, d'une manière certaine et déterminée »."
+    answer: "la puissance de Dieu"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l2-p3"
+    sentence: "« Des choses qui expriment la puissance de Dieu, par laquelle il est et agit, d'une manière certaine et déterminée. » (*Éthique*, III, ___)"
+    answer: "proposition 6, démonstration"
+    alt: ["proposition 6"]
+    citation: true
+  - id: "sep-phys4-l2-p4"
+    sentence: "__La place qu'occupent les choses dans la démonstration de III, 6__ : la place **___** ; elles expriment la puissance."
+    answer: "active"
+    alt: []
+  - id: "sep-phys4-l2-p5"
+    sentence: "__Ce que fait une chose, parce que son expression de la puissance est active__ : elle **s'oppose aux changements qui ___**."
+    answer: "la détruiraient"
+    alt: []
+  - id: "sep-phys4-l2-p6"
+    sentence: "*Éthique*, III, proposition 6, démonstration : la chose « est opposée ___ »."
+    answer: "à tout ce qui peut ôter son existence"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l2-p7"
+    sentence: "__Ce qu'est, d'après les propositions 6 et 7 de la partie III, l'essence qui individue une chose__ : sa **puissance de s'efforcer de garder ___**."
+    answer: "sa forme"
+    alt: ["cette forme"]
+  - id: "sep-phys4-l2-p8"
+    sentence: "__Ce qu'est l'effort, pour un corps__ : la **tendance active** d'une **configuration de ___** de ses parties à persister."
+    answer: "mouvement et de repos"
+    alt: []
+  - id: "sep-phys4-l2-p9"
+    sentence: "__En quel sens sont pris ici le mouvement et le repos des parties__ : en leur sens **___**."
+    answer: "ordinaire"
+    alt: []
+  - id: "sep-phys4-l2-p10"
+    sentence: "__Ce que peuvent donner à la configuration les déterminations extérieures__ : des **propriétés ___** qui contrarient sa puissance d'agir."
+    answer: "accidentelles"
+    alt: []
+  - id: "sep-phys4-l2-p11"
+    sentence: "__Ce que l'essence comme effort permet de fonder dans la nature du corps__ : **l'___**, et par elle le principe du moindre changement."
+    answer: "inertie"
+    alt: []
+  - id: "sep-phys4-l2-p12"
+    sentence: "__Ce que rend compte l'essence comme effort__ : la **persistance ___** des corps."
+    answer: "robuste"
+    alt: []
+  - id: "sep-phys4-l2-p13"
+    sentence: "__La proposition de la partie I par laquelle Spinoza passe de l'expression des attributs à l'expression de la puissance__ : la **proposition ___**."
+    answer: "34"
+    alt: []
+  - id: "sep-phys4-l2-p14"
+    sentence: "__Ce que ne sont pas seulement les choses, selon cette lecture de III, 6__ : **ce par quoi ___**."
+    answer: "la puissance s'exprime"
+    alt: []
+  - id: "sep-phys4-l2-p15"
+    sentence: "__Ce que fait la chose des changements venus du dehors, puisque son expression est active__ : elle ne se contente pas de **les ___**."
+    answer: "traverser"
+    alt: []
+  - id: "sep-phys4-l2-p16"
+    sentence: "__Ce que les changements destructeurs empêcheraient la chose de faire__ : **exprimer la puissance de Dieu** de la manière qui constitue **son ___**."
+    answer: "essence"
+    alt: []
+  - id: "sep-phys4-l2-p17"
+    sentence: "__Ce qu'est, d'après les propositions 6 et 7 de la partie III, ce qui individue une chose__ : sa **puissance inhérente et ___** de s'efforcer de garder sa forme."
+    answer: "individuelle"
+    alt: []
+  - id: "sep-phys4-l2-p18"
+    sentence: "__Ce à quoi résiste cette puissance__ : **à ce qui la diminuerait et la ___**."
+    answer: "détruirait"
+    alt: []
+  - id: "sep-phys4-l2-p19"
+    sentence: "__Comment la configuration d'un corps est déterminée dans son existence__ : **par le dehors**, de manière **___**."
+    answer: "passagère"
+    alt: []
+  - id: "sep-phys4-l2-p20"
+    sentence: "__Ce que font à la puissance d'agir les propriétés accidentelles__ : elles **la contrarient et la ___**."
+    answer: "limitent"
+    alt: []
+  - id: "sep-phys4-l2-p21"
+    sentence: "__D'où la puissance d'agir de la configuration tient ce qu'elle a de propre__ : de **ce qui lui est ___**."
+    answer: "inhérent"
+    alt: []
+  - id: "sep-phys4-l2-p22"
+    sentence: "__Ce dont les lois du choc avaient besoin, et que l'inertie fondée dans l'essence pouvait fonder__ : **le principe du ___**."
+    answer: "moindre changement"
+    alt: []
+  - id: "sep-phys4-l2-p23"
+    sentence: "__Ce que donne un fondement à l'inertie, si l'essence est un effort__ : **la nature du ___**."
+    answer: "corps"
+    alt: []
+  - id: "sep-phys4-l2-p24"
+    sentence: "*Éthique*, III, proposition 7 : « L'effort par lequel chaque chose s'efforce de persévérer dans son être n'est rien en dehors de ___. »"
+    answer: "l'essence actuelle de cette chose"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l2-p25"
+    sentence: "__Ce qu'est l'effort, pour un corps, selon le sens qu'on y donne au mouvement et au repos__ : une tendance **active** à **___**."
+    answer: "persister"
+    alt: []
+  - id: "sep-phys4-l2-p26"
+    sentence: "__La différence que fait le mot « choses » dans la démonstration de III, 6__ : les choses **expriment** la puissance, elles **ne sont pas seulement des ___**."
+    answer: "expressions"
+    alt: []
+  - id: "sep-phys4-l2-p27"
+    sentence: "__Ce que fait l'essence comme effort de la résistance d'un corps à la destruction__ : **l'effort, qui s'oppose à ce qui ___**."
+    answer: "ôte son existence"
+    alt: ["l'ôte"]
+- id: "sep-phys4-l3"
+  title: "Une essence qui explique trop peu"
+  notes: |-
+    **L'individuation par l'essence a ses forces ; elle a aussi ses défauts, et l'un d'eux est l'envers d'une de ses forces. La question de ce qui fonde la résistance des corps reste ouverte.**
+
+    **Trois objections.**
+    - {amber}La tension avec la causalité finie{/amber}. Fonder l'inertie dans l'activité propre des corps est une force ; c'est aussi une faiblesse : cela s'accorde mal avec ce que disent les parties I et II, qu'{pink}aucun corps ne peut être déterminé à produire un effet sinon du dehors{/pink}.
+    - {amber}Un retour à l'École{/amber}. Spinoza devient, non un esprit d'avant-garde qui annonce la physique moderne, mais, en dépit de son anti-scolastique déclarée, un défenseur d'arrière-garde de l'{pink}essence{/pink} et de la {pink}forme substantielle{/pink} néo-aristotéliciennes, exposé aux mêmes reproches que la science moderne leur adressait : théorie {pink}*ad hoc*{/pink}, appel à des {pink}qualités occultes{/pink}.
+    - {amber}L'identité d'une puissance{/amber}. Pour Spinoza, la puissance de persévérer d'un individu peut croître ou décroître. Si elle est son essence et son identité, ces changements de degré ne doivent pas changer l'identité de la puissance. {amber}__**Mais qu'est-ce qui fait l'identité d'une puissance ?**__{/amber} L'essence n'explique rien : {coral}ou bien elle n'est qu'un nom savant du problème de l'individuation, ou bien elle le déplace des corps aux puissances{/coral}.
+
+    **Barry : passer par la Pensée.** {sky}Barry{/sky} (2021) examine comment Spinoza pourrait rendre compte de la {amber}résistance au changement{/amber} que les corps manifestent dans les chocs. Ni l'inertie, ni le *conatus*, ni l'appel direct aux modes comme expressions de la puissance de Dieu ne la fondent, selon lui. Il suggère de la lire, par le {violet}parallélisme{/violet}, sur la résistance qu'opposent les {green}idées relativement adéquates{/green} aux idées moins adéquates qui voudraient les altérer. C'est renverser le sens habituel, qui va des corps aux idées ; mais Spinoza, dans la {sky}lettre 27{/sky}, à de Vries, dit que l'éthique doit se fonder sur la métaphysique et la physique : le chemin inverse est de bonne guerre.
+
+    **Les limites.** Tous les traits des modes d'un attribut ne passent pas à l'autre : il faut donc trouver {amber}dans les corps{/amber} ce qui répond à l'adéquation des idées. Barry le trouve dans le degré auquel les corps composants d'un Individu se {amber}communiquent leur mouvement suivant un rapport fixe{/amber}, comme dans l'intermède physique ; on peut penser qu'en prenant cette idée au sérieux, le détour par la Pensée devenait inutile. Et Barry le reconnaît : l'adéquation explique au mieux la {green}résistance{/green} au changement, non le {pink}pouvoir de produire un changement{/pink} dans un autre corps, que Spinoza attribue aussi aux corps.
+
+    **Une question ouverte.** On ne sait s'il y a, chez Spinoza, de quoi fonder une conception unique du pouvoir des modes à la fois de {amber}résister{/amber} aux changements et d'en {amber}produire{/amber}. Le meilleur espoir est sans doute de lire l'intermède physique, le *conatus*, l'inertie et les lois du choc à la lumière d'un fait : {green}chaque mode exprime à sa manière l'activité et la puissance infinies de la substance unique{/green}.
+
+    ! L'adéquation, chez Barry, explique {red}la résistance au changement{/red}, mais {green}non le pouvoir d'en produire un{/green}.
+  points:
+  - id: "sep-phys4-l3-p1"
+    sentence: "__La force de l'individuation par l'essence qui est aussi une faiblesse__ : fonder l'inertie dans **l'activité ___ des corps**."
+    answer: "propre"
+    alt: []
+  - id: "sep-phys4-l3-p2"
+    sentence: "__Ce avec quoi s'accorde mal cette activité propre__ : la thèse des parties I et II qu'aucun corps n'est déterminé à produire un effet **sinon ___**."
+    answer: "du dehors"
+    alt: ["par une cause extérieure"]
+  - id: "sep-phys4-l3-p3"
+    sentence: "__Ce que deviendrait Spinoza avec l'individuation par l'essence__ : un défenseur de l'essence et de la **forme ___** néo-aristotéliciennes."
+    answer: "substantielle"
+    alt: []
+  - id: "sep-phys4-l3-p4"
+    sentence: "__Les deux reproches de la science moderne auxquels s'exposerait alors Spinoza__ : la théorie ***ad hoc*** et l'appel à des **qualités ___**."
+    answer: "occultes"
+    alt: []
+  - id: "sep-phys4-l3-p5"
+    sentence: "__La question que pose une essence qui croît et décroît__ : qu'est-ce qui fait **l'identité d'___** ?"
+    answer: "une puissance"
+    alt: []
+  - id: "sep-phys4-l3-p6"
+    sentence: "__Le dilemme de l'individuation par l'essence__ : ou bien elle n'est qu'**un nom savant du problème**, ou bien elle **le déplace des corps aux ___**."
+    answer: "puissances"
+    alt: []
+  - id: "sep-phys4-l3-p7"
+    sentence: "__Le commentateur qui cherche à fonder la résistance des corps par le parallélisme (2021)__ : **___**."
+    answer: "Barry"
+    alt: []
+  - id: "sep-phys4-l3-p8"
+    sentence: "__Sur quoi Barry propose de lire la résistance des corps__ : sur la résistance qu'opposent **les idées relativement ___** aux idées moins adéquates."
+    answer: "adéquates"
+    alt: []
+  - id: "sep-phys4-l3-p9"
+    sentence: "__La lettre où Spinoza dit que l'éthique doit se fonder sur la métaphysique et la physique__ : la **lettre ___**, à de Vries."
+    answer: "27"
+    alt: []
+  - id: "sep-phys4-l3-p10"
+    sentence: "__Ce qui, dans les corps, répond selon Barry à l'adéquation des idées__ : le degré auquel les corps composants **se communiquent leur mouvement suivant ___**."
+    answer: "un rapport fixe"
+    alt: ["un certain rapport"]
+  - id: "sep-phys4-l3-p11"
+    sentence: "__Ce que l'adéquation n'explique pas, selon Barry lui-même__ : **le pouvoir de ___** dans un autre corps."
+    answer: "produire un changement"
+    alt: []
+  - id: "sep-phys4-l3-p12"
+    sentence: "__Le meilleur espoir de fonder ensemble résistance et production de changement__ : lire la physique à la lumière de ce que **chaque mode exprime à sa manière ___**."
+    answer: "la puissance infinie de la substance"
+    alt: ["l'activité et la puissance infinies de la substance unique"]
+  - id: "sep-phys4-l3-p13"
+    sentence: "__Ce qu'a l'individuation par l'essence, outre ses forces__ : des **défauts**, dont l'un est **l'envers d'une de ses ___**."
+    answer: "forces"
+    alt: []
+  - id: "sep-phys4-l3-p14"
+    sentence: "__Ce qui reste ouvert, au terme de l'examen__ : la question de ce qui fonde **la ___ des corps**."
+    answer: "résistance"
+    alt: []
+  - id: "sep-phys4-l3-p15"
+    sentence: "__Ce que Spinoza n'est plus, si l'on suit l'individuation par l'essence__ : **un esprit d'avant-garde** qui annonce **la physique ___**."
+    answer: "moderne"
+    alt: []
+  - id: "sep-phys4-l3-p16"
+    sentence: "__Ce que Spinoza déclare être, et que contredirait l'individuation par l'essence__ : **___**."
+    answer: "anti-scolastique"
+    alt: ["antiscolastique"]
+  - id: "sep-phys4-l3-p17"
+    sentence: "__Les deux mouvements qui reprochaient à la scolastique ses qualités occultes__ : **la Modernité** et **la révolution ___**."
+    answer: "scientifique"
+    alt: []
+  - id: "sep-phys4-l3-p18"
+    sentence: "__Ce que peut faire la puissance de persévérer d'un individu, pour Spinoza__ : **croître ou ___**."
+    answer: "décroître"
+    alt: []
+  - id: "sep-phys4-l3-p19"
+    sentence: "__Ce que les changements de degré de la puissance ne doivent pas changer, si elle est l'essence__ : **l'___ de la puissance**."
+    answer: "identité"
+    alt: []
+  - id: "sep-phys4-l3-p20"
+    sentence: "__Ce que fait l'essence, dans le dilemme__ : elle **n'explique ___**."
+    answer: "rien"
+    alt: []
+  - id: "sep-phys4-l3-p21"
+    sentence: "__La date du travail de Barry__ : **___**."
+    answer: "2021"
+    alt: []
+  - id: "sep-phys4-l3-p22"
+    sentence: "__La résistance que Barry cherche à fonder__ : celle que les corps manifestent **dans les ___**."
+    answer: "chocs"
+    alt: []
+  - id: "sep-phys4-l3-p23"
+    sentence: "__Les trois fondements de la résistance que Barry écarte__ : l'inertie, le *conatus* et l'appel direct aux modes comme **expressions de ___**."
+    answer: "la puissance de Dieu"
+    alt: []
+  - id: "sep-phys4-l3-p24"
+    sentence: "__Le sens habituel du passage d'un attribut à l'autre, que Barry renverse__ : **des corps aux ___**."
+    answer: "idées"
+    alt: []
+  - id: "sep-phys4-l3-p25"
+    sentence: "__Le correspondant de la lettre 27__ : **de ___**."
+    answer: "Vries"
+    alt: []
+  - id: "sep-phys4-l3-p26"
+    sentence: "__Ce qui rend nécessaire de trouver dans les corps un répondant de l'adéquation__ : tous les traits des modes d'un attribut **ne passent pas à ___**."
+    answer: "l'autre"
+    alt: []
+  - id: "sep-phys4-l3-p27"
+    sentence: "__Ce qui devenait inutile, si Barry avait pris au sérieux la communication du mouvement suivant un rapport fixe__ : **le détour par la ___**."
+    answer: "Pensée"
+    alt: ["pensée"]
+  - id: "sep-phys4-l3-p28"
+    sentence: "__Les deux pouvoirs que Spinoza attribue aux corps, et qu'il faudrait fonder ensemble__ : **résister** aux changements et **en ___**."
+    answer: "produire"
+    alt: []
+  - id: "sep-phys4-l3-p29"
+    sentence: "__Ce qu'il faudrait relire à la lumière de l'expression de la puissance infinie__ : l'intermède physique, le *conatus*, l'inertie et **les lois du ___**."
+    answer: "choc"
+    alt: []
+- id: "sep-phys4-l4"
+  title: "L'observation ne donne pas de science"
+  notes: |-
+    **Ceux qui voient en Spinoza un précurseur de la physique d'aujourd'hui se heurtent à plus que l'anachronisme. Cette physique est {amber}expérimentale{/amber} et {amber}mathématique{/amber}. Or Spinoza tient l'observation pour impropre à la science, l'expérience pour superflue et la mesure pour une affaire d'imagination. D'abord l'observation.**
+
+    **La science moderne reste empirique.** On sait que l'observation est {amber}« chargée de théorie »{/amber}, et qu'aucune expérience ne réfute une théorie par la seule logique. Reste que, en pratique, des résultats d'observation passent pour réfuter des théories, et que prédire et expliquer mieux que les rivales demeure la pierre de touche.
+
+    **Spinoza disqualifie l'expérience sensible.** Les sens nous montrent notre corps affecté par d'autres : ils ne peuvent donner d'idées adéquates ni des corps extérieurs, ni du nôtre. {teal}« L'idée d'une affection quelconque du Corps humain{/teal} {teal}n'enveloppe pas la connaissance adéquate du corps extérieur. »{/teal} (*Éthique*, II, proposition 25). Le *Traité de la réforme de l'entendement* le disait déjà : les idées forgées, fausses et autres {teal}« ont leur origine dans l'imagination,{/teal} c'est-à-dire {teal}dans certaines sensations fortuites (pour ainsi parler) et sans lien{/teal} qui ne naissent pas du pouvoir qu'a l'esprit, {teal}mais de causes extérieures »{/teal} (§ 84 ; § 45 chez Appuhn). Or la science, {blue}*scientia*{/blue}, doit être adéquate.
+
+    **Les genres de connaissance le confirment.** Le premier genre, {violet}opinion ou imagination{/violet}, naît {teal}« des objets singuliers qui nous sont représentés par les sens{/teal} {teal}d'une manière tronquée, confuse et sans ordre pour l'entendement »{/teal}, ou {teal}« connaissance par expérience vague »{/teal}, et des signes, du ouï-dire (*Éthique*, II, proposition 40, scolie 2). C'est la seule cause de fausseté. La {violet}science intuitive{/violet} {teal}« procède de l'idée adéquate de l'essence formelle de certains attributs de Dieu{/teal} {teal}à la connaissance adéquate de l'essence des choses »{/teal} : elle ne doit rien aux sens. Reste la {violet}raison{/violet}, qui repose sur les {violet}notions communes{/violet} : {teal}« Ce qui est commun à toutes choses{/teal} {teal}et se trouve pareillement dans la partie et dans le tout{/teal} {teal}ne peut être conçu qu'adéquatement. »{/teal} (*Éthique*, II, proposition 38).
+
+    ! Le premier genre de connaissance {red}n'est pas seulement la sensation{/red} : il comprend aussi {green}les signes, le ouï-dire{/green}.
+  points:
+  - id: "sep-phys4-l4-p1"
+    sentence: "__Les deux caractères de la physique d'aujourd'hui qui font obstacle à la lecture de Spinoza en précurseur__ : elle est **expérimentale** et **___**."
+    answer: "mathématique"
+    alt: []
+  - id: "sep-phys4-l4-p2"
+    sentence: "*Éthique*, II, proposition 25 : « L'idée d'une affection quelconque du Corps humain ___. »"
+    answer: "n'enveloppe pas la connaissance adéquate du corps extérieur"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l4-p3"
+    sentence: "« L'idée d'une affection quelconque du Corps humain n'enveloppe pas la connaissance adéquate du corps extérieur. » (*Éthique*, II, ___)"
+    answer: "proposition 25"
+    alt: ["25"]
+    citation: true
+  - id: "sep-phys4-l4-p4"
+    sentence: "*Traité de la réforme de l'entendement*, § 84 : les idées forgées, fausses et autres « ont leur origine dans l'imagination, c'est-à-dire ___ »."
+    answer: "dans certaines sensations fortuites (pour ainsi parler) et sans lien"
+    alt: ["dans certaines sensations fortuites et sans lien"]
+    citation: true
+  - id: "sep-phys4-l4-p5"
+    sentence: "*Traité de la réforme de l'entendement*, § 84 : ces sensations ne naissent pas du pouvoir qu'a l'esprit, « ___ »."
+    answer: "mais de causes extérieures"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l4-p6"
+    sentence: "*Éthique*, II, proposition 40, scolie 2 : le premier genre naît « des objets singuliers qui nous sont représentés par les sens ___ »."
+    answer: "d'une manière tronquée, confuse et sans ordre pour l'entendement"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l4-p7"
+    sentence: "__Le nom que Spinoza donne aux perceptions tirées des objets singuliers représentés par les sens__ : la « **connaissance par ___** »."
+    answer: "expérience vague"
+    alt: []
+  - id: "sep-phys4-l4-p8"
+    sentence: "__Les deux noms du premier genre de connaissance__ : **opinion** ou **___**."
+    answer: "Imagination"
+    alt: ["imagination"]
+  - id: "sep-phys4-l4-p9"
+    sentence: "*Éthique*, II, proposition 40, scolie 2 : la science intuitive « procède de ___ à la connaissance adéquate de l'essence des choses »."
+    answer: "l'idée adéquate de l'essence formelle de certains attributs de Dieu"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l4-p10"
+    sentence: "__Ce sur quoi repose le deuxième genre de connaissance, la raison__ : les **___**."
+    answer: "notions communes"
+    alt: []
+  - id: "sep-phys4-l4-p11"
+    sentence: "*Éthique*, II, proposition 38 : « Ce qui est commun à toutes choses et se trouve pareillement dans la partie et dans le tout ___. »"
+    answer: "ne peut être conçu qu'adéquatement"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l4-p12"
+    sentence: "« Ce qui est commun à toutes choses et se trouve pareillement dans la partie et dans le tout ne peut être conçu qu'adéquatement. » (*Éthique*, II, ___)"
+    answer: "proposition 38"
+    alt: ["38"]
+    citation: true
+  - id: "sep-phys4-l4-p13"
+    sentence: "__Ce à quoi se heurtent, plus qu'à l'anachronisme, ceux qui voient en Spinoza un précurseur__ : à **ses vues sur l'observation, l'expérience et ___**."
+    answer: "la mesure"
+    alt: []
+  - id: "sep-phys4-l4-p14"
+    sentence: "__Ce qu'on sait de l'observation, selon la philosophie des sciences d'aujourd'hui__ : elle est **« chargée de ___ »**."
+    answer: "théorie"
+    alt: []
+  - id: "sep-phys4-l4-p15"
+    sentence: "__Ce qu'aucune expérience ne fait par la seule logique__ : **réfuter ___**."
+    answer: "une théorie"
+    alt: []
+  - id: "sep-phys4-l4-p16"
+    sentence: "__La pierre de touche de la science moderne__ : **prédire et expliquer mieux que ___**."
+    answer: "les rivales"
+    alt: ["les théories rivales"]
+  - id: "sep-phys4-l4-p17"
+    sentence: "__Ce que nous montrent les sens, selon Spinoza__ : **notre corps affecté par ___**."
+    answer: "d'autres"
+    alt: ["d'autres corps"]
+  - id: "sep-phys4-l4-p18"
+    sentence: "__Ce que ne peuvent donner les sens__ : des idées adéquates **ni des corps extérieurs, ni ___**."
+    answer: "du nôtre"
+    alt: ["de notre corps"]
+  - id: "sep-phys4-l4-p19"
+    sentence: "__Ce que doit être la science, *scientia*, pour Spinoza__ : **___**."
+    answer: "adéquate"
+    alt: []
+  - id: "sep-phys4-l4-p20"
+    sentence: "__Ce dont naît aussi le premier genre de connaissance, outre les objets singuliers__ : **des ___**."
+    answer: "signes"
+    alt: []
+  - id: "sep-phys4-l4-p21"
+    sentence: "__Ce qu'est le premier genre de connaissance, à l'égard de la fausseté__ : **sa seule ___**."
+    answer: "cause"
+    alt: []
+  - id: "sep-phys4-l4-p22"
+    sentence: "__Ce que ne doit rien aux sens, parmi les genres de connaissance__ : **la science ___**."
+    answer: "intuitive"
+    alt: []
+- id: "sep-phys4-l5"
+  title: "Notions communes et expérience vague"
+  notes: |-
+    **Des trois genres de connaissance, seule la {violet}raison{/violet} semblait pouvoir naître de l'expérience, par les notions communes. Mais ces notions ne peuvent porter l'observation scientifique, et Spinoza ne dit jamais ce que serait une expérience réglée par l'entendement.**
+
+    **Mais les notions communes sont trop générales.** Ce qui est commun à tous les corps, et autant dans la partie que dans le tout, ce sont, comme dit {sky}Schliesser{/sky}, des propriétés qui reflètent la manière d'être propre à un mode : pour les corps, ce qui suit de l'étendue, {yellow}le mouvement et le repos, occuper de l'espace, obéir à la géométrie{/yellow}. {coral}Or l'observation expérimentale porte sur des différences, non sur ce qui est commun.{/coral}
+
+    **L'expérience vague, et l'autre ?** L'{violet}expérience vague{/violet} est {teal}« une expérience qui n'est pas déterminée par l'entendement »{/teal}, ainsi nommée {teal}« parce que, s'étant fortuitement offerte{/teal} et {teal}n'ayant été contredite par aucune autre,{/teal} elle est demeurée comme inébranlée en nous. » (*Traité de la réforme de l'entendement*, § 19 ; § 12 chez Appuhn). Une expérience contraire peut donc l'ébranler ; mais rien ne dit qu'une expérience moins vague l'emporte sur une plus vague. Le mot vient de {sky}Bacon{/sky}, pour qui l'expérience cesse d'être vague quand elle procède {amber}selon une loi fixe et dans un ordre régulier{/amber} (*Novum Organum*, I, 100). Mais Spinoza ne dit jamais ce que serait une expérience {amber}« déterminée par l'entendement »{/amber}. {sky}Bennett{/sky} invoque cette expérience non vague contre la thèse que l'expérience ne servirait à rien ; il concède que Spinoza n'en dit rien, sinon qu'elle serait celle de qui pose à la nature les questions que dicte sa philosophie.
+
+    ! Spinoza {red}ne dit pas que les sens ne donnent jamais rien de vrai{/red} : il dit que {green}ce qu'ils présentent sans ordre pour l'entendement{/green} donne des idées inadéquates.
+  points:
+  - id: "sep-phys4-l5-p1"
+    sentence: "__Pourquoi les notions communes ne peuvent fonder l'observation expérimentale__ : celle-ci porte sur **des ___**, non sur ce qui est commun."
+    answer: "différences"
+    alt: []
+  - id: "sep-phys4-l5-p2"
+    sentence: "*Traité de la réforme de l'entendement*, § 19 : l'expérience vague est « une expérience qui ___ »."
+    answer: "n'est pas déterminée par l'entendement"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l5-p3"
+    sentence: "*Traité de la réforme de l'entendement*, § 19 : l'expérience vague est ainsi nommée « parce que, s'étant fortuitement offerte et ___, elle est demeurée comme inébranlée en nous »."
+    answer: "n'ayant été contredite par aucune autre"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l5-p4"
+    sentence: "__Le philosophe à qui Spinoza emprunte l'expression d'expérience vague__ : **___**."
+    answer: "Bacon"
+    alt: []
+  - id: "sep-phys4-l5-p5"
+    sentence: "__Quand l'expérience cesse d'être vague, selon Bacon__ : quand elle procède **selon ___** et dans un ordre régulier."
+    answer: "une loi fixe"
+    alt: []
+  - id: "sep-phys4-l5-p6"
+    sentence: "__Ce qu'est l'expérience non vague selon Bennett__ : celle de qui pose à la nature **les questions que dicte ___**."
+    answer: "la philosophie de Spinoza"
+    alt: ["sa philosophie"]
+  - id: "sep-phys4-l5-p7"
+    sentence: "__Le seul genre de connaissance qui semblait pouvoir naître de l'expérience__ : **la ___**."
+    answer: "raison"
+    alt: []
+  - id: "sep-phys4-l5-p8"
+    sentence: "__Ce que dit Schliesser des propriétés communes à tous les corps__ : elles reflètent **la manière d'être propre à ___**."
+    answer: "un mode"
+    alt: []
+  - id: "sep-phys4-l5-p9"
+    sentence: "__Ce qui suit de l'étendue, et qui est commun à tous les corps__ : le mouvement et le repos, **occuper de l'espace**, **obéir à la ___**."
+    answer: "géométrie"
+    alt: []
+  - id: "sep-phys4-l5-p10"
+    sentence: "__Ce qui peut ébranler une perception par expérience vague__ : **une expérience ___**."
+    answer: "contraire"
+    alt: []
+  - id: "sep-phys4-l5-p11"
+    sentence: "__Ce que rien ne dit, de deux expériences qui se contredisent__ : qu'une expérience **moins vague** l'emporte sur **une plus ___**."
+    answer: "vague"
+    alt: []
+  - id: "sep-phys4-l5-p12"
+    sentence: "__L'œuvre de Bacon d'où vient l'expression d'expérience vague__ : le ***Novum ___***."
+    answer: "Organum"
+    alt: []
+  - id: "sep-phys4-l5-p13"
+    sentence: "__L'aphorisme du *Novum Organum* (livre I) où Bacon dit quand l'expérience cesse d'être vague__ : l'aphorisme **___**."
+    answer: "100"
+    alt: []
+  - id: "sep-phys4-l5-p14"
+    sentence: "__Ce que Spinoza ne dit jamais__ : ce que serait une expérience **« déterminée par ___ »**."
+    answer: "l'entendement"
+    alt: []
+  - id: "sep-phys4-l5-p15"
+    sentence: "__La thèse contre laquelle Bennett invoque l'expérience non vague__ : que l'expérience **ne servirait à ___** pour la connaissance."
+    answer: "rien"
+    alt: []
+  - id: "sep-phys4-l5-p16"
+    sentence: "__Ce que concède Bennett de l'expérience non vague__ : Spinoza **n'en dit ___**."
+    answer: "rien"
+    alt: []
+  - id: "sep-phys4-l5-p17"
+    sentence: "__Le numéro, chez Appuhn, du paragraphe 19 du *Traité de la réforme de l'entendement*__ : **§ ___**."
+    answer: "12"
+    alt: []
+- id: "sep-phys4-l6"
+  title: "Boyle et le nitre"
+  notes: |-
+    **Spinoza a peu expérimenté, mais il s'est intéressé aux expériences des autres. Sa discussion la plus fameuse porte sur une expérience de {sky}Boyle{/sky}, le {violet}nitre{/violet} : il y oppose à Boyle la physique de Descartes.**
+
+    **Les lettres.** Elles discutent de dioptrique, comme on l'attend d'un {yellow}polisseur de lentilles{/yellow}, des comètes, du microscope, d'expériences médicales et alchimiques. Les plus célèbres sont échangées avec {sky}Henry Oldenburg{/sky}, premier secrétaire de la {sky}Royal Society{/sky}, porte-parole de {sky}Robert Boyle{/sky}, sur ses expériences sur la solidité, la fluidité et le {violet}nitre{/violet}.
+
+    **L'expérience du nitre.** Boyle prétend montrer que le {yellow}nitre (nitrate de potassium){/yellow} est un {amber}composé{/amber}, non un mélange : il le décompose en une partie fixe et une partie volatile (la potasse et l'esprit de nitre), puis les recombine en nitre presque sans perte. Les propriétés disparates des composants montrent que ceux-ci sont transformés dans le nitre ; leurs constituants de base se conservent. La {green}théorie corpusculaire{/green} l'emporte sur la thèse scolastique, pour qui la transformation chimique détruit une {pink}forme substantielle{/pink} pour en mettre une autre.
+
+    **Ce que répond Spinoza.** Il accorde que la thèse scolastique est en faillite. Mais il nie qu'il y ait décomposition d'une substance en deux autres : l'expérience s'accorde avec la thèse cartésienne, fondée en raison, que les différences dans l'étendue tiennent toujours à des {amber}quantités différentes de mouvement et de repos{/amber}. Le {yellow}« nitre fixe »{/yellow} serait une impureté de l'échantillon, et l'{yellow}esprit de nitre{/yellow} l'état volatil de la partie pure, cristallisée : même figure de particules, autre mouvement. Il faudrait, pour que Boyle prouve ce qu'il dit, une expérience de plus, montrant que l'esprit de nitre n'est pas réellement du nitre. Et Spinoza décrit des expériences à lui, qui confirmeraient la lecture cartésienne (lettre 6).
+
+    ! Spinoza {red}ne défend pas la scolastique{/red} contre Boyle : il accorde qu'elle est en faillite, et {green}oppose Descartes à Boyle{/green}.
+  points:
+  - id: "sep-phys4-l6-p1"
+    sentence: "__Le savant dont Spinoza discute les expériences avec Oldenburg__ : **Robert ___**."
+    answer: "Boyle"
+    alt: []
+  - id: "sep-phys4-l6-p2"
+    sentence: "__La fonction d'Henry Oldenburg__ : premier secrétaire de la **___**."
+    answer: "Royal Society"
+    alt: []
+  - id: "sep-phys4-l6-p3"
+    sentence: "__La substance sur laquelle porte la plus parlante des expériences de Boyle__ : le **___**."
+    answer: "nitre"
+    alt: ["nitrate de potassium", "salpêtre"]
+  - id: "sep-phys4-l6-p4"
+    sentence: "__Ce que Boyle prétend montrer du nitre__ : qu'il est **un ___**, non un mélange."
+    answer: "composé"
+    alt: []
+  - id: "sep-phys4-l6-p5"
+    sentence: "__Les deux parties en lesquelles Boyle décompose le nitre__ : la **potasse** et l'**___**."
+    answer: "esprit de nitre"
+    alt: []
+  - id: "sep-phys4-l6-p6"
+    sentence: "__La théorie que l'expérience de Boyle devait confirmer, contre la thèse scolastique__ : la **théorie ___**."
+    answer: "corpusculaire"
+    alt: []
+  - id: "sep-phys4-l6-p7"
+    sentence: "__Ce que la transformation chimique détruit, selon la thèse scolastique__ : une **forme ___**."
+    answer: "substantielle"
+    alt: []
+  - id: "sep-phys4-l6-p8"
+    sentence: "__À quoi tiennent toujours les différences dans l'étendue, selon la thèse cartésienne qu'invoque Spinoza__ : à des **quantités différentes de ___**."
+    answer: "mouvement et de repos"
+    alt: []
+  - id: "sep-phys4-l6-p9"
+    sentence: "__Ce qu'est le « nitre fixe » selon Spinoza__ : **une ___** de l'échantillon."
+    answer: "impureté"
+    alt: []
+  - id: "sep-phys4-l6-p10"
+    sentence: "__Ce qu'est l'esprit de nitre selon Spinoza__ : **l'état ___** de la partie pure du nitre."
+    answer: "volatil"
+    alt: []
+  - id: "sep-phys4-l6-p11"
+    sentence: "__Ce qu'on attend d'un polisseur de lentilles, dans les lettres de Spinoza__ : des discussions de **___**."
+    answer: "dioptrique"
+    alt: []
+  - id: "sep-phys4-l6-p12"
+    sentence: "__Les instruments et phénomènes nouveaux que discutent aussi les lettres__ : **les comètes** et **le ___**."
+    answer: "microscope"
+    alt: []
+  - id: "sep-phys4-l6-p13"
+    sentence: "__Le rôle d'Oldenburg à l'égard de Boyle__ : **son ___**."
+    answer: "porte-parole"
+    alt: []
+  - id: "sep-phys4-l6-p14"
+    sentence: "__Les deux autres sujets des expériences de Boyle discutées avec Spinoza, outre le nitre__ : la **solidité** et la **___**."
+    answer: "fluidité"
+    alt: []
+  - id: "sep-phys4-l6-p15"
+    sentence: "__Ce que Boyle obtient en recombinant la potasse et l'esprit de nitre__ : **du nitre**, presque **sans ___**."
+    answer: "perte"
+    alt: []
+  - id: "sep-phys4-l6-p16"
+    sentence: "__Ce que montrent, selon Boyle, les propriétés disparates des composants__ : ceux-ci **sont ___** dans le nitre."
+    answer: "transformés"
+    alt: []
+  - id: "sep-phys4-l6-p17"
+    sentence: "__Ce que Spinoza accorde à Boyle__ : la thèse scolastique est **en ___**."
+    answer: "faillite"
+    alt: []
+  - id: "sep-phys4-l6-p18"
+    sentence: "__Ce que Spinoza nie, dans l'expérience du nitre__ : qu'il y ait **décomposition d'une substance en ___**."
+    answer: "deux autres"
+    alt: []
+  - id: "sep-phys4-l6-p19"
+    sentence: "__Ce qui est le même, selon Spinoza, dans le nitre et l'esprit de nitre__ : **la figure des ___**."
+    answer: "particules"
+    alt: []
+  - id: "sep-phys4-l6-p20"
+    sentence: "__La lettre où Spinoza décrit des expériences à lui, qui confirmeraient la lecture cartésienne__ : la **lettre ___**."
+    answer: "6"
+    alt: ["six"]
+- id: "sep-phys4-l7"
+  title: "La raison a le privilège sur l'expérience"
+  notes: |-
+    **Que Spinoza ou Boyle ait raison sur le nitre importe peu. Ce qui compte est la manière dont Spinoza traite l'expérience : {amber}elle peut confirmer ce que la raison établit, jamais le contredire{/amber}.**
+
+    **Ce qui compte : la stratégie.** Spinoza montre beaucoup d'ingéniosité à rendre les expériences de Boyle compatibles avec Descartes, et les siennes presque probantes. Il ne se demande pas si les siennes s'interprètent selon l'hypothèse de Boyle ; elles le peuvent, comme le montre la réponse de Boyle (lettre 11). Boyle s'en plaint : ses lectures sont entièrement commandées par la théorie cartésienne ; la {yellow}« matière très subtile »{/yellow} n'est pas prouvée, mais supposée, de la seule hypothèse de l'impossibilité du vide. Les lectures de Boyle ne sont guère moins chargées de théorie. La différence est ailleurs : {coral}la théorie de Spinoza étant tirée de la raison seule, il lui accorde un privilège devant le tribunal de l'expérience{/coral}. Pour réfuter ce que la raison dicte, il faudrait établir expérimentalement une {pink}impossibilité{/pink}, ce qui ne se peut. Tant que les résultats s'interprètent selon la théorie, ils ne pèsent rien contre elle ; s'ils s'y accordent, ils la confirment.
+
+    **Là où il y a des arguments, l'expérience est superflue.** Pourquoi Boyle a-t-il pris la peine de prouver que toutes les qualités tangibles dépendent des propriétés mécaniques, puisque cela a été {amber}abondamment prouvé par Verulam, puis par Descartes{/amber} (lettre 6) ? Descartes l'avait prouvé a priori : la nature du corps est l'étendue, dont les seuls attributs sont la grandeur, la figure et le mouvement. Et les observations ordinaires prouvent aussi bien : {yellow}des bâtons froids frottés l'un contre l'autre prennent feu ; l'eau fait du bruit en se mettant à bouillir ; remuer et chauffer un corps fétide le rend plus fétide{/yellow}. {sky}Gabbey{/sky} conclut que l'expérimentation, pour Spinoza, « ne peut découvrir la nature des choses : la connaissance sensible relève de l'imagination, la connaissance des essences et des causes de l'entendement seul ».
+
+    | Résultat d'expérience | Son poids devant une théorie rationnelle |
+    | interprétable selon la théorie | aucun contre elle |
+    | conforme à la théorie | la confirme |
+    | prouvant ce que la raison prouve | superflu |
+
+    ! L'expérience, pour Spinoza, {red}n'est pas inutile{/red} : elle peut {green}faire découvrir des phénomènes et confirmer{/green}, non prouver ce qu'on ne sait pas déjà.
+  points:
+  - id: "sep-phys4-l7-p1"
+    sentence: "__La lettre où Boyle montre que les expériences de Spinoza s'interprètent selon son hypothèse__ : la **lettre ___**."
+    answer: "11"
+    alt: []
+  - id: "sep-phys4-l7-p2"
+    sentence: "__Ce que Spinoza suppose, selon Boyle, de la seule impossibilité du vide__ : **la matière très ___** de la physique cartésienne."
+    answer: "subtile"
+    alt: []
+  - id: "sep-phys4-l7-p3"
+    sentence: "__Ce qui distingue la stratégie de Spinoza de celle de Boyle__ : sa théorie étant tirée de la raison seule, il lui accorde **un ___ devant l'expérience**."
+    answer: "privilège"
+    alt: []
+  - id: "sep-phys4-l7-p4"
+    sentence: "__Ce qu'il faudrait établir expérimentalement pour réfuter ce que la raison dicte__ : **une ___**, ce qui ne se peut."
+    answer: "impossibilité"
+    alt: []
+  - id: "sep-phys4-l7-p5"
+    sentence: "__Les deux auteurs qui ont déjà prouvé, selon la lettre 6, que les qualités tangibles dépendent des propriétés mécaniques__ : **Verulam** et **___**."
+    answer: "Descartes"
+    alt: []
+  - id: "sep-phys4-l7-p6"
+    sentence: "__Les seuls attributs de l'étendue, selon la preuve a priori de Descartes__ : la grandeur, la figure et **le ___**."
+    answer: "mouvement"
+    alt: []
+  - id: "sep-phys4-l7-p7"
+    sentence: "__Ce que l'expérimentation ne peut faire pour Spinoza, selon Gabbey__ : **découvrir ___**."
+    answer: "la nature des choses"
+    alt: []
+  - id: "sep-phys4-l7-p8"
+    sentence: "__Ce qui importe peu, dans la discussion du nitre__ : **qui a ___**."
+    answer: "raison"
+    alt: []
+  - id: "sep-phys4-l7-p9"
+    sentence: "__Ce que montre Spinoza à rendre les expériences de Boyle compatibles avec Descartes__ : **beaucoup d'___**."
+    answer: "ingéniosité"
+    alt: []
+  - id: "sep-phys4-l7-p10"
+    sentence: "__Ce que Spinoza ne se demande pas de ses propres expériences__ : si elles **s'interprètent selon l'hypothèse de ___**."
+    answer: "Boyle"
+    alt: []
+  - id: "sep-phys4-l7-p11"
+    sentence: "__Ce dont se plaint Boyle__ : les lectures de Spinoza sont **entièrement commandées par la théorie ___**."
+    answer: "cartésienne"
+    alt: []
+  - id: "sep-phys4-l7-p12"
+    sentence: "__Ce que ne sont guère moins que celles de Spinoza, les lectures de Boyle__ : **chargées de ___**."
+    answer: "théorie"
+    alt: []
+  - id: "sep-phys4-l7-p13"
+    sentence: "__D'où est tirée la théorie qui commande les lectures de Spinoza__ : **de la raison ___**."
+    answer: "seule"
+    alt: []
+  - id: "sep-phys4-l7-p14"
+    sentence: "__Ce que font des résultats qui s'accordent avec la théorie rationnelle__ : **ils la ___**."
+    answer: "confirment"
+    alt: []
+  - id: "sep-phys4-l7-p15"
+    sentence: "__Ce que Spinoza demande à Boyle, à propos de ses expériences sur les qualités tangibles__ : **pourquoi il a pris la ___**."
+    answer: "peine"
+    alt: []
+  - id: "sep-phys4-l7-p16"
+    sentence: "__Le nom sous lequel Spinoza désigne Bacon, dans la lettre 6__ : **___**."
+    answer: "Verulam"
+    alt: []
+  - id: "sep-phys4-l7-p17"
+    sentence: "__Comment Descartes avait prouvé que les qualités tangibles dépendent des propriétés mécaniques__ : **a ___**."
+    answer: "priori"
+    alt: []
+  - id: "sep-phys4-l7-p18"
+    sentence: "__Ce qui prouve aussi bien que les expériences de Boyle, selon Spinoza__ : **les observations ___**."
+    answer: "ordinaires"
+    alt: []
+  - id: "sep-phys4-l7-p19"
+    sentence: "__L'exemple des bâtons froids frottés l'un contre l'autre__ : ils **prennent ___**."
+    answer: "feu"
+    alt: []
+  - id: "sep-phys4-l7-p20"
+    sentence: "__À quoi appartient la connaissance sensible, selon Gabbey__ : **à l'___**."
+    answer: "imagination"
+    alt: []
+  - id: "sep-phys4-l7-p21"
+    sentence: "__À quoi appartient la connaissance des essences et des causes, selon Gabbey__ : **à l'entendement ___**."
+    answer: "seul"
+    alt: []
+- id: "sep-phys4-l8"
+  title: "Mesure, temps et nombre : des auxiliaires de l'imagination"
+  notes: |-
+    **Après l'observation et l'expérience, la {violet}mesure{/violet}. La physique d'aujourd'hui est quantitative de part en part : expliquer, c'est formuler une loi mathématique, et l'observation ne compte que mesurée. Spinoza est un champion de la méthode mathématique ; mais {amber}ses mathématiques ne mesurent rien{/amber}.**
+
+    **Le modèle est Euclide.** Le modèle mathématique de Spinoza est la {violet}géométrie euclidienne{/violet}, qui ne traite pas des quantités comme mesurables. Et il pense qu'{coral}une connaissance vraie de la nature physique ne peut s'exprimer en quantités mesurables{/coral} : la mesure de l'étendue et de la durée n'est qu'un {amber}auxiliaire de l'imagination{/amber}, non un moyen de comprendre.
+
+    **Deux manières de concevoir la quantité.** {teal}« La quantité est conçue par nous en deux manières :{/teal} savoir {teal}abstraitement, c'est-à-dire superficiellement,{/teal} telle qu'on se la représente par l'imagination, {teal}ou comme une substance,{/teal} ce qui n'est possible qu'à l'entendement. » Dans l'imagination, nous la trouvons {pink}« finie, divisible et composée de parties »{/pink} ; dans l'entendement, {green}« infinie, unique et indivisible »{/green} (*Éthique*, I, proposition 15, scolie). La {sky}lettre 12{/sky}, à Meyer, dit la même chose, et en tire les conséquences : de ce que nous délimitons à notre gré la durée et la quantité naissent le {amber}Temps{/amber}, qui délimite la durée, et la {amber}Mesure{/amber}, qui délimite la quantité, pour que nous les imaginions aisément ; de ce que nous séparons les affections de la substance et les rangeons en classes naît le {amber}Nombre{/amber}. {coral}Mesure, Temps et Nombre ne sont que des manières de penser, ou plutôt d'imaginer{/coral} ; ceux qui ont voulu comprendre la nature par eux se sont pris dans des nœuds dont ils ne sont sortis qu'en commettant les pires absurdités.
+
+    **Pas seulement pour la substance.** Spinoza ne parle pas seulement de la {violet}Nature Naturante{/violet}, la nature active, mais aussi de la {violet}Nature Naturée{/violet}, les modes finis existants : il donne pour exemple les embarras où l'on tombe dès qu'on conçoit la {amber}durée{/amber} des modes par l'abstraction du temps. Comprendre la durée des modes par le Temps, et leur étendue par la Mesure et le Nombre, c'est n'user que d'auxiliaires de l'imagination.
+
+    **Conséquence pour l'individuation.** {coral}Spinoza n'a pas pu penser que la variété de la matière s'explique par le mouvement et le repos pris comme quantités numériques.{/coral} Même si l'on donnait à {sky}Gabbey{/sky} le compte mathématique qu'il réclame des rapports de mouvement et de repos, on ne satisferait pas aux exigences de Spinoza lui-même sur la connaissance intellectuelle des corps.
+
+    | Quantité | Comment on la conçoit | Ce qu'elle est alors |
+    | dans l'imagination | abstraitement, superficiellement | finie, divisible, composée de parties |
+    | dans l'entendement | comme une substance | infinie, unique, indivisible |
+
+    ! La méthode géométrique {red}n'est pas une mathématisation de la nature{/red} au sens moderne : {green}la géométrie d'Euclide ne mesure pas{/green}.
+  points:
+  - id: "sep-phys4-l8-p1"
+    sentence: "__Le modèle mathématique de Spinoza__ : la **géométrie ___**."
+    answer: "euclidienne"
+    alt: ["d'Euclide"]
+  - id: "sep-phys4-l8-p2"
+    sentence: "__Pourquoi la géométrie d'Euclide n'est pas le modèle de la physique moderne__ : elle ne traite pas des quantités comme **___**."
+    answer: "mesurables"
+    alt: []
+  - id: "sep-phys4-l8-p3"
+    sentence: "__Ce qu'est, pour Spinoza, la mesure de l'étendue et de la durée__ : **un auxiliaire de ___**."
+    answer: "l'imagination"
+    alt: []
+  - id: "sep-phys4-l8-p4"
+    sentence: "*Éthique*, I, proposition 15, scolie : « la quantité est conçue par nous en deux manières : savoir ___, telle qu'on se la représente par l'imagination, ou comme une substance »."
+    answer: "abstraitement, c'est-à-dire superficiellement"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l8-p5"
+    sentence: "*Éthique*, I, proposition 15, scolie : la quantité est conçue abstraitement, par l'imagination, « ou ___, ce qui n'est possible qu'à l'entendement »."
+    answer: "comme une substance"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l8-p6"
+    sentence: "« La quantité est conçue par nous en deux manières : savoir abstraitement, c'est-à-dire superficiellement, telle qu'on se la représente par l'imagination, ou comme une substance, ce qui n'est possible qu'à l'entendement. » (*Éthique*, I, ___)"
+    answer: "proposition 15, scolie"
+    alt: ["proposition 15"]
+    citation: true
+  - id: "sep-phys4-l8-p7"
+    sentence: "*Éthique*, I, proposition 15, scolie : la quantité telle qu'elle est dans l'imagination, nous la trouvons « ___ »."
+    answer: "finie, divisible et composée de parties"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l8-p8"
+    sentence: "*Éthique*, I, proposition 15, scolie : la quantité conçue en tant que substance, nous la trouvons « ___ »."
+    answer: "infinie, unique et indivisible"
+    alt: []
+    citation: true
+  - id: "sep-phys4-l8-p9"
+    sentence: "__La lettre où Spinoza tire de ces deux conceptions de la quantité l'origine du Temps, de la Mesure et du Nombre__ : la **lettre ___**, à Meyer."
+    answer: "12"
+    alt: []
+  - id: "sep-phys4-l8-p10"
+    sentence: "__Ce que délimite le Temps, selon la lettre 12__ : **la ___**."
+    answer: "durée"
+    alt: []
+  - id: "sep-phys4-l8-p11"
+    sentence: "__Ce que délimite la Mesure, selon la lettre 12__ : **la ___**."
+    answer: "quantité"
+    alt: []
+  - id: "sep-phys4-l8-p12"
+    sentence: "__D'où naît le Nombre, selon la lettre 12__ : de ce que nous séparons les affections de la substance et **les rangeons en ___**."
+    answer: "classes"
+    alt: []
+  - id: "sep-phys4-l8-p13"
+    sentence: "__Ce que sont Mesure, Temps et Nombre, selon la lettre 12__ : des manières de penser, **ou plutôt d'___**."
+    answer: "imaginer"
+    alt: []
+  - id: "sep-phys4-l8-p14"
+    sentence: "__La nature des modes finis existants, à laquelle s'applique aussi la critique de la mesure__ : la **Nature ___**."
+    answer: "Naturée"
+    alt: ["naturée"]
+  - id: "sep-phys4-l8-p15"
+    sentence: "__Ce que Spinoza n'a pas pu penser__ : que la variété de la matière s'explique par le mouvement et le repos **pris comme ___**."
+    answer: "quantités numériques"
+    alt: ["nombres"]
+  - id: "sep-phys4-l8-p16"
+    sentence: "__Ce qu'est la physique d'aujourd'hui, de part en part__ : **___**."
+    answer: "quantitative"
+    alt: []
+  - id: "sep-phys4-l8-p17"
+    sentence: "__Ce qu'est expliquer, dans la physique d'aujourd'hui__ : **formuler une loi ___**."
+    answer: "mathématique"
+    alt: []
+  - id: "sep-phys4-l8-p18"
+    sentence: "__À quelle condition l'observation compte en physique moderne__ : **qu'elle soit ___**."
+    answer: "mesurée"
+    alt: []
+  - id: "sep-phys4-l8-p19"
+    sentence: "__Ce que Spinoza est, à l'égard de la méthode mathématique__ : **un ___**."
+    answer: "champion"
+    alt: []
+  - id: "sep-phys4-l8-p20"
+    sentence: "__Ce qui distingue les mathématiques de Spinoza de celles de la physique moderne__ : elles **ne ___ rien**."
+    answer: "mesurent"
+    alt: []
+  - id: "sep-phys4-l8-p21"
+    sentence: "__Ce que n'est pas, pour Spinoza, la mesure de l'étendue et de la durée__ : **un moyen de ___**."
+    answer: "comprendre"
+    alt: []
+  - id: "sep-phys4-l8-p22"
+    sentence: "__Ce qui n'est possible qu'à l'entendement__ : concevoir la quantité **comme une ___**."
+    answer: "substance"
+    alt: []
+  - id: "sep-phys4-l8-p23"
+    sentence: "__Le destinataire de la lettre 12__ : **___**."
+    answer: "Meyer"
+    alt: []
+  - id: "sep-phys4-l8-p24"
+    sentence: "__Pourquoi nous délimitons la durée et la quantité par le Temps et la Mesure, selon la lettre 12__ : pour **les imaginer ___**."
+    answer: "aisément"
+    alt: ["facilement"]
+  - id: "sep-phys4-l8-p25"
+    sentence: "__Ce qui est arrivé à ceux qui ont voulu comprendre la nature par la Mesure, le Temps et le Nombre__ : ils se sont pris dans **des ___**."
+    answer: "nœuds"
+    alt: []
+  - id: "sep-phys4-l8-p26"
+    sentence: "__Comment ils en sont sortis, selon la lettre 12__ : **en commettant les pires ___**."
+    answer: "absurdités"
+    alt: []
+  - id: "sep-phys4-l8-p27"
+    sentence: "__La nature active, à laquelle ne se borne pas la critique de la mesure__ : la **Nature ___**."
+    answer: "Naturante"
+    alt: ["naturante"]
+  - id: "sep-phys4-l8-p28"
+    sentence: "__Ce qu'on ne satisferait pas, même en donnant à Gabbey le compte mathématique qu'il réclame__ : **les exigences de ___** sur la connaissance des corps."
+    answer: "Spinoza lui-même"
+    alt: ["Spinoza"]
+- id: "sep-phys4-l9"
+  title: "Une étendue qui n'est pas l'espace ?"
+  notes: |-
+    **Si l'étendue, conçue par l'entendement, n'est ni divisible ni mesurable, est-elle seulement spatiale ? {sky}Alison Peterman{/sky} soutient que non. La thèse évite une difficulté, mais à un prix qu'il vaut mieux ne pas payer.**
+
+    **La thèse.** Pour {sky}Peterman{/sky} (2012, 2015), l'étendue de Spinoza {pink}n'est ni spatiale ni dimensionnelle{/pink}, et ses corps {pink}n'occupent pas d'espace{/pink}. Ce n'est pas seulement la divisibilité et la mesurabilité de l'étendue qui sont des illusions de l'imagination, mais sa {amber}spatialité{/amber} même. L'argument : une étendue spatiale serait au moins potentiellement divisible ; or Spinoza nie qu'elle le soit même en puissance ; il ne l'entend donc pas comme spatiale. Et il la définit en termes spatiaux dans les *Principes de Descartes*, quand il expose Descartes, mais non dans l'*Éthique*, où elle est seulement {amber}« conçue par soi »{/amber}.
+
+    **L'avantage.** Elle épargne à Spinoza d'expliquer comment quelque chose de vraiment spatial ne pourrait être divisé ni mesuré.
+
+    **Le prix.**
+    - Spinoza n'est pas timide dans l'*Éthique* : s'il avait tiré de l'indivisibilité ces conséquences inouïes, {amber}il l'aurait dit{/amber} ;
+    - la philosophie de Spinoza deviendrait {pink}étrangère à la physique{/pink}, qui porte sur la nature comme domaine spatio-temporel, et qui occupait tous ses interlocuteurs ;
+    - pourquoi alors {amber}imaginons-nous{/amber} les corps dans l'espace ? {sky}Leibniz{/sky}, quand il nie la réalité de l'espace, s'oblige à dire en quoi les phénomènes spatio-temporels sont bien fondés ; {sky}Kant{/sky} explique pourquoi les phénomènes sont dans l'espace et le temps : formes de l'intuition, nom du problème plus qu'explication peut-être, mais du moins le problème est reconnu. Spinoza, selon Peterman, n'en dirait rien ;
+    - « mouvement et repos », mode infini de l'étendue, ne peuvent plus signifier le mouvement local : il faut dire ce qu'ils sont, et ce qu'est l'étendue, dont on n'a plus que des caractères {pink}négatifs{/pink} : non finie, non mesurable, non spatiale. Être {amber}« conçu par soi »{/amber}, ce n'est pas être conçu négativement, ou pas du tout.
+
+    **La voie préférable.** Garder une étendue {green}dimensionnelle{/green}, et des corps qui {green}occupent l'espace{/green}, mais une étendue qui n'est divisible et mesurable {amber}qu'en imagination{/amber}. Elle est indivisible en ce sens qu'on ne peut la diviser en {amber}plusieurs substances{/amber} ; les corps prennent de la place mais ne se mesurent pas, parce qu'il n'y a pas de sens à leur assigner une {amber}portion définie d'une étendue infinie{/amber}, comme si elle était finie. Concevoir l'étendue par soi, c'est concevoir la spatialité : voilà qui garde à l'étendue son rapport à la physique et fonde la spatialité des images. Mais cette voie ne rapproche pas Spinoza de la science moderne : comme dit {sky}Schliesser{/sky} (2017), c'est une erreur d'en faire un {coral}« compagnon de route de la révolution scientifique »{/coral}.
+
+    **Bilan.** Spinoza annonce peut-être la conception de la nature comme {green}champ de forces{/green}, dont les corps seraient des configurations relativement stables. Mais son hostilité à l'observation, sa thèse que l'expérience ne fait qu'illustrer ce que la raison sait, et son refus de connaître la nature par le nombre et la mesure, font que {coral}sa convergence avec la physique d'aujourd'hui ne va pas plus loin{/coral}.
+
+    ! La voie préférable {red}ne nie pas l'espace{/red} : elle nie seulement que l'étendue soit {green}réellement divisible et mesurable{/green}.
+  points:
+  - id: "sep-phys4-l9-p1"
+    sentence: "__La commentatrice pour qui l'étendue de Spinoza n'est pas spatiale (2012, 2015)__ : **Alison ___**."
+    answer: "Peterman"
+    alt: []
+  - id: "sep-phys4-l9-p2"
+    sentence: "__Ce que soutient Peterman des corps chez Spinoza__ : ils **n'occupent pas ___**."
+    answer: "d'espace"
+    alt: ["l'espace"]
+  - id: "sep-phys4-l9-p3"
+    sentence: "__L'argument de Peterman__ : une étendue spatiale serait au moins **potentiellement ___** ; Spinoza le nie."
+    answer: "divisible"
+    alt: []
+  - id: "sep-phys4-l9-p4"
+    sentence: "__Comment l'*Éthique* caractérise l'étendue, au lieu de la définir spatialement__ : elle est « **conçue ___** »."
+    answer: "par soi"
+    alt: []
+  - id: "sep-phys4-l9-p5"
+    sentence: "__L'avantage de la lecture de Peterman__ : ne pas avoir à expliquer comment quelque chose de spatial **ne pourrait être ___**."
+    answer: "divisé ni mesuré"
+    alt: []
+  - id: "sep-phys4-l9-p6"
+    sentence: "__Première objection à Peterman__ : Spinoza n'est pas timide dans l'*Éthique* ; s'il avait tiré ces conséquences, **il l'aurait ___**."
+    answer: "dit"
+    alt: []
+  - id: "sep-phys4-l9-p7"
+    sentence: "__Deuxième objection à Peterman__ : la philosophie de Spinoza deviendrait **étrangère à ___**."
+    answer: "la physique"
+    alt: []
+  - id: "sep-phys4-l9-p8"
+    sentence: "__La question que Leibniz et Kant affrontent, et que Spinoza laisserait sans réponse selon Peterman__ : pourquoi **nous imaginons les corps dans ___**."
+    answer: "l'espace"
+    alt: []
+  - id: "sep-phys4-l9-p9"
+    sentence: "__Les seuls caractères qui restent à l'étendue selon Peterman__ : des caractères **___**."
+    answer: "négatifs"
+    alt: []
+  - id: "sep-phys4-l9-p10"
+    sentence: "__La voie préférable__ : une étendue dimensionnelle, divisible et mesurable **seulement ___**."
+    answer: "en imagination"
+    alt: ["par l'imagination"]
+  - id: "sep-phys4-l9-p11"
+    sentence: "__En quel sens l'étendue est indivisible, selon la voie préférable__ : on ne peut la diviser en **plusieurs ___**."
+    answer: "substances"
+    alt: []
+  - id: "sep-phys4-l9-p12"
+    sentence: "__Pourquoi les corps ne se mesurent pas, selon la voie préférable__ : il n'y a pas de sens à leur assigner **une portion définie d'une étendue ___**."
+    answer: "infinie"
+    alt: []
+  - id: "sep-phys4-l9-p13"
+    sentence: "__Ce qu'il est faux de faire de Spinoza, selon Schliesser (2017)__ : un « **compagnon de route de ___** »."
+    answer: "la révolution scientifique"
+    alt: []
+  - id: "sep-phys4-l9-p14"
+    sentence: "__La seule convergence possible entre Spinoza et la physique d'aujourd'hui__ : la conception de la nature comme **___**."
+    answer: "champ de forces"
+    alt: []
+  - id: "sep-phys4-l9-p15"
+    sentence: "__Les dates des travaux de Peterman__ : **2012** et **___**."
+    answer: "2015"
+    alt: []
+  - id: "sep-phys4-l9-p16"
+    sentence: "__Ce qui, selon Peterman, est une illusion de l'imagination, outre la divisibilité et la mesurabilité de l'étendue__ : **sa ___**."
+    answer: "spatialité"
+    alt: []
+  - id: "sep-phys4-l9-p17"
+    sentence: "__Le texte où Spinoza définit l'étendue en termes spatiaux, selon Peterman__ : **les *Principes de ___***."
+    answer: "Descartes"
+    alt: []
+  - id: "sep-phys4-l9-p18"
+    sentence: "__Pourquoi Spinoza définit-il l'étendue en termes spatiaux dans ce texte__ : **il y expose ___**."
+    answer: "Descartes"
+    alt: []
+  - id: "sep-phys4-l9-p19"
+    sentence: "__Ce qui occupait tous les interlocuteurs de Spinoza__ : la nature comme **domaine ___**."
+    answer: "spatio-temporel"
+    alt: []
+  - id: "sep-phys4-l9-p20"
+    sentence: "__Le philosophe qui, niant la réalité de l'espace, s'oblige à dire en quoi les phénomènes sont bien fondés__ : **___**."
+    answer: "Leibniz"
+    alt: []
+  - id: "sep-phys4-l9-p21"
+    sentence: "__Ce que sont l'espace et le temps pour Kant__ : **les formes de ___**."
+    answer: "l'intuition"
+    alt: []
+  - id: "sep-phys4-l9-p22"
+    sentence: "__Ce que reconnaît au moins Kant, même si sa réponse en est le nom plus que l'explication__ : **le ___**."
+    answer: "problème"
+    alt: []
+  - id: "sep-phys4-l9-p23"
+    sentence: "__Ce que ne peuvent plus signifier « mouvement et repos » dans la lecture de Peterman__ : **le mouvement ___**."
+    answer: "local"
+    alt: []
+  - id: "sep-phys4-l9-p24"
+    sentence: "__Ce que n'est pas être « conçu par soi »__ : être conçu **négativement, ou pas ___**."
+    answer: "du tout"
+    alt: []
+  - id: "sep-phys4-l9-p25"
+    sentence: "__Ce que devient, dans la voie préférable, concevoir l'étendue par soi__ : **concevoir la ___**."
+    answer: "spatialité"
+    alt: []
+  - id: "sep-phys4-l9-p26"
+    sentence: "__Ce que fonde la voie préférable, outre le rapport de l'étendue à la physique__ : **la spatialité des ___**."
+    answer: "images"
+    alt: []
+  - id: "sep-phys4-l9-p27"
+    sentence: "__Ce que la voie préférable ne fait pas__ : **rapprocher Spinoza de la ___**."
+    answer: "science moderne"
+    alt: []
+  - id: "sep-phys4-l9-p28"
+    sentence: "__Ce dont les corps seraient des configurations relativement stables, dans la conception que Spinoza annonce peut-être__ : **un champ de ___**."
+    answer: "forces"
+    alt: []
+  - id: "sep-phys4-l9-p29"
+    sentence: "__Ce que l'expérience peut seulement faire, selon Spinoza, de ce que la raison sait__ : **l'___**."
+    answer: "illustrer"
+    alt: []
+  - id: "sep-phys4-l9-p30"
+    sentence: "__Ce par quoi Spinoza refuse de connaître la nature__ : **par le nombre et la ___**."
+    answer: "mesure"
+    alt: []
+- id: "sep-phys4-l10"
+  title: "Une physique hybride et instable"
+  notes: |-
+    **Au terme du parcours, le jugement : il n'est pas sûr qu'on puisse trouver chez Spinoza une théorie physique complète et cohérente. Il en dit trop peu, et trop indirectement ; ses discussions de l'inertie et de l'individuation sont chacune insuffisantes, et en tension les unes avec les autres.**
+
+    **Deux aspects en tension.**
+    - le {amber}déterminisme modal entièrement extrinsèque{/amber} : toute détermination d'un mode étendu est causée par d'autres modes finis (*Éthique*, I, proposition 28) ;
+    - l'{amber}essence et le *conatus*{/amber} : les corps sont des centres d'activité réelle, qui s'efforcent de persévérer.
+
+    **Trois stratégies, et ce qu'elles coûtent.**
+
+    | Stratégie | Ce qu'elle gagne | Ce qu'elle perd |
+    | prendre les deux au sérieux | une physique mécaniste à centres d'activité | l'activité, mal fondée par l'essence |
+    | privilégier l'essence et le conatus | la moitié éthique et psychologique | l'accord avec la physique mécaniste |
+    | privilégier le déterminisme extrinsèque | un Spinoza précurseur | la psychologie, qui suppose l'effort |
+
+    - {sky}Lecture œcuménique{/sky} : Spinoza aurait voulu des corps qui obéissent aux principes mécaniques de Descartes tout en restant des centres d'activité réelle ; mais ce droit est {pink}difficile à accorder avec le mécanisme{/pink}, et l'appel aux essences le fonde mal.
+    - {sky}Privilégier l'essence et le *conatus*{/sky} : on prend au pied de la lettre la seconde moitié de l'*Éthique*, éthique et psychologique ; mais on ne voit plus comment elle s'accorde avec la vision mécaniste du monde physique et avec la métaphysique des champs.
+    - {sky}Privilégier le déterminisme extrinsèque{/sky} : Spinoza devient un visionnaire, dont la physique annonce celle d'aujourd'hui et lui donne une base métaphysique, sans sa dimension expérimentale et peut-être quantitative ; mais la moitié éthique et psychologique, qui suppose des individus, corps compris, {pink}centres d'un effort qui leur est propre{/pink}, est laissée à la dérive.
+
+    **Une quatrième voie** : prendre chaque aspect pour ce qu'il vaut dans son domaine ; Spinoza serait un visionnaire de la physique et un psychologue subtil, mais ses doctrines ne s'accorderaient ni entre elles, ni avec un naturalisme qui fait entrer sans couture le sujet agissant dans la nature.
+
+    **Dans tous les cas**, {coral}on perd l'unité de la pensée de Spinoza, qui lui importait au plus haut point{/coral}. Sa conception de la nature physique apparaît comme un {amber}hybride instable{/amber}, peut-être incohérent ; elle témoigne de l'originalité de son auteur, et de l'état ouvert de la philosophie naturelle au milieu du XVIIe siècle.
+
+    ! Le défaut n'est pas l'absence d'idées : c'est que {red}les deux aspects de sa physique ne se laissent pas réunir{/red}, alors que {green}l'unité de sa pensée lui importait{/green}.
+  points:
+  - id: "sep-phys4-l10-p1"
+    sentence: "__Le jugement final sur la physique de Spinoza__ : il n'est pas sûr qu'on y trouve **une théorie complète et ___**."
+    answer: "cohérente"
+    alt: []
+  - id: "sep-phys4-l10-p2"
+    sentence: "__Premier aspect de la pensée physique de Spinoza__ : le **déterminisme modal entièrement ___**."
+    answer: "extrinsèque"
+    alt: []
+  - id: "sep-phys4-l10-p3"
+    sentence: "__Second aspect__ : l'**essence** et le ***___***, qui font des corps des centres d'activité réelle."
+    answer: "conatus"
+    alt: []
+  - id: "sep-phys4-l10-p4"
+    sentence: "__Ce que perd la lecture qui privilégie l'essence et le conatus__ : l'accord avec **la physique ___**."
+    answer: "mécaniste"
+    alt: []
+  - id: "sep-phys4-l10-p5"
+    sentence: "__Ce que perd la lecture qui privilégie le déterminisme extrinsèque__ : la moitié **éthique et ___** de l'*Éthique*."
+    answer: "psychologique"
+    alt: []
+  - id: "sep-phys4-l10-p6"
+    sentence: "__Ce que suppose la psychologie de l'*Éthique*__ : des individus, corps compris, **centres d'un ___ qui leur est propre**."
+    answer: "effort"
+    alt: []
+  - id: "sep-phys4-l10-p7"
+    sentence: "__Ce avec quoi les doctrines de Spinoza ne s'accorderaient pas, dans la quatrième voie__ : un naturalisme qui fait entrer **sans couture le ___ dans la nature**."
+    answer: "sujet agissant"
+    alt: []
+  - id: "sep-phys4-l10-p8"
+    sentence: "__Ce qu'on perd dans tous les cas__ : **l'___ de la pensée de Spinoza**."
+    answer: "unité"
+    alt: []
+  - id: "sep-phys4-l10-p9"
+    sentence: "__Ce qu'apparaît être, rétrospectivement, la conception spinoziste de la nature physique__ : un **hybride ___**."
+    answer: "instable"
+    alt: []
+  - id: "sep-phys4-l10-p10"
+    sentence: "__Pourquoi on ne trouve peut-être pas chez Spinoza de théorie physique complète__ : il en dit **trop peu, et trop ___**."
+    answer: "indirectement"
+    alt: []
+  - id: "sep-phys4-l10-p11"
+    sentence: "__Ce que sont, les unes à l'égard des autres, ses discussions de l'inertie et de l'individuation__ : **en ___**."
+    answer: "tension"
+    alt: []
+  - id: "sep-phys4-l10-p12"
+    sentence: "__Le texte qui énonce le déterminisme modal extrinsèque__ : *Éthique*, I, **proposition ___**."
+    answer: "28"
+    alt: []
+  - id: "sep-phys4-l10-p13"
+    sentence: "__Ce que sont les corps, selon l'essence et le *conatus*__ : **des centres d'___ réelle**."
+    answer: "activité"
+    alt: []
+  - id: "sep-phys4-l10-p14"
+    sentence: "__Le nom de la lecture qui veut prendre au sérieux les deux aspects__ : la lecture **___**."
+    answer: "œcuménique"
+    alt: []
+  - id: "sep-phys4-l10-p15"
+    sentence: "__Ce que voudrait la lecture œcuménique__ : des corps qui obéissent **aux principes mécaniques de ___**, tout en restant des centres d'activité."
+    answer: "Descartes"
+    alt: []
+  - id: "sep-phys4-l10-p16"
+    sentence: "__Ce qui fonde mal, dans la lecture œcuménique, le droit de faire des corps des centres d'activité__ : **l'appel aux ___**."
+    answer: "essences"
+    alt: []
+  - id: "sep-phys4-l10-p17"
+    sentence: "__Ce qu'on prend au pied de la lettre en privilégiant l'essence et le *conatus*__ : **la seconde moitié de ___**."
+    answer: "l'Éthique"
+    alt: []
+  - id: "sep-phys4-l10-p18"
+    sentence: "__Ce avec quoi on ne voit plus s'accorder la moitié éthique, dans cette lecture__ : la vision **mécaniste** et **la métaphysique des ___**."
+    answer: "champs"
+    alt: []
+  - id: "sep-phys4-l10-p19"
+    sentence: "__Ce que devient Spinoza si l'on privilégie le déterminisme extrinsèque__ : **un ___**."
+    answer: "visionnaire"
+    alt: []
+  - id: "sep-phys4-l10-p20"
+    sentence: "__Ce qui manquerait encore à sa physique ainsi lue__ : sa dimension **expérimentale** et peut-être **___**."
+    answer: "quantitative"
+    alt: []
+  - id: "sep-phys4-l10-p21"
+    sentence: "__Ce que devient alors la moitié éthique et psychologique de sa pensée__ : **laissée à la ___**."
+    answer: "dérive"
+    alt: []
+  - id: "sep-phys4-l10-p22"
+    sentence: "__Ce que serait Spinoza dans la quatrième voie, outre un visionnaire de la physique__ : **un psychologue ___**."
+    answer: "subtil"
+    alt: []
+  - id: "sep-phys4-l10-p23"
+    sentence: "__Ce que lui importait, au plus haut point__ : **l'unité de sa ___**."
+    answer: "pensée"
+    alt: []
+  - id: "sep-phys4-l10-p24"
+    sentence: "__Ce qu'est peut-être, outre instable, sa conception de la nature physique__ : **___**."
+    answer: "incohérente"
+    alt: []
+  - id: "sep-phys4-l10-p25"
+    sentence: "__Ce dont elle témoigne, malgré tout__ : de **l'originalité de son auteur**, et de **l'état ouvert de la ___** au milieu du XVIIe siècle."
+    answer: "philosophie naturelle"
+    alt: []
+  - id: "sep-phys4-l10-p26"
+    sentence: "__Ce que n'est pas le défaut de la physique de Spinoza__ : **l'absence ___**."
+    answer: "d'idées"
+    alt: []

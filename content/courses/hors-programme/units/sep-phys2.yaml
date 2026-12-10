@@ -1,0 +1,590 @@
+# Cours tiré de l'article « Spinoza's Physical Theory » de la Stanford
+# Encyclopedia of Philosophy (Richard Manning ; première publication 2006,
+# révision substantielle du 24 avril 2021). Sections 3.3 (Le principe d'inertie
+# et l'effort), 3.4 (L'effort et la téléologie) et 4 (Les corps comme modes de
+# la substance et comme individus).
+#
+# Citations de Spinoza : Éthique, trad. Ch. Appuhn (GF), au mot près.
+# Les Principes de la philosophie de Descartes de Spinoza et les Principes de
+# Descartes (III, 56) restent en paraphrase : pas de traduction française
+# vérifiée sous la main pour ces passages. La phrase de Carriero (2017) est
+# traduite pour le cours, l'anglais entre crochets.
+#
+# Au-delà de l'article : Éthique, III, proposition 11 et II, proposition 9
+# citées, là où l'article ne donne que leurs numéros ; I, axiome 1, cité.
+
+id: sep-phys2
+title: "L'effort des corps"
+subtitle: "De tendere à conari, inertie active, conatus et finalité, les corps comme modes"
+icon: "wave"
+color: "teal"
+group: "Spinoza : la physique"
+lessons:
+- id: "sep-phys2-l1"
+  title: "De tendere à conari : un mot qui change"
+  notes: |-
+    **Si Spinoza conçoit l'inertie autrement que Descartes, où le voir ? Dans un changement de mot, d'une proposition à l'autre des *Principes de Descartes* : là où Descartes disait qu'un corps {blue}*tend*{/blue} à se mouvoir, Spinoza dit qu'il {blue}*s'efforce*{/blue}.**
+
+    **Le changement.** Les *Principes de Descartes*, II, proposition 16 : tout corps qui se meut en cercle, {yellow}comme une pierre dans une fronde{/yellow}, est continuellement déterminé à continuer de se mouvoir selon la tangente. La proposition 17 : tout corps qui se meut en cercle {amber}s'efforce{/amber} de s'éloigner du centre du cercle qu'il décrit. Spinoza a substitué {blue}*conari*{/blue}, s'efforcer, au {blue}*tendere*{/blue}, tendre, dont Descartes s'était servi pour sa loi du mouvement centrifuge.
+
+    **Ce que le mot peut changer.** {blue}*Conari*{/blue} a d'ordinaire le sens d'un {amber}effort{/amber}, d'une entreprise, d'une impulsion. Lu ainsi, la proposition 17 ne décrit plus seulement ce que fera un corps qui tourne si aucune cause extérieure ne le contraint : elle {coral}attribue ce mouvement à l'effort même du corps{/coral}, un effort continu, une orientation constante, ici vers le maintien de son état.
+
+    **Trois raisons d'être prudent.**
+    - {blue}*tendere*{/blue} peut lui-même avoir ce sens d'un essai, d'une tentative ;
+    - {blue}*conari*{/blue} est, comme le note {sky}Curley{/sky}, un mot bien cartésien, et chez Descartes il n'implique rien d'actif : dans les *Principes* (III, 56), l'effort des choses inanimées vers un mouvement signifie seulement qu'elles sont {pink}placées et poussées de telle sorte qu'elles iront de ce côté si rien ne les en empêche{/pink} ;
+    - Spinoza lui-même reprend ce sens passif au compte de Descartes, dans les *Principes de Descartes* (III, définition 3).
+
+    **Mais *conari* est aussi le verbe du {violet}*conatus*{/violet}.** Dans l'*Éthique*, le *conatus* est la puissance propre à chaque individu de s'efforcer de persévérer dans son être (III, 6). Spinoza l'identifie à l'{amber}essence{/amber} de l'individu : {teal}« L'effort par lequel chaque chose s'efforce de persévérer dans son être{/teal} {teal}n'est rien en dehors de l'essence actuelle de cette chose. »{/teal} (*Éthique*, III, proposition 7). Et il en lie l'accroissement à celui de la {green}puissance d'agir{/green} : {teal}« Si quelque chose augmente ou diminue, seconde ou réduit{/teal} {teal}la puissance d'agir de notre Corps,{/teal} l'idée de cette chose augmente ou diminue, seconde ou réduit {teal}la puissance de notre Âme. »{/teal} (*Éthique*, III, proposition 11). Plus de puissance, c'est plus de {green}détermination par soi{/green}, moins de {pink}détermination par le dehors{/pink}.
+
+    {coral}Puisque Spinoza ne peut fonder l'inertie, comme Descartes, sur la volonté divine, la substitution de *conari* à *tendere* signale peut-être qu'il pense depuis le début l'inertie comme l'effet d'un principe actif dans les corps eux-mêmes.{/coral}
+
+    ! Chez Descartes, le *conari* d'un corps inanimé {red}n'est pas un effort actif{/red} : il dit seulement {green}ce que fera le corps si rien ne l'empêche{/green}.
+  points:
+  - id: "sep-phys2-l1-p1"
+    sentence: "__Le verbe latin dont Descartes se servait pour sa loi du mouvement centrifuge__ : ***___***, tendre."
+    answer: "tendere"
+    alt: []
+  - id: "sep-phys2-l1-p2"
+    sentence: "__Le verbe que Spinoza lui substitue dans les *Principes de Descartes* (II, proposition 17)__ : ***___***, s'efforcer."
+    answer: "conari"
+    alt: []
+  - id: "sep-phys2-l1-p3"
+    sentence: "__L'exemple des *Principes de Descartes*, II, proposition 16__ : un corps qui se meut en cercle, comme **une pierre dans ___**, est déterminé à se mouvoir selon la tangente."
+    answer: "une fronde"
+    alt: ["la fronde"]
+  - id: "sep-phys2-l1-p4"
+    sentence: "__Ce que s'efforce de faire tout corps qui se meut en cercle__ (*Principes de Descartes*, II, 17) : **s'éloigner du ___** qu'il décrit."
+    answer: "centre du cercle"
+    alt: ["centre"]
+  - id: "sep-phys2-l1-p5"
+    sentence: "__Ce que fait la proposition 17 si l'on lit *conari* en son sens ordinaire__ : elle **attribue le mouvement à ___**."
+    answer: "l'effort même du corps"
+    alt: ["l'effort du corps"]
+  - id: "sep-phys2-l1-p6"
+    sentence: "__Le commentateur qui note que *conari* est un mot bien cartésien__ : **___**."
+    answer: "Curley"
+    alt: []
+  - id: "sep-phys2-l1-p7"
+    sentence: "__Ce que signifie, chez Descartes (*Principes*, III, 56), l'effort d'une chose inanimée vers un mouvement__ : elle est placée et poussée de sorte qu'elle ira de ce côté **si ___**."
+    answer: "rien ne l'en empêche"
+    alt: ["aucune autre cause ne l'en empêche"]
+  - id: "sep-phys2-l1-p8"
+    sentence: "__Le *conari* cartésien d'un corps inanimé est__ **___**, non actif."
+    answer: "passif"
+    alt: []
+  - id: "sep-phys2-l1-p9"
+    sentence: "__Le terme de l'*Éthique* dont *conari* est le verbe__ : le ***___***."
+    answer: "conatus"
+    alt: []
+  - id: "sep-phys2-l1-p10"
+    sentence: "*Éthique*, III, proposition 7 : « L'effort par lequel chaque chose s'efforce de persévérer dans son être ___. »"
+    answer: "n'est rien en dehors de l'essence actuelle de cette chose"
+    alt: []
+    citation: true
+  - id: "sep-phys2-l1-p11"
+    sentence: "« L'effort par lequel chaque chose s'efforce de persévérer dans son être n'est rien en dehors de l'essence actuelle de cette chose. » (*Éthique*, III, ___)"
+    answer: "proposition 7"
+    alt: ["7"]
+    citation: true
+  - id: "sep-phys2-l1-p12"
+    sentence: "*Éthique*, III, proposition 11 : « Si quelque chose augmente ou diminue, seconde ou réduit ___, l'idée de cette chose augmente ou diminue, seconde ou réduit la puissance de notre Âme. »"
+    answer: "la puissance d'agir de notre Corps"
+    alt: []
+    citation: true
+  - id: "sep-phys2-l1-p13"
+    sentence: "« Si quelque chose augmente ou diminue, seconde ou réduit la puissance d'agir de notre Corps, l'idée de cette chose augmente ou diminue, seconde ou réduit la puissance de notre Âme. » (*Éthique*, III, ___)"
+    answer: "proposition 11"
+    alt: ["11"]
+    citation: true
+  - id: "sep-phys2-l1-p14"
+    sentence: "__Ce que signifie un accroissement de la puissance d'agir__ : plus de **détermination par ___**, moins de détermination par le dehors."
+    answer: "soi"
+    alt: []
+  - id: "sep-phys2-l1-p15"
+    sentence: "__Ce que signale peut-être la substitution de *conari* à *tendere*__ : Spinoza pense l'inertie comme l'effet d'**un principe ___ dans les corps**."
+    answer: "actif"
+    alt: []
+  - id: "sep-phys2-l1-p16"
+    sentence: "__Où se voit, dans les *Principes de Descartes*, que Spinoza conçoit peut-être l'inertie autrement que Descartes__ : dans **un changement de ___**."
+    answer: "mot"
+    alt: ["verbe"]
+  - id: "sep-phys2-l1-p17"
+    sentence: "__Selon quelle ligne la proposition 16 dit que le corps qui tourne est déterminé à continuer de se mouvoir__ : **la ___**."
+    answer: "tangente"
+    alt: []
+  - id: "sep-phys2-l1-p18"
+    sentence: "__La loi de Descartes pour laquelle il se servait de *tendere*__ : la loi du **mouvement ___**."
+    answer: "centrifuge"
+    alt: []
+  - id: "sep-phys2-l1-p19"
+    sentence: "__Les sens ordinaires de *conari*__ : un **effort**, une entreprise, une **___**."
+    answer: "impulsion"
+    alt: []
+  - id: "sep-phys2-l1-p20"
+    sentence: "__Ce que décrit seulement la proposition 17, si on lit *conari* au sens faible__ : ce que fera le corps **si aucune cause extérieure ne ___**."
+    answer: "le contraint"
+    alt: []
+  - id: "sep-phys2-l1-p21"
+    sentence: "__Ce vers quoi est orienté, dans la proposition 17 lue au sens actif, l'effort continu du corps__ : **le maintien de ___**."
+    answer: "son état"
+    alt: []
+  - id: "sep-phys2-l1-p22"
+    sentence: "__Première raison d'être prudent__ : *tendere* peut lui-même avoir le sens d'**un essai, d'une ___**."
+    answer: "tentative"
+    alt: []
+  - id: "sep-phys2-l1-p23"
+    sentence: "__L'œuvre où Descartes explique ce que signifie l'effort des choses inanimées__ : les ***Principes de la philosophie***, **III, ___**."
+    answer: "56"
+    alt: []
+  - id: "sep-phys2-l1-p24"
+    sentence: "__Le texte où Spinoza reprend le sens passif de l'effort au compte de Descartes__ : *Principes de Descartes*, III, **définition ___**."
+    answer: "3"
+    alt: ["trois"]
+  - id: "sep-phys2-l1-p25"
+    sentence: "__Ce qu'est le *conatus* dans l'*Éthique*__ : la puissance propre à chaque individu de **s'efforcer de ___**."
+    answer: "persévérer dans son être"
+    alt: []
+  - id: "sep-phys2-l1-p26"
+    sentence: "__Ce à quoi Spinoza identifie le *conatus* (III, 7)__ : à **l'___** de l'individu."
+    answer: "essence"
+    alt: ["essence actuelle"]
+  - id: "sep-phys2-l1-p27"
+    sentence: "__Ce à quoi Spinoza lie l'accroissement du *conatus* (III, 11)__ : à celui de **la puissance ___**."
+    answer: "d'agir"
+    alt: []
+- id: "sep-phys2-l2"
+  title: "Une inertie active fonde le moindre changement"
+  notes: |-
+    **Si l'inertie spinoziste est un effort, elle peut faire ce que l'inertie cartésienne ne faisait pas : fonder le {violet}principe du moindre changement{/violet}, et avec lui toutes les lois du choc.**
+
+    **Ce que l'inertie doit dire.** Pour fonder la proposition 17 des *Principes de Descartes*, lue au sens actif, l'inertie ne peut plus dire seulement que {pink}les corps ne changent pas d'état sans y être déterminés du dehors{/pink}. Elle doit dire aussi que {green}pendant même que des causes extérieures agissent sur un corps{/green} ({yellow}la fronde qui retient la pierre sur son cercle{/yellow}), {coral}l'impulsion propre du corps continue de travailler à le mouvoir comme il se mouvrait sans elles{/coral}.
+
+    **D'où le moindre changement.** Prêtons au corps cet {amber}effort continu pour garder l'état où il serait sans détermination extérieure{/amber}. L'interaction est symétrique : chacun des deux corps, déterminé à changer par l'autre, {amber}résiste au changement autant qu'il le peut{/amber}. Il est alors plausible que le changement d'état total, qui résout leur opposition, soit {coral}le moindre possible{/coral}.
+
+    | Inertie | Ce qu'elle dit | Fonde le moindre changement ? |
+    | cartésienne | pas de changement sans cause extérieure | non |
+    | spinoziste | un effort continu pour garder son état | oui, plausiblement |
+
+    **Ce que cela suggère.** Dès les *Principes de Descartes*, Spinoza chercherait à consolider des fondements de la physique cartésienne que fragilisait une conception {pink}trop passive{/pink} du corps, réduit à l'étendue.
+
+    ! Ce n'est qu'{red}une suggestion{/red} : le texte ne dit nulle part que l'inertie est un effort ; {green}on le lit dans un changement de mot{/green}.
+  points:
+  - id: "sep-phys2-l2-p1"
+    sentence: "__Ce que l'inertie spinoziste doit dire de plus que la cartésienne__ : pendant même que des causes extérieures agissent sur un corps, **son ___** continue de travailler à le mouvoir comme il se mouvrait sans elles."
+    answer: "impulsion propre"
+    alt: ["effort propre", "impulsion"]
+  - id: "sep-phys2-l2-p2"
+    sentence: "__L'exemple d'une cause extérieure qui agit sans abolir l'impulsion du corps__ : **la ___ qui retient la pierre sur son cercle**."
+    answer: "fronde"
+    alt: []
+  - id: "sep-phys2-l2-p3"
+    sentence: "__Ce qu'on prête au corps dans l'inertie active__ : un **effort continu pour garder ___**."
+    answer: "l'état où il serait sans détermination extérieure"
+    alt: ["son état"]
+  - id: "sep-phys2-l2-p4"
+    sentence: "__Le trait de l'interaction qui permet de passer de l'inertie active au moindre changement__ : elle est **___**."
+    answer: "symétrique"
+    alt: []
+  - id: "sep-phys2-l2-p5"
+    sentence: "__Ce que fait chacun des deux corps qui se rencontrent, selon l'inertie active__ : il **résiste au changement ___**."
+    answer: "autant qu'il le peut"
+    alt: ["autant qu'il peut"]
+  - id: "sep-phys2-l2-p6"
+    sentence: "__Ce qui résulte de cette double résistance__ : le changement d'état total est **le ___**."
+    answer: "moindre possible"
+    alt: []
+  - id: "sep-phys2-l2-p7"
+    sentence: "__Ce que Spinoza chercherait, dès les *Principes de Descartes*__ : consolider la physique cartésienne, fragilisée par une conception **trop ___ du corps**."
+    answer: "passive"
+    alt: []
+  - id: "sep-phys2-l2-p8"
+    sentence: "__Ce que l'inertie active peut faire, et que l'inertie cartésienne ne faisait pas__ : fonder **le principe du ___**."
+    answer: "moindre changement"
+    alt: []
+  - id: "sep-phys2-l2-p9"
+    sentence: "__Ce que l'inertie cartésienne se contente de dire__ : les corps ne changent pas d'état **sans y être déterminés ___**."
+    answer: "du dehors"
+    alt: []
+  - id: "sep-phys2-l2-p10"
+    sentence: "__Ce qu'il faut pour fonder la proposition 17 des *Principes de Descartes* lue au sens actif__ : une inertie qui agit **pendant même que des causes extérieures ___**."
+    answer: "agissent sur le corps"
+    alt: []
+  - id: "sep-phys2-l2-p11"
+    sentence: "__Ce que chacun des deux corps qui se rencontrent subit de la part de l'autre__ : il est **déterminé à ___**."
+    answer: "changer"
+    alt: []
+  - id: "sep-phys2-l2-p12"
+    sentence: "__Ce que résout le changement d'état total__ : **l'opposition** des deux corps qui **___**."
+    answer: "se rencontrent"
+    alt: ["interagissent"]
+  - id: "sep-phys2-l2-p13"
+    sentence: "__À partir de quel texte Spinoza consoliderait déjà les fondements de la physique cartésienne__ : **dès les ___**."
+    answer: "Principes de Descartes"
+    alt: ["Principes de la philosophie de Descartes"]
+  - id: "sep-phys2-l2-p14"
+    sentence: "__Ce à quoi était réduit le corps dans la conception cartésienne trop passive__ : **à ___**."
+    answer: "l'étendue"
+    alt: []
+  - id: "sep-phys2-l2-p15"
+    sentence: "__Le statut de la lecture active de l'inertie__ : **une ___**, lue dans un changement de mot."
+    answer: "suggestion"
+    alt: []
+  - id: "sep-phys2-l2-p16"
+    sentence: "__Ce que le texte ne dit nulle part__ : que l'inertie **est ___**."
+    answer: "un effort"
+    alt: []
+- id: "sep-phys2-l3"
+  title: "L'effort de persévérer est-il une fin ?"
+  notes: |-
+    **Qu'il ait ou non voulu l'imposer à Descartes, Spinoza a fait du {violet}*conatus*{/violet} une pièce centrale de l'*Éthique*. Reste à savoir s'il introduit dans la nature la finalité qu'il en a chassée.**
+
+    {teal}« Chaque chose, autant qu'il est en elle,{/teal} {teal}s'efforce de persévérer dans son être. »{/teal} (*Éthique*, III, proposition 6). La proposition a beaucoup embarrassé les interprètes, d'abord sur ce point : {amber}__**dans quelle mesure introduit-elle un élément téléologique dans la philosophie de la nature ?**__{/amber}
+
+    **Pour la téléologie : la psychologie.** Toute la psychologie de l'*Éthique* en dépend : nous nous efforçons d'obtenir ce qui accroît notre puissance, et d'écarter ce qui la diminue. Spinoza s'autorise du *conatus* pour passer de {yellow}*x accroîtrait la puissance de A*{/yellow} à {yellow}*A fait x autant qu'il le peut*{/yellow}. C'est une {coral}téléologie explicative{/coral} : un état à atteindre, l'accroissement de la puissance, est traité comme une {amber}fin{/amber} vers laquelle tend l'activité de la chose, et donc comme une raison de sa conduite.
+
+    **Contre : la place du *conatus* et la causalité finie.**
+    - le *conatus* n'apparaît qu'à la partie III, {amber}bien après{/amber} l'exposé de la nature étendue et de la mécanique des modes ;
+    - cet exposé semble exclure toute finalité. La proposition 28 de la partie I nie qu'une chose singulière puisse être déterminée à exister ou à agir sinon par une cause finie antérieure, à l'infini ; et l'usage qu'en fait la proposition 9 de la partie II suggère que c'est {coral}la seule manière{/coral} dont les modes finis sont amenés à l'existence et déterminés à leurs effets. L'idée d'une chose singulière {teal}« a pour cause Dieu non en tant qu'il est infini,{/teal} mais en tant qu'on le considère comme affecté {teal}de l'idée d'une autre chose singulière existant en acte »{/teal} (*Éthique*, II, proposition 9). Rien ne semble laisser place à une {pink}action des corps de leur propre chef{/pink}, à une contribution de leur effort à leurs mouvements ;
+    - et Spinoza nie expressément que la nature soit un système de fins : la doctrine des causes finales la renverse (*Éthique*, I, appendice).
+
+    | | Ce qui explique la conduite d'une chose |
+    | lecture téléologique | l'accroissement de puissance, comme fin |
+    | proposition 28 de la partie I | des causes finies antérieures, seules |
+
+    ! Le *conatus* {red}n'apparaît pas dans l'exposé de la physique{/red} : il vient {green}à la partie III{/green}, avec la psychologie.
+  points:
+  - id: "sep-phys2-l3-p1"
+    sentence: "*Éthique*, III, proposition 6 : « Chaque chose, ___, s'efforce de persévérer dans son être. »"
+    answer: "autant qu'il est en elle"
+    alt: []
+    citation: true
+  - id: "sep-phys2-l3-p2"
+    sentence: "__La question que pose la proposition 6 de la partie III à la philosophie de la nature__ : introduit-elle **un élément ___** ?"
+    answer: "téléologique"
+    alt: ["de finalité"]
+  - id: "sep-phys2-l3-p3"
+    sentence: "__Ce qui, dans l'*Éthique*, dépend tout entier du *conatus*__ : **la ___**."
+    answer: "psychologie"
+    alt: []
+  - id: "sep-phys2-l3-p4"
+    sentence: "__L'inférence qu'autorise le *conatus*__ : de *x accroîtrait la puissance de A* à **A fait x ___**."
+    answer: "autant qu'il le peut"
+    alt: ["autant qu'il peut"]
+  - id: "sep-phys2-l3-p5"
+    sentence: "__Le nom de cette manière d'expliquer__, où un état à atteindre est la raison de la conduite : une **téléologie ___**."
+    answer: "explicative"
+    alt: []
+  - id: "sep-phys2-l3-p6"
+    sentence: "__Ce qui joue le rôle de fin dans la lecture téléologique du *conatus*__ : **l'accroissement de ___**."
+    answer: "la puissance"
+    alt: ["puissance"]
+  - id: "sep-phys2-l3-p7"
+    sentence: "__La partie de l'*Éthique* où apparaît le *conatus*__, bien après l'exposé de la nature étendue : la partie **___**."
+    answer: "III"
+    alt: ["3", "troisième"]
+  - id: "sep-phys2-l3-p8"
+    sentence: "__La proposition dont l'usage suggère que la causalité finie est la seule manière dont les modes sont déterminés__ : *Éthique*, II, proposition **___**."
+    answer: "9"
+    alt: ["neuf"]
+  - id: "sep-phys2-l3-p9"
+    sentence: "*Éthique*, II, proposition 9 : « L'idée d'une chose singulière existant en acte a pour cause Dieu ___, mais en tant qu'on le considère comme affecté de l'idée d'une autre chose singulière existant en acte »."
+    answer: "non en tant qu'il est infini"
+    alt: []
+    citation: true
+  - id: "sep-phys2-l3-p10"
+    sentence: "*Éthique*, II, proposition 9 : l'idée d'une chose singulière a pour cause Dieu « en tant qu'on le considère comme affecté ___ »."
+    answer: "de l'idée d'une autre chose singulière existant en acte"
+    alt: []
+    citation: true
+  - id: "sep-phys2-l3-p11"
+    sentence: "__Ce à quoi la causalité finie ne semble laisser aucune place__ : **une action des corps ___**."
+    answer: "de leur propre chef"
+    alt: ["par eux-mêmes"]
+  - id: "sep-phys2-l3-p12"
+    sentence: "__Ce que Spinoza a fait du *conatus* dans l'*Éthique*__ : **une pièce ___**."
+    answer: "centrale"
+    alt: []
+  - id: "sep-phys2-l3-p13"
+    sentence: "__Ce que la proposition 6 de la partie III a beaucoup fait__ : **embarrasser les ___**."
+    answer: "interprètes"
+    alt: ["commentateurs"]
+  - id: "sep-phys2-l3-p14"
+    sentence: "__Ce que nous nous efforçons d'obtenir, selon la psychologie de l'*Éthique*__ : **ce qui accroît ___**."
+    answer: "notre puissance"
+    alt: []
+  - id: "sep-phys2-l3-p15"
+    sentence: "__Ce que nous nous efforçons d'écarter__ : **ce qui ___**."
+    answer: "la diminue"
+    alt: ["diminue notre puissance"]
+  - id: "sep-phys2-l3-p16"
+    sentence: "__Comment est traité, dans la téléologie explicative, l'accroissement de la puissance__ : comme **une ___** vers laquelle tend l'activité de la chose."
+    answer: "fin"
+    alt: []
+  - id: "sep-phys2-l3-p17"
+    sentence: "__Ce que devient alors la fin, pour la conduite de la chose__ : **une ___ de sa conduite**."
+    answer: "raison"
+    alt: ["explication"]
+  - id: "sep-phys2-l3-p18"
+    sentence: "__Quand vient le *conatus* par rapport à l'exposé de la nature étendue__ : **bien ___**."
+    answer: "après"
+    alt: []
+  - id: "sep-phys2-l3-p19"
+    sentence: "__Ce que nie la proposition 28 de la partie I__ : qu'une chose singulière soit déterminée à exister ou à agir **sinon par ___**."
+    answer: "une cause finie antérieure"
+    alt: ["une autre cause finie"]
+  - id: "sep-phys2-l3-p20"
+    sentence: "__Ce que l'usage de I, 28 dans II, 9 suggère qu'elle énonce__ : non seulement une condition nécessaire, mais **la ___** dont les modes finis sont déterminés."
+    answer: "seule manière"
+    alt: []
+  - id: "sep-phys2-l3-p21"
+    sentence: "__Ce que Spinoza nie expressément de la nature__ : qu'elle soit **un système de ___**."
+    answer: "fins"
+    alt: []
+  - id: "sep-phys2-l3-p22"
+    sentence: "__Ce que fait la doctrine des causes finales, selon l'appendice de la partie I__ : elle **renverse ___**."
+    answer: "la Nature"
+    alt: ["totalement la Nature"]
+- id: "sep-phys2-l4"
+  title: "Ce que la nature du corps ajoute"
+  notes: |-
+    **La proposition 28 de la partie I ne peut pourtant pas vouloir dire que tout vient du dehors. Le problème, pour la physique, devient alors : {amber}__**pourquoi la constitution propre d'un corps contribue-t-elle à ce qu'il subit ?**__{/amber}**
+
+    **La nature du corps affecté compte.** Il serait téméraire de lire la proposition 28 comme si les pouvoirs causaux d'un corps devaient tout aux causes extrinsèques et rien à sa nature. Spinoza dit : {teal}« Toutes les manières dont un corps est affecté par un autre,{/teal} {teal}suivent de la nature du corps affecté et en même temps de celle du corps qui l'affecte »{/teal}, {teal}« en sorte qu'un seul et même corps est mû de différentes manières{/teal} en raison de la diversité des corps qui le meuvent, et qu'en retour {teal}différents corps sont mus de différentes manières par un seul et même corps. »{/teal} (*Éthique*, II, axiome 1 après le lemme III). C'est la clef de l'{violet}imagination{/violet} corporelle et du {violet}premier genre de connaissance{/violet} (II, 17 à 41).
+
+    **Mais pourquoi ?** Que la nature du corps affecté compte n'a rien d'étonnant ; encore faut-il en donner la raison. C'est la question qu'il fallait résoudre pour fonder le principe du moindre changement, et par lui {amber}toutes les lois du choc{/amber}. L'idée, commune à la lecture téléologique du *conatus* et à la lecture active de l'inertie, qu'{coral}il est dans la nature des corps de s'efforcer par leur propre puissance{/coral}, y aiderait. Mais il faudrait qu'elle soit {pink}libre de toute finalité illégitime{/pink}.
+
+    **La lecture de Carriero.** {sky}Carriero{/sky} (2017) propose une lecture non téléologique du *conatus* : il exprime l'idée qu'{green}il appartient à l'individualité finie des individus de maximiser leur être{/green}. « Les constructions dynamiques tendent en effet à maximiser leur être. Mais ce n'est pas que leur réalité soit leur fin ou leur bien : c'est un effet de leur stabilité d'individus réels dans le plein. » [Dynamic constructions do tend to maximize their being. But this is not because their reality is their end or good; it is an artifact of their stability as real individuals in the plenum.]
+
+    **La question recule d'un pas.** {amber}__**D'où vient cette stabilité ?**__{/amber} Il faut examiner de plus près ce qu'est, pour Spinoza, un corps individuel.
+
+    ! Chez Carriero, maximiser son être {red}n'est pas une fin{/red} : c'est {green}un effet de la stabilité{/green} de l'individu.
+  points:
+  - id: "sep-phys2-l4-p1"
+    sentence: "__La lecture de la proposition 28 de la partie I qu'il serait téméraire d'adopter__ : les pouvoirs causaux d'un corps devraient tout aux causes extrinsèques et **rien à ___**."
+    answer: "sa nature"
+    alt: ["sa nature propre"]
+  - id: "sep-phys2-l4-p2"
+    sentence: "*Éthique*, II, axiome 1 après le lemme III : « Toutes les manières dont un corps est affecté par un autre, suivent ___ »."
+    answer: "de la nature du corps affecté et en même temps de celle du corps qui l'affecte"
+    alt: []
+    citation: true
+  - id: "sep-phys2-l4-p3"
+    sentence: "*Éthique*, II, axiome 1 après le lemme III : « en sorte qu'un seul et même corps est mû ___ en raison de la diversité des corps qui le meuvent »."
+    answer: "de différentes manières"
+    alt: []
+    citation: true
+  - id: "sep-phys2-l4-p4"
+    sentence: "*Éthique*, II, axiome 1 après le lemme III : « et qu'en retour ___ par un seul et même corps »."
+    answer: "différents corps sont mus de différentes manières"
+    alt: []
+    citation: true
+  - id: "sep-phys2-l4-p5"
+    sentence: "« Toutes les manières dont un corps est affecté par un autre, suivent de la nature du corps affecté et en même temps de celle du corps qui l'affecte. » (*Éthique*, II, ___)"
+    answer: "axiome 1 après le lemme III"
+    alt: ["axiome 1 après le lemme 3", "axiome 1"]
+    citation: true
+  - id: "sep-phys2-l4-p6"
+    sentence: "__Ce dont l'axiome 1 après le lemme III est la clef, dans la partie II__ : l'imagination corporelle et **le premier ___**."
+    answer: "genre de connaissance"
+    alt: []
+  - id: "sep-phys2-l4-p7"
+    sentence: "__Ce qu'il faut expliquer pour fonder le moindre changement, et par lui toutes les lois du choc__ : **pourquoi la nature d'un corps ___**."
+    answer: "contribue à ce qu'il subit"
+    alt: ["contribue à la manière dont il est affecté"]
+  - id: "sep-phys2-l4-p8"
+    sentence: "__L'idée commune à la lecture téléologique du *conatus* et à la lecture active de l'inertie__ : il est dans la nature des corps **de s'efforcer par ___**."
+    answer: "leur propre puissance"
+    alt: []
+  - id: "sep-phys2-l4-p9"
+    sentence: "__La condition pour que cette idée soit spinoziste__ : qu'elle soit **libre de toute ___ illégitime**."
+    answer: "finalité"
+    alt: ["téléologie"]
+  - id: "sep-phys2-l4-p10"
+    sentence: "__Le commentateur qui propose une lecture non téléologique du *conatus* (2017)__ : **___**."
+    answer: "Carriero"
+    alt: []
+  - id: "sep-phys2-l4-p11"
+    sentence: "__Ce qu'exprime le *conatus* selon Carriero__ : il appartient à l'individualité finie des individus **de ___**."
+    answer: "maximiser leur être"
+    alt: []
+  - id: "sep-phys2-l4-p12"
+    sentence: "__Pourquoi, selon Carriero, les constructions dynamiques maximisent leur être__ : non que leur réalité soit leur fin, mais par un effet de **leur ___ d'individus réels dans le plein**."
+    answer: "stabilité"
+    alt: []
+  - id: "sep-phys2-l4-p13"
+    sentence: "__La question qui reste après Carriero__ : **d'où vient ___** des individus ?"
+    answer: "cette stabilité"
+    alt: ["la stabilité"]
+  - id: "sep-phys2-l4-p14"
+    sentence: "__Ce que la proposition 28 de la partie I ne peut pas vouloir dire__ : que **tout vient ___**."
+    answer: "du dehors"
+    alt: []
+  - id: "sep-phys2-l4-p15"
+    sentence: "__La question qui en sort pour la physique__ : pourquoi **la constitution propre** d'un corps **contribue-t-elle à ___** ?"
+    answer: "ce qu'il subit"
+    alt: []
+  - id: "sep-phys2-l4-p16"
+    sentence: "__Ce que montre, selon l'axiome 1 après le lemme III, la diversité des corps qui meuvent un même corps__ : il est **mû de ___**."
+    answer: "différentes manières"
+    alt: []
+  - id: "sep-phys2-l4-p17"
+    sentence: "__Ce que n'a rien d'étonnant__ : que **la nature du corps affecté ___**."
+    answer: "compte"
+    alt: []
+  - id: "sep-phys2-l4-p18"
+    sentence: "__Ce qu'il faut pourtant donner de ce fait__ : **la ___**."
+    answer: "raison"
+    alt: []
+  - id: "sep-phys2-l4-p19"
+    sentence: "__Les deux lectures qui partagent l'idée d'un effort propre des corps__ : la lecture **téléologique** du *conatus* et la lecture **active de ___**."
+    answer: "l'inertie"
+    alt: []
+  - id: "sep-phys2-l4-p20"
+    sentence: "__La date de la lecture non téléologique du *conatus* par Carriero__ : **___**."
+    answer: "2017"
+    alt: []
+  - id: "sep-phys2-l4-p21"
+    sentence: "__Ce que n'est pas, selon Carriero, la réalité des constructions dynamiques__ : **leur fin ou ___**."
+    answer: "leur bien"
+    alt: []
+  - id: "sep-phys2-l4-p22"
+    sentence: "__Où les individus réels ont leur stabilité, selon Carriero__ : **dans le ___**."
+    answer: "plein"
+    alt: []
+  - id: "sep-phys2-l4-p23"
+    sentence: "__Ce qu'il faut examiner de plus près, pour savoir d'où vient la stabilité__ : ce qu'est, pour Spinoza, **un corps ___**."
+    answer: "individuel"
+    alt: []
+- id: "sep-phys2-l5"
+  title: "Des corps qui ne sont pas des substances"
+  notes: |-
+    **Pour savoir d'où vient la stabilité des corps, il faut savoir ce qu'est un corps. Comme Descartes, Spinoza en fait une {violet}chose étendue{/violet} ; contre lui, il refuse d'en faire une substance. Reste à savoir {amber}ce qu'il retire exactement aux corps en les « rétrogradant » au rang de modes{/amber}.**
+
+    **Pourquoi les corps ne sont pas des substances.** {sky}Descartes{/sky} définit officiellement la substance par l'{amber}indépendance{/amber} : ce qui n'a besoin d'aucune autre chose pour exister. Seul Dieu y satisfait ; Descartes admet donc aussi des {pink}substances finies{/pink}, âmes et corps, qui ne dépendent que de Dieu : substances en un sens seulement {pink}équivoque{/pink}. Spinoza refuse ce compromis : l'indépendance est la condition sans laquelle il n'y a pas de substance, et {coral}rien n'est indépendant qui ne soit cause de soi, dont l'existence ne soit de son essence{/coral}. Rien de fini et de créé n'est donc substance. Et puisque {teal}« Tout ce qui est,{/teal} {teal}est ou bien en soi, ou bien en autre chose »{/teal} (*Éthique*, I, axiome 1), les corps sont {green}en la substance{/green} : d'une certaine manière, des traits de la substance unique.
+
+    **Deux sens de la substance.**
+
+    | Sens de « substance » | Ce qu'il veut dire |
+    | indépendance | n'avoir besoin de rien d'autre pour exister |
+    | sujet ultime | ce dont on dit des choses, et qui ne se dit de rien |
+
+    Les corps ne sont pas des substances au premier sens : Spinoza le veut. {amber}__**Leur refuse-t-il aussi d'être des sujets ultimes de prédication ?**__{/amber} Le corps est-il, au fond, une manière d'être de la substance, {amber}« adjectif »{/amber} de la substance ? Ou se tient-il du côté du sujet, porteur de propriétés sans être lui-même la propriété de rien ?
+
+    **Deux lectures.**
+    - la {violet}lecture adjective{/violet} ({sky}Bennett{/sky}, 1984) : Spinoza appelle les corps des {blue}*modus*{/blue}, et le mot désigne d'ordinaire une manière d'être, un trait d'une chose ; chez Descartes, il veut dire à la fois cela et un être dépendant ;
+    - la {violet}lecture subjective{/violet} ({sky}Curley{/sky}, 1988) : Spinoza ne cesse d'appeler les corps des {amber}individus{/amber} et des {amber}choses{/amber}.
+
+    **L'enjeu pour la physique.** Si les corps sont des manières d'être de la substance, {coral}les corps ordinaires doivent naître d'une variation plus fondamentale de qualité dans les régions de l'étendue, et s'y réduire{/coral}. La physique de Spinoza annoncerait alors celle d'aujourd'hui, où la nature est un {violet}champ{/violet} de forces graduées, les corps n'étant que des concentrations locales de certaines de ces forces, dont les effets nous font dire qu'il y a là un corps. La lecture adjective doit en revanche dire {pink}comment des individus, des choses, peuvent se dire d'autres choses{/pink}. Et l'une et l'autre bute sur la même difficulté : comment les corps {amber}se distinguent-ils, et restent-ils les mêmes à travers le changement{/amber} ?
+
+    ! « Mode » {red}ne veut pas dire seulement propriété{/red} : chez Descartes déjà, le mot désigne aussi {green}un être dépendant{/green}.
+  points:
+  - id: "sep-phys2-l5-p1"
+    sentence: "__Ce par quoi Descartes définit officiellement la substance__ : **l'___**."
+    answer: "indépendance"
+    alt: []
+  - id: "sep-phys2-l5-p2"
+    sentence: "__Les substances que Descartes admet en un sens équivoque__ : les substances **___**, âmes et corps, qui ne dépendent que de Dieu."
+    answer: "finies"
+    alt: ["créées"]
+  - id: "sep-phys2-l5-p3"
+    sentence: "__Pourquoi, selon Spinoza, rien de fini n'est substance__ : rien n'est indépendant qui ne soit **___**."
+    answer: "cause de soi"
+    alt: []
+  - id: "sep-phys2-l5-p4"
+    sentence: "*Éthique*, I, axiome 1 : « Tout ce qui est, est ___. »"
+    answer: "ou bien en soi, ou bien en autre chose"
+    alt: []
+    citation: true
+  - id: "sep-phys2-l5-p5"
+    sentence: "« Tout ce qui est, est ou bien en soi, ou bien en autre chose. » (*Éthique*, I, ___)"
+    answer: "axiome 1"
+    alt: ["1"]
+    citation: true
+  - id: "sep-phys2-l5-p6"
+    sentence: "__Le second sens traditionnel de la substance__, outre l'indépendance : le **sujet ultime de ___**."
+    answer: "prédication"
+    alt: []
+  - id: "sep-phys2-l5-p7"
+    sentence: "__La lecture qui fait des corps des manières d'être de la substance__ : la **lecture ___**."
+    answer: "adjective"
+    alt: ["adjectivale"]
+  - id: "sep-phys2-l5-p8"
+    sentence: "__Le défenseur de la lecture adjective (1984)__ : **___**."
+    answer: "Bennett"
+    alt: []
+  - id: "sep-phys2-l5-p9"
+    sentence: "__L'argument de la lecture adjective__ : Spinoza appelle les corps des ***___***, mot qui désigne d'ordinaire une manière d'être."
+    answer: "modus"
+    alt: ["modes"]
+  - id: "sep-phys2-l5-p10"
+    sentence: "__Le défenseur de la lecture qui fait des corps des sujets ultimes (1988)__ : **___**."
+    answer: "Curley"
+    alt: []
+  - id: "sep-phys2-l5-p11"
+    sentence: "__L'argument de la lecture subjective__ : Spinoza ne cesse d'appeler les corps des **individus** et des **___**."
+    answer: "choses"
+    alt: []
+  - id: "sep-phys2-l5-p12"
+    sentence: "__Ce que doivent être les corps si la lecture adjective est vraie__ : le produit d'une **variation de qualité dans les ___**."
+    answer: "régions de l'étendue"
+    alt: []
+  - id: "sep-phys2-l5-p13"
+    sentence: "__La conception moderne que la lecture adjective ferait annoncer à Spinoza__ : la nature comme **___ de forces**."
+    answer: "champ"
+    alt: []
+  - id: "sep-phys2-l5-p14"
+    sentence: "__La difficulté propre à la lecture adjective__ : dire comment **des individus peuvent ___**."
+    answer: "se dire d'autres choses"
+    alt: ["se dire d'autres individus"]
+  - id: "sep-phys2-l5-p15"
+    sentence: "__La difficulté commune aux deux lectures__ : comment les corps **se distinguent**, et **restent les mêmes à travers ___**."
+    answer: "le changement"
+    alt: []
+  - id: "sep-phys2-l5-p16"
+    sentence: "__Ce que Spinoza fait des corps, comme Descartes__ : des **choses ___**."
+    answer: "étendues"
+    alt: []
+  - id: "sep-phys2-l5-p17"
+    sentence: "__Ce que Spinoza refuse d'en faire, contre Descartes__ : **des ___**."
+    answer: "substances"
+    alt: []
+  - id: "sep-phys2-l5-p18"
+    sentence: "__Le seul être qui satisfait la définition cartésienne de la substance__ : **___**."
+    answer: "Dieu"
+    alt: []
+  - id: "sep-phys2-l5-p19"
+    sentence: "__Ce dont dépendent seulement les substances finies de Descartes__ : **de ___**."
+    answer: "Dieu"
+    alt: []
+  - id: "sep-phys2-l5-p20"
+    sentence: "__Ce qu'est l'indépendance, pour Spinoza__ : la condition **sans laquelle il n'y a pas de ___**."
+    answer: "substance"
+    alt: []
+  - id: "sep-phys2-l5-p21"
+    sentence: "__Ce qui est indépendant, selon Spinoza__ : ce dont **l'existence est de ___**."
+    answer: "son essence"
+    alt: []
+  - id: "sep-phys2-l5-p22"
+    sentence: "__Ce que ne peut être, pour Spinoza, rien de fini et de créé__ : **___**."
+    answer: "substance"
+    alt: ["une substance"]
+  - id: "sep-phys2-l5-p23"
+    sentence: "__Où sont les corps, d'après l'axiome 1 de la partie I__ : **en ___**."
+    answer: "la substance"
+    alt: []
+  - id: "sep-phys2-l5-p24"
+    sentence: "__Le mot par lequel on dit que Spinoza fait descendre les corps au rang de modes__ : il les « **___** »."
+    answer: "rétrograde"
+    alt: ["rétrogradant"]
+  - id: "sep-phys2-l5-p25"
+    sentence: "__Ce que veut dire, chez Descartes, le mot de mode, outre une manière d'être__ : **un être ___**."
+    answer: "dépendant"
+    alt: []
+  - id: "sep-phys2-l5-p26"
+    sentence: "__Ce que seraient les corps ordinaires dans la lecture par le champ__ : des **concentrations ___** de certaines forces."
+    answer: "locales"
+    alt: []
+  - id: "sep-phys2-l5-p27"
+    sentence: "__Ce qui nous fait dire qu'il y a là un corps, dans la lecture par le champ__ : **les ___** de ces concentrations de forces."
+    answer: "effets"
+    alt: []

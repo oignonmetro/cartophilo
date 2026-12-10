@@ -103,7 +103,9 @@ l'épreuve :
     depuis le 2026-12-10, le groupe « Spinoza : le nécessaire et le possible », `sep-modal1` à
     `sep-modal4`, tiré de l'article de Newlands « Spinoza's Modal Metaphysics » avec `cours-sep`,
     réuni à « Spinoza : l'Éthique » sous le grand groupe « Spinoza », citations de l'*Éthique*
-    dans la traduction Appuhn)
+    dans la traduction Appuhn ; puis, le même jour, « Spinoza : la physique », `sep-phys1` à
+    `sep-phys4`, tiré de l'article de Manning « Spinoza's Physical Theory », dans le même grand
+    groupe)
   - L'esthétique
   - La politique (dont, depuis le 2026-12-03, le groupe « Locke : la philosophie politique »,
     `sep-locke1` à `sep-locke5`, tiré de l'article de Tuckness dans la SEP et écrit avec
