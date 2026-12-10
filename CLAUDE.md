@@ -99,7 +99,11 @@ l'épreuve :
   - La morale
   - La métaphysique (dont, depuis le 2026-12-02, le groupe « La métaphysique d'Aristote (SEP) »,
     `sep-meta1` à `sep-meta4`, tiré de l'article de Reeve et écrit avec `cours-sep`, citations de la
-    *Métaphysique* dans la traduction GF de Duminil et Jaulin, et l'unité-texte `lambda6`)
+    *Métaphysique* dans la traduction GF de Duminil et Jaulin, et l'unité-texte `lambda6` ; et,
+    depuis le 2026-12-10, le groupe « Spinoza : le nécessaire et le possible », `sep-modal1` à
+    `sep-modal4`, tiré de l'article de Newlands « Spinoza's Modal Metaphysics » avec `cours-sep`,
+    réuni à « Spinoza : l'Éthique » sous le grand groupe « Spinoza », citations de l'*Éthique*
+    dans la traduction Appuhn)
   - L'esthétique
   - La politique (dont, depuis le 2026-12-03, le groupe « Locke : la philosophie politique »,
     `sep-locke1` à `sep-locke5`, tiré de l'article de Tuckness dans la SEP et écrit avec

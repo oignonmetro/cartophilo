@@ -1,0 +1,562 @@
+# Cours tiré de l'article « Spinoza's Modal Metaphysics » de la Stanford
+# Encyclopedia of Philosophy (Samuel Newlands ; première publication 2007,
+# révision substantielle du 6 juin 2023). Introduction et section 1.1
+# (Substances).
+#
+# Citations de Spinoza : Éthique, trad. Ch. Appuhn (GF), relevées dans le PDF
+# de l'utilisateur, au mot près, jamais retraduites de l'anglais de l'article ;
+# appels de note du PDF retirés, coupures de mots rétablies (« c'est-à-dire »).
+# Vocabulaire d'Appuhn partout : « envelopper » (involve), « affections »,
+# « être conçu par », « entendement » (intellect).
+#
+# Au-delà de l'article : Éthique, I, axiome 4 (la connaissance de l'effet
+# enveloppe celle de la cause), propositions 2, 3, 5 et 6 citées en entier, là
+# où l'article ne donne que leurs numéros. La lettre 75 (« principal
+# fondement ») et la formule de Leibniz sur l'harmonie restent en paraphrase ou
+# en latin : pas de traduction française vérifiée sous la main.
+
+id: sep-modal1
+title: "Le nécessitarisme et la substance"
+subtitle: "Raison suffisante, causalité, Dieu seule substance possible"
+icon: "infinity"
+color: "blue"
+group: "Spinoza : le nécessaire et le possible"
+lessons:
+- id: "sep-modal1-l1"
+  title: "Un seul monde possible ? La question du nécessitarisme"
+  notes: |-
+    **Spinoza n'admet que deux sortes de choses, {violet}les substances{/violet} et {violet}les modes{/violet}, et soutient que ni les unes ni les autres n'auraient pu être autres qu'elles ne sont : {coral}le monde actuel est le seul monde possible{/coral}.**
+
+    ? Nécessitarisme : la thèse que rien n'aurait pu être autrement, ni le nombre des choses, ni chacune d'elles, ni aucun de leurs caractères ; le monde actuel est le seul possible.
+
+    **L'inventaire est des plus courts.** {teal}« Rien n'est donné hors de l'entendement, sinon{/teal} {teal}les substances et leurs affections »{/teal} (*Éthique*, I, proposition 4, démonstration). Les deux termes sont définis l'un par l'autre :
+    - la {violet}substance{/violet} : {teal}« J'entends par substance ce qui est{/teal} {amber}{teal}en soi{/teal}{/amber} et est {amber}{teal}conçu par soi{/teal}{/amber} : c'est-à-dire {teal}ce dont le concept n'a pas besoin du concept d'une autre chose{/teal}, duquel il doive être formé. » (*Éthique*, I, définition 3) ;
+    - le {violet}mode{/violet} : {teal}« J'entends par mode les affections d'une substance{/teal}, autrement dit {teal}ce qui est{/teal} {amber}{teal}dans une autre chose{/teal}{/amber}, par le moyen de laquelle il est aussi {amber}{teal}conçu{/teal}{/amber}. » (*Éthique*, I, définition 5).
+
+    **Combien de chaque ?** {green}Une seule substance, Dieu{/green}, et {green}une infinité de modes{/green}. D'où la question qui commande tout le cours : {amber}__**aurait-il pu y avoir plus de substances, ou moins de modes ? ou d'autres que celles et ceux qui existent ?**__{/amber}
+
+    **Spinoza semble répondre non, partout.** {teal}« Les choses n'ont pu être produites par Dieu{/teal} {teal}d'aucune manière autre et dans aucun ordre autre{/teal}, que {teal}de la manière et dans l'ordre où elles ont été produites. »{/teal} (*Éthique*, I, proposition 33). Dans la {sky}lettre 75{/sky}, à Oldenburg, il présente cette nécessité de toutes choses comme le {amber}fondement principal{/amber} de sa doctrine.
+
+    **Rien de plus contraire au sens commun.** Le monde, croit-on, aurait pu aller un peu autrement : {yellow}les Alliés auraient pu perdre la Seconde Guerre mondiale{/yellow}, {yellow}une feuille tomber un millimètre plus à droite{/yellow}, {yellow}Leibniz avoir une sœur, ou ne jamais naître{/yellow}. Très peu de philosophes ont soutenu le nécessitarisme pour cette raison. Spinoza le savait : s'il le tient pour vrai, c'est qu'il a des raisons qu'il juge contraignantes. Ce sont elles qu'il faut reconstruire, dans l'ordre :
+    - d'abord la {amber}substance{/amber} : toute substance possible existe nécessairement, et Dieu est la seule possible ;
+    - puis les {amber}modes infinis{/amber}, qui suivent de Dieu et partagent sa nécessité ;
+    - enfin les {amber}modes finis{/amber}, les tables et les hommes, où le nécessitarisme fait débat ;
+    - et ce qu'est pour Spinoza la {amber}modalité{/amber} elle-même, qui permet peut-être de réconcilier les deux lectures.
+
+    ! Le nécessitarisme ne dit pas seulement que {pink}tout a une cause{/pink} : il dit que {green}rien n'aurait pu être autrement{/green}, la série entière des causes comprise.
+  points:
+  - id: "sep-modal1-l1-p1"
+    sentence: "__Selon le nécessitarisme que l'on prête à Spinoza__, le monde actuel est **le seul monde ___**."
+    answer: "possible"
+    alt: []
+  - id: "sep-modal1-l1-p2"
+    sentence: "__La thèse que rien n'aurait pu être autrement__, ni le nombre des choses, ni chacune d'elles, ni leurs caractères, s'appelle le **___**."
+    answer: "nécessitarisme"
+    alt: []
+  - id: "sep-modal1-l1-p3"
+    sentence: "__Spinoza n'admet que deux sortes de choses existantes__ : les **substances** et les **___**."
+    answer: "modes"
+    alt: ["affections"]
+  - id: "sep-modal1-l1-p4"
+    sentence: "*Éthique*, I, proposition 4, démonstration : « Rien n'est donné hors de l'entendement, sinon ___. »"
+    answer: "les substances et leurs affections"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l1-p5"
+    sentence: "« Rien n'est donné hors de l'entendement, sinon les substances et leurs affections. » (*Éthique*, I, ___)"
+    answer: "proposition 4, démonstration"
+    alt: ["proposition 4", "4"]
+    citation: true
+  - id: "sep-modal1-l1-p6"
+    sentence: "*Éthique*, I, définition 3 : « J'entends par **substance** ce qui est ___ : c'est-à-dire ce dont le concept n'a pas besoin du concept d'une autre chose, duquel il doive être formé. »"
+    answer: "en soi et est conçu par soi"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l1-p7"
+    sentence: "*Éthique*, I, définition 3 : « J'entends par **substance** ce qui est en soi et est conçu par soi : c'est-à-dire ce dont le concept n'a pas besoin ___, duquel il doive être formé. »"
+    answer: "du concept d'une autre chose"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l1-p8"
+    sentence: "« J'entends par substance ce qui est en soi et est conçu par soi : c'est-à-dire ce dont le concept n'a pas besoin du concept d'une autre chose, duquel il doive être formé. » (*Éthique*, I, ___)"
+    answer: "définition 3"
+    alt: ["déf. 3", "3"]
+    citation: true
+  - id: "sep-modal1-l1-p9"
+    sentence: "*Éthique*, I, définition 5 : « J'entends par **mode** les affections d'une substance, autrement dit ce qui est ___, par le moyen de laquelle il est aussi conçu. »"
+    answer: "dans une autre chose"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l1-p10"
+    sentence: "*Éthique*, I, définition 5 : « J'entends par **mode** les ___, autrement dit ce qui est dans une autre chose, par le moyen de laquelle il est aussi conçu. »"
+    answer: "affections d'une substance"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l1-p11"
+    sentence: "« J'entends par mode les affections d'une substance, autrement dit ce qui est dans une autre chose, par le moyen de laquelle il est aussi conçu. » (*Éthique*, I, ___)"
+    answer: "définition 5"
+    alt: ["déf. 5", "5"]
+    citation: true
+  - id: "sep-modal1-l1-p12"
+    sentence: "__Combien de choses de chaque sorte ?__ Il n'existe qu'**une seule ___**, Dieu, et une infinité de modes."
+    answer: "substance"
+    alt: []
+  - id: "sep-modal1-l1-p13"
+    sentence: "*Éthique*, I, proposition 33 : « Les choses n'ont pu être produites par Dieu ___, que de la manière et dans l'ordre où elles ont été produites. »"
+    answer: "d'aucune manière autre et dans aucun ordre autre"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l1-p14"
+    sentence: "*Éthique*, I, proposition 33 : « Les choses n'ont pu être produites par Dieu d'aucune manière autre et dans aucun ordre autre, que ___. »"
+    answer: "de la manière et dans l'ordre où elles ont été produites"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l1-p15"
+    sentence: "« Les choses n'ont pu être produites par Dieu d'aucune manière autre et dans aucun ordre autre, que de la manière et dans l'ordre où elles ont été produites. » (*Éthique*, I, ___)"
+    answer: "proposition 33"
+    alt: ["33"]
+    citation: true
+  - id: "sep-modal1-l1-p16"
+    sentence: "__Dans la lettre 75, à Oldenburg__, Spinoza présente la nécessité de toutes choses comme le **fondement ___** de sa doctrine."
+    answer: "principal"
+    alt: []
+  - id: "sep-modal1-l1-p17"
+    sentence: "__Le nécessitarisme ne dit pas seulement que tout a une cause__ : il dit que rien n'aurait pu être autrement, la **série entière des ___** comprise."
+    answer: "causes"
+    alt: []
+- id: "sep-modal1-l2"
+  title: "Raison suffisante et causalité"
+  notes: |-
+    **L'argument pour la nécessité des substances repose sur deux prémisses que Spinoza ne pose pas comme telles : le {violet}principe de raison suffisante{/violet}, et une conception de la causalité comme {coral}lien entre des concepts{/coral}. Elles commandent tout le reste du cours.**
+
+    ? Principe de raison suffisante : tout fait a une raison ; il n'y a pas de {violet}fait brut{/violet}, c'est-à-dire de fait qui serait ainsi sans que rien l'explique.
+
+    **Rien n'est sans raison, ni l'existence ni l'inexistence.** Qu'une chose existe sans raison serait inexplicable ; mais qu'une chose {amber}n'existe pas{/amber} sans raison le serait tout autant. {teal}« Pour toute chose{/teal} il doit y avoir {teal}une cause, ou raison assignable{/teal}, {teal}pourquoi elle existe{/teal} ou {teal}pourquoi elle n'existe pas{/teal}. Par exemple, si {yellow}{teal}un triangle{/teal}{/yellow} existe, il doit y avoir une raison ou cause pourquoi il existe ; s'il n'existe pas, il doit aussi y avoir une raison ou cause {teal}qui empêche qu'il n'existe ou ôte son existence. »{/teal} (*Éthique*, I, proposition 11, deuxième démonstration). Autrement dit, l'absence d'une chose n'est pas un état qui va de soi : elle demande une explication au même titre que sa présence.
+
+    **La cause est la raison.** Spinoza écrit « cause, ou raison » : donner la cause d'une chose suffit à en expliquer l'existence. Pour une substance, ce qui rend raison de son existence, ce sont donc ses causes.
+
+    **Mais qu'est-ce qui fait qu'une chose en cause une autre ?** Le principe vaut aussi pour les {amber}relations{/amber} entre les choses. Si x cause y, il faut une raison pour que x et y soient liés par une {green}dépendance causale{/green}, et non {pink}simplement l'un après l'autre{/pink}. Invoquer une autre cause (z qui fait que x cause y) ne répond pas : on redemanderait ce qui fait de ce rapport-là un rapport causal. Le principe exige donc une explication de la causalité elle-même : {coral}elle ne peut pas être une relation primitive{/coral}.
+
+    **La causalité est un enveloppement de concepts.** {teal}« J'entends par{/teal} {violet}cause de soi{/violet} {teal}ce dont l'essence enveloppe l'existence{/teal} ; autrement dit, {teal}ce dont la nature ne peut être conçue sinon comme existante. »{/teal} (*Éthique*, I, définition 1). Le « autrement dit » ({blue}*sive*{/blue}) n'ouvre pas une alternative : il donne {amber}une formulation plus complète{/amber} de ce qui précède, comme un « ou mieux ». Étendue à toute causalité, l'idée est que {coral}si x cause y, c'est en vertu d'un lien entre le concept de x et le concept de y{/coral}. L'axiome 4 le dit de la connaissance : {teal}« La connaissance de l'effet{/teal} {teal}dépend de la connaissance de la cause et l'enveloppe. »{/teal} Et l'axiome 5 en tire la contraposée : {teal}« Les choses qui n'ont rien de commun{/teal} l'une avec l'autre {teal}ne se peuvent non plus connaître l'une par l'autre{/teal} ; autrement dit, {teal}le concept de l'une n'enveloppe pas le concept de l'autre. »{/teal}
+
+    **D'où la force de la réponse.** Si les relations causales sont des relations entre concepts, et si {amber}concevoir une chose par une autre{/amber} est le modèle même de l'explication, alors {coral}donner les causes d'une chose, c'est l'expliquer exactement comme le principe de raison suffisante l'exige{/coral}.
+
+    ! « Raison suffisante » est le mot de {sky}Leibniz{/sky}, non de Spinoza : lui écrit {teal}« cause, ou raison »{/teal}.
+  points:
+  - id: "sep-modal1-l2-p1"
+    sentence: "__La nécessité des substances repose sur deux prémisses implicites__ : le principe de raison suffisante, et la causalité comprise comme un **lien entre des ___**."
+    answer: "concepts"
+    alt: []
+  - id: "sep-modal1-l2-p2"
+    sentence: "__Le principe de raison suffisante__ : tout fait a une raison, il n'y a pas de **faits ___**."
+    answer: "bruts"
+    alt: []
+  - id: "sep-modal1-l2-p3"
+    sentence: "__Le principe de raison suffisante vaut pour l'existence__, mais aussi pour l'**___** d'une chose."
+    answer: "inexistence"
+    alt: ["non-existence"]
+  - id: "sep-modal1-l2-p4"
+    sentence: "*Éthique*, I, proposition 11, deuxième démonstration : « Pour toute chose il doit y avoir ___, pourquoi elle existe ou pourquoi elle n'existe pas. »"
+    answer: "une cause, ou raison assignable"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l2-p5"
+    sentence: "*Éthique*, I, proposition 11, deuxième démonstration : « Pour toute chose il doit y avoir une cause, ou raison assignable, pourquoi elle existe ou ___. »"
+    answer: "pourquoi elle n'existe pas"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l2-p6"
+    sentence: "*Éthique*, I, proposition 11, deuxième démonstration : « Par exemple, si un triangle existe, il doit y avoir une raison ou cause pourquoi il existe ; s'il n'existe pas, il doit aussi y avoir une raison ou cause ___. »"
+    answer: "qui empêche qu'il n'existe ou ôte son existence"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l2-p7"
+    sentence: "« Pour toute chose il doit y avoir une cause, ou raison assignable, pourquoi elle existe ou pourquoi elle n'existe pas. » (*Éthique*, I, ___)"
+    answer: "proposition 11, deuxième démonstration"
+    alt: ["proposition 11", "11"]
+    citation: true
+  - id: "sep-modal1-l2-p8"
+    sentence: "__Spinoza écrit « cause, ou raison »__ : donner la cause d'une chose suffit à en **___** l'existence."
+    answer: "expliquer"
+    alt: []
+  - id: "sep-modal1-l2-p9"
+    sentence: "__Le principe de raison suffisante vaut aussi pour les relations__ : si x cause y, il faut expliquer pourquoi ils sont liés par une dépendance causale et ne se suivent pas **___**."
+    answer: "simplement"
+    alt: ["seulement"]
+  - id: "sep-modal1-l2-p10"
+    sentence: "__Invoquer une autre cause ne dit pas ce qu'est la causalité__ : si le principe de raison suffisante est vrai, la causalité ne peut pas être une relation **___**."
+    answer: "primitive"
+    alt: []
+  - id: "sep-modal1-l2-p11"
+    sentence: "*Éthique*, I, définition 1 : « J'entends par **cause de soi** ce dont l'essence ___ ; autrement dit, ce dont la nature ne peut être conçue sinon comme existante. »"
+    answer: "enveloppe l'existence"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l2-p12"
+    sentence: "*Éthique*, I, définition 1 : « J'entends par **cause de soi** ce dont l'essence enveloppe l'existence ; autrement dit, ce dont la nature ___. »"
+    answer: "ne peut être conçue sinon comme existante"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l2-p13"
+    sentence: "« J'entends par cause de soi ce dont l'essence enveloppe l'existence ; autrement dit, ce dont la nature ne peut être conçue sinon comme existante. » (*Éthique*, I, ___)"
+    answer: "définition 1"
+    alt: ["déf. 1", "1"]
+    citation: true
+  - id: "sep-modal1-l2-p14"
+    sentence: "__Le « autrement dit » de la définition de la cause de soi__ traduit le latin ***___***."
+    answer: "sive"
+    alt: []
+  - id: "sep-modal1-l2-p15"
+    sentence: "__Le *sive* de Spinoza n'ouvre pas une alternative__ : il donne une formulation **plus ___** de ce qui précède."
+    answer: "complète"
+    alt: []
+  - id: "sep-modal1-l2-p16"
+    sentence: "__Étendue à toute causalité, l'idée de Spinoza__ : si x cause y, c'est en vertu d'un lien entre le **___** de x et celui de y."
+    answer: "concept"
+    alt: []
+  - id: "sep-modal1-l2-p17"
+    sentence: "*Éthique*, I, axiome 4 : « La connaissance de l'effet ___. »"
+    answer: "dépend de la connaissance de la cause et l'enveloppe"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l2-p18"
+    sentence: "« La connaissance de l'effet dépend de la connaissance de la cause et l'enveloppe. » (*Éthique*, I, ___)"
+    answer: "axiome 4"
+    alt: ["4"]
+    citation: true
+  - id: "sep-modal1-l2-p19"
+    sentence: "*Éthique*, I, axiome 5 : « Les choses qui n'ont rien de commun l'une avec l'autre ne se peuvent non plus connaître l'une par l'autre ; autrement dit, ___. »"
+    answer: "le concept de l'une n'enveloppe pas le concept de l'autre"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l2-p20"
+    sentence: "« Les choses qui n'ont rien de commun l'une avec l'autre ne se peuvent non plus connaître l'une par l'autre [...]. » (*Éthique*, I, ___)"
+    answer: "axiome 5"
+    alt: ["5"]
+    citation: true
+  - id: "sep-modal1-l2-p21"
+    sentence: "__Pourquoi la cause explique-t-elle ?__ Si les relations causales sont des relations entre concepts, et si concevoir une chose par une autre est le modèle de l'**___**, donner la cause, c'est expliquer."
+    answer: "explication"
+    alt: []
+  - id: "sep-modal1-l2-p22"
+    sentence: "__« Raison suffisante » n'est pas le mot de Spinoza__ : il est de **___**."
+    answer: "Leibniz"
+    alt: []
+- id: "sep-modal1-l3"
+  title: "Toute substance possible existe nécessairement"
+  notes: |-
+    **Première étape de l'argument : {coral}toute substance possible existe nécessairement{/coral}. Une substance ou bien existe, et nécessairement, ou bien est impossible : {green}il n'y a pas de substance simplement possible{/green}.**
+
+    **Les substances sont isolées les unes des autres.** Spinoza le démontre en trois temps :
+    - {teal}« Deux substances ayant des attributs différents{/teal} {teal}n'ont rien de commun entre elles. »{/teal} (*Éthique*, I, proposition 2) ;
+    - {teal}« Si des choses n'ont rien de commun entre elles,{/teal} {teal}l'une d'elles ne peut être cause de l'autre. »{/teal} (proposition 3) ;
+    - et comme il ne peut y avoir deux substances de même attribut (proposition 5), {teal}« Une substance{/teal} {teal}ne peut pas être produite par une autre substance. »{/teal} (proposition 6).
+
+    L'isolement est d'abord {amber}conceptuel{/amber} : le concept de l'une n'enveloppe pas celui de l'autre. Il est donc aussi {amber}causal{/amber}, puisque la causalité n'est rien d'autre qu'un enveloppement de concepts.
+
+    **Une substance qui existe est donc cause de soi.** Il faut une raison à son existence ; aucune autre substance ne peut la fournir ; elle vient donc d'elle seule. {teal}« Il appartient à la nature d'une substance{/teal} {teal}d'exister. »{/teal} (proposition 7), car {teal}« elle sera donc{/teal} {violet}{teal}cause de soi{/teal}{/violet}, c'est-à-dire (Définition 1) que {teal}son essence enveloppe nécessairement l'existence »{/teal} (proposition 7, démonstration). Être cause de soi, c'est exister par son concept même : {coral}une telle chose ne peut pas ne pas exister{/coral}.
+
+    **Une substance qui n'existe pas est impossible.** Le raisonnement est symétrique. Son inexistence doit avoir une raison ; aucune autre substance ne peut la fournir ; elle doit donc tenir à son seul concept. Or qu'y a-t-il, dans un concept, qui empêche la chose d'exister ? {coral}Une contradiction{/coral}. Ainsi du {yellow}cercle carré{/yellow} : {teal}« La raison, par exemple, pour laquelle un cercle carré n'existe pas,{/teal} sa nature même l'indique, attendu qu'elle {teal}enveloppe une contradiction. »{/teal} (proposition 11, deuxième démonstration). Une substance qui n'existe pas n'existe pas pour la même raison que le cercle carré : elle est {red}impossible{/red}.
+
+    | Si une substance | Sa raison ne peut tenir qu'à | Donc elle |
+    | existe | son essence, qui enveloppe l'existence | existe nécessairement |
+    | n'existe pas | une contradiction dans son concept | est impossible |
+
+    **Elle ne peut pas non plus cesser d'exister.** Pour disparaître après avoir existé, une substance isolée devrait se détruire elle-même ; or {teal}« Nulle chose ne peut être détruite{/teal} {teal}sinon par une cause extérieure. »{/teal} (*Éthique*, III, proposition 4). Une substance n'a pas pu ne pas être, et ne pourra pas ne plus être.
+
+    ! La nécessité de la substance ne vient {red}d'aucune cause qui l'aurait produite{/red}, mais {green}de son concept, qui enveloppe l'existence{/green}.
+  points:
+  - id: "sep-modal1-l3-p1"
+    sentence: "__Première étape de l'argument de Spinoza__ : toute substance possible existe **___**."
+    answer: "nécessairement"
+    alt: []
+  - id: "sep-modal1-l3-p2"
+    sentence: "__Une substance ou bien existe nécessairement, ou bien est **___**__ : il n'y a pas de substance simplement possible."
+    answer: "impossible"
+    alt: []
+  - id: "sep-modal1-l3-p3"
+    sentence: "*Éthique*, I, proposition 2 : « Deux substances ayant des attributs différents ___. »"
+    answer: "n'ont rien de commun entre elles"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l3-p4"
+    sentence: "*Éthique*, I, proposition 3 : « Si des choses n'ont rien de commun entre elles, ___. »"
+    answer: "l'une d'elles ne peut être cause de l'autre"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l3-p5"
+    sentence: "*Éthique*, I, proposition 6 : « Une substance ne peut pas être ___. »"
+    answer: "produite par une autre substance"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l3-p6"
+    sentence: "« Une substance ne peut pas être produite par une autre substance. » (*Éthique*, I, ___)"
+    answer: "proposition 6"
+    alt: ["6"]
+    citation: true
+  - id: "sep-modal1-l3-p7"
+    sentence: "__L'isolement des substances est d'abord conceptuel__ ; il est donc aussi **___**, puisque la causalité n'est qu'un enveloppement de concepts."
+    answer: "causal"
+    alt: []
+  - id: "sep-modal1-l3-p8"
+    sentence: "*Éthique*, I, proposition 7 : « Il appartient à la nature d'une substance ___. »"
+    answer: "d'exister"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l3-p9"
+    sentence: "« Il appartient à la nature d'une substance d'exister. » (*Éthique*, I, ___)"
+    answer: "proposition 7"
+    alt: ["7"]
+    citation: true
+  - id: "sep-modal1-l3-p10"
+    sentence: "*Éthique*, I, proposition 7, démonstration : une substance ne pouvant être produite par autre chose, « elle sera donc ___, c'est-à-dire (Définition 1) que son essence enveloppe nécessairement l'existence »."
+    answer: "cause de soi"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l3-p11"
+    sentence: "*Éthique*, I, proposition 7, démonstration : « elle sera donc cause de soi, c'est-à-dire (Définition 1) que son essence ___ »."
+    answer: "enveloppe nécessairement l'existence"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l3-p12"
+    sentence: "__Pourquoi une substance qui n'existe pas est-elle impossible ?__ Son inexistence ne peut tenir qu'à son seul concept, et ce qui, dans un concept, empêche d'exister, c'est une **___**."
+    answer: "contradiction"
+    alt: []
+  - id: "sep-modal1-l3-p13"
+    sentence: "*Éthique*, I, proposition 11, deuxième démonstration : « La raison, par exemple, pour laquelle un ___ n'existe pas, sa nature même l'indique, attendu qu'elle enveloppe une contradiction. »"
+    answer: "cercle carré"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l3-p14"
+    sentence: "*Éthique*, I, proposition 11, deuxième démonstration : « La raison, par exemple, pour laquelle un cercle carré n'existe pas, sa nature même l'indique, attendu qu'elle ___. »"
+    answer: "enveloppe une contradiction"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l3-p15"
+    sentence: "*Éthique*, III, proposition 4 : « Nulle chose ne peut être détruite ___. »"
+    answer: "sinon par une cause extérieure"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l3-p16"
+    sentence: "« Nulle chose ne peut être détruite sinon par une cause extérieure. » (*Éthique*, ___)"
+    answer: "III, proposition 4"
+    alt: ["III, 4", "partie III, proposition 4"]
+    citation: true
+  - id: "sep-modal1-l3-p17"
+    sentence: "__Une substance ne peut pas cesser d'exister__ : isolée, elle devrait se **___** elle-même, ce que rien ne peut faire."
+    answer: "détruire"
+    alt: []
+  - id: "sep-modal1-l3-p18"
+    sentence: "__D'où vient la nécessité d'une substance ?__ D'aucune cause qui l'aurait produite, mais de son **___**, qui enveloppe l'existence."
+    answer: "concept"
+    alt: ["essence"]
+- id: "sep-modal1-l4"
+  title: "Dieu, seule substance possible"
+  notes: |-
+    **Seconde étape : {coral}Dieu est la seule substance possible{/coral}. L'argument est de type ontologique, et il repose encore sur la raison suffisante. Avec la première étape, il donne le nécessitarisme pour les substances : une seule substance possible, qui existe nécessairement.**
+
+    **Ce qu'est Dieu.** {teal}« J'entends par Dieu{/teal} {amber}{teal}un être absolument infini{/teal}{/amber}, c'est-à-dire {teal}une substance constituée par{/teal} {amber}{teal}une infinité d'attributs{/teal}{/amber} dont chacun {teal}exprime une essence éternelle et infinie. »{/teal} (*Éthique*, I, définition 6).
+
+    **L'argument, pas à pas** :
+    - __au moins une substance existe__ ;
+    - le concept de Dieu est celui de {amber}la substance la plus réelle, qui a le plus de puissance et la plus forte raison d'exister{/amber} (définition 6, propositions 9 et 11) ;
+    - __ce concept est cohérent__ (c'est supposé, non démontré) ;
+    - or il serait {red}inexplicable{/red} que le concept cohérent de la substance la plus réelle ne soit pas réalisé, alors que celui d'une substance moins puissante, et qui a moins de raison d'exister, l'est ;
+    - __rien n'est inexplicable__ : c'est le principe de raison suffisante ;
+    - {coral}donc Dieu existe{/coral}, et, par la première étape, {coral}nécessairement{/coral}.
+
+    **Spinoza le dit en éliminant toute raison de l'inexistence de Dieu.** Hors de Dieu, rien ne peut l'empêcher d'exister, faute de rien avoir de commun avec lui. {teal}« Puis donc que la raison ou cause qui ôterait l'existence divine{/teal} ne peut être donnée {teal}en dehors de la nature de Dieu{/teal}, elle devra nécessairement, si l'on veut qu'il n'existe pas, {teal}être contenue dans sa propre nature{/teal}, laquelle devrait alors {teal}envelopper une contradiction.{/teal} Or, {teal}il est absurde d'affirmer cela{/teal} d'un {teal}Être absolument infini et souverainement parfait »{/teal} (*Éthique*, I, proposition 11, deuxième démonstration).
+
+    **Une seule substance possible.** Si une autre substance existait, elle devrait s'expliquer par un attribut que Dieu possède déjà, puisqu'il les a tous ; il y aurait alors deux substances de même attribut, ce que la proposition 5 exclut : {teal}« Il ne peut y avoir dans la nature deux ou plusieurs substances{/teal} {teal}de même nature ou attribut. »{/teal} D'où la conclusion : {teal}« Nulle substance en dehors de Dieu{/teal} {teal}ne peut être donnée ni conçue. »{/teal} (*Éthique*, I, proposition 14). La formule réunit le {violet}monisme{/violet} de la substance (une seule) et son {violet}nécessitarisme{/violet} (elle ne pouvait pas ne pas être, et aucune autre ne pouvait être).
+
+    ! « Ni conçue » compte : une autre substance n'est pas seulement {pink}absente{/pink}, elle est {green}inconcevable{/green}, car la concevoir serait la concevoir existante.
+  points:
+  - id: "sep-modal1-l4-p1"
+    sentence: "__Seconde étape de l'argument de Spinoza__ : Dieu est la **seule substance ___**."
+    answer: "possible"
+    alt: []
+  - id: "sep-modal1-l4-p2"
+    sentence: "*Éthique*, I, définition 6 : « J'entends par Dieu ___, c'est-à-dire une substance constituée par une infinité d'attributs dont chacun exprime une essence éternelle et infinie. »"
+    answer: "un être absolument infini"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l4-p3"
+    sentence: "*Éthique*, I, définition 6 : « J'entends par Dieu un être absolument infini, c'est-à-dire une substance constituée par ___ dont chacun exprime une essence éternelle et infinie. »"
+    answer: "une infinité d'attributs"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l4-p4"
+    sentence: "*Éthique*, I, définition 6 : « J'entends par Dieu un être absolument infini, c'est-à-dire une substance constituée par une infinité d'attributs dont chacun ___. »"
+    answer: "exprime une essence éternelle et infinie"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l4-p5"
+    sentence: "« J'entends par Dieu un être absolument infini, c'est-à-dire une substance constituée par une infinité d'attributs dont chacun exprime une essence éternelle et infinie. » (*Éthique*, I, ___)"
+    answer: "définition 6"
+    alt: ["déf. 6", "6"]
+    citation: true
+  - id: "sep-modal1-l4-p6"
+    sentence: "__Le concept de Dieu__ est celui de la substance la plus réelle, qui a le plus de puissance et la plus forte **___**."
+    answer: "raison d'exister"
+    alt: []
+  - id: "sep-modal1-l4-p7"
+    sentence: "__L'argument suppose, sans le démontrer__, que le concept de Dieu est **___**."
+    answer: "cohérent"
+    alt: ["consistant", "non contradictoire"]
+  - id: "sep-modal1-l4-p8"
+    sentence: "__Pourquoi Dieu existe-t-il ?__ Il serait **___** que le concept cohérent de la substance la plus réelle ne soit pas réalisé, quand celui d'une substance moins puissante l'est."
+    answer: "inexplicable"
+    alt: []
+  - id: "sep-modal1-l4-p9"
+    sentence: "__Ce qui interdit qu'un fait soit inexplicable__, dans l'argument pour l'existence de Dieu, c'est le **principe de ___**."
+    answer: "raison suffisante"
+    alt: []
+  - id: "sep-modal1-l4-p10"
+    sentence: "*Éthique*, I, proposition 11, deuxième démonstration : « Puis donc que la raison ou cause qui ôterait l'existence divine ne peut être donnée en dehors de la nature de Dieu, elle devra nécessairement, si l'on veut qu'il n'existe pas, être contenue dans sa propre nature, laquelle devrait alors ___. »"
+    answer: "envelopper une contradiction"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l4-p11"
+    sentence: "*Éthique*, I, proposition 11, deuxième démonstration : « [...] laquelle devrait alors envelopper une contradiction. Or, il est absurde d'affirmer cela d'un ___. »"
+    answer: "Être absolument infini et souverainement parfait"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l4-p12"
+    sentence: "__Pourquoi rien hors de Dieu ne peut ôter son existence__ : une autre substance n'aurait **rien de ___** avec lui."
+    answer: "commun"
+    alt: []
+  - id: "sep-modal1-l4-p13"
+    sentence: "*Éthique*, I, proposition 5 : « Il ne peut y avoir dans la nature deux ou plusieurs substances ___. »"
+    answer: "de même nature ou attribut"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l4-p14"
+    sentence: "« Il ne peut y avoir dans la nature deux ou plusieurs substances de même nature ou attribut. » (*Éthique*, I, ___)"
+    answer: "proposition 5"
+    alt: ["5"]
+    citation: true
+  - id: "sep-modal1-l4-p15"
+    sentence: "__Pourquoi une autre substance que Dieu est-elle impossible ?__ Elle devrait s'expliquer par un **___** que Dieu possède déjà, et il y aurait deux substances de même attribut."
+    answer: "attribut"
+    alt: []
+  - id: "sep-modal1-l4-p16"
+    sentence: "*Éthique*, I, proposition 14 : « Nulle substance en dehors de Dieu ___. »"
+    answer: "ne peut être donnée ni conçue"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l4-p17"
+    sentence: "« Nulle substance en dehors de Dieu ne peut être donnée ni conçue. » (*Éthique*, I, ___)"
+    answer: "proposition 14"
+    alt: ["14"]
+    citation: true
+  - id: "sep-modal1-l4-p18"
+    sentence: "__La proposition 14 de la première partie__ réunit le **___** de la substance (une seule) et son nécessitarisme."
+    answer: "monisme"
+    alt: []
+  - id: "sep-modal1-l4-p19"
+    sentence: "__« Nulle substance en dehors de Dieu ne peut être [...] conçue »__ : la concevoir serait la concevoir **___**."
+    answer: "existante"
+    alt: []
+- id: "sep-modal1-l5"
+  title: "Le concept de Dieu est-il cohérent ?"
+  notes: |-
+    **Le maillon faible de l'argument est la prémisse que Spinoza justifie le moins : {amber}la cohérence du concept de Dieu{/amber}. Elle tombe sous l'objection de Leibniz, et Descartes y verrait même une contradiction. Spinoza peut répondre, si la perfection est {coral}l'unité d'une chose dans la diversité de ses expressions{/coral}.**
+
+    **L'objection de Leibniz.** Les preuves ontologiques d'avant lui, dit {sky}Leibniz{/sky}, ne prouvent qu'une vérité {violet}hypothétique{/violet} : {amber}si Dieu est possible{/amber}, il existe nécessairement. Celle de Spinoza n'échappe pas au reproche : elle affirme la nécessité de Dieu {red}sans avoir établi sa possibilité{/red}, c'est-à-dire la cohérence de son concept.
+
+    **Pire : Descartes jugerait ce concept contradictoire.** Spinoza pose, sans autre argument : {teal}« À proportion de la réalité ou de l'être{/teal} que possède chaque chose, {teal}un plus grand nombre d'attributs lui appartiennent. »{/teal} (*Éthique*, I, proposition 9), dont la démonstration tient en une ligne : {teal}« Cela est évident par la Définition 4. »{/teal} Or pour {sky}Descartes{/sky}, {pink}une substance n'a qu'un seul attribut principal{/pink} : la pensée ou l'étendue. Une substance qui aurait plusieurs attributs principaux serait un concept incohérent : la prémisse ne serait pas seulement injustifiée, elle serait fausse.
+
+    **Défense : les attributs ne s'excluent pas.** {teal}« Chacun des attributs d'une même substance{/teal} {teal}doit être conçu par soi. »{/teal} (*Éthique*, I, proposition 10). Chaque attribut est une manière entièrement close de concevoir la substance. Dès lors, {coral}si rien ne relie la pensée à l'étendue, qu'une substance pense ne peut pas expliquer qu'elle ne soit pas aussi étendue{/coral}. Faute de raison pour exclure un attribut, Spinoza les inclut tous en Dieu (lecture de {sky}Della Rocca{/sky}). Mais l'absence de raison d'exclure ne suffit pas : il faut encore {amber}une raison positive de les réunir{/amber} en une seule substance.
+
+    **La perfection comme unité dans la diversité.** La proposition 9 dit « {teal}chaque chose{/teal} » ({blue}*unaquaeque res*{/blue}) : {amber}plus une seule et même chose{/amber} peut être exprimée par {amber}un grand nombre d'attributs{/amber}, plus elle est parfaite, donc réelle ({teal}« Par réalité et par perfection, j'entends{/teal} {teal}la même chose »{/teal}, *Éthique*, II, définition 6), et plus elle a de raison d'exister. La perfection maximale de Dieu tient à ce que {coral}son identité soutient une infinité d'expressions sans commune mesure{/coral}, les attributs. C'est la perfection que {sky}Leibniz{/sky} appellera {violet}harmonie{/violet}, {blue}*diversitas identitate compensata*{/blue}, la diversité compensée par l'identité : en Dieu, Spinoza maintient à la fois {green}l'un et le multiple{/green} (lecture de {sky}Newlands{/sky}).
+
+    ! Que les attributs soient conçus par soi ne veut pas dire qu'ils fassent {red}plusieurs substances{/red} : ce sont {green}plusieurs expressions d'une seule{/green}.
+  points:
+  - id: "sep-modal1-l5-p1"
+    sentence: "__Le maillon faible de la preuve de Dieu chez Spinoza__ : la **___** du concept de Dieu, qu'il ne justifie guère."
+    answer: "cohérence"
+    alt: ["consistance", "possibilité"]
+  - id: "sep-modal1-l5-p2"
+    sentence: "__Selon Leibniz__, les preuves ontologiques de ses devanciers ne prouvent qu'une vérité **___** : si Dieu est possible, il existe nécessairement."
+    answer: "hypothétique"
+    alt: []
+  - id: "sep-modal1-l5-p3"
+    sentence: "__Selon Leibniz, les preuves ontologiques de ses devanciers ne prouvent qu'une vérité hypothétique__ : si Dieu est **___**, il existe nécessairement."
+    answer: "possible"
+    alt: []
+  - id: "sep-modal1-l5-p4"
+    sentence: "__Les preuves ontologiques d'avant lui__ affirment la nécessité de Dieu sans avoir établi sa possibilité : c'est l'objection de **___**."
+    answer: "Leibniz"
+    alt: []
+  - id: "sep-modal1-l5-p5"
+    sentence: "*Éthique*, I, proposition 9 : « À proportion de ___ que possède chaque chose, un plus grand nombre d'attributs lui appartiennent. »"
+    answer: "la réalité ou de l'être"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l5-p6"
+    sentence: "*Éthique*, I, proposition 9 : « À proportion de la réalité ou de l'être que possède chaque chose, ___. »"
+    answer: "un plus grand nombre d'attributs lui appartiennent"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l5-p7"
+    sentence: "« À proportion de la réalité ou de l'être que possède chaque chose, un plus grand nombre d'attributs lui appartiennent. » (*Éthique*, I, ___)"
+    answer: "proposition 9"
+    alt: ["9"]
+    citation: true
+  - id: "sep-modal1-l5-p8"
+    sentence: "__La démonstration de la proposition 9 de la première partie tient en une ligne__ : « Cela est évident par la ___. »"
+    answer: "Définition 4"
+    alt: ["définition 4"]
+    citation: true
+  - id: "sep-modal1-l5-p9"
+    sentence: "__Pour Descartes__, une substance n'a qu'un seul **attribut ___**, la pensée ou l'étendue."
+    answer: "principal"
+    alt: []
+  - id: "sep-modal1-l5-p10"
+    sentence: "__Une substance n'a qu'un seul attribut principal__ : pour l'auteur de cette thèse, une substance à plusieurs attributs principaux serait un concept incohérent. C'est **___**."
+    answer: "Descartes"
+    alt: []
+  - id: "sep-modal1-l5-p11"
+    sentence: "*Éthique*, I, proposition 10 : « Chacun des attributs d'une même substance ___. »"
+    answer: "doit être conçu par soi"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l5-p12"
+    sentence: "« Chacun des attributs d'une même substance doit être conçu par soi. » (*Éthique*, I, ___)"
+    answer: "proposition 10"
+    alt: ["10"]
+    citation: true
+  - id: "sep-modal1-l5-p13"
+    sentence: "__Les attributs ne s'excluent pas__ : si rien ne relie la pensée à l'étendue, qu'une substance pense ne peut pas expliquer qu'elle ne soit pas aussi **___**."
+    answer: "étendue"
+    alt: []
+  - id: "sep-modal1-l5-p14"
+    sentence: "__Faute de raison pour exclure un attribut, Spinoza les inclut tous en Dieu__ ; mais il lui faut encore une raison positive de les **___** en une seule substance."
+    answer: "réunir"
+    alt: []
+  - id: "sep-modal1-l5-p15"
+    sentence: "__La proposition 9 dit « chaque chose »__ : la perfection y tient à ce qu'**une seule et même chose** s'exprime en un grand nombre d'attributs, l'**___** dans la diversité."
+    answer: "unité"
+    alt: ["identité"]
+  - id: "sep-modal1-l5-p16"
+    sentence: "*Éthique*, II, définition 6 : « Par réalité et par perfection, j'entends ___. »"
+    answer: "la même chose"
+    alt: []
+    citation: true
+  - id: "sep-modal1-l5-p17"
+    sentence: "« Par réalité et par perfection, j'entends la même chose. » (*Éthique*, ___)"
+    answer: "II, définition 6"
+    alt: ["II, déf. 6", "partie II, définition 6"]
+    citation: true
+  - id: "sep-modal1-l5-p18"
+    sentence: "__Leibniz définit l'**harmonie** par une formule latine__ : *diversitas identitate ___*, la diversité compensée par l'identité."
+    answer: "compensata"
+    alt: []
+  - id: "sep-modal1-l5-p19"
+    sentence: "__La perfection que Leibniz appelle diversité compensée par l'identité__ porte le nom d'**___**."
+    answer: "harmonie"
+    alt: []
+  - id: "sep-modal1-l5-p20"
+    sentence: "__Les attributs sont conçus par soi__ sans faire plusieurs substances : ce sont plusieurs **___** d'une seule."
+    answer: "expressions"
+    alt: []

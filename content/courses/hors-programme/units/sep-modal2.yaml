@@ -1,0 +1,471 @@
+# Cours tiré de l'article « Spinoza's Modal Metaphysics » de la Stanford
+# Encyclopedia of Philosophy (Samuel Newlands, révision du 6 juin 2023).
+# Sections 1.2 (Modes), 1.2.1 (The Modality of Modes: An Overview) et 1.2.2
+# (Infinite modes).
+#
+# Citations de Spinoza : Éthique, trad. Ch. Appuhn (GF), relevées dans le PDF de
+# l'utilisateur, au mot près. Vocabulaire d'Appuhn : « affections », « suivre de
+# la nature d'un attribut de Dieu prise absolument », « en tant qu'il est affecté
+# d'une modification » (pour les modes infinis médiats), « entendement ».
+#
+# Au-delà de l'article : Éthique, I, proposition 25, corollaire, et proposition
+# 16, corollaire 1, cités en entier. La lettre 64 (à Schuller) est donnée par
+# ses exemples latins, faute de traduction française vérifiée.
+# Écarté : l'exemple de Bruce Springsteen (transfert de nécessité), l'argument
+# par les mondes possibles (Sophia), remplacé par sa version tirée de la raison
+# suffisante, que l'article donne aussi.
+
+id: sep-modal2
+title: "Les modes et la nécessité des modes infinis"
+subtitle: "Être en Dieu, plénitude, modes infinis, principe de transfert"
+icon: "infinity"
+color: "blue"
+group: "Spinoza : le nécessaire et le possible"
+lessons:
+- id: "sep-modal2-l1"
+  title: "Tout ce qui est, est en Dieu"
+  notes: |-
+    **Aussitôt la substance unique démontrée, Spinoza en tire que tout le reste est en elle. La question de la nécessité passe alors des substances aux {violet}modes{/violet}, et pour y répondre il faut d'abord savoir {amber}ce que veut dire, pour un mode, être « en » Dieu{/amber}.**
+
+    {teal}« Tout ce qui est,{/teal} {teal}est en Dieu{/teal} et {teal}rien ne peut sans Dieu être ni être conçu. »{/teal} (*Éthique*, I, proposition 15). Par la définition du mode, cela veut dire que {coral}tout ce qui existe hors de Dieu est un mode, une affection de Dieu{/coral} : cette table, cet homme.
+
+    **Le mode ressemble à une propriété.** {yellow}La forme ronde d'une pièce de monnaie{/yellow} est un mode de la pièce : une manière d'être particulière de cette pièce. Dire que le mode est {amber}« en »{/amber} la substance suggère qu'il y {violet}inhère{/violet}, comme une propriété est dans la chose, et qu'il {violet}se dit{/violet} d'elle comme d'un sujet : la rondeur est dans la pièce, et la pièce est ronde.
+
+    **D'où une objection qui semble ruiner la proposition 15 : une erreur de catégorie.** Comment {yellow}une table ou un homme{/yellow} seraient-ils des propriétés ? Comment {yellow}moi{/yellow} pourrais-je être dans autre chose, et que voudrait dire qu'une substance est « moi » au sens où elle est ronde ?
+
+    **L'objection présuppose ce qui est en question.** Elle suppose deux choses :
+    - (a) {pink}les tables et les hommes sont des substances{/pink} ;
+    - (b) {green}les substances ne sont pas dans d'autres substances, ni ne s'en disent{/green}.
+
+    Spinoza accorde (b), mais il vient de démontrer, contre (a), {coral}qu'il n'y a qu'une seule substance{/coral}. On ne peut pas lui accorder la proposition 14 puis exiger, en lisant la proposition 15, que les autres choses gardent tous les traits des substances. L'intuition qui résiste à ce que je sois un mode peut seulement donner une raison de réexaminer les preuves de la proposition 14.
+
+    ! L'objection de l'erreur de catégorie {red}ne réfute pas la proposition 15{/red} : elle {green}vise en réalité la proposition 14{/green}, l'unicité de la substance.
+  points:
+  - id: "sep-modal2-l1-p1"
+    sentence: "*Éthique*, I, proposition 15 : « Tout ce qui est, ___ et rien ne peut sans Dieu être ni être conçu. »"
+    answer: "est en Dieu"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l1-p2"
+    sentence: "*Éthique*, I, proposition 15 : « Tout ce qui est, est en Dieu et ___. »"
+    answer: "rien ne peut sans Dieu être ni être conçu"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l1-p3"
+    sentence: "« Tout ce qui est, est en Dieu et rien ne peut sans Dieu être ni être conçu. » (*Éthique*, I, ___)"
+    answer: "proposition 15"
+    alt: ["15"]
+    citation: true
+  - id: "sep-modal2-l1-p4"
+    sentence: "__Par la définition du mode, la proposition 15 de la première partie veut dire__ que tout ce qui existe hors de Dieu est un **___** de Dieu."
+    answer: "mode"
+    alt: ["affection"]
+  - id: "sep-modal2-l1-p5"
+    sentence: "__Le mode ressemble à une propriété__ : la **forme ronde** d'une ___ est un mode de celle-ci."
+    answer: "pièce de monnaie"
+    alt: ["pièce"]
+  - id: "sep-modal2-l1-p6"
+    sentence: "__Dire qu'un mode est « en » la substance__ suggère qu'il y **___**, comme une propriété est dans la chose."
+    answer: "inhère"
+    alt: []
+  - id: "sep-modal2-l1-p7"
+    sentence: "__Dire qu'un mode est « en » la substance__ suggère aussi qu'il se dit d'elle comme d'un **___**, ainsi la pièce est ronde."
+    answer: "sujet"
+    alt: []
+  - id: "sep-modal2-l1-p8"
+    sentence: "__Une table ou un homme seraient-ils des propriétés ?__ L'objection faite à la proposition 15 dénonce une **erreur de ___**."
+    answer: "catégorie"
+    alt: []
+  - id: "sep-modal2-l1-p9"
+    sentence: "__L'objection de l'erreur de catégorie suppose__ que les tables et les hommes sont des **___**."
+    answer: "substances"
+    alt: []
+  - id: "sep-modal2-l1-p10"
+    sentence: "__L'objection de l'erreur de catégorie suppose que les tables et les hommes sont des substances__, ce que Spinoza a réfuté par la **proposition ___** de la première partie."
+    answer: "14"
+    alt: ["quatorze"]
+  - id: "sep-modal2-l1-p11"
+    sentence: "__Ce que l'objection de l'erreur de catégorie vise en réalité__ : non la proposition 15, mais l'**___** de la substance."
+    answer: "unicité"
+    alt: ["unité"]
+  - id: "sep-modal2-l1-p12"
+    sentence: "__L'objection de l'erreur de catégorie suppose aussi__ que les substances ne sont pas dans d'autres substances, ce que Spinoza **___**."
+    answer: "accorde"
+    alt: []
+  - id: "sep-modal2-l1-p13"
+    sentence: "__On ne peut accorder à Spinoza la proposition 14 puis exiger__, en lisant la proposition 15, que les autres choses gardent les traits des **___**."
+    answer: "substances"
+    alt: []
+  - id: "sep-modal2-l1-p14"
+    sentence: "__Le mode ressemble à une propriété__ : la rondeur de la pièce est une **manière d'___** particulière de cette pièce."
+    answer: "être"
+    alt: []
+- id: "sep-modal2-l2"
+  title: "Trois lectures de l'« être en »"
+  notes: |-
+    **Les interprètes ont cherché à comprendre comment les choses ordinaires peuvent être des modes de Dieu sans nier le monisme. Trois lectures s'affrontent, et {coral}chacune donne une autre réponse à la question de la nécessité des modes{/coral}.**
+
+    | Lecture | Être en Dieu, c'est | Difficulté |
+    | {sky}Curley{/sky} (1969) | dépendre causalement de Dieu | une banalité au XVIIe siècle |
+    | {sky}Carriero{/sky} (1995) | inhérer sans se dire de Dieu | deux dépendances distinctes |
+    | {sky}Newlands{/sky} (2010) | être conçu par Dieu | contestée par Melamed, Laerke |
+
+    **Curley : l'inhérence n'est que la dépendance causale.** « Tout ce qui est, est en Dieu » voudrait seulement dire que {amber}tout dépend causalement de Dieu{/amber}. Mais {sky}Bennett{/sky}, {sky}Carriero{/sky} et {sky}Melamed{/sky} objectent que la thèse devient alors {red}tout à fait banale au XVIIe siècle{/red} : on ne voit plus pourquoi Spinoza aurait formulé son ontologie en termes de modes et d'inhérence, lui qui disposait des catégories de {violet}cause efficiente{/violet} et d'{violet}être dépendant{/violet}.
+
+    **Carriero : le mode est une propriété particulière.** Il garde le lien entre mode et propriété, mais comprend les modes comme des {violet}accidents particularisés{/violet}, ce qu'on appelle aujourd'hui des {violet}tropes{/violet} : {yellow}non pas la rondeur en général, mais la rondeur de cette pièce-ci{/yellow}. Les choses ordinaires sont des collections de tels tropes, qui {green}inhèrent{/green} en la substance {red}sans se dire d'elle{/red} : je suis en Dieu, mais Dieu n'est pas « moi ». {coral}Causalité et inhérence restent deux relations de dépendance distinctes{/coral}.
+
+    **Newlands : l'inhérence s'analyse par la conception.** Le mode a d'abord une fonction : {teal}« Les choses particulières ne sont rien si ce n'est{/teal} {teal}des affections des attributs de Dieu{/teal}, autrement dit des modes, par lesquels {teal}les attributs de Dieu sont exprimés{/teal} {teal}d'une manière certaine et déterminée. »{/teal} (*Éthique*, I, proposition 25, corollaire). Les modes sont des manières d'{amber}exprimer{/amber} ou de {amber}concevoir{/amber} la puissance de la substance. Or la définition de la substance dit : ce qui est [a] {amber}en soi{/amber} et [b] {amber}conçu par soi{/amber}, c'est-à-dire [c] {amber}ce dont le concept n'a pas besoin du concept d'une autre chose{/amber}. On peut lire [c] comme l'analyse de [a] et de [b] : {coral}une chose est en une autre parce qu'elle est conçue par elle{/coral}. L'inhérence n'est plus une relation primitive, ce que la raison suffisante interdirait : c'est, comme la causalité, un {violet}enveloppement de concepts{/violet}.
+
+    **La différence des lectures se mesure à leur fondement.** {sky}Curley{/sky} ramène l'inhérence à la {amber}causalité{/amber} ; {sky}Newlands{/sky} ramène l'inhérence et la causalité à {amber}l'enveloppement des concepts{/amber}. Selon la lecture adoptée, la nécessité des modes se comprendra autrement : pour rester neutre, on appellera désormais {violet}objets{/violet} tout ce qui existe hors de la substance.
+
+    ! Pour Carriero, être en Dieu n'est pas {red}être dit de Dieu{/red} : Dieu n'est pas ma propriété, {green}je suis une manière d'être en lui{/green}.
+  points:
+  - id: "sep-modal2-l2-p1"
+    sentence: "__Les trois lectures de l'« être en Dieu »__ donnent chacune une autre réponse à la question de la **___** des modes."
+    answer: "nécessité"
+    alt: []
+  - id: "sep-modal2-l2-p2"
+    sentence: "__Pour Curley__, être en Dieu, c'est seulement **dépendre ___** de Dieu."
+    answer: "causalement"
+    alt: []
+  - id: "sep-modal2-l2-p3"
+    sentence: "__L'inhérence n'est que la dépendance causale__ : cette lecture de la proposition 15 de la première partie est celle de **___** (1969)."
+    answer: "Curley"
+    alt: []
+  - id: "sep-modal2-l2-p4"
+    sentence: "__L'objection de Bennett, Carriero et Melamed à Curley__ : sa lecture rend la proposition 15 **tout à fait ___** au XVIIe siècle."
+    answer: "banale"
+    alt: []
+  - id: "sep-modal2-l2-p5"
+    sentence: "__Si l'inhérence n'était que causalité__, on ne verrait pas pourquoi Spinoza parle de modes, lui qui disposait de la catégorie de **cause ___**."
+    answer: "efficiente"
+    alt: []
+  - id: "sep-modal2-l2-p6"
+    sentence: "__Pour Carriero__, les modes sont des accidents particularisés, ce qu'on appelle aujourd'hui des **___**."
+    answer: "tropes"
+    alt: []
+  - id: "sep-modal2-l2-p7"
+    sentence: "__Les modes sont des tropes, qui inhèrent en Dieu sans se dire de lui__ : c'est la lecture de **___** (1995)."
+    answer: "Carriero"
+    alt: []
+  - id: "sep-modal2-l2-p8"
+    sentence: "__Pour Carriero, les tropes inhèrent en la substance__ **sans se ___ d'elle** : je suis en Dieu, mais Dieu n'est pas « moi »."
+    answer: "dire"
+    alt: []
+  - id: "sep-modal2-l2-p9"
+    sentence: "*Éthique*, I, proposition 25, corollaire : « Les choses particulières ne sont rien si ce n'est ___, autrement dit des modes, par lesquels les attributs de Dieu sont exprimés d'une manière certaine et déterminée. »"
+    answer: "des affections des attributs de Dieu"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l2-p10"
+    sentence: "*Éthique*, I, proposition 25, corollaire : « Les choses particulières ne sont rien si ce n'est des affections des attributs de Dieu, autrement dit des modes, par lesquels les attributs de Dieu sont exprimés ___. »"
+    answer: "d'une manière certaine et déterminée"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l2-p11"
+    sentence: "« Les choses particulières ne sont rien si ce n'est des affections des attributs de Dieu, autrement dit des modes [...]. » (*Éthique*, I, ___)"
+    answer: "proposition 25, corollaire"
+    alt: ["proposition 25", "25"]
+    citation: true
+  - id: "sep-modal2-l2-p12"
+    sentence: "__Lire la définition de la substance comme une analyse__ : une chose est **en** une autre parce qu'elle est **___** par elle."
+    answer: "conçue"
+    alt: []
+  - id: "sep-modal2-l2-p13"
+    sentence: "__L'inhérence comme la causalité s'analysent par l'enveloppement des concepts__ : c'est la lecture de **___**."
+    answer: "Newlands"
+    alt: []
+  - id: "sep-modal2-l2-p14"
+    sentence: "__Pourquoi analyser l'inhérence ?__ Une relation de dépendance **___** et inexpliquée contreviendrait au principe de raison suffisante."
+    answer: "primitive"
+    alt: []
+  - id: "sep-modal2-l2-p15"
+    sentence: "__Curley ramène l'inhérence à la causalité__ ; Newlands ramène l'inhérence et la causalité à l'**___** des concepts."
+    answer: "enveloppement"
+    alt: []
+  - id: "sep-modal2-l2-p16"
+    sentence: "__Pour Carriero, les choses ordinaires__ sont des **___** de tropes."
+    answer: "collections"
+    alt: []
+  - id: "sep-modal2-l2-p17"
+    sentence: "__Pour Carriero__, causalité et inhérence restent deux relations de dépendance **___**."
+    answer: "distinctes"
+    alt: []
+  - id: "sep-modal2-l2-p18"
+    sentence: "__Pour Newlands, les modes ont d'abord une fonction__ : **exprimer** ou concevoir la ___ de la substance."
+    answer: "puissance"
+    alt: []
+  - id: "sep-modal2-l2-p19"
+    sentence: "__La définition de la substance lue comme une analyse__ : « ce dont le concept n'a pas besoin du concept d'une autre chose » analyse à la fois l'être **en soi** et l'être **___**."
+    answer: "conçu par soi"
+    alt: []
+  - id: "sep-modal2-l2-p20"
+    sentence: "__Pour rester neutre entre les lectures de l'« être en »__, on appelle **___** tout ce qui existe hors de la substance."
+    answer: "objets"
+    alt: []
+- id: "sep-modal2-l3"
+  title: "Plénitude : tout ce qui peut être, est"
+  notes: |-
+    **Le nombre des modes est fixé : {coral}il en existe autant qu'il peut en exister ensemble{/coral}. Mais cela ne suffit pas au nécessitarisme : trois sortes de possibilités restent ouvertes, et c'est sur elles que portera toute la suite.**
+
+    {teal}« De la nécessité de la nature divine{/teal} doivent suivre {teal}en une infinité de modes une infinité de choses{/teal}, c'est-à-dire {teal}tout ce qui peut tomber sous un entendement infini. »{/teal} (*Éthique*, I, proposition 16). « Infini » y dit plus qu'« exhaustif », mais le dit aussi : combien d'objets existe-t-il ? {amber}Autant qu'il peut y en avoir ensemble{/amber}.
+
+    ? Principe de plénitude : existe le plus grand nombre d'objets non substantiels qui soient {violet}compossibles{/violet}, c'est-à-dire possibles ensemble.
+
+    **La raison suffisante y conduit.** Si le monde comptait moins d'objets qu'il ne peut en contenir, {red}des objets possibles en eux-mêmes n'existeraient pas sans aucune raison{/red} : ce serait un fait brut. De même, qu'est-ce qui expliquerait que Dieu réalise une collection maximale plus petite, quand une plus grande est possible ? Les choses, dit Spinoza, {teal}« ont été produites par Dieu{/teal} {teal}avec une souveraine perfection{/teal}, puisqu'elles ont suivi nécessairement {teal}d'une nature donnée qui est parfaite au plus haut point. »{/teal} (*Éthique*, I, proposition 33, scolie 2). {coral}Le nombre des objets existants est donc nécessairement fixé.{/coral}
+
+    **Ce n'est pas encore le nécessitarisme.** Le monde plein pourrait encore être contingent de trois façons. Soit, pour l'image, {yellow}une penderie aussi pleine qu'elle peut l'être{/yellow}, dont le nombre de chemises ne peut changer :
+
+    | Possibilité restante | Ce qui serait autre | Dans la penderie |
+    | Première | toute la collection | d'autres chemises, en même nombre |
+    | Deuxième | une partie de la collection | une chemise bleue au lieu de l'écossaise |
+    | Troisième | les caractères d'un mode | une poche au lieu de deux |
+
+    **Le nécessitarisme demande davantage.** Il ne demande pas seulement la nécessité {amber}du nombre{/amber} des existants, mais celle de {amber}chacun d'eux{/amber} et de {amber}chacun de leurs caractères{/amber}. Il faut donc encore savoir si Spinoza nie ces trois possibilités : {yellow}suis-je vraiment condamné à ces chemises-là, écossaise orange à deux poches comprise ?{/yellow}
+
+    ! La plénitude fixe {red}combien{/red} il y a d'objets, {green}non lesquels{/green} ni comment ils sont.
+  points:
+  - id: "sep-modal2-l3-p1"
+    sentence: "__Combien d'objets existe-t-il selon Spinoza ?__ **Autant qu'il peut y en avoir ___**."
+    answer: "ensemble"
+    alt: []
+  - id: "sep-modal2-l3-p2"
+    sentence: "*Éthique*, I, proposition 16 : « De la nécessité de la nature divine doivent suivre ___, c'est-à-dire tout ce qui peut tomber sous un entendement infini. »"
+    answer: "en une infinité de modes une infinité de choses"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l3-p3"
+    sentence: "*Éthique*, I, proposition 16 : « De la nécessité de la nature divine doivent suivre en une infinité de modes une infinité de choses, c'est-à-dire ___. »"
+    answer: "tout ce qui peut tomber sous un entendement infini"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l3-p4"
+    sentence: "« De la nécessité de la nature divine doivent suivre en une infinité de modes une infinité de choses, c'est-à-dire tout ce qui peut tomber sous un entendement infini. » (*Éthique*, I, ___)"
+    answer: "proposition 16"
+    alt: ["16"]
+    citation: true
+  - id: "sep-modal2-l3-p5"
+    sentence: "__Existe le plus grand nombre d'objets possibles ensemble__ : c'est le **principe de ___**."
+    answer: "plénitude"
+    alt: ["plénitude ontologique"]
+  - id: "sep-modal2-l3-p6"
+    sentence: "__Le principe de plénitude__ : existe le plus grand nombre d'objets **___**, c'est-à-dire possibles ensemble."
+    answer: "compossibles"
+    alt: []
+  - id: "sep-modal2-l3-p7"
+    sentence: "__Pourquoi le monde est-il plein ?__ S'il ne l'était pas, des objets possibles en eux-mêmes n'existeraient pas sans raison : ce serait un **fait ___**."
+    answer: "brut"
+    alt: []
+  - id: "sep-modal2-l3-p8"
+    sentence: "*Éthique*, I, proposition 33, scolie 2 : « les choses ont été produites par Dieu ___, puisqu'elles ont suivi nécessairement d'une nature donnée qui est parfaite au plus haut point. »"
+    answer: "avec une souveraine perfection"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l3-p9"
+    sentence: "*Éthique*, I, proposition 33, scolie 2 : « les choses ont été produites par Dieu avec une souveraine perfection, puisqu'elles ont suivi nécessairement ___. »"
+    answer: "d'une nature donnée qui est parfaite au plus haut point"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l3-p10"
+    sentence: "« les choses ont été produites par Dieu avec une souveraine perfection [...]. » (*Éthique*, I, ___)"
+    answer: "proposition 33, scolie 2"
+    alt: ["proposition 33", "33"]
+    citation: true
+  - id: "sep-modal2-l3-p11"
+    sentence: "__Ce que fixe le principe de plénitude__ : le **___** des objets existants, nécessairement."
+    answer: "nombre"
+    alt: []
+  - id: "sep-modal2-l3-p12"
+    sentence: "__Le nécessitarisme demande davantage que la plénitude__ : la nécessité du nombre des existants, de chacun d'eux, et de chacun de leurs **___**."
+    answer: "caractères"
+    alt: ["caractéristiques", "propriétés"]
+  - id: "sep-modal2-l3-p13"
+    sentence: "__Le monde plein pourrait encore être contingent__ : la première des trois possibilités restantes serait une tout autre **___**, de même taille."
+    answer: "collection"
+    alt: []
+  - id: "sep-modal2-l3-p14"
+    sentence: "__Le monde plein pourrait encore être contingent__ : la troisième des trois possibilités restantes serait qu'un mode ait d'autres **___**."
+    answer: "caractères"
+    alt: ["caractéristiques"]
+  - id: "sep-modal2-l3-p15"
+    sentence: "__La plénitude fixe combien il y a d'objets__, non **___** ni comment ils sont."
+    answer: "lesquels"
+    alt: []
+- id: "sep-modal2-l4"
+  title: "Modes infinis, immédiats et médiats"
+  notes: |-
+    **Pour savoir si les modes sont nécessaires, il faut distinguer deux sortes de modes : {violet}infinis{/violet} et {violet}finis{/violet}. Les modes infinis suivent de la nature de Dieu, les modes finis non : {coral}c'est là que se joue la question du nécessitarisme{/coral}.**
+
+    **Spinoza en dit peu.** L'*Éthique* les décrit à peine, et presque rien n'en est dit ailleurs. Quand {sky}Schuller{/sky} lui en demande des exemples, Spinoza répond (*lettre 64*) par {yellow}{blue}*facies totius universi*{/blue}{/yellow}, la face de l'univers entier, et par l'{yellow}entendement absolument infini{/yellow}. Une doctrine dont le meilleur exemple est la face de l'univers entier demande encore à être développée ; mais les modes infinis font un travail réel dans la métaphysique de Spinoza, et l'on ne peut comprendre sa modalité sans eux.
+
+    **Leur trait distinctif : ils suivent directement de la substance.** Trois étages :
+    - les {violet}modes infinis immédiats{/violet} suivent de la {amber}nature absolue{/amber} d'un attribut : {teal}« Tout ce qui suit de la nature d'un attribut de Dieu{/teal} {amber}{teal}prise absolument{/teal}{/amber}, {teal}a toujours dû exister et est infini{/teal}, autrement dit {teal}est infini et éternel par la vertu de cet attribut. »{/teal} (*Éthique*, I, proposition 21) ;
+    - les {violet}modes infinis médiats{/violet} suivent des premiers : {teal}« Tout ce qui suit d'un attribut de Dieu,{/teal} {amber}{teal}en tant qu'il est affecté d'une modification{/teal}{/amber} qui par la vertu de cet attribut {teal}existe nécessairement et est infinie{/teal}, {teal}doit aussi exister nécessairement et être infini. »{/teal} (proposition 22) ;
+    - puis {red}une sorte de fossé{/red}, et de l'autre côté la collection pleine des {violet}modes finis{/violet}, qui {red}ne suivent ni directement ni indirectement de la nature absolue{/red} de la substance.
+
+    **La réciproque vaut aussi.** {teal}« Tout mode qui existe nécessairement et est infini,{/teal} {teal}a dû suivre nécessairement{/teal} ou bien {teal}de la nature d'un attribut de Dieu prise absolument{/teal}, ou bien {teal}d'un attribut affecté d'une modification qui elle-même existe nécessairement et est infinie. »{/teal} (proposition 23). Être infini et nécessaire, et suivre de la nature absolue de Dieu, vont ensemble.
+
+    ! « Immédiat » et « médiat » ne disent pas {red}un ordre dans le temps{/red} : ce sont {green}deux degrés de dépendance{/green}, l'un direct, l'autre par un intermédiaire.
+  points:
+  - id: "sep-modal2-l4-p1"
+    sentence: "__Pour la nécessité des modes, Spinoza distingue__ les modes **infinis** et les modes **___**."
+    answer: "finis"
+    alt: []
+  - id: "sep-modal2-l4-p2"
+    sentence: "__Où se joue la question du nécessitarisme ?__ Les modes infinis suivent de la nature de Dieu, les modes **___** non."
+    answer: "finis"
+    alt: []
+  - id: "sep-modal2-l4-p3"
+    sentence: "__Exemple de mode infini donné à Schuller__ : *facies totius universi*, la **face de ___**."
+    answer: "l'univers entier"
+    alt: ["tout l'univers"]
+  - id: "sep-modal2-l4-p4"
+    sentence: "__Les exemples de modes infinis__ (la face de l'univers entier, l'entendement absolument infini) sont donnés dans la **lettre ___**, à Schuller."
+    answer: "64"
+    alt: []
+  - id: "sep-modal2-l4-p5"
+    sentence: "__Les modes infinis qui suivent directement de la nature absolue d'un attribut__ sont dits **___**."
+    answer: "immédiats"
+    alt: []
+  - id: "sep-modal2-l4-p6"
+    sentence: "__Les modes infinis qui suivent d'autres modes infinis__ sont dits **___**."
+    answer: "médiats"
+    alt: []
+  - id: "sep-modal2-l4-p7"
+    sentence: "*Éthique*, I, proposition 21 : « Tout ce qui suit de la nature d'un attribut de Dieu ___, a toujours dû exister et est infini, autrement dit est infini et éternel par la vertu de cet attribut. »"
+    answer: "prise absolument"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l4-p8"
+    sentence: "*Éthique*, I, proposition 21 : « Tout ce qui suit de la nature d'un attribut de Dieu prise absolument, ___, autrement dit est infini et éternel par la vertu de cet attribut. »"
+    answer: "a toujours dû exister et est infini"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l4-p9"
+    sentence: "« Tout ce qui suit de la nature d'un attribut de Dieu prise absolument, a toujours dû exister et est infini [...]. » (*Éthique*, I, ___)"
+    answer: "proposition 21"
+    alt: ["21"]
+    citation: true
+  - id: "sep-modal2-l4-p10"
+    sentence: "*Éthique*, I, proposition 22 : « Tout ce qui suit d'un attribut de Dieu, ___ qui par la vertu de cet attribut existe nécessairement et est infinie, doit aussi exister nécessairement et être infini. »"
+    answer: "en tant qu'il est affecté d'une modification"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l4-p11"
+    sentence: "*Éthique*, I, proposition 22 : « Tout ce qui suit d'un attribut de Dieu, en tant qu'il est affecté d'une modification qui par la vertu de cet attribut existe nécessairement et est infinie, ___. »"
+    answer: "doit aussi exister nécessairement et être infini"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l4-p12"
+    sentence: "« Tout ce qui suit d'un attribut de Dieu, en tant qu'il est affecté d'une modification qui [...] existe nécessairement et est infinie, doit aussi exister nécessairement et être infini. » (*Éthique*, I, ___)"
+    answer: "proposition 22"
+    alt: ["22"]
+    citation: true
+  - id: "sep-modal2-l4-p13"
+    sentence: "__Après les modes infinis immédiats et médiats__, une sorte de **___** les sépare des modes finis."
+    answer: "fossé"
+    alt: ["écart", "hiatus"]
+  - id: "sep-modal2-l4-p14"
+    sentence: "__Les modes finis, à la différence des modes infinis__, ne suivent ni directement ni indirectement de la **nature ___** de la substance."
+    answer: "absolue"
+    alt: []
+  - id: "sep-modal2-l4-p15"
+    sentence: "*Éthique*, I, proposition 23 : « Tout mode qui existe nécessairement et est infini, ___ ou bien de la nature d'un attribut de Dieu prise absolument, ou bien d'un attribut affecté d'une modification qui elle-même existe nécessairement et est infinie. »"
+    answer: "a dû suivre nécessairement"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l4-p16"
+    sentence: "« Tout mode qui existe nécessairement et est infini, a dû suivre nécessairement ou bien de la nature d'un attribut de Dieu prise absolument, ou bien d'un attribut affecté d'une modification [...]. » (*Éthique*, I, ___)"
+    answer: "proposition 23"
+    alt: ["23"]
+    citation: true
+  - id: "sep-modal2-l4-p17"
+    sentence: "__« Immédiat » et « médiat », pour les modes infinis__, ne disent pas un ordre dans le temps, mais deux degrés de **___**."
+    answer: "dépendance"
+    alt: []
+- id: "sep-modal2-l5"
+  title: "Le principe de transfert : les modes infinis sont nécessaires"
+  notes: |-
+    **La nécessité descend le long de la chaîne qui va de Dieu à ses effets : c'est le {violet}principe de transfert modal{/violet}. Appliqué aux modes infinis, il montre que {coral}tout mode infini possible existe nécessairement{/coral}, comme la substance. Reste à savoir s'il s'applique aux modes finis.**
+
+    ? Principe de transfert modal : {amber}si x existe nécessairement{/amber} et {amber}si y suit nécessairement de x{/amber}, alors y existe nécessairement.
+
+    **Les deux conditions sont requises.** Il faut (i) que {amber}y suive nécessairement de x{/amber} et (ii) que {amber}x existe nécessairement{/amber}. Une chose nécessaire par sa propre nature, comme Dieu, et une chose nécessaire parce qu'elle suit d'une chose nécessaire diffèrent par {pink}la source{/pink} de leur nécessité, non par {green}son degré{/green} : Spinoza ne dit nulle part que la nécessité par la cause serait moindre.
+
+    **« Suivre de » est une relation causale.** Un lecteur d'aujourd'hui y entendrait {pink}l'implication logique{/pink} ; Spinoza y voit {green}la causalité{/green} : de ce qui suit de sa nature, {teal}« Dieu est{/teal} {teal}cause efficiente{/teal} de toutes les choses qui peuvent tomber sous un entendement infini{teal}. »{/teal} (*Éthique*, I, proposition 16, corollaire 1). Or le lien causal est nécessaire : {teal}« D'une cause déterminée que l'on suppose donnée,{/teal} {teal}suit nécessairement un effet{/teal}, et au contraire si nulle cause déterminée n'est donnée, {teal}il est impossible qu'un effet suive. »{/teal} (*Éthique*, I, axiome 3). Et tout mode suit de quelque chose (propositions 16 et 36). {coral}La condition (i) est donc remplie par tous les modes{/coral} ; la question est de savoir si ce dont ils suivent existe nécessairement, condition (ii).
+
+    **Pour les modes infinis, la réponse est oui.** Les modes infinis immédiats suivent de la substance, qui existe nécessairement : ils existent nécessairement. Les modes infinis médiats suivent des immédiats, qui existent nécessairement : ils existent nécessairement aussi. {coral}Une chaîne de dépendance nécessaire va de la substance à tout mode infini existant.{/coral}
+
+    **Et il ne pouvait y en avoir d'autres.** Spinoza ne le dit pas, mais on voit ce qu'il répondrait. S'il avait pu exister d'autres modes infinis que ceux qui existent, ces modes possibles devraient être {amber}compossibles{/amber} avec les modes infinis qui existent nécessairement ; mais alors {red}rien n'expliquerait qu'ils n'existent pas{/red}, et la raison suffisante l'interdit. {green}Comme la substance, tout mode infini possible existe nécessairement.{/green}
+
+    ! La règle de transfert ne s'applique pas encore {red}aux modes finis{/red} : ils remplissent la condition (i), mais suivent-ils d'une chose qui {green}existe nécessairement{/green} ?
+  points:
+  - id: "sep-modal2-l5-p1"
+    sentence: "__Si x existe nécessairement et si y suit nécessairement de x__, alors y existe nécessairement : c'est le **principe de ___**."
+    answer: "transfert modal"
+    alt: ["transfert"]
+  - id: "sep-modal2-l5-p2"
+    sentence: "__Le principe de transfert modal__ : si x existe nécessairement et si y **suit nécessairement** de x, alors y ___."
+    answer: "existe nécessairement"
+    alt: []
+  - id: "sep-modal2-l5-p3"
+    sentence: "__Les deux conditions du principe de transfert__ : (i) que y suive nécessairement de x ; (ii) que x **___**."
+    answer: "existe nécessairement"
+    alt: []
+  - id: "sep-modal2-l5-p4"
+    sentence: "__Nécessaire par sa nature, ou parce qu'elle suit d'une chose nécessaire__ : la différence tient à la source de la nécessité, non à son **___**."
+    answer: "degré"
+    alt: ["force"]
+  - id: "sep-modal2-l5-p5"
+    sentence: "__Pour Spinoza, « suivre de »__ n'est pas une implication logique, mais une relation **___**."
+    answer: "causale"
+    alt: []
+  - id: "sep-modal2-l5-p6"
+    sentence: "*Éthique*, I, proposition 16, corollaire 1 : « Dieu est ___ de toutes les choses qui peuvent tomber sous un entendement infini. »"
+    answer: "cause efficiente"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l5-p7"
+    sentence: "« Dieu est cause efficiente de toutes les choses qui peuvent tomber sous un entendement infini. » (*Éthique*, I, ___)"
+    answer: "proposition 16, corollaire 1"
+    alt: ["proposition 16", "16"]
+    citation: true
+  - id: "sep-modal2-l5-p8"
+    sentence: "*Éthique*, I, axiome 3 : « D'une cause déterminée que l'on suppose donnée, ___, et au contraire si nulle cause déterminée n'est donnée, il est impossible qu'un effet suive. »"
+    answer: "suit nécessairement un effet"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l5-p9"
+    sentence: "*Éthique*, I, axiome 3 : « D'une cause déterminée que l'on suppose donnée, suit nécessairement un effet, et au contraire si nulle cause déterminée n'est donnée, ___. »"
+    answer: "il est impossible qu'un effet suive"
+    alt: []
+    citation: true
+  - id: "sep-modal2-l5-p10"
+    sentence: "« D'une cause déterminée que l'on suppose donnée, suit nécessairement un effet [...]. » (*Éthique*, I, ___)"
+    answer: "axiome 3"
+    alt: ["3"]
+    citation: true
+  - id: "sep-modal2-l5-p11"
+    sentence: "__Tout mode suit nécessairement de quelque chose__ : la condition **(___)** du principe de transfert est remplie par tous les modes."
+    answer: "i"
+    alt: ["1", "première"]
+  - id: "sep-modal2-l5-p12"
+    sentence: "__Les modes infinis immédiats existent nécessairement__, parce qu'ils suivent de la **___**, qui existe nécessairement."
+    answer: "substance"
+    alt: ["nature absolue de Dieu", "Dieu"]
+  - id: "sep-modal2-l5-p13"
+    sentence: "__Les modes infinis médiats existent nécessairement__, parce qu'ils suivent des modes infinis **___**, qui existent nécessairement."
+    answer: "immédiats"
+    alt: []
+  - id: "sep-modal2-l5-p14"
+    sentence: "__Pourquoi n'y a-t-il pas d'autres modes infinis possibles ?__ Compossibles avec ceux qui existent nécessairement, rien n'expliquerait qu'ils n'existent pas : la **___** l'interdit."
+    answer: "raison suffisante"
+    alt: ["principe de raison suffisante"]
+  - id: "sep-modal2-l5-p15"
+    sentence: "__Comme la substance__, tout mode infini **___** existe nécessairement."
+    answer: "possible"
+    alt: []
+  - id: "sep-modal2-l5-p16"
+    sentence: "__Pour les modes finis, la question reste ouverte__ : ils remplissent la condition (i) du transfert, mais suivent-ils d'une chose qui **___** ?"
+    answer: "existe nécessairement"
+    alt: []

@@ -1,0 +1,559 @@
+# Cours tiré de l'article « Spinoza's Modal Metaphysics » de la Stanford
+# Encyclopedia of Philosophy (Samuel Newlands, révision du 6 juin 2023).
+# Sections 1.2.3 (Finite modes: A first pass), 1.2.4 (The problem of the gap) et
+# 1.2.5 (Finite modes: a second pass).
+#
+# Citations de Spinoza : Éthique, trad. Ch. Appuhn (GF), relevées dans le PDF de
+# l'utilisateur, au mot près (appel de note retiré dans I, 26). Vocabulaire
+# d'Appuhn : « chose singulière », « finie et a une existence déterminée »,
+# « en tant qu'il est affecté d'une modification ».
+#
+# Au-delà de l'article : Éthique, I, proposition 26 et proposition 28, scolie
+# (Dieu n'est pas « cause éloignée »), II, proposition 10, démonstration, citées
+# en entier. La lettre 32 (le ver dans le sang) donne l'exemple d'un tout
+# antérieur à ses parties, là où l'article ne cite que son numéro.
+# Commentateurs : Curley (1969 ; Curley et Walski 1999), Garrett (1991, 2018),
+# Huenemann (1999), Hübner (2014) ; Leibniz (1678) pour l'objection du fossé.
+
+id: sep-modal3
+title: "Les modes finis : déterminisme ou nécessitarisme ?"
+subtitle: "La chaîne des causes finies, le fossé, Curley et Garrett"
+icon: "infinity"
+color: "blue"
+group: "Spinoza : le nécessaire et le possible"
+lessons:
+- id: "sep-modal3-l1"
+  title: "La chaîne infinie des choses finies"
+  notes: |-
+    **Si une chose finie suivait d'un mode infini ou de la substance, le principe de transfert la rendrait nécessaire. Mais Spinoza semble le nier : {coral}une chose finie ne suit que d'une autre chose finie{/coral}, à l'infini. S'il n'y avait que cela, il serait {violet}déterministe{/violet}, non {violet}nécessitariste{/violet}.**
+
+    {teal}« Une chose singulière quelconque,{/teal} autrement dit {teal}toute chose qui est finie et a une existence déterminée{/teal}, ne peut exister et être déterminée à produire quelque effet, si elle n'est déterminée à exister et à produire cet effet {teal}par une autre cause qui est elle-même finie et a une existence déterminée{/teal} ; et à son tour cette cause ne peut non plus exister et être déterminée à produire quelque effet, si elle n'est déterminée à exister et à produire cet effet par une autre qui est aussi finie et a une existence déterminée, {teal}et ainsi à l'infini. »{/teal} (*Éthique*, I, proposition 28).
+
+    **La démonstration ferme les deux voies vers l'infini.** Une chose finie {red}n'a pu être produite par la nature d'un attribut de Dieu prise absolument{/red}, {coral}car tout ce qui suit de la nature d'un attribut de Dieu prise absolument est infini et éternel{/coral} (proposition 21). Elle {red}n'a pu suivre non plus d'un attribut affecté d'une modification éternelle et infinie{/red} (proposition 22), pour la même raison. Il reste qu'elle suive de Dieu {green}{teal}« en tant qu'il est affecté d'une modification{/teal} {teal}qui est finie et a une existence déterminée »{/teal}{/green} (proposition 28, démonstration).
+
+    **Première lecture : des choses finies tirées d'autres choses finies.** {yellow}Le bureau{/yellow} suit {yellow}d'un tas de bois{/yellow}, qui suit {yellow}d'arbres{/yellow}, et ainsi de suite. Aucune chose finie ne suit alors d'une chose qui existe nécessairement : {coral}la condition (ii) du transfert n'est jamais remplie{/coral}, et faute d'une autre source de nécessité, {green}les choses finies ne seraient pas nécessaires{/green}.
+
+    **Pas de premier commencement.** Ne pourrait-on pas remonter jusqu'au début du monde, dont la première chose finie suivrait de Dieu et transmettrait sa nécessité à toute la suite ? Spinoza refuse ce récit : il n'admet ni {red}la création ex nihilo{/red} ni {red}un « au commencement »{/red}. La série des causes finies remonte {amber}à l'infini{/amber}, sans état initial : pour toute cause du bureau, il y en a une autre avant elle.
+
+    **Et la raison suffisante semble satisfaite.** Chaque chose finie a sa raison suffisante dans {amber}ses causes finies antérieures{/amber}, et chaque état du monde s'explique par le précédent. Si c'est tout ce que Spinoza veut dire, ses vives dénégations de la contingence défendent un {violet}déterminisme causal{/violet}, non le nécessitarisme.
+
+    | Thèse | Ce qu'elle affirme |
+    | Déterminisme causal | chaque état suit nécessairement du précédent |
+    | Nécessitarisme | rien n'aurait pu être autrement, série comprise |
+
+    ! Le déterminisme dit que tout est {pink}fixé par ses causes{/pink} ; le nécessitarisme, que {green}la série entière des causes n'aurait pas pu être autre{/green}.
+  points:
+  - id: "sep-modal3-l1-p1"
+    sentence: "__Lue seule, la proposition 28 de la première partie fait de Spinoza__ un **___**, non un nécessitariste."
+    answer: "déterministe"
+    alt: []
+  - id: "sep-modal3-l1-p2"
+    sentence: "*Éthique*, I, proposition 28 : « Une chose singulière quelconque, autrement dit toute chose qui est ___, ne peut exister et être déterminée à produire quelque effet [...]. »"
+    answer: "finie et a une existence déterminée"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l1-p3"
+    sentence: "*Éthique*, I, proposition 28 : « Une chose singulière quelconque [...] ne peut exister et être déterminée à produire quelque effet, si elle n'est déterminée à exister et à produire cet effet par ___ [...]. »"
+    answer: "une autre cause qui est elle-même finie et a une existence déterminée"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l1-p4"
+    sentence: "*Éthique*, I, proposition 28 : « [...] et à son tour cette cause ne peut non plus exister et être déterminée à produire quelque effet, si elle n'est déterminée à exister et à produire cet effet par une autre qui est aussi finie et a une existence déterminée, ___. »"
+    answer: "et ainsi à l'infini"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l1-p5"
+    sentence: "« Une chose singulière quelconque, autrement dit toute chose qui est finie et a une existence déterminée, ne peut exister et être déterminée à produire quelque effet, si elle n'est déterminée à exister et à produire cet effet par une autre cause qui est elle-même finie et a une existence déterminée [...]. » (*Éthique*, I, ___)"
+    answer: "proposition 28"
+    alt: ["28"]
+    citation: true
+  - id: "sep-modal3-l1-p6"
+    sentence: "*Éthique*, I, proposition 28, démonstration : une chose finie n'a pu être produite par la nature d'un attribut de Dieu prise absolument, « car tout ce qui suit de la nature d'un attribut de Dieu prise absolument est ___ »."
+    answer: "infini et éternel"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l1-p7"
+    sentence: "*Éthique*, I, proposition 28, démonstration : une chose finie doit suivre de Dieu « en tant qu'il est affecté d'une modification ___ »."
+    answer: "qui est finie et a une existence déterminée"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l1-p8"
+    sentence: "__Si les choses finies ne suivent que de choses finies__, aucune ne suit d'une chose qui existe **___**."
+    answer: "nécessairement"
+    alt: []
+  - id: "sep-modal3-l1-p9"
+    sentence: "__Les choses finies ne suivent que de choses finies__ : la condition **(___)** du transfert de nécessité n'est jamais remplie pour elles."
+    answer: "ii"
+    alt: ["2", "seconde", "deuxième"]
+  - id: "sep-modal3-l1-p10"
+    sentence: "__Pourquoi la première chose du monde ne transmet-elle pas la nécessité à toute la suite ?__ Parce que la série des causes finies n'a **pas d'état ___**."
+    answer: "initial"
+    alt: []
+  - id: "sep-modal3-l1-p11"
+    sentence: "__Spinoza n'admet pas de commencement absolu du monde__ : ni « au commencement », ni création **___**."
+    answer: "ex nihilo"
+    alt: []
+  - id: "sep-modal3-l1-p12"
+    sentence: "__Dans une série infinie de causes finies, la raison suffisante paraît satisfaite__ : chaque chose finie s'explique par ses **causes ___**."
+    answer: "finies antérieures"
+    alt: ["antérieures"]
+  - id: "sep-modal3-l1-p13"
+    sentence: "__Chaque état du monde suit nécessairement du précédent__ : c'est le **___ causal**."
+    answer: "déterminisme"
+    alt: []
+  - id: "sep-modal3-l1-p14"
+    sentence: "__Le déterminisme dit que tout est fixé par ses causes__ ; le nécessitarisme, que la **___** n'aurait pas pu être autre."
+    answer: "série entière des causes"
+    alt: ["série des causes", "série entière"]
+  - id: "sep-modal3-l1-p15"
+    sentence: "*Éthique*, I, proposition 28, démonstration : une chose finie n'a pu suivre de Dieu « en tant qu'il est affecté d'une modification qui est ___ »"
+    answer: "éternelle et infinie"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l1-p16"
+    sentence: "__Première lecture de la proposition 28__ : le **bureau** suit d'un tas de bois, qui suit d'___, et ainsi de suite."
+    answer: "arbres"
+    alt: []
+  - id: "sep-modal3-l1-p17"
+    sentence: "__La série des causes finies n'a pas de commencement__ : pour toute cause du bureau, il y en a toujours une autre **___** elle."
+    answer: "avant"
+    alt: []
+  - id: "sep-modal3-l1-p18"
+    sentence: "__Si la chaîne des causes finies est tout ce que Spinoza veut dire__, ses dénégations de la contingence défendent un déterminisme causal, non le **___**."
+    answer: "nécessitarisme"
+    alt: []
+- id: "sep-modal3-l2"
+  title: "Le fossé entre l'infini et le fini"
+  notes: |-
+    **Si les choses finies ne suivent que d'autres choses finies, un {violet}fossé{/violet} les sépare de Dieu. Or Spinoza répète que {coral}Dieu est cause de tout{/coral}, la démonstration de la proposition 28 comprise : tout le problème est de tenir les deux à la fois.**
+
+    **Spinoza dit partout que tout est causé par Dieu.** {teal}« Une chose qui est déterminée à produire quelque effet{/teal} {teal}a été nécessairement déterminée de la sorte par Dieu{/teal} ; et celle qui n'a pas été déterminée par Dieu {teal}ne peut se déterminer elle-même à produire un effet. »{/teal} (*Éthique*, I, proposition 26). La démonstration de la proposition 28 s'ouvre même sur cette phrase : {teal}« Tout ce qui est déterminé à exister et à produire quelque effet,{/teal} {teal}est déterminé de la sorte par Dieu »{/teal}. Et le scolie refuse que Dieu soit {red}« cause éloignée »{/red} des choses singulières, {coral}car nous entendons par cause éloignée une cause telle qu'elle ne soit en aucune façon liée à son effet{/coral}.
+
+    **Le problème.** Si les modes finis ne suivent que d'autres modes finis, {red}ils ne suivent pas de Dieu{/red}, ce qui contredit le trait le plus fondamental des modes : {green}en tant que modes, ils dépendent de la substance{/green}. {sky}Leibniz{/sky} pose la question dès 1678, un an après la mort de Spinoza. On l'a formulée comme la question de savoir si Spinoza peut « déduire » le fini de l'infini ; mais il ne s'agit pas d'une déduction logique ({sky}Hübner{/sky}) : il s'agit de savoir s'il peut soutenir sans contradiction que {amber}Dieu est cause de tout{/amber} et que {amber}les choses finies ne suivent que d'autres choses finies{/amber}.
+
+    **Une première réponse : la chose finie exprime la puissance de Dieu.** Spinoza décrit parfois les modes finis comme des expressions limitées de la puissance divine : {teal}« tout ce qui existe exprime en un mode certain et déterminé{/teal} {teal}la puissance de Dieu qui est cause de toutes choses »{/teal} (*Éthique*, I, proposition 36, démonstration). Être causé par d'autres choses finies serait alors une manière d'être déterminé par la puissance de Dieu, puisque ces causes finies ne sont elles-mêmes que cette puissance exprimée. Mais la réponse dépend du rapport entre Dieu et ses modes : {red}elle ne vaut pas si ce rapport est seulement causal{/red}, comme le veut {sky}Curley{/sky}.
+
+    ! La difficulté n'est pas de {pink}déduire logiquement{/pink} le fini de l'infini, mais de {green}rendre compatibles deux thèses de Spinoza{/green}.
+  points:
+  - id: "sep-modal3-l2-p1"
+    sentence: "__Si les choses finies ne suivent que d'autres choses finies__, un **___** les sépare de Dieu."
+    answer: "fossé"
+    alt: ["écart", "hiatus"]
+  - id: "sep-modal3-l2-p2"
+    sentence: "__Ce qui rend le fossé intenable__ : Spinoza répète que **Dieu est ___**, la démonstration de la proposition 28 comprise."
+    answer: "cause de tout"
+    alt: ["cause de toutes choses"]
+  - id: "sep-modal3-l2-p3"
+    sentence: "*Éthique*, I, proposition 26 : « Une chose qui est déterminée à produire quelque effet ___ ; et celle qui n'a pas été déterminée par Dieu ne peut se déterminer elle-même à produire un effet. »"
+    answer: "a été nécessairement déterminée de la sorte par Dieu"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l2-p4"
+    sentence: "*Éthique*, I, proposition 26 : « Une chose qui est déterminée à produire quelque effet a été nécessairement déterminée de la sorte par Dieu ; et celle qui n'a pas été déterminée par Dieu ___. »"
+    answer: "ne peut se déterminer elle-même à produire un effet"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l2-p5"
+    sentence: "« Une chose qui est déterminée à produire quelque effet a été nécessairement déterminée de la sorte par Dieu [...]. » (*Éthique*, I, ___)"
+    answer: "proposition 26"
+    alt: ["26"]
+    citation: true
+  - id: "sep-modal3-l2-p6"
+    sentence: "__La démonstration de la proposition 28 de la première partie s'ouvre sur cette phrase__ : « Tout ce qui est déterminé à exister et à produire quelque effet, ___ »."
+    answer: "est déterminé de la sorte par Dieu"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l2-p7"
+    sentence: "*Éthique*, I, proposition 28, scolie : « Dieu ne peut pas être dit proprement ___ des choses singulières »."
+    answer: "cause éloignée"
+    alt: ["éloignée"]
+    citation: true
+  - id: "sep-modal3-l2-p8"
+    sentence: "__Pourquoi Dieu n'est pas cause éloignée des choses singulières__ : une cause éloignée ne serait **en aucune façon ___** à son effet."
+    answer: "liée"
+    alt: []
+  - id: "sep-modal3-l2-p9"
+    sentence: "__Si les modes finis ne suivent pas de Dieu__, ils perdent le trait le plus fondamental des modes : en tant que modes, ils **___** de la substance."
+    answer: "dépendent"
+    alt: []
+  - id: "sep-modal3-l2-p10"
+    sentence: "__Le problème du fossé entre l'infini et le fini__ est posé dès 1678, un an après la mort de Spinoza, par **___**."
+    answer: "Leibniz"
+    alt: []
+  - id: "sep-modal3-l2-p11"
+    sentence: "__Le problème du fossé__ n'est pas de **déduire logiquement** le fini de l'infini, mais de rendre ___ deux thèses de Spinoza."
+    answer: "compatibles"
+    alt: []
+  - id: "sep-modal3-l2-p12"
+    sentence: "*Éthique*, I, proposition 36, démonstration : « tout ce qui existe exprime en un mode certain et déterminé ___ »."
+    answer: "la puissance de Dieu qui est cause de toutes choses"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l2-p13"
+    sentence: "« tout ce qui existe exprime en un mode certain et déterminé la puissance de Dieu qui est cause de toutes choses » (*Éthique*, I, ___)"
+    answer: "proposition 36, démonstration"
+    alt: ["proposition 36", "36"]
+    citation: true
+  - id: "sep-modal3-l2-p14"
+    sentence: "__Première réponse au problème du fossé__ : être causé par d'autres choses finies serait une manière d'être déterminé par la **___** de Dieu."
+    answer: "puissance"
+    alt: []
+  - id: "sep-modal3-l2-p15"
+    sentence: "__La réponse par l'expression de la puissance divine__ ne vaut pas si le rapport de Dieu à ses modes est seulement **___**."
+    answer: "causal"
+    alt: []
+- id: "sep-modal3-l3"
+  title: "Curley : une détermination seulement partielle"
+  notes: |-
+    **{sky}Curley{/sky} comble le fossé sans rapprocher Dieu des modes finis : {coral}chaque chose finie est déterminée en partie par les modes infinis, en partie par d'autres choses finies{/coral}. Le transfert de nécessité ne s'applique plus, et Spinoza n'est pas nécessitariste.**
+
+    **Les lois et l'état antérieur.** Curley comprend les modes infinis comme {amber}les traits généraux du monde, que décrivent les lois de la nature{/amber}. En termes d'aujourd'hui : {coral}chaque état du monde est déterminé par les lois de la nature, plus l'état antérieur du monde{/coral}. {yellow}Le bureau{/yellow} suit en partie des lois (la mécanique, qui vaut partout et toujours), en partie des choses finies qui l'ont précédé ({yellow}ce bois, ce menuisier{/yellow}) ; {amber}ni les unes ni les autres ne suffisent seules{/amber}. La proposition 28 n'est pas violée : elle ne dit pas que les choses finies suivent *seulement en partie* d'autres choses finies, mais elle ne dit pas non plus qu'elles en suivent *entièrement*.
+
+    **D'où la contingence.** Le transfert suppose de suivre *entièrement* d'une chose nécessaire. Or aucune chose finie ne suit entièrement des modes infinis : {coral}aucune n'existe nécessairement{/coral}, et les trois possibilités restantes (une autre collection, une autre partie, d'autres caractères) sont de vraies possibilités. Un axiome semble le confirmer : {teal}« L'essence de l'homme{/teal} {teal}n'enveloppe pas l'existence nécessaire{/teal}, c'est-à-dire il peut aussi bien se faire, {teal}suivant l'ordre de la Nature{/teal}, {teal}que cet homme-ci ou celui-là existe, qu'il peut se faire qu'il n'existe pas. »{/teal} (*Éthique*, II, axiome 1). La première moitié est traditionnelle ; la seconde dit que {green}l'ordre de la Nature laisse indéterminée l'existence de tel homme{/green}, ce qui ressemble fort à une contingence réelle. Spinoza juge même {red}« absurde »{/red} qu'un homme existe nécessairement : {teal}« l'homme serait nécessairement donné{/teal} (Déf. 2), et conséquemment {teal}l'homme existerait nécessairement, ce qui (Ax. 1) est absurde. »{/teal} (*Éthique*, II, proposition 10, démonstration), sans qu'on sache si l'absurdité tient à la conclusion ou au raisonnement qui y mène.
+
+    **« Nécessaire » a deux sens.** Que faire des textes nécessitaristes, comme {teal}« Il n'est rien donné de contingent dans la nature{/teal}, mais {teal}tout y est déterminé par la nécessité de la nature divine{/teal} à exister et à produire quelque effet d'une certaine manière{teal}. »{/teal} (*Éthique*, I, proposition 29) ? Ils seraient ambigus :
+
+    | Sens de « nécessaire » | Ce qu'il veut dire | Pour une chose finie |
+    | Faible | entièrement déterminé par ses causes | vrai |
+    | Fort | suivre entièrement d'un être nécessaire | faux |
+
+    {green}Tout ce qui est fini est nécessaire au sens d'entièrement déterminé ; rien de fini n'est nécessaire au sens fort.{/green} Et Curley rejette le nécessitarisme {amber}sans creuser de fossé complet{/amber} : les modes finis suivent bien en partie de Dieu et de ses modes infinis.
+
+    ! Pour Curley, Dieu n'est pas {red}absent{/red} de la production des choses finies : il y est {green}seulement en partie{/green}, par les lois de la nature.
+  points:
+  - id: "sep-modal3-l3-p1"
+    sentence: "__Pour Curley__, chaque chose finie est déterminée **en ___** par les modes infinis, en partie par d'autres choses finies."
+    answer: "partie"
+    alt: []
+  - id: "sep-modal3-l3-p2"
+    sentence: "__La détermination seulement partielle des choses finies par les modes infinis__ : c'est la lecture de **___**."
+    answer: "Curley"
+    alt: []
+  - id: "sep-modal3-l3-p3"
+    sentence: "__Pour Curley, les modes infinis__ sont les traits généraux du monde, que décrivent les **___**."
+    answer: "lois de la nature"
+    alt: []
+  - id: "sep-modal3-l3-p4"
+    sentence: "__Selon Curley, chaque état du monde est déterminé__ par les lois de la nature, plus l'**___** du monde."
+    answer: "état antérieur"
+    alt: []
+  - id: "sep-modal3-l3-p5"
+    sentence: "__Les lois de la nature et l'état antérieur__ contribuent à produire le bureau, mais **ni les unes ni l'autre ne ___ seuls**."
+    answer: "suffisent"
+    alt: []
+  - id: "sep-modal3-l3-p6"
+    sentence: "__Pourquoi, selon Curley, le transfert de nécessité ne s'applique-t-il pas aux choses finies ?__ Il suppose de suivre **___** d'une chose nécessaire."
+    answer: "entièrement"
+    alt: []
+  - id: "sep-modal3-l3-p7"
+    sentence: "*Éthique*, II, axiome 1 : « L'essence de l'homme ___, c'est-à-dire il peut aussi bien se faire, suivant l'ordre de la Nature, que cet homme-ci ou celui-là existe, qu'il peut se faire qu'il n'existe pas. »"
+    answer: "n'enveloppe pas l'existence nécessaire"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l3-p8"
+    sentence: "*Éthique*, II, axiome 1 : « L'essence de l'homme n'enveloppe pas l'existence nécessaire, c'est-à-dire il peut aussi bien se faire, ___, que cet homme-ci ou celui-là existe, qu'il peut se faire qu'il n'existe pas. »"
+    answer: "suivant l'ordre de la Nature"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l3-p9"
+    sentence: "*Éthique*, II, axiome 1 : « L'essence de l'homme n'enveloppe pas l'existence nécessaire, c'est-à-dire il peut aussi bien se faire, suivant l'ordre de la Nature, que cet homme-ci ou celui-là existe, ___. »"
+    answer: "qu'il peut se faire qu'il n'existe pas"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l3-p10"
+    sentence: "« L'essence de l'homme n'enveloppe pas l'existence nécessaire, c'est-à-dire il peut aussi bien se faire, suivant l'ordre de la Nature, que cet homme-ci ou celui-là existe, qu'il peut se faire qu'il n'existe pas. » (*Éthique*, ___)"
+    answer: "II, axiome 1"
+    alt: ["II, ax. 1", "partie II, axiome 1"]
+    citation: true
+  - id: "sep-modal3-l3-p11"
+    sentence: "__Ce que la seconde moitié de l'axiome 1 de la deuxième partie semble dire__ : l'ordre de la Nature laisse **___** l'existence de tel homme."
+    answer: "indéterminée"
+    alt: []
+  - id: "sep-modal3-l3-p12"
+    sentence: "*Éthique*, II, proposition 10, démonstration : si l'être de la substance appartenait à l'essence de l'homme, « l'homme serait nécessairement donné (Déf. 2), et conséquemment l'homme existerait nécessairement, ce qui (Ax. 1) est ___ »."
+    answer: "absurde"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l3-p13"
+    sentence: "*Éthique*, I, proposition 29 : « Il n'est rien donné ___, mais tout y est déterminé par la nécessité de la nature divine à exister et à produire quelque effet d'une certaine manière. »"
+    answer: "de contingent dans la nature"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l3-p14"
+    sentence: "*Éthique*, I, proposition 29 : « Il n'est rien donné de contingent dans la nature, mais tout y est déterminé ___ à exister et à produire quelque effet d'une certaine manière. »"
+    answer: "par la nécessité de la nature divine"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l3-p15"
+    sentence: "« Il n'est rien donné de contingent dans la nature, mais tout y est déterminé par la nécessité de la nature divine à exister et à produire quelque effet d'une certaine manière. » (*Éthique*, I, ___)"
+    answer: "proposition 29"
+    alt: ["29"]
+    citation: true
+  - id: "sep-modal3-l3-p16"
+    sentence: "__Selon Curley, les textes nécessitaristes de Spinoza sont ambigus__ : tout ce qui est fini est nécessaire au sens d'**entièrement ___**, rien ne l'est au sens fort."
+    answer: "déterminé"
+    alt: []
+  - id: "sep-modal3-l3-p17"
+    sentence: "__Le sens fort de « nécessaire », pour une chose finie__ : suivre entièrement d'un **être ___**."
+    answer: "nécessaire"
+    alt: []
+  - id: "sep-modal3-l3-p18"
+    sentence: "__Curley rejette le nécessitarisme sans creuser de fossé complet__ : les modes finis suivent bien **en partie de ___** et de ses modes infinis."
+    answer: "Dieu"
+    alt: []
+- id: "sep-modal3-l4"
+  title: "Pourquoi cette série plutôt qu'une autre ?"
+  notes: |-
+    **La lecture de Curley a un prix : {red}rien n'explique que cette série de choses finies existe plutôt qu'une autre{/red}. Elle respecte la proposition 28 et la causalité universelle de Dieu, mais elle renonce au principe de raison suffisante pour la série entière.**
+
+    **La question.** Pour Curley, aucun membre de la série n'existe nécessairement ; la série elle-même n'est donc pas nécessaire, et Dieu aurait pu produire {amber}une tout autre série de modes finis{/amber}. Mais alors, {amber}__**qu'est-ce qui explique que cette série existe, plutôt qu'une des autres possibles ?**__{/amber}
+
+    **Ce n'est pas la question de Leibniz.** Il ne s'agit pas de savoir {pink}pourquoi Dieu a choisi{/pink} de créer ce monde-ci : Spinoza nie que Dieu ait une volonté au sens traditionnel ({teal}« ni l'entendement ni la volonté{/teal} {teal}n'appartiennent à la nature de Dieu »{/teal}, *Éthique*, I, proposition 17, scolie), et choisir entre des mondes possibles n'a pas de sens dans son système. Mais la raison suffisante exige encore {green}une raison pour laquelle Dieu réalise cette série plutôt qu'une autre{/green}.
+
+    **Les réponses possibles échouent.** On ne peut l'expliquer :
+    - __par un membre de la série__ : chaque chose finie s'explique par ses causes, mais expliquer pourquoi toute la série existe par l'une de ses causes, {red}c'est expliquer la chaîne par l'un de ses maillons{/red} ; un fait contingent de plus n'avance en rien l'explication de l'ensemble des faits contingents ;
+    - __par Dieu ou les modes infinis, d'abord__ : pour Curley, ils {red}ne causent entièrement aucun membre{/red} de la série ; or la collection ne semble rien de plus que ses membres : comment causeraient-ils entièrement la série sans causer entièrement aucun d'eux ?
+    - __par Dieu ou les modes infinis, ensuite__ : s'ils causaient entièrement la série, {red}elle existerait nécessairement{/red}, par le principe de transfert : il n'y aurait plus d'autre série possible, et l'on voit mal comment la nécessité ne passerait pas aussi aux membres, ce qui exclurait les deux autres possibilités.
+
+    **Le dilemme.** D'un côté, la lecture de Curley {green}respecte la proposition 28 et la thèse que tous les modes suivent de Dieu{/green}, et Spinoza n'y est pas nécessitariste. De l'autre, {red}elle fait renoncer Spinoza à une exigence très naturelle de la raison suffisante{/red} : expliquer que cette série existe, ce que Curley a concédé ({sky}Curley et Walski{/sky}, 1999). Le prix paraît trop élevé, car rien n'indique que Spinoza restreigne la raison suffisante. Il faudrait garder la raison suffisante sans restriction, et la proposition 28, sans recréer le fossé : c'est ce que tente {sky}Garrett{/sky}, au prix du nécessitarisme.
+
+    ! La question n'est pas pourquoi {pink}telle chose finie{/pink} existe, mais pourquoi {green}toute la série, et non une autre{/green}.
+  points:
+  - id: "sep-modal3-l4-p1"
+    sentence: "__Le prix de la lecture de Curley__ : rien n'explique que **cette ___** de choses finies existe plutôt qu'une autre."
+    answer: "série"
+    alt: []
+  - id: "sep-modal3-l4-p2"
+    sentence: "__Ce à quoi la lecture de Curley fait renoncer Spinoza__, pour la série entière des choses finies : le **principe de ___**."
+    answer: "raison suffisante"
+    alt: []
+  - id: "sep-modal3-l4-p3"
+    sentence: "__Pourquoi la question n'est pas celle de Leibniz__ : Spinoza nie que Dieu ait une **___** au sens traditionnel, et choisir entre des mondes n'a pas de sens pour lui."
+    answer: "volonté"
+    alt: []
+  - id: "sep-modal3-l4-p4"
+    sentence: "*Éthique*, I, proposition 17, scolie : « je montrerai plus loin et sans le secours de cette Proposition que ___ n'appartiennent à la nature de Dieu »."
+    answer: "ni l'entendement ni la volonté"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l4-p5"
+    sentence: "« [...] ni l'entendement ni la volonté n'appartiennent à la nature de Dieu » (*Éthique*, I, ___)"
+    answer: "proposition 17, scolie"
+    alt: ["proposition 17", "17"]
+    citation: true
+  - id: "sep-modal3-l4-p6"
+    sentence: "__Pourquoi la série des choses finies ne s'explique-t-elle pas par l'un de ses membres ?__ Ce serait expliquer la chaîne par l'un de ses **___**."
+    answer: "maillons"
+    alt: []
+  - id: "sep-modal3-l4-p7"
+    sentence: "__Un fait contingent de plus__ n'avance en rien l'explication de l'**___** des faits contingents."
+    answer: "ensemble"
+    alt: []
+  - id: "sep-modal3-l4-p8"
+    sentence: "__Pourquoi, chez Curley, Dieu ne peut causer entièrement la série des choses finies__ : il ne cause entièrement aucun de ses **___**, et la collection ne semble rien de plus qu'eux."
+    answer: "membres"
+    alt: []
+  - id: "sep-modal3-l4-p9"
+    sentence: "__Si Dieu causait entièrement la série des choses finies__, elle existerait nécessairement, par le **principe de ___**."
+    answer: "transfert modal"
+    alt: ["transfert"]
+  - id: "sep-modal3-l4-p10"
+    sentence: "__Si la série des choses finies était nécessaire__, la nécessité passerait aussi à ses **___**."
+    answer: "membres"
+    alt: []
+  - id: "sep-modal3-l4-p11"
+    sentence: "__Curley a concédé__ qu'aucune explication ne rend raison de la série entière, avec **___**, en 1999."
+    answer: "Walski"
+    alt: []
+  - id: "sep-modal3-l4-p12"
+    sentence: "__Garder la raison suffisante sans restriction et la proposition 28 sans recréer le fossé__ : c'est la tentative de **___**."
+    answer: "Garrett"
+    alt: []
+  - id: "sep-modal3-l4-p13"
+    sentence: "__La question posée à Curley__ n'est pas pourquoi telle chose finie existe, mais pourquoi **toute la ___**, et non une autre."
+    answer: "série"
+    alt: []
+  - id: "sep-modal3-l4-p14"
+    sentence: "__Ce que la raison suffisante exige encore, sans volonté divine__ : une raison pour laquelle Dieu **réalise** cette série plutôt qu'une ___."
+    answer: "autre"
+    alt: []
+  - id: "sep-modal3-l4-p15"
+    sentence: "__Le dilemme de la lecture de Curley__ : elle respecte la **proposition ___** de la première partie et la thèse que tous les modes suivent de Dieu, mais renonce à la raison suffisante pour la série."
+    answer: "28"
+    alt: []
+  - id: "sep-modal3-l4-p16"
+    sentence: "__Rien n'indique que Spinoza__ **___** la raison suffisante : le prix de la lecture de Curley paraît trop élevé."
+    answer: "restreigne"
+    alt: ["limite"]
+  - id: "sep-modal3-l4-p17"
+    sentence: "__Ce que coûte la tentative de Garrett__ : garder la raison suffisante et la proposition 28, au prix du **___**."
+    answer: "nécessitarisme"
+    alt: []
+- id: "sep-modal3-l5"
+  title: "Garrett : la série entière suit de Dieu"
+  notes: |-
+    **{sky}Garrett{/sky} relit la proposition 28 : ce qu'elle nie, c'est seulement qu'une chose finie suive de Dieu {red}indépendamment de ses rapports aux autres{/red}. {coral}La série entière, elle, suit de la nature absolue de Dieu{/coral}, et sa nécessité passe à chacun de ses membres : Spinoza est nécessitariste.**
+
+    **Deux questions sur la proposition 28.** Les choses finies {red}ne suivent pas{/red} {teal}« de la nature d'un attribut de Dieu prise absolument »{/teal}, mais {green}suivent{/green} de Dieu {teal}« en tant qu'il est affecté d'une modification »{/teal}. D'où :
+    - __(1) quelle différence entre suivre de la nature absolue de Dieu et suivre de lui de cette seconde manière ?__
+    - __(2) pourquoi la manière dont une chose est considérée compte-t-elle ici ?__
+
+    **La réponse de Garrett.** Suivre de la nature absolue de Dieu, c'est suivre {amber}de façon inconditionnée, partout et toujours{/amber}, comme les modes infinis (propositions 21 à 23). Spinoza nie que les choses finies suivent ainsi, mais non qu'elles suivent de Dieu : ce serait recréer le fossé. Il nie seulement qu'{amber}une chose finie suive de la nature absolue de Dieu indépendamment de ses rapports aux autres choses finies{/amber}. Il reste possible que {coral}la collection entière des modes finis suive de la nature absolue de Dieu{/coral}, ou d'un mode infini.
+
+    | Ce qui suit | De la nature de Dieu |
+    | les modes infinis immédiats | absolue, directement |
+    | les modes infinis médiats | absolue, indirectement |
+    | la série entière des modes finis | absolue, indirectement |
+    | chaque mode fini, rapporté aux autres | non absolue |
+    | chaque mode fini, pris à part | ne suit pas |
+
+    **Le transfert de nécessité ignore la différence.** Les trois premières lignes donnent des choses nécessaires : la série suit indirectement de Dieu, mais nécessairement, comme les modes médiats. Et la quatrième aussi : la différence entre la série et chacun de ses membres tient à {pink}la nature absolue ou non absolue{/pink} de Dieu dont ils suivent, non à {green}la relation de « suivre de » elle-même{/green}. Or le principe de transfert {amber}est trop grossier pour voir cette différence{/amber} : il ne regarde que si une chose suit d'une source qui existe nécessairement. Ses deux conditions sont remplies : {coral}la nécessité passe de la série entière à chacun de ses membres, et le bureau existe nécessairement{/coral}. Spinoza peut dire à la fois que tout mode fini existe nécessairement et suit de Dieu d'une certaine façon, et qu'aucun ne suit de la nature absolue de Dieu.
+
+    **Mais tout tient à la manière de considérer.** Pris à part, le même bureau ne suit pas de Dieu, et n'existe pas nécessairement. La quatrième et la cinquième ligne désignent pourtant {amber}les mêmes choses finies{/amber} : la seule différence est {violet}la manière de les considérer{/violet}. D'où deux questions, plus précises :
+    - __(2') pourquoi la manière de considérer une chose dans ses rapports aux autres décide-t-elle si elle suit de Dieu ?__
+    - __(3) pourquoi la manière de considérer une chose décide-t-elle de son statut modal ?__
+
+    ! Pour Garrett, ce qui suit de la nature absolue de Dieu est {green}la série entière{/green}, {red}non chacun de ses membres{/red} ; mais la nécessité, elle, passe aux membres.
+  points:
+  - id: "sep-modal3-l5-p1"
+    sentence: "__Pour Garrett, la proposition 28 nie seulement__ qu'une chose finie suive de Dieu **___** de ses rapports aux autres."
+    answer: "indépendamment"
+    alt: []
+  - id: "sep-modal3-l5-p2"
+    sentence: "__La collection entière des modes finis suit de la nature absolue de Dieu__ : c'est la lecture de **___**."
+    answer: "Garrett"
+    alt: []
+  - id: "sep-modal3-l5-p3"
+    sentence: "__Pour Garrett__, ce qui suit de la nature absolue de Dieu, ce n'est pas chaque chose finie, mais **la ___ entière** des modes finis."
+    answer: "série"
+    alt: ["collection"]
+  - id: "sep-modal3-l5-p4"
+    sentence: "__Pour Garrett, suivre de la nature absolue de Dieu__, c'est suivre de façon **___**, partout et toujours, comme les modes infinis."
+    answer: "inconditionnée"
+    alt: []
+  - id: "sep-modal3-l5-p5"
+    sentence: "__Pour Garrett, chaque mode fini, rapporté aux autres membres de la série__, suit de la nature **___** de Dieu."
+    answer: "non absolue"
+    alt: []
+  - id: "sep-modal3-l5-p6"
+    sentence: "__Pour Garrett, chaque mode fini pris à part, indépendamment des autres__, **___** de la nature de Dieu."
+    answer: "ne suit pas"
+    alt: []
+  - id: "sep-modal3-l5-p7"
+    sentence: "__Pourquoi la nécessité passe-t-elle de la série entière à ses membres ?__ Le principe de transfert est trop **___** pour voir la différence entre nature absolue et non absolue."
+    answer: "grossier"
+    alt: []
+  - id: "sep-modal3-l5-p8"
+    sentence: "__Ce que regarde seulement le principe de transfert__ : si une chose **suit d'une source** qui ___."
+    answer: "existe nécessairement"
+    alt: []
+  - id: "sep-modal3-l5-p9"
+    sentence: "__Conséquence de la lecture de Garrett__ : la nécessité passe de la série entière à chacun de ses membres, et Spinoza est **___**."
+    answer: "nécessitariste"
+    alt: []
+  - id: "sep-modal3-l5-p10"
+    sentence: "__Dans la lecture de Garrett__, le bureau rapporté aux autres choses finies et le bureau pris à part ne diffèrent que par la **manière de le ___**."
+    answer: "considérer"
+    alt: ["concevoir"]
+  - id: "sep-modal3-l5-p11"
+    sentence: "__La question que laisse la lecture de Garrett__ : pourquoi la manière de considérer une chose décide-t-elle de son **statut ___** ?"
+    answer: "modal"
+    alt: []
+  - id: "sep-modal3-l5-p12"
+    sentence: "__Proposition 28 de la première partie__ : les choses finies ne suivent pas « de la nature d'un attribut de Dieu prise absolument », mais de Dieu « en tant qu'il est ___ »."
+    answer: "affecté d'une modification"
+    alt: []
+    citation: true
+  - id: "sep-modal3-l5-p13"
+    sentence: "__Première des deux questions sur la proposition 28__ : quelle différence entre suivre de la nature **___** de Dieu et suivre de lui en tant qu'il est affecté d'une modification ?"
+    answer: "absolue"
+    alt: []
+  - id: "sep-modal3-l5-p14"
+    sentence: "__Seconde des deux questions sur la proposition 28__ : pourquoi la **manière dont une chose est ___** compte-t-elle ici ?"
+    answer: "considérée"
+    alt: ["conçue"]
+  - id: "sep-modal3-l5-p15"
+    sentence: "__Pourquoi Spinoza ne peut nier que les choses finies suivent de Dieu__ : ce serait recréer le **___**."
+    answer: "fossé"
+    alt: ["hiatus"]
+  - id: "sep-modal3-l5-p16"
+    sentence: "__Pour Garrett, la série entière des modes finis__ suit de la nature absolue de Dieu **indirectement**, comme les modes infinis ___."
+    answer: "médiats"
+    alt: []
+  - id: "sep-modal3-l5-p17"
+    sentence: "__Pour Garrett, la différence entre la série et ses membres__ tient à la nature absolue ou non absolue de Dieu dont ils suivent, non à la **relation de ___** elle-même."
+    answer: "suivre de"
+    alt: []
+  - id: "sep-modal3-l5-p18"
+    sentence: "__La conclusion de Garrett__ : tout mode fini existe nécessairement, et pourtant **aucun** ne suit de la nature ___ de Dieu."
+    answer: "absolue"
+    alt: []
+- id: "sep-modal3-l6"
+  title: "La série est-elle plus que ses membres ?"
+  notes: |-
+    **La lecture de Garrett se heurte à une objection : {red}si la série entière suit de la nature absolue de Dieu, chacun de ses membres en suit aussi{/red}. Elle ne tient que si {coral}la série est plus que la somme de ses membres{/coral}, question ouverte.**
+
+    **L'objection** ({sky}Curley et Walski{/sky}, 1999 ; {sky}Huenemann{/sky}, 1999). Garrett veut une grande différence entre la manière dont {amber}la série entière{/amber} suit de Dieu et celle dont {amber}chacun de ses membres{/amber} en suit. Mais essayez de {yellow}couvrir de café la collection des objets d'un bureau sans couvrir de café chacun d'eux{/yellow} : c'est impossible, car que la collection soit couverte de café n'est rien de plus que chacun des objets le soit. De même, on voit mal comment {red}la série aurait la propriété de suivre de la nature absolue de Dieu{/red} si {red}aucun membre ne l'a{/red}.
+
+    **La réponse la plus prometteuse : la série n'est pas un simple total.** Les mots « série » ou « collection » suggèrent que les propriétés du tout {pink}viennent après celles des membres et en dérivent{/pink}. Spinoza désigne rarement l'ensemble des modes finis d'un seul mot ; il les range parfois sous {amber}« l'ordre de la nature »{/amber} et les appelle deux fois une « série », hors de l'*Éthique*. Surtout, il suggère parfois que {green}le tout est antérieur à ses parties{/green} : ainsi du {yellow}ver qui vivrait dans le sang{/yellow} et prendrait chaque particule pour un tout, faute de voir la nature du sang entier (*lettre 32*). Mais ailleurs, il semble dire que {pink}les parties sont antérieures au tout{/pink}.
+
+    **Ce qui reste ouvert.** La série des modes finis est-elle {amber}un tout qui précède ses membres{/amber}, ou {amber}une simple somme{/amber} ? Et, si c'est un tout, suivre de la nature absolue de Dieu est-il une de ses propriétés qui ne se réduisent pas à celles des membres ? La réponse dépend sans doute d'une question que les interprètes débattent encore : {coral}la collection des modes finis est-elle elle-même un mode infini ?{/coral} La face de l'univers entier, que Spinoza donne pour exemple de mode infini, invite à le penser.
+
+    ! L'objection du café vaut contre un tout {red}qui n'est que la somme de ses parties{/red}, non contre {green}un tout antérieur à elles{/green}.
+  points:
+  - id: "sep-modal3-l6-p1"
+    sentence: "__L'objection à Garrett__ : si la série entière suit de la nature absolue de Dieu, **chacun de ses ___** en suit aussi."
+    answer: "membres"
+    alt: []
+  - id: "sep-modal3-l6-p2"
+    sentence: "__L'image de l'objection à Garrett__ : on ne peut couvrir de **___** la collection des objets d'un bureau sans en couvrir chacun."
+    answer: "café"
+    alt: []
+  - id: "sep-modal3-l6-p3"
+    sentence: "__L'objection du café, contre la lecture de Garrett__, est faite par Curley et Walski, et par **___** (1999)."
+    answer: "Huenemann"
+    alt: []
+  - id: "sep-modal3-l6-p4"
+    sentence: "__La lecture de Garrett ne tient que si__ la série des modes finis est **plus que la ___** de ses membres."
+    answer: "somme"
+    alt: []
+  - id: "sep-modal3-l6-p5"
+    sentence: "__Les mots « série » ou « collection »__ suggèrent que les propriétés du tout **___** de celles des membres."
+    answer: "dérivent"
+    alt: ["viennent"]
+  - id: "sep-modal3-l6-p6"
+    sentence: "__Spinoza range parfois l'ensemble des modes finis__ sous l'expression « l'**___** »."
+    answer: "ordre de la nature"
+    alt: []
+  - id: "sep-modal3-l6-p7"
+    sentence: "__Le tout antérieur à ses parties__ : le ver qui vivrait dans le **___** et prendrait chaque particule pour un tout."
+    answer: "sang"
+    alt: []
+  - id: "sep-modal3-l6-p8"
+    sentence: "__L'exemple du ver qui vivrait dans le sang__ se trouve dans la **lettre ___**."
+    answer: "32"
+    alt: []
+  - id: "sep-modal3-l6-p9"
+    sentence: "__La question que débattent encore les interprètes__ : la collection des modes finis est-elle elle-même un **mode ___** ?"
+    answer: "infini"
+    alt: []
+  - id: "sep-modal3-l6-p10"
+    sentence: "__L'objection du café vaut contre un tout__ qui n'est que la somme de ses parties, non contre un tout **___** à elles."
+    answer: "antérieur"
+    alt: []
+  - id: "sep-modal3-l6-p11"
+    sentence: "__Ailleurs pourtant, Spinoza semble dire__ que les **parties** sont ___ au tout."
+    answer: "antérieures"
+    alt: []
+  - id: "sep-modal3-l6-p12"
+    sentence: "__Le ver qui vivrait dans le sang__ prendrait chaque **particule** pour un ___, faute de voir la nature du sang entier."
+    answer: "tout"
+    alt: []
+  - id: "sep-modal3-l6-p13"
+    sentence: "__Spinoza appelle deux fois__ l'ensemble des modes finis une « ___ », hors de l'*Éthique*."
+    answer: "série"
+    alt: []
+  - id: "sep-modal3-l6-p14"
+    sentence: "__Si la collection des modes finis était un mode infini__, elle rappellerait l'exemple que Spinoza en donne à Schuller : la **face de ___**."
+    answer: "l'univers entier"
+    alt: ["tout l'univers"]
