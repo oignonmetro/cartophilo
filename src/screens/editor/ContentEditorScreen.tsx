@@ -249,6 +249,16 @@ export default function ContentEditorScreen() {
     if (!track || !unit?.lessons.some((l) => l.id === saved.lesson)) return
     void openLesson(saved.course!, track, saved.unit!, saved.lesson!).then(() => {
       if (saved.view && (saved.view === 'notes' || track.kind === 'grammar')) setView(saved.view)
+      // Déplie le chemin jusqu'à la leçon (piste, grand groupe, groupe, unité) : les <details>
+      // de l'arborescence ne sont pas contrôlés, on les ouvre donc directement dans le DOM.
+      const key = `${saved.course}/${track.id}/${saved.unit}/${saved.lesson}`
+      requestAnimationFrame(() => {
+        const button = document.querySelector(`[data-lesson-key="${CSS.escape(key)}"]`)
+        for (let node = button?.parentElement; node; node = node.parentElement) {
+          if (node instanceof HTMLDetailsElement) node.open = true
+        }
+        button?.scrollIntoView({ block: 'center' })
+      })
     })
   }, [tree, openLesson])
 
@@ -789,6 +799,7 @@ export default function ContentEditorScreen() {
                                     >
                                       <button
                                         type="button"
+                                        data-lesson-key={`${course.id}/${track.id}/${unit.id}/${lesson.id}`}
                                         onClick={() => openLesson(course.id, track, unit.id, lesson.id)}
                                         className={`flex-1 rounded-lg px-2 py-1 text-left text-xs ${
                                           active ? 'bg-teal/15 font-bold text-teal-deep' : 'text-ink-soft hover:bg-ink/5'
