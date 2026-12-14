@@ -14,7 +14,7 @@ tagline: Explication de texte.
 status: available
 default: false
 layout: library
-version: 107
+version: 108
 
 tracks:
   - id: glossaire
@@ -25,13 +25,24 @@ tracks:
     icon: glossary
     units: [g-activite-vitale, g-etre-generique, g-travail-aliene, g-corps-non-organique, g-metabolisme, g-etre-naturel, g-besoin, g-expression-de-la-vie, g-vie-generique, g-vie-materielle, g-survie, g-vie-accomplie, g-vie-animale, g-animal-homme, g-milieu, g-subsomption, g-abolition-du-travail, g-argent, g-homme-total, g-communaute]
 
-  - id: idees
-    title: Idées
-    subtitle: Thèses et arguments
+  # La piste Idées est scindée en deux (2026-12-14) : le cours magistral et le
+  # cours écrit de Fischbach, puis les cours tirés d'articles et de chapitres
+  # de commentaire (SEP, Sève, Quétier, scan sur le travail).
+  - id: cours
+    title: Cours
+    subtitle: Thèses et arguments, d'après les cours
     kind: grammar
     color: violet
     icon: bulb
-    units: [sep-marx1, sep-marx2, sep-marx3, sep-marx4, philo1, philo2, philo3, philo4, philo5, philo6, philo7, ali1, ali2, ali3, ali4, ali5, ali6, ali7, ali8, ali9, ali10, ali11, ali12, ali13, ali14, ali15, ali16, ali17, ali18, ali19, ali20, ideo, verite1, verite2, verite3, hasard1, hasard2, hasard3]
+    units: [ali1, ali2, ali3, ali4, ali5, ali6, ali7, ali8, ali9, ali10, ali11, ali12, ali13, ali14, ali15, ali16, ali17, ali18, ali19, ali20, ideo]
+
+  - id: manuel
+    title: Manuel
+    subtitle: Thèses et arguments, d'après les commentaires
+    kind: grammar
+    color: green
+    icon: book
+    units: [sep-marx1, sep-marx2, sep-marx3, sep-marx4, philo1, philo2, philo3, philo4, philo5, philo6, philo7, verite1, verite2, verite3, hasard1, hasard2, hasard3]
 
   - id: textes
     title: Textes
