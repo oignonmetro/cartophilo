@@ -536,8 +536,19 @@ la mettre en mouvement, et celui-ci d'un autre encore… »).
   *aphaíresis*, *ópsis ḗdē génomenos*, *agōn eschatos*).
 - **Plusieurs trous**, à titre exceptionnel et seulement par nécessité
   syntaxique (voir `content/philosophie.md`).
-- **Les renvois** à un autre traité avec les deux numérotations en réponse
-  (« 10 (V, 1) », `alt: ["10", "V, 1"]`).
+- **L'ordre de Porphyre (les Ennéades) n'est jamais qu'entre crochets, et
+  jamais dans une réponse** (2026-12-14). Un traité se désigne par son
+  numéro chronologique : « traité 11, chap. 2 ». Si l'on donne sa place dans
+  les Ennéades, elle suit le numéro, entre crochets : « traité 11 [V, 2],
+  chap. 2 », « Traité 7 [V, 4] : *titre* » ; jamais « V, 2 [11], 2 » ni
+  « (V, 2) ». La réponse d'une carte de renvoi est le numéro seul (`answer:
+  "10"`, entre guillemets), sans la numérotation des Ennéades ni dans
+  `answer` ni dans `alt`. Cela vaut pour les rappels, les phrases, les titres
+  de groupe et les commentaires de tête. Les renvois à un autre ouvrage (le
+  *De l'âme*, II, 2) ne sont pas concernés.
+- **Les renvois** à un autre traité : le numéro chronologique seul en
+  réponse (« 10 », jamais « 10 (V, 1) »), la place dans les Ennéades, si elle
+  figure dans la phrase, entre crochets (« traité ___ [V, 1] »).
 - **Des variantes** (`alt`) pour ce qui se dit de deux façons sans
   différence de sens (« une seule et même beauté », « saint Augustin ») ;
   inutile pour les accents et les apostrophes, que la correction ignore.

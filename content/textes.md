@@ -24,7 +24,8 @@ la même année ; la compilation refuse un titre sans date. Pour une période,
 Le `subtitle` d'une unité de texte est sa **référence**, affichée en tête de
 chacun de ses exercices : le titre de l'œuvre en italique, puis la place du
 passage. « *Éthique*, I, Appendice » ; chez Plotin, « Traité 7 (*titre du
-traité*), chap. 2, l. 27-48 ». Il est donc obligatoire, et complet à lui seul.
+traité*), chap. 2, l. 27-48 » ; l'ordre de Porphyre, s'il y figure, est entre
+crochets (« Traité 7 [V, 4] ») et ne se trouve jamais dans une réponse. Il est donc obligatoire, et complet à lui seul.
 Quand l'unité articule plusieurs textes, le `source` d'un paragraphe, écrit de
 même, le remplace sur ses exercices.
 

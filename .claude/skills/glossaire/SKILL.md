@@ -284,7 +284,9 @@ et la remplacer par un renvoi.
   réservée aux traités ; au survol, la bulle donne le titre du traité ; au
   clic, la feuille montre son résumé de la piste Repérage, d'où l'on ouvre
   son cours. Ne jamais les colorer à la main. Repère : « ([[traite30|traité
-  30]], chap. 10) », sans la numérotation des Ennéades ; « (…, chap. 3,
+  30]], chap. 10) », sans la numérotation des Ennéades (si on la donne, elle
+  est entre crochets : « [[traite30|traité 30]] [III, 8], chap. 10 », jamais
+  dans une réponse de carte) ; « (…, chap. 3,
   l. 36-38) » quand les lignes sont sûres.
 - **Pas de redite du traité** : dans un paragraphe où le traité vient
   d'être nommé, le repère suivant donne le chapitre seul. « Le
@@ -534,8 +536,9 @@ portent en priorité sur :
 - **le problème qu'elle résout**, en carte d'argument dont le trou est le
   pivot ;
 - **les citations des lieux décisifs**, en cascade pour le passage principal ;
-- **les repères** de ces lieux (le traité, avec ses deux numérotations en
-  réponse : « 50 (III, 5) », `alt: ["50", "III, 5"]`) ;
+- **les repères** de ces lieux (le traité, par son numéro chronologique
+  seul en réponse : « 50 », jamais « 50 (III, 5) » ; l'ordre de Porphyre, s'il
+  figure dans la phrase, y est entre crochets : « traité ___ [III, 5] ») ;
 - **le contresens** : ce que la notion n'est pas, troué sur le terme qui
   fait la différence ;
 - pour une distinction, **le critère** et **chaque pôle**, le tableau se
