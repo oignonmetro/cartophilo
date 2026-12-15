@@ -416,11 +416,9 @@ export function RuleNote({
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.25 }}
-          className={`card-3d mx-auto flex w-full max-w-lg flex-col gap-4 px-6 py-6 md:max-w-3xl md:px-10 md:py-10 lg:max-w-[52rem] xl:max-w-[68rem] 2xl:max-w-[80rem] ${
-            exercise.passage?.text && !exercise.intro ? 'xl:grid xl:grid-cols-2 xl:items-start xl:gap-x-10' : ''
-          }`}
+          className="card-3d mx-auto flex w-full max-w-lg flex-col gap-4 px-6 py-6 md:max-w-3xl md:px-10 md:py-10 lg:max-w-[52rem] xl:max-w-[64rem] 2xl:max-w-[72rem] xl:py-7"
         >
-          <header className="flex flex-col gap-3 xl:col-span-2">
+          <header className="flex flex-col gap-3">
             <span className={`h-1.5 w-10 rounded-full ${tone.accent}`} />
             <h2 className="text-2xl leading-tight font-black text-balance md:text-3xl">{exercise.title}</h2>
           </header>
@@ -437,18 +435,14 @@ export function RuleNote({
           {/* Sous le paragraphe cité, son explication : le titre les
               distingue, pour qu'on ne lise pas le commentaire comme la
               suite du texte. */}
-          {notes.trim() && (
-            <div className="flex flex-col gap-4">
-              {exercise.passage?.text && (
-                <p className={`text-xs font-black tracking-widest uppercase ${tone.eyebrow}`}>Explication</p>
-              )}
-              <NoteBlocks notes={notes} tone={tone} />
-            </div>
+          {exercise.passage?.text && notes.trim() && (
+            <p className={`text-xs font-black tracking-widest uppercase ${tone.eyebrow}`}>Explication</p>
           )}
+          {notes.trim() && <NoteBlocks notes={notes} tone={tone} />}
         </motion.div>
       </div>
 
-      <div className="w-full max-w-lg shrink-0 self-center pt-1 md:max-w-3xl lg:max-w-[50rem] xl:max-w-[66rem] 2xl:max-w-[78rem]">
+      <div className="w-full max-w-lg shrink-0 self-center pt-1 md:max-w-3xl lg:max-w-[50rem] xl:max-w-[62rem] 2xl:max-w-[70rem]">
         {footer ?? (
           <Button block tone={tone.button} onClick={onNext}>
             C'est parti

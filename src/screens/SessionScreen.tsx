@@ -594,7 +594,7 @@ function SessionRunner({
   if (paused) {
     return (
       <div
-        className="mx-auto flex w-full max-w-md flex-col overflow-hidden md:max-w-3xl lg:max-w-[52rem] xl:max-w-[68rem] 2xl:max-w-[80rem]"
+        className="mx-auto flex w-full max-w-md flex-col overflow-hidden md:max-w-3xl lg:max-w-[52rem] xl:max-w-[64rem] 2xl:max-w-[72rem]"
         style={{ height: 'var(--app-vh, 100dvh)' }}
       >
         <SessionPause
@@ -630,7 +630,7 @@ function SessionRunner({
     // fichier (voir `useKeyboardOpen`, plus bas) n'existe simplement pas
     // sur un ordinateur, la carte peut y respirer.
     <div
-      className="mx-auto flex w-full max-w-md flex-col overflow-hidden md:max-w-3xl lg:max-w-[52rem] xl:max-w-[68rem] 2xl:max-w-[80rem]"
+      className="mx-auto flex w-full max-w-md flex-col overflow-hidden md:max-w-3xl lg:max-w-[52rem] xl:max-w-[64rem] 2xl:max-w-[72rem]"
       style={{ height: 'var(--app-vh, 100dvh)' }}
     >
       <header className="flex items-center gap-3 px-4 py-3 md:py-5">
