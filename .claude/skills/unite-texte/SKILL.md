@@ -50,9 +50,10 @@ Ce qu'elles ont en commun, et qu'on reprend :
 - **Une leçon par proposition ou par incise** (de cinq à une quarantaine de
   mots), les leçons d'une même partie partageant `label` et `part`.
 - **Le rappel** s'ouvre sur ce que fait le segment, reformulé en une phrase
-  de thèse ; puis il avance par questions en gras sur les mots du texte
-  (« Pourquoi « En outre » ? », « Pourquoi « donc » ? », « Pourquoi deux
-  expressions ? »), chacune menée jusqu'à sa conclusion ; les notions en
+  de thèse ; puis il produit l'analyse et la justifie par les mots du texte
+  (« Marx expose, comme l'indique le conditionnel, la thèse qu'il écarte »),
+  chaque raison menée jusqu'à sa conclusion, jamais en « Pourquoi X ? Parce
+  que Y » (voir « Affirmer, puis justifier ») ; les notions en
   encadré à leur première apparition ; un exemple concret pour ce qui est
   abstrait ; la prémisse implicite dépliée ; les autres textes de l'auteur et
   les adversaires convoqués là où ils éclairent un mot ; un piège à la fin
@@ -537,7 +538,8 @@ commentaire du passage, pas un résumé d'une ligne.
 qu'il touche (« pourquoi ce mot ? pourquoi cette phrase ici ? pourquoi
 « donc » ? ») et n'accepte rien qui ne soit justifié : il cherche chaque
 prémisse implicite, chaque articulation, même imperceptible, et mène chaque
-question jusqu'à sa conclusion, en gras (`**Pourquoi… ?**`). Le niveau ne
+question jusqu'à sa conclusion ; mais ces questions restent dans l'atelier,
+le rappel n'en donne que la réponse (ci-dessous). Le niveau ne
 règle que **ce sur quoi** portent ces questions : chaque mot (`approfondie`),
 chaque phrase (`normale`), la chaîne d'arguments du passage (`allegee`).
 C'est le reproche de l'utilisateur aux premières versions de `m1844` à
@@ -579,6 +581,27 @@ Le rappel contient :
   membres colorés comme le reste du rappel. Une notion déjà définie ne se
   redéfinit pas plus loin : l'explication s'en sert.
 
+### Affirmer, puis justifier
+
+Demandé par l'utilisateur le 2026-12-17, sur `n1867b`. Le rappel ne procède
+pas par « **Pourquoi X ?** Parce que Y » : il énonce l'analyse, et la justifie
+par les particularités du texte (un mode, une conjonction, un adverbe, une
+reprise). Son modèle : « Marx expose, comme l'indique le conditionnel, la
+thèse **qu'il écarte** : […]. Ce qu'il refuse, c'est cet ordre. »
+
+### D'après un rapport de jury
+
+- Toutes les analyses **positives** du rapport figurent dans les rappels, en
+  entier : échos à d'autres textes, notes, références, étymologies, exemples.
+  On peut reformuler, jamais résumer ni paraphraser.
+- Un texte cité par le rapport se cite **au mot près**, avec sa référence,
+  dans la traduction de référence ; quand celle-ci ne l'a pas (les notes du
+  *Capital* I, absentes du texte GEME), dans la traduction que cite le rapport.
+- Les **contresens** relevés vont dans un encadré piège (`! …`), à l'étape où
+  ils se commettent ; il n'est pas nécessaire de les reprendre tous.
+- Avant de publier, relire le rapport paragraphe par paragraphe en face des
+  rappels, et vérifier chaque citation par script.
+
 ### Situer chaque morceau dans l'économie du texte
 
 **Dans toute unité de texte, à tous les niveaux** (demandé par l'utilisateur
@@ -587,9 +610,8 @@ rapport aux autres, et ce qui s'y joue. On ne comprend un passage qu'en le
 rapportant à ce qui précède et à ce qui suit. Modèle : `platon-phedre-ame`.
 
 - **Où** : en tête du rappel, juste après la thèse, dans un paragraphe ouvert
-  par une question en gras propre au passage (« **À quoi sert cette première
-  étape ?** », « **Pourquoi prouver une absence de naissance, quand on
-  cherchait l'immortalité ?** »), jamais une étiquette répétée de leçon en
+  par une affirmation en gras propre au passage (« **Cette première étape
+  établit…** »), et non par une question ; jamais une étiquette répétée de leçon en
   leçon (« Fonction : », « Enjeu : »).
 - **Quoi** : le **rôle argumentatif précis** du morceau dans l'économie
   générale du texte, aux deux échelles (précisé le 2026-12-04) : proche (le
