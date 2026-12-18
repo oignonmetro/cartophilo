@@ -1,0 +1,584 @@
+# Cours tiré du Quizlet de l'utilisateur « Wittgenstein : le Tractatus
+# logico-philosophicus » (schéma de l'échiquier compris), complété et éclairé
+# par Chiara Pastorini, *Ludwig Wittgenstein, une introduction*, chap. 1, « Le
+# "premier" Wittgenstein » (Pocket), qui suit lui-même Sandro Soleri, *Note al
+# Tractatus*. Première unité : la structure du livre et son ontologie
+# (propositions 1 à 2.063).
+#
+# Citations du *Tractatus* : celles du Quizlet, à défaut celles que donne
+# Pastorini. Provisoire : à aligner sur la traduction de référence, que
+# l'utilisateur fournira plus tard.
+#
+# Les phrases de Pastorini ne s'apprennent pas en morceaux : leur thèse a sa
+# carte, leur phrase non.
+
+id: witt-tractatus1
+title: "Le monde, les faits, les objets"
+subtitle: "Structure du *Tractatus*, ontologie, analogie des échecs (1-2.063)"
+icon: bulb
+color: blue
+group: "Wittgenstein : le Tractatus"
+lessons:
+- id: wt1-l1
+  title: "Sept propositions pour tracer une limite"
+  notes: |-
+    **Le** {sky}***Tractatus logico-philosophicus***{/sky} **est un livre de** {violet}**logique philosophique**{/violet} **qui veut** {amber}**tracer une limite à l'expression des pensées**{/amber}**, c'est-à-dire séparer ce qui a un sens de ce qui n'en a pas.** Cette première leçon donne le but et le plan du livre : tout ce qui suit, du monde aux propositions de la logique, de la science et de l'éthique, sert à tracer cette limite.
+
+    **Le livre est sorti de la guerre.** Wittgenstein le compose à partir des carnets tenus au front pendant la Première Guerre mondiale (les {sky}*Carnets 1914-1916*{/sky}), l'achève en 1918 sous le titre {blue}*Logisch-philosophische Abhandlung*{/blue}, le publie en 1921 avec une introduction de {sky}Russell{/sky}, puis en anglais en 1922 ; le titre latin, proposé par {sky}Moore{/sky}, fait écho au {sky}*Traité théologico-politique*{/sky} de Spinoza.
+
+    **Ce qui se pense ne se borne pas de l'intérieur de la pensée, mais de l'intérieur du langage.** Wittgenstein ne trace pas la limite {pink}de la pensée{/pink} : pour la tracer, {coral}il faudrait penser les deux côtés de la limite{/coral}, donc penser ce qu'on ne peut pas penser. Il trace donc la limite {green}de l'expression des pensées{/green}, depuis l'intérieur du langage : {coral}ce qui est au-delà n'est pas un domaine inaccessible, c'est du{/coral} {violet}non-sens{/violet} ({blue}*Unsinn*{/blue}). Le geste rappelle la critique kantienne, où la raison juge ses propres limites (la différence sera faite plus loin).
+
+    **Le point essentiel est la distinction entre dire et montrer.** Wittgenstein l'écrit à {sky}Russell{/sky} en lui envoyant le manuscrit (lettre de 1919) : {teal}« Le point essentiel est{/teal} la théorie qui distingue {teal}ce qui peut être exprimé{/teal} (*gesagt*) par des propositions [...] et {teal}ce qui ne peut pas être dit, mais seulement montré{/teal}. Et cette théorie est, à mon sens, {teal}le problème cardinal de la philosophie. »{/teal} La logique elle-même n'en est qu'un {coral}corollaire{/coral}.
+
+    **Et ce qui compte le plus est ce qui n'est pas écrit.** À l'éditeur {sky}Ludwig von Ficker{/sky}, il présente ainsi son livre : {teal}« Mon travail consiste en deux parties,{/teal} celle qui est là et {teal}tout ce que je n'ai pas écrit{/teal}. Et c'est justement {teal}la deuxième qui est la partie importante. »{/teal} Car le livre {coral}trace de l'intérieur les limites du domaine de l'{/coral}{violet}éthique{/violet} : en se taisant à son sujet, il la met à sa place.
+
+    **Le livre tient en** {amber}**sept propositions principales**{/amber}**, numérotées de 1 à 7, et en leurs commentaires numérotés selon un système** {violet}**décimal**{/violet} : 2.1 commente 2, 2.01 précède 2.1, 2.011 commente 2.01. Le nombre de décimales dit le **rang hiérarchique** d'une remarque (la numérotation vient des *Principia mathematica* de Russell), même si Wittgenstein ne s'y tient pas toujours. Les propositions 1 et 2 sont {green}ontologiques{/green} (le monde), 3 à 6 {green}logiques{/green} (la pensée, la proposition, la logique) :
+
+    | Lieu | Ce qui s'y joue |
+    | 1-1.21 | Le **monde** se décompose en faits |
+    | 2-2.225 | Les **états de choses**, les objets, puis la **théorie de l'image** |
+    | 3-3.5 | La **pensée** et son expression dans la proposition |
+    | 4-4.53 | La **proposition**, image de la réalité : la théorie figurative |
+    | 5-5.641 | L'**atomisme** : les propositions complexes, fonctions de vérité des élémentaires |
+    | 6-6.54 | La logique, la science, l'éthique ; le **non-sens** des propositions du livre |
+    | 7 | Le **silence** sur ce dont on ne peut parler |
+
+    **La septième proposition est la seule sans commentaire**, et pour cause : {teal}« Sur ce dont on ne peut parler,{/teal} il faut {teal}garder le silence. »{/teal} (*Tractatus*, 7). Un commentaire décimal parlerait encore de ce dont on ne peut parler.
+
+    **Un ordre qui n'est pas celui de la découverte.** Le livre s'ouvre sur le monde (1-2.063), mais {coral}ces thèses ontologiques ont été conçues après la théorie figurative de la proposition{/coral} : c'est parce que le langage figure le monde qu'il faut au monde la structure que le langage exige. L'{violet}isomorphisme{/violet} entre langage et réalité permet ensuite de passer d'un plan à l'autre.
+
+    ! Le *Tractatus* n'est pas une suite d'arguments mais une séquence d'**observations** qui fait voir les choses sous le bon angle : son but n'est pas de livrer des doctrines, mais de mettre le lecteur en position de voir lui-même.
+  points:
+  - id: wt1-l1-p1
+    sentence: "**Le *Tractatus*** veut __tracer une limite__ non pas à la pensée, mais à ___."
+    answer: "l'expression des pensées"
+    alt: ["l'expression de la pensée"]
+  - id: wt1-l1-p2
+    sentence: "Wittgenstein ne trace pas de limite à **la pensée** elle-même, car il faudrait pour cela __penser les deux côtés de la__ ___, donc penser ce qu'on ne peut pas penser."
+    answer: "limite"
+    alt: []
+  - id: wt1-l1-p3
+    sentence: "Tracée depuis l'intérieur du langage, la limite laisse au-delà d'elle non pas un domaine inaccessible, mais __du__ ___ (*Unsinn*)."
+    answer: "non-sens"
+    alt: ["non sens"]
+  - id: wt1-l1-p4
+    sentence: "Comme son titre l'indique, le *Tractatus logico-philosophicus* est __un livre de__ ___ : il porte sur la nature du langage et son rapport au monde."
+    answer: "logique philosophique"
+    alt: []
+  - id: wt1-l1-p5
+    sentence: "Lettre à Russell, 1919 : « Le point essentiel est la théorie qui distingue ce qui peut être exprimé (*gesagt*) par des propositions [...] et ce qui ne peut pas être dit, mais seulement ___. »"
+    answer: "montré"
+    alt: []
+    citation: true
+  - id: wt1-l1-p6
+    sentence: "Lettre à Russell, 1919 : « Et cette théorie est, à mon sens, le problème ___ de la philosophie. »"
+    answer: "cardinal"
+    alt: []
+    citation: true
+  - id: wt1-l1-p7
+    sentence: "« Le point essentiel est la théorie qui distingue ce qui peut être exprimé (*gesagt*) par des propositions [...] et ce qui ne peut pas être dit, mais seulement montré. » (lettre à ___, 1919)"
+    answer: "Russell"
+    alt: ["Bertrand Russell"]
+    citation: true
+  - id: wt1-l1-p8
+    sentence: "Dans la lettre à Russell de 1919, toute l'affaire des **propositions logiques** n'est qu'un ___ de la distinction entre dire et montrer."
+    answer: "corollaire"
+    alt: []
+  - id: wt1-l1-p9
+    sentence: "Lettre à Ficker : « Mon travail consiste en deux parties, celle qui est là et ___. »"
+    answer: "tout ce que je n'ai pas écrit"
+    alt: []
+    citation: true
+  - id: wt1-l1-p10
+    sentence: "Lettre à Ficker : « Mon travail consiste en deux parties, celle qui est là et tout ce que je n'ai pas écrit. Et c'est justement ___ qui est la partie importante. »"
+    answer: "la deuxième"
+    alt: ["la seconde"]
+    citation: true
+  - id: wt1-l1-p11
+    sentence: "« Mon travail consiste en deux parties, celle qui est là et tout ce que je n'ai pas écrit. » (lettre à ___)"
+    answer: "Ficker"
+    alt: ["Ludwig von Ficker", "von Ficker"]
+    citation: true
+  - id: wt1-l1-p12
+    sentence: "En se taisant sur elle, le *Tractatus* trace __de l'intérieur les limites du domaine de__ ___."
+    answer: "l'éthique"
+    alt: ["éthique"]
+  - id: wt1-l1-p13
+    sentence: "Le *Tractatus* se compose de ___ **propositions principales**, numérotées par des nombres entiers."
+    answer: "sept"
+    alt: ["7"]
+  - id: wt1-l1-p14
+    sentence: "Les commentaires des propositions principales sont numérotés selon un système ___, dont le nombre de chiffres dit le rang hiérarchique de la remarque."
+    answer: "décimal"
+    alt: []
+  - id: wt1-l1-p15
+    sentence: "Les **sections ontologiques** du *Tractatus*, consacrées au monde, sont les propositions ___."
+    answer: "1-2"
+    alt: ["1 et 2", "1 à 2"]
+  - id: wt1-l1-p16
+    sentence: "Les **sections logiques** du *Tractatus*, consacrées à la pensée, à la proposition et à la logique, sont les propositions ___."
+    answer: "3-6"
+    alt: ["3 à 6"]
+  - id: wt1-l1-p17
+    sentence: "*Tractatus*, 7 : « Sur ce dont on ne peut parler, il faut ___. »"
+    answer: "garder le silence"
+    alt: ["se taire"]
+    citation: true
+  - id: wt1-l1-p18
+    sentence: "« Sur ce dont on ne peut parler, il faut garder le silence. » (*Tractatus*, ___)"
+    answer: "7"
+    alt: []
+    citation: true
+  - id: wt1-l1-p19
+    sentence: "La **septième proposition** est la seule à n'avoir aucun commentaire décimal : un commentaire parlerait encore de ___."
+    answer: "ce dont on ne peut parler"
+    alt: []
+  - id: wt1-l1-p20
+    sentence: "Les thèses sur le monde ouvrent le *Tractatus*, mais elles ont été conçues ___ la théorie figurative des propositions."
+    answer: "après"
+    alt: []
+  - id: wt1-l1-p21
+    sentence: "C'est l'___ entre les structures de la réalité et celles du langage qui permet de passer du plan ontologique au plan linguistique."
+    answer: "isomorphisme"
+    alt: []
+
+- id: wt1-l2
+  title: "Le monde est la totalité des faits"
+  notes: |-
+    **Le** {violet}**monde**{/violet} **n'est pas** {pink}**une collection de choses**{/pink}**, mais** {green}**la totalité des faits**{/green}**, et un fait est** {amber}**l'existence d'états de choses**{/amber}**.** Le *Tractatus* commence par décrire la réalité (1-2.063) : c'est à elle que le langage devra correspondre, et sa structure sera celle de la proposition.
+
+    **Le monde est fait de combinaisons, non de choses isolées.** {teal}« Le monde est{/teal} {teal}tout ce qui est le cas. »{/teal} (*Tractatus*, 1). Or ce qui est le cas, ce ne sont jamais des choses seules, mais des choses {amber}combinées{/amber} : {teal}« Le monde est{/teal} {teal}la totalité des faits, non des choses. »{/teal} (*Tractatus*, 1.1). Un inventaire du salon (une table, un chat, un tapis) ne dit pas encore comment est le monde ; {yellow}« le chat est sur le tapis »{/yellow} le dit (l'exemple est de Kenny). Le monde est donc une {coral}totalité articulée de faits{/coral}, ce qui rend vraies les propositions vraies.
+
+    ? État de choses : une combinaison possible d'objets ({blue}*Sachverhalt*{/blue}) : {teal}« L'état de choses est{/teal} {teal}une combinaison d'objets{/teal} (choses, entités). » (*Tractatus*, 2.01). Les états de choses sont des configurations d'objets, {amber}indépendantes les unes des autres{/amber} (2.061).
+
+    ? Fait : la réalisation d'un ou de plusieurs états de choses ({blue}*Tatsache*{/blue}) : {teal}« Ce qui est le cas, le fait, est{/teal} {teal}l'existence d'états de choses. »{/teal} (*Tractatus*, 2).
+
+    **La différence entre l'état de choses et le fait est** {violet}**modale**{/violet}**.** L'état de choses est {amber}seulement possible{/amber} : il appartient à l'espace des combinaisons possibles des objets. Il devient un fait dès qu'il {amber}existe réellement{/amber}. D'où : {teal}« L'ensemble des états de choses{/teal} {teal}existants est le monde. »{/teal} (*Tractatus*, 2.04).
+
+    **Une autre lecture fait problème.** Dans une lettre à {sky}Russell{/sky}, Wittgenstein présente les états de choses comme {pink}les composantes{/pink} {pink}atomiques{/pink} {pink}des faits{/pink}, et les faits comme leurs agrégats moléculaires. Mais si tout état de choses était un fait, {coral}il ne pourrait pas y avoir de proposition élémentaire fausse{/coral} : une proposition élémentaire est l'image d'un état de choses, et elle est fausse quand cet état n'existe pas. Il faut donc tenir les deux distinctions ensemble : {green}possibilité et réalisation{/green}, {green}configuration et combinaison de configurations{/green}. Un fait est la {amber}réalisation{/amber} d'un ou de plusieurs états de choses.
+
+    **La réalité comprend aussi ce qui n'est pas le cas.** {teal}« L'existence et la non-existence des états de choses est{/teal} {teal}la réalité. »{/teal} (*Tractatus*, 2.06). Wittgenstein appelle {violet}fait positif{/violet} l'existence d'un état de choses, {violet}fait négatif{/violet} sa non-existence. Mais connaître le monde suffit à connaître le reste : {teal}« L'ensemble des états de choses existants détermine aussi{/teal} {teal}quels états de choses n'existent pas. »{/teal} (*Tractatus*, 2.05).
+
+    **Les faits négatifs n'ont pourtant pas d'existence dans le monde.** S'ils en avaient, le monde contiendrait aussi ce qui n'a pas lieu, contre 2.04. La négation ne correspond {red}à rien{/red} dans le monde : si le signe « ¬ » nommait un objet, {coral}« ¬¬p » dirait autre chose que « p »{/coral}, puisqu'il parlerait deux fois de « ¬ » (5.44). Or « p », « ¬p » et « ¬¬p » renvoient au même état de choses p, que « p » et « ¬¬p » affirment et que « ¬p » nie. La distinction entre faits positifs et négatifs est donc {coral}un artifice de la logique{/coral}, un effet de langage.
+
+    ! « Fait » et « état de choses » ne sont pas synonymes : un état de choses peut ne pas exister, un fait existe toujours.
+  points:
+  - id: wt1-l2-p1
+    sentence: "Le **monde** n'est pas une collection de choses : il se constitue des ___ d'objets, et non d'objets isolés."
+    answer: "combinaisons"
+    alt: ["combinaison"]
+  - id: wt1-l2-p2
+    sentence: "*Tractatus*, 1 : « Le monde est ___. »"
+    answer: "tout ce qui est le cas"
+    alt: []
+    citation: true
+  - id: wt1-l2-p3
+    sentence: "« Le monde est tout ce qui est le cas. » (*Tractatus*, ___)"
+    answer: "1"
+    alt: []
+    citation: true
+  - id: wt1-l2-p4
+    sentence: "*Tractatus*, 1.1 : « Le monde est la totalité des ___, non des choses. »"
+    answer: "faits"
+    alt: []
+    citation: true
+  - id: wt1-l2-p5
+    sentence: "*Tractatus*, 1.1 : « Le monde est la totalité des faits, non des ___. »"
+    answer: "choses"
+    alt: []
+    citation: true
+  - id: wt1-l2-p6
+    sentence: "« Le monde est la totalité des faits, non des choses. » (*Tractatus*, ___)"
+    answer: "1.1"
+    alt: []
+    citation: true
+  - id: wt1-l2-p7
+    sentence: "Le **monde** est une ___ de faits, agencés selon une certaine structure, et non une simple collection d'objets."
+    answer: "totalité articulée"
+    alt: []
+  - id: wt1-l2-p8
+    sentence: "Un **état de choses** est __une combinaison__ ___ d'objets."
+    answer: "possible"
+    alt: []
+  - id: wt1-l2-p9
+    sentence: "*Tractatus*, 2.01 : « L'état de choses est ___ (choses, entités). »"
+    answer: "une combinaison d'objets"
+    alt: []
+    citation: true
+  - id: wt1-l2-p10
+    sentence: "« L'état de choses est une combinaison d'objets (choses, entités). » (*Tractatus*, ___)"
+    answer: "2.01"
+    alt: []
+    citation: true
+  - id: wt1-l2-p11
+    sentence: "Les **états de choses** sont ___ les uns des autres : de l'existence de l'un, on ne peut rien conclure sur l'existence d'un autre."
+    answer: "indépendants"
+    alt: []
+  - id: wt1-l2-p12
+    sentence: "En allemand, **l'état de choses** se dit ___."
+    answer: "Sachverhalt"
+    alt: []
+  - id: wt1-l2-p13
+    sentence: "Le terme allemand *Sachverhalt* se traduit par ___."
+    answer: "état de choses"
+    alt: ["l'état de choses"]
+  - id: wt1-l2-p14
+    sentence: "En allemand, **le fait** se dit ___."
+    answer: "Tatsache"
+    alt: []
+  - id: wt1-l2-p15
+    sentence: "Le terme allemand *Tatsache* se traduit par ___."
+    answer: "fait"
+    alt: ["le fait"]
+  - id: wt1-l2-p16
+    sentence: "*Tractatus*, 2 : « Ce qui est le cas, le fait, est ___. »"
+    answer: "l'existence d'états de choses"
+    alt: []
+    citation: true
+  - id: wt1-l2-p17
+    sentence: "« Ce qui est le cas, le fait, est l'existence d'états de choses. » (*Tractatus*, ___)"
+    answer: "2"
+    alt: []
+    citation: true
+  - id: wt1-l2-p18
+    sentence: "La distinction entre **état de choses** et **fait** est ___ : l'état de choses est seulement possible, et devient un fait dès qu'il existe réellement."
+    answer: "modale"
+    alt: []
+  - id: wt1-l2-p19
+    sentence: "*Tractatus*, 2.04 : « L'ensemble des états de choses ___ est le monde. »"
+    answer: "existants"
+    alt: []
+    citation: true
+  - id: wt1-l2-p20
+    sentence: "« L'ensemble des états de choses existants est le monde. » (*Tractatus*, ___)"
+    answer: "2.04"
+    alt: []
+    citation: true
+  - id: wt1-l2-p21
+    sentence: "Si tout état de choses était un fait, comme le suggère une lettre à Russell, il ne pourrait pas y avoir de __proposition élémentaire__ ___."
+    answer: "fausse"
+    alt: []
+  - id: wt1-l2-p22
+    sentence: "Pour tenir ensemble les deux distinctions, on dira qu'un **fait** est __la__ ___ __d'un ou de plusieurs états de choses__."
+    answer: "réalisation"
+    alt: []
+  - id: wt1-l2-p23
+    sentence: "*Tractatus*, 2.06 : « L'existence et la non-existence des états de choses est ___. »"
+    answer: "la réalité"
+    alt: []
+    citation: true
+  - id: wt1-l2-p24
+    sentence: "« L'existence et la non-existence des états de choses est la réalité. » (*Tractatus*, ___)"
+    answer: "2.06"
+    alt: []
+    citation: true
+  - id: wt1-l2-p25
+    sentence: "Wittgenstein appelle **fait** ___ l'existence d'un état de choses."
+    answer: "positif"
+    alt: []
+  - id: wt1-l2-p26
+    sentence: "Wittgenstein appelle **fait** ___ la non-existence d'un état de choses."
+    answer: "négatif"
+    alt: []
+  - id: wt1-l2-p27
+    sentence: "*Tractatus*, 2.05 : « L'ensemble des états de choses existants détermine aussi ___. »"
+    answer: "quels états de choses n'existent pas"
+    alt: []
+    citation: true
+  - id: wt1-l2-p28
+    sentence: "« L'ensemble des états de choses existants détermine aussi quels états de choses n'existent pas. » (*Tractatus*, ___)"
+    answer: "2.05"
+    alt: []
+    citation: true
+  - id: wt1-l2-p29
+    sentence: "Si le signe de **négation** « ¬ » nommait un objet du monde, « ¬¬p » dirait ___ que « p »."
+    answer: "autre chose"
+    alt: []
+  - id: wt1-l2-p30
+    sentence: "« p », « ¬p » et « ¬¬p » renvoient au même état de choses : la distinction entre **faits positifs et négatifs** n'est qu'un ___, un effet de langage."
+    answer: "artifice de la logique"
+    alt: []
+
+- id: wt1-l3
+  title: "Les objets, substance du monde"
+  notes: |-
+    **Les** {violet}**objets**{/violet} **sont** {amber}**simples**{/amber} **et forment** {violet}**la substance du monde**{/violet} **: ce qui demeure quel que soit ce qui est le cas, et** {coral}**sans quoi aucune proposition n'aurait de sens déterminé**{/coral}**.** Après les faits et les états de choses, l'analyse descend à leurs derniers éléments, ceux que les noms du langage désigneront.
+
+    **Les objets se combinent en états de choses.** Wittgenstein les appelle aussi « choses » ou « entités » : en entrant en relation les uns avec les autres, ils composent les états de choses (2.01). Et parce qu'ils constituent la substance du monde, ils ne peuvent être que simples : {teal}« Les objets constituent{/teal} {teal}la substance du monde{/teal}. C'est pourquoi {teal}ils ne peuvent être composés. »{/teal} (*Tractatus*, 2.021).
+
+    ? Substance : ce qui subsiste indépendamment de ce qui est le cas : {teal}« La substance est ce qui existe{/teal} {teal}indépendamment de ce qui est le cas. »{/teal} (*Tractatus*, 2.024). Les états de choses réalisés changent d'un monde possible à l'autre ; {coral}les objets, eux, sont communs à tous les mondes possibles{/coral}.
+
+    **Sans substance, le sens serait suspendu à l'infini.** {teal}« Si le monde n'avait pas de substance, il en résulterait que{/teal} pour une proposition, {teal}avoir un sens dépendrait de la vérité d'une autre proposition. »{/teal} (*Tractatus*, 2.0211). L'argument se déplie ainsi :
+    - __Si les objets étaient composés__, le nom d'un objet désignerait un complexe, qui pourrait ne pas exister.
+    - __Une proposition qui l'emploie__ n'aurait alors de sens que si une autre proposition, celle qui affirme l'existence du complexe, était vraie ; et celle-ci dépendrait à son tour d'une autre, à l'infini.
+    - {coral}Le langage ne toucherait jamais la réalité{/coral} : {teal}« Il serait alors impossible{/teal} {teal}d'esquisser une image du monde{/teal} (vraie ou fausse). » (*Tractatus*, 2.0212).
+
+    D'où la formule : {teal}« Requérir la possibilité des{/teal} {teal}signes simples{/teal}, c'est requérir {teal}la détermination du sens. »{/teal} (*Tractatus*, 3.23). La {violet}simplicité{/violet} des objets est donc une {amber}nécessité logique{/amber}, et non un constat d'expérience : l'expérience montre au contraire que toute chose physique se divise ; mais il faut un point d'arrêt pour que la justification ne se poursuive pas {blue}*ad infinitum*{/blue}.
+
+    **Wittgenstein ne donne aucun exemple d'objet simple**, et ses règles l'en empêchent (4.1272). Les interprètes en ont proposé trois lectures :
+    - **Physique** : des entités minimales, points matériels ou spatio-temporels.
+    - **Phénoménologique** : des composantes élémentaires du champ visuel.
+    - **Fonctionnaliste**, ou **relativiste** : l'objet dépend du niveau de description d'un langage ; {yellow}une table{/yellow} est simple dans le langage commun, complexe pour la physique ou la chimie.
+    Plus tard, Wittgenstein jugera {red}« dogmatique »{/red} cette exigence d'objets simples.
+
+    **Connaître un objet, c'est connaître ses** {violet}**propriétés internes**{/violet}**.** {teal}« Pour connaître un objet, je ne dois certes pas connaître ses{/teal} {teal}propriétés externes{/teal}, mais je dois connaître {teal}ses propriétés internes. »{/teal} (*Tractatus*, 2.01231). Ces propriétés internes sont logiques et essentielles : {teal}« Il est essentiel à la chose{/teal} {teal}de pouvoir être une composante d'états de choses. »{/teal} (*Tractatus*, 2.011). Elles forment la {violet}forme{/violet} de l'objet : {teal}« La possibilité de son occurrence dans des états de choses est{/teal} {teal}la forme de l'objet. »{/teal} (*Tractatus*, 2.0141). Ainsi {teal}« L'espace, le temps et la couleur{/teal} (la coloration) {teal}sont des formes des objets »{/teal} (*Tractatus*, 2.0251).
+
+    | | Ce qu'elles sont | Comment on les connaît |
+    | **Propriétés internes** | Les possibilités de combinaison de l'objet | Nécessaires, *a priori* |
+    | **Propriétés externes** | Leurs réalisations dans un fait | Contingentes, *a posteriori* |
+
+    **La liste des états de choses possibles d'un objet est donc inscrite dans l'objet.** {teal}« En logique rien n'est fortuit : quand la chose peut se trouver dans un état de choses, alors{/teal} {teal}la possibilité de l'état de choses doit être déjà préjugée dans la chose. »{/teal} (*Tractatus*, 2.012). {yellow}« Être dur » ne s'applique pas au ciel{/yellow} : on le sait par la seule analyse du sens, sans rien observer. La logique fixe ce qui peut arriver, non ce qui arrive : {coral}la dimension des faits reste contingente{/coral}.
+
+    ! La simplicité des objets n'est pas une découverte de la physique : elle est exigée par la logique du sens.
+  points:
+  - id: wt1-l3-p1
+    sentence: "Les **objets** sont les entités les plus simples : sans existence séparée, ils sont __la condition de possibilité de__ ___."
+    answer: "tout ce qui est composé"
+    alt: []
+  - id: wt1-l3-p2
+    sentence: "*Tractatus*, 2.021 : « Les objets constituent ___. C'est pourquoi ils ne peuvent être composés. »"
+    answer: "la substance du monde"
+    alt: []
+    citation: true
+  - id: wt1-l3-p3
+    sentence: "*Tractatus*, 2.021 : « Les objets constituent la substance du monde. C'est pourquoi ils ne peuvent ___. »"
+    answer: "être composés"
+    alt: []
+    citation: true
+  - id: wt1-l3-p4
+    sentence: "« Les objets constituent la substance du monde. C'est pourquoi ils ne peuvent être composés. » (*Tractatus*, ___)"
+    answer: "2.021"
+    alt: []
+    citation: true
+  - id: wt1-l3-p5
+    sentence: "Chez Wittgenstein, la ___ est ce qui subsiste indépendamment de ce qui est le cas."
+    answer: "substance"
+    alt: []
+  - id: wt1-l3-p6
+    sentence: "*Tractatus*, 2.024 : « La substance est ce qui existe ___. »"
+    answer: "indépendamment de ce qui est le cas"
+    alt: []
+    citation: true
+  - id: wt1-l3-p7
+    sentence: "« La substance est ce qui existe indépendamment de ce qui est le cas. » (*Tractatus*, ___)"
+    answer: "2.024"
+    alt: []
+    citation: true
+  - id: wt1-l3-p8
+    sentence: "Quels que soient les états de choses réalisés, la substance reste la même : tous les **mondes possibles** ont en commun leurs ___."
+    answer: "objets"
+    alt: []
+  - id: wt1-l3-p9
+    sentence: "*Tractatus*, 2.0211 : « Si le monde n'avait pas de substance, il en résulterait que pour une proposition, avoir un sens dépendrait ___. »"
+    answer: "de la vérité d'une autre proposition"
+    alt: []
+    citation: true
+  - id: wt1-l3-p10
+    sentence: "« Si le monde n'avait pas de substance, il en résulterait que pour une proposition, avoir un sens dépendrait de la vérité d'une autre proposition. » (*Tractatus*, ___)"
+    answer: "2.0211"
+    alt: []
+    citation: true
+  - id: wt1-l3-p11
+    sentence: "Si les objets étaient composés, le sens d'une proposition dépendrait de la vérité de celle qui affirme l'existence du complexe, et celle-ci d'une autre, ___ : le langage ne toucherait jamais la réalité."
+    answer: "à l'infini"
+    alt: ["ad infinitum"]
+  - id: wt1-l3-p12
+    sentence: "*Tractatus*, 2.0212 : « Il serait alors impossible ___ (vraie ou fausse). »"
+    answer: "d'esquisser une image du monde"
+    alt: []
+    citation: true
+  - id: wt1-l3-p13
+    sentence: "« Il serait alors impossible d'esquisser une image du monde (vraie ou fausse). » (*Tractatus*, ___)"
+    answer: "2.0212"
+    alt: []
+    citation: true
+  - id: wt1-l3-p14
+    sentence: "*Tractatus*, 3.23 : « Requérir la possibilité des signes simples, c'est requérir ___. »"
+    answer: "la détermination du sens"
+    alt: []
+    citation: true
+  - id: wt1-l3-p15
+    sentence: "« Requérir la possibilité des signes simples, c'est requérir la détermination du sens. » (*Tractatus*, ___)"
+    answer: "3.23"
+    alt: []
+    citation: true
+  - id: wt1-l3-p16
+    sentence: "La ___ **des objets** est une nécessité logique : contraire à l'expérience de la divisibilité des corps, elle évite une justification de la réalité à l'infini."
+    answer: "simplicité"
+    alt: []
+  - id: wt1-l3-p17
+    sentence: "Pour la lecture ___ des objets simples, l'objet dépend du niveau de description d'un langage : une table est simple pour le langage commun, complexe pour la chimie."
+    answer: "fonctionnaliste"
+    alt: ["relativiste"]
+  - id: wt1-l3-p18
+    sentence: "*Tractatus*, 2.01231 : « Pour connaître un objet, je ne dois certes pas connaître ses propriétés externes, mais je dois connaître ___. »"
+    answer: "ses propriétés internes"
+    alt: []
+    citation: true
+  - id: wt1-l3-p19
+    sentence: "« Pour connaître un objet, je ne dois certes pas connaître ses propriétés externes, mais je dois connaître ses propriétés internes. » (*Tractatus*, ___)"
+    answer: "2.01231"
+    alt: []
+    citation: true
+  - id: wt1-l3-p20
+    sentence: "*Tractatus*, 2.011 : « Il est essentiel à la chose ___. »"
+    answer: "de pouvoir être une composante d'états de choses"
+    alt: []
+    citation: true
+  - id: wt1-l3-p21
+    sentence: "*Tractatus*, 2.0141 : « La possibilité de son occurrence dans des états de choses est ___. »"
+    answer: "la forme de l'objet"
+    alt: []
+    citation: true
+  - id: wt1-l3-p22
+    sentence: "« La possibilité de son occurrence dans des états de choses est la forme de l'objet. » (*Tractatus*, ___)"
+    answer: "2.0141"
+    alt: []
+    citation: true
+  - id: wt1-l3-p23
+    sentence: "*Tractatus*, 2.0251 : « L'espace, le temps et la couleur (la coloration) sont ___. »"
+    answer: "des formes des objets"
+    alt: []
+    citation: true
+  - id: wt1-l3-p24
+    sentence: "Les **propriétés** ___ d'un objet établissent ses possibilités d'appartenance à un état de choses et de combinaison avec d'autres entités."
+    answer: "internes"
+    alt: []
+  - id: wt1-l3-p25
+    sentence: "Les **propriétés** ___ d'un objet sont les réalisations, dans un fait, de ses possibilités de combinaison."
+    answer: "externes"
+    alt: []
+  - id: wt1-l3-p26
+    sentence: "*Tractatus*, 2.012 : « En logique rien n'est fortuit : quand la chose peut se trouver dans un état de choses, alors la possibilité de l'état de choses doit être ___. »"
+    answer: "déjà préjugée dans la chose"
+    alt: []
+    citation: true
+  - id: wt1-l3-p27
+    sentence: "*Tractatus*, 2.012 : « En logique ___ : quand la chose peut se trouver dans un état de choses, alors la possibilité de l'état de choses doit être déjà préjugée dans la chose. »"
+    answer: "rien n'est fortuit"
+    alt: []
+    citation: true
+  - id: wt1-l3-p28
+    sentence: "« En logique rien n'est fortuit : quand la chose peut se trouver dans un état de choses, alors la possibilité de l'état de choses doit être déjà préjugée dans la chose. » (*Tractatus*, ___)"
+    answer: "2.012"
+    alt: []
+    citation: true
+
+- id: wt1-l4
+  title: "L'analogie des échecs et l'espace logique"
+  notes: |-
+    **L'ontologie du *Tractatus* se laisse figurer par** {yellow}**un échiquier**{/yellow} **: les règles du jeu fixent d'avance tous les coups possibles, comme** {violet}**l'espace logique**{/violet} **fixe d'avance tous les états de choses possibles.** L'image est de {sky}Kenny{/sky} ; elle récapitule les deux leçons précédentes avant le passage au langage.
+
+    **Chaque notion a sa pièce.**
+    - {violet}Objets{/violet} : {yellow}les pièces{/yellow} (le pion, la tour, le fou, le cavalier).
+    - {violet}États de choses{/violet} : {yellow}les positions possibles des pièces{/yellow} sur les cases de l'échiquier.
+    - {violet}Faits{/violet} : {yellow}les présences effectives{/yellow} d'une pièce ou d'une combinaison de pièces sur une partie de l'échiquier.
+    - {violet}Monde{/violet} : {yellow}la totalité des positions des pièces{/yellow} sur l'échiquier à un moment donné.
+
+    **Le cavalier montre la différence entre propriétés internes et externes.** Que {yellow}le cavalier se déplace en L{/yellow} tient à ses {violet}propriétés internes{/violet} : nécessaire, connu *a priori*, contenu dans les règles de son usage. Qu'il se trouve sur telle case, en relation avec telles pièces, tient à ses {violet}propriétés externes{/violet} : contingent, constaté *a posteriori*. Les règles disent où il peut aller, jamais où il est.
+
+    **Le monde ne contient que des faits positifs.** Soit {yellow}la tour en A1 et le cavalier en B1{/yellow} : le monde est fait de ces deux faits, {red}non de ces deux faits plus « la tour n'est pas en A2 » et « le cavalier n'est pas en B2 »{/red}. Ce qui n'a pas lieu ne s'ajoute pas au monde.
+
+    ? Espace logique : l'ensemble des possibilités combinatoires des objets, d'où naissent tous les états de choses, existants ou non. Ce n'est pas une réalité empirique, accessible aux sens, mais un système qui fixe *a priori* toutes leurs relations possibles. Aux échecs, c'est {yellow}l'ensemble des possibilités admises par les règles du jeu{/yellow} : les règles de déplacement d'une pièce sont sa {violet}forme logique{/violet} (2.012).
+
+    **Ce qui transgresse les règles est impensable.** Pour un cavalier, le monde est l'échiquier et ses règles : rien n'existe au-delà, du point de vue intérieur au jeu. {yellow}Changer une règle, ou poser une pièce hors de l'échiquier{/yellow}, est possible du dehors, mais {coral}on ne joue alors plus aux échecs{/coral}. C'est l'un des enseignements du *Tractatus* : {coral}il n'y a pas de point de vue extérieur au monde, au langage et à la pensée{/coral}, et c'est pourquoi la limite se trace du dedans.
+
+    **On peut prolonger l'analogie jusqu'aux propositions** (sans qu'elle soit de Kenny) :
+    - {violet}vide de sens{/violet} : une pièce qui ne peut pas agir sur la partie, soit qu'elle reste sur {yellow}une seule case quoi qu'il arrive{/yellow} (la {violet}tautologie{/violet}, vraie dans tous les cas), soit qu'elle n'ait {yellow}aucune case{/yellow} (la {violet}contradiction{/violet}) ;
+    - {violet}insensée{/violet} : {yellow}changer une règle ou sortir de l'échiquier{/yellow}.
+
+    ! Les règles du jeu ne sont pas une pièce de plus sur l'échiquier : de même, la forme logique n'est pas un fait du monde.
+  diagrams:
+  - id: tractatus-echiquier
+    title: "L'analogie des échecs"
+    image: diagrams/tractatus-echiquier.png
+    alt: "Un échiquier en début de partie : la tour blanche de la case a1 en vert, trois cases de la colonne c (c2 à c4) en bleu, le pion noir de d7 en jaune."
+    ratio: 1
+    points:
+    - id: wt1-l4-d1
+      label: "objets"
+      alt: ["objet", "les objets"]
+      x: 6.5
+      y: 90.7
+      explanation: "**Les pièces** : la tour, prise seule, comme un objet simple."
+    - id: wt1-l4-d2
+      label: "états de choses"
+      alt: ["état de choses", "les états de choses"]
+      x: 30.6
+      y: 67
+      zone: {x: 24.4, y: 48.9, w: 12.3, h: 36.2}
+      explanation: "**Les positions possibles des pièces** : les cases où le pion de c2 peut se trouver."
+    - id: wt1-l4-d3
+      label: "faits"
+      alt: ["fait", "les faits"]
+      x: 43.2
+      y: 18.6
+      explanation: "**Les présences effectives** d'une pièce ou d'une combinaison de pièces : le pion noir est en d7."
+    - id: wt1-l4-d4
+      label: "monde"
+      alt: ["le monde"]
+      x: 93.7
+      y: 43.7
+      zone: {x: 0.6, y: 0.6, w: 98.8, h: 98.8}
+      explanation: "**La totalité des positions des pièces** sur l'échiquier à un moment donné."
+  points:
+  - id: wt1-l4-p1
+    sentence: "L'analogie du **jeu d'échecs**, qui éclaire l'ontologie du *Tractatus*, a été introduite par ___."
+    answer: "Kenny"
+    alt: ["Anthony Kenny"]
+  - id: wt1-l4-p2
+    sentence: "Aux échecs, que __le cavalier puisse se déplacer en L__ dépend de ses ___."
+    answer: "propriétés internes"
+    alt: []
+  - id: wt1-l4-p3
+    sentence: "Aux échecs, __la position du cavalier sur telle case__ et ses relations effectives avec les autres pièces constituent ses ___."
+    answer: "propriétés externes"
+    alt: []
+  - id: wt1-l4-p4
+    sentence: "Les **propriétés internes** d'un objet sont nécessaires et déterminables ___."
+    answer: "a priori"
+    alt: []
+  - id: wt1-l4-p5
+    sentence: "Les **propriétés externes** d'un objet sont contingentes et déterminables ___."
+    answer: "a posteriori"
+    alt: []
+  - id: wt1-l4-p6
+    sentence: "Avec la tour en A1 et le cavalier en B1, le monde se compose des deux __faits__ ___, et non de ceux-ci plus « la tour n'est pas en A2 »."
+    answer: "positifs"
+    alt: []
+  - id: wt1-l4-p7
+    sentence: "L'___ est l'ensemble des possibilités combinatoires des objets, d'où naissent les états de choses, existants ou non."
+    answer: "espace logique"
+    alt: []
+  - id: wt1-l4-p8
+    sentence: "Aux échecs, l'**espace logique** correspond à __l'ensemble des possibilités admises par__ ___."
+    answer: "les règles du jeu"
+    alt: []
+  - id: wt1-l4-p9
+    sentence: "Aux échecs, les **règles de déplacement d'une pièce** sont sa ___, ses possibilités étant déjà contenues dans les règles de son usage."
+    answer: "forme logique"
+    alt: []
+  - id: wt1-l4-p10
+    sentence: "Changer une règle ou poser une pièce hors de l'échiquier est possible du dehors, mais alors ___ : il n'y a pas de point de vue extérieur au jeu."
+    answer: "on ne joue plus aux échecs"
+    alt: []
+  - id: wt1-l4-p11
+    sentence: "L'analogie des échecs enseigne qu'il n'y a pas de ___ **au monde, au langage et à la pensée** : la limite se trace du dedans."
+    answer: "point de vue extérieur"
+    alt: []
+  - id: wt1-l4-p12
+    sentence: "Aux échecs, une pièce qui ne peut pas agir sur la partie figure la proposition ___."
+    answer: "vide de sens"
+    alt: ["vides de sens", "sinnlos"]
+  - id: wt1-l4-p13
+    sentence: "Aux échecs, une pièce qui reste __sur une seule case quoi qu'il arrive__ figure la ___."
+    answer: "tautologie"
+    alt: []
+  - id: wt1-l4-p14
+    sentence: "Aux échecs, une pièce qui __ne peut aller sur aucune case__ figure la ___."
+    answer: "contradiction"
+    alt: []
+  - id: wt1-l4-p15
+    sentence: "Aux échecs, __changer une règle ou sortir de l'échiquier__ figure la proposition ___."
+    answer: "insensée"
+    alt: ["insensées", "unsinnig"]

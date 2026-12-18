@@ -1,0 +1,493 @@
+# Cours tiré du Quizlet de l'utilisateur « Wittgenstein : le Tractatus
+# logico-philosophicus », complété et éclairé par Chiara Pastorini, *Ludwig
+# Wittgenstein, une introduction*, chap. 1 (« Conditions de vérité », « La
+# science », « Solipsisme et mysticisme »). Quatrième unité : fonctions de
+# vérité, science, sujet, éthique et mystique (4.4-7). Les tables de vérité,
+# la forme générale de la proposition et le solipsisme, que le Quizlet ne
+# traitait pas ou peu, viennent de Pastorini.
+#
+# Citations du *Tractatus* : celles du Quizlet, à défaut celles que donne
+# Pastorini. Provisoire : à aligner sur la traduction de référence, que
+# l'utilisateur fournira plus tard. La dernière carte du Quizlet, une question
+# sans réponse (les lois de la science sont-elles l'expression d'une
+# nécessité du réel ou des conventions ?), est tranchée dans le rappel de
+# wt4-l2.
+
+id: witt-tractatus4
+title: "La science, le sujet, le mystique"
+subtitle: "Fonctions de vérité, réseau de la science, solipsisme, éthique et silence (4.4-7)"
+icon: bulb
+color: blue
+group: "Wittgenstein : le Tractatus"
+lessons:
+- id: wt4-l1
+  title: "Fonctions de vérité et forme générale de la proposition"
+  notes: |-
+    **Toute proposition est une** {violet}**fonction de vérité**{/violet} **des propositions élémentaires, et toutes s'obtiennent à partir d'elles par une seule opération : c'est la** {violet}**forme générale de la proposition**{/violet}**.** L'unité précédente a classé les propositions selon leur sens ; il reste à dire comment se construisent les propositions sensées complexes, celles de la science.
+
+    **La vérité d'une proposition complexe se calcule.** {teal}« Les possibilités de vérité des propositions élémentaires sont{/teal} {teal}les conditions de la vérité et de la fausseté des propositions. »{/teal} (*Tractatus*, 4.41). C'est le {violet}principe d'extensionnalité{/violet} (5) : la valeur de vérité d'une proposition complexe ne dépend que de celles de ses composantes et de l'opérateur qui les lie. Une proposition élémentaire est vraie si l'état de choses qu'elle figure existe, fausse sinon (4.25).
+
+    **Les** {violet}**tables de vérité**{/violet} **le font voir.** Soit « p » = {yellow}« Il pleut »{/yellow} et « q » = {yellow}« J'ai un parapluie »{/yellow} :
+
+    | p | q | p ∧ q (et) | p ∨ q (ou) | p → q (si… alors) | p ∣ q (ni… ni) |
+    | V | V | V | V | V | F |
+    | F | V | F | V | V | F |
+    | V | F | F | V | F | F |
+    | F | F | F | F | V | V |
+
+    - La {violet}conjonction{/violet} n'est vraie que si les deux le sont.
+    - La {violet}disjonction{/violet} n'est fausse que si les deux le sont.
+    - Le {violet}conditionnel{/violet} (l'{violet}implication matérielle{/violet}) n'est faux que s'il pleut sans que j'aie de parapluie.
+    - La {violet}négation conjointe{/violet} n'est vraie que si les deux sont fausses.
+
+    **Une table de vérité exprime tout le sens d'une proposition.** Sans savoir quelles propositions élémentaires sont vraies, on sait *a priori* ce qui a lieu quand la proposition l'est : c'est la {coral}comprendre{/coral}, au sens de 4.024. La {violet}tautologie{/violet} n'a que des V dans sa colonne, la {violet}contradiction{/violet} que des F.
+
+    **On peut compter les possibilités.** Avec n propositions élémentaires, il y a {amber}2ⁿ combinaisons de valeurs de vérité{/amber}, autant que de mondes possibles : 4 pour deux propositions, 8 pour trois (4.27, 4.31). Et à partir de deux propositions élémentaires, on peut former {amber}16 propositions complexes{/amber}, autant que de colonnes de V et de F différentes sur 4 lignes (4.42, 5.101).
+
+    **Une proposition ne peut pas parler d'une autre.** Une proposition n'en contient une autre que comme argument de vérité (5.01). {yellow}« “Il fait beau” dit qu'il fait beau »{/yellow} n'est donc pas une proposition complexe : sa vérité ne dépend pas de celle de « il fait beau ». C'est une {red}pseudo-proposition{/red}, et une confirmation que le langage ne peut pas se décrire lui-même.
+
+    **Une seule opération engendre toutes les propositions.** {teal}« La forme générale d'une fonction de vérité est :{/teal} {teal}[p̄, ξ̄, N(ξ̄)].{/teal} C'est la forme générale de la proposition. » (*Tractatus*, 6). Dans cette formule :
+    - p̄ désigne l'ensemble des propositions élémentaires ;
+    - ξ̄ un ensemble quelconque de propositions ;
+    - N(ξ̄) la {violet}négation simultanée{/violet} (« ni… ni ») de toutes les propositions de ξ̄, que Wittgenstein emprunte à la {violet}barre de Sheffer{/violet}.
+
+    En appliquant {coral}une seule opération de vérité{/coral}, N, aux propositions élémentaires, puis à ses propres résultats, on obtient toutes les autres propositions (6.001). La forme générale est ce que toutes les propositions ont en commun (5.47) : la seule {violet}constante logique{/violet}, et, langage et monde partageant leur forme, l'essence du monde (5.471).
+  points:
+  - id: wt4-l1-p1
+    sentence: "*Tractatus*, 4.41 : « Les possibilités de vérité des propositions élémentaires sont ___. »"
+    answer: "les conditions de la vérité et de la fausseté des propositions"
+    alt: []
+    citation: true
+  - id: wt4-l1-p2
+    sentence: "« Les possibilités de vérité des propositions élémentaires sont les conditions de la vérité et de la fausseté des propositions. » (*Tractatus*, ___)"
+    answer: "4.41"
+    alt: []
+    citation: true
+  - id: wt4-l1-p3
+    sentence: "Le **principe d'**___ (*Tractatus*, 5) veut que la valeur de vérité d'une proposition complexe ne dépende que de celles de ses composantes."
+    answer: "extensionnalité"
+    alt: []
+  - id: wt4-l1-p4
+    sentence: "La **conjonction** « p ∧ q » n'est vraie que si ___."
+    answer: "p et q sont toutes les deux vraies"
+    alt: ["p et q sont vraies", "les deux sont vraies"]
+  - id: wt4-l1-p5
+    sentence: "La **disjonction** « p ∨ q » n'est fausse que si ___."
+    answer: "p et q sont toutes les deux fausses"
+    alt: ["p et q sont fausses", "les deux sont fausses"]
+  - id: wt4-l1-p6
+    sentence: "Le **conditionnel** « p → q », ou implication matérielle, n'est faux que si ___."
+    answer: "p est vraie et q fausse"
+    alt: ["p est vrai et q faux", "l'antécédent est vrai et le conséquent faux"]
+  - id: wt4-l1-p7
+    sentence: "La **négation conjointe** « p ∣ q » (ni… ni) n'est vraie que si ___."
+    answer: "p et q sont toutes les deux fausses"
+    alt: ["p et q sont fausses", "les deux sont fausses"]
+  - id: wt4-l1-p8
+    sentence: "Une **table de vérité** exprime tout le ___ d'une proposition : elle fait savoir a priori ce qui a lieu quand elle est vraie."
+    answer: "sens"
+    alt: []
+  - id: wt4-l1-p9
+    sentence: "Dans sa table de vérité, la colonne d'une ___ ne porte que des V."
+    answer: "tautologie"
+    alt: []
+  - id: wt4-l1-p10
+    sentence: "Avec n propositions élémentaires, il y a ___ combinaisons possibles de valeurs de vérité."
+    answer: "2ⁿ"
+    alt: ["2^n", "2 puissance n"]
+  - id: wt4-l1-p11
+    sentence: "Avec trois propositions élémentaires, il y a ___ combinaisons possibles de valeurs de vérité."
+    answer: "8"
+    alt: ["huit"]
+  - id: wt4-l1-p12
+    sentence: "À partir de **deux** propositions élémentaires, on peut former ___ propositions complexes différentes."
+    answer: "16"
+    alt: ["seize"]
+  - id: wt4-l1-p13
+    sentence: "« “Il fait beau” dit qu'il fait beau » n'est pas une proposition complexe, mais une ___ : une proposition ne contient une autre que comme argument de vérité."
+    answer: "pseudo-proposition"
+    alt: []
+  - id: wt4-l1-p14
+    sentence: "*Tractatus*, 6 : « La forme générale d'une fonction de vérité est : [p̄, ξ̄, N(ξ̄)]. C'est ___. »"
+    answer: "la forme générale de la proposition"
+    alt: []
+    citation: true
+  - id: wt4-l1-p15
+    sentence: "« La forme générale d'une fonction de vérité est : [p̄, ξ̄, N(ξ̄)]. C'est la forme générale de la proposition. » (*Tractatus*, ___)"
+    answer: "6"
+    alt: []
+    citation: true
+  - id: wt4-l1-p16
+    sentence: "Dans la forme générale de la proposition, N(ξ̄) désigne la ___ de toutes les propositions de ξ̄."
+    answer: "négation simultanée"
+    alt: ["négation conjointe"]
+  - id: wt4-l1-p17
+    sentence: "Wittgenstein emprunte l'opération N, négation simultanée (« ni… ni »), à la ___."
+    answer: "barre de Sheffer"
+    alt: []
+  - id: wt4-l1-p18
+    sentence: "Toutes les propositions s'obtiennent en appliquant aux propositions élémentaires __une seule__ ___ : N."
+    answer: "opération de vérité"
+    alt: []
+  - id: wt4-l1-p19
+    sentence: "La **forme générale de la proposition** est la seule ___ reconnue par Wittgenstein."
+    answer: "constante logique"
+    alt: []
+
+- id: wt4-l2
+  title: "La science : décrire, non expliquer ; le réseau"
+  notes: |-
+    **Les sciences de la nature épuisent le dicible, mais elles** {green}**décrivent**{/green} **le monde sans l'**{red}**expliquer**{/red}**, et leurs lois portent sur le** {yellow}**réseau**{/yellow} **de la description, non sur le monde.** Après la logique, qui ne dit rien, voici le seul discours qui dise quelque chose : il faut en marquer la portée et les limites.
+
+    **Les deux conditions du dicible.** Une proposition qui peut se dire doit remplir :
+    - une {violet}condition formelle{/violet} : respecter les lois de la syntaxe et être construite d'une certaine façon à partir des propositions élémentaires ;
+    - une {violet}condition matérielle{/violet} : pouvoir être confrontée à la réalité par une valeur de vérité.
+    Seules les propositions scientifiques remplissent les deux : {teal}« La totalité des propositions vraies est{/teal} {teal}toute la science de la nature{/teal} (ou la totalité des sciences de la nature). » (*Tractatus*, 4.11). D'où la méthode juste en philosophie : {teal}« ne rien dire que ce qui se laisse dire,{/teal} à savoir {teal}les propositions de la science de la nature{/teal} — quelque chose qui, par conséquent, n'a rien à faire avec la philosophie » (*Tractatus*, 6.53).
+
+    **Ses lois sont contingentes.** Une description pourrait toujours être autre : {teal}« Tout ce que nous pouvons décrire en général{/teal} {teal}pourrait aussi être différent. »{/teal} (*Tractatus*, 5.634). Il n'y a de nécessité que logique : {teal}« La recherche propre à la logique n'est autre que la recherche de toute conformité à des lois. Et{/teal} {teal}en dehors de la logique tout est hasard. »{/teal} (*Tractatus*, 6.3). La généralité d'une loi ne lui donne pas de nécessité : {teal}« En effet, être général signifie uniquement :{/teal} {teal}valoir accidentellement pour toutes choses. »{/teal} (*Tractatus*, 6.1231).
+
+    **Les lois de la nature n'expliquent rien.** La science (la physique, et d'abord la mécanique de Newton) ne dévoile pas l'essence du monde ; le croire serait une erreur métaphysique : {teal}« Toute la conception moderne du monde repose sur l'illusion selon laquelle{/teal} {teal}les soi-disant lois de la nature seraient des explications des phénomènes naturels. »{/teal} (*Tractatus*, 6.371). Les Anciens étaient plus clairs, qui s'arrêtaient {teal}« devant les lois de la nature comme devant quelque chose d'intouchable,{/teal} {teal}comme c'était le cas des Anciens avec Dieu et le destin »{/teal} (*Tractatus*, 6.372). Les lois ne sont pourtant pas une collection de généralisations empiriques : la science est {amber}systématique{/amber} : {teal}« La mécanique est une tentative de construire{/teal} {teal}sur un seul plan{/teal} toutes les propositions vraies dont nous avons besoin pour la description du monde. » (*Tractatus*, 6.343).
+
+    **La métaphore du réseau** (6.341).
+    - Une surface blanche porte des {yellow}taches noires irrégulières{/yellow}, disposées au hasard : ce sont les {violet}faits{/violet}.
+    - On la recouvre d'un {yellow}réseau à mailles carrées{/yellow} : chaque maille est noire ou blanche, et la surface se décrit simplement. Le réseau est un {violet}système scientifique{/violet}.
+    - On aurait pu prendre des {yellow}mailles triangulaires{/yellow} : {coral}tout système scientifique est arbitraire{/coral}, et {teal}« Aux différents filets correspondent{/teal} {teal}les différents systèmes de description du monde. »{/teal} (*Tractatus*, 6.341).
+
+    **Arbitraire dans son choix, nécessaire dans son application.** Une fois choisi, le réseau impose à chaque tache sa forme et sa couleur : {teal}« Quel que soit l'édifice que tu souhaites construire,{/teal} {teal}tu dois le composer à partir de ces pierres et de ces pierres seulement. »{/teal} (*Tractatus*, 6.341). Cette nécessité vient de l'{violet}espace logique{/violet}, où les états de choses existent nécessairement comme possibilités (2.012). C'est la logique qui relie le réseau à la surface : {teal}« À travers tout l'appareil logique,{/teal} {teal}les lois physiques nous parlent pourtant bien des objets du monde. »{/teal} (*Tractatus*, 6.3431). La question de la science est alors de choisir le réseau qui décrit le monde le plus simplement : {teal}« Peut-être la description aurait-elle été{/teal} {teal}plus simple à l'aide d'un filet triangulaire{/teal} ». Il faut donc un appareil théorique *a priori* pour que l'expérience soit significative : la théorie ne sort pas des expériences.
+
+    **Les principes de la science parlent du réseau.** Les principes de causalité, de raison suffisante, de continuité de la nature, de moindre action ne représentent aucun fait : {teal}« Toutes ces propositions [...] ne sont que{/teal} {teal}des considérations a priori sur les formes possibles que peuvent recevoir les propositions de la science. »{/teal} (*Tractatus*, 6.34) ; {teal}« Des lois comme le principe de raison, etc.{/teal} {teal}traitent du filet, et non de ce que le filet décrit. »{/teal} (*Tractatus*, 6.35). Énoncer les axiomes de la mécanique, ce n'est donc pas dire des faits. Il ne faut pas prendre les propriétés du réseau pour celles de la surface : {teal}« Bien que les taches de notre image soient des figures géométriques, il va donc de soi que{/teal} {teal}la géométrie ne peut rien dire de leur forme ou de leur position réelles. »{/teal} (*Tractatus*, 6.35). La causalité n'est pas une loi, mais la forme d'une loi (6.32).
+  points:
+  - id: wt4-l2-p1
+    sentence: "La __condition__ ___ du dicible veut que les propositions respectent les lois de la syntaxe et soient construites à partir des propositions élémentaires."
+    answer: "formelle"
+    alt: []
+  - id: wt4-l2-p2
+    sentence: "La __condition__ ___ du dicible veut que les propositions puissent être confrontées à la réalité par une valeur de vérité."
+    answer: "matérielle"
+    alt: []
+  - id: wt4-l2-p3
+    sentence: "Seules les propositions ___ remplissent les deux conditions du dicible, formelle et matérielle."
+    answer: "scientifiques"
+    alt: ["de la science", "des sciences de la nature"]
+  - id: wt4-l2-p4
+    sentence: "*Tractatus*, 6.53 : « ne rien dire que ce qui se laisse dire, à savoir ___ — quelque chose qui, par conséquent, n'a rien à faire avec la philosophie »"
+    answer: "les propositions de la science de la nature"
+    alt: []
+    citation: true
+  - id: wt4-l2-p5
+    sentence: "*Tractatus*, 5.634 : « Tout ce que nous pouvons décrire en général ___. »"
+    answer: "pourrait aussi être différent"
+    alt: []
+    citation: true
+  - id: wt4-l2-p6
+    sentence: "*Tractatus*, 6.3 : « La recherche propre à la logique n'est autre que la recherche de toute conformité à des lois. Et ___. »"
+    answer: "en dehors de la logique tout est hasard"
+    alt: []
+    citation: true
+  - id: wt4-l2-p7
+    sentence: "« La recherche propre à la logique n'est autre que la recherche de toute conformité à des lois. Et en dehors de la logique tout est hasard. » (*Tractatus*, ___)"
+    answer: "6.3"
+    alt: []
+    citation: true
+  - id: wt4-l2-p8
+    sentence: "*Tractatus*, 6.1231 : « En effet, être général signifie uniquement : ___. »"
+    answer: "valoir accidentellement pour toutes choses"
+    alt: []
+    citation: true
+  - id: wt4-l2-p9
+    sentence: "Pour le *Tractatus*, les lois scientifiques fournissent une ___ du monde, non une explication."
+    answer: "description"
+    alt: []
+  - id: wt4-l2-p10
+    sentence: "*Tractatus*, 6.371 : « Toute la conception moderne du monde repose sur l'illusion selon laquelle ___. »"
+    answer: "les soi-disant lois de la nature seraient des explications des phénomènes naturels"
+    alt: []
+    citation: true
+  - id: wt4-l2-p11
+    sentence: "« Toute la conception moderne du monde repose sur l'illusion selon laquelle les soi-disant lois de la nature seraient des explications des phénomènes naturels. » (*Tractatus*, ___)"
+    answer: "6.371"
+    alt: []
+    citation: true
+  - id: wt4-l2-p12
+    sentence: "*Tractatus*, 6.372 : « devant les lois de la nature comme devant quelque chose d'intouchable, comme c'était le cas des Anciens avec ___ »"
+    answer: "Dieu et le destin"
+    alt: []
+    citation: true
+  - id: wt4-l2-p13
+    sentence: "Le discours de la science n'est pas une collection de généralisations empiriques : son caractère fondamental est d'être ___."
+    answer: "systématique"
+    alt: []
+  - id: wt4-l2-p14
+    sentence: "*Tractatus*, 6.343 : « La mécanique est une tentative de construire ___ toutes les propositions vraies dont nous avons besoin pour la description du monde. »"
+    answer: "sur un seul plan"
+    alt: []
+    citation: true
+  - id: wt4-l2-p15
+    sentence: "Métaphore du réseau : les ___ irrégulières disposées au hasard sur la surface blanche figurent les faits."
+    answer: "taches noires"
+    alt: []
+  - id: wt4-l2-p16
+    sentence: "Métaphore du réseau : que l'on puisse choisir des mailles carrées ou triangulaires signifie que __tout système scientifique est__ ___."
+    answer: "arbitraire"
+    alt: []
+  - id: wt4-l2-p17
+    sentence: "*Tractatus*, 6.341 : « Aux différents filets correspondent ___. »"
+    answer: "les différents systèmes de description du monde"
+    alt: []
+    citation: true
+  - id: wt4-l2-p18
+    sentence: "« Aux différents filets correspondent les différents systèmes de description du monde. » (*Tractatus*, ___)"
+    answer: "6.341"
+    alt: []
+    citation: true
+  - id: wt4-l2-p19
+    sentence: "Arbitraire dans son choix, le réseau impose aux faits, une fois appliqué, un cadre ___."
+    answer: "nécessaire"
+    alt: []
+  - id: wt4-l2-p20
+    sentence: "*Tractatus*, 6.341 : « Quel que soit l'édifice que tu souhaites construire, tu dois le composer ___. »"
+    answer: "à partir de ces pierres et de ces pierres seulement"
+    alt: []
+    citation: true
+  - id: wt4-l2-p21
+    sentence: "La nécessité qu'impose un système de description dérive de l'existence de l'___."
+    answer: "espace logique"
+    alt: []
+  - id: wt4-l2-p22
+    sentence: "*Tractatus*, 6.3431 : « À travers tout l'appareil logique, ___. »"
+    answer: "les lois physiques nous parlent pourtant bien des objets du monde"
+    alt: []
+    citation: true
+  - id: wt4-l2-p23
+    sentence: "Le problème fondamental de la science est d'établir quel réseau est le meilleur, c'est-à-dire quelle théorie décrit le monde le plus ___."
+    answer: "simplement"
+    alt: []
+  - id: wt4-l2-p24
+    sentence: "*Tractatus*, 6.34 : « Toutes ces propositions [...] ne sont que ___ sur les formes possibles que peuvent recevoir les propositions de la science. »"
+    answer: "des considérations a priori"
+    alt: []
+    citation: true
+  - id: wt4-l2-p25
+    sentence: "*Tractatus*, 6.35 : « Des lois comme le principe de raison, etc. ___. »"
+    answer: "traitent du filet, et non de ce que le filet décrit"
+    alt: []
+    citation: true
+  - id: wt4-l2-p26
+    sentence: "« Des lois comme le principe de raison, etc. traitent du filet, et non de ce que le filet décrit. » (*Tractatus*, ___)"
+    answer: "6.35"
+    alt: []
+    citation: true
+  - id: wt4-l2-p27
+    sentence: "Les **principes de la science** (causalité, raison suffisante, continuité de la nature) sont traités aux propositions ___ du *Tractatus*."
+    answer: "6.34-6.35"
+    alt: ["6.34 à 6.35", "6.34 et 6.35"]
+  - id: wt4-l2-p28
+    sentence: "Vrai ou faux : quand nous énonçons les axiomes d'une théorie, comme la mécanique de Newton, nous disons des faits de la réalité. ___"
+    answer: "faux"
+    alt: []
+  - id: wt4-l2-p29
+    sentence: "*Tractatus*, 6.35 : « Bien que les taches de notre image soient des figures géométriques, il va donc de soi que ___ de leur forme ou de leur position réelles. »"
+    answer: "la géométrie ne peut rien dire"
+    alt: []
+    citation: true
+
+- id: wt4-l3
+  title: "Le sujet, limite du monde"
+  notes: |-
+    **Le** {violet}**sujet**{/violet} **n'est pas dans le monde : il en est la** {amber}**limite**{/amber}**, comme l'œil est la limite du champ visuel.** Avec la science, le *Tractatus* a parcouru tout le dicible ; il se tourne maintenant vers ce qui en borde les limites, à commencer par le moi (5.6-5.641).
+
+    **Les limites du langage sont celles du monde.** {teal}« Les limites de mon langage{/teal} {teal}signifient les limites de mon monde. »{/teal} (*Tractatus*, 5.6). La première personne apparaît : {teal}« Que le monde soit mon monde{/teal} se montre en ceci que les limites du langage (le seul langage que je comprenne) signifient les limites de mon monde. » (*Tractatus*, 5.62) ; et {teal}« Je suis mon monde.{/teal} {teal}(Le microcosme.) »{/teal} (*Tractatus*, 5.63). Cette identité est déjà en germe dans le constat que {coral}le langage n'est limité par rien d'autre que du langage{/coral} : on ne peut en sortir par ses propres moyens.
+
+    ? Solipsisme : la conception qui accorde au sujet pensant la certitude absolue de sa propre existence, et réduit le connaissable à la réalité de son esprit (du latin {blue}*solus ipse*{/blue}, « seul soi-même »).
+
+    **Mais ce solipsisme est** {violet}**linguistique**{/violet}**, non cartésien.** Le sujet n'est pas un {red}*ego cogitans*{/red} qui organiserait l'expérience, ni le {red}moi de la psychologie{/red} (5.641). Celui-ci serait composé, or {teal}« une âme composée{/teal} {teal}ne serait plus une âme »{/teal} (5.5421) : {teal}« Le sujet qui pense, qui se représente quelque chose,{/teal} {teal}n'existe pas »{/teal} (5.631). Le sujet est une fonction du langage dans sa forme logique : si les limites du langage sont celles du monde, et si ce monde est le monde d'un sujet, {coral}rien n'est pensable au-delà de son langage et de son monde{/coral}.
+
+    **Le sujet est la limite du monde.** Il n'est pas un fait parmi d'autres : {teal}« Le sujet n'appartient pas au monde,{/teal} {teal}mais il est une limite du monde. »{/teal} (*Tractatus*, 5.632). D'où la {yellow}métaphore de l'œil{/yellow} (5.633, 5.6331) : {yellow}l'œil ne se voit pas dans le champ visuel{/yellow}, et pourtant il en est la condition. De même, le sujet n'est pas connu, n'est pas dans le monde, mais il est la condition *a priori* de la connaissance et de l'unité de nos représentations. Ainsi {teal}« le solipsisme, développé en toute rigueur, coïncide avec le réalisme pur.{/teal} Le moi du solipsisme {teal}se réduit à un point sans extension, et il reste la réalité qui lui est coordonnée. »{/teal} (*Tractatus*, 5.64).
+
+    **Le sujet est dans la même situation que la forme logique.** Comme elle, il est {amber}à la fois exigé et indicible{/amber} : à la limite, entre l'inclusion et l'exclusion. Le dualisme rappelle celui de {sky}Schopenhauer{/sky} entre la représentation et la chose en soi : ne pas pouvoir connaître le moi métaphysique ne prouve pas qu'il n'existe pas.
+
+    ! Le solipsisme du *Tractatus* n'affirme pas que seul mon esprit existe : il dit que le monde est mon monde parce que le langage que je comprends en fixe les limites.
+  points:
+  - id: wt4-l3-p1
+    sentence: "*Tractatus*, 5.6 : « Les limites de mon langage ___. »"
+    answer: "signifient les limites de mon monde"
+    alt: []
+    citation: true
+  - id: wt4-l3-p2
+    sentence: "« Les limites de mon langage signifient les limites de mon monde. » (*Tractatus*, ___)"
+    answer: "5.6"
+    alt: []
+    citation: true
+  - id: wt4-l3-p3
+    sentence: "*Tractatus*, 5.63 : « Je suis mon monde. (___.) »"
+    answer: "Le microcosme"
+    alt: ["microcosme"]
+    citation: true
+  - id: wt4-l3-p4
+    sentence: "Le langage n'est limité par rien d'autre que ___ : dès qu'on essaie d'en sortir par ses moyens, on retrouve encore du langage."
+    answer: "du langage"
+    alt: ["le langage"]
+  - id: wt4-l3-p5
+    sentence: "Le ___ est la conception qui accorde au sujet pensant la certitude absolue de son existence et réduit le connaissable à la réalité de son esprit."
+    answer: "solipsisme"
+    alt: []
+  - id: wt4-l3-p6
+    sentence: "Le solipsisme du *Tractatus* n'est pas cartésien : c'est un __solipsisme__ ___."
+    answer: "linguistique"
+    alt: []
+  - id: wt4-l3-p7
+    sentence: "Le sujet du *Tractatus* n'est pas le moi de la psychologie, qui serait composé ; or *Tractatus*, 5.5421 : « une âme composée ___ »."
+    answer: "ne serait plus une âme"
+    alt: []
+    citation: true
+  - id: wt4-l3-p8
+    sentence: "*Tractatus*, 5.631 : « Le sujet qui pense, qui se représente quelque chose, ___ »."
+    answer: "n'existe pas"
+    alt: []
+    citation: true
+  - id: wt4-l3-p9
+    sentence: "*Tractatus*, 5.632 : « Le sujet n'appartient pas au monde, mais il est ___. »"
+    answer: "une limite du monde"
+    alt: []
+    citation: true
+  - id: wt4-l3-p10
+    sentence: "« Le sujet n'appartient pas au monde, mais il est une limite du monde. » (*Tractatus*, ___)"
+    answer: "5.632"
+    alt: []
+    citation: true
+  - id: wt4-l3-p11
+    sentence: "Comme l'___ est la limite du champ visuel sans pouvoir y être vu, le sujet est la limite du monde sans en faire partie."
+    answer: "œil"
+    alt: ["oeil"]
+  - id: wt4-l3-p12
+    sentence: "Exclu du monde, le sujet en reste __la condition__ ___ : sans lui, le monde comme monde de faits connaissables n'existerait pas."
+    answer: "a priori"
+    alt: []
+  - id: wt4-l3-p13
+    sentence: "*Tractatus*, 5.64 : « Le solipsisme, développé en toute rigueur, coïncide avec ___. »"
+    answer: "le réalisme pur"
+    alt: []
+    citation: true
+  - id: wt4-l3-p14
+    sentence: "*Tractatus*, 5.64 : « Le moi du solipsisme se réduit à ___, et il reste la réalité qui lui est coordonnée. »"
+    answer: "un point sans extension"
+    alt: []
+    citation: true
+  - id: wt4-l3-p15
+    sentence: "Comme la **forme logique**, le sujet est __à la fois exigé et__ ___."
+    answer: "indicible"
+    alt: []
+
+- id: wt4-l4
+  title: "L'éthique, le mystique et le silence"
+  notes: |-
+    **La valeur n'est pas dans le monde : l'**{violet}**éthique**{/violet} **ne se dit pas, elle se montre, et ce qui se montre ainsi est le** {violet}**mystique**{/violet}**.** C'est la partie que Wittgenstein disait la plus importante de son livre, celle qu'il n'a pas écrite (lettre à Ficker) ; elle n'est pas une rupture avec la logique, mais son prolongement naturel.
+
+    ? Mystique : la sphère de ce qui, ineffable ({blue}*Unaussprechliches*{/blue}), ne peut être dit mais seulement se montrer : {teal}« Il y a certes de l'inexprimable.{/teal} {teal}Cela se montre. C'est le mystique. »{/teal} (*Tractatus*, 6.522).
+
+    **Le mystique ne porte pas sur le comment, mais sur le** {amber}**que**{/amber}**.** Les sciences décrivent comment est le monde ; le mystique tient à ce qu'il soit : {teal}« Ce n'est pas comment est le monde qui constitue le mystique,{/teal} {teal}mais qu'il soit. »{/teal} (*Tractatus*, 6.44). La forme logique et le sujet, qui ne disent rien et pourtant se montrent, en sont déjà deux figures.
+
+    **Il n'y a pas de valeur dans le monde.** Si le monde est la totalité des faits, une valeur qui y serait ne serait qu'un fait de plus, donc sans valeur : {teal}« Le sens du monde{/teal} {teal}doit se trouver en dehors de lui.{/teal} Dans le monde, tout est ce qu'il est et se produit comme il se produit ; {teal}il n'y a en lui aucune valeur{/teal} » (*Tractatus*, 6.41). Une valeur n'entre dans le monde que représentée : {yellow}« X pense qu'il devrait faire p »{/yellow} est un fait, non une valeur. D'où : {teal}« C'est pourquoi il ne peut pas non plus y avoir{/teal} {teal}de propositions de l'éthique.{/teal} Les propositions ne peuvent rien exprimer de Supérieur. » (*Tractatus*, 6.42).
+
+    **L'éthique est transcendantale.** Le langage, fait pour décrire, ne peut dire la valeur : {teal}« Il est clair que{/teal} {teal}l'éthique ne se laisse pas exprimer.{/teal} {teal}L'éthique est transcendantale. »{/teal} (*Tractatus*, 6.421). Il faudrait, pour la formuler, sortir du langage, donc du monde. Placées hors de l'accidentel, de tout devenir, ses pseudo-propositions prennent un caractère {amber}nécessaire{/amber} et fondamental. Insensées, elles ne sont pas pour autant insignifiantes pour la vie : comme l'écrit la {sky}*Conférence sur l'éthique*{/sky}, l'éthique, « si elle est quelque chose, est quelque chose de surnaturel, et nos mots n'exprimeront jamais que des faits ».
+
+    **Éthique, esthétique, religion.** La valeur est la matière commune de l'éthique et de l'art : {teal}« (Éthique et esthétique{/teal} {teal}sont une seule et même chose.) »{/teal} (*Tractatus*, 6.421). L'art donne ainsi accès à autre chose que les faits. Il en va de même de la religion : vivre éthiquement ou religieusement, c'est adopter un rapport au monde, que l'attitude scientifique ignore : {teal}« Comment est le monde, cela est{/teal} {teal}entièrement indifférent pour ce qui est supérieur.{/teal} {teal}Dieu ne se révèle pas dans le monde. »{/teal} (*Tractatus*, 6.432).
+
+    **On ne peut que se taire.** Une réponse n'existe que là où une question peut se poser (6.5) ; et même si toutes les questions scientifiques possibles recevaient une réponse, {coral}nos problèmes de vie ne seraient pas même effleurés{/coral} (6.52). Le livre s'achève donc sur sa seule proposition sans commentaire : {teal}« Sur ce dont on ne peut parler,{/teal} {teal}il faut garder le silence. »{/teal} (*Tractatus*, 7).
+
+    ! On a lu le mystique du *Tractatus* comme une {violet}théologie négative{/violet}, qui parle de Dieu en disant ce qu'il n'est pas ; Pierre Hadot préfère parler d'{violet}apophatisme{/violet}, qui refuse tout discours rationnel sur Dieu : l'ineffable ne s'approche que par le silence.
+  points:
+  - id: wt4-l4-p1
+    sentence: "Le ___ est la sphère de tout ce qui, ineffable (*Unaussprechliches*), ne peut être dit mais seulement se montrer."
+    answer: "mystique"
+    alt: []
+  - id: wt4-l4-p2
+    sentence: "*Tractatus*, 6.522 : « Il y a certes de l'inexprimable. Cela se montre. ___. »"
+    answer: "C'est le mystique"
+    alt: []
+    citation: true
+  - id: wt4-l4-p3
+    sentence: "« Il y a certes de l'inexprimable. Cela se montre. C'est le mystique. » (*Tractatus*, ___)"
+    answer: "6.522"
+    alt: []
+    citation: true
+  - id: wt4-l4-p4
+    sentence: "*Tractatus*, 6.44 : « Ce n'est pas comment est le monde qui constitue le mystique, mais ___. »"
+    answer: "qu'il soit"
+    alt: []
+    citation: true
+  - id: wt4-l4-p5
+    sentence: "« Ce n'est pas comment est le monde qui constitue le mystique, mais qu'il soit. » (*Tractatus*, ___)"
+    answer: "6.44"
+    alt: []
+    citation: true
+  - id: wt4-l4-p6
+    sentence: "*Tractatus*, 6.41 : « Le sens du monde ___. »"
+    answer: "doit se trouver en dehors de lui"
+    alt: []
+    citation: true
+  - id: wt4-l4-p7
+    sentence: "*Tractatus*, 6.41 : « Dans le monde, tout est ce qu'il est et se produit comme il se produit ; ___ »"
+    answer: "il n'y a en lui aucune valeur"
+    alt: []
+    citation: true
+  - id: wt4-l4-p8
+    sentence: "« Le sens du monde doit se trouver en dehors de lui. » (*Tractatus*, ___)"
+    answer: "6.41"
+    alt: []
+    citation: true
+  - id: wt4-l4-p9
+    sentence: "Une valeur n'est un fait du monde qu'en tant qu'elle est ___, comme dans « X pense qu'il devrait faire p »."
+    answer: "représentée"
+    alt: []
+  - id: wt4-l4-p10
+    sentence: "*Tractatus*, 6.42 : « C'est pourquoi il ne peut pas non plus y avoir ___. »"
+    answer: "de propositions de l'éthique"
+    alt: []
+    citation: true
+  - id: wt4-l4-p11
+    sentence: "*Tractatus*, 6.42 : « Les propositions ne peuvent rien exprimer de ___. »"
+    answer: "Supérieur"
+    alt: ["supérieur"]
+    citation: true
+  - id: wt4-l4-p12
+    sentence: "*Tractatus*, 6.421 : « Il est clair que l'éthique ne se laisse pas exprimer. L'éthique est ___. »"
+    answer: "transcendantale"
+    alt: []
+    citation: true
+  - id: wt4-l4-p13
+    sentence: "« Il est clair que l'éthique ne se laisse pas exprimer. L'éthique est transcendantale. » (*Tractatus*, ___)"
+    answer: "6.421"
+    alt: []
+    citation: true
+  - id: wt4-l4-p14
+    sentence: "*Tractatus*, 6.421 : « (Éthique et esthétique ___.) »"
+    answer: "sont une seule et même chose"
+    alt: []
+    citation: true
+  - id: wt4-l4-p15
+    sentence: "La valeur étant la matière de l'éthique comme de l'esthétique, l'___ donne accès à autre chose que le monde des faits."
+    answer: "art"
+    alt: []
+  - id: wt4-l4-p16
+    sentence: "Ce qui unit l'éthique et la religion contre l'attitude scientifique est une question de ___."
+    answer: "rapport au monde"
+    alt: []
+  - id: wt4-l4-p17
+    sentence: "*Tractatus*, 6.432 : « Comment est le monde, cela est entièrement indifférent pour ce qui est supérieur. ___. »"
+    answer: "Dieu ne se révèle pas dans le monde"
+    alt: []
+    citation: true
+  - id: wt4-l4-p18
+    sentence: "« Comment est le monde, cela est entièrement indifférent pour ce qui est supérieur. Dieu ne se révèle pas dans le monde. » (*Tractatus*, ___)"
+    answer: "6.432"
+    alt: []
+    citation: true
+  - id: wt4-l4-p19
+    sentence: "Même si toutes les questions scientifiques possibles recevaient une réponse, __nos__ ___ ne seraient pas même effleurés."
+    answer: "problèmes de vie"
+    alt: ["problèmes vitaux"]
+  - id: wt4-l4-p20
+    sentence: "Plutôt que de **théologie négative**, Pierre Hadot préfère parler, pour le mystique du *Tractatus*, d'___."
+    answer: "apophatisme"
+    alt: []

@@ -13,7 +13,7 @@ import type {
   WorkContext,
   WorkNode,
 } from '@/content/schema'
-import { GAP, type TableExerciseChoice } from '@/content/schema'
+import { GAP, type Diagram, type DiagramPoint, type TableExerciseChoice } from '@/content/schema'
 import { isCitation, isPassageLesson, itemsOfLesson, itemsOfUnit, lessonTables, type LessonTable } from '@/content/course'
 import { findVocabGap, type TermSplit } from '@/content/text'
 import { highlightExcerpts } from '@/content/highlights'
@@ -569,6 +569,39 @@ export interface TreatiseGhostExercise {
   shape: 'match' | 'choice' | 'type'
 }
 
+/**
+ * Un schéma (voir `diagramSchema`) : l'image et ses points étiquetés, à
+ * regarder avant de s'exercer. Présentation, comme le rappel : rien n'y est
+ * noté.
+ */
+export interface DiagramStudyExercise {
+  kind: 'diagram-study'
+  id: string
+  title: string
+  diagram: Diagram
+}
+
+/**
+ * Situer un point sur un schéma : son étiquette donnée, toucher le bon point
+ * de l'image parmi tous ceux qu'elle porte, sans étiquette.
+ */
+export interface DiagramLocateExercise {
+  kind: 'diagram-locate'
+  id: string
+  title: string
+  diagram: Diagram
+  point: DiagramPoint
+}
+
+/** Nommer un point d'un schéma : désigné sur l'image, son étiquette à écrire (ou à révéler). */
+export interface DiagramNameExercise {
+  kind: 'diagram-name'
+  id: string
+  title: string
+  diagram: Diagram
+  point: DiagramPoint
+}
+
 export type Exercise =
   | IntroExercise
   | FlashcardExercise
@@ -593,6 +626,9 @@ export type Exercise =
   | TableBankExercise
   | TableCellExercise
   | TableOrderExercise
+  | DiagramStudyExercise
+  | DiagramLocateExercise
+  | DiagramNameExercise
 
 /** Nombre de paires minimal pour tenter une manche d'association. */
 export const MATCH_SIZE = 4
@@ -621,7 +657,7 @@ const CHOICE_SIZE = 3
  * servent à amorcer la révision espacée, pas à noter.
  */
 export function isPresentation(exercise: Exercise): boolean {
-  return exercise.kind === 'rule' || exercise.kind === 'intro'
+  return exercise.kind === 'rule' || exercise.kind === 'intro' || exercise.kind === 'diagram-study'
 }
 
 /**
@@ -652,7 +688,11 @@ export function itemIdsOf(exercise: Exercise): string[] {
     case 'treatise-choice':
     case 'treatise-type':
     case 'treatise-ghost':
+    case 'diagram-study':
       return []
+    case 'diagram-locate':
+    case 'diagram-name':
+      return [exercise.point.id]
     case 'table-bank':
     case 'table-cell':
     case 'table-order':
@@ -940,8 +980,12 @@ export function buildLessonSession(
   const resolved = seed ?? seedFrom(lesson.id, level)
   // Un générateur à part pour les tableaux : les ajouter ne change rien au
   // tirage des cartes qui les précèdent.
-  const tables = () =>
-    tableExercises(lesson.title, lessonTables(lesson), createRng(seedFrom(resolved, 'tables')))
+  const tables = () => [
+    ...tableExercises(lesson.title, lessonTables(lesson), createRng(seedFrom(resolved, 'tables'))),
+    ...(lesson.kind === 'grammar'
+      ? diagramExercises(lesson.title, lesson.diagrams ?? [], level, createRng(seedFrom(resolved, 'diagrams')))
+      : []),
+  ]
   if (isPassageLesson(lesson)) return beforeCards(buildPassageSession(lesson, level, intro), tables())
   if (lesson.kind === 'grammar' && lesson.work && work) return buildWorkSession(lesson, work, level, resolved)
   switch (lesson.kind) {
@@ -1586,7 +1630,7 @@ const TABLE_ORDER_MAX = 7
  */
 const PAGINATION_SPAN = /^(\d{1,4})\s*([a-e])\s*(\d*)(?:\s*-\s*\d{0,4}\s*[a-e]?\s*\d*)?$/i
 const DIVISION_SPAN =
-  /^(?:(?:livre|liv\.|chap\.?|chapitres?|ch\.|§|l\.|lignes?|p\.)\s*)?([ivxlcdm]+|\d+(?:\^\d+)?)(?:\s*,\s*(?:l\.\s*)?(\d+))?(?:\s*-\s*(?:fin|[ivxlcdm]+|\d+(?:\^\d+)?)(?:\s*,\s*\d+)?)?$/i
+  /^(?:(?:livre|liv\.|chap\.?|chapitres?|ch\.|§|l\.|lignes?|p\.)\s*)?([ivxlcdm]+|\d+(?:\^\d+|\.\d+)?)(?:\s*,\s*(?:l\.\s*)?(\d+))?(?:\s*-\s*(?:fin|[ivxlcdm]+|\d+(?:\^\d+|\.\d+)?)(?:\s*,\s*\d+)?)?$/i
 /** Une portion de division nommée en toutes lettres (« § 2, première moitié »), et son rang dans la division. */
 const PORTION_SPAN = /^(.+?)\s*,\s*(ouverture|début|première moitié|milieu|seconde moitié|deuxième moitié|fin)$/i
 const PORTION_RANKS: Record<string, number> = {
@@ -1607,7 +1651,8 @@ function plainSuperscripts(text: string): string {
 const ROMAN_DIGITS: Record<string, number> = { i: 1, v: 5, x: 10, l: 50, c: 100, d: 500, m: 1000 }
 
 function romanOrNumber(text: string): number {
-  if (/^\d+$/.test(text)) return Number(text)
+  // « 2.0121 » : la numérotation décimale du *Tractatus*, dont l'ordre est celui des nombres.
+  if (/^\d+(?:\.\d+)?$/.test(text)) return Number(text)
   // « 8^4 » : après le 8, avant le 9.
   const raised = /^(\d+)\^(\d+)$/.exec(text)
   if (raised) return Number(raised[1]) + Number(raised[2]) / 10 ** raised[2]!.length
@@ -1674,13 +1719,25 @@ export function compareKeys(a: readonly number[], b: readonly number[]): number 
  * (voir `tableExercises`). Trois lignes au moins ; la colonne renvoyée est
  * celle des repères. `null` pour tout autre tableau.
  */
+/** Un numéro seul (« 7 », « 2.01 », « IV ») en clef de tri ; `null` pour tout autre texte. */
+function bareNumberKey(text: string): number[] | null {
+  const plain = plainInline(text).trim()
+  return /^(\d+(?:\.\d+)?|[ivxlcdm]+)$/i.test(plain) ? [romanOrNumber(plain)] : null
+}
+
 export function tableStructure(table: NoteTableBlock): { column: number } | null {
   if (table.rows.length < 3) return null
   const width = table.columns.length + 1
   // Au moins une autre colonne que celle des repères : sinon rien à situer.
   if (width < 2) return null
   for (let column = 0; column < width; column++) {
-    const keys = table.rows.map((_, row) => locationKey(tableCellText(table, { row, column })))
+    const cells = table.rows.map((_, row) => tableCellText(table, { row, column }))
+    const located = cells.map((cell) => locationKey(cell))
+    // Un numéro seul (« 7 ») n'est pas un repère dans une énumération, mais
+    // l'est parmi d'autres repères : la dernière proposition du *Tractatus*
+    // après « 6-6.54 ». Il en faut alors au moins deux vrais autour de lui.
+    const real = located.filter((key) => key !== null).length
+    const keys = located.map((key, row) => key ?? (real >= 2 ? bareNumberKey(cells[row]!) : null))
     if (keys.some((key) => key === null)) continue
     if (keys.every((key, index) => index === 0 || compareKeys(keys[index - 1]!, key!) <= 0)) return { column }
   }
@@ -1943,6 +2000,37 @@ export function tableExercises(title: string, tables: readonly LessonTable[], rn
 }
 
 /**
+ * Les exercices des schémas d'une leçon (voir `diagramSchema`), joués après
+ * ses tableaux, avant ses cartes : le schéma étiqueté à regarder, puis
+ * chacun de ses points à situer sur l'image, puis à nommer. Au troisième
+ * passage sur la leçon (`level` 2), on ne situe plus : on nomme seulement.
+ */
+export function diagramExercises(title: string, diagrams: readonly Diagram[], level: number, rng: Rng): Exercise[] {
+  return diagrams.flatMap((diagram): Exercise[] => {
+    const study: Exercise = { kind: 'diagram-study', id: `diagram:${diagram.id}`, title, diagram }
+    const locate = level >= 2 ? [] : shuffle(diagram.points, rng).map((point) => diagramLocateFor(title, diagram, point))
+    const name = shuffle(diagram.points, rng).map((point) => diagramNameFor(title, diagram, point))
+    return [study, ...locate, ...name]
+  })
+}
+
+function diagramLocateFor(title: string, diagram: Diagram, point: DiagramPoint): DiagramLocateExercise {
+  return { kind: 'diagram-locate', id: `diagram-locate:${point.id}`, title, diagram, point }
+}
+
+function diagramNameFor(title: string, diagram: Diagram, point: DiagramPoint): DiagramNameExercise {
+  return { kind: 'diagram-name', id: `diagram-name:${point.id}`, title, diagram, point }
+}
+
+/**
+ * Un point de schéma en révision espacée : jeune, il se situe et se nomme
+ * une révision sur deux ; mûr, il se nomme, sans l'aide des autres points.
+ */
+function diagramReviewFor(title: string, diagram: Diagram, point: DiagramPoint, unaided: boolean, turn: number): Exercise {
+  return !unaided && turn % 2 === 0 ? diagramLocateFor(title, diagram, point) : diagramNameFor(title, diagram, point)
+}
+
+/**
  * Un tableau en révision espacée. Un tableau de structure fait tourner ses
  * trois exercices de repérage tant qu'il est jeune ; mûr, un repère seul et
  * la remise en ordre. Tout autre tableau : sa colonne en banque une révision
@@ -2035,6 +2123,7 @@ export function isExplanationOnly(exercise: Exercise): boolean {
     return !isCitation(exercise.point)
   }
   if (exercise.kind === 'table-bank' || exercise.kind === 'table-cell' || exercise.kind === 'table-order') return true
+  if (exercise.kind === 'diagram-study' || exercise.kind === 'diagram-locate' || exercise.kind === 'diagram-name') return true
   return exercise.kind === 'rule' && (exercise.fragment !== undefined || exercise.passage === undefined)
 }
 
@@ -2676,6 +2765,7 @@ function buildMixedSession(
     }
 
     if (item.kind === 'table') return tableReviewFor(item.id, item.heading, item.table, rng, unaided, turn, item.exercises)
+    if (item.kind === 'diagram') return diagramReviewFor(item.heading, item.diagram, item.point, unaided, turn)
 
     if (item.kind === 'grammar') {
       // Reconnaître avant de produire : tant que la carte est jeune, la

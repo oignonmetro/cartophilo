@@ -114,7 +114,10 @@ l'épreuve :
     l'anglais entre crochets ; les leçons « Le texte », `…-tN`, donnent en entier
     des passages du *Second Treatise* dans la leçon de l'édition Laslett)
   - Les sciences humaines
-  - L'épistémologie
+  - L'épistémologie (dont, depuis le 2026-12-18, le groupe « Wittgenstein : le Tractatus »,
+    `witt-tractatus1` à `witt-tractatus4`, tiré du Quizlet de l'utilisateur et de l'introduction
+    de Chiara Pastorini ; citations du *Tractatus* provisoires, à aligner sur la traduction de
+    référence que l'utilisateur fournira)
 - **La vie** : les sous-onglets de Plotin et Marx (Idées, Textes), le
   Repérage s'y appelant **Œuvres** (unités-œuvres sur les œuvres classiques
   du thème), et, à la place du Glossaire, **Sujets** : la liste des sujets
@@ -206,6 +209,12 @@ pas seulement Glossaire et Repérage.
   pourquoi un plan n'est pas reconnu) et en joue un aperçu ; il y fixe aussi,
   au besoin, les exercices de chaque tableau et leurs colonnes (`tables:`
   dans la leçon, voir `lessonTableSchema` et `content/philosophie.md`).
+- Schémas (2026-12-18) : une leçon peut porter `diagrams:`, une image de
+  `public/diagrams/` aux points placés en pourcentage (zones facultatives) ;
+  après le rappel, le schéma se présente, puis se joue (toucher le point
+  nommé, puis nommer le point désigné), et chaque point entre en révision
+  espacée (`diagramExercises` dans `src/engine/exercises.ts`,
+  `DiagramExercise.tsx`). Syntaxe dans `content/README.md`.
 - Revoir plus tard (2026-11-21) : en séance, une carte peut être remise à
   plus tard (`deferred` dans le store) ; elle n'est pas notée, sort de la
   maîtrise affichée et des révisions, et attend le **rattrapage** de son

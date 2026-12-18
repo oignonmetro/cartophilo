@@ -465,6 +465,18 @@ identifiant se tire de la leçon et de sa ligne d'en-tête
 YAML. Corriger ou ajouter des rangées garde son historique ; changer son
 en-tête en fait un nouveau tableau, à réapprendre.
 
+**Un schéma se touche (2026-12-18).** Quand une figure dit mieux qu'un
+tableau où se situe chaque notion (l'échiquier qui figure l'ontologie du
+*Tractatus*, dans `witt-tractatus1`), la leçon porte une liste `diagrams:`
+(syntaxe dans `content/README.md`). Juste après le rappel, comme un tableau,
+le schéma se présente avec toutes ses étiquettes, puis se joue : toucher le
+point qui porte un nom, puis nommer un point désigné (écrire ou révéler).
+Chaque point est un élément de la révision espacée, où il revient sous l'une
+ou l'autre forme. Exception assumée à « pas de QCM ni d'association », comme
+pour les tableaux : les points d'un schéma forment un ensemble fermé. Un
+schéma n'ajoute rien qui ne soit dans le rappel : les notions qu'il situe y
+sont expliquées, et leurs définitions ont leurs cartes.
+
 **N'hésitez pas sur la mise en forme.** Un rappel purement en prose se lit
 mal à l'écran : la mise en relief y est abondante, et chaque marque a une
 fonction. Le gras porte le contenu décisif (pas la formule qui l'introduit)

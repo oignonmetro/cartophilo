@@ -874,7 +874,7 @@ function checkGrammarLesson(lesson: GrammarLesson, problems: string[]) {
   // Une leçon de texte joue ses cartes une à une, dans l'ordre (voir
   // `buildPassageSession`) : aucun bloc à remplir, un paragraphe court, une
   // ouverture, peuvent n'en porter qu'une seule.
-  if (lesson.points.length < 3 && !lesson.passage) {
+  if (lesson.points.length < 3 && !lesson.passage && !lesson.diagrams?.length) {
     problems.push(`leçon "${lesson.id}" : ${lesson.points.length} point(s), il en faut au moins 3`)
   }
 
@@ -894,6 +894,27 @@ function checkGrammarLesson(lesson: GrammarLesson, problems: string[]) {
     for (const remark of grammarPointRemarks(point)) warn(`leçon "${lesson.id}"`, remark)
   }
   checkTableSettings(lesson)
+  checkDiagrams(lesson, problems)
+}
+
+/**
+ * Les schémas d'une leçon (voir `diagramSchema`) : une image présente sous
+ * `public/`, et des points qui ne se superposent pas, sans quoi on ne
+ * pourrait pas toucher l'un sans l'autre. Deux points peuvent porter la même
+ * étiquette (deux « états de choses ») : à situer, l'un vaut l'autre.
+ */
+function checkDiagrams(lesson: GrammarLesson, problems: string[]) {
+  for (const diagram of lesson.diagrams ?? []) {
+    const where = `leçon "${lesson.id}", schéma "${diagram.id}"`
+    if (!existsSync(join(root, 'public', diagram.image))) problems.push(`${where} : image introuvable, public/${diagram.image}`)
+    diagram.points.forEach((point, index) => {
+      for (const other of diagram.points.slice(index + 1)) {
+        if (Math.hypot(point.x - other.x, point.y - other.y) < 3) {
+          warn(where, `les points "${point.id}" et "${other.id}" se touchent presque`)
+        }
+      }
+    })
+  }
 }
 
 /**

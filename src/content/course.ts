@@ -1,5 +1,6 @@
 import type {
   Course,
+  Diagram,
   GrammarLesson,
   Lesson,
   Passage,
@@ -132,13 +133,21 @@ export function itemsOfLesson(lesson: Lesson, unit?: Unit): PracticeItem[] {
         heading: lesson.title,
         ...(exercises ? { exercises } : {}),
       }))
-      return [...points, ...tables]
+      const diagrams: PracticeItem[] = lesson.work ? [] : lessonDiagramItems(lesson.diagrams, lesson.title)
+      return [...points, ...tables, ...diagrams]
     }
     case 'conjugation':
       return lesson.verbs.flatMap((verb) =>
         verb.forms.map((form) => ({ kind: 'conjugation' as const, id: form.id, form, verb })),
       )
   }
+}
+
+/** Les points des schémas d'une leçon, chacun un élément de la révision espacée (voir `diagramSchema`). */
+function lessonDiagramItems(diagrams: readonly Diagram[] | undefined, heading: string): PracticeItem[] {
+  return (diagrams ?? []).flatMap((diagram) =>
+    diagram.points.map((point) => ({ kind: 'diagram' as const, id: point.id, diagram, point, heading })),
+  )
 }
 
 /** Un tableau du rappel d'une leçon, et l'identifiant qui le suit en révision espacée. */

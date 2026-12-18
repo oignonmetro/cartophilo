@@ -235,6 +235,55 @@ export interface TableExerciseChoice {
   row?: number
 }
 
+/**
+ * Un point d'un schéma (voir `diagramSchema`) : une étiquette posée sur
+ * l'image, à `x` % de sa largeur depuis la gauche et `y` % de sa hauteur
+ * depuis le haut. Chaque point est un élément de la révision espacée, sous
+ * son `id`, unique dans tout le cours comme celui d'une carte.
+ */
+export const diagramPointSchema = z.object({
+  id: slug,
+  label: z.string().min(1),
+  /** Autres réponses acceptées au clavier. */
+  alt: z.array(z.string().min(1)).default([]),
+  x: z.number().min(0).max(100),
+  y: z.number().min(0).max(100),
+  /**
+   * Une zone plutôt qu'un point (une colonne de l'échiquier, une rangée) :
+   * rectangle en % de l'image, `x` et `y` son coin haut gauche. Le repère
+   * à toucher reste en (`x`, `y`) du point ; la zone s'éclaire quand le point
+   * est désigné, et une fois la réponse donnée.
+   */
+  zone: z
+    .object({
+      x: z.number().min(0).max(100),
+      y: z.number().min(0).max(100),
+      w: z.number().positive().max(100),
+      h: z.number().positive().max(100),
+    })
+    .optional(),
+  /** Ce que le point désigne, affiché une fois la réponse donnée. */
+  explanation: z.string().optional(),
+})
+
+/**
+ * Schéma : une image dont on apprend à situer et à nommer les points, comme
+ * les diagrammes de Quizlet (voir `diagramExercises`). `image` est un chemin
+ * sous `public/` (« diagrams/tractatus.svg »), servi avec l'application.
+ * Ce qu'on y replace est un ensemble fermé, comme les cases d'un tableau :
+ * exception assumée à « pas de QCM ni d'association ».
+ */
+export const diagramSchema = z.object({
+  id: slug,
+  title: z.string().min(1).optional(),
+  image: z.string().min(1).regex(/^[^/][^:]*$/, 'chemin relatif sous public/'),
+  /** Description de l'image, pour qui ne la voit pas. */
+  alt: z.string().min(1),
+  /** Largeur sur hauteur de l'image, pour réserver sa place avant chargement. */
+  ratio: z.number().positive().optional(),
+  points: z.array(diagramPointSchema).min(3),
+})
+
 export const grammarLessonSchema = z.object({
   ...lessonBase,
   kind: z.literal('grammar'),
@@ -245,13 +294,15 @@ export const grammarLessonSchema = z.object({
   passage: passageSchema.optional(),
   /** Les exercices choisis pour certains tableaux du rappel (voir `lessonTableSchema`). */
   tables: z.array(lessonTableSchema).optional(),
+  /** Les schémas de la leçon, joués après le rappel et ses tableaux (voir `diagramSchema`). */
+  diagrams: z.array(diagramSchema).optional(),
   /**
    * Leçon d'une unité-œuvre (voir `workSchema`) : l'identifiant de la partie
    * de l'œuvre qu'elle couvre, un livre en général. Jamais écrit à la main :
    * le compilateur l'ajoute en dérivant les leçons de l'arbre de l'œuvre.
    */
   work: z.string().optional(),
-}).refine((lesson) => lesson.points.length > 0 || lesson.passage !== undefined, {
+}).refine((lesson) => lesson.points.length > 0 || lesson.passage !== undefined || (lesson.diagrams?.length ?? 0) > 0, {
   path: ['points'],
   message: 'Too small: expected array to have >=1 items',
 })
@@ -643,6 +694,8 @@ export const courseSchema = z.discriminatedUnion('layout', [pathCourseSchema, li
 export type Example = z.infer<typeof exampleSchema>
 export type Vocab = z.infer<typeof vocabSchema>
 export type GrammarPoint = z.infer<typeof grammarPointSchema>
+export type Diagram = z.infer<typeof diagramSchema>
+export type DiagramPoint = z.infer<typeof diagramPointSchema>
 export type Passage = z.infer<typeof passageSchema>
 export type ConjugationForm = z.infer<typeof conjugationFormSchema>
 export type ConjugationVerb = z.infer<typeof conjugationVerbSchema>
@@ -678,6 +731,8 @@ export type PracticeItem =
   | { kind: 'conjugation'; id: string; form: ConjugationForm; verb: ConjugationVerb }
   /** Un tableau du rappel d'une leçon (voir `lessonTables`), qui revient en tableau à trous. */
   | { kind: 'table'; id: string; table: NoteTableBlock; heading: string; exercises?: TableExerciseChoice[] }
+  /** Un point d'un schéma (voir `diagramSchema`), à situer puis à nommer sur l'image. */
+  | { kind: 'diagram'; id: string; diagram: Diagram; point: DiagramPoint; heading: string }
 
 /**
  * D'où vient un point de leçon de texte : ce qu'en affiche l'en-tête de sa

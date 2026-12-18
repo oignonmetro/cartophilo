@@ -1677,3 +1677,87 @@ describe('session de rattrapage', () => {
     expect(buildCatchupSession(UNIT, [], 1)).toEqual([])
   })
 })
+
+describe('schémas', () => {
+  const diagram = {
+    id: 'parallelisme',
+    image: 'diagrams/test.svg',
+    alt: 'Un schéma',
+    points: [
+      { id: 'd-objet', label: 'Objet', alt: [], x: 10, y: 80 },
+      { id: 'd-nom', label: 'Nom', alt: ['noms'], x: 10, y: 20 },
+      { id: 'd-etat', label: 'État de choses', alt: [], x: 50, y: 80 },
+    ],
+  }
+  const lesson: GrammarLesson = {
+    kind: 'grammar',
+    id: 'sch-l1',
+    title: 'Le parallélisme',
+    notes: 'Rappel.',
+    points: [],
+    diagrams: [diagram],
+  }
+
+  it('fait de chaque point un élément de la révision espacée', () => {
+    const items = itemsOfLesson(lesson)
+    expect(items.map((item) => item.id)).toEqual(['d-objet', 'd-nom', 'd-etat'])
+    expect(items.every((item) => item.kind === 'diagram')).toBe(true)
+  })
+
+  it('montre le schéma, fait situer puis nommer chaque point, après le rappel', () => {
+    const session = buildLessonSession(lesson, 0, 1)
+    expect(session.map((exercise) => exercise.kind)).toEqual([
+      'rule',
+      'diagram-study',
+      'diagram-locate',
+      'diagram-locate',
+      'diagram-locate',
+      'diagram-name',
+      'diagram-name',
+      'diagram-name',
+    ])
+    const study = session[1]!
+    expect(isPresentation(study)).toBe(true)
+    expect(itemIdsOf(study)).toEqual([])
+    expect(itemIdsOf(session[2]!)).toHaveLength(1)
+    expect(isExplanationOnly(session[2]!)).toBe(true)
+  })
+
+  it('au troisième passage, ne fait plus que nommer', () => {
+    const kinds = buildLessonSession(lesson, 2, 1).map((exercise) => exercise.kind)
+    expect(kinds).not.toContain('diagram-locate')
+    expect(kinds.filter((kind) => kind === 'diagram-name')).toHaveLength(3)
+  })
+
+  it('revient en révision, nommé une fois mûr', () => {
+    const items = itemsOfLesson(lesson).map((item) => ({ item, card: { ...createCard(item.id, T0), interval: 60 } }))
+    const session = buildReviewSession(items as never, 1)
+    expect(session.every((exercise) => exercise.kind === 'diagram-name')).toBe(true)
+  })
+})
+
+describe('repères décimaux du Tractatus', () => {
+  it('lit « 2-2.225 » comme un repère, dans l’ordre des nombres', () => {
+    expect(locationKey('2-2.225')).toEqual([2, 0])
+    expect(locationKey('2.01-2.0141')).toEqual([2.01, 0])
+    expect(compareKeys(locationKey('2.012')!, locationKey('2.02')!)).toBeLessThan(0)
+    expect(compareKeys(locationKey('2.1')!, locationKey('2.02')!)).toBeGreaterThan(0)
+    expect(sameLocationStart('4-4.53', '4')).toBe(true)
+    expect(locationKey('3')).toBeNull()
+  })
+})
+
+describe('plan à numéros seuls parmi des repères', () => {
+  const plan = (labels: string[]) => ({
+    kind: 'table' as const,
+    corner: 'Lieu',
+    columns: ["Ce qui s'y joue"],
+    rows: labels.map((label, index) => ({ label, cells: [`moment ${index}`] })),
+  })
+  it('admet « 7 » après « 5-5.641 » et « 6-6.54 »', () => {
+    expect(tableStructure(plan(['5-5.641', '6-6.54', '7']))).toEqual({ column: 0 })
+  })
+  it('refuse une simple énumération', () => {
+    expect(tableStructure(plan(['1', '2', '3']))).toBeNull()
+  })
+})

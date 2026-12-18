@@ -27,6 +27,7 @@ import { PassageCard } from '@/components/session/PassageCard'
 import { SessionPause } from '@/components/session/SessionPause'
 import { ConjugationAnswer } from '@/components/session/ConjugationAnswer'
 import { TableBank, TableCell, TableOrder } from '@/components/session/TableExercise'
+import { DiagramLocate, DiagramName, DiagramStudy } from '@/components/session/DiagramExercise'
 import { ConjugationChoice } from '@/components/session/ConjugationChoice'
 import { ConjugationMatch } from '@/components/session/ConjugationMatch'
 import { WorkLocate } from '@/components/work/WorkLocate'
@@ -387,7 +388,7 @@ function SessionRunner({
     if (!entry) return null
     const fiches = lessonFiches(entry.unit, entry.lesson.id)
     if (fiches.length === 0) return null
-    const card = 'point' in current ? { sentence: current.point.sentence, answer: current.point.answer } : null
+    const card = 'point' in current && 'sentence' in current.point ? { sentence: current.point.sentence, answer: current.point.answer } : null
     return { fiches, card }
   }, [current, itemsById, lessonsById])
   // Ouvert pour un exercice donné : passer au suivant referme la feuille.
@@ -829,6 +830,13 @@ function SessionRunner({
             )}
             {current.kind === 'table-cell' && (
               <TableCell exercise={current} onAnswer={(correct, rating) => answer(current, correct, rating)} />
+            )}
+            {current.kind === 'diagram-study' && <DiagramStudy exercise={current} onNext={() => advance(false)} />}
+            {current.kind === 'diagram-locate' && (
+              <DiagramLocate exercise={current} onAnswer={(correct) => answer(current, correct)} />
+            )}
+            {current.kind === 'diagram-name' && (
+              <DiagramName exercise={current} onAnswer={(correct, rating) => answer(current, correct, rating)} />
             )}
             {current.kind === 'conjugation' && (
               <ConjugationAnswer exercise={current} onAnswer={(correct) => answer(current, correct)} />

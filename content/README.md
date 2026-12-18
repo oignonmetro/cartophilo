@@ -112,6 +112,39 @@ Quand `options` est fourni, l'exercice se joue en choisissant parmi ces formes
 au premier passage, puis au clavier ensuite ; sans `options`, il est au clavier
 d'emblée. Une leçon a besoin d'au moins trois points.
 
+### Un schéma à toucher (`diagrams`)
+
+Une leçon peut porter une ou plusieurs images annotées, sur le modèle des
+« schémas » de Quizlet. L'image se range sous `public/diagrams/`, et chaque
+point s'y place en pourcentage de la largeur (`x`) et de la hauteur (`y`),
+depuis le coin haut gauche :
+
+```yaml
+  diagrams:
+  - id: tractatus-echiquier            # identifiant, unique dans la leçon
+    title: "L'analogie des échecs"     # facultatif : sinon, le titre de la leçon
+    image: diagrams/tractatus-echiquier.png   # chemin sous public/
+    alt: "Un échiquier en début de partie…"   # description, obligatoire
+    ratio: 1                           # largeur / hauteur, pour réserver la place
+    points:                            # trois au moins
+    - id: wt1-l4-d1                    # identifiant de révision, unique dans le cours
+      label: "objets"                  # le nom à toucher, puis à écrire
+      alt: ["objet", "les objets"]     # autres réponses acceptées
+      x: 6.5
+      y: 90.7
+      zone: {x: 24.4, y: 48.9, w: 12.3, h: 36.2}   # facultatif : la région que désigne le point
+      explanation: "**Les pièces** : …"            # affichée après la réponse
+```
+
+Après le rappel, le schéma se présente avec toutes ses étiquettes, puis se
+joue en deux temps : toucher le point qui porte un nom (tant que la leçon se
+découvre), puis nommer un point désigné. Chaque point devient un élément de
+la révision espacée. Deux points peuvent porter la même étiquette (un nom
+qui se situe à deux endroits) : toucher l'un ou l'autre compte juste. Une
+leçon qui a un schéma peut avoir moins de trois cartes. La validation
+vérifie que l'image existe et signale deux points trop proches pour être
+touchés séparément.
+
 ### Écrire un rappel de cours (`notes`)
 
 `notes` est du texte brut, mais quatre conventions structurent l'affichage.

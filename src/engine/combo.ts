@@ -75,6 +75,7 @@ export function effortOf(exercise: Exercise): number {
     case 'rule':
     case 'intro':
     case 'flashcard':
+    case 'diagram-study':
       return 0
 
     // Reconnaître parmi des options proposées : la forme la plus assistée.
@@ -125,6 +126,11 @@ export function effortOf(exercise: Exercise): number {
     // Localiser : choisir parmi des voisins, ou saisir l'emplacement.
     case 'work-locate':
       return exercise.typed ? 3 : 1
+    // Un schéma : toucher le point parmi ceux de l'image, ou écrire son nom.
+    case 'diagram-locate':
+      return 1
+    case 'diagram-name':
+      return 3
   }
 }
 
