@@ -21,299 +21,1416 @@ depth: approfondie
 icon: page
 color: coral
 lessons:
+- id: m1844i-i1
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le texte est une réponse au dernier chapitre de la *Phénoménologie de l'esprit***, dans la section {sky}« Critique de la dialectique de Hegel et de sa philosophie en général »{/sky} qui clôt le **troisième manuscrit** (1844), traduction GF de {sky}Jacques-Pierre Gougeon{/sky}. Marx y commente point par point le résumé que {sky}Hegel{/sky} donne du {violet}savoir absolu{/violet} : la conscience surmonte son objet en reconnaissant qu'il n'est qu'elle-même aliénée. Au deuxième point, {teal}« c'est l'aliénation de la conscience de soi qui pose la choséité »{/teal}, Marx répond par ce passage.
+
+    **Juste avant, Marx a renversé la formule de Hegel.** Chez Hegel, l'homme est identifié à {pink}la conscience de soi{/pink} ; l'objet n'est qu'une {pink}« choséité »{/pink}, une chose abstraite posée par elle, sans autonomie, qui ne fait que {teal}« confirmer l'acte qui l'a posée »{/teal}. Marx accorde qu'{green}un être vivant et naturel{/green} pose des objets réels, et que son aliénation pose un monde qui le domine : {teal}« Il n'y a là rien d'incompréhensible ni d'énigmatique. »{/teal} Le texte dit ce qu'est cet être.
+
+    ? Choséité (*Dingheit*) : chez Hegel, le caractère de chose de l'objet, en tant qu'il est posé par la conscience de soi qui s'aliène, et voué à être repris en elle.
+
+    **Le texte avance en six temps** : **le §1** {coral}**renverse le rapport du sujet et de l'objet**{/coral}, **le §2** {coral}**en tire la position du naturalisme**{/coral}, **le §3** {coral}**définit l'homme comme être naturel actif et souffrant**{/coral}, **les §4-5** {coral}**démontrent qu'un être non objectif est un non-être, puis que l'être sensible souffre et se passionne**{/coral}, **la fin du §5** {coral}**fait de l'histoire la naissance de l'homme comme être naturel humain**{/coral}.
+
+    | Lieu | Ce qui s'y joue |
+    | §1 | L'homme réel pose des objets parce qu'il est **posé par les objets** : poser n'est pas l'acte d'un sujet pur, mais l'activité d'un être naturel, que son produit confirme. |
+    | §2 | Le **naturalisme** dépasse l'idéalisme et le matérialisme, dont il est la vérité, et peut seul comprendre l'histoire. |
+    | §3 | L'homme est un être naturel **actif** (forces, impulsions) et **souffrant** (dépendant d'objets hors de lui), comme la faim a besoin de son objet et la plante du soleil. |
+    | §4 | Un être sans nature ni objet hors de lui n'est ni **naturel** ni objectif. |
+    | §5, début | Un être **non objectif** serait seul, donc irréel : c'est un être d'abstraction, comme la conscience de soi de Hegel. |
+    | §5, milieu | Être réel, c'est être sensible, donc **souffrir** ; ressentir sa souffrance, c'est être passionné. |
+    | §5, fin | Être naturel humain, l'homme doit naître de l'**histoire**, qui est sa véritable histoire naturelle. |
+
+    ! Le texte ne quitte pas la critique de Hegel pour {red}une anthropologie détachée{/red} : chaque définition de l'homme répond à {green}un moment du savoir absolu{/green}.
+  passage:
+    label: "Introduction"
+  points:
+  - id: m1844i-i1-x1
+    sentence: "Le passage sur l'être naturel répond au dernier chapitre de la *Phénoménologie de l'esprit*, __le savoir ___.__"
+    answer: "absolu"
+    alt: []
+  - id: m1844i-i1-x2
+    sentence: "Chez **Hegel**, c'est l'aliénation de la conscience de soi qui pose la ___."
+    answer: "choséité"
+    alt: []
+  - id: m1844i-i1-x3
+    sentence: "La **choséité** hégélienne ne fait que confirmer __l'___ qui l'a posée__, selon Marx."
+    answer: "acte"
+    alt: []
+  - id: m1844i-i1-x4
+    sentence: "Que l'aliénation d'un être naturel pose un monde qui le domine : selon Marx, __« il n'y a là rien d'incompréhensible ni d'___ »__."
+    answer: "énigmatique"
+    alt: []
+- id: m1844i-i2
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **Le texte se demande ce qu'est l'être qui pose des objets.** Pour Hegel, c'est {red}la conscience de soi{/red} : l'objet n'est qu'elle-même extériorisée, et l'objectivité comme telle est {pink}une aliénation{/pink}, que le savoir supprime. La réappropriation de l'essence humaine passe alors par {red}la suppression de l'objectivité{/red}, et l'homme se pense comme {pink}un être non objectif{/pink}, spirituel.
+
+    {green}**L'homme est un être naturel, objectif, qui pose des objets parce qu'il est lui-même posé par eux**{/green}. Avoir des objets hors de soi n'est pas une déchéance, c'est {coral}la condition de tout être réel{/coral} : un être sans objet serait un non-être. L'homme est donc à la fois actif et souffrant, et sa souffrance ressentie est passion. Mais il est un être naturel **humain** : il naît par l'histoire, qui est son histoire naturelle.
+
+    __Mais si l'homme dépend de la nature comme la plante du soleil, en quoi se distingue-t-il des autres vivants, et comment l'histoire peut-elle être à la fois naturelle et humaine ?__
+
+    | Difficulté | Où elle se trouve | Réponse du texte |
+    | un sujet qui serait posé par ses objets | §1 | l'homme est nature par son origine : ses forces sont objectives avant d'être siennes |
+    | une thèse sur la nature qui se dit humanisme | §2 | le naturalisme développé réunit la vérité de l'idéalisme (l'activité) et du matérialisme (l'objet) |
+    | la souffrance comme définition de l'être réel | §5 | souffrir, c'est être affecté par un objet ; et l'être qui sent sa souffrance est passionné |
+    | une histoire « naturelle » qui supprime le naturel | §5, fin | l'enfantement de l'homme est naturel, mais conscient, et se dépasse comme simple processus naturel |
+
+    **L'hypothèse de lecture :** le texte tient sur une identité, {amber}avoir un objet = être objet{/amber}, qui fait de la dépendance la marque de l'être, et non {red}sa limite{/red}.
+
+    ! Le naturalisme de Marx n'est pas {red}un matérialisme mécaniste{/red} : il garde de l'idéalisme {green}l'activité{/green}, et fait de la nature humaine un produit de l'histoire.
+  passage:
+    label: "Introduction"
+  points:
+  - id: m1844i-i2-x1
+    sentence: "Chez Hegel, la réappropriation de l'essence humaine passe par __la suppression de l'___.__"
+    answer: "objectivité"
+    alt: []
+  - id: m1844i-i2-x2
+    sentence: "Pour Marx, l'homme pose des objets __parce qu'il est lui-même ___ par eux.__"
+    answer: "posé"
+    alt: []
+  - id: m1844i-i2-x3
+    sentence: "Le texte sur l'être naturel tient sur une identité : __avoir un objet, c'est être ___.__"
+    answer: "objet"
+    alt: []
+  - id: m1844i-i2-x4
+    sentence: "Le naturalisme de Marx garde de l'idéalisme __l'___,__ contre le matérialisme mécaniste."
+    answer: "activité"
+    alt: []
 - id: m1844i-p1
   title: "L'homme réel pose ses forces comme des objets étrangers"
-  notes: ""
+  notes: |-
+    **La phrase pose le sujet réel de l'acte de poser :** {coral}**non la conscience de soi, mais l'homme réel, en chair et en os, qui pose ses forces essentielles comme des objets étrangers**{/coral}**.**
+
+    **Elle ouvre la réponse de Marx au deuxième point de Hegel**, et en reprend le vocabulaire (« poser », « s'aliénant ») pour en changer le sujet. Toute la suite dépendra de cette substitution : ce n'est plus l'esprit qui s'extériorise, c'est un vivant.
+
+    **Chaque apposition est une pointe contre Hegel.** {teal}« L'homme réel »{/teal} s'oppose à {red}l'abstraction de l'homme{/red}, la conscience de soi ; {teal}« en chair et en os »{/teal}, à l'esprit sans corps ; {teal}« campé sur la terre solide et bien ronde »{/teal}, à la pensée qui plane. L'image est volontairement physique, presque comique : {yellow}un homme debout, les pieds sur le sol d'une planète{/yellow}. Enfin {teal}« en communion avec toutes les forces de la nature »{/teal} : l'homme n'est pas {pink}séparé de la nature{/pink} qu'il travaille, il en fait partie.
+
+    ? Poser (*setzen*) : chez Hegel et Fichte, l'acte par lequel le sujet fait exister quelque chose comme objet ; ici, l'acte par lequel l'homme extériorise ses forces dans des objets.
+
+    ? Forces essentielles (*Wesenskräfte*) : les capacités qui constituent l'être de l'homme, ses sens, son intelligence, sa force de travail, en tant qu'elles demandent à se manifester dans des objets.
+
+    **Les forces essentielles sont dites « objectives, réelles »** : elles ne sont pas {red}des facultés de l'esprit{/red} qui deviendraient objectives en se projetant, elles sont déjà {green}tournées vers des objets{/green}. Et la subordonnée accorde à Hegel le fait de l'aliénation : l'homme pose ses forces {teal}« comme des objets étrangers »{/teal}, {yellow}l'ouvrier fait face à son produit comme au bien d'un autre{/yellow}.
+
+    ! La phrase n'est pas finie : elle est la protase d'une principale qui va dire {green}ce que n'est pas{/green} cet acte de poser.
   passage:
     label: "§1"
     part: "1. Poser des objets, c'est être objectif"
     text: "Quand l'homme réel, en chair et en os, campé sur la terre solide et bien ronde, l'homme en communion avec toutes les forces de la nature, pose en s'aliénant ses forces essentielles, objectives, réelles comme des objets étrangers,"
-  points: []
+  points:
+  - id: m1844i-p1-c1
+    sentence: "« Quand l'homme réel, en chair et en os, ___, l'homme en communion avec toutes les forces de la nature, pose en s'aliénant ses forces essentielles, objectives, réelles comme des objets étrangers, »"
+    answer: "campé sur la terre solide et bien ronde"
+    alt: []
+  - id: m1844i-p1-c2
+    sentence: "« Quand l'homme réel, en chair et en os, campé sur la terre solide et bien ronde, l'homme en communion avec toutes les forces de la nature, pose en s'aliénant ___, »"
+    answer: "ses forces essentielles, objectives, réelles comme des objets étrangers"
+    alt: []
+  - id: m1844i-p1-x1
+    sentence: "Le passage sur l'être naturel substitue au sujet de Hegel, la conscience de soi, __l'homme ___, en chair et en os__."
+    answer: "réel"
+    alt: []
+  - id: m1844i-p1-x2
+    sentence: "« Campé sur la terre solide et bien ronde » s'oppose à la pensée qui ___."
+    answer: "plane"
+    alt: []
+  - id: m1844i-p1-x3
+    sentence: "**Poser** (*setzen*) : chez Hegel et Fichte, l'acte par lequel le sujet __fait exister quelque chose comme ___.__"
+    answer: "objet"
+    alt: []
+  - id: m1844i-p1-x4
+    sentence: "Les **forces essentielles** sont les capacités qui constituent l'être de l'homme, __en tant qu'elles demandent à se manifester dans des ___.__"
+    answer: "objets"
+    alt: []
+  - id: m1844i-p1-x5
+    sentence: "Les forces essentielles sont « objectives, réelles » : __elles sont déjà tournées vers des ___.__"
+    answer: "objets"
+    alt: []
 - id: m1844i-p1b
   title: "L'acte de poser n'est pas sujet"
-  notes: ""
+  notes: |-
+    {coral}**L'acte de poser n'est pas sujet.**{/coral}
+
+    **La principale, très brève, renverse la thèse de Hegel.** Chez Hegel, l'activité de poser est le sujet véritable : la conscience de soi n'est rien d'autre que {pink}cette activité{/pink}, et tout objet en procède. Marx refuse que l'acte soit {red}premier{/red} : il y a d'abord un être, l'homme réel, et l'acte de poser est l'une de ses activités.
+
+    **Le mot « fait » compte.** Marx parle du {teal}« fait de poser »{/teal}, non d'un {red}sujet qui poserait{/red} : il refuse de substantifier l'activité. C'est l'objection qu'il fait à toute la philosophie idéaliste, de Fichte à Hegel, qui transforme une opération de l'homme en principe du monde. {yellow}On ne dit pas que la marche est le sujet qui marche, mais que l'homme marche.{/yellow}
+
+    **Cette phrase prépare toute la suite**, qui doit dire ce qu'est alors l'acte de poser (§1, suite) et ce qu'est le sujet véritable (§3).
+
+    ! Marx ne nie pas {red}que l'homme pose des objets{/red} : il nie que l'acte de poser {green}soit lui-même le sujet{/green}.
   passage:
     label: "§1"
     part: "1. Poser des objets, c'est être objectif"
     text: "ce n'est pas le fait de poser qui est sujet."
-  points: []
+  points:
+  - id: m1844i-p1b-c1
+    sentence: "« ___. »"
+    answer: "ce n'est pas le fait de poser qui est sujet"
+    alt: []
+  - id: m1844i-p1b-x1
+    sentence: "Chez Hegel, la conscience de soi n'est rien d'autre que __l'activité de ___.__"
+    answer: "poser"
+    alt: []
+  - id: m1844i-p1b-x2
+    sentence: "Marx refuse de substantifier l'___ : __il y a d'abord un être, et l'acte de poser est une de ses activités__."
+    answer: "activité"
+    alt: []
 - id: m1844i-p1c
   title: "Le côté subjectif de forces objectives"
-  notes: ""
+  notes: |-
+    **L'acte de poser est** {coral}**le côté subjectif de forces essentielles objectives**{/coral}**, dont l'action doit donc être objective.**
+
+    **La phrase dit positivement ce que la précédente niait**, et prépare le principe général de la suivante (l'être objectif agit objectivement).
+
+    **L'acte de poser a un « côté subjectif »** : c'est l'aspect sous lequel l'activité apparaît du point de vue de celui qui agit, {yellow}l'effort, l'intention, la conscience de faire{/yellow}. Mais ce côté est celui d'une réalité {amber}objective{/amber} : les forces essentielles. Hegel a pris {red}un côté pour le tout{/red} : il a vu l'activité de l'intérieur, et en a fait la source de l'objet.
+
+    **D'où le « doit »** : des forces objectives ne peuvent agir que {coral}de manière objective{/coral}, en produisant des objets réels. {yellow}La force musculaire ne s'exerce qu'en soulevant un poids{/yellow} ; la subjectivité de l'effort n'en est que l'envers.
+
+    ! « Subjectif » n'est pas ici {red}un défaut{/red} : c'est {green}un côté réel{/green} de l'activité, seulement pas son fondement.
   passage:
     label: "§1"
     part: "1. Poser des objets, c'est être objectif"
     text: "Loin d'être le sujet, cet acte de poser n'est ici que le côté subjectif de forces essentielles objectives dont l'action doit être également objective."
-  points: []
+  points:
+  - id: m1844i-p1c-c1
+    sentence: "« Loin d'être le sujet, cet acte de poser n'est ici que ___ dont l'action doit être également objective. »"
+    answer: "le côté subjectif de forces essentielles objectives"
+    alt: []
+  - id: m1844i-p1c-x1
+    sentence: "Le **côté subjectif** de l'activité est l'aspect sous lequel elle apparaît __du point de vue de celui qui ___.__"
+    answer: "agit"
+    alt: []
+  - id: m1844i-p1c-x2
+    sentence: "Hegel a pris __un côté pour le ___ :__ il a vu l'activité de l'intérieur, et en a fait la source de l'objet."
+    answer: "tout"
+    alt: []
+  - id: m1844i-p1c-x3
+    sentence: "Des forces objectives ne peuvent agir que __de manière ___, en produisant des objets réels.__"
+    answer: "objective"
+    alt: []
 - id: m1844i-p1d
   title: "L'être objectif agit objectivement"
-  notes: ""
+  notes: |-
+    **Le principe est posé en général :** {coral}**l'être objectif agit objectivement parce que l'objectivité est incluse dans la définition même de son essence**{/coral}**.**
+
+    **La phrase justifie le « doit » de la précédente** en le rapportant à l'essence : ce n'est pas un fait accidentel que l'homme produise des objets, c'est ce qu'il est. Elle fait passer de l'homme à {violet}l'être objectif{/violet} en général, et prépare le §4, où l'on verra qu'il n'y a pas d'autre être réel.
+
+    ? Être objectif (*gegenständliches Wesen*) : un être qui a des objets hors de lui et qui est lui-même objet pour d'autres ; son être consiste en ces rapports.
+
+    **La forme du raisonnement est un contraposé.** Si l'objectivité {red}n'était pas{/red} dans son essence, il n'agirait pas objectivement ; or il agit objectivement ; donc elle y est. Le conditionnel {teal}« il n'agirait pas »{/teal} écarte la position de Hegel : un être dont l'essence serait {pink}non objective{/pink} ne pourrait produire que des objets apparents, la choséité.
+
+    ! L'objectivité n'est pas {red}un attribut ajouté{/red} à un être déjà constitué : elle est {green}dans la définition de son essence{/green}.
   passage:
     label: "§1"
     part: "1. Poser des objets, c'est être objectif"
     text: "L'être objectif agit d'une manière objective et il n'agirait pas objectivement si l'objectivité n'était pas incluse dans la définition même de son essence."
-  points: []
+  points:
+  - id: m1844i-p1d-c1
+    sentence: "« L'être objectif agit d'une manière objective et il n'agirait pas objectivement si l'objectivité n'était pas incluse ___. »"
+    answer: "dans la définition même de son essence"
+    alt: []
+  - id: m1844i-p1d-x1
+    sentence: "Un **être objectif** a des objets hors de lui __et est lui-même ___ pour d'autres.__"
+    answer: "objet"
+    alt: []
+  - id: m1844i-p1d-x2
+    sentence: "L'être objectif agit objectivement parce que __l'objectivité est incluse dans la définition de son ___.__"
+    answer: "essence"
+    alt: []
+  - id: m1844i-p1d-x3
+    sentence: "Un être dont l'essence serait non objective ne pourrait produire, selon Marx, que __des objets ___,__ la choséité."
+    answer: "apparents"
+    alt: []
 - id: m1844i-p1e
   title: "Posé par les objets, il est nature"
-  notes: ""
+  notes: |-
+    **L'homme crée et pose des objets** {coral}**parce qu'il est posé lui-même par les objets**{/coral}**, parce que, par son origine, il est nature.**
+
+    **C'est le cœur du renversement**, et la phrase la plus importante du §1 : elle dit d'où l'homme tient son pouvoir de poser. La suite du paragraphe en tirera la conséquence (poser n'est pas déchoir), le §3 développera le sens de « posé par les objets ».
+
+    **« Posé par les objets »** retourne la formule de Hegel : ce n'est pas le sujet qui pose l'objet, c'est {amber}l'objet qui pose le sujet{/amber}. L'homme est produit par la nature, entretenu par elle, déterminé par ses objets : {yellow}l'air qu'il respire, la nourriture qui le fait vivre, la lumière qui fait ses yeux{/yellow}. Son activité de poser n'est que {coral}la continuation de ce mouvement{/coral} : un produit de la nature qui produit à son tour.
+
+    **« Par son origine, il est nature »** : la raison dernière. L'homme ne {red}tombe pas{/red} dans la nature, il {green}en vient{/green}. Le §5 reprendra « origine » en parlant de naissance et d'enfantement.
+
+    ! Marx n'en fait pas {red}un être passif{/red} : il crée et pose ; mais il le peut {green}parce qu'il est d'abord posé{/green}.
   passage:
     label: "§1"
     part: "1. Poser des objets, c'est être objectif"
     text: "Il ne crée et ne pose d'objets que parce qu'il est posé lui-même par les objets, parce que, par son origine, il est nature."
-  points: []
+  points:
+  - id: m1844i-p1e-c1
+    sentence: "« Il ne crée et ne pose d'objets que ___, parce que, par son origine, il est nature. »"
+    answer: "parce qu'il est posé lui-même par les objets"
+    alt: []
+  - id: m1844i-p1e-c2
+    sentence: "« Il ne crée et ne pose d'objets que parce qu'il est posé lui-même par les objets, parce que, ___. »"
+    answer: "par son origine, il est nature"
+    alt: []
+  - id: m1844i-p1e-x1
+    sentence: "Marx retourne la formule de Hegel : ce n'est pas le sujet qui pose l'objet, __c'est l'objet qui pose le ___.__"
+    answer: "sujet"
+    alt: []
+  - id: m1844i-p1e-x2
+    sentence: "L'activité de poser est, chez Marx, la continuation du mouvement de la ___ : __un produit qui produit à son tour__."
+    answer: "nature"
+    alt: []
+  - id: m1844i-p1e-x3
+    sentence: "« Par son origine, il est nature » : __l'homme ne tombe pas dans la nature, il en ___.__"
+    answer: "vient"
+    alt: []
 - id: m1844i-p1f
   title: "Poser n'est pas déchoir"
-  notes: ""
+  notes: |-
+    **L'acte de poser n'est pas** {red}**une chute**{/red} **hors d'une activité pure, dans la création d'un objet.**
+
+    **La négation vise le troisième point du savoir absolu**, que Marx commentera aussitôt après : pour Hegel, poser la choséité est {pink}« un acte qui contredit l'essence de l'activité pure »{/pink}, et doit être supprimé. L'activité véritable serait la pensée, qui ne produit rien hors d'elle ; produire un objet serait {red}se dégrader{/red}, se perdre dans l'extériorité.
+
+    **Les deux mots, « dégradation » et « chute », ont une résonance théologique** : l'esprit qui tombe dans la matière, comme l'âme dans le corps ou l'homme dans le péché. Marx dénonce là {amber}le fond religieux{/amber} de la dialectique hégélienne, que Feuerbach avait déjà mis au jour : la philosophie de Hegel est une théologie rationalisée.
+
+    ? Activité pure : chez Hegel, l'activité de l'esprit qui ne s'extériorise que pour revenir à soi, et dont tout produit extérieur est un moment à dépasser.
+
+    ! Marx ne refuse pas {red}que l'objet produit puisse devenir étranger{/red} (l'aliénation existe) : il refuse que {green}produire un objet{/green} soit en soi une perte.
   passage:
     label: "§1"
     part: "1. Poser des objets, c'est être objectif"
     text: "L'acte de poser ne signifie pas une dégradation de son activité pure, une chute dans la création de l'objet,"
-  points: []
+  points:
+  - id: m1844i-p1f-c1
+    sentence: "« L'acte de poser ne signifie pas une dégradation de son activité pure, ___, »"
+    answer: "une chute dans la création de l'objet"
+    alt: []
+  - id: m1844i-p1f-x1
+    sentence: "Pour Hegel, poser la choséité contredit __l'essence de l'activité ___ et doit être supprimé.__"
+    answer: "pure"
+    alt: []
+  - id: m1844i-p1f-x2
+    sentence: "« Dégradation » et « chute » ont une résonance ___ : __l'esprit qui tombe dans la matière__."
+    answer: "théologique"
+    alt: []
+  - id: m1844i-p1f-x3
+    sentence: "Feuerbach a mis au jour le fond religieux de Hegel : __sa philosophie est une ___ rationalisée.__"
+    answer: "théologie"
+    alt: []
 - id: m1844i-p1g
   title: "Le produit confirme l'activité"
-  notes: ""
+  notes: |-
+    **Au contraire,** {coral}**le produit objectif confirme l'activité objective**{/coral} **de l'homme, en tant qu'être objectif naturel.**
+
+    **La phrase achève le §1 en retournant contre Hegel sa propre formule.** Hegel disait que la choséité {pink}« ne fait que confirmer l'acte qui l'a posée »{/pink}, comme une apparence vouée à disparaître. Marx garde le verbe {teal}« confirmer »{/teal}, mais le produit confirme {green}une activité réelle{/green}, et il ne disparaît pas : il reste là, comme la preuve de ce que l'homme peut.
+
+    ? Confirmer (*bestätigen*) : chez Marx, rendre manifeste et réelle une force en la montrant à l'œuvre ; une force qui ne se confirme pas dans un objet reste une simple possibilité.
+
+    **L'exemple vient du premier manuscrit** : {teal}« Le produit du travail est le travail qui s'est{/teal} fixé, {teal}matérialisé dans un objet »{/teal}. Dans le travail non aliéné, ce produit est la confirmation de ses forces ; dans le travail aliéné, il devient puissance étrangère. Dans les deux cas, {coral}l'objet est réel{/coral}, et non une apparence que le savoir dissipe.
+
+    **Le §1 a ainsi établi** que l'homme est un être objectif naturel, qui pose des objets parce qu'il est posé par eux, et que l'objet confirme son activité. Il reste à dire quelle position philosophique on tient par là (§2), et ce qu'est cet être naturel (§3).
+
+    ! « Confirmer » ne veut pas dire {red}servir de simple preuve{/red} : l'objet {green}fait exister{/green} la force qui s'y manifeste.
   passage:
     label: "§1"
     part: "1. Poser des objets, c'est être objectif"
     text: "bien au contraire, son produit objectif ne fait que confirmer son activité objective, son activité en tant qu'être objectif naturel."
-  points: []
+  points:
+  - id: m1844i-p1g-c1
+    sentence: "« bien au contraire, ___, son activité en tant qu'être objectif naturel. »"
+    answer: "son produit objectif ne fait que confirmer son activité objective"
+    alt: []
+  - id: m1844i-p1g-x1
+    sentence: "Hegel disait que la choséité ne fait que confirmer l'acte qui l'a posée ; Marx garde le verbe, mais __le produit confirme une activité ___.__"
+    answer: "réelle"
+    alt: []
+  - id: m1844i-p1g-x2
+    sentence: "**Confirmer** (*bestätigen*), c'est __rendre manifeste et réelle une ___ en la montrant à l'œuvre__."
+    answer: "force"
+    alt: []
+  - id: m1844i-p1g-x3
+    sentence: "Premier manuscrit : « Le produit du travail est le travail qui s'est fixé, ___ dans un objet »."
+    answer: "matérialisé"
+    alt: []
 - id: m1844i-p2
   title: "Ni idéalisme ni matérialisme, leur vérité"
-  notes: ""
+  notes: |-
+    **La position qui se dégage est** {coral}**le naturalisme développé, ou humanisme**{/coral}**, qui se distingue de l'idéalisme comme du matérialisme et en est la vérité.**
+
+    **Le « nous voyons ici » tire de l'analyse du §1 une conclusion de doctrine.** Le paragraphe est court, mais il situe tout le texte dans l'histoire de la philosophie, et justifie que le §3 puisse définir l'homme sans retomber dans l'une ou l'autre des positions anciennes.
+
+    **Le naturalisme garde de chacun ce qu'il a de vrai.** De {red}l'idéalisme{/red}, il refuse le sujet pur, mais garde {green}l'activité{/green} : l'homme pose, produit, crée. Du {pink}matérialisme{/pink}, il refuse la passivité, la nature comme simple matière, mais garde {green}l'objet réel{/green}, hors de la conscience. Les *Thèses sur Feuerbach* (1845) le diront : le défaut de tout le matérialisme passé est de saisir la réalité {teal}« {/teal}seulement {teal}sous la forme d'objet »{/teal}, non comme activité, si bien qu'{teal}« en opposition au matérialisme l'aspect actif fut développé de façon abstraite par l'idéalisme »{/teal} (trad. Badia).
+
+    **« Naturalisme développé ou humanisme »** reprend l'équation du communisme, quelques pages plus haut : {teal}« naturalisme achevé = humanisme »{/teal}. La nature pleinement développée est la nature humaine.
+
+    ? Naturalisme développé : la doctrine qui fait de l'homme un être de la nature, mais un être actif, qui humanise la nature en la travaillant.
+
+    ! « Vérité » n'est pas {red}un compromis{/red} entre deux doctrines : au sens hégélien, c'est {green}ce qui les réunit en les dépassant{/green}.
   passage:
     label: "§2"
     part: "2. Le naturalisme, vérité de l'idéalisme et du matérialisme"
     text: "Nous voyons ici que le naturalisme développé ou humanisme se distingue aussi bien de l'idéalisme que du matérialisme et qu'il est en même temps leur vérité qui les unit."
-  points: []
+  points:
+  - id: m1844i-p2-c1
+    sentence: "« Nous voyons ici que ___ se distingue aussi bien de l'idéalisme que du matérialisme et qu'il est en même temps leur vérité qui les unit. »"
+    answer: "le naturalisme développé ou humanisme"
+    alt: []
+  - id: m1844i-p2-c2
+    sentence: "« Nous voyons ici que le naturalisme développé ou humanisme se distingue aussi bien de l'idéalisme que du matérialisme et qu'il est en même temps ___. »"
+    answer: "leur vérité qui les unit"
+    alt: []
+  - id: m1844i-p2-x1
+    sentence: "De l'idéalisme, le naturalisme développé garde __l'___ :__ l'homme pose, produit, crée."
+    answer: "activité"
+    alt: []
+  - id: m1844i-p2-x2
+    sentence: "Du matérialisme, le naturalisme développé garde __l'objet ___,__ hors de la conscience."
+    answer: "réel"
+    alt: []
+  - id: m1844i-p2-x3
+    sentence: "*Thèses sur Feuerbach* : le matérialisme passé saisit la réalité __« sous la forme d'___ »__, non comme activité."
+    answer: "objet"
+    alt: []
+  - id: m1844i-p2-x4
+    sentence: "« Vérité qui les unit » : au sens hégélien, __ce qui réunit deux positions en les ___.__"
+    answer: "dépassant"
+    alt: []
 - id: m1844i-p2b
   title: "Comprendre l'acte de l'histoire universelle"
-  notes: ""
+  notes: |-
+    {coral}**Seul le naturalisme est capable de comprendre l'acte de l'histoire universelle.**{/coral}
+
+    **La phrase annonce la fin du texte**, où l'histoire sera dite l'enfantement de l'homme, et rattache le passage au reste de la section, qui reproche à Hegel d'avoir pensé l'histoire comme celle de l'esprit.
+
+    **« L'acte de l'histoire universelle »** : l'histoire comme un acte, une production, celle de l'homme par lui-même. L'idéalisme la comprend, mais {red}comme l'acte de l'esprit{/red} ; le matérialisme ne la comprend pas, parce qu'il ne voit dans la nature que {pink}des processus sans acteur{/pink}. Seul le naturalisme comprend que {coral}des êtres naturels{/coral} font l'histoire, en travaillant la nature.
+
+    **Marx reconnaît à Hegel cette grandeur plus haut dans la section** : il {teal}« {/teal}conçoit {teal}l'homme objectif{/teal}, véritable car réel, {teal}comme le résultat de son propre travail »{/teal}, mais d'un travail {pink}abstrait, spirituel{/pink}.
+
+    ! « Seul » est fort : ni l'idéalisme ni le matérialisme ne peuvent, selon Marx, {green}penser une histoire qui soit à la fois naturelle et produite{/green}.
   passage:
     label: "§2"
     part: "2. Le naturalisme, vérité de l'idéalisme et du matérialisme"
     text: "Nous voyons par la même occasion que seul le naturalisme est capable de comprendre l'acte de l'histoire universelle."
-  points: []
+  points:
+  - id: m1844i-p2b-c1
+    sentence: "« Nous voyons par la même occasion que seul le naturalisme est capable de comprendre ___. »"
+    answer: "l'acte de l'histoire universelle"
+    alt: []
+  - id: m1844i-p2b-x1
+    sentence: "L'idéalisme comprend l'histoire, mais __comme l'acte de l'___.__"
+    answer: "esprit"
+    alt: []
+  - id: m1844i-p2b-x2
+    sentence: "Le matérialisme ne voit dans la nature que __des processus sans ___.__"
+    answer: "acteur"
+    alt: []
+  - id: m1844i-p2b-x3
+    sentence: "Selon Marx, Hegel conçoit l'homme objectif __« comme le résultat de son propre ___ »__, mais d'un travail abstrait."
+    answer: "travail"
+    alt: []
 - id: m1844i-p3
   title: "Un être immédiatement naturel"
-  notes: ""
+  notes: |-
+    {coral}**L'homme est immédiatement un être naturel.**{/coral}
+
+    **La phrase ouvre la définition de l'homme**, qui occupe le reste du texte, par son premier terme. Elle reprend le « par son origine, il est nature » du §1, et prépare le dédoublement qui suit (actif, souffrant).
+
+    **Le mot « immédiatement » porte toute la phrase.** Il dit {amber}d'emblée, sans médiation{/amber} : l'homme n'a pas à devenir naturel, il l'est avant toute réflexion, comme vivant. Mais il annonce aussi une limite : ce qui est immédiat n'est pas encore {pink}humain{/pink}. La fin du texte reviendra sur ce mot : {teal}« les objets naturels tels qu'ils se donnent immédiatement ne sont pas des objets humains »{/teal}.
+
+    ? Immédiat : ce qui est donné tel quel, sans avoir été produit, transformé ou réfléchi ; chez Hegel, le premier moment, voué à être médiatisé.
+
+    ! « Immédiatement » ne veut pas dire {red}seulement{/red} : l'homme est d'abord un être naturel, {green}pas uniquement{/green}.
   passage:
     label: "§3"
     part: "3. L'homme, être naturel actif et souffrant"
     text: "L'homme est immédiatement un être naturel."
-  points: []
+  points:
+  - id: m1844i-p3-c1
+    sentence: "« L'homme est ___. »"
+    answer: "immédiatement un être naturel"
+    alt: []
+  - id: m1844i-p3-x1
+    sentence: "« L'homme est immédiatement un être naturel » : __il n'a pas à ___ naturel, il l'est avant toute réflexion.__"
+    answer: "devenir"
+    alt: []
+  - id: m1844i-p3-x2
+    sentence: "L'**immédiat** est ce qui est donné tel quel, __sans avoir été ___, transformé ou réfléchi.__"
+    answer: "produit"
+    alt: []
+  - id: m1844i-p3-x3
+    sentence: "« Immédiatement » annonce une limite : __ce qui est immédiat n'est pas encore ___.__"
+    answer: "humain"
+    alt: []
 - id: m1844i-p3b
   title: "Un être actif, doué de forces vitales"
-  notes: ""
+  notes: |-
+    **D'une part, l'homme est** {coral}**un être naturel actif**{/coral}**, doué de forces vitales, qui existent en lui comme dispositions, aptitudes et impulsions.**
+
+    **La phrase donne le premier côté de l'être naturel**, celui que l'idéalisme avait vu : l'activité. Elle reprend les « forces essentielles » du §1 sous le nom de {violet}forces vitales{/violet}, ce qui marque qu'elles sont celles d'un vivant.
+
+    **« Être naturel vivant »** : Marx précise que l'homme n'est pas naturel comme {yellow}une pierre{/yellow}, mais comme {yellow}un vivant{/yellow}, qui a des forces à exercer. Ces forces existent sous trois formes, du plus passif au plus actif : {amber}dispositions{/amber} (ce à quoi on est disposé), {amber}aptitudes{/amber} (ce qu'on est capable de faire), {amber}impulsions{/amber} (ce qui pousse à agir). Elles ne sont pas encore des actes : ce sont des {coral}puissances qui demandent à s'exercer{/coral}.
+
+    ? Impulsion (*Trieb*) : la poussée interne d'un vivant vers ce dont il a besoin ; on traduit aussi par « pulsion » ou « instinct ».
+
+    ! Ces forces ne sont pas {red}des facultés de l'esprit{/red} : ce sont des forces naturelles, {green}celles d'un corps vivant{/green}.
   passage:
     label: "§3"
     part: "3. L'homme, être naturel actif et souffrant"
     text: "En tant qu'être naturel et être naturel vivant, il est d'une part doué de forces naturelles, de forces vitales ; il est un être naturel actif ; ces forces existent en lui sous la forme de dispositions et d'aptitudes, d'impulsions."
-  points: []
+  points:
+  - id: m1844i-p3b-c1
+    sentence: "« En tant qu'être naturel et être naturel vivant, il est d'une part doué de forces naturelles, de forces vitales ; il est ___ ; ces forces existent en lui sous la forme de dispositions et d'aptitudes, d'impulsions. »"
+    answer: "un être naturel actif"
+    alt: []
+  - id: m1844i-p3b-x1
+    sentence: "L'homme n'est pas naturel comme une pierre, mais __comme un ___, qui a des forces à exercer.__"
+    answer: "vivant"
+    alt: []
+  - id: m1844i-p3b-x2
+    sentence: "Les forces vitales existent dans l'homme comme __dispositions, aptitudes et ___.__"
+    answer: "impulsions"
+    alt: []
+  - id: m1844i-p3b-x3
+    sentence: "L'**impulsion** (*Trieb*) est __la poussée interne d'un vivant vers ce dont il a ___.__"
+    answer: "besoin"
+    alt: []
 - id: m1844i-p3c
   title: "Un être souffrant, dépendant et limité"
-  notes: ""
+  notes: |-
+    **D'autre part, l'homme est** {coral}**un être souffrant, dépendant et limité**{/coral}**, comme la plante et l'animal.**
+
+    **La phrase donne le second côté**, celui que l'idéalisme ignore, et que le matérialisme seul voyait : la dépendance. Elle est la plus neuve du texte et sera développée par le §5 (être sensible, c'est souffrir).
+
+    ? Souffrant (*leidend*) : qui pâtit, qui est affecté par un autre que soi ; le mot dit d'abord la passivité, la dépendance à l'égard d'un objet, et seulement ensuite la douleur.
+
+    **Les trois adjectifs se suivent logiquement.** L'homme {violet}souffre{/violet}, au sens où il pâtit d'objets extérieurs ; il est donc {violet}dépendant{/violet} d'eux ; il est donc {violet}limité{/violet}, il ne se suffit pas. Chez Hegel, l'esprit absolu est {red}infini{/red} parce qu'il n'a rien hors de lui ; l'homme réel est fini parce qu'il a besoin de ce qui n'est pas lui.
+
+    **Les qualifications reprennent celles du §1** ({teal}« en chair et en os, sensible, objectif »{/teal}) : c'est en tant qu'il a un corps que l'homme souffre. Et {teal}« tout comme la plante et l'animal »{/teal} : Marx le range sans gêne parmi les vivants, contre toute exception spirituelle. {sky}Feuerbach{/sky} faisait déjà de la passivité et de la souffrance le commencement de la philosophie réelle.
+
+    ! « Souffrant » n'est pas {red}un constat pessimiste{/red} : c'est {green}une définition{/green} de l'être naturel, qui dépend d'objets.
   passage:
     label: "§3"
     part: "3. L'homme, être naturel actif et souffrant"
     text: "D'autre part, en tant qu'être naturel, en chair et en os, sensible, objectif, il est un être souffrant, dépendant et limité, tout comme la plante et l'animal."
-  points: []
+  points:
+  - id: m1844i-p3c-c1
+    sentence: "« D'autre part, en tant qu'être naturel, en chair et en os, sensible, objectif, il est ___, tout comme la plante et l'animal. »"
+    answer: "un être souffrant, dépendant et limité"
+    alt: []
+  - id: m1844i-p3c-c2
+    sentence: "« D'autre part, en tant qu'être naturel, en chair et en os, sensible, objectif, il est un être souffrant, dépendant et limité, ___. »"
+    answer: "tout comme la plante et l'animal"
+    alt: []
+  - id: m1844i-p3c-x1
+    sentence: "**Souffrant** (*leidend*) : qui ___, __qui est affecté par un autre que soi__."
+    answer: "pâtit"
+    alt: []
+  - id: m1844i-p3c-x2
+    sentence: "L'homme souffre d'objets extérieurs ; il est donc dépendant ; __il est donc ___ :__ il ne se suffit pas."
+    answer: "limité"
+    alt: []
+  - id: m1844i-p3c-x3
+    sentence: "Chez Hegel, l'esprit absolu est infini parce qu'il __n'a rien ___ de lui__."
+    answer: "hors"
+    alt: []
+  - id: m1844i-p3c-x4
+    sentence: "**Feuerbach** faisait de la passivité et de la souffrance __le commencement de la philosophie ___.__"
+    answer: "réelle"
+    alt: []
 - id: m1844i-p3d
   title: "Ses objets sont hors de lui et lui sont indispensables"
-  notes: ""
+  notes: |-
+    **Les objets de ses impulsions existent hors de lui et sont indépendants de lui, mais** {coral}**ils sont les objets de ses besoins**{/coral}**, indispensables à la manifestation de ses forces essentielles.**
+
+    **Le « autrement dit » explique la souffrance de la phrase précédente**, et réunit les deux côtés de l'être naturel : les impulsions (côté actif) visent des objets qui ne dépendent pas d'elles (côté souffrant).
+
+    **La phrase tient sur un « mais ».** D'un côté, les objets sont {amber}« indépendants de lui »{/amber} : l'homme ne les crée pas, contrairement à la conscience de soi qui pose sa choséité. De l'autre, ils sont {amber}« objets de ses besoins »{/amber} : ils lui sont {coral}essentiels{/coral}. L'extériorité de l'objet n'est donc {red}pas une étrangeté{/red} : c'est ce dont l'homme a besoin pour être ce qu'il est.
+
+    ? Besoin : le rapport d'un être à ce qui lui manque et lui est nécessaire ; il suppose à la fois l'extériorité de l'objet et son lien essentiel à l'être qui en a besoin.
+
+    **L'objet sert à la « manifestation et l'affirmation » des forces** : sans objet, les forces restent {pink}des impulsions vides{/pink}. {yellow}L'aptitude au chant ne s'affirme qu'en chantant quelque chose, devant quelqu'un.{/yellow}
+
+    ! L'indépendance de l'objet ne fait pas de lui {red}un étranger{/red} : chez Marx, l'objet extérieur est {green}essentiel{/green} à l'homme.
   passage:
     label: "§3"
     part: "3. L'homme, être naturel actif et souffrant"
     text: "Autrement dit, les objets de ses impulsions existent en dehors de lui comme objets indépendants de lui ; mais ces objets sont objets de ses besoins ; ce sont des objets indispensables, essentiels, pour la manifestation et l'affirmation de ses forces essentielles."
-  points: []
+  points:
+  - id: m1844i-p3d-c1
+    sentence: "« Autrement dit, les objets de ses impulsions existent en dehors de lui comme objets indépendants de lui ; mais ces objets sont ___ ; ce sont des objets indispensables, essentiels, pour la manifestation et l'affirmation de ses forces essentielles. »"
+    answer: "objets de ses besoins"
+    alt: []
+  - id: m1844i-p3d-x1
+    sentence: "Les objets des impulsions humaines sont indépendants de l'homme : __il ne les ___ pas__, contrairement à la conscience de soi."
+    answer: "crée"
+    alt: []
+  - id: m1844i-p3d-x2
+    sentence: "Le **besoin** suppose à la fois __l'___ de l'objet et son lien essentiel à l'être qui en a besoin.__"
+    answer: "extériorité"
+    alt: []
+  - id: m1844i-p3d-x3
+    sentence: "Sans objet, les forces essentielles restent __des impulsions ___.__"
+    answer: "vides"
+    alt: []
 - id: m1844i-p3e
   title: "Manifester sa vie en des objets réels"
-  notes: ""
+  notes: |-
+    **Être un être naturel, vivant, réel, c'est** {coral}**ne pouvoir manifester sa vie qu'en des objets réels, sensibles**{/coral}**.**
+
+    **La phrase reformule en définition ce que les précédentes ont décrit.** Le « dire que… c'est dire que » pose une équivalence : les qualités de l'homme (en chair et en os, vivant, réel, sensible, objectif) n'ont pas d'autre sens que son rapport à des objets.
+
+    **La phrase va de l'être à la vie.** Les objets réels sont l'objet {teal}« de son être »{/teal}, puis {teal}« de la manifestation de sa vie »{/teal} : la vie, chez Marx, est {amber}une manifestation{/amber}, une extériorisation (*Lebensäußerung*), et elle ne peut avoir lieu que dans des objets. {yellow}Vivre, c'est respirer de l'air, manger du pain, regarder un visage{/yellow} : il n'y a pas de vie {red}intérieure{/red} qui précède ces rapports.
+
+    **Le « ne… que » exclut** ce que Hegel admet : une manifestation de la vie dans {pink}la pensée seule{/pink}, sans objet réel.
+
+    ! La phrase ne réduit pas la vie {red}à la consommation d'objets{/red} : elle dit que la vie {green}s'exerce toujours sur quelque chose{/green}.
   passage:
     label: "§3"
     part: "3. L'homme, être naturel actif et souffrant"
     text: "Dire que l'homme est un être en chair et en os, doué de forces naturelles, vivant, réel, sensible, objectif, c'est dire qu'il a pour objet de son être, de la manifestation de sa vie, des objets réels, sensibles, et qu'il ne peut manifester sa vie qu'en des objets réels, sensibles."
-  points: []
+  points:
+  - id: m1844i-p3e-c1
+    sentence: "« Dire que l'homme est un être en chair et en os, doué de forces naturelles, vivant, réel, sensible, objectif, c'est dire qu'il a pour objet de son être, de la manifestation de sa vie, des objets réels, sensibles, et qu'il ne peut manifester sa vie ___. »"
+    answer: "qu'en des objets réels, sensibles"
+    alt: []
+  - id: m1844i-p3e-c2
+    sentence: "« Dire que l'homme est un être en chair et en os, doué de forces naturelles, vivant, réel, sensible, objectif, c'est dire qu'il a pour objet de son être, de la manifestation de sa vie, des objets réels, sensibles, et qu'___. »"
+    answer: "il ne peut manifester sa vie qu'en des objets réels, sensibles"
+    alt: []
+  - id: m1844i-p3e-x1
+    sentence: "Pour Marx, la vie est une ___ (*Lebensäußerung*) : __elle ne peut avoir lieu que dans des objets__."
+    answer: "manifestation"
+    alt: []
+  - id: m1844i-p3e-x2
+    sentence: "Il n'y a pas, selon Marx, de vie ___ qui précède les rapports aux objets."
+    answer: "intérieure"
+    alt: []
 - id: m1844i-p3f
   title: "Avoir un objet et être objet, la même chose"
-  notes: ""
+  notes: |-
+    **Être objectif, avoir un objet hors de soi, être soi-même objet pour un tiers :** {coral}**tout cela est la même chose**{/coral}**.**
+
+    **La phrase condense le §3 en une équivalence**, et prépare les deux paragraphes suivants, qui la démontrent (§4, §5). C'est la formule sur laquelle tout le texte tient.
+
+    **Elle pose trois termes et les identifie.**
+
+    | Terme | Ce qu'il dit |
+    | être objectif, naturel, sensible | une qualité de l'être |
+    | avoir un objet hors de soi | un rapport actif, de soi vers l'objet |
+    | être soi-même objet pour un tiers | un rapport passif, de l'autre vers soi |
+
+    **L'identité du deuxième et du troisième terme est la plus forte.** On croit pouvoir {red}avoir des objets sans en être un{/red}, comme un regard qui verrait sans être vu ; Marx soutient que c'est impossible. {yellow}Celui qui voit est visible ; celui qui mange est lui-même un corps parmi les corps.{/yellow} Avoir un objet, c'est entrer dans un monde d'objets, donc {coral}en être un{/coral}.
+
+    **Le texte de la GF répète un membre** ({teal}« être soi-même objet, nature, un être sensible, en dehors de soi-même »{/teal}), sans doute une coquille de l'édition : la traduction Bottigelli n'a que trois termes.
+
+    ! L'identité ne vaut pas {red}pour l'homme seul{/red} : elle vaut {green}pour tout être réel{/green}, ce que le §4 va montrer.
   passage:
     label: "§3"
     part: "3. L'homme, être naturel actif et souffrant"
     text: "Être objectif, naturel, sensible ; avoir un objet, une nature, un être sensible, en dehors de soi-même ; être soi-même objet, nature, un être sensible, en dehors de soi-même ; être soi-même objet, nature, être sensible, pour un tiers, tout cela est la même chose."
-  points: []
+  points:
+  - id: m1844i-p3f-c1
+    sentence: "« Être objectif, naturel, sensible ; ___, une nature, un être sensible, en dehors de soi-même ; ___, nature, un être sensible, en dehors de soi-même ; être soi-même objet, nature, être sensible, pour un tiers, tout cela est la même chose. »"
+    answer: "avoir un objet ; être soi-même objet"
+    alt: []
+  - id: m1844i-p3f-c2
+    sentence: "« Être objectif, naturel, sensible ; avoir un objet, une nature, un être sensible, en dehors de soi-même ; être soi-même objet, nature, un être sensible, en dehors de soi-même ; être soi-même objet, nature, être sensible, pour un tiers, ___. »"
+    answer: "tout cela est la même chose"
+    alt: []
+  - id: m1844i-p3f-x1
+    sentence: "L'identité des trois termes est démontrée par __les paragraphes ___ suivants__ (un être non objectif est un non-être)."
+    answer: "deux"
+    alt: []
+  - id: m1844i-p3f-x2
+    sentence: "Avoir un objet hors de soi est __un rapport ___, de soi vers l'objet__."
+    answer: "actif"
+    alt: []
+  - id: m1844i-p3f-x3
+    sentence: "Être soi-même objet pour un tiers est __un rapport ___, de l'autre vers soi.__"
+    answer: "passif"
+    alt: []
+  - id: m1844i-p3f-x4
+    sentence: "On ne peut avoir des objets sans en être un : __celui qui voit est ___.__"
+    answer: "visible"
+    alt: []
 - id: m1844i-p3g
   title: "La faim a besoin d'un objet extérieur"
-  notes: ""
+  notes: |-
+    **La faim, besoin naturel,** {coral}**a besoin de la nature, d'un objet extérieur**{/coral}**, pour se satisfaire.**
+
+    **L'exemple illustre l'identité abstraite qui précède** par le cas le plus simple et le plus universel. Il est choisi parce que personne ne peut le contester : {yellow}nul n'apaise sa faim en pensant à du pain{/yellow}.
+
+    **La faim montre les deux côtés de l'être naturel.** Elle est une {amber}impulsion{/amber}, côté actif : elle pousse à chercher. Elle est une {amber}souffrance{/amber}, côté passif : elle dépend d'un objet qu'elle ne produit pas. Et elle ne se satisfait que {coral}par la nature{/coral}, par un objet extérieur : aucune activité de la conscience ne la remplace.
+
+    **L'exemple vise Hegel** : un être dont la faim se satisferait d'un objet {red}posé par lui-même{/red} serait absurde. La faim prouve que l'objet a {green}une existence indépendante{/green}.
+
+    ! L'exemple n'est pas {red}une concession au matérialisme vulgaire{/red} : la faim est le modèle de tout besoin, y compris le besoin de l'autre homme.
   passage:
     label: "§3"
     part: "3. L'homme, être naturel actif et souffrant"
     text: "La faim est un besoin naturel ; pour se satisfaire, pour s'apaiser, elle a besoin de la nature, d'un objet extérieur."
-  points: []
+  points:
+  - id: m1844i-p3g-c1
+    sentence: "« La faim est un besoin naturel ; pour se satisfaire, pour s'apaiser, ___. »"
+    answer: "elle a besoin de la nature, d'un objet extérieur"
+    alt: []
+  - id: m1844i-p3g-x1
+    sentence: "L'exemple de la faim est choisi parce que __nul n'apaise sa faim en ___ à du pain.__"
+    answer: "pensant"
+    alt: []
+  - id: m1844i-p3g-x2
+    sentence: "La faim est à la fois impulsion, côté actif, et ___, côté passif."
+    answer: "souffrance"
+    alt: []
+  - id: m1844i-p3g-x3
+    sentence: "La faim prouve que l'objet a __une existence ___.__"
+    answer: "indépendante"
+    alt: []
 - id: m1844i-p3h
   title: "La faim, besoin du corps d'être complété"
-  notes: ""
+  notes: |-
+    **La faim est le besoin qu'éprouve le corps d'un objet hors de lui,** {coral}**nécessaire pour le compléter et manifester son être**{/coral}**.**
+
+    **La phrase approfondit l'exemple** : la précédente disait que la faim a besoin d'un objet, celle-ci dit {amber}pourquoi{/amber} : le corps est incomplet sans lui.
+
+    **« Compléter »** est le mot décisif. Le corps n'est pas {red}un tout fermé{/red} qui se servirait accessoirement d'objets : il est {green}inachevé{/green}, et l'objet en fait partie. {yellow}Le pain mangé devient chair ; l'air respiré devient sang.{/yellow} L'objet extérieur n'est donc pas seulement utile au corps, il est {coral}une partie de son être{/coral}, située hors de lui.
+
+    **Le premier manuscrit le disait de la nature entière** : elle est {teal}« le corps non organique de l'homme »{/teal}, ce qui n'est pas son corps mais lui est aussi nécessaire que lui.
+
+    **« Manifester son être »** reprend le vocabulaire de la phrase sur la vie (« manifester sa vie ») : manger est déjà une manifestation de l'être, non {pink}une simple réparation{/pink}.
+
+    ! « Compléter » ne veut pas dire que le corps est {red}défectueux{/red} : c'est le propre de tout être naturel de {green}trouver hors de lui ce qui le complète{/green}.
   passage:
     label: "§3"
     part: "3. L'homme, être naturel actif et souffrant"
     text: "La faim est un besoin matériel de mon corps, le besoin qu'il éprouve d'un objet situé hors de lui, qui est nécessaire pour le compléter et manifester son être."
-  points: []
+  points:
+  - id: m1844i-p3h-c1
+    sentence: "« La faim est un besoin matériel de mon corps, le besoin qu'il éprouve d'un objet situé hors de lui, qui est ___. »"
+    answer: "nécessaire pour le compléter et manifester son être"
+    alt: []
+  - id: m1844i-p3h-x1
+    sentence: "Le corps n'est pas un tout fermé : __il est ___, et l'objet en fait partie.__"
+    answer: "inachevé"
+    alt: []
+  - id: m1844i-p3h-x2
+    sentence: "Premier manuscrit : la nature est « le corps ___ de l'homme »."
+    answer: "non organique"
+    alt: []
+  - id: m1844i-p3h-x3
+    sentence: "L'objet extérieur est __une partie de l'être du corps, située ___ de lui__."
+    answer: "hors"
+    alt: []
 - id: m1844i-p3i
   title: "Le soleil et la plante"
-  notes: ""
+  notes: |-
+    **Le soleil est l'objet de la plante, et** {coral}**la plante est l'objet du soleil**{/coral}**, en tant qu'elle manifeste sa force vivifiante.**
+
+    **L'exemple achève le §3 en démontrant l'identité réciproque** qu'avait posée la phrase sur les trois termes : avoir un objet, c'est être objet. La faim montrait seulement le premier sens ; le soleil et la plante montrent {amber}les deux{/amber}.
+
+    **Dans un sens, le soleil est l'objet de la plante** : {teal}« indispensable »{/teal} (elle meurt sans lui), et {teal}« qui confirme sa vie »{/teal} (elle pousse vers la lumière). **Dans l'autre, la plante est l'objet du soleil** : en elle, {yellow}la lumière devient croissance, la chaleur devient vie{/yellow}. La plante {coral}manifeste{/coral} ce que peut le soleil, comme le produit confirmait l'activité de l'homme au §1.
+
+    **L'exemple est pris hors de l'homme** pour montrer que la structure est {green}celle de toute la nature{/green}, non une particularité humaine. Le soleil lui-même n'est pas sujet : il a, lui aussi, son {teal}« objet »{/teal}.
+
+    **Le paragraphe a établi** que l'homme est un être naturel actif et souffrant, qui ne vit qu'en des objets réels, et que avoir un objet, c'est en être un. Il reste à prouver que cette structure est la condition de tout être réel.
+
+    ! L'image n'est pas {red}romantique{/red} : elle est un argument, l'exemple d'{green}une relation où chaque terme est l'objet de l'autre{/green}.
   passage:
     label: "§3"
     part: "3. L'homme, être naturel actif et souffrant"
     text: "Le soleil est l'objet de la plante, un objet qui lui est indispensable et qui confirme sa vie ; de même, la plante est l'objet du soleil en tant qu'elle manifeste la force vivifiante du soleil, la force essentielle objective du soleil."
-  points: []
+  points:
+  - id: m1844i-p3i-c1
+    sentence: "« ___, un objet qui lui est indispensable et qui confirme sa vie ; de même, ___ en tant qu'elle manifeste la force vivifiante du soleil, la force essentielle objective du soleil. »"
+    answer: "Le soleil est l'objet de la plante ; la plante est l'objet du soleil"
+    alt: []
+  - id: m1844i-p3i-c2
+    sentence: "« Le soleil est l'objet de la plante, un objet qui lui est indispensable et qui confirme sa vie ; de même, la plante est l'objet du soleil en tant qu'elle manifeste ___, la force essentielle objective du soleil. »"
+    answer: "la force vivifiante du soleil"
+    alt: []
+  - id: m1844i-p3i-x1
+    sentence: "Le soleil est l'objet de la plante : __indispensable, et qui ___ sa vie.__"
+    answer: "confirme"
+    alt: []
+  - id: m1844i-p3i-x2
+    sentence: "La plante est l'objet du soleil __en tant qu'elle manifeste sa force ___.__"
+    answer: "vivifiante"
+    alt: []
+  - id: m1844i-p3i-x3
+    sentence: "L'exemple du soleil et de la plante est pris hors de l'homme pour montrer que la structure est __celle de toute la ___.__"
+    answer: "nature"
+    alt: []
 - id: m1844i-p4
   title: "Sans nature hors de soi, pas d'être naturel"
-  notes: ""
+  notes: |-
+    **Un être qui n'a pas sa nature hors de lui** {coral}**n'est pas un être naturel**{/coral}**, et ne participe pas à l'être de la nature.**
+
+    **Le §4 commence la démonstration** de l'identité posée au §3, par trois propositions négatives de même forme : sans nature hors de soi, pas d'être naturel ; sans objet hors de soi, pas d'être objectif ; sans être objet, pas de rapports objectifs. Il prépare la conclusion du §5 : un être non objectif est un non-être.
+
+    **« Avoir sa nature en dehors de soi »** paraît paradoxal : la nature d'un être n'est-elle pas {red}en lui{/red} ? Mais pour Marx, ce qui fait la nature d'un être naturel, ce sont {green}ses rapports à la nature extérieure{/green}. {yellow}La nature d'un poisson est dans l'eau autant que dans ses branchies.{/yellow}
+
+    **« Participer à l'être de la nature »** : un être naturel n'est pas seulement {amber}dans{/amber} la nature, il {amber}en fait partie{/amber}, il partage son être, qui est un tissu de rapports. Un être qui n'aurait rien hors de lui serait {pink}hors de la nature{/pink}, comme l'esprit absolu de Hegel.
+
+    ! La proposition ne nie pas {red}l'intériorité{/red} : elle dit que la nature d'un être est {green}dans ses rapports{/green}, au-dedans comme au-dehors.
   passage:
     label: "§4"
     part: "4. Un être non objectif est un non-être"
     text: "Un être qui n'a pas sa nature en dehors de lui-même n'est pas un être naturel, il ne participe pas à l'être de la nature."
-  points: []
+  points:
+  - id: m1844i-p4-x1
+    sentence: "Le §4 démontre l'identité du §3 par trois propositions ___ de même forme."
+    answer: "négatives"
+    alt: []
+  - id: m1844i-p4-x2
+    sentence: "Pour Marx, ce qui fait la nature d'un être naturel, ce sont __ses ___ à la nature extérieure.__"
+    answer: "rapports"
+    alt: []
+  - id: m1844i-p4-x3
+    sentence: "La nature d'un poisson est __dans l'___ autant que dans ses branchies.__"
+    answer: "eau"
+    alt: []
 - id: m1844i-p4b
   title: "Sans objet hors de soi, pas d'être objectif"
-  notes: ""
+  notes: |-
+    **De même,** {coral}**un être qui n'a aucun objet hors de lui n'est pas un être objectif**{/coral}**.**
+
+    **La deuxième proposition généralise la première** : de la nature à l'objet. Elle vaut pour tout être, naturel ou non : l'objectivité suppose {amber}quelque chose hors de soi{/amber}.
+
+    **Elle vise directement Hegel.** La conscience de soi, au terme du savoir absolu, n'a plus d'objet hors d'elle : elle sait que tout objet est {pink}elle-même aliénée{/pink}. Elle n'est donc pas, selon cette proposition, {red}un être objectif{/red}. Ce que Hegel présente comme {pink}l'achèvement{/pink} du savoir est, pour Marx, la perte de toute réalité.
+
+    ! La proposition n'est pas {red}une tautologie{/red} : elle fait de l'extériorité de l'objet {green}la condition de l'objectivité{/green}.
   passage:
     label: "§4"
     part: "4. Un être non objectif est un non-être"
     text: "Un être qui n'a aucun objet en dehors de lui-même n'est pas un être objectif."
-  points: []
+  points:
+  - id: m1844i-p4b-x1
+    sentence: "Au terme du savoir absolu, la conscience de soi __n'a plus d'objet ___ d'elle.__"
+    answer: "hors"
+    alt: []
+  - id: m1844i-p4b-x2
+    sentence: "Ce que Hegel présente comme l'achèvement du savoir est, pour Marx, __la perte de toute ___.__"
+    answer: "réalité"
+    alt: []
 - id: m1844i-p4c
   title: "Sans être objet, pas de rapports objectifs"
-  notes: ""
+  notes: |-
+    **Un être qui n'est pas objet pour un autre** {coral}**n'a aucun être pour objet**{/coral} **: il n'entre dans aucun rapport objectif.**
+
+    **La troisième proposition fait le pas décisif** : elle passe du sens actif (avoir un objet) au sens passif (être objet), et les identifie. Elle prépare la démonstration par l'absurde du §5.
+
+    **Le raisonnement est le suivant.** Si je ne suis l'objet d'aucun autre, aucun autre ne se rapporte à moi ; mais alors je ne me rapporte à aucun autre non plus, car {amber}un rapport est réciproque{/amber} : {yellow}je ne peux toucher sans être touché{/yellow}. Un être qui n'est pas objet n'a donc pas d'objet, et son être {coral}« n'est pas quelque chose d'objectif »{/coral}.
+
+    ? Rapport objectif : un rapport réel entre deux êtres extérieurs l'un à l'autre, où chacun est l'objet de l'autre.
+
+    ! « Être objet » n'est pas {red}être une chose{/red}, réifié : c'est {green}être pour un autre{/green}, ce qui est la condition de tout rapport.
   passage:
     label: "§4"
     part: "4. Un être non objectif est un non-être"
     text: "Un être qui n'est pas lui-même objet pour un autre est un être qui n'a aucun être pour objet ; autrement dit, c'est un être qui ne se trouve pas dans des rapports objectifs et dont l'être n'est pas quelque chose d'objectif."
-  points: []
+  points:
+  - id: m1844i-p4c-c1
+    sentence: "« Un être qui n'est pas lui-même objet pour un autre est un être qui ___ ; autrement dit, c'est un être qui ne se trouve pas dans des rapports objectifs et dont l'être n'est pas quelque chose d'objectif. »"
+    answer: "n'a aucun être pour objet"
+    alt: []
+  - id: m1844i-p4c-x1
+    sentence: "La troisième proposition du §4 passe du sens actif, avoir un objet, au sens ___, être objet."
+    answer: "passif"
+    alt: []
+  - id: m1844i-p4c-x2
+    sentence: "Un rapport est réciproque : __je ne peux toucher sans être ___.__"
+    answer: "touché"
+    alt: []
+  - id: m1844i-p4c-x3
+    sentence: "« Être objet » ne veut pas dire être une chose, mais __être pour un ___.__"
+    answer: "autre"
+    alt: []
 - id: m1844i-p5
   title: "Un être non objectif est un non-être"
-  notes: ""
+  notes: |-
+    {coral}**Un être non objectif est un non-être.**{/coral}
+
+    **La formule conclut le §4 et ouvre le §5**, qui la démontre par l'absurde. C'est la phrase la plus célèbre du texte.
+
+    ? Non-être (*Unwesen*) : en allemand, à la fois ce qui n'est pas un être et une monstruosité, une absurdité ; Marx joue sur les deux sens.
+
+    **Elle renverse la hiérarchie de l'idéalisme.** Pour la tradition, l'être le plus haut est {red}celui qui ne dépend de rien{/red}, sans objet hors de lui : Dieu, l'esprit absolu. Pour Marx, un tel être {pink}n'est pas{/pink}. Être, c'est {green}être en rapport{/green}.
+
+    **La formule vient de** {sky}**Feuerbach**{/sky}, qui écrivait dans les *Principes de la philosophie de l'avenir* (1843) qu'un être sans objet est un être nul : l'objet est la manifestation de l'être, et la réalité est sensibilité. Marx la reprend contre Hegel, mais en y ajoutant l'activité.
+
+    ! La formule ne dit pas que la pensée {red}n'existe pas{/red} : elle dit qu'un être {green}seulement pensé{/green} n'est pas un être réel.
   passage:
     label: "§5"
     part: "4. Un être non objectif est un non-être"
     text: "Un être non objectif est un non-être."
-  points: []
+  points:
+  - id: m1844i-p5-c1
+    sentence: "« Un être ___ est ___. »"
+    answer: "non objectif ; un non-être"
+    alt: []
+  - id: m1844i-p5-x1
+    sentence: "**Non-être** (*Unwesen*) : en allemand, à la fois ce qui n'est pas un être et une ___."
+    answer: "monstruosité"
+    alt: []
+  - id: m1844i-p5-x2
+    sentence: "Pour la tradition idéaliste, l'être le plus haut est __celui qui ne ___ de rien__."
+    answer: "dépend"
+    alt: []
+  - id: m1844i-p5-x3
+    sentence: "Pour Marx, être, c'est __être en ___.__"
+    answer: "rapport"
+    alt: []
+  - id: m1844i-p5-x4
+    sentence: "La formule « un être sans objet est nul » vient de **Feuerbach**, *Principes de la philosophie de l'___* (1843)."
+    answer: "avenir"
+    alt: []
 - id: m1844i-p5b
   title: "L'être sans objet serait seul"
-  notes: ""
+  notes: |-
+    **Un être qui ne serait ni objet ni n'aurait d'objet** {coral}**serait unique, seul et dans la solitude**{/coral}**.**
+
+    **La démonstration par l'absurde commence** : Marx demande au lecteur de {teal}« supposer »{/teal} un tel être, puis en tire les conséquences. Le {teal}« premièrement »{/teal} annonce un second terme, qui viendra au milieu du paragraphe (un être d'abstraction).
+
+    **Première conséquence : l'unicité.** S'il n'a pas d'objet et n'est pas objet, {amber}rien n'existe hors de lui{/amber} : il est {violet}unique{/violet}, le seul être. C'est précisément la situation du savoir absolu, où l'esprit {pink}ne rencontre plus rien d'autre que lui-même{/pink}, et celle du Dieu des théologiens.
+
+    **« Seul et dans la solitude »** : l'insistance redouble le mot. Un être sans objet ne serait pas seulement unique, il serait {red}solitaire{/red}, privé de tout rapport ; et la phrase suivante montre que la solitude est impossible pour un être réel.
+
+    ! L'argument ne porte pas {red}sur la solitude affective{/red} : il porte sur la condition {green}ontologique{/green} d'un être sans rapport.
   passage:
     label: "§5"
     part: "4. Un être non objectif est un non-être"
     text: "Supposez un être qui n'est pas objet lui-même et qui n'a pas d'objet. Un tel être serait, premièrement, être unique ; en dehors de lui il n'y aurait aucun être, il existerait seul et dans la solitude."
-  points: []
+  points:
+  - id: m1844i-p5b-c1
+    sentence: "« Supposez un être qui n'est pas objet lui-même et qui n'a pas d'objet. Un tel être serait, premièrement, être unique ; en dehors de lui il n'y aurait aucun être, ___. »"
+    answer: "il existerait seul et dans la solitude"
+    alt: []
+  - id: m1844i-p5b-x1
+    sentence: "La démonstration par l'absurde de Marx commence par __supposer un être qui n'est pas ___ et n'a pas d'objet__."
+    answer: "objet"
+    alt: []
+  - id: m1844i-p5b-x2
+    sentence: "Un être sans objet serait __unique :__ c'est la situation du savoir ___, où l'esprit ne rencontre que lui-même."
+    answer: "absolu"
+    alt: []
 - id: m1844i-p5c
   title: "N'être pas seul, c'est être objet"
-  notes: ""
+  notes: |-
+    **Dès que je ne suis pas seul,** {coral}**je suis un autre que l'autre, c'est-à-dire son objet**{/coral}**.**
+
+    **Le « car » justifie la précédente** en montrant que la solitude est la seule condition d'un être sans objet : il suffit qu'un autre existe pour que je devienne objet.
+
+    **Le raisonnement tient en trois mots.** Si des objets existent hors de moi, je suis {amber}« un autre »{/amber} pour eux, {amber}« une autre réalité »{/amber} ; or être autre qu'une chose, c'est {coral}être en rapport avec elle{/coral}, donc être son objet. {yellow}La pierre qui est à côté de moi fait de moi quelque chose qui est à côté d'elle.{/yellow} L'altérité suffit à créer le rapport.
+
+    **Le passage du « je » au « lui »** est remarquable : Marx parle à la première personne, puis fait de l'objet un sujet ({teal}« je suis son objet »{/teal}). Chaque terme est tour à tour sujet et objet, comme le soleil et la plante.
+
+    ! L'argument ne suppose pas que l'objet soit {red}conscient{/red} : la plante, le soleil, la pierre ont aussi leurs objets.
   passage:
     label: "§5"
     part: "4. Un être non objectif est un non-être"
     text: "Car dès que des objets existent en dehors de moi, dès que je ne suis pas seul, je suis un autre, une autre réalité que lui, c'est-à-dire que je suis son objet."
-  points: []
+  points:
+  - id: m1844i-p5c-c1
+    sentence: "« Car dès que des objets existent en dehors de moi, dès que je ne suis pas seul, je suis un autre, une autre réalité que lui, c'est-à-dire que ___. »"
+    answer: "je suis son objet"
+    alt: []
+  - id: m1844i-p5c-x1
+    sentence: "Il suffit qu'un autre existe pour que __je devienne ___.__"
+    answer: "objet"
+    alt: []
+  - id: m1844i-p5c-x2
+    sentence: "Être autre qu'une chose, c'est __être en ___ avec elle.__"
+    answer: "rapport"
+    alt: []
+  - id: m1844i-p5c-x3
+    sentence: "L'argument de Marx ne suppose pas que l'objet soit ___ : __la plante et le soleil ont aussi leurs objets__."
+    answer: "conscient"
+    alt: []
 - id: m1844i-p5d
   title: "Avoir un objet, c'est être objet"
-  notes: ""
+  notes: |-
+    **Un être qui n'est l'objet d'aucun autre suppose qu'aucun être objectif n'existe :** {coral}**dès que j'ai un objet, cet objet m'a comme objet**{/coral}**.**
+
+    **La phrase conclut le premier temps de la démonstration** par une formule qui condense toute l'identité du §3. Le {teal}« donc »{/teal} tire la conséquence de la précédente : pour n'être l'objet de rien, il faudrait que rien d'objectif n'existe.
+
+    **La seconde phrase renverse la relation de possession.** On dit {yellow}« j'ai un objet »{/yellow} comme on dit qu'on possède une chose ; Marx répond que {coral}l'objet m'a aussi{/coral}. Tout rapport à un objet est réciproque : je ne puis avoir sans être eu. {yellow}J'ai faim de pain, mais le pain me tient par la faim.{/yellow}
+
+    ! « Avoir » ne désigne pas ici {red}la propriété{/red} : c'est le rapport naturel d'un être à son objet, toujours {green}réciproque{/green}.
   passage:
     label: "§5"
     part: "4. Un être non objectif est un non-être"
     text: "Un être qui n'est pas l'objet d'un autre suppose donc qu'il n'existe aucun être objectif. Dès que j'ai un objet, cet objet m'a comme objet."
-  points: []
+  points:
+  - id: m1844i-p5d-c1
+    sentence: "« Un être qui n'est pas l'objet d'un autre suppose donc qu'il n'existe aucun être objectif. Dès que j'ai un objet, ___. »"
+    answer: "cet objet m'a comme objet"
+    alt: []
+  - id: m1844i-p5d-x1
+    sentence: "Pour n'être l'objet de rien, il faudrait __qu'aucun être ___ n'existe__."
+    answer: "objectif"
+    alt: []
+  - id: m1844i-p5d-x2
+    sentence: "« Dès que j'ai un objet, cet objet m'a comme objet » : __je ne puis avoir sans être ___.__"
+    answer: "eu"
+    alt: []
 - id: m1844i-p5e
   title: "Un être d'abstraction"
-  notes: ""
+  notes: |-
+    **Un être non objectif est** {coral}**un être seulement pensé, imaginé, un être d'abstraction**{/coral}**.**
+
+    **Le « mais » introduit le second temps de la démonstration** (le « deuxièmement » que le « premièrement » annonçait) : un tel être n'est pas seulement seul, il est irréel. La conclusion porte directement sur Hegel.
+
+    **La série des négations est graduée.** Un être non objectif est {red}« non réel »{/red}, {red}« non sensible »{/red}, puis {pink}« seulement pensé »{/pink}, puis {pink}« seulement imaginé »{/pink} : chaque terme abaisse un peu plus son statut. Le « c'est-à-dire » identifie le pensé à l'imaginé, et c'est la pointe : pour Hegel, {violet}la pensée{/violet} saisit la vérité ; pour Marx, une pensée sans objet réel ne vaut pas mieux que {coral}l'imagination{/coral}.
+
+    ? Être d'abstraction (*Abstraktum*) : un être qui n'existe que dans la pensée qui l'a séparé du réel, comme la conscience de soi séparée de l'homme réel.
+
+    **La conscience de soi de Hegel est cet être** : séparée de l'homme réel, sans objet hors d'elle, elle est {coral}l'abstraction de l'homme{/coral}, Marx l'a dit en ouvrant son commentaire.
+
+    ! Marx ne nie pas {red}la réalité de la conscience{/red} : il nie la réalité d'une conscience {green}séparée de l'être naturel{/green} qui pense.
   passage:
     label: "§5"
     part: "4. Un être non objectif est un non-être"
     text: "Mais un être non objectif, c'est un être non réel, non sensible, mais seulement pensé, c'est-à-dire seulement imaginé, un être d'abstraction."
-  points: []
+  points:
+  - id: m1844i-p5e-c1
+    sentence: "« Mais un être non objectif, c'est un être non réel, non sensible, mais seulement pensé, c'est-à-dire seulement imaginé, ___. »"
+    answer: "un être d'abstraction"
+    alt: []
+  - id: m1844i-p5e-x1
+    sentence: "Le « mais » introduit le second temps de la démonstration : __un être non objectif n'est pas seulement seul, il est ___.__"
+    answer: "irréel"
+    alt: []
+  - id: m1844i-p5e-x2
+    sentence: "Pour Marx, une pensée sans objet réel ne vaut pas mieux que __l'___.__"
+    answer: "imagination"
+    alt: []
+  - id: m1844i-p5e-x3
+    sentence: "Un **être d'abstraction** n'existe que dans la pensée qui l'a ___ du réel."
+    answer: "séparé"
+    alt: []
+  - id: m1844i-p5e-x4
+    sentence: "La conscience de soi de Hegel est, pour Marx, __l'___ de l'homme.__"
+    answer: "abstraction"
+    alt: []
 - id: m1844i-p5f
   title: "Être réel, c'est être objet des sens"
-  notes: ""
+  notes: |-
+    **Être réel, c'est être matériellement sensible :** {coral}**être objet des sens, et avoir hors de soi des objets de ses sens**{/coral}**.**
+
+    **La phrase ouvre un nouveau temps**, qui passe de l'objectivité à la sensibilité et conduit à la souffrance. Elle tire la conséquence positive de la démonstration : si l'être non objectif est seulement pensé, l'être réel est sensible.
+
+    **« Être réel » est défini par la sensibilité** : c'est la thèse de {sky}Feuerbach{/sky}, pour qui {teal}« seul un être sensible est un être vrai, un être réel »{/teal}. Mais la sensibilité a deux sens, et Marx les réunit. {amber}Être sensible{/amber}, c'est être perceptible, {yellow}pouvoir être vu, touché{/yellow} ; c'est aussi {amber}avoir des sens{/amber}, percevoir des objets. Le « donc » fait passer du premier au second : être objet des sens, c'est avoir soi-même des objets sensibles.
+
+    ? Sensible (*sinnlich*) : à la fois ce qui est perçu par les sens et ce qui perçoit par eux.
+
+    ! La sensibilité n'est pas {red}une faculté inférieure{/red} à la pensée : elle est {green}le critère de la réalité{/green}.
   passage:
     label: "§5"
     part: "5. L'être souffrant et passionné"
     text: "Être matériellement sensible, c'est-à-dire être réel, c'est être objet des sens, objet matériellement sensible ; c'est donc avoir en dehors de soi des objets sensibles, des objets de ses sens."
-  points: []
+  points:
+  - id: m1844i-p5f-c1
+    sentence: "« Être matériellement sensible, c'est-à-dire ___, objet matériellement sensible ; c'est donc avoir en dehors de soi des objets sensibles, des objets de ses sens. »"
+    answer: "être réel, c'est être objet des sens"
+    alt: []
+  - id: m1844i-p5f-x1
+    sentence: "**Sensible** (*sinnlich*) : à la fois ce qui est ___ par les sens et ce qui perçoit par eux."
+    answer: "perçu"
+    alt: []
+  - id: m1844i-p5f-x2
+    sentence: "Pour **Feuerbach**, « seul un être ___ est un être vrai, un être réel »."
+    answer: "sensible"
+    alt: []
+  - id: m1844i-p5f-x3
+    sentence: "Pour Marx comme pour Feuerbach, la sensibilité est __le critère de la ___.__"
+    answer: "réalité"
+    alt: []
 - id: m1844i-p5g
   title: "Être sensible, c'est souffrir"
-  notes: ""
+  notes: |-
+    {coral}**Être matériellement sensible signifie souffrir.**{/coral}
+
+    **La phrase la plus brève du texte en est le pivot** : elle relie l'ontologie (être réel, c'est être sensible) à l'anthropologie (l'homme souffre et se passionne). Elle fonde ce que le §3 avait affirmé : l'homme est un être souffrant.
+
+    **Le raisonnement est dans le sens du mot.** Être sensible, c'est {amber}être affecté{/amber} par un objet, recevoir son action, donc {coral}pâtir{/coral}, au sens du grec *paschein*, d'où vient « passion ». Souffrir, ici, n'est pas {red}avoir mal{/red}, c'est {green}être passif à l'égard d'un autre{/green}. {yellow}Voir la lumière, c'est déjà subir son action sur l'œil.{/yellow}
+
+    **La phrase répond à l'idéalisme** pour qui la réceptivité des sens est {pink}une limite{/pink}, que l'esprit surmonte. Pour Marx, elle est la marque même de la réalité : un être qui ne pâtirait de rien ne serait rien.
+
+    ! « Souffrir » garde aussi son sens courant : la souffrance au sens de la douleur n'est qu'{green}une forme extrême{/green} de la passivité de l'être sensible.
   passage:
     label: "§5"
     part: "5. L'être souffrant et passionné"
     text: "Être matériellement sensible signifie souffrir."
-  points: []
+  points:
+  - id: m1844i-p5g-c1
+    sentence: "« Être matériellement sensible ___. »"
+    answer: "signifie souffrir"
+    alt: []
+  - id: m1844i-p5g-x1
+    sentence: "« Être sensible signifie souffrir » relie __l'ontologie à l'___.__"
+    answer: "anthropologie"
+    alt: []
+  - id: m1844i-p5g-x2
+    sentence: "Souffrir, au sens de Marx, c'est être ___ à l'égard d'un autre."
+    answer: "passif"
+    alt: []
+  - id: m1844i-p5g-x3
+    sentence: "« Passion » vient du grec *paschein*, qui veut dire ___."
+    answer: "pâtir"
+    alt: []
 - id: m1844i-p5h
   title: "Un être qui souffre, donc passionné"
-  notes: ""
+  notes: |-
+    **L'homme est un être qui souffre, et, parce qu'il ressent sa souffrance,** {coral}**un être passionné**{/coral}**.**
+
+    **La phrase applique à l'homme la thèse générale**, puis y ajoute ce qui le distingue de la plante : il {amber}ressent{/amber} sa souffrance.
+
+    **Le « donc » conclut un syllogisme** : tout être objectif sensible souffre ; or l'homme est un être objectif sensible ; donc il souffre. La seconde moitié ajoute une prémisse : il ressent sa souffrance. La plante souffre du manque de lumière {red}sans le sentir{/red} ; l'homme {green}le sent{/green}, et cette souffrance sentie devient passion.
+
+    ? Passion (*Leidenschaft*) : en allemand, le mot est formé sur *Leiden*, la souffrance ; c'est la souffrance sentie, qui devient une force active.
+
+    **La passion réunit les deux côtés de l'être naturel** que le §3 avait séparés : elle est {amber}souffrance{/amber} (on pâtit d'un manque) et {amber}activité{/amber} (on tend vers l'objet). {yellow}L'amoureux souffre de l'absence, et c'est cette souffrance qui le fait agir.{/yellow}
+
+    ! La passion n'est pas {red}un trouble{/red} qui dérangerait la raison, comme chez les stoïciens : elle est {green}la manière humaine d'être un être naturel{/green}.
   passage:
     label: "§5"
     part: "5. L'être souffrant et passionné"
     text: "L'homme, en tant qu'être objectif sensible, est donc un être qui souffre, et, comme il est un être qui ressent sa souffrance, il est un être passionné."
-  points: []
+  points:
+  - id: m1844i-p5h-c1
+    sentence: "« L'homme, en tant qu'être objectif sensible, est donc ___, et, comme il est un être qui ressent sa souffrance, il est ___. »"
+    answer: "un être qui souffre ; un être passionné"
+    alt: []
+  - id: m1844i-p5h-c2
+    sentence: "« L'homme, en tant qu'être objectif sensible, est donc un être qui souffre, et, comme ___, il est un être passionné. »"
+    answer: "il est un être qui ressent sa souffrance"
+    alt: []
+  - id: m1844i-p5h-x1
+    sentence: "La plante souffre du manque de lumière __sans le ___ ;__ l'homme le sent."
+    answer: "sentir"
+    alt: []
+  - id: m1844i-p5h-x2
+    sentence: "**Passion** (*Leidenschaft*) : le mot allemand est formé sur *Leiden*, la ___."
+    answer: "souffrance"
+    alt: []
+  - id: m1844i-p5h-x3
+    sentence: "La passion réunit les deux côtés de l'être naturel : __la souffrance et l'___.__"
+    answer: "activité"
+    alt: []
 - id: m1844i-p5i
   title: "La passion, force essentielle"
-  notes: ""
+  notes: |-
+    {coral}**La passion est la force essentielle de l'homme qui tend énergiquement vers son objet.**{/coral}
+
+    **La phrase définit la passion**, et retrouve le vocabulaire du §1 : la passion est une {violet}force essentielle{/violet}. Elle clôt le temps de la souffrance en montrant qu'elle aboutit à une force.
+
+    **La définition retourne la valeur de la passion.** Pour la tradition, la passion est {red}passivité{/red}, ce qui nous arrive ; pour Marx, elle est {green}une force qui tend vers{/green}, une énergie. Elle a son origine dans la souffrance (le manque de l'objet) et sa fin dans l'objet. {teal}« Énergiquement »{/teal} dit l'intensité : la passion est {coral}le plus haut degré d'activité{/coral} de l'être naturel.
+
+    **La définition rejoint le passage sur le sens de l'avoir**, quelques pages plus haut : la souffrance, {teal}« comprise humainement »{/teal}, est {teal}« une jouissance que l'homme a de soi »{/teal}.
+
+    ! La passion n'est pas {red}l'amour seul{/red} : c'est toute force qui tend vers un objet, {green}le travail compris{/green}.
   passage:
     label: "§5"
     part: "5. L'être souffrant et passionné"
     text: "La passion est la force essentielle de l'homme qui tend énergiquement vers son objet."
-  points: []
+  points:
+  - id: m1844i-p5i-c1
+    sentence: "« La passion est la force essentielle de l'homme qui ___. »"
+    answer: "tend énergiquement vers son objet"
+    alt: []
+  - id: m1844i-p5i-c2
+    sentence: "« ___ »"
+    answer: "La passion est la force essentielle de l'homme qui tend énergiquement vers son objet."
+    alt: []
+  - id: m1844i-p5i-x1
+    sentence: "Pour la tradition, la passion est passivité ; pour Marx, __elle est une ___ qui tend vers un objet.__"
+    answer: "force"
+    alt: []
+  - id: m1844i-p5i-x2
+    sentence: "La passion a son origine dans la souffrance, __le ___ de l'objet__."
+    answer: "manque"
+    alt: []
+  - id: m1844i-p5i-x3
+    sentence: "Le passage sur le sens de l'avoir : la souffrance, comprise humainement, est __une ___ que l'homme a de soi.__"
+    answer: "jouissance"
+    alt: []
 - id: m1844i-p5j
   title: "Un être naturel humain, donc générique"
-  notes: ""
+  notes: |-
+    **L'homme n'est pas seulement un être naturel, mais** {coral}**un être naturel humain, existant pour soi, donc générique**{/coral}**, qui doit s'affirmer comme tel dans son existence et son savoir.**
+
+    **Le « mais » ouvre le dernier temps du texte**, qui corrige ce que les précédents pourraient avoir de réducteur : après avoir rangé l'homme parmi les plantes et les animaux, Marx dit ce qui le distingue. C'est le second terme annoncé au §3 par « immédiatement ».
+
+    **La différence est dite en trois termes.** {violet}Humain{/violet}, d'abord ; puis {violet}existant pour soi{/violet}, c'est-à-dire conscient de ce qu'il est ; puis {violet}générique{/violet}, c'est-à-dire se rapportant à son espèce. Le premier manuscrit le disait : l'homme fait de son espèce son objet, et se rapporte à lui-même comme à un être universel. Le « donc » fait de la conscience de soi la condition de la généricité.
+
+    **« Dans son existence et dans son savoir »** : l'homme doit s'affirmer comme être générique {amber}dans sa vie réelle{/amber}, et non {red}seulement dans la pensée{/red}, comme chez Hegel. Marx rend à la conscience sa place, mais comme le savoir d'un être naturel.
+
+    ! La différence humaine ne fait pas de l'homme {red}un être surnaturel{/red} : il est {green}un être naturel humain{/green}, les deux mots tenus ensemble.
   passage:
     label: "§5"
     part: "6. L'homme, être naturel humain : l'histoire"
     text: "Mais l'homme n'est pas seulement un être naturel, il est aussi un être naturel humain, c'est-à-dire un être existant pour soi, donc un être générique, qui doit s'affirmer et se manifester en tant que tel dans son existence et dans son savoir."
-  points: []
+  points:
+  - id: m1844i-p5j-c1
+    sentence: "« Mais l'homme n'est pas seulement un être naturel, il est aussi ___, c'est-à-dire un être existant pour soi, donc un être générique, qui doit s'affirmer et se manifester en tant que tel dans son existence et dans son savoir. »"
+    answer: "un être naturel humain"
+    alt: []
+  - id: m1844i-p5j-c2
+    sentence: "« Mais l'homme n'est pas seulement un être naturel, il est aussi un être naturel humain, c'est-à-dire ___, qui doit s'affirmer et se manifester en tant que tel dans son existence et dans son savoir. »"
+    answer: "un être existant pour soi, donc un être générique"
+    alt: []
+  - id: m1844i-p5j-x1
+    sentence: "« Être naturel humain » : la différence humaine est dite par trois termes, __humain, existant pour soi, ___.__"
+    answer: "générique"
+    alt: []
+  - id: m1844i-p5j-x2
+    sentence: "**Existant pour soi** : ___ de ce qu'il est."
+    answer: "conscient"
+    alt: []
+  - id: m1844i-p5j-x3
+    sentence: "L'homme doit s'affirmer comme être générique __dans sa vie réelle, et non seulement dans la ___.__"
+    answer: "pensée"
+    alt: []
 - id: m1844i-p5k
   title: "Les objets naturels ne sont pas d'emblée humains"
-  notes: ""
+  notes: |-
+    **Il s'ensuit que** {coral}**les objets naturels, tels qu'ils se donnent immédiatement, ne sont pas des objets humains**{/coral}**.**
+
+    **La phrase tire la conséquence de la précédente** : si l'homme est un être naturel humain, ses objets doivent être humains, et ceux que donne la nature ne le sont pas encore. Elle reprend le mot {teal}« immédiatement »{/teal} du §3, qui annonçait cette limite.
+
+    **Les objets naturels sont objets d'un être naturel**, non d'un être humain : {yellow}le fruit sauvage nourrit, mais il n'est pas encore un repas ; la terre en friche porte, mais n'est pas encore un champ{/yellow}. Pour devenir objets humains, ils doivent {coral}être transformés{/coral} : par le travail, qui en fait des produits, et par la société, qui en fait des objets partagés.
+
+    ! La phrase ne dit pas que la nature {red}est hostile{/red} à l'homme : elle dit qu'elle {green}n'est pas d'emblée à sa mesure{/green}.
   passage:
     label: "§5"
     part: "6. L'homme, être naturel humain : l'histoire"
     text: "Il s'ensuit que les objets naturels tels qu'ils se donnent immédiatement ne sont pas des objets humains."
-  points: []
+  points:
+  - id: m1844i-p5k-c1
+    sentence: "« Il s'ensuit que les objets naturels tels qu'ils se donnent immédiatement ___. »"
+    answer: "ne sont pas des objets humains"
+    alt: []
+  - id: m1844i-p5k-x1
+    sentence: "Le fruit sauvage nourrit, mais il n'est pas encore __un ___.__"
+    answer: "repas"
+    alt: []
+  - id: m1844i-p5k-x2
+    sentence: "Pour devenir objets humains, les objets naturels doivent être ___ par le travail et la société."
+    answer: "transformés"
+    alt: []
 - id: m1844i-p5l
   title: "Les sens ne sont pas d'emblée humains"
-  notes: ""
+  notes: |-
+    **De même,** {coral}**les sens humains, tels qu'ils sont immédiatement, ne constituent pas un monde sensible humain**{/coral}**.**
+
+    **La phrase étend la limite du côté du sujet** : après les objets, les sens. Elle prépare la suivante, qui réunira les deux côtés.
+
+    **Les sens, tels qu'ils sont donnés, ne suffisent pas** à constituer {violet}une objectivité humaine{/violet}. {yellow}L'œil du nouveau-né voit, mais il ne voit pas encore un tableau ; l'oreille entend, mais n'entend pas encore une symphonie.{/yellow} C'est la thèse du passage sur le sens de l'avoir : {teal}« La culture des cinq sens est l'œuvre de toute l'histoire passée. »{/teal}
+
+    **Le texte de la GF porte « tels qui sont »**, sans doute une coquille pour « tels qu'ils sont ».
+
+    ! « Immédiatement » ne veut pas dire que les sens {red}seraient faux{/red} : ils sont réels, mais {green}pas encore formés{/green}.
   passage:
     label: "§5"
     part: "6. L'homme, être naturel humain : l'histoire"
     text: "De même les sens humains tels qui sont immédiatement, objectivement, ne constituent pas un monde sensible humain, une objectivité humaine."
-  points: []
+  points:
+  - id: m1844i-p5l-x1
+    sentence: "L'œil du nouveau-né voit, mais __il ne voit pas encore un ___.__"
+    answer: "tableau"
+    alt: []
+  - id: m1844i-p5l-x2
+    sentence: "Troisième manuscrit : « La culture des cinq sens est __l'œuvre de toute l'histoire ___ »__."
+    answer: "passée"
+    alt: []
 - id: m1844i-p5m
   title: "Aucune nature n'est d'emblée adéquate à l'homme"
-  notes: ""
+  notes: |-
+    {coral}**Ni la nature objective ni la nature subjective ne sont immédiatement adéquates à l'être humain.**{/coral}
+
+    **La phrase réunit les deux précédentes** en une formule générale, et prépare la conclusion : il faut une genèse pour que l'homme et la nature deviennent adéquats l'un à l'autre.
+
+    **Les deux sens de « nature » répondent aux deux côtés du rapport.** {violet}La nature au sens objectif{/violet}, c'est le monde extérieur, les objets ; {violet}la nature au sens subjectif{/violet}, c'est la nature de l'homme, ses sens, ses forces. Aucune des deux n'est {red}« adéquate »{/red} d'emblée : ni le monde n'est fait pour l'homme, ni l'homme n'est fait pour le monde humain. {coral}L'adéquation est à produire{/coral}.
+
+    ? Adéquat : qui correspond exactement à ce qu'il doit être, ou à ce à quoi il se rapporte.
+
+    ! Marx ne dit pas que l'homme est {red}mal fait{/red} : il dit qu'il n'est pas {green}achevé{/green}, et que son achèvement est une histoire.
   passage:
     label: "§5"
     part: "6. L'homme, être naturel humain : l'histoire"
     text: "Ni la nature au sens objectif ni la nature au sens subjectif n'existent immédiatement d'une manière adéquate à l'être humain."
-  points: []
+  points:
+  - id: m1844i-p5m-x1
+    sentence: "La **nature au sens objectif** est le monde extérieur ; la nature au sens ___ est la nature de l'homme."
+    answer: "subjectif"
+    alt: []
+  - id: m1844i-p5m-x2
+    sentence: "L'adéquation de l'homme et de la nature n'est pas donnée : __elle est à ___.__"
+    answer: "produire"
+    alt: []
 - id: m1844i-p5n
   title: "L'histoire, enfantement de l'homme"
-  notes: ""
+  notes: |-
+    **De même que tout ce qui est naturel doit naître,** {coral}**l'homme est le produit d'un processus d'enfantement qui est l'histoire**{/coral}**.**
+
+    **La phrase donne la genèse que la précédente appelait.** Puisque ni l'homme ni la nature ne sont d'emblée adéquats, il faut un processus qui les rende tels : c'est l'histoire. La phrase reprend le mot « origine » du §1 : l'homme était nature {teal}« par son origine »{/teal} ; il l'est aussi par sa naissance historique.
+
+    **L'analogie est rigoureuse.** {yellow}Une plante germe, un animal naît{/yellow} : tout ce qui est naturel a une genèse. L'homme aussi, mais sa genèse est {violet}l'histoire{/violet}. L'histoire n'est donc pas {red}opposée à la nature{/red}, comme chez Hegel, où l'esprit s'arrache à elle : elle est {green}le mode humain de la naissance naturelle{/green}.
+
+    **Le mot « enfantement » (*Entstehungsakt*, acte de genèse)** fait écho à la section sur le communisme : l'histoire entière est {teal}« l'acte de naissance »{/teal} du communisme. L'homme et la société humaine naissent ensemble.
+
+    ! L'histoire ne produit pas l'homme {red}à partir de rien{/red} : elle le fait naître de la nature, {green}comme toute naissance{/green}.
   passage:
     label: "§5"
     part: "6. L'homme, être naturel humain : l'histoire"
     text: "Et de même que tout ce qui est naturel doit naître, de même l'homme est le produit d'un processus d'enfantement qui est l'histoire."
-  points: []
+  points:
+  - id: m1844i-p5n-c1
+    sentence: "« Et de même que ___, de même l'homme est le produit d'un processus d'enfantement qui est l'histoire. »"
+    answer: "tout ce qui est naturel doit naître"
+    alt: []
+  - id: m1844i-p5n-c2
+    sentence: "« Et de même que tout ce qui est naturel doit naître, de même l'homme est le produit d'___. »"
+    answer: "un processus d'enfantement qui est l'histoire"
+    alt: []
+  - id: m1844i-p5n-x1
+    sentence: "Tout ce qui est naturel a une genèse ; __la genèse de l'homme est l'___.__"
+    answer: "histoire"
+    alt: []
+  - id: m1844i-p5n-x2
+    sentence: "Chez Hegel, l'esprit s'___ à la nature ; chez Marx, l'histoire est le mode humain de la naissance naturelle."
+    answer: "arrache"
+    alt: []
+  - id: m1844i-p5n-x3
+    sentence: "La section sur le communisme dit l'histoire entière __« l'acte de ___ » du communisme.__"
+    answer: "naissance"
+    alt: []
 - id: m1844i-p5o
   title: "Un enfantement conscient se supprime comme naturel"
-  notes: ""
+  notes: |-
+    **Parce que l'histoire est consciente,** {coral}**ce processus naturel d'enfantement se supprime lui-même en tant que processus naturel**{/coral}**.**
+
+    **La phrase corrige l'analogie précédente** : la naissance de l'homme est naturelle, mais elle n'est pas {red}seulement{/red} naturelle. Elle introduit la différence qui fait de l'histoire humaine autre chose qu'une évolution.
+
+    **La conscience change la nature du processus.** Une plante naît {pink}sans le savoir{/pink} ; l'homme naît par une histoire {green}qu'il fait et sait faire{/green}. Or un processus que l'on effectue consciemment n'est plus seulement subi : il devient {coral}une action{/coral}. Il {teal}« se supprime »{/teal} donc comme processus naturel, au sens hégélien du mot : il est dépassé et conservé (*aufgehoben*).
+
+    ? Se supprimer (*sich aufheben*) : chez Hegel, se dépasser en se conservant ; un moment qui se supprime n'est pas détruit, il est élevé à une forme supérieure.
+
+    **Marx emploie ici le vocabulaire de Hegel** contre lui : la suppression est réelle, elle a lieu dans l'histoire des hommes, et non dans le savoir.
+
+    ! L'histoire ne cesse pas d'être {red}naturelle{/red} : elle se dépasse comme {green}« simple »{/green} processus naturel, et reste une naissance.
   passage:
     label: "§5"
     part: "6. L'homme, être naturel humain : l'histoire"
     text: "Mais étant donné que l'histoire est consciente, étant donné que ce processus naturel d'enfantement est effectué consciemment, il se supprime lui-même en tant que processus naturel."
-  points: []
+  points:
+  - id: m1844i-p5o-c1
+    sentence: "« Mais étant donné que l'histoire est consciente, étant donné que ce processus naturel d'enfantement est effectué consciemment, ___. »"
+    answer: "il se supprime lui-même en tant que processus naturel"
+    alt: []
+  - id: m1844i-p5o-x1
+    sentence: "Une plante naît sans le savoir ; l'homme naît par une histoire __qu'il fait et sait ___.__"
+    answer: "faire"
+    alt: []
+  - id: m1844i-p5o-x2
+    sentence: "Un processus que l'on effectue consciemment n'est plus seulement subi : __il devient une ___.__"
+    answer: "action"
+    alt: []
+  - id: m1844i-p5o-x3
+    sentence: "**Se supprimer** (*sich aufheben*) : chez Hegel, se ___ en se conservant."
+    answer: "dépasser"
+    alt: []
 - id: m1844i-p5p
   title: "La véritable histoire naturelle de l'homme est l'histoire"
-  notes: ""
+  notes: |-
+    {coral}**La véritable histoire naturelle de l'homme est l'histoire.**{/coral}
+
+    **La formule conclut le texte**, et réunit les deux termes que la tradition sépare. Elle répond à la question du §2 : le naturalisme seul comprend {teal}« l'acte de l'histoire universelle »{/teal}, parce qu'il voit dans l'histoire une histoire naturelle.
+
+    **Elle joue sur deux sens d'« histoire naturelle ».** Au XVIIIe siècle, l'histoire naturelle est {red}la description des vivants{/red}, à la manière de {sky}Buffon{/sky}, qui range l'homme parmi les animaux. Marx répond que l'histoire naturelle de l'homme, la seule vraie, est {green}l'histoire humaine{/green} : l'homme n'est décrit comme être naturel que par l'histoire de ce qu'il a fait.
+
+    **La formule tient ensemble les deux côtés du texte** : l'homme est {amber}un être naturel{/amber} (contre Hegel), et sa nature est {amber}historique{/amber} (contre le matérialisme). La parenthèse {teal}« (il faudra y revenir) »{/teal} signale un programme que *L'Idéologie allemande* (1845-1846) réalisera.
+
+    ! La formule ne dit pas que l'homme {red}n'a pas de nature{/red} : elle dit que {green}sa nature est son histoire{/green}.
   passage:
     label: "§5"
     part: "6. L'homme, être naturel humain : l'histoire"
     text: "La véritable histoire naturelle de l'homme est l'histoire (il faudra y revenir)."
-  points: []
+  points:
+  - id: m1844i-p5p-c1
+    sentence: "« ___ est ___ (il faudra y revenir). »"
+    answer: "La véritable histoire naturelle de l'homme ; l'histoire"
+    alt: []
+  - id: m1844i-p5p-x1
+    sentence: "Au XVIIIe siècle, l'**histoire naturelle** est __la description des ___,__ à la manière de Buffon."
+    answer: "vivants"
+    alt: []
+  - id: m1844i-p5p-x2
+    sentence: "La formule finale du texte sur l'être naturel tient ensemble les deux côtés : __l'homme est un être naturel, et sa nature est ___.__"
+    answer: "historique"
+    alt: []
+  - id: m1844i-p5p-x3
+    sentence: "La parenthèse « il faudra y revenir » annonce un programme que réalisera __*L'___ allemande*__."
+    answer: "Idéologie"
+    alt: []
+- id: m1844i-o1
+  title: "Ce que le texte établit, et la vie"
+  notes: |-
+    **Le texte établit contre Hegel que l'objectivité n'est pas une aliénation**, mais la condition de tout être réel, et que l'homme est un être naturel, actif et souffrant, qui ne vit qu'en des objets. Il le démontre par l'absurde : un être sans objet serait seul et irréel.
+
+    **Ce qu'il laisse sans preuve.** Le passage de l'être naturel à l'être {pink}« naturel humain »{/pink} est posé plus que démontré : rien ne dit d'où vient la conscience qui fait de l'homme un être pour soi. Et l'histoire comme {pink}« enfantement »{/pink} est une analogie, que Marx promet de reprendre ({teal}« il faudra y revenir »{/teal}).
+
+    **Le texte engage une définition de la vie.**
+
+    | Concept | Ce qu'en dit le texte |
+    | la vie | une manifestation dans des objets réels, jamais une intériorité close |
+    | le vivant | un être actif (forces, impulsions) et souffrant (dépendant d'objets) |
+    | le besoin | le rapport du corps à ce qui le complète hors de lui |
+    | la souffrance | la passivité de l'être sensible, qui devient passion quand elle est sentie |
+
+    **Pour une dissertation sur la vie**, le texte permet de penser le vivant comme {green}être de rapport{/green}, contre l'idée d'un vivant autosuffisant, et la dépendance comme {amber}la marque de la vie{/amber}, non sa faiblesse. Il rejoint la biologie de son temps, qui pense le vivant par ses échanges avec le milieu, et prépare la notion de métabolisme (*Stoffwechsel*) que *Le Capital* appliquera au travail, {teal}« {/teal}d'abord {teal}un processus qui se déroule entre l'homme et la nature »{/teal}.
+
+    ! La vie selon Marx n'est pas {red}une force mystérieuse{/red} : c'est {green}l'activité d'un être naturel en rapport avec ses objets{/green}.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: m1844i-o1-x1
+    sentence: "Le passage de l'être naturel à l'être naturel humain est __posé plus que ___ par le texte.__"
+    answer: "démontré"
+    alt: []
+  - id: m1844i-o1-x2
+    sentence: "Pour Marx, la vie est __une manifestation dans des objets réels, jamais une ___ close.__"
+    answer: "intériorité"
+    alt: []
+  - id: m1844i-o1-x3
+    sentence: "Le texte de 1844 fait de la dépendance __la marque de la ___, non sa faiblesse.__"
+    answer: "vie"
+    alt: []
+  - id: m1844i-o1-x4
+    sentence: "*Le Capital* nomme ___ (*Stoffwechsel*) l'échange entre l'homme et la nature dans le travail."
+    answer: "métabolisme"
+    alt: []
+- id: m1844i-o2
+  title: "Confrontations"
+  notes: |-
+    **Avec Feuerbach.** Les formules du texte viennent de {sky}Feuerbach{/sky} (*Principes de la philosophie de l'avenir*, 1843) : la réalité est sensibilité, un être sans objet est nul, la souffrance et la passion sont le commencement de la philosophie réelle. Marx y ajoute {green}l'activité{/green} : l'homme ne se contente pas de sentir ses objets, il les produit. Les commentateurs ({sky}Fischbach{/sky}, *La production des hommes* ; {sky}Angaut{/sky}, *Un Marx feuerbachien*) voient là le point où Marx dépasse Feuerbach en le prolongeant.
+
+    **Avec Hegel.** Marx garde de la *Phénoménologie* {green}l'idée d'une genèse de l'homme par son activité{/green}, et refuse qu'elle soit celle de l'esprit. Le texte est un renversement : ce qui chez Hegel est {red}aliénation à surmonter{/red} (l'objectivité) devient {coral}condition de l'être{/coral}.
+
+    **Avec l'interprétation.** {sky}Emmanuel Renault{/sky} (*Le vocabulaire de Marx*, « Naturalisme ») parle d'une historicisation du naturalisme de Feuerbach, que Marx abandonnera après 1845. {sky}Franck Fischbach{/sky}, discutant Löwith, souligne au contraire la continuité, en s'appuyant sur une phrase du même manuscrit : {teal}« L'histoire est elle-même une partie réelle de l'histoire de la nature »{/teal}, humanisation de la nature et naturalisation de l'homme.
+
+    ! Le naturalisme de 1844 n'est pas {red}une étape abandonnée{/red} sans reste : l'homme comme être naturel qui produit ses conditions de vie demeure {green}le point de départ de *L'Idéologie allemande*{/green}.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: m1844i-o2-x1
+    sentence: "Marx ajoute aux thèses de Feuerbach sur la sensibilité __l'___ :__ l'homme produit ses objets."
+    answer: "activité"
+    alt: []
+  - id: m1844i-o2-x2
+    sentence: "Ce qui chez Hegel est aliénation à surmonter, __l'___, devient chez Marx condition de l'être.__"
+    answer: "objectivité"
+    alt: []
+  - id: m1844i-o2-x3
+    sentence: "**Emmanuel Renault** parle d'une ___ du naturalisme de Feuerbach, abandonnée après 1845."
+    answer: "historicisation"
+    alt: []
+  - id: m1844i-o2-x4
+    sentence: "*Manuscrits de 1844* : « L'histoire est elle-même une partie réelle de l'histoire de la ___ »."
+    answer: "nature"
+    alt: []
