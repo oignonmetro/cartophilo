@@ -383,7 +383,7 @@ export function RuleNote({
   }, [isDesktop, footer, onNext])
 
   return (
-    <div className="flex min-h-0 flex-1 flex-col gap-3">
+    <div className="flex min-h-0 flex-1 flex-col gap-3 lg:gap-1.5">
       <p className={`shrink-0 text-center text-xs font-black uppercase tracking-widest ${tone.eyebrow}`}>
         {exercise.passage?.source ? (
           <Rich text={`${exercise.passage.source} · ${exercise.passage.label}`} />
@@ -416,7 +416,7 @@ export function RuleNote({
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.25 }}
-          className="card-3d mx-auto flex w-full max-w-lg flex-col gap-4 px-6 py-6 md:max-w-3xl md:px-10 md:py-10 lg:max-w-[52rem] xl:max-w-[64rem] 2xl:max-w-[72rem] xl:py-7"
+          className="card-3d mx-auto flex w-full max-w-lg flex-col gap-4 px-6 py-6 md:max-w-3xl md:px-10 md:py-10 lg:max-w-[47rem] xl:max-w-[58rem] 2xl:max-w-[65rem] lg:py-6"
         >
           <header className="flex flex-col gap-3">
             <span className={`h-1.5 w-10 rounded-full ${tone.accent}`} />
@@ -442,7 +442,7 @@ export function RuleNote({
         </motion.div>
       </div>
 
-      <div className="w-full max-w-lg shrink-0 self-center pt-1 md:max-w-3xl lg:max-w-[50rem] xl:max-w-[62rem] 2xl:max-w-[70rem]">
+      <div className="w-full max-w-lg shrink-0 self-center pt-1 md:max-w-3xl lg:max-w-[45rem] xl:max-w-[56rem] 2xl:max-w-[63rem]">
         {footer ?? (
           <Button block tone={tone.button} onClick={onNext}>
             C'est parti

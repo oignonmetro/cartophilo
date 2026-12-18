@@ -594,7 +594,7 @@ function SessionRunner({
   if (paused) {
     return (
       <div
-        className="mx-auto flex w-full max-w-md flex-col overflow-hidden md:max-w-3xl lg:max-w-[52rem] xl:max-w-[64rem] 2xl:max-w-[72rem]"
+        className="mx-auto flex w-full max-w-md flex-col overflow-hidden md:max-w-3xl lg:max-w-[47rem] xl:max-w-[58rem] 2xl:max-w-[65rem]"
         style={{ height: 'var(--app-vh, 100dvh)' }}
       >
         <SessionPause
@@ -630,10 +630,10 @@ function SessionRunner({
     // fichier (voir `useKeyboardOpen`, plus bas) n'existe simplement pas
     // sur un ordinateur, la carte peut y respirer.
     <div
-      className="mx-auto flex w-full max-w-md flex-col overflow-hidden md:max-w-3xl lg:max-w-[52rem] xl:max-w-[64rem] 2xl:max-w-[72rem]"
+      className="mx-auto flex w-full max-w-md flex-col overflow-hidden md:max-w-3xl lg:max-w-[47rem] xl:max-w-[58rem] 2xl:max-w-[65rem]"
       style={{ height: 'var(--app-vh, 100dvh)' }}
     >
-      <header className="flex items-center gap-3 px-4 py-3 md:py-5">
+      <header className="flex items-center gap-3 px-4 py-3 lg:py-2">
         <button
           type="button"
           onClick={onQuit}
@@ -682,14 +682,17 @@ function SessionRunner({
           grammaire trop long pour l'écran doit rester lisible en entier
           plutôt que couper son bouton, même si l'intention reste que rien
           n'ait normalement besoin de défiler ici. */}
-      <main className="flex min-h-0 flex-1 flex-col overflow-y-auto px-4 pb-6 md:pb-10">
+      <main className="flex min-h-0 flex-1 flex-col overflow-y-auto px-4 pb-6 md:pb-10 lg:pb-4">
+        {/* Sur ordinateur, la référence et les boutons partagent une ligne :
+            chaque ligne d'en-tête est prise au texte. */}
+        <div className="shrink-0 lg:flex lg:items-center lg:justify-between lg:gap-4">
         {reference && (
-          <p className="mb-2 shrink-0 text-center text-xs leading-snug font-bold text-ink-soft">
+          <p className="mb-2 shrink-0 text-center text-xs leading-snug font-bold text-ink-soft lg:mb-1 lg:min-w-0 lg:flex-1 lg:shrink lg:text-left">
             <Rich text={reference} />
           </p>
         )}
         {(origin || rappel || deferrable || onSkipAside || onReset) && (
-          <div className="mb-2 flex min-h-6 flex-wrap items-center gap-x-2 gap-y-1">
+          <div className="mb-2 flex min-h-6 flex-wrap items-center gap-x-2 gap-y-1 lg:mb-1 lg:ml-auto lg:max-w-[60%]">
             {rappel && (
               <button
                 type="button"
@@ -755,6 +758,7 @@ function SessionRunner({
             )}
           </div>
         )}
+        </div>
         <AnimatePresence mode="wait">
           <motion.div
             key={`${current.id}:${position}`}
