@@ -416,7 +416,7 @@ export function RuleNote({
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.25 }}
-          className="card-3d mx-auto flex w-full max-w-lg flex-col gap-4 px-6 py-6 md:max-w-3xl md:px-10 md:py-10 lg:max-w-[44.65rem] xl:max-w-[55.1rem] 2xl:max-w-[61.75rem] lg:py-6"
+          className="card-3d mx-auto flex w-full max-w-lg flex-col gap-4 px-6 py-6 md:max-w-3xl md:px-10 md:py-10 lg:max-w-[42.4rem] xl:max-w-[52.35rem] 2xl:max-w-[58.65rem] lg:py-6"
         >
           <header className="flex flex-col gap-3">
             <span className={`h-1.5 w-10 rounded-full ${tone.accent}`} />
@@ -442,7 +442,7 @@ export function RuleNote({
         </motion.div>
       </div>
 
-      <div className="w-full max-w-lg shrink-0 self-center pt-1 md:max-w-3xl lg:max-w-[42.75rem] xl:max-w-[53.2rem] 2xl:max-w-[59.85rem]">
+      <div className="w-full max-w-lg shrink-0 self-center pt-1 md:max-w-3xl lg:max-w-[40.6rem] xl:max-w-[50.55rem] 2xl:max-w-[56.85rem]">
         {footer ?? (
           <Button block tone={tone.button} onClick={onNext}>
             C'est parti
