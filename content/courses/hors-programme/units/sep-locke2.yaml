@@ -11,8 +11,8 @@
 # relevés dans la couche de texte du PDF (ligatures anciennes rétablies), sans
 # ses italiques. Traductions entre crochets faites pour ce cours.
 #
-# Présentation (2026-12-04) : la citation est donnée en français (traduction
-# faite pour ce cours), l'anglais de Locke entre crochets ; les cartes-citation
+# Présentation (2026-12-19) : les citations du Second Traité sont celles de Mazel (et non une traduction
+# faite pour le cours), italiques de Locke remis, l'anglais entre crochets ; les cartes-citation
 # portent sur le français, la réponse anglaise restant acceptée.
 
 id: sep-locke2
@@ -27,109 +27,103 @@ lessons:
   notes: |-
     **Le monde est donné en commun, mais {coral}chacun a une propriété sur sa propre personne{/coral} : de là, par le travail, la propriété des choses (*Second Traité*, chap. 5, §27).**
 
-    {teal}« {/teal}Bien que la terre et toutes les créatures inférieures soient {teal}communes à tous les hommes{/teal}, chacun a la {teal}propriété de sa propre personne{/teal} : nul autre que lui n'y a aucun droit. Le {teal}travail de son corps{/teal} et l'{teal}ouvrage de ses mains{/teal} sont, pouvons-nous dire, {teal}proprement à lui{/teal}.{teal} »{/teal}
+    {teal}« {/teal}{teal}Encore que la terre et toutes les créatures inférieures soient communes et appartiennent en général à tous les hommes, chacun pourtant a un *droit particulier* sur sa propre *personne*, sur laquelle nul autre ne peut avoir aucune prétention. Le *travail* de son corps et l'*ouvrage* de ses mains, nous le pouvons dire, sont son bien propre.{/teal}{teal} »{/teal}
     [Though the Earth, and all inferior Creatures be common to all Men, yet every Man has a Property in his own Person. This no Body has any Right to but himself. The Labour of his Body, and the Work of his Hands, we may say, are properly his.]
 
-    {teal}« {/teal}Tout ce qu'il {teal}tire de l'état où la nature l'a mis{/teal} et laissé, il y a {teal}mêlé son travail{/teal}, il y a joint quelque chose qui est à lui, et par là il {teal}en fait sa propriété{/teal}.{teal} »{/teal}
+    {teal}« {/teal}{teal}Tout ce qu'il a tiré de l'état de nature, par sa peine et son industrie, appartient à lui seul :{/teal}{teal} »{/teal}
     [Whatsoever then he removes out of the State that Nature hath provided, and left it in, he hath mixed his Labour with, and joyned to it something that is his own, and thereby makes it his Property.]
 
-    {teal}« {/teal}Tirée par lui de l'état commun où la nature l'avait placée, la chose a, par ce travail, quelque chose d'annexé qui {teal}exclut le droit commun des autres hommes{/teal} ; car ce travail étant la {teal}propriété incontestable du travailleur{/teal}, nul autre que lui ne peut avoir droit à ce à quoi il a été une fois joint, {teal}du moins là où il en reste assez, et d'aussi bon, en commun pour les autres{/teal}.{teal} »{/teal}
-    [It being by him removed from the common State Nature placed it in, it hath by this labour something annexed to it, that excludes the common right of other Men. For this Labour being the unquestionable Property of the Labourer, no Man but he can have a right to what that is once joyned to, at least where there is enough, and as good left in common for others.]
+    {teal}« {/teal}{teal}car cette peine et cette industrie étant sa peine et son industrie propre et seule, personne ne saurait avoir droit sur ce qui a été acquis par cette peine et cette industrie, surtout, s'il reste aux autres assez de semblables et d'aussi bonnes choses communes.{/teal}{teal} »{/teal}
+    [It being by him removed from the common State Nature placed it in, it hath by this labour something annexed to it, that excludes the common right of other Men. For this Labour being the unquestionable Property of the Labourer, no Man but he can have a right to what that is once joyned to, at least where there is enough, and as good left in common for others.] ! Mazel efface deux images de Locke : le travail que l'on {green}mêle{/green} à la chose ({blue}*mixed his Labour with*{/blue}), et la réserve {green}« du moins là où »{/green} ({blue}*at least where*{/blue}), qu'il rend par « surtout ».
 
     **L'argument en trois pas.** {amber}Je suis propriétaire de ma personne{/amber}, {amber}donc de mon travail{/amber} ; {amber}ce que je mêle de mon travail à une chose commune{/amber} la soustrait au droit des autres, {coral}car on ne pourrait la leur rendre sans leur donner ce travail qui est à moi{/coral}. {yellow}Le gland ramassé, la pomme cueillie{/yellow} (chap. 5, §28) sont à qui les a pris, sans consentement de toute l'humanité : s'il fallait ce consentement, l'homme serait mort de faim au milieu de l'abondance.
   points:
   - id: "sep-locke2-t27-p1"
-    sentence: "*Second Traité*, §27 : « Bien que la terre et toutes les créatures inférieures soient ___ à tous les hommes »"
+    sentence: "*Second Traité*, §27 : « Encore que la terre et toutes les créatures inférieures soient ___ et appartiennent en général à tous les hommes, chacun pourtant a un *droit particulier* sur sa propre *personne*, sur laquelle nul autre ne peut avoir aucune prétention. »"
     answer: "communes"
     alt: ["common"]
     explanation: "En anglais : « common »."
     citation: true
   - id: "sep-locke2-t27-p2"
-    sentence: "*Second Traité*, §27 : « chacun a la ___ : nul autre que lui n'y a aucun droit »"
-    answer: "propriété de sa propre personne"
-    alt: ["Property in his own Person"]
-    explanation: "En anglais : « Property in his own Person »."
+    sentence: "*Second Traité*, §27 : « Encore que la terre et toutes les créatures inférieures soient communes et appartiennent en général à tous les hommes, chacun pourtant a un *___* sur sa propre *personne*, sur laquelle nul autre ne peut avoir aucune prétention. »"
+    answer: "droit particulier"
+    alt: ["Property"]
+    explanation: "En anglais : « Property »."
     citation: true
   - id: "sep-locke2-t27-p3"
-    sentence: "*Second Traité*, §27 : « chacun a la propriété de sa propre personne : ___ »"
-    answer: "nul autre que lui n'y a aucun droit"
-    alt: ["This no Body has any Right to but himself"]
-    explanation: "En anglais : « This no Body has any Right to but himself »."
+    sentence: "*Second Traité*, §27 : « Encore que la terre et toutes les créatures inférieures soient communes et appartiennent en général à tous les hommes, chacun pourtant a un *droit particulier* sur sa propre *personne*, sur laquelle ___. »"
+    answer: "nul autre ne peut avoir aucune prétention"
+    alt: ["no Body has any Right to but himself"]
+    explanation: "En anglais : « no Body has any Right to but himself »."
     citation: true
   - id: "sep-locke2-t27-p4"
-    sentence: "*Second Traité*, §27 : « Le ___ de son corps et l'ouvrage de ses mains sont, pouvons-nous dire, proprement à lui »"
+    sentence: "*Second Traité*, §27 : « Le *___* de son corps et l'*ouvrage* de ses mains, nous le pouvons dire, sont son bien propre. »"
     answer: "travail"
     alt: ["Labour"]
     explanation: "En anglais : « Labour »."
     citation: true
   - id: "sep-locke2-t27-p5"
-    sentence: "*Second Traité*, §27 : « Le travail de son corps et l'___ sont, pouvons-nous dire, proprement à lui »"
-    answer: "ouvrage de ses mains"
-    alt: ["Work of his Hands"]
-    explanation: "En anglais : « Work of his Hands »."
+    sentence: "*Second Traité*, §27 : « Le *travail* de son corps et l'*___* de ses mains, nous le pouvons dire, sont son bien propre. »"
+    answer: "ouvrage"
+    alt: ["Work"]
+    explanation: "En anglais : « Work »."
     citation: true
   - id: "sep-locke2-t27-p6"
-    sentence: "*Second Traité*, §27 : « Le travail de son corps et l'ouvrage de ses mains sont, pouvons-nous dire, ___ »"
-    answer: "proprement à lui"
+    sentence: "*Second Traité*, §27 : « Le *travail* de son corps et l'*ouvrage* de ses mains, nous le pouvons dire, sont ___. »"
+    answer: "son bien propre"
     alt: ["properly his"]
     explanation: "En anglais : « properly his »."
     citation: true
   - id: "sep-locke2-t27-p7"
-    sentence: "*Second Traité*, §27 : « Tout ce qu'il ___ de l'état où la nature l'a mis et laissé »"
-    answer: "tire"
+    sentence: "*Second Traité*, §27 : « Tout ce qu'il ___ de l'état de nature, par sa peine et son industrie, appartient à lui seul : »"
+    answer: "a tiré"
     alt: ["removes"]
     explanation: "En anglais : « removes »."
     citation: true
   - id: "sep-locke2-t27-p8"
-    sentence: "*Second Traité*, §27 : « il y a ___, il y a joint quelque chose qui est à lui, et par là il en fait sa propriété »"
-    answer: "mêlé son travail"
-    alt: ["mixed his Labour"]
-    explanation: "En anglais : « mixed his Labour »."
+    sentence: "*Second Traité*, §27 : « Tout ce qu'il a tiré de l'état de nature, ___, appartient à lui seul : »"
+    answer: "par sa peine et son industrie"
+    alt: ["he hath mixed his Labour with"]
+    explanation: "En anglais : « he hath mixed his Labour with »."
     citation: true
   - id: "sep-locke2-t27-p9"
-    sentence: "*Second Traité*, §27 : « il y a mêlé son travail, il y a ___ quelque chose qui est à lui, et par là il en fait sa propriété »"
-    answer: "joint"
-    alt: ["joyned to it", "joined to it"]
-    explanation: "En anglais : « joyned to it »."
-    citation: true
-  - id: "sep-locke2-t27-p10"
-    sentence: "*Second Traité*, §27 : « il y a mêlé son travail, il y a joint quelque chose qui est à lui, et par là il ___ »"
-    answer: "en fait sa propriété"
+    sentence: "*Second Traité*, §27 : « Tout ce qu'il a tiré de l'état de nature, par sa peine et son industrie, ___ : »"
+    answer: "appartient à lui seul"
     alt: ["makes it his Property"]
     explanation: "En anglais : « makes it his Property »."
     citation: true
+  - id: "sep-locke2-t27-p10"
+    sentence: "*Second Traité*, §27 : « car ___, personne ne saurait avoir droit sur ce qui a été acquis par cette peine et cette industrie, surtout, s'il reste aux autres assez de semblables et d'aussi bonnes choses communes. »"
+    answer: "cette peine et cette industrie étant sa peine et son industrie propre et seule"
+    alt: ["this Labour being the unquestionable Property of the Labourer"]
+    explanation: "En anglais : « this Labour being the unquestionable Property of the Labourer »."
+    citation: true
   - id: "sep-locke2-t27-p11"
-    sentence: "*Second Traité*, §27 : « la chose a, par ce travail, quelque chose d'annexé qui ___ le droit commun des autres hommes »"
-    answer: "exclut"
-    alt: ["excludes"]
-    explanation: "En anglais : « excludes »."
+    sentence: "*Second Traité*, §27 : « car cette peine et cette industrie étant sa peine et son industrie propre et seule, ___ sur ce qui a été acquis par cette peine et cette industrie, surtout, s'il reste aux autres assez de semblables et d'aussi bonnes choses communes. »"
+    answer: "personne ne saurait avoir droit"
+    alt: ["no Man but he can have a right"]
+    explanation: "En anglais : « no Man but he can have a right »."
     citation: true
   - id: "sep-locke2-t27-p12"
-    sentence: "*Second Traité*, §27 : « la chose a, par ce travail, quelque chose d'annexé qui exclut le ___ des autres hommes »"
-    answer: "droit commun"
-    alt: ["common right"]
-    explanation: "En anglais : « common right »."
+    sentence: "*Second Traité*, §27 : « car cette peine et cette industrie étant sa peine et son industrie propre et seule, personne ne saurait avoir droit sur ce qui a été ___ par cette peine et cette industrie, surtout, s'il reste aux autres assez de semblables et d'aussi bonnes choses communes. »"
+    answer: "acquis"
+    alt: ["joyned to"]
+    explanation: "En anglais : « joyned to »."
     citation: true
   - id: "sep-locke2-t27-p13"
-    sentence: "*Second Traité*, §27 : « car ce travail étant la ___ du travailleur »"
-    answer: "propriété incontestable"
-    alt: ["unquestionable Property"]
-    explanation: "En anglais : « unquestionable Property »."
+    sentence: "*Second Traité*, §27 : « car cette peine et cette industrie étant sa peine et son industrie propre et seule, personne ne saurait avoir droit sur ce qui a été acquis par cette peine et cette industrie, surtout, s'il reste aux autres ___. »"
+    answer: "assez de semblables et d'aussi bonnes choses communes"
+    alt: ["enough, and as good left in common"]
+    explanation: "En anglais : « enough, and as good left in common »."
     citation: true
   - id: "sep-locke2-t27-p14"
-    sentence: "*Second Traité*, §27 : « nul autre que lui ne peut avoir droit à ce à quoi il a été une fois joint, ___ »"
-    answer: "du moins là où il en reste assez, et d'aussi bon, en commun pour les autres"
-    alt: ["at least where there is enough, and as good left in common for others", "at least where there is enough, and as good, left in common for others"]
-    explanation: "En anglais : « at least where there is enough, and as good left in common for others »."
-    citation: true
-  - id: "sep-locke2-t27-p15"
-    sentence: "*Second Traité*, §27 : « ___, du moins là où il en reste assez, et d'aussi bon, en commun pour les autres »"
-    answer: "nul autre que lui ne peut avoir droit à ce à quoi il a été une fois joint"
-    alt: ["no Man but he can have a right to what that is once joyned to", "no man but he can have a right to what that is once joined to"]
-    explanation: "En anglais : « no Man but he can have a right to what that is once joyned to »."
+    sentence: "*Second Traité*, §27 : « car cette peine et cette industrie étant sa peine et son industrie propre et seule, personne ne saurait avoir droit sur ce qui a été acquis par cette peine et cette industrie, ___ assez de semblables et d'aussi bonnes choses communes. »"
+    answer: "surtout, s'il reste aux autres"
+    alt: ["at least where there is enough"]
+    explanation: "En anglais : « at least where there is enough »."
     citation: true
   - id: "sep-locke2-t27-p16"
-    sentence: "« chacun a la propriété de sa propre personne » (*Second Traité*, ___)"
+    sentence: "« chacun pourtant a un *droit particulier* sur sa propre *personne* » (*Second Traité*, ___)"
     answer: "§27"
     alt: ["27", "2.27"]
     citation: true
@@ -153,80 +147,80 @@ lessons:
   notes: |-
     **À l'objection qu'on pourrait alors accaparer autant qu'on veut, Locke répond : {coral}la loi de nature qui donne la propriété la borne aussi{/coral} (*Second Traité*, chap. 5, §31).**
 
-    {teal}« {/teal}La {teal}même loi de nature{/teal} qui par ce moyen nous donne la propriété {teal}borne aussi cette propriété{/teal}.{teal} »{/teal}
+    {teal}« {/teal}{teal}La même loi de la nature, qui donne à ceux qui cueillent et amassent des fruits communs, un droit particulier sur ces fruits-là, renferme en même temps ce *droit* dans de certaines *bornes*.{/teal}{teal} »{/teal}
     [The same Law of Nature, that does by this means give us Property, does also bound that Property too.]
 
-    {teal}« {/teal}Autant que quelqu'un peut {teal}en user pour quelque avantage de la vie{/teal} {teal}avant que cela ne se gâte{/teal}, autant il peut y fixer par son travail une propriété ; tout ce qui va au-delà {teal}excède sa part{/teal} et {teal}appartient aux autres{/teal}. {teal}Dieu n'a rien fait pour que l'homme le gâte ou le détruise{/teal}.{teal} »{/teal}
+    {teal}« {/teal}{teal}La propriété des biens acquis par le travail doit donc être réglée selon le bon usage qu'on en fait pour l'avantage et les commodités de la vie. Si l'on passe les bornes de la modération, et que l'on prenne plus de choses qu'on n'en a besoin, on prend, sans doute, ce qui appartient aux autres. Dieu n'a rien fait et créé pour l'homme, qu'on doive laisser corrompre et rendre inutile.{/teal}{teal} »{/teal}
     [As much as any one can make use of to any advantage of life before it spoils; so much he may by his labour fix a Property in. Whatever is beyond this, is more than his share, and belongs to others. Nothing was made by God for Man to spoil or destroy.]
 
-    **La mesure est l'usage.** La question {teal}« jusqu'où Dieu nous l'a-t-il donné ? »{/teal} [how far has he given it us?] reçoit la réponse {teal}« pour en jouir »{/teal} [To enjoy]. {coral}Ce qu'on laisse pourrir, on ne l'a pas pour en jouir{/coral} : on le prend donc aux autres.
+    **La mesure est l'usage.** La question {teal}« à quelle fin ces choses nous ont-elles été données ? »{/teal} [how far has he given it us?] reçoit la réponse {teal}« *Afin que nous en jouissions* »{/teal} [To enjoy]. {coral}Ce qu'on laisse pourrir, on ne l'a pas pour en jouir{/coral} : on le prend donc aux autres.
 
     **Pourquoi peu de querelles au commencement.** L'abondance des provisions, le petit nombre des consommateurs et la faible portée de l'industrie d'un seul laissaient peu de place aux disputes.
   points:
   - id: "sep-locke2-t31-p1"
-    sentence: "*Second Traité*, §31 : « La même loi de nature qui par ce moyen nous donne la propriété ___ aussi cette propriété »"
-    answer: "borne"
+    sentence: "*Second Traité*, §31 : « La même loi de la nature, qui donne à ceux qui cueillent et amassent des fruits communs, un droit particulier sur ces fruits-là, renferme en même temps ce *droit* dans de certaines *___*. »"
+    answer: "bornes"
     alt: ["bound"]
     explanation: "En anglais : « bound »."
     citation: true
   - id: "sep-locke2-t31-p2"
-    sentence: "*Second Traité*, §31 : « La ___ qui par ce moyen nous donne la propriété borne aussi cette propriété »"
-    answer: "même loi de nature"
-    alt: ["same Law of Nature"]
-    explanation: "En anglais : « same Law of Nature »."
+    sentence: "*Second Traité*, §31 : « ___, qui donne à ceux qui cueillent et amassent des fruits communs, un droit particulier sur ces fruits-là, renferme en même temps ce *droit* dans de certaines *bornes*. »"
+    answer: "La même loi de la nature"
+    alt: ["The same Law of Nature"]
+    explanation: "En anglais : « The same Law of Nature »."
     citation: true
   - id: "sep-locke2-t31-p3"
-    sentence: "« La même loi de nature qui par ce moyen nous donne la propriété borne aussi cette propriété » (*Second Traité*, ___)"
+    sentence: "« La même loi de la nature […] renferme en même temps ce *droit* dans de certaines *bornes* » (*Second Traité*, ___)"
     answer: "§31"
     alt: ["31", "2.31"]
     citation: true
   - id: "sep-locke2-t31-p4"
-    sentence: "*Second Traité*, §31 : « Autant que quelqu'un peut ___ pour quelque avantage de la vie avant que cela ne se gâte, autant il peut y fixer par son travail une propriété »"
-    answer: "en user"
-    alt: ["make use of"]
-    explanation: "En anglais : « make use of »."
+    sentence: "*Second Traité*, §31 : « la propriété des biens acquis par le travail doit donc être réglée selon ___ pour l'avantage et les commodités de la vie. »"
+    answer: "le bon usage qu'on en fait"
+    alt: ["any one can make use of"]
+    explanation: "En anglais : « any one can make use of »."
     citation: true
   - id: "sep-locke2-t31-p5"
-    sentence: "*Second Traité*, §31 : « Autant que quelqu'un peut en user pour quelque avantage de la vie ___, autant il peut y fixer par son travail une propriété »"
-    answer: "avant que cela ne se gâte"
-    alt: ["before it spoils"]
-    explanation: "En anglais : « before it spoils »."
+    sentence: "*Second Traité*, §31 : « la propriété des biens acquis par le travail doit donc être réglée selon le bon usage qu'on en fait pour ___. »"
+    answer: "l'avantage et les commodités de la vie"
+    alt: ["advantage of life"]
+    explanation: "En anglais : « advantage of life »."
     citation: true
   - id: "sep-locke2-t31-p6"
-    sentence: "*Second Traité*, §31 : « Autant que quelqu'un peut en user pour quelque avantage de la vie avant que cela ne se gâte, autant il peut y fixer par son ___ une propriété »"
+    sentence: "*Second Traité*, §31 : « la propriété des biens acquis par le ___ doit donc être réglée selon le bon usage qu'on en fait pour l'avantage et les commodités de la vie. »"
     answer: "travail"
     alt: ["labour"]
     explanation: "En anglais : « labour »."
     citation: true
   - id: "sep-locke2-t31-p7"
-    sentence: "*Second Traité*, §31 : « tout ce qui va au-delà excède sa ___ et appartient aux autres »"
-    answer: "part"
-    alt: ["share"]
-    explanation: "En anglais : « share »."
+    sentence: "*Second Traité*, §31 : « Si l'on passe ___, et que l'on prenne plus de choses qu'on n'en a besoin, on prend, sans doute, ce qui appartient aux autres. »"
+    answer: "les bornes de la modération"
+    alt: ["his share"]
+    explanation: "En anglais : « his share »."
     citation: true
   - id: "sep-locke2-t31-p8"
-    sentence: "*Second Traité*, §31 : « tout ce qui va au-delà excède sa part et ___ »"
-    answer: "appartient aux autres"
+    sentence: "*Second Traité*, §31 : « Si l'on passe les bornes de la modération, et que l'on prenne plus de choses qu'on n'en a besoin, on prend, sans doute, ___. »"
+    answer: "ce qui appartient aux autres"
     alt: ["belongs to others"]
     explanation: "En anglais : « belongs to others »."
     citation: true
   - id: "sep-locke2-t31-p9"
-    sentence: "*Second Traité*, §31 : « Dieu n'a rien fait pour que l'homme le ___ »"
-    answer: "gâte ou le détruise"
-    alt: ["gâte ou détruise", "spoil or destroy"]
+    sentence: "*Second Traité*, §31 : « Dieu n'a rien fait et créé pour l'homme, qu'on doive laisser ___. »"
+    answer: "corrompre et rendre inutile"
+    alt: ["spoil or destroy"]
     explanation: "En anglais : « spoil or destroy »."
     citation: true
   - id: "sep-locke2-t31-p10"
-    sentence: "*Second Traité*, §31 : « ___ pour que l'homme le gâte ou le détruise »"
-    answer: "Dieu n'a rien fait"
-    alt: ["Nothing was made by God"]
-    explanation: "En anglais : « Nothing was made by God »."
+    sentence: "*Second Traité*, §31 : « ___, qu'on doive laisser corrompre et rendre inutile. »"
+    answer: "Dieu n'a rien fait et créé pour l'homme"
+    alt: ["Nothing was made by God for Man"]
+    explanation: "En anglais : « Nothing was made by God for Man »."
     citation: true
   - id: "sep-locke2-t31-p11"
-    sentence: "*Second Traité*, §31 : À la question de savoir jusqu'où Dieu nous a donné les choses, la réponse est « pour en ___ »"
-    answer: "jouir"
-    alt: ["enjoy"]
-    explanation: "En anglais : « enjoy »."
+    sentence: "*Second Traité*, §31 : À la question de savoir à quelle fin Dieu nous a donné les choses, la réponse est « *Afin que nous en ___* »"
+    answer: "jouissions"
+    alt: ["To enjoy"]
+    explanation: "En anglais : « To enjoy »."
     citation: true
   - id: "sep-locke2-t31-p12"
     sentence: "__La mesure naturelle de la propriété__ est l'**___** qu'on peut faire d'un bien avant qu'il ne se corrompe."
@@ -249,7 +243,7 @@ lessons:
 
     **La suffisance** ({blue}*sufficiency*{/blue}, chap. 5, §27). Il faut laisser aux autres assez et d'aussi bonne qualité. Mais {coral}la propriété privée augmente tant la productivité{/coral} que même ceux qui ne peuvent plus acquérir de terre ont davantage d'occasions d'acquérir le nécessaire (chap. 5, §37). La formule ne serait qu'un dérivé d'un principe plus haut : {amber}garantir la possibilité d'acquérir par le travail le nécessaire à la vie{/amber}.
 
-    **Le travail** (chap. 5, §27). Locke fait du travail la source du droit de propriété, mais il reconnaît que, même dans l'état de nature, {teal}« les mottes que mon serviteur a coupées »{/teal} [the Turfs my Servant has cut] (chap. 5, §28) deviennent miennes. Donc, pour Macpherson, {coral}le travail peut être aliéné{/coral}, et Locke n'a jamais vraiment tenu la troisième restriction.
+    **Le travail** (chap. 5, §27). Locke fait du travail la source du droit de propriété, mais il reconnaît que, même dans l'état de nature, {teal}« les mottes de terre que mon valet a arrachées »{/teal} [the Turfs my Servant has cut] (chap. 5, §28) deviennent miennes. Donc, pour Macpherson, {coral}le travail peut être aliéné{/coral}, et Locke n'a jamais vraiment tenu la troisième restriction.
 
     **La critique.** Macpherson condamne l'{violet}individualisme possessif{/violet} ({blue}*possessive individualism*{/blue}) de cette théorie, dont la cohérence supposerait une {red}rationalité différente{/red} chez les capitalistes et les salariés et une société divisée en classes. Lié par ces contraintes, Locke ne compterait que {red}les propriétaires comme membres votants{/red} de la société.
   points:
@@ -289,16 +283,16 @@ lessons:
     answer: "nécessaire"
     alt: ["nécessités", "necessities"]
   - id: "sep-locke2-l1-p9"
-    sentence: "__Même dans l'état de nature__, « les mottes que mon ___ a coupées » deviennent ma propriété."
-    answer: "serviteur"
+    sentence: "__Même dans l'état de nature__, « les mottes de terre que mon ___ a arrachées » deviennent mon bien."
+    answer: "valet"
     alt: ["Servant"]
-    explanation: "En anglais : « Servant ». *Second Traité*, §28."
+    explanation: "En anglais : « Servant »."
     citation: true
   - id: "sep-locke2-l1-p10"
-    sentence: "__Même dans l'état de nature__, « les ___ que mon serviteur a coupées » deviennent ma propriété."
-    answer: "mottes"
+    sentence: "__Même dans l'état de nature__, « les ___ que mon valet a arrachées » deviennent mon bien."
+    answer: "mottes de terre"
     alt: ["Turfs"]
-    explanation: "En anglais : « Turfs ». *Second Traité*, §28."
+    explanation: "En anglais : « Turfs »."
     citation: true
   - id: "sep-locke2-l1-p11"
     sentence: "__L'exemple des mottes coupées par le serviteur__ montre, selon Macpherson, que le travail peut être **___**."
@@ -404,7 +398,7 @@ lessons:
 - id: "sep-locke2-l3"
   title: "« Assez et d'aussi bonne qualité » : y a-t-il une condition de suffisance ?"
   notes: |-
-    **Tout le débat porte sur quelques mots : en travaillant, l'homme acquiert un titre {teal}« du moins là où il en reste assez, et d'aussi bon, en commun pour les autres »{/teal} [at least where there is enough, and as good left in common for others] (*Second Traité*, chap. 5, §27). {coral}Est-ce une limite que Locke impose, ou un simple constat ?{/coral}**
+    **Tout le débat porte sur quelques mots : en travaillant, l'homme acquiert un titre {teal}« surtout, s'il reste aux autres assez de semblables et d'aussi bonnes choses communes »{/teal} (Mazel écrit « surtout », là où Locke dit {green}« du moins »{/green}) [at least where there is enough, and as good left in common for others] (*Second Traité*, chap. 5, §27). {coral}Est-ce une limite que Locke impose, ou un simple constat ?{/coral}**
 
     **{amber}__Une condition nécessaire : Tully.__{/amber}** Locke part d'un monde {violet}possédé en commun{/violet} : l'appropriation individuelle n'est justifiée que si {green}personne n'en est lésé{/green}. {yellow}Puiser de l'eau là où elle abonde ne nuit à personne{/yellow} ; là où le bien est rare, ceux qu'on prive ont {amber}un grief légitime{/amber}. Dès que la terre devient rare, les droits acquis par le travail ne tiennent plus : {coral}seule la création de la société politique peut alors légitimer la propriété{/coral}.
 
@@ -419,31 +413,31 @@ lessons:
     **Une différence avec Tully.** Sreenivasan lit : assez et d'aussi bonnes {amber}occasions d'assurer sa conservation{/amber}, non assez de la même marchandise, comme la terre. Avantage : la théorie est moins radicale, elle n'invalide pas toutes les propriétés originelles à la fondation des sociétés. Prix, qu'il reconnaît : {red}l'argument devient défectueux{/red}. Ceux qui n'ont plus que la possibilité de travailler pour autrui à un salaire de subsistance perdent la liberté de jouir de tout le surplus de valeur qu'ils créent et l'égal accès aux matériaux. La théorie ne résout donc pas le problème de l'appropriation sans consentement.
   points:
   - id: "sep-locke2-l3-p1"
-    sentence: "__Le travail donne un titre__ « du moins là où il en reste ___, et d'aussi bon, en commun pour les autres »."
+    sentence: "__Le travail donne un titre__, « surtout, s'il reste aux autres ___ de semblables et d'aussi bonnes choses communes »."
     answer: "assez"
     alt: ["enough"]
-    explanation: "En anglais : « enough ». *Second Traité*, §27."
+    explanation: "En anglais : « enough »."
     citation: true
   - id: "sep-locke2-l3-p2"
-    sentence: "__Le travail donne un titre__ « du moins là où il en reste assez, et ___, en commun pour les autres »."
-    answer: "d'aussi bon"
+    sentence: "__Le travail donne un titre__, « surtout, s'il reste aux autres assez de semblables et ___ choses communes »."
+    answer: "d'aussi bonnes"
     alt: ["as good"]
-    explanation: "En anglais : « as good ». *Second Traité*, §27."
+    explanation: "En anglais : « as good »."
     citation: true
   - id: "sep-locke2-l3-p3"
-    sentence: "__Le travail donne un titre__ « du moins là où il en reste assez, et d'aussi bon, ___ pour les autres »."
-    answer: "en commun"
+    sentence: "__Le travail donne un titre__, « surtout, s'il reste aux autres assez de semblables et d'aussi bonnes ___ »."
+    answer: "choses communes"
     alt: ["in common"]
-    explanation: "En anglais : « in common ». *Second Traité*, §27."
+    explanation: "En anglais : « in common »."
     citation: true
   - id: "sep-locke2-l3-p4"
-    sentence: "__Le travail donne un titre__ « du moins là où il en reste assez, et d'aussi bon, en commun ___ »."
-    answer: "pour les autres"
-    alt: ["for others"]
-    explanation: "En anglais : « for others ». *Second Traité*, §27."
+    sentence: "__Le travail donne un titre__, « surtout, s'il reste aux ___ assez de semblables et d'aussi bonnes choses communes »."
+    answer: "autres"
+    alt: ["others"]
+    explanation: "En anglais : « others »."
     citation: true
   - id: "sep-locke2-l3-p5"
-    sentence: "« du moins là où il en reste assez, et d'aussi bon, en commun pour les autres » (*Second Traité*, ___)"
+    sentence: "« surtout, s'il reste aux autres assez de semblables et d'aussi bonnes choses communes » (*Second Traité*, ___)"
     answer: "§27"
     alt: ["27", "2.27"]
     citation: true
