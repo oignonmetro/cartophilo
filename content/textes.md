@@ -19,6 +19,11 @@ date, quel que soit l'ordre de `units:`, qui ne départage que les textes de
 la même année ; la compilation refuse un titre sans date. Pour une période,
 « (1857-1858) », c'est la première année qui compte.
 
+**Le titre chez Plotin.** Il finit par le traité et le chapitre, sans l'ordre
+de Porphyre : « La libre inclinaison de l'âme (traité 6, chap. 5) »,
+« L'âme au rang moyen (traité 6, chap. 7-8) ». L'ordre de Porphyre reste, entre
+crochets, dans le `group` (« Traité 6 [IV, 8] : … »).
+
 ## La référence
 
 Le `subtitle` d'une unité de texte est sa **référence**, affichée en tête de
