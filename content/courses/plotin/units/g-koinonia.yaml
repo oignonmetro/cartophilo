@@ -1,5 +1,89 @@
+# Entrée du glossaire de Plotin (skill glossaire) : notion, écrite le
+# 2026-12-19 avec la procédure NotebookLM (journal g-koinonia). Citations
+# vérifiées sur la GF (traité 27, chap. 22 ; traité 28, chap. 32 ; traité 53,
+# chap. 1, 4 et 7). Nous, la présence et l'âme du monde ont leurs entrées.
+
 id: g-koinonia
 title: Communauté (`koinônia`)
 icon: book
 color: teal
-lessons: []
+lessons:
+- id: g-koinonia-l1
+  title: Communauté
+  notes: |-
+    Chez Plotin, la {violet}**communauté**{/violet} ({blue}*koinônia*{/blue}) est [def]. Elle n'est {pink}ni un mélange où l'âme se confondrait avec le corps, ni un partage des mêmes affections{/pink}.
+
+    __**La communauté de l'âme et du corps n'est pas un mélange : l'âme est présente au corps comme le feu dans l'air.**__ Les {sky}stoïciens{/sky} pensaient l'union de l'âme et du corps comme un mélange total de deux corps. Plotin le refuse, parce que {amber}l'âme est incorporelle et ne peut se mêler à rien{/amber}. Il propose une autre image : l'âme est présente dans le corps « comme le feu est présent dans l'air » ; car « le feu est lui aussi __présent sans être présent__ ; même si le feu pénètre l'air de toute part, __il n'y est en rien mélangé__ et il reste lui-même immobile, alors que l'air s'écoule » ([[traite27|traité 27]], chap. 22). {coral}Ce qui fait communauté avec le corps le pénètre tout entier sans rien perdre de ce qu'il est{/coral} (voir [[g-parousia|présence]]).
+
+    __**Être entrelacé au corps n'oblige pas l'âme à en pâtir.**__ Platon disait l'âme « entrelacée » au corps ; on en conclut volontiers qu'elle souffre de ce dont il souffre. Mais {amber}être lié à une chose n'est pas subir ce qu'elle subit{/amber} : « Cet « entrelacement » __n'implique pas__ que les choses ainsi entrelacées __éprouvent les mêmes affections__, mais il est possible que ce qui est entrelacé soit impassible, et il est possible que l'âme aille et vienne dans le corps sans avoir à pâtir de ses affections, __tout comme le fait la lumière__ » ([[traite53|traité 53]], chap. 4). {coral}La lumière traverse l'air sans être troublée par ce qui l'agite : ainsi l'âme dans le corps.{/coral}
+
+    __**Les affections communes appartiennent au vivant, que l'âme produit à partir du corps.**__ Si l'âme ne pâtit pas, à qui appartiennent le plaisir et la douleur ? Le [[traite53|traité 53]] s'ouvre sur cette question : « Soit à l'âme, soit à l'âme qui fait usage d'un corps, soit à __une troisième réalité qui serait issue des deux__ » (chap. 1). La réponse est la troisième, parce qu'{amber}il faut un sujet qui ait à la fois un corps, pour être affecté, et de l'âme, pour le sentir{/amber} : l'âme, « à partir du corps qualifié et d'une sorte de lumière venue d'elle-même, __produit le vivant comme une chose distincte__ ; et c'est à cette chose distincte qu'appartiennent la faculté de sentir et toutes les affections » (chap. 7). {coral}Le commun (*to koinon*), c'est ce vivant : la communauté a un sujet, distinct de l'âme qui la rend possible{/coral} (voir [[g-hemeis|nous]]). Mais tout n'est pas commun : « la sensation peut à bon droit être qualifiée d'« œuvre commune », mais __la mémoire n'appartient pas nécessairement à cette œuvre commune__ » ([[traite27|traité 27]], chap. 26), parce que, quand elle intervient, l'âme a déjà reçu l'impression et la garde seule.
+
+    __**Toutes les parties de l'univers sont en communauté, comme les membres d'un même vivant.**__ La communauté ne vaut pas seulement pour chaque vivant, mais pour le tout. Car {amber}une seule âme anime le monde, qui est donc lui-même un vivant{/amber} ; ses parties sont liées comme les membres d'un corps : « l'univers est __un tout en sympathie avec lui-même__ ; c'est comme un vivant qui forme une unité, où __ce qui est loin est en fait tout près__ » ([[traite28|traité 28]], chap. 32). {coral}C'est cette communauté qui explique que les parties du monde agissent les unes sur les autres à distance{/coral} (voir [[g-ame-du-monde|âme du monde]]).
+
+    | Ce qu'on pourrait croire | Ce que montre Plotin |
+    | l'âme est mélangée au corps | présente sans mélange, comme le feu dans l'air |
+    | l'âme entrelacée pâtit avec le corps | elle reste impassible, comme la lumière |
+    | l'âme éprouve plaisir et douleur | le vivant, chose distincte, les éprouve |
+    | les choses éloignées sont sans lien | l'univers est un tout en sympathie |
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | traité 27, chap. 22 | l'âme présente au corps comme le feu dans l'air, sans mélange |
+    | traité 27, chap. 26 | la sensation, œuvre commune ; la mémoire, non |
+    | traité 28, chap. 32 | l'univers, un tout en sympathie avec lui-même |
+    | traité 53, chap. 4 | l'entrelacement n'implique pas les mêmes affections |
+    | traité 53, chap. 7 | les affections appartiennent au vivant, chose distincte |
+
+    **Voir aussi** : [[g-hemeis|Nous]] · [[g-parousia|Présence]] · [[g-ame-du-monde|Âme du monde]] · [[g-partie-superieure|Partie supérieure de l'âme]] · [[traite53|Traité 53]]
+  tables:
+  - table: ce-qu-on-pourrait-croire-ce-que-montre-plotin
+    exercises:
+    - {kind: bank, column: Ce que montre Plotin}
+    - {kind: cell, column: Ce que montre Plotin}
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-koinonia-l1-q1
+    sentence: "La communauté se dit en grec translittéré ___."
+    answer: koinônia
+    alt: ["koinonia"]
+  - id: g-koinonia-l1-q2
+    sentence: "L'âme est présente dans le corps « comme le ___ est présent dans l'air » (traité 27, chap. 22)."
+    answer: feu
+    alt: []
+  - id: g-koinonia-l1-q3
+    sentence: "« Même si le feu pénètre l'air de toute part, il n'y est en rien ___ et il reste lui-même immobile » (traité 27, chap. 22)."
+    answer: mélangé
+    alt: ["melange"]
+  - id: g-koinonia-l1-q4
+    sentence: "« Cet « entrelacement » n'implique pas que les choses ainsi entrelacées éprouvent les mêmes ___ » (traité 53, chap. 4)."
+    answer: affections
+    alt: []
+  - id: g-koinonia-l1-q5
+    sentence: "L'âme peut aller et venir dans le corps sans pâtir de ses affections, « tout comme le fait la ___ » (traité 53, chap. 4)."
+    answer: lumière
+    alt: ["lumiere"]
+  - id: g-koinonia-l1-q6
+    sentence: "Les affections appartiennent « soit à l'âme, soit à l'âme qui fait usage d'un corps, soit à une ___ réalité qui serait issue des deux » (traité 53, chap. 1)."
+    answer: troisième
+    alt: ["troisieme"]
+  - id: g-koinonia-l1-q7
+    sentence: "L'âme « produit le ___ comme une chose distincte ; et c'est à cette chose distincte qu'appartiennent la faculté de sentir et toutes les affections » (traité 53, chap. 7)."
+    answer: vivant
+    alt: []
+  - id: g-koinonia-l1-q10
+    sentence: "« La sensation peut à bon droit être qualifiée d'« œuvre commune », mais la ___ n'appartient pas nécessairement à cette œuvre commune » (traité 27, chap. 26)."
+    answer: mémoire
+    alt: ["memoire"]
+  - id: g-koinonia-l1-q8
+    sentence: "« L'univers est un tout en ___ avec lui-même » (traité 28, chap. 32)."
+    answer: sympathie
+    alt: []
+  - id: g-koinonia-l1-q9
+    sentence: "L'univers est « comme un vivant qui forme une unité, où ce qui est loin est en fait tout ___ » (traité 28, chap. 32)."
+    answer: près
+    alt: ["pres"]
