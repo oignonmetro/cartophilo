@@ -1,5 +1,94 @@
+# Entrée du glossaire de Plotin (skill glossaire) : notion, écrite le
+# 2026-12-19 avec la procédure NotebookLM (journal g-disposition). Citations
+# vérifiées sur la GF (traité 15, chap. 5 ; traité 19, chap. 3 ; traité 22,
+# chap. 15 ; traité 27, chap. 12 ; traité 36, chap. 1 ; traité 46, chap. 14) ;
+# l'origine stoïcienne de la vertu-disposition et le désaccord avec Aristote
+# sur le bonheur suivent les notes 71 (traité 19) et 4 (traité 36) de la GF.
+# Le choix préalable, le bonheur et l'âme individuelle ont leurs entrées.
+
 id: g-disposition
 title: Disposition (`diathesis`)
 icon: book
 color: teal
-lessons: []
+lessons:
+- id: g-disposition-l1
+  title: Disposition
+  notes: |-
+    Chez Plotin, la {violet}**disposition**{/violet} ({blue}*diathesis*{/blue}) est [def]. Elle n'est {pink}ni un sentiment passager ni une simple habitude du corps{/pink}.
+
+    __**Une disposition est la manière dont une chose est réglée, et elle règle ce que cette chose peut recevoir.**__ L'âme du tout est présente partout ; pourquoi un corps n'en reçoit-il qu'une part ? Parce que {amber}ce qu'une chose reçoit dépend de la manière dont elle est faite{/amber} : « puisqu'il existe en lui une aptitude, il a reçu __ce qui convenait à cette aptitude__ » ([[traite22|traité 22]], chap. 15). Ainsi « même les autres animaux et les plantes ne possèdent de l'âme que __ce qu'ils peuvent en recevoir__ » (*ibid*.). {coral}Le don est le même pour tous ; la disposition du receveur en fait la mesure{/coral} (voir [[g-methexis|participation]] et [[g-parousia|présence]]).
+
+    __**La vertu est une disposition de l'âme : celle où elle pense et reste impassible, la ressemblance au dieu.**__ Le [[traite19|traité 19]] demande comment la vertu nous rend semblables au divin, alors que le divin n'a pas de vertus. La réponse tient à ce qu'est la vertu : {amber}non une action, mais un état de l'âme purifiée du corps{/amber}, où elle ne fait plus que penser. Car « une telle __disposition__ de l'âme, selon laquelle __elle pense et ainsi est impassible__, si on voulait l'appeler ressemblance au dieu, on ne se tromperait pas » (chap. 3). Faire de la vertu une disposition vient des {sky}stoïciens{/sky}, pour qui la vertu est « une disposition harmonieuse » (note de la GF). {coral}Puisque la vertu est une disposition, l'âme ressemble au dieu par ce qu'elle est, non par ce qu'elle fait{/coral}.
+
+    __**Le bonheur est une disposition présente, non un souvenir ni une durée, mais la disposition d'une activité.**__ Le bonheur s'accroît-il avec le temps ? Non, parce qu'{amber}un bonheur passé n'existe plus, et qu'on n'est heureux que maintenant{/amber} : « se souvenir d'un moment de bonheur n'apporte rien de plus », et « le bonheur réside non dans le fait de dire que l'on est heureux, mais dans le fait d'__être en une certaine disposition__ » ([[traite36|traité 36]], chap. 1). Plotin {red}contredit ici {sky}Aristote{/sky}, pour qui le bonheur ne saurait être un état{/red}, et suit les stoïciens (note de la GF). Mais la disposition n'est pas inerte : le bonheur « est la vie bonne qui se rattache à l'âme : elle est __l'activité de l'âme__ » ([[traite46|traité 46]], chap. 14). {coral}Être heureux, c'est être disposé de telle sorte que l'âme pense : la disposition est celle d'un acte{/coral} (voir [[g-bonheur|bonheur]] et [[g-energeia|acte]]).
+
+    __**La disposition de l'âme règle le corps où elle vient et la vie qu'elle mène.**__ Puisque chaque chose reçoit selon ce qu'elle est, l'âme aussi va là où sa disposition l'appelle : « chaque âme vient dans un corps qui est prêt à la recevoir et __qui correspond à la disposition qui est la sienne__ » ([[traite27|traité 27]], chap. 12 ; voir [[g-ame-individuelle|âme individuelle]]). Et le mythe du choix des vies ne dit pas autre chose : le choix que Platon situe là-bas « désigne, à mots couverts, d'une façon globale et générale, le choix préalable et __la disposition de l'âme__ » ([[traite15|traité 15]], chap. 5 ; voir [[g-proairesis|choix préalable]]). {coral}Ce que l'âme est décide de ce qui lui échoit{/coral}.
+
+    | Ce qui est disposé | Sa disposition | Ce qu'elle règle |
+    | le corps | son aptitude | la part d'âme qu'il reçoit |
+    | l'âme vertueuse | penser et rester impassible | sa ressemblance au dieu |
+    | l'âme heureuse | une disposition présente | l'activité de la vie bonne |
+    | l'âme qui descend | son caractère | le corps où elle vient |
+
+    ! La disposition n'est pas {pink}un état qu'on éprouve{/pink} : on peut être heureux sans le dire ni le sentir, car le bonheur tient à la disposition, non au fait de dire que l'on est heureux.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | traité 15, chap. 5 | le choix de là-bas, c'est la disposition de l'âme |
+    | traité 19, chap. 3 | la vertu, disposition où l'âme pense et reste impassible |
+    | traité 22, chap. 15 | chacun reçoit de l'âme ce que son aptitude permet |
+    | traité 27, chap. 12 | l'âme vient dans le corps qui correspond à sa disposition |
+    | traité 36, chap. 1 | le bonheur réside dans une certaine disposition |
+
+    **Voir aussi** : [[g-proairesis|Choix préalable]] · [[g-bonheur|Bonheur]] · [[g-energeia|Acte]] · [[g-ame-individuelle|Âme individuelle]] · [[g-methexis|Participation]]
+  tables:
+  - table: ce-qui-est-dispose-sa-disposition-ce-qu-elle-regle
+    exercises:
+    - {kind: bank, column: Ce qu'elle règle}
+    - {kind: cell, column: Sa disposition}
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-disposition-l1-q1
+    sentence: "La disposition se dit en grec translittéré ___."
+    answer: diathesis
+    alt: []
+  - id: g-disposition-l1-q2
+    sentence: "« Puisqu'il existe en lui une ___, il a reçu ce qui convenait à cette ___ » (traité 22, chap. 15)."
+    answer: aptitude
+    alt: []
+  - id: g-disposition-l1-q3
+    sentence: "« Même les autres animaux et les plantes ne possèdent de l'âme que ce qu'ils peuvent en ___ » (traité 22, chap. 15)."
+    answer: recevoir
+    alt: []
+  - id: g-disposition-l1-q4
+    sentence: "« Une telle disposition de l'âme, selon laquelle elle pense et ainsi est ___, si on voulait l'appeler ressemblance au dieu, on ne se tromperait pas » (traité 19, chap. 3)."
+    answer: impassible
+    alt: []
+  - id: g-disposition-l1-q5
+    sentence: "La disposition où l'âme pense et reste impassible, on peut l'appeler « ___ au dieu » (traité 19, chap. 3)."
+    answer: ressemblance
+    alt: []
+  - id: g-disposition-l1-q6
+    sentence: "Faire de la vertu une disposition vient des ___."
+    answer: stoïciens
+    alt: ["stoiciens"]
+  - id: g-disposition-l1-q7
+    sentence: "« Le bonheur réside non dans le fait de dire que l'on est heureux, mais dans le fait d'être en une certaine ___ » (traité 36, chap. 1)."
+    answer: disposition
+    alt: []
+  - id: g-disposition-l1-q8
+    sentence: "En faisant du bonheur une disposition, Plotin contredit ___, pour qui le bonheur ne saurait être un état."
+    answer: Aristote
+    alt: []
+  - id: g-disposition-l1-q9
+    sentence: "Le bonheur « est la vie bonne qui se rattache à l'âme : elle est l'___ de l'âme » (traité 46, chap. 14)."
+    answer: activité
+    alt: ["activite"]
+  - id: g-disposition-l1-q10
+    sentence: "« Chaque âme vient dans un corps qui est prêt à la recevoir et qui correspond à la ___ qui est la sienne » (traité 27, chap. 12)."
+    answer: disposition
+    alt: []
