@@ -1,5 +1,91 @@
+# Entrée du glossaire de Plotin (skill glossaire) : notion, écrite le
+# 2026-12-19 avec la procédure NotebookLM (journal g-mimema). Citations
+# vérifiées sur la GF (traité 30, chap. 4 ; traité 31, chap. 1 et 12) ; le
+# sens d'anatrékhein suit la note 24 du traité 31. L'image, la contemplation,
+# la nature et la raison ont leurs entrées.
+
 id: g-mimema
 title: Imitation (`mimêma`)
 icon: book
 color: teal
-lessons: []
+lessons:
+- id: g-mimema-l1
+  title: Imitation
+  notes: |-
+    Chez Plotin, l'{violet}**imitation**{/violet} ({blue}*mimêma*{/blue}, *mimêsis*) est [def]. Elle n'est {pink}ni la copie servile d'une apparence, ni le propre des arts{/pink}.
+
+    __**Les réalités naturelles sont elles-mêmes des imitations : imiter n'est pas le propre de l'art.**__ {sky}Platon{/sky} méprisait les arts, parce qu'ils imitent des choses qui sont déjà des imitations des Formes. Plotin retourne l'argument : si imiter rabaissait, la nature serait rabaissée aussi, car {amber}tout le sensible est image de l'intelligible{/amber}. À qui méprise les arts « sous prétexte que c'est en imitant la nature qu'ils produisent, il faut d'abord lui dire que __les réalités naturelles sont elles aussi des imitations__ » ([[traite31|traité 31]], chap. 1). Et cette imitation est complète : « c'est bien sûr __sous tous les rapports__ que l'image imite son modèle » (chap. 12). {coral}Imiter est la condition de tout ce qui vient après un modèle, non un défaut de l'art{/coral} (voir [[g-eikon|image]] et [[g-phusis|nature]]). Mais la ressemblance ne vaut que dans un sens : l'imitation ressemble au modèle, non le modèle à l'imitation. Ainsi notre vertu, « n'étant qu'une imitation », ressemble au dieu, mais là-bas elle « n'est pas la vertu, étant pour ainsi dire __l'archétype__ » ; le premier terme « __n'est pas interchangeable__ avec celui-là et ne lui est pas dit semblable » ([[traite19|traité 19]], chap. 2).
+
+    __**L'art n'imite pas ce qu'on voit, il remonte aux raisons dont la nature est faite.**__ L'artiste qui copierait les choses visibles serait au troisième rang. Mais il ne copie pas, parce que {amber}l'âme de l'artiste peut se tourner vers les raisons mêmes d'où viennent les choses{/amber} : « les arts __ne se bornent pas à imiter ce qu'on voit__, mais qu'ils sont __à la poursuite des raisons dont est faite la nature__ » ([[traite31|traité 31]], chap. 1). Le verbe dit « courir vers le haut » : l'artiste ne reproduit pas le sensible, il se convertit vers l'intelligible (note de la GF). {coral}Imiter, au sens fort, c'est remonter à la source de ce qu'on imite{/coral} (voir [[g-logos|raison]]).
+
+    __**L'art peut donc dépasser la nature : Phidias a sculpté Zeus tel qu'il serait s'il se montrait.**__ Puisque l'art puise aux raisons, il n'est pas lié à ce que la nature a réussi : « possédant la beauté, ils __suppléent les défauts__ » de la nature (*ibid*.). L'exemple est la statue de Zeus à Olympie : « ce n'est pas pour avoir contemplé quelque chose de sensible que {sky}Phidias{/sky} a sculpté son Zeus, mais parce qu'__il l'a saisi tel qu'il serait s'il consentait à paraître à nos regards__ » (*ibid*.). {coral}Le modèle de l'artiste n'est pas une chose vue, mais ce que serait l'intelligible s'il devenait visible{/coral} (voir [[g-beaute|beauté]]).
+
+    __**L'action est une imitation affaiblie de la contemplation.**__ L'imitation ne vaut pas seulement pour les œuvres, mais pour les vies. Toute chose tend à contempler ; celui qui n'en est pas capable produit au-dehors ce qu'il ne peut voir au-dedans. Car {amber}agir, c'est chercher dans un objet extérieur ce qu'on n'a pas su saisir en soi{/amber} : « les hommes aussi, lorsque leur aptitude à contempler est affaiblie, __font de leur action une ombre de contemplation__ et de raisonnement » ([[traite30|traité 30]], chap. 4). {coral}L'action imite la contemplation comme l'ombre imite le corps : faute de mieux{/coral} (voir [[g-theoria|contemplation]]).
+
+    | Ce qui imite | Ce qu'il imite | Comment |
+    | les réalités naturelles | l'intelligible | sous tous les rapports |
+    | l'art | les raisons dont la nature est faite | en remontant vers elles |
+    | Phidias | Zeus | tel qu'il serait s'il se montrait |
+    | l'action | la contemplation | comme une ombre, faute de mieux |
+
+    ! L'art n'est pas {pink}une copie de copie, au troisième rang{/pink}, comme le voulait Platon : il remonte aux raisons et peut suppléer les défauts de la nature.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | traité 19, chap. 2 | le modèle n'est pas dit semblable à son imitation |
+    | traité 30, chap. 4 | l'action, ombre de contemplation |
+    | traité 31, chap. 1 | la nature imite aussi ; l'art remonte aux raisons ; Phidias |
+    | traité 31, chap. 12 | l'image imite son modèle sous tous les rapports |
+
+    **Voir aussi** : [[g-eikon|Image]] · [[g-theoria|Contemplation]] · [[g-phusis|Nature]] · [[g-logos|Raison]] · [[g-beaute|Beauté]] · [[g-methexis|Participation]]
+  tables:
+  - table: ce-qui-imite-ce-qu-il-imite-comment
+    exercises:
+    - {kind: bank, column: Ce qu'il imite}
+    - {kind: cell, column: Comment}
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-mimema-l1-q1
+    sentence: "L'imitation se dit en grec translittéré ___ (le produit) ou mimêsis (l'acte)."
+    answer: mimêma
+    alt: ["mimema"]
+  - id: g-mimema-l1-q2
+    sentence: "À qui méprise les arts parce qu'ils imitent la nature, « il faut d'abord lui dire que les réalités ___ sont elles aussi des imitations » (traité 31, chap. 1)."
+    answer: naturelles
+    alt: []
+  - id: g-mimema-l1-q3
+    sentence: "« C'est bien sûr sous tous les ___ que l'image imite son modèle » (traité 31, chap. 12)."
+    answer: rapports
+    alt: []
+  - id: g-mimema-l1-q10
+    sentence: "La vertu, chez nous « une imitation », là-bas « n'est pas la vertu, étant pour ainsi dire l'___ » (traité 19, chap. 2)."
+    answer: archétype
+    alt: ["archetype"]
+  - id: g-mimema-l1-q4
+    sentence: "« Les arts ne se bornent pas à imiter ce qu'on ___ » (traité 31, chap. 1)."
+    answer: voit
+    alt: []
+  - id: g-mimema-l1-q5
+    sentence: "Les arts « sont à la poursuite des ___ dont est faite la nature » (traité 31, chap. 1)."
+    answer: raisons
+    alt: []
+  - id: g-mimema-l1-q6
+    sentence: "Les arts, « possédant la beauté, ils suppléent les ___ » de la nature (traité 31, chap. 1)."
+    answer: défauts
+    alt: ["defauts"]
+  - id: g-mimema-l1-q7
+    sentence: "« Ce n'est pas pour avoir contemplé quelque chose de sensible que ___ a sculpté son Zeus » (traité 31, chap. 1)."
+    answer: Phidias
+    alt: []
+  - id: g-mimema-l1-q8
+    sentence: "Phidias a sculpté Zeus « parce qu'il l'a saisi tel qu'il serait s'il consentait à ___ à nos regards » (traité 31, chap. 1)."
+    answer: paraître
+    alt: ["paraitre"]
+  - id: g-mimema-l1-q9
+    sentence: "« Les hommes aussi, lorsque leur aptitude à contempler est affaiblie, font de leur action une ___ de contemplation et de raisonnement » (traité 30, chap. 4)."
+    answer: ombre
+    alt: []
