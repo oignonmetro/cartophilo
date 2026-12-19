@@ -1102,6 +1102,7 @@ export default function ContentEditorScreen() {
                       key={`${selection.unit}:${selection.lesson}`}
                       text={passage.text}
                       onChange={(text) => setPassage({ ...passage, text })}
+                      toolbar={false}
                     />
                     <p className={`text-xs font-black tracking-widest uppercase ${tone.eyebrow}`}>Explication</p>
                   </>

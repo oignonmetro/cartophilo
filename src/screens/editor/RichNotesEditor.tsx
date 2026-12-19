@@ -5,6 +5,7 @@ import { splitTermTitle } from '@/content/definitions'
 import { EditableTable } from './EditableTable'
 import { cellApis, type CellApi } from './RichCell'
 import { COLORS, SWATCH } from './colors'
+import { passageFields, type PassageEntry } from './PassageField'
 import {
   applyLinks,
   blockText,
@@ -1250,6 +1251,8 @@ export function RichNotesEditor({
   const [state, setState] = useState<ToolbarState>(EMPTY_STATE)
   const latest = useRef({ onChange, onOpenTables, onDefs })
   latest.current = { onChange, onOpenTables, onDefs }
+  /** Le texte cité, quand la sélection y est : la barre agit alors sur lui. */
+  const [passage, setPassage] = useState<{ entry: PassageEntry; marks: Marks } | null>(null)
   const initialDefs = useRef(defs)
   initialDefs.current = defs
   const initial = useRef(notes)
@@ -1280,7 +1283,39 @@ export function RichNotesEditor({
     if (ctl && (notes !== ctl.lastEmitted || defs !== ctl.lastDefs)) ctl.load(notes, defs)
   }, [notes, defs])
 
-  const { marks } = state
+  // La sélection entre dans le texte cité : la barre passe à lui ; elle revient au rappel quand la sélection y revient.
+  useEffect(() => {
+    let current: PassageEntry | null = null
+    const onSelection = () => {
+      const node = window.getSelection()?.anchorNode
+      let el: Element | null | undefined = node instanceof Element ? node : node?.parentElement
+      let entry: PassageEntry | undefined
+      for (; el && !entry; el = el.parentElement) entry = passageFields.get(el)
+      if (entry) {
+        if (entry !== current) {
+          if (current) current.notify = undefined
+          current = entry
+          const shown = entry
+          entry.notify = () => setPassage({ entry: shown, marks: shown.marks })
+        }
+        setPassage({ entry, marks: entry.marks })
+      } else if (node && rootRef.current?.contains(node)) {
+        if (current) current.notify = undefined
+        current = null
+        setPassage(null)
+      }
+    }
+    document.addEventListener('selectionchange', onSelection)
+    return () => {
+      document.removeEventListener('selectionchange', onSelection)
+      if (current) current.notify = undefined
+    }
+  }, [])
+
+  const marks = passage ? passage.marks : state.marks
+  const inPassage = passage !== null
+  const toggleMark = (key: MarkKey, color?: NoteColor) =>
+    passage ? passage.entry.api.toggleMark(key, color) : controller.current?.toggleMark(key, color)
   const closePanel = () => setPanel(null)
   const openPicker = () => {
     if (marks.link) {
@@ -1311,37 +1346,37 @@ export function RichNotesEditor({
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="flex flex-wrap items-center justify-center gap-1.5 border-b-2 border-line px-4 py-2">
-        <ToolbarButton title="Gras (Ctrl+B)" active={Boolean(marks.strong)} onClick={run((c) => c.toggleMark('strong'))}>
+        <ToolbarButton title="Gras (Ctrl+B)" active={Boolean(marks.strong)} onClick={() => toggleMark('strong')}>
           <strong>G</strong>
         </ToolbarButton>
         <ToolbarButton
           title="Italique : nuance, titre d'œuvre (Ctrl+I)"
           active={Boolean(marks.em)}
-          onClick={run((c) => c.toggleMark('em'))}
+          onClick={() => toggleMark('em')}
         >
           <em>I</em>
         </ToolbarButton>
-        <ToolbarButton title="Souligné (Ctrl+U)" active={Boolean(marks.underline)} onClick={run((c) => c.toggleMark('underline'))}>
+        <ToolbarButton title="Souligné (Ctrl+U)" active={Boolean(marks.underline)} onClick={() => toggleMark('underline')}>
           <span className="underline">S</span>
         </ToolbarButton>
-        <ToolbarButton title="Mot étranger cité (Ctrl+Maj+I)" active={Boolean(marks.form)} onClick={run((c) => c.toggleMark('form'))}>
+        <ToolbarButton title="Mot étranger cité (Ctrl+Maj+I)" active={Boolean(marks.form)} onClick={() => toggleMark('form')}>
           <em>m</em>
         </ToolbarButton>
         <span className="mx-1 h-5 w-px bg-line" />
-        <ToolbarButton title="Règle (ou « - » en tête de ligne)" active={state.rule} onClick={run((c) => c.toggleKind('rule'))}>
+        <ToolbarButton title="Règle (ou « - » en tête de ligne)" active={state.rule} disabled={inPassage} onClick={run((c) => c.toggleKind('rule'))}>
           • Règle
         </ToolbarButton>
-        <ToolbarButton title="Piège (ou « ! » en tête de ligne)" active={state.warning} onClick={run((c) => c.toggleKind('warning'))}>
+        <ToolbarButton title="Piège (ou « ! » en tête de ligne)" active={state.warning} disabled={inPassage} onClick={run((c) => c.toggleKind('warning'))}>
           ⚠ Piège
         </ToolbarButton>
-        <ToolbarButton title="Notion : « Terme : définition » (ou « ? » en tête de ligne)" active={state.notion} onClick={run((c) => c.toggleKind('notion'))}>
+        <ToolbarButton title="Notion : « Terme : définition » (ou « ? » en tête de ligne)" active={state.notion} disabled={inPassage} onClick={run((c) => c.toggleKind('notion'))}>
           ◆ Notion
         </ToolbarButton>
-        <ToolbarButton title="Tableau : deux classifications croisées" active={false} onClick={run((c) => c.insertBlock('table'))}>
+        <ToolbarButton title="Tableau : deux classifications croisées" active={false} disabled={inPassage} onClick={run((c) => c.insertBlock('table'))}>
           ⊞ Tableau
         </ToolbarButton>
         {trackKind === 'vocab' && (
-          <ToolbarButton title="Nouvelle section (===)" active={false} onClick={run((c) => c.insertBlock('section'))}>
+          <ToolbarButton title="Nouvelle section (===)" active={false} disabled={inPassage} onClick={run((c) => c.insertBlock('section'))}>
             === Section
           </ToolbarButton>
         )}
@@ -1349,6 +1384,7 @@ export function RichNotesEditor({
         <ToolbarButton
           title={marks.link ? `Retirer le renvoi vers ${marks.link}` : 'Renvoi vers une entrée du glossaire : sélectionne un mot, puis choisis l’entrée'}
           active={Boolean(marks.link) || panel === 'pick'}
+          disabled={inPassage}
           onClick={openPicker}
         >
           {marks.link ? '🔗 Retirer le renvoi' : '🔗 Renvoi'}
@@ -1356,6 +1392,7 @@ export function RichNotesEditor({
         <ToolbarButton
           title="Citer la définition de l'entrée ([def]) : son texte s'affiche ici et se modifie ici, dans definitions.yaml"
           active={Boolean(marks.def)}
+          disabled={inPassage}
           onClick={run((c) => c.insertDef())}
         >
           [def]
@@ -1364,6 +1401,7 @@ export function RichNotesEditor({
           <ToolbarButton
             title="Lier la première occurrence de chaque notion du glossaire (tu relis avant d’appliquer)"
             active={panel === 'auto'}
+            disabled={inPassage}
             onClick={openAuto}
           >
             ✨ Lier le glossaire
@@ -1376,7 +1414,7 @@ export function RichNotesEditor({
             type="button"
             title={marks.color === color ? `${color} (retirer)` : color}
             onMouseDown={(event) => event.preventDefault()}
-            onClick={run((c) => c.toggleMark('color', color))}
+            onClick={() => toggleMark('color', color)}
             className={`h-6 w-6 shrink-0 rounded-full border-2 border-paper shadow ${SWATCH[color]} ${
               marks.color === color ? 'ring-2 ring-ink ring-offset-2 ring-offset-paper' : ''
             }`}
@@ -1559,11 +1597,14 @@ function AutoLinkPanel({
 function ToolbarButton({
   title,
   active,
+  disabled = false,
   onClick,
   children,
 }: {
   title: string
   active: boolean
+  /** Sans objet là où est la sélection (le texte cité n'a ni règles, ni tableaux, ni renvois). */
+  disabled?: boolean
   onClick: () => void
   children: ReactNode
 }) {
@@ -1572,10 +1613,11 @@ function ToolbarButton({
       type="button"
       title={title}
       aria-pressed={active}
+      disabled={disabled}
       // Garde la sélection dans le rappel : sans cela, le clic la lui retire avant d'agir.
       onMouseDown={(event) => event.preventDefault()}
       onClick={onClick}
-      className={`rounded-lg border-2 px-2.5 py-1.5 text-xs font-bold transition ${
+      className={`rounded-lg border-2 px-2.5 py-1.5 text-xs font-bold transition disabled:opacity-35 ${
         active
           ? 'border-teal bg-teal/15 text-teal-deep'
           : 'border-line bg-paper text-ink-soft hover:border-ink/20 hover:text-ink'

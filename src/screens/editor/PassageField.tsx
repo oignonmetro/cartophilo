@@ -14,6 +14,18 @@ const MARKS = [
 ] as const
 
 /**
+ * Le texte cité en tête du rappel, sans barre à lui : la barre du rappel agit
+ * sur lui tant que la sélection y est (voir `RichNotesEditor`), comme sur une
+ * case de tableau. `notify` lui signale chaque changement de mise en forme.
+ */
+export interface PassageEntry {
+  api: FieldApi
+  marks: Marks
+  notify?: () => void
+}
+export const passageFields = new WeakMap<Element, PassageEntry>()
+
+/**
  * Le texte étudié d'une leçon, tel qu'il se lira dans l'app, et modifiable sur
  * place avec la barre d'outils du rappel : on n'y voit aucun marqueur, une
  * couleur y est un surlignage (voir `content/highlights.ts`), une ligne vide
@@ -25,6 +37,7 @@ export function PassageField({
   onSelect,
   footer,
   fill = false,
+  toolbar = true,
 }: {
   text: string
   onChange: (text: string) => void
@@ -34,14 +47,18 @@ export function PassageField({
   footer?: ReactNode
   /** Occupe la hauteur disponible, le texte défilant entre la barre et le pied. */
   fill?: boolean
+  /** Sa propre barre ; sans elle, c'est la barre du rappel qui agit sur le texte. */
+  toolbar?: boolean
 }) {
   const api = useRef<FieldApi | null>(null)
+  const element = useRef<HTMLDivElement | null>(null)
   const [marks, setMarks] = useState<Marks>({})
   // Les boutons gardent la sélection dans le texte : sans cela, le clic la lui retire avant d'agir.
   const keep = (event: React.MouseEvent) => event.preventDefault()
 
   return (
     <div className={`flex flex-col gap-3 ${fill ? 'min-h-0 flex-1' : ''}`}>
+      {toolbar && (
       <div className="flex flex-wrap items-center gap-1.5" role="toolbar" aria-label="Mise en forme du texte" onMouseDown={keep}>
         {MARKS.map(({ key, label, title }) => (
           <button
@@ -71,15 +88,25 @@ export function PassageField({
           />
         ))}
       </div>
+      )}
 
       <div className={`border-l-4 border-violet/40 pl-4 ${fill ? 'flex min-h-32 flex-1 flex-col overflow-y-auto' : ''}`}>
         <RichField
           markup={text}
           format={passageFormat}
           onChange={onChange}
-          onReady={(el, field) => (api.current = el ? field : null)}
+          onReady={(el, field) => {
+            api.current = el ? field : null
+            if (el) passageFields.set((element.current = el), { api: field, marks: {} })
+            else if (element.current) passageFields.delete(element.current)
+          }}
           onSelect={(state, next) => {
             setMarks(next)
+            const entry = element.current && passageFields.get(element.current)
+            if (entry) {
+              entry.marks = next
+              entry.notify?.()
+            }
             onSelect?.(state)
           }}
           ownHistory
