@@ -1,6 +1,88 @@
+# Entrée du glossaire de Plotin (skill glossaire) : notion, écrite le
+# 2026-12-19 avec la procédure NotebookLM (journal g-ekei). Citations
+# vérifiées sur la GF (traité 1, chap. 8 ; traité 6, chap. 8 ; traité 22,
+# chap. 2 et 13 ; traité 31, chap. 7). L'Intellect, la partie supérieure de
+# l'âme et la conversion ont leurs entrées.
+
 id: g-ekei
 title: Là-bas (`ekei`)
-subtitle: L'Intelligible
 icon: book
 color: teal
-lessons: []
+lessons:
+- id: g-ekei-l1
+  title: Là-bas
+  notes: |-
+    Chez Plotin, {violet}**là-bas**{/violet} ({blue}*ekei*{/blue}) est [def]. Ce n'est {pink}pas un lieu éloigné, un autre monde situé ailleurs{/pink}.
+
+    __**Là-bas désigne l'intelligible, d'où vient tout ce qui est ici et où tout est plus beau.**__ Plotin parle de l'intelligible comme d'un pays, « là-bas », et du sensible comme d'« ici » (*entautha*). Le couple dit d'abord une dépendance : {amber}le sensible est l'image de l'intelligible, qui en est le modèle{/amber} ; donc tout ce qui est ici a là-bas son origine et sa forme vraie : « tout ce qui se trouve ici __vient de là-bas__, mais __là-bas tout est bien plus beau__ » ([[traite31|traité 31]], chap. 7). Et là-bas les choses ne sont pas séparées comme ici : « ici, une partie ne peut venir d'une autre, et chacune n'est rien de plus qu'une partie, alors que là-bas __chaque partie vient de l'ensemble et chaque partie est à la fois partie et ensemble__ » (chap. 4). {coral}« Là-bas » ne nomme pas un endroit, mais le rang du modèle par rapport à ses images{/coral} (voir [[g-intellect|Intellect]] et [[g-eikon|image]]).
+
+    __**Là-bas n'est pas un lieu : l'intelligible est en lui-même, et l'ici et le là ne l'étendent pas.**__ Si là-bas était un lieu, l'intelligible serait quelque part et non ailleurs ; or il n'a ni masse ni grandeur. Car {amber}ce qui n'a pas de grandeur n'occupe pas de place{/amber} : « dire qu'il est partout revient à dire qu'il est dans l'être, de sorte qu'__il est en lui-même__ » ([[traite22|traité 22]], chap. 2). La sensation nous trompe sur ce point, parce qu'elle place l'âme ici ou là ; mais « la raison parle du « ici et là » __sans que l'âme s'étende ici ou vienne là__ » (chap. 13). {coral}« Ici » et « là-bas » sont deux manières d'être, non deux régions : l'intelligible est présent ici même, sans y être localisé{/coral} (voir [[g-parousia|présence]]).
+
+    __**Le chemin vers là-bas n'est pas un voyage : c'est une autre manière de voir.**__ Plotin reprend l'exhortation de Platon, « Fuyons vers notre chère patrie », et la commente : « Notre patrie, c'est le lieu d'où nous sommes venus, et __notre père est là-bas__ » ([[traite1|traité 1]], chap. 8). Mais puisque {amber}là-bas n'est pas un lieu, on n'y va pas en se déplaçant{/amber} : « Ce n'est pas à pied qu'il te faut cheminer », mais, « une fois que tu auras fermé les yeux, __échange cette manière de voir pour une autre__ » (*ibid*.). {coral}La fuite vers là-bas est une conversion du regard, non un changement de place{/coral} (voir [[g-epistrophe|conversion]]).
+
+    __**Quelque chose de l'âme n'a jamais quitté là-bas.**__ Si l'âme était descendue tout entière, le retour serait l'œuvre d'une âme qui a tout perdu de l'intelligible. Plotin soutient au contraire, « contre l'opinion des autres », que « notre âme n'a pas plongé tout entière ici-bas, mais __quelque chose d'elle reste toujours dans l'intelligible__ » ([[traite6|traité 6]], chap. 8). {coral}Revenir là-bas, c'est donc prendre conscience de ce que l'on y est déjà{/coral}, parce que {amber}ce qui de nous pense ne s'en est jamais éloigné{/amber} (voir [[g-partie-superieure|partie supérieure de l'âme]]).
+
+    | Ici | Là-bas |
+    | le sensible, l'image | l'intelligible, le modèle |
+    | ce qui est moins beau | là où tout est plus beau |
+    | ce que place la sensation | ce qui est en lui-même, sans lieu |
+    | l'âme descendue | ce qui de l'âme y reste toujours |
+
+    ! Là-bas n'est pas {pink}un au-delà où l'on irait après la mort{/pink} : on y « va » en changeant de manière de voir, et une part de l'âme y est toujours.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | traité 1, chap. 8 | notre patrie et notre père sont là-bas ; on n'y va pas à pied |
+    | traité 6, chap. 8 | quelque chose de l'âme reste toujours dans l'intelligible |
+    | traité 22, chap. 2 | être partout, c'est être en soi-même |
+    | traité 31, chap. 4 | là-bas, chaque partie est à la fois partie et ensemble |
+    | traité 31, chap. 7 | tout ce qui est ici vient de là-bas, où tout est plus beau |
+
+    **Voir aussi** : [[g-intellect|Intellect]] · [[g-partie-superieure|Partie supérieure de l'âme]] · [[g-epistrophe|Conversion]] · [[g-parousia|Présence]] · [[g-eikon|Image]]
+  tables:
+  - table: ici-la-bas
+    exercises:
+    - {kind: bank, column: Là-bas}
+    - {kind: cell, column: Ici}
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-ekei-l1-q1
+    sentence: "« Là-bas » se dit en grec translittéré ___."
+    answer: ekei
+    alt: []
+  - id: g-ekei-l1-q2
+    sentence: "« Tout ce qui se trouve ici vient de là-bas, mais là-bas tout est bien plus ___ » (traité 31, chap. 7)."
+    answer: beau
+    alt: []
+  - id: g-ekei-l1-q3
+    sentence: "« Dire qu'il est partout revient à dire qu'il est dans l'être, de sorte qu'il est en ___ » (traité 22, chap. 2)."
+    answer: lui-même
+    alt: ["lui meme"]
+  - id: g-ekei-l1-q4
+    sentence: "« La raison parle du « ici et là » sans que l'âme s'___ ici ou vienne là » (traité 22, chap. 13)."
+    answer: étende
+    alt: ["etende"]
+  - id: g-ekei-l1-q5
+    sentence: "« Notre ___, c'est le lieu d'où nous sommes venus, et notre père est là-bas » (traité 1, chap. 8)."
+    answer: patrie
+    alt: []
+  - id: g-ekei-l1-q6
+    sentence: "« Ce n'est pas à ___ qu'il te faut cheminer » (traité 1, chap. 8)."
+    answer: pied
+    alt: []
+  - id: g-ekei-l1-q7
+    sentence: "« Une fois que tu auras fermé les yeux, échange cette manière de ___ pour une autre » (traité 1, chap. 8)."
+    answer: voir
+    alt: []
+  - id: g-ekei-l1-q8
+    sentence: "« Notre âme n'a pas plongé tout entière ici-bas, mais quelque chose d'elle reste toujours dans l'___ » (traité 6, chap. 8)."
+    answer: intelligible
+    alt: []
+  - id: g-ekei-l1-q9
+    sentence: "« Là-bas chaque partie vient de l'ensemble et chaque partie est à la fois partie et ___ » (traité 31, chap. 4)."
+    answer: ensemble
+    alt: []
