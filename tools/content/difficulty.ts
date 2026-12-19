@@ -483,8 +483,11 @@ const isEnglishTitle = (span: string) =>
 // entre parenthèses et en bleu comme tout terme étranger (cours sur Locke) :
 // « état de nature ({blue}*state of nature*{/blue}) ». Cette forme est voulue.
 const PARENTHESIZED_FOREIGN_TERM = /\(\{blue\}\*[^*\n]+\*\{\/blue\}\)/gu
+// Même cours : l'anglais d'un auteur anglophone est toujours en italique, qu'il
+// soit cité entre crochets sous la traduction, ou rappelé par « En anglais : « … » ».
+const QUOTED_ORIGINAL = /\[\*[^*\n]+\*\]|En anglais : « \*[^*\n]+\* »/gu
 const hasEnglishGlossInMarkup = (text: string) =>
-  [...text.replace(PARENTHESIZED_FOREIGN_TERM, '').matchAll(MARKED_SPANS)].some((match) => {
+  [...text.replace(PARENTHESIZED_FOREIGN_TERM, '').replace(QUOTED_ORIGINAL, '').matchAll(MARKED_SPANS)].some((match) => {
     const span = match[1] ?? match[2]
     return ENGLISH_FUNCTION_WORD.test(span) && !isEnglishTitle(span)
   })
