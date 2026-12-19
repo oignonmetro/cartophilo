@@ -1,5 +1,89 @@
+# Entrée du glossaire de Plotin (skill glossaire) : notion, écrite le
+# 2026-12-19 avec la procédure NotebookLM (journal g-poiotes). Citations
+# vérifiées sur la GF (traité 17, chap. 3 ; traité 42, chap. 11 ; traité 44,
+# chap. 8) ; la définition propre de Plotin suit la note 59 du traité 17. La
+# disposition, la réalité et la matière ont leurs entrées.
+
 id: g-poiotes
 title: Qualité (`poiotês`)
 icon: book
 color: teal
-lessons: []
+lessons:
+- id: g-poiotes-l1
+  title: Qualité
+  notes: |-
+    Chez Plotin, la {violet}**qualité**{/violet} ({blue}*poiotês*{/blue}) est [def]. Elle n'est {pink}ni un constituant de la réalité, ni une manière d'être plus stable qu'une autre{/pink}.
+
+    __**La qualité est l'accident : ce qui n'est ni l'acte ni la forme d'une réalité.**__ Le blanc, le chaud, le beau d'une chose sensible font-ils partie de ce qu'elle est ? Plotin répond par un critère : {amber}ce qui constitue une chose ne peut lui être retiré sans qu'elle cesse d'être, ce qui lui arrive le peut{/amber}. Or « lorsqu'une chose possède le trait propre de la réalité, il est évident qu'elle __n'est pas elle-même une qualité__ » ([[traite17|traité 17]], chap. 3). Reste donc à la qualité tout le reste : « Tout ce qui donc est __un accident__, et __non un acte ni une forme de la réalité__ donnant aux choses leur figure, est une qualité » (*ibid*.). C'est, dit la note de la GF, la définition propre de Plotin : {coral}la qualité est ce qui est extérieur à la réalité, non ce qui la fait être{/coral} (voir [[g-ousia|réalité]] et [[g-eidos|forme]]). C'est pourquoi il n'y a pas, à proprement parler, de qualités dans l'intelligible : ce qui distingue là-bas une réalité d'une autre la constitue, si bien qu'« on l'appelle réalité __en y ajoutant ses actes__ » (chap. 1).
+
+    __**Une même chose est forme ou qualité selon qu'elle constitue la réalité ou s'en détache : la chaleur du feu.**__ Le chaud est-il une qualité du feu ? Non, parce que {amber}sans chaleur le feu ne serait plus du feu{/amber} : la chaleur, « par le fait d'être naturellement inhérente au feu, soit __une forme et un acte du feu__ et non pas une de ses qualités » ([[traite17|traité 17]], chap. 3). Mais la même chaleur, dans l'eau chauffée, devient qualité : elle l'est « si elle est __saisie seule en une autre chose__, et si elle n'est plus la forme de la réalité, mais seulement __une trace, une ombre et une image__ » (*ibid*.). {coral}La qualité n'est donc pas une sorte d'être, mais un statut : celui de l'acte d'une réalité quand il passe, affaibli, dans une autre{/coral} (voir [[g-eikon|image]]). C'est ainsi que nous la produisons en pensée : « nous engendrons une qualité, en saisissant comme partie de la réalité __ce qui apparaît à la surface__ de cette partie » (*ibid*.).
+
+    __**La réalité sensible est un ensemble de qualités dans une matière, image de la réalité véritable.**__ Si la qualité n'est pas réalité, de quoi le corps est-il fait ? De qualités et de matière, mais réunies : « Rassemblées toutes ensemble en une matière unique, ces choses __constitueraient une réalité__, mais prises chacune à part, ce ne serait que qualité et quantité » ([[traite44|traité 44]], chap. 8). Le paradoxe tombe parce que {amber}la réalité sensible n'est pas une réalité au sens propre{/amber} : « l'univers sensible lui-même en effet n'est pas une réalité véritable, mais __une image de la réalité véritable__ » (*ibid*.). {coral}Ce qui serait absurde pour une réalité véritable, être fait d'accidents, convient à une image{/coral} (voir [[g-hule|matière]]).
+
+    __**La persistance ne fait pas de différence pour la qualité : état et disposition ne se distinguent pas par la stabilité.**__ {sky}Aristote{/sky} distinguait l'état (*hexis*), durable, de la disposition (*diathesis*), passagère. Plotin refuse d'en faire deux qualités, parce que {amber}durer n'ajoute rien à ce qu'est une chose{/amber} : « Que quelque chose persiste ou non, cela __ne fait pas de différence__ du point de vue de la qualité. Pour procurer une qualité, il suffit d'une disposition de n'importe quelle sorte ; __le fait de persister est une addition qui vient de l'extérieur__ » ([[traite42|traité 42]], chap. 11). {coral}La qualité se juge à ce qu'elle est, non au temps qu'elle dure{/coral} (voir [[g-disposition|disposition]]).
+
+    | Cas | Forme et acte, ou qualité ? | Pourquoi |
+    | la chaleur dans le feu | forme et acte | sans elle, le feu n'est plus du feu |
+    | la chaleur dans l'eau chauffée | qualité | trace et image de l'acte du feu |
+    | le corps | qualités réunies dans une matière | image de la réalité véritable |
+
+    ! La qualité n'est pas {pink}un être de second rang qui existerait à part{/pink} : la même chaleur est forme dans le feu, qualité ailleurs. Ce qui change, c'est sa place, non sa nature.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | traité 17, chap. 3 | la qualité est l'accident, non l'acte ni la forme ; la chaleur du feu |
+    | traité 42, chap. 11 | persister ne fait pas de différence pour la qualité |
+    | traité 44, chap. 8 | la réalité sensible, qualités et matière, image de la réalité véritable |
+
+    **Voir aussi** : [[g-ousia|Réalité]] · [[g-eidos|Forme]] · [[g-hule|Matière]] · [[g-disposition|Disposition]] · [[g-eikon|Image]]
+  tables:
+  - table: cas-forme-et-acte-ou-qualite-pourquoi
+    exercises:
+    - {kind: bank, column: Pourquoi}
+    - {kind: cell, column: Forme et acte, ou qualité ?}
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-poiotes-l1-q1
+    sentence: "La qualité se dit en grec translittéré ___."
+    answer: poiotês
+    alt: ["poiotes"]
+  - id: g-poiotes-l1-q2
+    sentence: "« Tout ce qui donc est un ___, et non un acte ni une forme de la réalité donnant aux choses leur figure, est une qualité » (traité 17, chap. 3)."
+    answer: accident
+    alt: []
+  - id: g-poiotes-l1-q3
+    sentence: "« Lorsqu'une chose possède le trait propre de la ___, il est évident qu'elle n'est pas elle-même une qualité » (traité 17, chap. 3)."
+    answer: réalité
+    alt: ["realite"]
+  - id: g-poiotes-l1-q4
+    sentence: "La chaleur, naturellement inhérente au feu, est « une forme et un ___ du feu et non pas une de ses qualités » (traité 17, chap. 3)."
+    answer: acte
+    alt: []
+  - id: g-poiotes-l1-q5
+    sentence: "La chaleur devient qualité si elle n'est plus la forme de la réalité, « mais seulement une trace, une ombre et une ___ » (traité 17, chap. 3)."
+    answer: image
+    alt: []
+  - id: g-poiotes-l1-q6
+    sentence: "« Nous engendrons une qualité, en saisissant comme partie de la réalité ce qui apparaît à la ___ de cette partie » (traité 17, chap. 3)."
+    answer: surface
+    alt: []
+  - id: g-poiotes-l1-q7
+    sentence: "Qualités et quantité, « rassemblées toutes ensemble en une ___ unique, […] constitueraient une réalité » (traité 44, chap. 8)."
+    answer: matière
+    alt: ["matiere"]
+  - id: g-poiotes-l1-q8
+    sentence: "« Que quelque chose ___ ou non, cela ne fait pas de différence du point de vue de la qualité » (traité 42, chap. 11)."
+    answer: persiste
+    alt: []
+  - id: g-poiotes-l1-q9
+    sentence: "« Le fait de persister est une ___ qui vient de l'extérieur » (traité 42, chap. 11)."
+    answer: addition
+    alt: []
+  - id: g-poiotes-l1-q10
+    sentence: "Plotin refuse le critère d'___ qui distinguait l'état, durable, de la disposition, passagère."
+    answer: Aristote
+    alt: []
