@@ -485,7 +485,7 @@ const isEnglishTitle = (span: string) =>
 const PARENTHESIZED_FOREIGN_TERM = /\(\{blue\}\*[^*\n]+\*\{\/blue\}\)/gu
 // Même cours : l'anglais d'un auteur anglophone est toujours en italique, qu'il
 // soit cité entre crochets sous la traduction, ou rappelé par « En anglais : « … » ».
-const QUOTED_ORIGINAL = /\[\*[^*\n]+\*\]|En anglais : « \*[^*\n]+\* »/gu
+const QUOTED_ORIGINAL = /\[\*[^*\n]+\*\]|En anglais\s:\s«\s\*[^*\n]+\*\s»/gu
 const hasEnglishGlossInMarkup = (text: string) =>
   [...text.replace(PARENTHESIZED_FOREIGN_TERM, '').replace(QUOTED_ORIGINAL, '').matchAll(MARKED_SPANS)].some((match) => {
     const span = match[1] ?? match[2]
@@ -538,7 +538,7 @@ export function philosophyContentRemarks(learning: string, lessons: readonly Phi
 
   const flagEnglish = (where: string, field: string, text: string | undefined) => {
     if (!text) return
-    const found = STRAY_ENGLISH_TERMS.find((term) => new RegExp(`\\b${term}\\b`).test(text))
+    const found = STRAY_ENGLISH_TERMS.find((term) => new RegExp(`\\b${term}\\b`).test(text.replace(QUOTED_ORIGINAL, '')))
     if (found) {
       remarks.push(`${where} : ${field} contient « ${found} », de l'anglais déjà rencontré à tort ici ; traduisez ou supprimez`)
     } else if (hasEnglishGlossInMarkup(text.replace(ENGLISH_TITLE_WITH_YEAR, '').replace(ENGLISH_CITATION_IN_SOURCE, ''))) {
