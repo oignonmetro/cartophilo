@@ -261,6 +261,17 @@ const UNIT_ICONS: Record<string, (props: IconProps) => React.ReactElement> = {
   ),
 }
 
+/** Clé de voûte : une arche dont la pierre centrale tient tout, pour un principe du système. */
+export function KeystoneIcon(props: IconProps) {
+  return (
+    <svg {...svgProps(props)}>
+      <path d="M3 20v-6a9 9 0 0 1 18 0v6" />
+      <path d="M7 20v-6a5 5 0 0 1 10 0v6" />
+      <path d="M10.2 5.2 11 9.1h2l.8-3.9" fill="currentColor" />
+    </svg>
+  )
+}
+
 export function UnitIcon({ name, ...props }: IconProps & { name: string }) {
   const Icon = UNIT_ICONS[name] ?? BookIcon
   return <Icon {...props} />

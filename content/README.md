@@ -366,6 +366,20 @@ ne s'affiche plus. Un grand groupe qui ne réunit qu'une entrée ne se voit pas.
 Dans l'éditeur visuel, le bouton « ⤴ » d'un groupe l'y range ou l'en sort ; le
 grand groupe s'y renomme (✎) ou s'y défait (✕).
 
+### Marquer une unité qui défend un principe
+
+`principle` (facultatif) nomme le principe du système qu'une unité défend,
+le plus souvent une unité de texte qui en est le texte majeur (2026-12-20) :
+
+```yaml
+principle: "procession et conversion"
+```
+
+Une petite clé de voûte s'affiche alors à côté du titre de l'unité, sur sa
+carte, dans l'aperçu de son groupe replié et en tête de son parcours ; le
+principe s'y lit en infobulle. Chez Plotin, ce sont les principes de l'unité
+`id6` (Idées) : `t9c1`, `t7c2`, `t11c1`, `t6c6`, `t10c6`.
+
 ## Publier le squelette d'un niveau avant son contenu
 
 Une piste (`kind: library`) peut avoir `units: []`, aucune unité. L'écran

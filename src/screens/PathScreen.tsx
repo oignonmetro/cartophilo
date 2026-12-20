@@ -6,6 +6,7 @@ import { courseLabel } from '@/content/course'
 import { buildPath, dayKey, displayedStreak, levelFromXp, type LessonNode } from '@/engine/progress'
 import { dueCards } from '@/engine/srs'
 import { EMPTY_CARDS, EMPTY_LESSON_PROGRESS, useProgress } from '@/store/progressStore'
+import { PrincipleMark } from '@/components/PrincipleMark'
 import { BoltIcon, CheckIcon, ChestIcon, FlameIcon, LockIcon, StarIcon, UnitIcon, UNIT_TONES } from '@/components/icons'
 import { Rich } from '@/components/session/RuleNote'
 
@@ -131,6 +132,7 @@ function UnitBanner({ unit, index, nodes }: { unit: Unit; index: number; nodes: 
         </p>
         <h2 className="text-lg leading-tight font-extrabold">
           <Rich text={unit.title} />
+          <PrincipleMark principle={unit.principle} size={18} />
         </h2>
         {unit.subtitle && (
           <p className="text-xs opacity-90">

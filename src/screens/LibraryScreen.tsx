@@ -31,6 +31,7 @@ import { PlanSheet } from '@/components/work/PlanSheet'
 import { NoteBlocks, TONES, Rich } from '@/components/session/RuleNote'
 import { plainInline } from '@/content/notes'
 import { ChevronLeftIcon, ClockIcon, FlameIcon, StarIcon, UnitIcon } from '@/components/icons'
+import { PrincipleMark } from '@/components/PrincipleMark'
 
 /**
  * Sur ordinateur, un groupe ouvert (voir `Fold`) tient lieu de page : le
@@ -66,6 +67,9 @@ function isWide(): boolean {
  * sur place, un groupe ne trouvait pas sa forme dans une grille : carte trop
  * haute à côté des unités, bloc qui quittait sa place, ou ligne pleine largeur.
  */
+/** Un titre d'aperçu de repli, avec le principe que défend l'unité, s'il y a lieu. */
+type PreviewItem = string | { title: string; principle?: string }
+
 function Fold({
   open,
   onToggle,
@@ -82,8 +86,11 @@ function Fold({
   tone: (typeof TRACK_TONES)[string]
   /** Vignette et titre de l'en-tête ; le chevron s'y ajoute. */
   header: React.ReactNode
-  /** Titres de ce que contient le groupe, montrés sur sa carte fermée (ordinateur). */
-  preview?: string[]
+  /**
+   * Titres de ce que contient le groupe, montrés sur sa carte fermée
+   * (ordinateur) ; une unité qui défend un principe y garde sa clé de voûte.
+   */
+  preview?: PreviewItem[]
   children: React.ReactNode
 }) {
   const drill = open && !locked
@@ -126,14 +133,18 @@ function Fold({
         </span>
         {!drill && shown.length > 0 && (
           <span className="hidden w-full flex-col gap-1.5 border-t-2 border-line px-4 py-3 text-sm text-ink-soft lg:flex">
-            {shown.map((title, index) => (
-              <span key={index} className="flex items-center gap-2">
-                <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${tone.bg}`} />
-                <span className="truncate">
-                  <Rich text={title} />
+            {shown.map((item, index) => {
+              const { title, principle } = typeof item === 'string' ? { title: item, principle: undefined } : item
+              return (
+                <span key={index} className="flex items-center gap-2">
+                  <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${tone.bg}`} />
+                  <span className="truncate">
+                    <Rich text={title} />
+                  </span>
+                  <PrincipleMark principle={principle} size={14} className={`-ml-1 shrink-0 ${tone.text}`} />
                 </span>
-              </span>
-            ))}
+              )
+            })}
             {more > 0 && (
               <span className="pl-3.5 font-bold text-ink-faint">
                 et {more} autre{more > 1 ? 's' : ''}
@@ -405,7 +416,7 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
         key={entry.group}
         group={parent ? shortGroupTitle(entry.group, parent.title) : entry.group}
         units={entry.units}
-        preview={entry.units.map((unit) => unit.title)}
+        preview={entry.units.map((unit) => ({ title: unit.title, principle: unit.principle }))}
         tone={tone}
         cards={cards}
         open={openGroups.has(entry.group)}
@@ -869,7 +880,10 @@ function UnitCard({
           {/* `unit.level` (B2.1/B2.2) reste dans les données mais n'est plus
               affiché : c'était une convention maison, pas une échelle
               officielle, et son badge prêtait à confusion avec le CECRL. */}
-          <span className={`leading-tight font-extrabold ${compact ? 'text-sm' : 'text-base'}`}><Rich text={unit.title} /></span>
+          <span className={`leading-tight font-extrabold ${compact ? 'text-sm' : 'text-base'}`}>
+            <Rich text={unit.title} />
+            <PrincipleMark principle={unit.principle} size={compact ? 14 : 16} className={tone.text} />
+          </span>
           {subtitle && (
             <span className="mt-0.5 block text-xs text-ink-soft">
               <Rich text={subtitle} />
@@ -951,7 +965,7 @@ function GroupSection({
   /** Nombre de groupes réunis, pour un grand groupe. */
   groups?: number
   /** Titres de ce que contient le repli (voir `Fold`). */
-  preview: string[]
+  preview: PreviewItem[]
   tone: (typeof TRACK_TONES)[string]
   cards: Record<string, CardState>
   open: boolean

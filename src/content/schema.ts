@@ -567,6 +567,13 @@ export const unitSchema = z.object({
    */
   depth: z.enum(['approfondie', 'normale', 'allegee']).optional(),
   /**
+   * Principe du système que l'unité défend (2026-12-20), par exemple
+   * « procession et conversion » pour une unité de texte qui en est le texte
+   * majeur : une clé de voûte s'affiche alors à côté du titre, le principe en
+   * infobulle (voir `PrincipleMark`).
+   */
+  principle: z.string().min(1).optional(),
+  /**
    * Introduction d'une unité de texte (contexte, grandes idées), facultative :
    * affichée en tête du texte intégral et avant le premier paragraphe.
    */
