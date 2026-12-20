@@ -47,7 +47,7 @@ d'être écartée : c'est une vérification de son repère, non un balayage
 
 **Marx** : skill à part, `glossaire-marx` (`.claude/skills/glossaire-marx/`).
 
-## 1. Les trois sortes d'entrées
+## 1. Les quatre sortes d'entrées
 
 - **Notion** : un terme de l'auteur (Vie, Âme, Conversion). Le rappel la
   définit par sa fonction, donne ses lieux principaux et renvoie aux entrées
@@ -61,6 +61,35 @@ d'être écartée : c'est une vérification de son repère, non un balayage
   dans un tableau, et renvoie à chaque pôle qui a sa propre entrée. C'est
   une entrée à part entière, avec ses cartes, qui portent sur le critère et
   sur ce qui sépare les pôles.
+- **Entrée-thèse** (2026-12-20) : une entrée dont l'objet est une thèse de
+  Plotin établie par plusieurs arguments indépendants (Intelligibles dans
+  l'Intellect ; candidates : Âme non descendue, incorporéité de l'âme, l'Un
+  au-delà de l'être, impassibilité de l'âme). L'utilisateur a jugé
+  exemplaire cette manière de présenter l'argumentation, et a préféré
+  l'inscrire ici plutôt que d'ouvrir une piste « Arguments », qui aurait
+  doublé le glossaire et la piste Idées. Le rappel suit quatre temps :
+  1. **La représentation à écarter**, d'abord : la conception spontanée,
+     intuitive mais trompeuse (penser comme percevoir, un sujet ici, un
+     objet là-bas), dite en rose, et la raison qui la ruine, citée.
+     C'est la première étape, avec son intitulé-thèse comme les autres.
+  2. **Les arguments, une étape chacun**, annoncés dans l'en-tête (« Plotin
+     l'établit par trois arguments ») et nommés par ce qu'ils mobilisent
+     (la vérité, l'acte, la vie). Chacun part d'une exigence ou d'une
+     prémisse que le lecteur accorde (en ambre), montre ce qui suivrait de
+     la thèse adverse, puis conclut. Ils doivent être **indépendants** :
+     deux étapes qui reposent sur la même prémisse sont un seul argument.
+  3. **Le tableau des arguments**, après les étapes : `| Argument | Ce
+     qu'il suppose | Ce qu'il conclut |`, qui fait la synthèse et devient
+     un exercice (banque sur la conclusion, case sur la prémisse).
+  4. **Le piège** qui borne la thèse (ce qu'elle n'implique pas : l'identité
+     du pensant et du pensé n'est pas la simplicité de l'Un), puis les
+     passages clefs.
+  Une thèse trop vaste pour une leçon va dans la piste Idées, sous la même
+  forme. Une explication que l'utilisateur fournit (collée depuis
+  NotebookLM, par exemple) peut servir de dossier : ses citations se
+  recoupent toutes sur la GF, et celles d'une autre traduction se
+  remplacent par la GF ; le journal (`debut`) s'ouvre quand même, et ses
+  réponses notent la source.
 
 Avant d'écrire, lire les titres des entrées existantes et leurs définitions
 (`grep -h "^title:" content/courses/<cours>/units/g-*.yaml`, et
