@@ -1,5 +1,5 @@
 import { plainInline } from './notes'
-import type { TermEntry, Unit } from './schema'
+import type { TermEntry, TextEntry, Unit } from './schema'
 
 /**
  * Les définitions du glossaire (voir `termEntrySchema`) : écrites à part, dans
@@ -78,4 +78,20 @@ export function termsOf(units: readonly Unit[], sources: ReadonlyMap<string, Def
     const { greek, ...rest } = term
     return greek !== undefined && !shared.has(greek) ? { ...rest, greek, order } : { ...rest, order }
   })
+}
+
+/**
+ * Les unités-textes d'une piste dont le titre se termine par « (traité N, chap.
+ * X) » : le titre sans cette mention, et le passage (« Traité N, chap. X »),
+ * rangés dans l'ordre de Plotin (traité chronologique, puis chapitre).
+ */
+export function textsOf(units: readonly Unit[]): TextEntry[] {
+  const found = units.flatMap((unit) => {
+    const match = /^(.*?)\s*\(traité (\d+), chap\. ([\d-]+)\)\s*$/.exec(unit.title)
+    if (!match) return []
+    const [, title, treatise, chapters] = match
+    const rank = Number(treatise) * 1000 + Number(chapters!.split('-')[0])
+    return [{ id: unit.id, title: title!, passage: `Traité ${treatise}, chap. ${chapters}`, rank }]
+  })
+  return found.sort((a, b) => a.rank - b.rank).map(({ rank: _rank, ...entry }, order) => ({ ...entry, order }))
 }

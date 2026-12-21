@@ -269,9 +269,9 @@ const TREATISE_ORDER_KEY = 'cartophilo.treatise-order'
 
 function savedTreatiseOrder(): TreatiseOrder {
   try {
-    return localStorage.getItem(TREATISE_ORDER_KEY) === 'chrono' ? 'chrono' : 'porphyry'
+    return localStorage.getItem(TREATISE_ORDER_KEY) === 'porphyry' ? 'porphyry' : 'chrono'
   } catch {
-    return 'porphyry'
+    return 'chrono'
   }
 }
 
@@ -620,6 +620,18 @@ export function LibraryScreen({ course }: { course: LibraryCourse }) {
             label="Réviser le glossaire"
             unit="notions maîtrisées"
             onClick={() => navigate('/glossaire-revision')}
+          />
+        )}
+
+        {/* Le repérage des unités-textes : chaque titre à son passage. */}
+        {track.texts && track.texts.length > 0 && (
+          <TreatiseTrainButton
+            acquired={acquiredCount(track.texts, treatiseProgress ?? {})}
+            total={track.texts.length}
+            tone={tone}
+            label="Se repérer dans les textes"
+            unit="textes maîtrisés"
+            onClick={() => navigate('/textes-reperage')}
           />
         )}
 
@@ -1063,8 +1075,8 @@ function TreatiseIndexView({
       >
         {(
           [
-            ['porphyry', 'Ennéades'],
             ['chrono', 'Ordre chronologique'],
+            ['porphyry', 'Ennéades'],
           ] as const
         ).map(([value, label]) => (
           <button

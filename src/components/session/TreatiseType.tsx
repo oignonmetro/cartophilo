@@ -18,6 +18,7 @@ import { useSessionSounds } from './useSessionSounds'
 function questionOf(exercise: TreatiseTypeExercise, reveal: boolean, revealed: boolean, language: string): string {
   const { to } = exercise
   if (reveal) return revealed ? 'Notez-vous' : 'Révélez la réponse'
+  if (exercise.domain === 'texts') return 'Dans quel traité, quel chapitre, se trouve ce texte ?'
   if (exercise.domain === 'terms') return to === 'number' ? `Quel est le terme ${language} de cette notion ?` : 'Quelle notion est ainsi définie ?'
   return to === 'number' ? 'Quelle est la numérotation de ce traité ?' : 'Quel est le titre de ce traité ?'
 }
@@ -41,7 +42,8 @@ export function TreatiseType({
   const terms = exercise.domain === 'terms'
   const language = termLanguage(useCourse().course.id)
   // En italique : le titre d'un traité, le terme grec d'une notion.
-  const italic = terms ? 'number' : 'title'
+  const texts = exercise.domain === 'texts'
+  const italic = texts ? null : terms ? 'number' : 'title'
   const isDesktop = useIsDesktop()
   const device = isDesktop ? 'desktop' : 'mobile'
   const mode = useProgress((state) => state.gapModes[device])
@@ -145,7 +147,7 @@ export function TreatiseType({
           spellCheck={false}
           lang="fr"
           placeholder={
-            terms ? (to === 'number' ? language === 'grec' ? 'Le terme grec, translittéré…' : `Le terme ${language}…` : 'La notion…') : to === 'number' ? 'Rang [Ennéade, place]' : 'Le titre du traité…'
+            texts ? 'Traité, chapitre…' : terms ? (to === 'number' ? language === 'grec' ? 'Le terme grec, translittéré…' : `Le terme ${language}…` : 'La notion…') : to === 'number' ? 'Rang [Ennéade, place]' : 'Le titre du traité…'
           }
           aria-label="Votre réponse"
           className={`w-full rounded-2xl border-2 bg-paper px-4 py-4 text-lg font-bold outline-none disabled:opacity-70 ${

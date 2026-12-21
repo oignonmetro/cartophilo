@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isNumberingCorrect, isTermCorrect, isTitleCorrect, parseNumbering } from './treatiseAnswers'
+import { isNumberingCorrect, isPassageCorrect, isTermCorrect, isTitleCorrect, parseNumbering } from './treatiseAnswers'
 
 describe('numérotation tapée', () => {
   it('lit le rang, l’Ennéade et la place', () => {
@@ -69,5 +69,16 @@ describe('isTermCorrect', () => {
     expect(isTermCorrect('Un', 'une')).toBe(false)
     expect(isTermCorrect('hulê', 'hylè')).toBe(true)
     expect(isTermCorrect('hulê', 'hulo')).toBe(false)
+  })
+})
+
+describe('passage tapé d’un texte', () => {
+  it('compare les nombres, dans l’ordre', () => {
+    for (const typed of ['Traité 53, chap. 7-8', '53, 7-8', 'traité 53 chapitres 7 à 8', '53 7 8']) {
+      expect(isPassageCorrect('Traité 53, chap. 7-8', typed)).toBe(true)
+    }
+    expect(isPassageCorrect('Traité 53, chap. 7-8', 'Traité 53, chap. 7')).toBe(false)
+    expect(isPassageCorrect('Traité 53, chap. 7-8', 'Traité 7, chap. 53-8')).toBe(false)
+    expect(isPassageCorrect('Traité 53, chap. 7-8', 'je ne sais pas')).toBe(false)
   })
 })

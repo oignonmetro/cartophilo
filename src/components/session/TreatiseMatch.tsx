@@ -27,14 +27,18 @@ export function TreatiseMatch({
   exercise: TreatiseMatchExercise
   onDone: (result: { missedIds: string[] }) => void
 }) {
-  // En italique : le titre d'un traité, le terme grec d'une notion.
-  const italic = exercise.domain === 'terms' ? 'number' : 'title'
+  // En italique : le titre d'un traité, le terme grec d'une notion, rien pour un texte.
+  const italic = exercise.domain === 'terms' ? 'number' : exercise.domain === 'texts' ? null : 'title'
   const language = termLanguage(useCourse().course.id)
   return (
     <PairBoard
       seed={exercise.id}
       pairs={exercise.pairs}
-      prompt={(exercise.domain === 'terms' && termPrompt(language)[exercise.link]) || MATCH_PROMPT[exercise.link]}
+      prompt={
+        exercise.domain === 'texts'
+          ? 'Associez chaque texte à son passage'
+          : (exercise.domain === 'terms' && termPrompt(language)[exercise.link]) || MATCH_PROMPT[exercise.link]
+      }
       italicSides={[exercise.columns[0] === italic, exercise.columns[1] === italic]}
       onDone={onDone}
     />

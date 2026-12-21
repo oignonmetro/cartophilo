@@ -40,6 +40,7 @@ export default function App() {
             <Route path="/fiches/:unitId" element={<NotesReaderScreen />} />
             <Route path="/reperage" element={<TreatiseTrainRoute />} />
             <Route path="/glossaire-revision" element={<TreatiseTrainRoute domain="terms" />} />
+            <Route path="/textes-reperage" element={<TreatiseTrainRoute domain="texts" />} />
             <Route path="/revision" element={<ReviewRoute />} />
             <Route path="/etape/:unitId/:stepId" element={<StepRoute />} />
             <Route path="/profil" element={<ProfileScreen />} />

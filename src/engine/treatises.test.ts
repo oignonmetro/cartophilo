@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import type { TermEntry, TreatiseEntry } from '@/content/schema'
+import type { TermEntry, TextEntry, TreatiseEntry } from '@/content/schema'
 import type { Exercise } from './exercises'
 import {
   ACTIVE_COUNT,
@@ -387,6 +387,55 @@ describe('un exercice pour chaque étape', () => {
     expect(activeTreatises(ENTRIES, progress).map((entry) => entry.id)).toEqual(active.map((entry) => entry.id))
     const finished: TreatiseProgress = { ...progress, [active[0]!.id]: done(active[0]!) }
     expect(activeTreatises(ENTRIES, finished).map((entry) => entry.id)).not.toContain(active[0]!.id)
+  })
+})
+
+describe('l’ordre d’arrivée des traités', () => {
+  it('suit l’ordre chronologique de rédaction, non celui de Porphyre', () => {
+    const plain = ENTRIES.map(({ highlight: _highlight, priority: _priority, ...entry }) => entry)
+    const order = learningOrder(plain)
+    expect(order.map((entry) => entry.chrono)).toEqual(plain.map((entry) => entry.chrono).sort((a, b) => a - b))
+  })
+})
+
+describe('le repérage des unités-textes', () => {
+  const TEXTS: TextEntry[] = Array.from({ length: 8 }, (_, index) => ({
+    id: `t${index + 1}c1`,
+    title: `Texte ${index}`,
+    passage: `Traité ${index + 1}, chap. 1`,
+    order: index,
+  }))
+
+  it('ne travaille que le lien du titre au passage', () => {
+    expect(linksOf(TEXTS[0]!)).toEqual(['title-number'])
+  })
+
+  it('fait arriver les textes dans l’ordre chronologique de Plotin', () => {
+    expect(learningOrder([...TEXTS].reverse()).map((text) => text.id)).toEqual(TEXTS.map((text) => text.id))
+  })
+
+  it('forme des exercices du domaine des textes, au passage chronologique', () => {
+    const formed = treatiseGhosts().map((ghost) => materializeTreatise(ghost, TEXTS, {}, 11))
+    for (const exercise of formed) {
+      expect('domain' in exercise && exercise.domain).toBe('texts')
+      if (exercise.kind === 'treatise-match') {
+        for (const pair of exercise.pairs) {
+          const text = TEXTS.find((each) => each.id === pair.id)!
+          expect([pair.left, pair.right]).toContain(text.passage)
+        }
+      }
+      if (exercise.kind === 'treatise-choice') {
+        const text = TEXTS.find((each) => each.id === exercise.entryId)!
+        expect([text.title, text.passage]).toContain(exercise.answer)
+        expect(exercise.options).toContain(exercise.answer)
+      }
+      if (exercise.kind === 'treatise-type') {
+        const text = TEXTS.find((each) => each.id === exercise.entryId)!
+        expect(exercise.prompt).toBe(text.title)
+        expect(exercise.answer).toBe(text.passage)
+        expect(exercise.given).toBeUndefined()
+      }
+    }
   })
 })
 

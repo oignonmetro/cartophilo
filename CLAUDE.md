@@ -87,6 +87,15 @@ l'épreuve :
     traité ; `traite1` à `traite54`, d'après les notices de l'édition GF).
     Pour écrire ou refondre le cours d'un traité, utiliser la skill
     `cours-traite` (`.claude/skills/cours-traite/`), modèle : `traite7`.
+  - **Repérage des textes** (2026-12-21) : un bouton rond de l'onglet Textes de
+    Plotin (`/textes-reperage`, `TreatiseTrainRoute domain="texts"`) fait
+    associer chaque titre d'unité-texte à son passage (« Traité 53, chap.
+    7-8 »), sur le modèle du repérage des traités : association, QCM, écrit.
+    Les entrées (`texts` de la piste) se lisent dans le titre des unités
+    (« … (traité N, chap. X) », `textsOf`) : garder cette forme. **L'ordre
+    chronologique est toujours privilégié** (ordre d'arrivée des traités,
+    passages des textes, onglet des traités ouvert sur lui) ; l'ordre de
+    Porphyre (les Ennéades) ne vient qu'en dernier type d'exercice.
   - **Textes** : une unité par texte étudié, qui fait savoir le citer
     (paragraphe par paragraphe, cartes-citation puis cartes-explication).
     Format et consignes dans `content/textes.md` ; pour en créer une,

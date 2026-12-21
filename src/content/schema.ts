@@ -391,6 +391,26 @@ export const termEntrySchema = z.object({
 export type TermEntry = z.infer<typeof termEntrySchema>
 
 /**
+ * Une unité-texte réduite à ce qui s'apprend pour se repérer : son titre et son
+ * passage (« Traité 53, chap. 7-8 », en numérotation chronologique). Lue dans
+ * le titre de l'unité (« … (traité 53, chap. 7-8) »), compilée, jamais écrite
+ * à la main ; elle nourrit le grand exercice de repérage des textes
+ * (voir `engine/treatises.ts`).
+ */
+export const textEntrySchema = z.object({
+  /** L'identifiant de l'unité-texte (`t53c7`). */
+  id: slug,
+  /** Le titre de l'unité, sans la mention du passage : « Le « nous » et le vivant ». */
+  title: z.string().min(1),
+  /** « Traité 53, chap. 7-8 » : le rang chronologique du traité, puis le ou les chapitres. */
+  passage: z.string().min(1),
+  /** Rang dans l'ordre de Plotin : traité chronologique, puis chapitre. */
+  order: z.number().int().min(0),
+})
+
+export type TextEntry = z.infer<typeof textEntrySchema>
+
+/**
  * Ce qui relie une partie d'une œuvre à la précédente (voir `workNodeSchema`,
  * champ `rel`), ou deux parties éloignées (voir `workLinkSchema`). Liste
  * fermée : c'est ce qui permet de dessiner le plan d'une œuvre toujours avec
@@ -639,6 +659,8 @@ export const trackSchema = z.object({
   entries: z.array(treatiseEntrySchema).optional(),
   /** Les notions d'un glossaire qui ont leur définition (voir `termEntrySchema`) ; compilé, jamais écrit à la main. */
   terms: z.array(termEntrySchema).optional(),
+  /** Les unités-textes dont le titre dit le passage (voir `textEntrySchema`) ; compilé, jamais écrit à la main. */
+  texts: z.array(textEntrySchema).optional(),
   /**
    * Liste de sujets à consulter (voir `subjectGroupSchema`), lue dans le
    * fichier que nomme la piste dans `course.yaml` : les `units` de la piste

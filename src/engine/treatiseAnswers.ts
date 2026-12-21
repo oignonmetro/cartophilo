@@ -19,6 +19,17 @@ export function parseNumbering(text: string): { chrono: number; ennead: number; 
   return { chrono: Number(chrono.token), ennead: ROMAN[tokens[roman]!]!, place: Number(place.token) }
 }
 
+/**
+ * Le passage d'un texte (« Traité 53, chap. 7-8 ») : les mêmes nombres, dans le
+ * même ordre. « 53, 7-8 », « traité 53 chapitres 7 à 8 » valent la réponse.
+ */
+export function isPassageCorrect(expected: string, typed: string): boolean {
+  const numbers = (text: string) => text.match(/\d+/g)?.map(Number) ?? []
+  const a = numbers(expected)
+  const b = numbers(typed)
+  return a.length > 0 && a.length === b.length && a.every((value, index) => value === b[index])
+}
+
 export function isNumberingCorrect(expected: string, typed: string): boolean {
   const a = parseNumbering(expected)
   const b = parseNumbering(typed)
@@ -108,8 +119,9 @@ export function isTreatiseAnswerCorrect(
   to: 'number' | 'title' | string,
   expected: string,
   typed: string,
-  domain: 'treatises' | 'terms' = 'treatises',
+  domain: 'treatises' | 'terms' | 'texts' = 'treatises',
 ): boolean {
   if (domain === 'terms') return isTermCorrect(expected, typed)
+  if (domain === 'texts') return isPassageCorrect(expected, typed)
   return to === 'number' ? isNumberingCorrect(expected, typed) : isTitleCorrect(expected, typed)
 }

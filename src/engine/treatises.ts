@@ -1,4 +1,4 @@
-import type { TermEntry, TreatiseEntry } from '@/content/schema'
+import type { TermEntry, TextEntry, TreatiseEntry } from '@/content/schema'
 import type {
   Exercise,
   TreatiseChoiceExercise,
@@ -45,13 +45,25 @@ import { createRng, sample, seedFrom, shuffle, type Rng } from './rng'
  * s'y dit, comme un traité, de trois façons (sa notion, qui tient lieu de
  * titre et de pivot ; son terme grec, à la place de la numérotation ; sa
  * définition, à la place d'une thèse). Voir `TermEntry` et `isTerm`.
+ *
+ * Il sert aussi au repérage des unités-textes : un texte s'y dit de deux
+ * façons seulement (son titre, qui tient lieu de pivot, et son passage,
+ * « Traité 53, chap. 7-8 », en numérotation chronologique, à la place de la
+ * numérotation). Voir `TextEntry` et `isText`.
+ *
+ * L'ordre chronologique de Plotin est toujours celui qu'on privilégie ; l'ordre
+ * de Porphyre (les Ennéades) ne vient qu'après, en dernier type d'exercice.
  */
 
 /** Ce que le moteur fait travailler : des traités, ou des notions du glossaire. */
-export type DrillEntry = TreatiseEntry | TermEntry
+export type DrillEntry = TreatiseEntry | TermEntry | TextEntry
 
 export function isTerm(entry: DrillEntry): entry is TermEntry {
   return 'definition' in entry
+}
+
+export function isText(entry: DrillEntry): entry is TextEntry {
+  return 'passage' in entry
 }
 
 /** Nombre de traités en cours d'apprentissage : ni plus, ni moins (tant qu'il en reste à apprendre). */
@@ -110,17 +122,20 @@ export function numberingOf(entry: TreatiseEntry): string {
   return `${entry.chrono} [${ENNEAD_NUMERALS[entry.ennead - 1]}, ${entry.numberInEnnead}]`
 }
 
-/** Ce qui tient lieu de numérotation : « 53 [I, 1] » pour un traité, le terme grec pour une notion. */
+/** Ce qui tient lieu de numérotation : « 53 [I, 1] » pour un traité, le terme grec pour une notion, le passage pour un texte. */
 function numberOf(entry: DrillEntry): string {
+  if (isText(entry)) return entry.passage
   return isTerm(entry) ? entry.greek! : numberingOf(entry)
 }
 
-/** Les thèses d'une entrée : celles d'un traité, ou la définition d'une notion. */
+/** Les thèses d'une entrée : celles d'un traité, ou la définition d'une notion ; un texte n'en a pas. */
 function thesesOf(entry: DrillEntry): readonly string[] | undefined {
+  if (isText(entry)) return undefined
   return isTerm(entry) ? [entry.definition] : entry.theses
 }
 
 function hasColumn(entry: DrillEntry, column: TreatiseColumn): boolean {
+  if (isText(entry)) return column === 'title' || column === 'number'
   if (isTerm(entry)) return column === 'number' ? Boolean(entry.greek) : column !== 'example'
   if (column === 'thesis') return Boolean(entry.theses && entry.theses.length > 0)
   if (column === 'example') return Boolean(entry.examples && entry.examples.length > 0)
@@ -138,7 +153,7 @@ function valueIn(entry: DrillEntry, column: TreatiseColumn, rank = 0): string {
 /** Les thèses ou les exemples qu'un lien fait travailler, un à un ; rien pour la numérotation. */
 function rankedOf(entry: DrillEntry, link: TreatiseLink): readonly string[] {
   if (link === 'title-thesis') return thesesOf(entry) ?? []
-  if (link === 'title-example') return isTerm(entry) ? [] : (entry.examples ?? [])
+  if (link === 'title-example') return isTerm(entry) || isText(entry) ? [] : (entry.examples ?? [])
   return []
 }
 
@@ -223,18 +238,20 @@ export function stageOf(entry: DrillEntry, record: TreatiseRecord | undefined): 
 /**
  * Ordre d'arrivée des traités : d'abord ceux qui ont un rang (`priority`, dans
  * l'ordre de ce rang), puis les autres traités en gras (`highlight`), puis le
- * reste ; chaque groupe, hors rang, dans l'ordre de Porphyre.
+ * reste ; chaque groupe, hors rang, dans l'ordre chronologique de rédaction
+ * (celui de Porphyre n'est plus qu'un ordre de consultation).
  */
 export function learningOrder<T extends DrillEntry>(entries: readonly T[]): T[] {
-  // Les notions arrivent dans l'ordre du glossaire.
-  if (entries.some(isTerm)) return entries.slice().sort((a, b) => (a as TermEntry).order - (b as TermEntry).order)
+  // Les notions arrivent dans l'ordre du glossaire, les textes dans l'ordre chronologique de Plotin.
+  if (entries.some((entry) => isTerm(entry) || isText(entry))) {
+    return entries.slice().sort((a, b) => (a as TermEntry | TextEntry).order - (b as TermEntry | TextEntry).order)
+  }
   return treatiseOrder(entries as readonly TreatiseEntry[]) as T[]
 }
 
 function treatiseOrder(entries: readonly TreatiseEntry[]): TreatiseEntry[] {
-  const byPorphyry = (a: TreatiseEntry, b: TreatiseEntry) =>
-    a.ennead - b.ennead || a.numberInEnnead - b.numberInEnnead
-  const sorted = entries.slice().sort(byPorphyry)
+  const byChrono = (a: TreatiseEntry, b: TreatiseEntry) => a.chrono - b.chrono
+  const sorted = entries.slice().sort(byChrono)
   const ranked = sorted.filter((entry) => entry.priority !== undefined).sort((a, b) => a.priority! - b.priority!)
   const rest = sorted.filter((entry) => entry.priority === undefined)
   return [...ranked, ...rest.filter((entry) => entry.highlight), ...rest.filter((entry) => !entry.highlight)]
@@ -312,8 +329,9 @@ function weightedPick<T>(items: readonly T[], weight: (item: T) => number, rng: 
 
 /** Distance entre deux traités : les confusions se font entre voisins (même Ennéade, rangs proches). */
 function distance(a: DrillEntry, b: DrillEntry): number {
-  // Deux notions n'ont pas de voisinage qu'on puisse calculer : leurres au hasard.
-  if (isTerm(a) || isTerm(b)) return 0
+  // Deux textes sont voisins s'ils se suivent chez Plotin ; deux notions n'ont pas de voisinage qu'on puisse calculer : leurres au hasard.
+  if (isText(a) && isText(b)) return Math.abs(a.order - b.order)
+  if (isTerm(a) || isTerm(b) || isText(a) || isText(b)) return 0
   return Math.abs(a.chrono - b.chrono) + (a.ennead === b.ennead ? 0 : 6) + Math.abs(a.numberInEnnead - b.numberInEnnead)
 }
 
@@ -522,7 +540,7 @@ function formType(
     entryId: target.id,
     prompt: valueIn(target, from, rank),
     // Le terme grec donnerait la notion : on ne le montre pas avec une définition.
-    ...(isTerm(target) ? {} : { given: numberingOf(target) }),
+    ...(isTerm(target) || isText(target) ? {} : { given: numberingOf(target) }),
     answer: target.title,
     ...rankField(link, rank),
     session,
@@ -562,7 +580,9 @@ export function materializeTreatise(
   seed: number,
 ): Exercise {
   const formed = formTreatise(ghost, entries, progress, seed)
-  return entries.some(isTerm) && 'link' in formed ? { ...formed, domain: 'terms' } : formed
+  if (!('link' in formed)) return formed
+  if (entries.some(isTerm)) return { ...formed, domain: 'terms' }
+  return entries.some(isText) ? { ...formed, domain: 'texts' } : formed
 }
 
 function formTreatise(

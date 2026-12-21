@@ -50,6 +50,7 @@ import {
   definitionText,
   expandDefinitions,
   termsOf,
+  textsOf,
   type DefinitionSource,
 } from '../../src/content/definitions.ts'
 import {
@@ -461,6 +462,10 @@ function withDefinitions(course: Course, dir: string): Course {
       ...course,
       tracks: course.tracks.map((track) => {
         const units = track.units.map(expandUnit)
+        if (track.id === 'textes') {
+          const texts = textsOf(units.filter((unit) => unit.status !== 'archived'))
+          return { ...track, units, ...(texts.length ? { texts } : {}) }
+        }
         if (!ALPHABETICAL_TRACKS.has(track.id)) return { ...track, units }
         for (const unit of units) {
           if (unit.lessons.length > 0 && unit.status !== 'archived' && !definitions.has(unit.id)) {

@@ -491,9 +491,11 @@ export type TreatiseLink = 'title-number' | 'title-thesis' | 'title-example'
 /**
  * Ce que l'exercice fait travailler : des traités (par défaut), ou les notions
  * du glossaire (`terms`), où la notion tient lieu de titre, le terme grec de
- * numérotation et la définition de thèse. Seules les consignes changent.
+ * numérotation et la définition de thèse ; ou les unités-textes (`texts`), où le
+ * titre de l'unité est le pivot et son passage (« Traité 53, chap. 7-8 ») la
+ * numérotation. Seules les consignes changent.
  */
-export type DrillDomain = 'treatises' | 'terms'
+export type DrillDomain = 'treatises' | 'terms' | 'texts'
 
 export interface TreatiseMatchExercise {
   kind: 'treatise-match'

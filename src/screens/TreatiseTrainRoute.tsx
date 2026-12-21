@@ -17,6 +17,8 @@ import { SessionResult } from './SessionResult'
  *
  * Avec `domain="terms"`, c'est le grand exercice de révision du glossaire :
  * le même moteur, sur les notions qui ont leur définition (`track.terms`).
+ * Avec `domain="texts"`, c'est le repérage des unités-textes : chaque titre à
+ * son passage (`track.texts`).
  */
 export function TreatiseTrainRoute({ domain = 'treatises' }: { domain?: DrillDomain }) {
   const navigate = useNavigate()
@@ -28,6 +30,7 @@ export function TreatiseTrainRoute({ domain = 'treatises' }: { domain?: DrillDom
   const entries: readonly DrillEntry[] = useMemo(() => {
     if (course.layout !== 'library') return []
     if (domain === 'terms') return course.tracks.find((track) => track.terms && track.terms.length > 0)?.terms ?? []
+    if (domain === 'texts') return course.tracks.find((track) => track.texts && track.texts.length > 0)?.texts ?? []
     return course.tracks.find((track) => track.entries && track.entries.length > 0)?.entries ?? []
   }, [course, domain])
 
@@ -72,7 +75,7 @@ export function TreatiseTrainRoute({ domain = 'treatises' }: { domain?: DrillDom
       materialize={materialize}
       onQuit={back}
       onFinish={(outcome) =>
-        setFinished({ outcome, ...finishStep(course.id, domain === 'terms' ? 'glossaire:revision' : 'traites:reperage', outcome) })
+        setFinished({ outcome, ...finishStep(course.id, domain === 'terms' ? 'glossaire:revision' : domain === 'texts' ? 'textes:reperage' : 'traites:reperage', outcome) })
       }
     />
   )

@@ -10,7 +10,8 @@ import { useSessionHaptics } from './useSessionHaptics'
 import { useSessionSounds } from './useSessionSounds'
 
 /** La consigne d'un QCM, d'après ce qu'on donne (`from`) et ce qu'on cherche (`to`). */
-function questionOf(from: TreatiseColumn, to: TreatiseColumn, terms: boolean, language: string): string {
+function questionOf(from: TreatiseColumn, to: TreatiseColumn, terms: boolean, language: string, texts = false): string {
+  if (texts) return to === 'number' ? 'Dans quel traité, quel chapitre, se trouve ce texte ?' : 'Quel texte se trouve à ce passage ?'
   if (terms) {
     if (to === 'number') return `Quel est le terme ${language} de cette notion ?`
     if (to === 'thesis') return 'Quelle est la définition de cette notion ?'
@@ -39,7 +40,8 @@ export function TreatiseChoice({
   const terms = exercise.domain === 'terms'
   const language = termLanguage(useCourse().course.id)
   // En italique : le titre d'un traité, le terme grec d'une notion.
-  const italic: TreatiseColumn = terms ? 'number' : 'title'
+  const texts = exercise.domain === 'texts'
+  const italic: TreatiseColumn | null = texts ? null : terms ? 'number' : 'title'
   const [picked, setPicked] = useState<string | null>(null)
   const sounds = useSessionSounds()
   const haptics = useSessionHaptics()
@@ -67,7 +69,7 @@ export function TreatiseChoice({
   return (
     <div className="flex flex-1 flex-col gap-6">
       <p className="text-center text-sm font-bold uppercase tracking-wide text-ink-faint">
-        {questionOf(from, to, terms, language)}
+        {questionOf(from, to, terms, language, texts)}
       </p>
 
       <div className="card-3d px-4 py-4 text-center">

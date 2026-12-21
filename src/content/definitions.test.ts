@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Unit } from './schema'
-import { definitionRefs, expandDefinitions, splitTermTitle, termsOf } from './definitions'
+import { definitionRefs, expandDefinitions, splitTermTitle, termsOf, textsOf } from './definitions'
 
 const unit = (id: string, title: string) => ({ id, title, lessons: [] }) as unknown as Unit
 
@@ -34,5 +34,21 @@ describe('les définitions du glossaire', () => {
     expect(terms.map((term) => term.id)).toEqual(['g-un', 'g-unite', 'g-vie'])
     expect(terms[0]).toEqual({ id: 'g-un', title: 'Un', definition: 'le premier principe', order: 0 })
     expect(terms[2]).toEqual({ id: 'g-vie', title: 'Vie', greek: 'zôê', definition: "l'activité des âmes", order: 2 })
+  })
+})
+
+describe('les unités-textes', () => {
+  it('lit le passage dans le titre, et les range dans l’ordre de Plotin', () => {
+    const units = [
+      unit('t53c7', 'Le « nous » et le vivant (traité 53, chap. 7-8)'),
+      unit('t6c1', 'S’éveiller à soi-même (traité 6, chap. 1)'),
+      unit('t6c5', 'La libre inclinaison (traité 6, chap. 5)'),
+      unit('autre', 'Sans passage'),
+    ]
+    expect(textsOf(units)).toEqual([
+      { id: 't6c1', title: 'S’éveiller à soi-même', passage: 'Traité 6, chap. 1', order: 0 },
+      { id: 't6c5', title: 'La libre inclinaison', passage: 'Traité 6, chap. 5', order: 1 },
+      { id: 't53c7', title: 'Le « nous » et le vivant', passage: 'Traité 53, chap. 7-8', order: 2 },
+    ])
   })
 })
