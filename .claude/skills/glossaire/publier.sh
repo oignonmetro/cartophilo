@@ -14,6 +14,6 @@ npm run -s content:check 2>&1 | grep -q "Contenu valide" || { echo "content:chec
 git add "$f" "$@"
 git commit -q -m "$msg (version $((v+1)))
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 git push -q
 git log --oneline -1
