@@ -1,9 +1,14 @@
 # Unité de texte (voir content/textes.md) : Rousseau, Du contrat social (1762),
 # livre II, chapitre 7, « Du Législateur », en entier. Texte de l'édition GF
-# Flammarion (éd. Bruno Bernardi, 2001, revue 2012) ; appels de note et notes
-# de Rousseau retirés. Notes 94 à 105 de Bernardi à exploiter au remplissage.
-# Niveau normal. Découpage seul (écrit le 2026-12-22) : rappels et cartes à
-# écrire.
+# Flammarion (éd. Bruno Bernardi, 2001, revue 2012), appels de note et notes de
+# Rousseau retirés, italiques de l'édition de 1762 remis au §6. Sans commentaire
+# fourni : unité écrite sur une analyse préalable, appuyée sur les notes 94 à
+# 105 de Bernardi. Citations vérifiées : Platon (trad. dir. Brisson), Machiavel
+# (Discours, I, 9, trad. Périès, Wikisource ; I, 11, trad. Barincou, citée par
+# Bernardi), Montesquieu, Émile I et II, Essai sur l'origine des langues,
+# Considérations sur le gouvernement de Pologne, Constant, Bastiat (Wikisource,
+# graphie modernisée), Lettre à d'Alembert (citée par Bernardi).
+# Niveau normal.
 
 id: "rousseau-legislateur"
 title: "Rousseau : du législateur (1762)"
@@ -13,147 +18,1139 @@ color: "red"
 group: "Rousseau : liberté et démocratie"
 depth: "normale"
 lessons:
+- id: "rousseau-legislateur-i1"
+  title: "Le chapitre, sa place et son plan"
+  notes: |-
+    **Le texte est le chapitre 7 du livre II du** {sky}*Contrat social*{/sky} **(1762), {teal}« Du Législateur »{/teal} : il cherche {coral}qui peut donner des lois à un peuple{/coral} sans lui prendre le droit de les faire.**
+
+    **Le chapitre répond à une difficulté que II, 6 a fait naître.** La loi y est l'acte de tout le peuple sur tout le peuple ; mais {teal}« de lui-même{/teal} le peuple veut toujours le bien, mais de lui-même {teal}il ne le voit pas toujours »{/teal}. Il faut donc {amber}quelqu'un qui propose{/amber} ce que le peuple seul peut décider. Bernardi rappelle qu'avant d'être votée, une loi doit être proposée, et que c'est là tout le rôle du Législateur (note 63).
+
+    **Il fait passer le livre d'un versant à l'autre.** Les chapitres 1 à 6 disent {amber}ce que le droit exige{/amber} : la souveraineté, puis la loi. Les chapitres 8 à 10 diront {amber}quel peuple est capable de lois{/amber}, selon son âge, son territoire, sa richesse. Entre les deux, le Législateur relie le principe à un peuple réel. Sa dernière question, la religion, sera reprise en IV, 8, dont le premier brouillon est écrit au dos de ce chapitre (Bernardi, note 275).
+
+    **Le plan.** **Les §1 à §3 mesurent la tâche**, qui dépasse l'homme ; **les §4 à §8 retirent tout pouvoir** à celui qui l'accomplit ; **les §9 à §12 cherchent l'autorité** qui lui reste, celle du ciel.
+
+    | Lieu | Ce qui s'y joue |
+    | §1 | Pour trouver les meilleures lois, il faudrait une **intelligence supérieure**, qui connaisse nos passions sans les éprouver : il faudrait des Dieux. |
+    | §2 | Le Législateur est donc plus rare qu'un grand Prince : il **invente** la machine que l'autre fait marcher. |
+    | §3 | C'est qu'il doit changer la **nature humaine** : faire d'un individu qui se suffit la partie d'un tout dont il reçoit sa vie. |
+    | §4 | Une tâche si haute ne donne pourtant aucun **pouvoir** : qui commande aux lois ne doit pas commander aux hommes. |
+    | §5-6 | L'histoire le confirme : Lycurgue **abdique** avant de donner des lois, et les Décemvirs eux-mêmes soumettent les leurs au peuple. |
+    | §7 | La raison en est le pacte : seule la volonté générale oblige, et seul le **suffrage** du peuple la fait connaître. |
+    | §8 | Le Législateur réunit ainsi deux choses incompatibles : une entreprise surhumaine et une autorité **nulle**. |
+    | §9 | Il ne peut pas non plus raisonner avec le peuple, qui ne comprendra les bonnes lois qu'une fois formé par elles : il lui faut **persuader** sans convaincre. |
+    | §10 | De là le recours au **ciel** : les pères des nations prêtent aux Dieux leur propre sagesse. |
+    | §11 | Mais les faux miracles ne durent pas : la preuve d'une mission est la **grande âme** du Législateur. |
+    | §12 | La religion n'est donc pas le but de la politique : à l'origine des nations, elle en est l'**instrument**. |
+
+    ! Le Législateur n'est pas {red}le pouvoir législatif{/red}, qui reste au peuple : il est {green}celui qui conçoit et rédige les lois{/green}.
+  passage:
+    label: "Introduction"
+  tables:
+  - table: "lieu-ce-qui-s-y-joue"
+    exercises:
+    - {kind: order, column: "Lieu"}
+    - {kind: cell, column: "Lieu"}
+  points:
+  - id: "rousseau-legislateur-i1-e1"
+    sentence: "Le chapitre II, 7 répond à la **difficulté** laissée par II, 6 : le peuple est l'auteur des lois, __mais il ne ___ pas toujours le bien qu'il veut.__"
+    answer: "voit"
+    alt: []
+  - id: "rousseau-legislateur-i1-x1"
+    sentence: "Avant d'être votée, une loi doit être ___ : __tel est le rôle du **Législateur**__ dans le livre II du *Contrat social*."
+    answer: "proposée"
+    alt: []
+  - id: "rousseau-legislateur-i1-x2"
+    sentence: "II, 7 relie les deux versants du livre II : ce que le **droit** exige (II, 1 à 6) __et le ___ qui peut recevoir des lois (II, 8 à 10).__"
+    answer: "peuple"
+    alt: []
+- id: "rousseau-legislateur-i2"
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **Le texte se demande {amber}de quelle autorité un homme peut donner des lois à un peuple qui doit en rester l'auteur{/amber}.**
+
+    L'opinion commune répond par {red}le pouvoir{/red} : on donne des lois parce qu'on règne. L'histoire semble lui donner raison, puisque les fondateurs y passent pour des rois et des conquérants. Mais des lois reçues d'un maître ne seraient plus celles du peuple. {pink}Laisser le peuple seul{/pink} ne vaut pas mieux : une multitude qui n'a pas encore vécu sous des lois ne sait pas lesquelles lui conviennent.
+
+    {coral}**Le Législateur conçoit les lois et ne les impose pas : il a le génie sans le droit, et, faute de pouvoir contraindre ou démontrer, il place sa sagesse dans la bouche des Dieux pour que le peuple y consente.**{/coral}
+
+    __Dès lors, comment un homme sans aucun pouvoir peut-il transformer un peuple entier, et celui-ci reste-t-il libre quand on l'entraîne sans le convaincre ?__
+
+    | Difficulté | Où elle se trouve | Réponse du texte |
+    | Quel homme peut connaître les passions sans en être le jouet ? | §1-2 | Aucun en toute rigueur : le Législateur est un génie extraordinaire, plus rare qu'un grand Prince. |
+    | Des individus qui se suffisent peuvent-ils former un peuple ? | §3 | Il faut leur ôter leurs forces propres et leur en donner qu'ils ne puissent employer que tous ensemble. |
+    | Celui qui fait tout ne va-t-il pas devenir le maître ? | §4-7 | Non : il n'est ni souverain ni magistrat, et le peuple vote. |
+    | Comment un peuple encore sans lois comprendrait-il les bonnes lois ? | §9 | Il ne le peut pas : l'effet devrait devenir la cause. |
+    | Le recours aux Dieux n'est-il qu'une imposture ? | §10-11 | Un prestige ne fonde rien de durable : la sagesse seule fait durer. |
+
+    ! La question n'est pas {red}qui doit gouverner{/red} (ce sera le livre III) : elle est {green}qui peut instituer un peuple{/green}, avant tout gouvernement.
+  passage:
+    label: "Introduction"
+  points:
+  - id: "rousseau-legislateur-i2-e1"
+    sentence: "Le **Législateur** de Rousseau __a le génie sans le ___ :__ il conçoit les lois, le peuple seul les fait."
+    answer: "droit"
+    alt: ["pouvoir"]
+  - id: "rousseau-legislateur-i2-x1"
+    sentence: "II, 7 ne demande pas __qui doit ___ (livre III),__ mais **qui peut instituer un peuple**."
+    answer: "gouverner"
+    alt: []
 - id: "rousseau-legislateur-p1"
   title: "Il faudrait des Dieux"
-  notes: ""
+  notes: |-
+    **Rousseau mesure la tâche avant de chercher l'homme : {coral}pour découvrir les meilleures lois, il faudrait un être qui connaisse les hommes sans être l'un d'eux{/coral}.**
+
+    **Cette ouverture fixe l'exigence qui commande tout le chapitre.** Elle vient en premier parce que la suite n'aurait pas de difficulté si la tâche était ordinaire : c'est la démesure posée ici qui rendra paradoxal, au §8, un Législateur sans autorité. Et le mot final, les Dieux, prépare de loin la solution des §10 et §11.
+
+    **L'être qu'il décrit est une hypothèse**, comme l'indiquent le conditionnel « il faudrait » et les subjonctifs qui en dépendent (« vît », « éprouvât », « connût »). Rousseau n'annonce pas {red}qu'un tel homme existe{/red} : il dresse {green}la liste de ce qu'il faudrait réunir{/green}.
+
+    **Chaque membre de la phrase joint deux qualités qui s'excluent chez un homme**, et écarte ainsi une cause de mauvaises lois :
+    - voir {amber}toutes les passions{/amber} sans en éprouver aucune : qui ignore les passions fait des lois inapplicables, qui les subit fait des lois à son profit ;
+    - n'avoir {amber}aucun rapport avec notre nature{/amber} et la connaître à fond : nous ne connaissons d'ordinaire les hommes que parce que nous en sommes ;
+    - être heureux {amber}sans nous{/amber} et vouloir pourtant notre bonheur : celui qui a besoin de nous nous sert pour se servir.
+
+    **La dernière qualité est la patience**, car une bonne législation se juge longtemps après son auteur : il doit {teal}« travailler{/teal} dans un siècle et {teal}jouir dans un autre »{/teal}. Une note de Rousseau l'illustre par {yellow}Sparte{/yellow}, heureuse sous les lois de Lycurgue bien avant que la Grèce parle d'elle : {teal}« Un peuple{/teal} ne devient célèbre {teal}que quand sa législation commence à décliner »{/teal}.
+
+    **Aucun homme ne réunit ces traits**, d'où la conclusion : {teal}« Il faudrait des Dieux{/teal} pour donner {teal}des lois aux hommes »{/teal}. L'opposition des deux noms dit la distance requise : pour régler les hommes sans partialité, il faudrait n'en être pas un.
+
+    ! La phrase ne dit pas que {red}les lois viennent des Dieux{/red} : elle dit que {green}la tâche demanderait plus qu'un homme{/green}. Aux §10 et §11, ce sont des hommes qui feront parler les Dieux.
   passage:
     label: "§1"
     part: "Un génie au-dessus des hommes"
     text: "Pour découvrir les meilleures règles de société qui conviennent aux Nations, il faudrait une intelligence supérieure, qui vît toutes les passions des hommes et qui n'en éprouvât aucune, qui n'eût aucun rapport avec notre nature et qui la connût à fond, dont le bonheur fût indépendant de nous et qui pourtant voulût bien s'occuper du nôtre ; enfin qui, dans le progrès des temps se ménageant une gloire éloignée, pût travailler dans un siècle et jouir dans un autre. Il faudrait des Dieux pour donner des lois aux hommes."
-  points: []
+  points:
+  - id: "rousseau-legislateur-p1-c1"
+    sentence: "« Il faudrait ___ pour donner des lois aux hommes. »"
+    answer: "des Dieux"
+    alt: []
+  - id: "rousseau-legislateur-p1-c2"
+    sentence: "« ___. »"
+    answer: "Il faudrait des Dieux pour donner des lois aux hommes"
+    alt: []
+  - id: "rousseau-legislateur-p1-c3"
+    sentence: "« il faudrait ___, qui vît toutes les passions des hommes et qui n'en éprouvât aucune »"
+    answer: "une intelligence supérieure"
+    alt: []
+  - id: "rousseau-legislateur-p1-c4"
+    sentence: "« il faudrait une intelligence supérieure, qui ___ et qui ___ »"
+    answer: "vît toutes les passions des hommes ; n'en éprouvât aucune"
+    alt: []
+  - id: "rousseau-legislateur-p1-e1"
+    sentence: "L'ouverture de II, 7 mesure la **tâche** du Législateur : c'est sa démesure __qui rendra paradoxal, au §8, un Législateur sans ___.__"
+    answer: "autorité"
+    alt: ["pouvoir"]
+  - id: "rousseau-legislateur-p1-x1"
+    sentence: "Le Législateur devrait __voir les passions sans les ___ :__ s'il les subissait, il ferait des **lois à son profit**."
+    answer: "éprouver"
+    alt: []
+  - id: "rousseau-legislateur-p1-x2"
+    sentence: "Le Législateur devrait « travailler dans un siècle et jouir dans un autre » : il lui faut la ___, __car une législation se juge longtemps après son auteur.__"
+    answer: "patience"
+    alt: []
+  - id: "rousseau-legislateur-p1-x3"
+    sentence: "*Du contrat social*, II, 7, note de Rousseau : « Un peuple ne devient célèbre __que quand sa législation commence à ___ »__."
+    answer: "décliner"
+    alt: []
 - id: "rousseau-legislateur-p2"
   title: "Le Prince et le Législateur"
-  notes: ""
+  notes: |-
+    **Rousseau compare le Législateur au meilleur des rois et le place au-dessus : {coral}le Prince suit un modèle que le Législateur invente{/coral}.**
+
+    **Cette comparaison donne une place à l'être du §1.** On pourrait le confondre avec {red}le roi idéal{/red} ; Rousseau l'en sépare, ce qui prépare le §4 : puisque inventer et faire marcher sont deux métiers, le Législateur pourra n'être pas un chef.
+
+    **Le raisonnement de Caligula et celui de Platon ont la même forme** : celui qui commande doit être d'une nature supérieure à ceux qu'il commande. I, 2 l'avait exposé : comme le pâtre est supérieur au troupeau, les chefs le seraient aux peuples, et Caligula en concluait {teal}« que les rois{/teal} étaient {teal}des Dieux{/teal}, ou que {teal}les peuples{/teal} étaient {teal}des bêtes »{/teal}.
+
+    **Leur usage est opposé**, et c'est ce que marquent les deux mots « fait » et « droit » :
+    - {red}Caligula{/red} raisonne {amber}quant au fait{/amber} : je règne, donc je suis d'une nature supérieure ;
+    - {green}Platon{/green} raisonne {amber}quant au droit{/amber} : pour mériter de régner, il faudrait être supérieur. Le « livre du règne » est le *Politique*, qui cherche {violet}l'homme royal{/violet} et avoue ne pas le trouver (Bernardi, note 96).
+
+    **La question « que sera-ce d'un grand Législateur ? » raisonne du moins au plus.** Si le grand Prince est déjà rare, lui qui n'a qu'à suivre un modèle, celui qui doit proposer ce modèle l'est bien davantage.
+
+    ? Législateur : celui qui conçoit les lois fondamentales par lesquelles une multitude devient un peuple ; {coral}il les propose, il ne les vote ni ne les applique{/coral}.
+
+    **L'image de la machine fixe ce partage** : le Législateur est {yellow}le mécanicien{/yellow} qui invente, le Prince {yellow}l'ouvrier{/yellow} qui monte et fait marcher. L'ouvrier peut être habile ou maladroit, il ne change pas le plan.
+
+    **Montesquieu dit la même priorité dans le temps** (*Considérations sur les causes de la grandeur des Romains*, chap. I). À la naissance d'une société, rien n'a encore formé les chefs, il faut donc qu'ils soient grands par eux-mêmes ; ensuite, {teal}« c'est{/teal} ensuite {teal}l'institution qui forme les chefs{/teal} des républiques ».
+
+    ! L'image du mécanicien ne fait pas du peuple {red}une machine{/red} : elle dit seulement {green}l'écart entre inventer et exécuter{/green}. Bernardi avertit de ne pas la surinterpréter : le modèle du §3 est plutôt chimique (note 97).
   passage:
     label: "§2"
     part: "Un génie au-dessus des hommes"
     text: "Le même raisonnement que faisait Caligula quant au fait, Platon le faisait quant au droit pour définir l'homme civil ou royal qu'il cherche dans son livre du règne ; mais s'il est vrai qu'un grand Prince est un homme rare, que sera-ce d'un grand Législateur ? Le premier n'a qu'à suivre le modèle que l'autre doit proposer. Celui-ci est le mécanicien qui invente la machine, celui-là n'est que l'ouvrier qui la monte et la fait marcher. Dans la naissance des sociétés, dit Montesquieu, ce sont les chefs des républiques qui font l'institution, et c'est ensuite l'institution qui forme les chefs des républiques."
-  points: []
+  points:
+  - id: "rousseau-legislateur-p2-c1"
+    sentence: "« Celui-ci est le mécanicien qui ___, celui-là n'est que l'ouvrier qui la monte et la fait marcher. »"
+    answer: "invente la machine"
+    alt: []
+  - id: "rousseau-legislateur-p2-c2"
+    sentence: "« Celui-ci est ___, celui-là n'est que ___. »"
+    answer: "le mécanicien qui invente la machine ; l'ouvrier qui la monte et la fait marcher"
+    alt: []
+  - id: "rousseau-legislateur-p2-c3"
+    sentence: "« Le premier n'a qu'à ___ que l'autre doit ___. »"
+    answer: "suivre le modèle ; proposer"
+    alt: []
+  - id: "rousseau-legislateur-p2-e1"
+    sentence: "En séparant le **Prince** du **Législateur**, le §2 de II, 7 prépare le §4 : __celui qui invente les lois pourra n'être pas un ___.__"
+    answer: "chef"
+    alt: []
+  - id: "rousseau-legislateur-p2-x1"
+    sentence: "**Caligula** et **Platon** font le même raisonnement sur le chef de nature supérieure : l'un quant au fait, __l'autre quant au ___.__"
+    answer: "droit"
+    alt: []
+  - id: "rousseau-legislateur-p2-x2"
+    sentence: "*Du contrat social*, I, 2 : Caligula concluait « que les rois étaient des Dieux, __ou que les peuples étaient des ___ »__."
+    answer: "bêtes"
+    alt: []
+  - id: "rousseau-legislateur-p2-x3"
+    sentence: "Le « livre du règne » où Platon cherche l'**homme royal** (II, 7, §2) __est le *___*.__"
+    answer: "Politique"
+    alt: []
+  - id: "rousseau-legislateur-p2-x4"
+    sentence: "Rousseau cite **Montesquieu** : à la naissance des sociétés, les chefs font les lois et les mœurs ; __« c'est ensuite l'___ qui forme les chefs des républiques »__."
+    answer: "institution"
+    alt: []
 - id: "rousseau-legislateur-p3"
   title: "Changer la nature humaine"
-  notes: ""
+  notes: |-
+    **Rousseau dit pourquoi la tâche dépasse l'homme : {coral}instituer un peuple, c'est transformer ceux qui le composent{/coral}.**
+
+    **Ce paragraphe donne la raison des deux premiers.** Écrire de bons règlements ne demanderait qu'un savant ; s'il faut un génie, c'est que les lois doivent refaire les hommes qu'elles règlent. Le §9 en tirera la seconde difficulté : ces hommes devraient être changés avant de pouvoir comprendre les lois qui les changent.
+
+    **Le verbe « ose » et la formule « se sentir en état » marquent l'audace**, et « pour ainsi dire » la tempère : le Législateur ne crée pas une autre espèce, il fait passer l'homme d'un mode d'existence à un autre.
+
+    ? Instituer un peuple : non le gouverner ni le conquérir, mais {coral}faire d'une multitude d'individus un corps{/coral}, par des lois et des mœurs.
+
+    **La transformation part d'un individu complet.** Par nature, il est {teal}« un tout{/teal} parfait et {teal}solitaire »{/teal} : « parfait » veut dire achevé, qui n'a besoin de personne, non pas moralement bon. {yellow}L'homme de l'état de nature{/yellow} se nourrit, s'abrite et se défend seul.
+
+    **Elle en fait une partie**, qui reçoit du tout {teal}« sa vie{/teal} et {teal}son être »{/teal}. Le pacte le disait déjà, puisque nous y recevons chaque membre {teal}« comme partie{/teal} indivisible {teal}du tout »{/teal} (I, 6) ; mais il le posait en droit, et le Législateur doit le rendre réel.
+
+    **Le changement se dit en deux couples :**
+
+    | Avant, par la nature | Après, par l'institution |
+    | un tout parfait et solitaire | la partie d'un plus grand tout |
+    | une existence physique | une existence morale |
+    | une existence indépendante | une existence partielle |
+
+    « Moral » s'oppose ici à « physique » : c'est l'existence du {violet}citoyen{/violet}, faite de droits et de devoirs, et non plus seulement d'un corps.
+
+    ? Dénaturation : le passage de l'existence absolue de l'homme naturel à l'existence relative du citoyen, par laquelle {coral}chacun se sent partie d'un tout{/coral}.
+
+    **La perte est aussi un gain**, car il s'agit {teal}« d'altérer{/teal} la constitution de l'homme {teal}pour la renforcer »{/teal}. *Émile*, I, reprend l'idée en changeant à peine les mots : {teal}« Les bonnes institutions sociales{/teal} sont celles qui savent {teal}le mieux dénaturer l'homme »{/teal}.
+
+    ! Dénaturer n'est pas {red}corrompre{/red} : la société mal faite déprave l'homme ; l'institution légitime {green}le change en citoyen{/green}, comme le passage à l'état civil lui donne la moralité (I, 8).
   passage:
     label: "§3"
     part: "Un génie au-dessus des hommes"
     text: "Celui qui ose entreprendre d'instituer un peuple doit se sentir en état de changer, pour ainsi dire, la nature humaine ; de transformer chaque individu, qui par lui-même est un tout parfait et solitaire, en partie d'un plus grand tout dont cet individu reçoive en quelque sorte sa vie et son être ; d'altérer la constitution de l'homme pour la renforcer ; de substituer une existence partielle et morale à l'existence physique et indépendante que nous avons tous reçue de la nature."
-  points: []
+  tables:
+  - table: "avant-par-la-nature-apres-par-l-institution"
+    exercises:
+    - {kind: bank, column: "Après, par l'institution"}
+  points:
+  - id: "rousseau-legislateur-p3-c1"
+    sentence: "« Celui qui ose entreprendre d'___ doit se sentir en état de changer, pour ainsi dire, la nature humaine »"
+    answer: "instituer un peuple"
+    alt: []
+  - id: "rousseau-legislateur-p3-c2"
+    sentence: "« Celui qui ose entreprendre d'instituer un peuple doit se sentir en état de ___ »"
+    answer: "changer, pour ainsi dire, la nature humaine"
+    alt: []
+  - id: "rousseau-legislateur-p3-c3"
+    sentence: "« transformer chaque individu, qui par lui-même est ___, en partie d'un plus grand tout »"
+    answer: "un tout parfait et solitaire"
+    alt: []
+  - id: "rousseau-legislateur-p3-c4"
+    sentence: "« transformer chaque individu, qui par lui-même est ___, ___ »"
+    answer: "un tout parfait et solitaire ; en partie d'un plus grand tout"
+    alt: []
+  - id: "rousseau-legislateur-p3-c5"
+    sentence: "« d'___ la constitution de l'homme pour la ___ »"
+    answer: "altérer ; renforcer"
+    alt: []
+  - id: "rousseau-legislateur-p3-c6"
+    sentence: "« de substituer une existence ___ à l'existence ___ que nous avons tous reçue de la nature »"
+    answer: "partielle et morale ; physique et indépendante"
+    alt: []
+  - id: "rousseau-legislateur-p3-e1"
+    sentence: "Le §3 de II, 7 donne la raison des deux premiers : il faut un génie, et non un savant, __parce que les lois doivent ___ les hommes qu'elles règlent.__"
+    answer: "transformer"
+    alt: ["changer", "refaire"]
+  - id: "rousseau-legislateur-p3-x1"
+    sentence: "L'individu naturel est « un tout **parfait** » (II, 7) : le mot ne veut pas dire bon, __mais ___, qui n'a besoin de personne.__"
+    answer: "achevé"
+    alt: ["complet"]
+  - id: "rousseau-legislateur-p3-x2"
+    sentence: "L'existence « **morale** » que donne l'institution (II, 7) __s'oppose à l'existence ___ :__ c'est celle du citoyen, faite de droits et de devoirs."
+    answer: "physique"
+    alt: []
+  - id: "rousseau-legislateur-p3-x3"
+    sentence: "*Émile*, I : « Les bonnes institutions sociales sont celles __qui savent le mieux ___ l'homme »__."
+    answer: "dénaturer"
+    alt: []
 - id: "rousseau-legislateur-p3b"
   title: "Des forces étrangères à la place des siennes"
-  notes: ""
+  notes: |-
+    **Rousseau traduit ce changement en termes de forces : {coral}le citoyen perd celles qu'il employait seul et en reçoit qu'il ne peut employer qu'avec les autres{/coral}.**
+
+    **Cette reformulation donne la mesure du succès.** Le début du paragraphe disait ce qu'il faut changer ; la fin, à partir d'« en un mot », dit à quoi l'on reconnaît que c'est fait. Elle achève ainsi le premier mouvement, en fixant la perfection que le Législateur vise, avant que le §4 ne demande de quel droit il agit.
+
+    **L'opposition porte sur « propres » et « étrangères ».** Les {violet}forces propres{/violet} sont celles du corps, que chacun exerce sans personne. Les forces {violet}étrangères{/violet} viennent du tout : {yellow}être protégé par la loi{/yellow}, {yellow}défendu par ses concitoyens{/yellow}. On ne peut en faire usage {teal}« sans le secours{/teal} d'{teal}autrui »{/teal}, et c'est là leur vertu : elles attachent celui qui les reçoit.
+
+    **La progression « plus » répété trois fois énonce une loi de compensation.** Chaque force naturelle conservée permettrait de se passer des autres, donc de s'en séparer ; les forces naturelles une fois {teal}« mortes{/teal} et {teal}anéanties »{/teal}, il ne reste plus rien par quoi le citoyen puisse faire bande à part. Pour cette raison, l'institution est d'autant plus {amber}solide{/amber} que la dépendance est complète.
+
+    **La perfection a deux conditions, jointes par « et » :**
+    - {amber}chaque citoyen{/amber} n'est rien et ne peut rien {teal}« que par{/teal} tous {teal}les autres »{/teal} ;
+    - {amber}le tout{/amber} acquiert une force {teal}« égale ou supérieure{/teal} à la somme {teal}des forces naturelles »{/teal}.
+
+    La seconde empêche de lire la première comme une simple perte. Si le tout était plus faible que la somme, chacun aurait donné sans rien recevoir ; c'est parce que le tout rend au moins autant que l'échange est juste.
+
+    **Bernardi y reconnaît un modèle chimique plutôt que mécanique** (notes 97 et 98) : dans un mélange qui prend, les composants perdent leurs propriétés et le composé en a de nouvelles. {yellow}Un tas{/yellow} n'est que la somme de ses parties, {yellow}un corps composé{/yellow} est autre chose qu'elles.
+
+    ! {teal}« Chaque Citoyen{/teal} n'est {teal}rien »{/teal} ne veut pas dire {red}qu'il ne compte pour rien{/red} : il n'est rien {green}sans les autres{/green}, et chaque autre n'est rien sans lui. II, 4 maintient d'ailleurs une vie privée hors de ce que l'État peut exiger.
   passage:
     label: "§3"
     part: "Un génie au-dessus des hommes"
     text: "Il faut, en un mot, qu'il ôte à l'homme ses forces propres pour lui en donner qui lui soient étrangères et dont il ne puisse faire usage sans le secours d'autrui. Plus ces forces naturelles sont mortes et anéanties, plus les acquises sont grandes et durables, plus aussi l'institution est solide et parfaite : En sorte que si chaque Citoyen n'est rien, ne peut rien, que par tous les autres, et que la force acquise par le tout soit égale ou supérieure à la somme des forces naturelles de tous les individus, on peut dire que la législation est au plus haut point de perfection qu'elle puisse atteindre."
-  points: []
+  points:
+  - id: "rousseau-legislateur-p3b-c1"
+    sentence: "« qu'il ôte à l'homme ___ pour lui en donner qui lui soient étrangères et dont il ne puisse faire usage sans le secours d'autrui »"
+    answer: "ses forces propres"
+    alt: []
+  - id: "rousseau-legislateur-p3b-c2"
+    sentence: "« qu'il ôte à l'homme ses forces propres pour lui en donner qui lui soient ___ et dont il ne puisse faire usage ___ »"
+    answer: "étrangères ; sans le secours d'autrui"
+    alt: []
+  - id: "rousseau-legislateur-p3b-c3"
+    sentence: "« si chaque Citoyen n'est rien, ne peut rien, ___ »"
+    answer: "que par tous les autres"
+    alt: []
+  - id: "rousseau-legislateur-p3b-e1"
+    sentence: "La fin du §3 de II, 7 donne la **mesure du succès** de l'institution : __elle est d'autant plus solide que les forces ___ sont mortes.__"
+    answer: "naturelles"
+    alt: ["propres"]
+  - id: "rousseau-legislateur-p3b-x1"
+    sentence: "Les forces que reçoit le citoyen sont « **étrangères** » : __il ne peut en user qu'avec les ___, et c'est ce qui l'attache à eux.__"
+    answer: "autres"
+    alt: []
+  - id: "rousseau-legislateur-p3b-x2"
+    sentence: "La législation est parfaite si le citoyen ne peut rien que par les autres, __et si la force du **tout** est au moins égale à la ___ des forces naturelles.__"
+    answer: "somme"
+    alt: []
+  - id: "rousseau-legislateur-p3b-x3"
+    sentence: "Selon Bernardi, le §3 de II, 7 pense l'association politique sur un modèle ___, __où le composé a d'autres propriétés que ses composants.__"
+    answer: "chimique"
+    alt: []
 - id: "rousseau-legislateur-p4"
   title: "Ni magistrature, ni souveraineté"
-  notes: ""
+  notes: |-
+    **Rousseau sépare le Législateur de tous les pouvoirs de l'État : {coral}son emploi n'est ni celui du souverain, ni celui du magistrat{/coral}.**
+
+    **Le texte se retourne ici.** Trois paragraphes ont élevé le Législateur au-dessus des hommes ; on attend qu'un tel génie {red}commande{/red}. Rousseau bloque cette conséquence dès qu'elle devient tentante, et tout le deuxième mouvement (§4 à §8) sert à l'établir.
+
+    **« Extraordinaire » se prend au sens propre : hors de l'ordre.** Le Législateur l'est à deux titres, que la phrase distingue. Il l'est {teal}« par son génie »{/teal}, ce que les §1 à §3 ont montré ; il ne l'est pas moins {teal}« par son emploi »{/teal}, ce qui reste à prouver. Le premier titre dit une supériorité, le second {amber}une place hors de l'État{/amber}.
+
+    ? Souveraineté : le pouvoir de faire la loi, qui n'appartient qu'{coral}au peuple en corps{/coral}.
+
+    ? Magistrature : la charge d'{coral}appliquer la loi aux cas particuliers{/coral}, confiée au gouvernement.
+
+    **Les deux négations épuisent les pouvoirs publics.** II, 6 n'a laissé que deux sortes d'actes : la loi, qui est générale et vient du souverain, et le décret, particulier, qui est un acte de magistrature. Dire que l'emploi n'est ni l'un ni l'autre revient à dire {coral}qu'il n'est pas un pouvoir{/coral}.
+
+    **Chaque confusion détruirait un principe du livre** (Bernardi, note 99) :
+
+    | Si le Législateur était | Il ruinerait |
+    | souverain | la souveraineté du peuple |
+    | magistrat | la distinction du souverain et du gouvernement |
+
+    ! « Homme extraordinaire dans l'État » ne désigne pas {red}le chef d'exception à qui l'on remet tout{/red} : l'exception tient ici à {green}l'absence de pouvoir{/green}.
   passage:
     label: "§4"
     part: "Une fonction hors de la constitution"
     text: "Le Législateur est à tous égards un homme extraordinaire dans l'État. S'il doit l'être par son génie, il ne l'est pas moins par son emploi. Ce n'est point magistrature, ce n'est point souveraineté."
-  points: []
+  tables:
+  - table: "si-le-legislateur-etait-il-ruinerait"
+    exercises:
+    - {kind: bank, column: "Il ruinerait"}
+  points:
+  - id: "rousseau-legislateur-p4-c1"
+    sentence: "« Le Législateur est à tous égards ___ dans l'État. »"
+    answer: "un homme extraordinaire"
+    alt: []
+  - id: "rousseau-legislateur-p4-c2"
+    sentence: "« S'il doit l'être ___, il ne l'est pas moins ___. »"
+    answer: "par son génie ; par son emploi"
+    alt: []
+  - id: "rousseau-legislateur-p4-c3"
+    sentence: "« Ce n'est point ___, ce n'est point ___. »"
+    answer: "magistrature ; souveraineté"
+    alt: []
+  - id: "rousseau-legislateur-p4-e1"
+    sentence: "Le §4 de II, 7 **retourne** le texte : le Législateur vient d'être élevé au-dessus des hommes, __et Rousseau lui refuse tout ___.__"
+    answer: "pouvoir"
+    alt: ["commandement"]
+  - id: "rousseau-legislateur-p4-x1"
+    sentence: "Le Législateur est « **extraordinaire** » au sens propre : __son emploi est hors de l'___.__"
+    answer: "ordre"
+    alt: ["État"]
+  - id: "rousseau-legislateur-p4-x2"
+    sentence: "Si le Législateur était **souverain**, il ruinerait __la souveraineté du ___.__"
+    answer: "peuple"
+    alt: []
+  - id: "rousseau-legislateur-p4-x3"
+    sentence: "Si le Législateur était **magistrat**, il ruinerait __la distinction du souverain et du ___.__"
+    answer: "gouvernement"
+    alt: []
 - id: "rousseau-legislateur-p4b"
   title: "Commander aux lois ou commander aux hommes"
-  notes: ""
+  notes: |-
+    **Rousseau donne la raison de cette exclusion : {coral}celui qui fait les lois et commande aux hommes plierait les lois à ses passions{/coral}.**
+
+    **Cette phrase transforme un constat en règle.** Le début du paragraphe refusait au Législateur les pouvoirs existants ; il fallait montrer que ce refus n'est pas arbitraire. Les exemples des §5 et §6 viendront ensuite confirmer une règle déjà fondée.
+
+    **Le jeu sur « constitue » et « constitution » dit la place exacte du Législateur** : son emploi {teal}« constitue la république{/teal} » et {teal}« n'entre point dans sa constitution{/teal} ». Il la fait exister, il n'en est pas un organe, comme {yellow}l'architecte{/yellow} n'est pas une pièce de la maison. On comprend alors qu'il soit nommé une fonction {amber}particulière{/amber} (unique, sans équivalent dans l'État) et {amber}supérieure{/amber} (elle précède tous les pouvoirs).
+
+    **Le « car » s'appuie sur une règle déjà admise**, que le chiasme renverse :
+    - {amber}qui commande aux hommes ne doit pas commander aux lois{/amber} : un chef qui ferait les lois les taillerait pour lui. C'est la séparation du gouvernement et du souverain ;
+    - {coral}qui commande aux lois ne doit pas commander aux hommes{/coral} : c'est le même mal, vu de l'autre côté.
+
+    Rousseau obtient ainsi sa thèse par symétrie : si le cumul est mauvais, il l'est quel que soit celui des deux pouvoirs qu'on possède d'abord.
+
+    **« Autrement » introduit la preuve par les conséquences.** Les lois deviendraient {teal}« ministres{/teal} de {teal}ses passions »{/teal}, c'est-à-dire leurs servantes. Le §1 prend ici tout son sens : il demandait un être sans passions ; faute d'en trouver un, {coral}on retire au Législateur les moyens de satisfaire les siennes{/coral}. L'absence de pouvoir remplace l'impossible perfection.
+
+    **« Vues particulières » est le terme du livre pour ce qui s'oppose à la volonté générale.** Une loi porte sur tous ; pénétrée d'un intérêt privé, elle cesse d'être une loi. D'où la {violet}sainteté{/violet} de l'ouvrage : il doit rester à l'abri de tout usage privé.
+
+    ! La règle ne distingue pas {red}un bon et un mauvais Législateur{/red} : elle vaut pour tous, parce que {green}nul ne peut garantir qu'il est sans passions{/green}.
   passage:
     label: "§4"
     part: "Une fonction hors de la constitution"
     text: "Cet emploi, qui constitue la république, n'entre point dans sa constitution : C'est une fonction particulière et supérieure qui n'a rien de commun avec l'empire humain ; car si celui qui commande aux hommes ne doit pas commander aux lois, celui qui commande aux lois ne doit pas non plus commander aux hommes ; autrement ses lois, ministres de ses passions, ne feraient souvent que perpétuer ses injustices, et jamais il ne pourrait éviter que des vues particulières n'altérassent la sainteté de son ouvrage."
-  points: []
+  points:
+  - id: "rousseau-legislateur-p4b-c1"
+    sentence: "« Cet emploi, qui ___, n'entre point dans sa constitution »"
+    answer: "constitue la république"
+    alt: []
+  - id: "rousseau-legislateur-p4b-c2"
+    sentence: "« Cet emploi, qui ___, ___ »"
+    answer: "constitue la république ; n'entre point dans sa constitution"
+    alt: []
+  - id: "rousseau-legislateur-p4b-c3"
+    sentence: "« si celui qui commande aux hommes ne doit pas commander aux lois, ___ ne doit pas non plus commander aux hommes »"
+    answer: "celui qui commande aux lois"
+    alt: []
+  - id: "rousseau-legislateur-p4b-c4"
+    sentence: "« si celui qui commande aux hommes ne doit pas commander aux lois, ___ »"
+    answer: "celui qui commande aux lois ne doit pas non plus commander aux hommes"
+    alt: []
+  - id: "rousseau-legislateur-p4b-c5"
+    sentence: "« autrement ses lois, ___, ne feraient souvent que perpétuer ses injustices »"
+    answer: "ministres de ses passions"
+    alt: []
+  - id: "rousseau-legislateur-p4b-e1"
+    sentence: "La règle du §4 de II, 7 répond au §1 : faute d'un être sans **passions**, __on retire au Législateur le ___ de satisfaire les siennes.__"
+    answer: "pouvoir"
+    alt: ["moyen"]
+  - id: "rousseau-legislateur-p4b-x1"
+    sentence: "L'emploi du Législateur « constitue la république » et n'entre pas dans sa **constitution** : __il la fait exister sans en être un ___.__"
+    answer: "organe"
+    alt: ["élément"]
+  - id: "rousseau-legislateur-p4b-x2"
+    sentence: "Un Législateur qui commanderait aux hommes laisserait des « **vues ___** » altérer son ouvrage : __ses lois ne seraient plus générales.__"
+    answer: "particulières"
+    alt: []
 - id: "rousseau-legislateur-p5"
   title: "Lycurgue abdique, Rome confond les pouvoirs"
-  notes: ""
+  notes: |-
+    **Rousseau fait confirmer la règle par l'histoire : {coral}les cités qui ont séparé le Législateur et le chef ont prospéré, Rome a failli périr de les avoir réunis{/coral}.**
+
+    **Ces exemples ne prouvent pas la règle, ils montrent qu'elle est praticable.** On pouvait croire que nul fondateur n'accepterait de renoncer au pouvoir ; l'histoire répond que cela s'est fait. Le §7 pourra alors revenir au principe, qui seul oblige.
+
+    **Les exemples favorables illustrent deux manières de séparer :**
+    - {yellow}Lycurgue{/yellow} a le pouvoir et le quitte : {teal}« il commença par{/teal} abdiquer {teal}la Royauté »{/teal}. « Commença » compte : il renonce avant de proposer, pour que ses lois ne soient pas des ordres ;
+    - {yellow}les villes grecques{/yellow}, puis {yellow}l'Italie moderne{/yellow} et {yellow}Genève{/yellow}, prennent {amber}un étranger{/amber}. Celui-ci n'a dans la cité ni parti, ni bien, ni avenir : il ressemble à l'être du §1, dont le bonheur est indépendant du nôtre. À Genève, c'est {sky}Calvin{/sky}, que Rousseau loue en note comme législateur, plus que comme théologien.
+
+    **Rome fournit la contre-épreuve.** Elle confie à dix hommes, les {violet}Décemvirs{/violet}, la rédaction des lois (ce seront les Douze Tables) et, en même temps, le gouvernement : elle voit renaître {teal}« tous les crimes{/teal} de {teal}la Tyrannie »{/teal}. La cause est nommée : avoir réuni {teal}« sur les mêmes têtes{/teal} l'autorité législative et {teal}le pouvoir souverain »{/teal}. L'expression « dans son plus bel âge » exclut l'objection d'un peuple déjà corrompu : le cumul suffit à perdre même un peuple sain.
+
+    **« Cependant » tire du pire exemple un argument de plus.** Même ces hommes, qui abusèrent de tout, n'osèrent pas {red}faire passer une loi de leur seule autorité{/red}. Leur formule contient toute la doctrine : ils {amber}proposent{/amber}, le peuple {amber}consent{/amber} ; et ce sont les Romains qui sont dits {teal}« les auteurs{/teal} des {teal}lois »{/teal}, exactement comme II, 6 l'exigeait du peuple soumis aux lois.
+
+    ! Lycurgue n'est pas cité comme {red}un roi législateur{/red} : il l'est {green}parce qu'il cesse d'être roi{/green}.
   passage:
-    label: "§5"
+    label: "§5-6"
     part: "Une fonction hors de la constitution"
-    text: "Quand Lycurgue donna des lois à sa patrie, il commença par abdiquer la Royauté. C'était la coutume de la plupart des villes grecques de confier à des étrangers l'établissement des leurs. Les Républiques modernes de l'Italie imitèrent souvent cet usage ; celle de Genève en fit autant et s'en trouva bien. Rome dans son plus bel âge vit renaître en son sein tous les crimes de la Tyrannie, et se vit prête à périr, pour avoir réuni sur les mêmes têtes l'autorité législative et le pouvoir souverain."
-  points: []
-- id: "rousseau-legislateur-p6"
-  title: "Les Décemvirs devant le peuple"
-  notes: ""
-  passage:
-    label: "§6"
-    part: "Une fonction hors de la constitution"
-    text: "Cependant les Décemvirs eux-mêmes ne s'arrogèrent jamais le droit de faire passer aucune loi de leur seule autorité. Rien de ce que nous vous proposons, disaient-ils au peuple, ne peut passer en loi sans votre consentement. Romains, soyez vous-mêmes les auteurs des lois qui doivent faire votre bonheur."
-  points: []
+    text: "Quand Lycurgue donna des lois à sa patrie, il commença par abdiquer la Royauté. C'était la coutume de la plupart des villes grecques de confier à des étrangers l'établissement des leurs. Les Républiques modernes de l'Italie imitèrent souvent cet usage ; celle de Genève en fit autant et s'en trouva bien. Rome dans son plus bel âge vit renaître en son sein tous les crimes de la Tyrannie, et se vit prête à périr, pour avoir réuni sur les mêmes têtes l'autorité législative et le pouvoir souverain.\n\nCependant les Décemvirs eux-mêmes ne s'arrogèrent jamais le droit de faire passer aucune loi de leur seule autorité. *Rien de ce que nous vous proposons*, disaient-ils au peuple, *ne peut passer en loi sans votre consentement. Romains, soyez vous-mêmes les auteurs des lois qui doivent faire votre bonheur.*"
+  points:
+  - id: "rousseau-legislateur-p5-c1"
+    sentence: "« Quand Lycurgue donna des lois à sa patrie, il commença par ___. »"
+    answer: "abdiquer la Royauté"
+    alt: []
+  - id: "rousseau-legislateur-p5-c2"
+    sentence: "« pour avoir réuni sur les mêmes têtes ___ »"
+    answer: "l'autorité législative et le pouvoir souverain"
+    alt: []
+  - id: "rousseau-legislateur-p5-c3"
+    sentence: "« Romains, soyez vous-mêmes ___ qui doivent faire votre bonheur. »"
+    answer: "les auteurs des lois"
+    alt: []
+  - id: "rousseau-legislateur-p5-e1"
+    sentence: "Les exemples des §5 et §6 de II, 7 ne prouvent pas la règle : __ils montrent qu'elle est ___,__ avant que le §7 revienne au principe."
+    answer: "praticable"
+    alt: ["applicable", "possible"]
+  - id: "rousseau-legislateur-p5-x1"
+    sentence: "Beaucoup de villes grecques confiaient leurs lois à un ___ : __n'ayant dans la cité ni parti ni bien, il était sans intérêt propre.__"
+    answer: "étranger"
+    alt: []
+  - id: "rousseau-legislateur-p5-x2"
+    sentence: "Genève doit une part de ses lois à ___, __que Rousseau loue comme législateur plus que comme théologien__ (II, 7, note)."
+    answer: "Calvin"
+    alt: []
+  - id: "rousseau-legislateur-p5-x3"
+    sentence: "Les ___ romains, chargés des lois et du gouvernement, __montrent le danger de **réunir** les deux pouvoirs__ (II, 7)."
+    answer: "Décemvirs"
+    alt: []
+  - id: "rousseau-legislateur-p5-x4"
+    sentence: "Même les Décemvirs ne faisaient que **proposer** : __la loi demandait le ___ du peuple__ (II, 7, §6)."
+    answer: "consentement"
+    alt: []
 - id: "rousseau-legislateur-p7"
   title: "Aucun droit législatif"
-  notes: ""
+  notes: |-
+    **Rousseau remonte des exemples au principe : {coral}le Législateur n'a aucun droit de faire la loi, et le peuple ne pourrait pas le lui donner même s'il le voulait{/coral}.**
+
+    **Ce paragraphe est la clé juridique du chapitre.** Les faits des §5 et §6 pourraient n'être que des usages ; le « donc » les rapporte au pacte, dont on ne peut s'écarter. C'est lui qui empêche le recours aux Dieux du §10 de devenir une domination : quoi que dise le Législateur, le peuple aura le dernier mot.
+
+    **La correction « n'a donc ou ne doit avoir » distingue deux plans.** « N'a » dit le droit : ce pouvoir n'existe pas. « Ne doit avoir » vise le fait : là où quelqu'un l'exerce, {red}il l'usurpe{/red}.
+
+    **Le peuple lui-même est lié.** On pourrait imaginer qu'il délègue ce droit de bon gré ; Rousseau le nie, {teal}« quand il{/teal} le {teal}voudrait »{/teal}.
+
+    ? Droit incommunicable : un droit que son titulaire {coral}ne peut transmettre à personne sans le détruire{/coral} ; ainsi la souveraineté, qui est inaliénable (II, 1).
+
+    **Deux raisons le justifient, introduites par « parce que » :**
+    1. __Seule la volonté générale oblige les particuliers__, d'après {amber}le pacte{/amber} : obéir à la volonté d'un homme, fût-il un génie, serait avoir un maître.
+    2. __Rien n'assure qu'une volonté particulière lui soit conforme__, sinon {amber}le vote{/amber}. Celle du Législateur est particulière, si éclairée qu'elle soit, puisqu'elle est celle d'un homme.
+
+    **La seconde raison reprend II, 1**, d'où le rappel final ({teal}« j'ai déjà{/teal} dit {teal}cela »{/teal}). Rousseau y admettait qu'une volonté particulière s'accorde parfois avec la volonté générale, mais jugeait impossible {teal}« que cet accord{/teal} soit {teal}durable et constant »{/teal}, et plus encore qu'on en ait un garant.
+
+    **Le vote sert donc à vérifier autant qu'à décider.** Le mot « s'assurer » le dit : les suffrages font connaître si la proposition est bien ce que veut le peuple. Ils doivent être {amber}libres{/amber}, car un vote forcé ne révélerait que la crainte.
+
+    ! Le Législateur ne perd pas son utilité en perdant ce droit : sans {red}décider{/red}, il {green}propose ce que le peuple n'aurait pas trouvé seul{/green}.
   passage:
     label: "§7"
     part: "Une fonction hors de la constitution"
     text: "Celui qui rédige les lois n'a donc ou ne doit avoir aucun droit législatif, et le peuple même ne peut, quand il le voudrait, se dépouiller de ce droit incommunicable ; parce que selon le pacte fondamental il n'y a que la volonté générale qui oblige les particuliers, et qu'on ne peut jamais s'assurer qu'une volonté particulière est conforme à la volonté générale, qu'après l'avoir soumise aux suffrages libres du peuple : j'ai déjà dit cela, mais il n'est pas inutile de le répéter."
-  points: []
+  points:
+  - id: "rousseau-legislateur-p7-c1"
+    sentence: "« Celui qui rédige les lois n'a donc ou ne doit avoir ___ »"
+    answer: "aucun droit législatif"
+    alt: []
+  - id: "rousseau-legislateur-p7-c2"
+    sentence: "« ___ n'a donc ou ne doit avoir ___ »"
+    answer: "Celui qui rédige les lois ; aucun droit législatif"
+    alt: []
+  - id: "rousseau-legislateur-p7-c3"
+    sentence: "« il n'y a que ___ qui oblige les particuliers »"
+    answer: "la volonté générale"
+    alt: []
+  - id: "rousseau-legislateur-p7-c4"
+    sentence: "« on ne peut jamais s'assurer qu'une volonté particulière est conforme à la volonté générale, qu'après l'avoir soumise aux ___ »"
+    answer: "suffrages libres du peuple"
+    alt: []
+  - id: "rousseau-legislateur-p7-c5"
+    sentence: "« on ne peut jamais s'assurer qu'une volonté particulière est conforme à la volonté générale, ___ »"
+    answer: "qu'après l'avoir soumise aux suffrages libres du peuple"
+    alt: []
+  - id: "rousseau-legislateur-p7-e1"
+    sentence: "Le §7 de II, 7 empêche que le recours aux Dieux du §10 devienne une **domination** : __quoi que propose le Législateur, le peuple ___.__"
+    answer: "vote"
+    alt: ["décide"]
+  - id: "rousseau-legislateur-p7-x1"
+    sentence: "Le droit de faire la loi est « ___ » (II, 7, §7) : __le peuple ne pourrait s'en dépouiller, même s'il le voulait.__"
+    answer: "incommunicable"
+    alt: []
+  - id: "rousseau-legislateur-p7-x2"
+    sentence: "Si éclairée qu'elle soit, la volonté du **Législateur** __reste une volonté ___,__ qu'il faut soumettre au vote."
+    answer: "particulière"
+    alt: []
+  - id: "rousseau-legislateur-p7-x3"
+    sentence: "*Du contrat social*, II, 1 : qu'une volonté particulière s'accorde avec la volonté générale est possible, __mais non « que cet accord soit ___ »__."
+    answer: "durable et constant"
+    alt: []
 - id: "rousseau-legislateur-p8"
   title: "Une autorité qui n'est rien"
-  notes: ""
+  notes: |-
+    **Rousseau rassemble les deux premiers mouvements en un paradoxe : {coral}l'homme à qui l'on demande le plus est celui qui a le moins de pouvoir{/coral}.**
+
+    **Cette phrase est la charnière du chapitre.** Elle ferme ce qui précède (« Ainsi ») et rend nécessaire ce qui suit : si l'entreprise est surhumaine et l'autorité nulle, il faudra trouver au Législateur un moyen d'agir qui ne soit pas un pouvoir. Le §9 aggravera le problème avant que le §10 ne le résolve.
+
+    **Chacun des deux membres résume un mouvement :**
+
+    | Dans l'ouvrage de la législation | Établi par |
+    | une entreprise au-dessus de la force humaine | les §1 à §3 : connaître sans passion, changer la nature humaine |
+    | une autorité qui n'est rien | les §4 à §7 : ni souverain ni magistrat, aucun droit législatif |
+
+    **L'incompatibilité tient à une attente ordinaire** : on proportionne d'habitude les moyens à la tâche. {yellow}Un général{/yellow} chargé d'une guerre difficile reçoit plus de troupes, non moins. Ici, plus la tâche grandit, moins il est permis d'armer celui qui l'accomplit, puisqu'un pouvoir capable de changer les hommes serait {red}le plus dangereux de tous{/red}.
+
+    **« Semblent » laisse la contradiction ouverte à une solution.** Les deux choses ne s'excluraient que si l'on ne pouvait agir sur les hommes {amber}qu'en leur commandant{/amber}. Telle est la prémisse que la suite va retirer : il existe une influence sans commandement, celle qui persuade.
+
+    ! {teal}« Une autorité{/teal} qui n'est {teal}rien »{/teal} ne signifie pas {red}que le Législateur soit sans influence{/red} : il n'a {green}aucun droit de commander{/green}, ce qui est différent.
   passage:
     label: "§8"
     part: "Une fonction hors de la constitution"
     text: "Ainsi l'on trouve à la fois dans l'ouvrage de la législation deux choses qui semblent incompatibles : une entreprise au-dessus de la force humaine, et pour l'exécuter, une autorité qui n'est rien."
-  points: []
+  tables:
+  - table: "dans-l-ouvrage-de-la-legislation-etabli-par"
+    exercises:
+    - {kind: bank, column: "Dans l'ouvrage de la législation"}
+  points:
+  - id: "rousseau-legislateur-p8-c1"
+    sentence: "« une entreprise au-dessus de la force humaine, et pour l'exécuter, ___ »"
+    answer: "une autorité qui n'est rien"
+    alt: []
+  - id: "rousseau-legislateur-p8-c2"
+    sentence: "« ___, et pour l'exécuter, ___ »"
+    answer: "une entreprise au-dessus de la force humaine ; une autorité qui n'est rien"
+    alt: []
+  - id: "rousseau-legislateur-p8-e1"
+    sentence: "Le §8 de II, 7 est la **charnière** du chapitre : il faudra au Législateur __un moyen d'agir qui ne soit pas un ___.__"
+    answer: "pouvoir"
+    alt: ["commandement"]
+  - id: "rousseau-legislateur-p8-x1"
+    sentence: "Les deux choses ne font que « **sembler** » incompatibles (II, 7, §8) : __elles ne le seraient que si l'on n'agissait sur les hommes qu'en leur ___.__"
+    answer: "commandant"
+    alt: []
 - id: "rousseau-legislateur-p9"
   title: "La langue du peuple"
-  notes: ""
+  notes: |-
+    **Rousseau ajoute une seconde difficulté : {coral}le Législateur ne peut pas non plus expliquer ses lois, car le peuple n'entend pas la langue des sages{/coral}.**
+
+    **Ce début ferme une issue que le §8 laissait ouverte.** À qui n'a pas de pouvoir, il reste d'ordinaire {amber}les raisons{/amber} : puisque le peuple vote, qu'on lui démontre que les lois sont bonnes. Rousseau écarte ce recours avant d'en proposer un autre ; sans cette étape, l'appel au ciel passerait pour un caprice.
+
+    **La difficulté n'est pas de vocabulaire.** Les sages pourraient employer des mots simples ; mais certaines idées sont {amber}impossibles à traduire{/amber}, parce que le peuple n'a pas l'expérience qui leur donnerait un sens. « Vulgaire » désigne le commun des hommes, sans mépris nécessaire.
+
+    **Deux sortes d'objets lui échappent**, et les lois sont l'un et l'autre :
+    - {amber}les vues trop générales{/amber} : la loi porte sur tous, chacun pense à son cas ;
+    - {amber}les objets trop éloignés{/amber} : le bienfait vient plus tard, l'effort est immédiat.
+
+    **La cause est l'intérêt particulier**, par lequel chacun juge : il ne goûte {teal}« d'autre plan{/teal} de gouvernement {teal}que celui{/teal} qui se rapporte {teal}à son intérêt particulier »{/teal}. {yellow}Un impôt pour des remparts{/yellow} prend aujourd'hui l'argent de chacun ; la guerre qu'il évite n'aura pas eu lieu, et personne ne verra ce qu'il a gagné. Les bonnes lois se présentent ainsi comme des {pink}« privations continuelles »{/pink}, dont l'avantage reste caché.
+
+    **Rousseau retrouve ici II, 6** : le public veut le bien qu'il ne voit pas. Mais le défaut est plus profond, puisqu'il ne suffit plus de {red}montrer{/red} ce bien : l'œil qui le verrait n'est pas encore formé.
+
+    ! Rousseau ne dit pas le peuple {red}stupide par nature{/red} : il parle d'un {green}peuple naissant{/green}, à qui manquent encore les habitudes que donnent les lois.
   passage:
     label: "§9"
     part: "L'autorité du ciel"
     text: "Autre difficulté qui mérite attention. Les sages qui veulent parler au vulgaire leur langage au lieu du sien n'en sauraient être entendus. Or il y a mille sortes d'idées qu'il est impossible de traduire dans la langue du peuple. Les vues trop générales et les objets trop éloignés sont également hors de sa portée ; chaque individu ne goûtant d'autre plan de gouvernement que celui qui se rapporte à son intérêt particulier, aperçoit difficilement les avantages qu'il doit retirer des privations continuelles qu'imposent les bonnes lois."
-  points: []
+  points:
+  - id: "rousseau-legislateur-p9-c1"
+    sentence: "« Les sages qui veulent parler au vulgaire ___ n'en sauraient être entendus. »"
+    answer: "leur langage au lieu du sien"
+    alt: []
+  - id: "rousseau-legislateur-p9-c2"
+    sentence: "« Les ___ et les ___ sont également hors de sa portée »"
+    answer: "vues trop générales ; objets trop éloignés"
+    alt: []
+  - id: "rousseau-legislateur-p9-e1"
+    sentence: "Le début du §9 de II, 7 ferme une issue : sans pouvoir, le Législateur pourrait encore ___ ; __mais le peuple n'entend pas la langue des sages.__"
+    answer: "raisonner"
+    alt: ["convaincre", "démontrer", "expliquer"]
+  - id: "rousseau-legislateur-p9-x1"
+    sentence: "Le peuple naissant juge des lois __par son ___ :__ il n'en voit que les **privations**, non l'avantage lointain."
+    answer: "intérêt particulier"
+    alt: []
+  - id: "rousseau-legislateur-p9-x2"
+    sentence: "En II, 6, le public ne **voit** pas le bien qu'il veut ; en II, 7, montrer ne suffit plus, __car l'esprit qui le comprendrait n'est pas encore ___.__"
+    answer: "formé"
+    alt: []
 - id: "rousseau-legislateur-p9b"
   title: "Il faudrait que l'effet pût devenir la cause"
-  notes: ""
+  notes: |-
+    **Rousseau découvre un cercle : {coral}pour accepter les bonnes lois, il faudrait déjà avoir l'esprit que seules les bonnes lois donnent{/coral}.**
+
+    **C'est la difficulté la plus profonde du chapitre.** Le début du paragraphe constatait que le peuple ne comprend pas ; on apprend ici {amber}qu'il ne peut pas comprendre encore{/amber}. L'obstacle vient de l'ordre du temps, et aucune explication, même meilleure, ne le lèverait. La solution devra donc passer par autre chose que la raison.
+
+    ? Esprit social : la disposition à vouloir le bien commun et à le préférer au sien, qui fait {coral}d'un individu un membre du peuple{/coral}.
+
+    **Le cercle se dit trois fois, du plus abstrait au plus concret :**
+
+    | Ce qui vient après | Ce qu'il devrait être |
+    | l'effet | la cause |
+    | l'esprit social, ouvrage de l'institution | ce qui préside à l'institution |
+    | les hommes tels que les lois les font | les hommes tels qu'ils sont avant les lois |
+
+    **Les deux termes s'appellent l'un l'autre.** Les bonnes lois {amber}forment{/amber} les citoyens, comme le §3 l'a établi ; mais les citoyens doivent {amber}voter{/amber} ces lois, comme le §7 l'exige. {coral}C'est parce que Rousseau tient les deux thèses à la fois qu'il rencontre le cercle{/coral} : un tyran qui imposerait ses lois ne le connaîtrait pas, ni un peuple déjà formé.
+
+    **{yellow}L'apprentissage d'un instrument{/yellow} en donne une image** : on ne goûte l'utilité des gammes qu'une fois musicien, et il faut les faire pour le devenir.
+
+    **Le conditionnel « il faudrait que l'effet pût » marque l'impossible**, comme « il faudrait des Dieux » au §1. Aucun raisonnement ne fera précéder la cause par son effet ; il faut {green}un moyen d'obtenir le consentement avant la compréhension{/green}.
+
+    **La « raison d'État » a ici un sens ancien** : les principes selon lesquels un État se conserve, et non {red}le secret qui permet au prince de violer le droit{/red}.
+
+    ! Le cercle ne montre pas {red}que l'institution est impossible{/red} : il montre qu'elle est {green}impossible par le seul raisonnement{/green}.
   passage:
     label: "§9"
     part: "L'autorité du ciel"
     text: "Pour qu'un peuple naissant pût goûter les saines maximes de la politique et suivre les règles fondamentales de la raison d'État, il faudrait que l'effet pût devenir la cause, que l'esprit social qui doit être l'ouvrage de l'institution présidât à l'institution même, et que les hommes fussent avant les lois ce qu'ils doivent devenir par elles."
-  points: []
+  tables:
+  - table: "ce-qui-vient-apres-ce-qu-il-devrait-etre"
+    exercises:
+    - {kind: bank, column: "Ce qu'il devrait être"}
+  points:
+  - id: "rousseau-legislateur-p9b-c1"
+    sentence: "« il faudrait que ___ »"
+    answer: "l'effet pût devenir la cause"
+    alt: []
+  - id: "rousseau-legislateur-p9b-c2"
+    sentence: "« que ___ qui doit être l'ouvrage de l'institution présidât à l'institution même »"
+    answer: "l'esprit social"
+    alt: []
+  - id: "rousseau-legislateur-p9b-c3"
+    sentence: "« que l'esprit social qui doit être ___ ___ »"
+    answer: "l'ouvrage de l'institution ; présidât à l'institution même"
+    alt: []
+  - id: "rousseau-legislateur-p9b-c4"
+    sentence: "« que les hommes fussent ___ ce qu'ils doivent devenir par elles »"
+    answer: "avant les lois"
+    alt: []
+  - id: "rousseau-legislateur-p9b-c5"
+    sentence: "« que les hommes fussent ___ »"
+    answer: "avant les lois ce qu'ils doivent devenir par elles"
+    alt: []
+  - id: "rousseau-legislateur-p9b-e1"
+    sentence: "Le **cercle** du §9 de II, 7 empêche toute solution par la raison : __l'obstacle ne vient pas des explications, mais de l'ordre du ___.__"
+    answer: "temps"
+    alt: []
+  - id: "rousseau-legislateur-p9b-x1"
+    sentence: "Rousseau rencontre un **cercle** (II, 7, §9) parce qu'il tient deux thèses : les lois forment les citoyens, __et les citoyens doivent ___ les lois.__"
+    answer: "voter"
+    alt: ["faire", "vouloir"]
+  - id: "rousseau-legislateur-p9b-x2"
+    sentence: "L'___ (II, 7) est la disposition à préférer le bien commun : __il est l'ouvrage de l'institution et devrait pourtant la précéder.__"
+    answer: "esprit social"
+    alt: []
 - id: "rousseau-legislateur-p9c"
   title: "Persuader sans convaincre"
-  notes: ""
+  notes: |-
+    **Rousseau conclut des deux difficultés réunies : {coral}le Législateur doit recourir à une autorité d'un autre ordre, qui persuade sans convaincre{/coral}.**
+
+    **Cette phrase est le point où le problème se change en solution.** « Ainsi donc » additionne ce qui précède : {red}pas de force{/red}, à cause des §4 à §7 ; {red}pas de raisonnement{/red}, à cause du §9. Il ne reste qu'une troisième voie, dont le §10 dira le nom.
+
+    ? Convaincre : s'adresser à la raison et obtenir l'accord {coral}par des preuves{/coral}.
+
+    ? Persuader : toucher l'imagination et les sentiments, et obtenir l'adhésion {coral}sans avoir démontré{/coral}.
+
+    **Les deux formules répondent terme à terme aux deux moyens refusés :**
+
+    | Moyen refusé | Ce qu'il fait | Ce qui le remplace |
+    | la force | elle entraîne avec violence | entraîner sans violence |
+    | le raisonnement | il persuade en convainquant | persuader sans convaincre |
+
+    De chaque moyen, la nouvelle autorité garde {green}l'effet{/green} (entraîner, persuader) et quitte {red}le procédé{/red} (la violence, la preuve).
+
+    **« Une nécessité » écarte l'idée d'une ruse choisie par goût.** Tous les autres chemins sont fermés ; Rousseau déduit le recours, il ne le recommande pas comme une habileté.
+
+    **« D'un autre ordre » dit que cette autorité n'est pas un pouvoir de l'État.** Le Législateur reste donc sans droit : il n'a pas acquis de quoi commander, et le peuple votera.
+
+    **Rousseau connaît un modèle de cette parole, la langue des origines.** Dans l'*Essai sur l'origine des langues*, chap. IV, il imagine une première langue faite d'images et d'accents : {teal}« elle persuaderait{/teal} sans {teal}convaincre{/teal}, et {teal}peindrait{/teal} sans {teal}raisonner »{/teal}. À peuple naissant, langue naissante : on lui parle comme les hommes ont d'abord parlé.
+
+    ! Persuader sans convaincre n'est pas {red}tromper{/red} : la loi proposée peut être bonne et ses raisons réelles, mais {green}le peuple n'est pas encore en état de les saisir{/green}.
   passage:
     label: "§9"
     part: "L'autorité du ciel"
     text: "Ainsi donc le Législateur ne pouvant employer ni la force ni le raisonnement, c'est une nécessité qu'il recoure à une autorité d'un autre ordre, qui puisse entraîner sans violence et persuader sans convaincre."
-  points: []
+  tables:
+  - table: "moyen-refuse-ce-qu-il-fait-ce-qui-le-remplace"
+    exercises:
+    - {kind: bank, column: "Ce qui le remplace"}
+  points:
+  - id: "rousseau-legislateur-p9c-c1"
+    sentence: "« qu'il recoure à ___, qui puisse entraîner sans violence et persuader sans convaincre »"
+    answer: "une autorité d'un autre ordre"
+    alt: []
+  - id: "rousseau-legislateur-p9c-c2"
+    sentence: "« qu'il recoure à une autorité d'un autre ordre, qui puisse entraîner sans violence et ___ »"
+    answer: "persuader sans convaincre"
+    alt: []
+  - id: "rousseau-legislateur-p9c-c3"
+    sentence: "« qu'il recoure à une autorité d'un autre ordre, qui puisse ___ »"
+    answer: "entraîner sans violence et persuader sans convaincre"
+    alt: []
+  - id: "rousseau-legislateur-p9c-c4"
+    sentence: "« le Législateur ne pouvant employer ___ »"
+    answer: "ni la force ni le raisonnement"
+    alt: []
+  - id: "rousseau-legislateur-p9c-e1"
+    sentence: "La fin du §9 de II, 7 additionne deux refus : pas de **force**, faute de droit ; __pas de **raisonnement**, faute d'un peuple capable de ___.__"
+    answer: "comprendre"
+    alt: ["l'entendre", "le comprendre"]
+  - id: "rousseau-legislateur-p9c-x1"
+    sentence: "**Convaincre** s'adresse à la raison par des preuves ; **persuader** __touche l'___ et les sentiments.__"
+    answer: "imagination"
+    alt: []
+  - id: "rousseau-legislateur-p9c-x2"
+    sentence: "*Essai sur l'origine des langues*, IV : la première langue « persuaderait sans convaincre, __et ___ sans raisonner »__."
+    answer: "peindrait"
+    alt: []
 - id: "rousseau-legislateur-p10"
   title: "Honorer les Dieux de sa propre sagesse"
-  notes: ""
+  notes: |-
+    **Rousseau nomme l'autorité cherchée : {coral}les fondateurs ont fait parler le ciel, et attribué aux Dieux une sagesse qui était la leur{/coral}.**
+
+    **Ce paragraphe apporte la solution et l'explique par la nécessité.** « Voilà ce qui força » relie l'histoire à l'argument : on avait remarqué que tous les fondateurs invoquent les Dieux, on en sait maintenant la cause. « De tout temps » présente le recours comme un effet régulier du cercle du §9.
+
+    **L'expression décisive est « de leur propre sagesse ».** « Leur » renvoie aux {violet}pères des nations{/violet}, non aux Dieux : ils {amber}honorent{/amber} les Dieux en leur faisant don de ce qu'ils ont eux-mêmes trouvé. L'origine des lois est donc {green}humaine{/green}, et Rousseau le dit sans détour.
+
+    **« Afin que » expose ce qu'on en attend.** Le peuple reconnaît alors {teal}« le même pouvoir{/teal} dans la formation {teal}de l'homme{/teal} et dans celle {teal}de la cité »{/teal} : celui qui a fait la nature aurait fait aussi l'État. Les lois civiles gagnent par là ce qui leur manquait, l'évidence des lois de la nature. {yellow}Nul ne s'indigne de la pesanteur{/yellow} ; on se révolte contre un homme, non contre un ordre des choses.
+
+    **De là deux expressions qui paraissent se contredire :**
+    - ils {teal}« obéissent{/teal} avec {teal}liberté »{/teal} : ne voyant aucun homme au-dessus d'eux, ils n'ont pas de maître ;
+    - ils portent {teal}« docilement{/teal} le joug de {teal}la félicité publique »{/teal} : « joug » avoue que la loi coûte, « félicité » dit ce qu'elle procure.
+
+    La religion fait ainsi porter le {amber}joug{/amber} avant que la {amber}félicité{/amber} ne soit visible, ce que le raisonnement ne pouvait obtenir.
+
+    **Bernardi y voit un trait constant de Rousseau** (note 102) : pour éveiller la volonté générale, le discours de la raison ne suffit pas, il faut parler à l'imagination et aux passions, et la religion le fait mieux que tout.
+
+    ! Il ne s'agit pas de {red}la sagesse des Dieux{/red} dont les hommes profiteraient : il s'agit de {green}la sagesse des fondateurs, prêtée aux Dieux{/green}.
   passage:
     label: "§10"
     part: "L'autorité du ciel"
     text: "Voilà ce qui força de tout temps les pères des nations de recourir à l'intervention du ciel et d'honorer les Dieux de leur propre sagesse, afin que les peuples, soumis aux lois de l'État comme à celles de la nature, et reconnaissant le même pouvoir dans la formation de l'homme et dans celle de la cité, obéissent avec liberté et portassent docilement le joug de la félicité publique."
-  points: []
+  points:
+  - id: "rousseau-legislateur-p10-c1"
+    sentence: "« recourir à ___ et d'honorer les Dieux de leur propre sagesse »"
+    answer: "l'intervention du ciel"
+    alt: []
+  - id: "rousseau-legislateur-p10-c2"
+    sentence: "« recourir à l'intervention du ciel et d'___ »"
+    answer: "honorer les Dieux de leur propre sagesse"
+    alt: []
+  - id: "rousseau-legislateur-p10-c3"
+    sentence: "« obéissent ___ et portassent docilement le joug de la félicité publique »"
+    answer: "avec liberté"
+    alt: []
+  - id: "rousseau-legislateur-p10-c4"
+    sentence: "« obéissent avec liberté et portassent docilement ___ »"
+    answer: "le joug de la félicité publique"
+    alt: []
+  - id: "rousseau-legislateur-p10-e1"
+    sentence: "Le §10 de II, 7 résout le cercle du §9 : la religion fait porter le **joug** des lois __avant que le peuple en voie la ___.__"
+    answer: "félicité"
+    alt: ["utilité"]
+  - id: "rousseau-legislateur-p10-x1"
+    sentence: "Dans « honorer les Dieux de **leur** propre sagesse » (II, 7, §10), __la sagesse est celle des ___,__ non celle des Dieux."
+    answer: "pères des nations"
+    alt: ["fondateurs", "législateurs"]
+  - id: "rousseau-legislateur-p10-x2"
+    sentence: "Si les lois de l'État paraissent venir du même pouvoir que celles de la ___, __le peuple leur obéit sans se croire soumis à un homme__ (II, 7, §10)."
+    answer: "nature"
+    alt: []
 - id: "rousseau-legislateur-p11"
   title: "Faire parler les Dieux"
-  notes: ""
+  notes: |-
+    **Rousseau pose aussitôt une condition : {coral}n'importe qui ne peut pas faire parler les Dieux, il faut être cru, et seule une grande âme l'est{/coral}.**
+
+    **Ce paragraphe répond à l'objection que la solution attire.** Si les lois passent pour divines par un artifice, {red}un imposteur{/red} fera aussi bien qu'un sage. Rousseau doit donc distinguer le Législateur du charlatan, sans quoi le §10 ouvrirait la porte à toutes les tyrannies.
+
+    **La première phrase résume la solution en changeant son vocabulaire.** Ce qu'il fallait faire accepter était une {violet}« raison sublime »{/violet}, trop haute pour les {amber}hommes vulgaires{/amber}. Les Dieux ne remplacent donc pas la raison, ils la portent jusqu'à ceux qu'elle n'atteint pas : {teal}« pour entraîner{/teal} par {teal}l'autorité divine{/teal} ceux que ne pourrait ébranler {teal}la prudence humaine »{/teal}.
+
+    ? Prudence humaine : la sagesse pratique qui raisonne sur les moyens et les suites ; elle a raison, {coral}mais elle n'ébranle pas ceux qui ne peuvent la suivre{/coral}.
+
+    **Une note cite ici Machiavel**, qui avait vu le même obstacle : bien des principes utiles, connus du sage, {teal}« ne portent pas{/teal} avec eux {teal}de preuves évidentes »{/teal} (*Discours sur la première décade de Tite-Live*, I, 11, trad. Barincou).
+
+    **« Mais » introduit deux conditions** : pouvoir faire parler les Dieux, et {amber}en être cru{/amber}. La première dépend de l'audace, la seconde des autres hommes ; or on ne force personne à croire.
+
+    **La réponse déplace le miracle.** On attend d'un envoyé des Dieux qu'il prouve sa mission par des prodiges ; Rousseau place la preuve dans l'homme même : {teal}« La grande âme{/teal} du Législateur est {teal}le vrai miracle »{/teal}. « Vrai » s'oppose aux prodiges fabriqués que la suite énumère. Et si cette âme est un miracle, c'est qu'elle tient de la rareté dite au §1 : un homme qui conçoit le bien de tous sans rien demander pour lui.
+
+    **Le mot « âme » compte plus que « génie ».** L'intelligence invente les lois ; {coral}c'est la grandeur du caractère qui les fait croire{/coral}, comme le renoncement de {yellow}Lycurgue{/yellow} au §5 parlait déjà pour lui.
+
+    ! Rousseau ne croit pas {red}que le Législateur soit inspiré{/red} : c'est lui qui {green}« met » les décisions dans la bouche des immortels{/green}.
   passage:
     label: "§11"
     part: "L'autorité du ciel"
     text: "Cette raison sublime qui s'élève au-dessus de la portée des hommes vulgaires est celle dont le législateur met les décisions dans la bouche des immortels, pour entraîner par l'autorité divine ceux que ne pourrait ébranler la prudence humaine. Mais il n'appartient pas à tout homme de faire parler les Dieux, ni d'en être cru quand il s'annonce pour être leur interprète. La grande âme du Législateur est le vrai miracle qui doit prouver sa mission."
-  points: []
+  points:
+  - id: "rousseau-legislateur-p11-c1"
+    sentence: "« met les décisions ___, pour entraîner par l'autorité divine ceux que ne pourrait ébranler la prudence humaine »"
+    answer: "dans la bouche des immortels"
+    alt: []
+  - id: "rousseau-legislateur-p11-c2"
+    sentence: "« met les décisions dans la bouche des immortels, pour entraîner par ___ ceux que ne pourrait ébranler ___ »"
+    answer: "l'autorité divine ; la prudence humaine"
+    alt: []
+  - id: "rousseau-legislateur-p11-c3"
+    sentence: "« La grande âme du Législateur est ___ qui doit prouver sa mission. »"
+    answer: "le vrai miracle"
+    alt: []
+  - id: "rousseau-legislateur-p11-c4"
+    sentence: "« ___ est ___ qui doit prouver sa mission. »"
+    answer: "La grande âme du Législateur ; le vrai miracle"
+    alt: []
+  - id: "rousseau-legislateur-p11-c5"
+    sentence: "« ___. »"
+    answer: "La grande âme du Législateur est le vrai miracle qui doit prouver sa mission"
+    alt: []
+  - id: "rousseau-legislateur-p11-e1"
+    sentence: "Le §11 de II, 7 répond à une objection : si les lois passent pour divines par un artifice, __un ___ vaudrait un sage.__"
+    answer: "imposteur"
+    alt: ["charlatan"]
+  - id: "rousseau-legislateur-p11-x1"
+    sentence: "Les Dieux du §11 ne remplacent pas la **raison** du Législateur : __ils la portent à ceux qu'elle n'___ pas.__"
+    answer: "atteint"
+    alt: ["ébranle"]
+  - id: "rousseau-legislateur-p11-x2"
+    sentence: "**Machiavel**, *Discours*, I, 11 : bien des principes utiles « ne portent pas avec eux __de preuves ___ »__ qui frappent les autres esprits."
+    answer: "évidentes"
+    alt: []
 - id: "rousseau-legislateur-p11b"
   title: "Le vrai miracle et les vains prestiges"
-  notes: ""
+  notes: |-
+    **Rousseau prouve sa thèse par la durée : {coral}un prestige peut rassembler une troupe, seule la sagesse fonde un peuple qui dure{/coral}.**
+
+    **Ce passage donne le critère qui manquait.** On vient de lire que la grande âme prouve la mission ; mais comment la reconnaître, puisqu'un imposteur aussi se dit grand ? Par {amber}le temps{/amber}, qui défait les ouvrages sans fond. Le §1 est rejoint : le Législateur travaille dans un siècle et n'est jugé que dans un autre.
+
+    ? Prestige : une illusion qui frappe les sens, un tour ; {coral}il étonne, il ne fonde pas{/coral}.
+
+    **La liste des procédés vise des récits célèbres**, où l'on reconnaît des fondateurs :
+
+    | Procédé | Fondateur qu'il évoque |
+    | graver des tables de pierre | Moïse |
+    | acheter un oracle | Lycurgue et l'oracle de Delphes |
+    | feindre un commerce avec une divinité | Numa et la nymphe Égérie |
+    | dresser un oiseau qui parle à l'oreille | Mahomet, selon une légende chrétienne |
+
+    L'ironie est double. Ces signes sont à la portée de {amber}« tout homme »{/amber}, donc {red}ils ne prouvent rien{/red} ; et pourtant ces fondateurs ont réussi, {green}leur grandeur était donc ailleurs{/green}.
+
+    **L'opposition des verbes marque la différence des œuvres.** L'imposteur peut {pink}« assembler »{/pink} une troupe, {pink}« par hasard »{/pink}, et d'insensés ; il ne peut {green}« fonder »{/green} un empire. I, 5 séparait déjà l'agrégation d'une multitude et l'association d'un peuple.
+
+    **La sagesse fait durer le lien**, alors que {teal}« De vains prestiges{/teal} forment {teal}un lien passager »{/teal} : l'étonnement s'use, tandis qu'une bonne institution forme des mœurs qui la soutiennent à leur tour.
+
+    **Deux lois en témoignent** : la {yellow}loi judaïque{/yellow}, qui subsiste alors que l'État des Hébreux a disparu, et celle de {yellow}l'enfant d'Ismaël{/yellow}, Mahomet. Les *Considérations sur le gouvernement de Pologne*, II, diront de Moïse qu'il osa faire d'une {teal}« troupe errante{/teal} et servile un corps politique, {teal}un peuple libre »{/teal}.
+
+    **La fin vise deux adversaires** : {red}« l'orgueilleuse philosophie »{/red}, celle qui ne voit dans ces hommes {teal}« que d'heureux{/teal} {teal}imposteurs »{/teal} (Bernardi songe au *Traité des trois imposteurs*, note 104), et {red}« l'aveugle esprit de parti »{/red}, qui ne reconnaît que son propre prophète. Un imposteur « heureux » a eu de la chance ; or la chance n'explique pas dix siècles. Le {green}« vrai politique »{/green} juge par l'œuvre, et {amber}admire{/amber}.
+
+    ! Rousseau ne juge pas {red}la vérité de ces religions{/red} : il admire {green}la solidité des institutions{/green}.
   passage:
     label: "§11"
     part: "L'autorité du ciel"
-    text: "Tout homme peut graver des tables de pierre, ou acheter un oracle, ou feindre un secret commerce avec quelque divinité, ou dresser un oiseau pour lui parler à l'oreille, ou trouver d'autres moyens grossiers d'en imposer au peuple. Celui qui ne saura que cela pourra même assembler par hasard une troupe d'insensés, mais il ne fondera jamais un empire, et son extravagant ouvrage périra bientôt avec lui."
-  points: []
-- id: "rousseau-legislateur-p11c"
-  title: "La sagesse seule rend le lien durable"
-  notes: ""
-  passage:
-    label: "§11"
-    part: "L'autorité du ciel"
-    text: "De vains prestiges forment un lien passager, il n'y a que la sagesse qui le rende durable. La loi judaïque toujours subsistante, celle de l'enfant d'Ismaël qui depuis dix siècles régit la moitié du monde, annoncent encore aujourd'hui les grands hommes qui les ont dictées ; et tandis que l'orgueilleuse philosophie ou l'aveugle esprit de parti ne voit en eux que d'heureux imposteurs, le vrai politique admire dans leurs institutions ce grand et puissant génie qui préside aux établissements durables."
-  points: []
+    text: "Tout homme peut graver des tables de pierre, ou acheter un oracle, ou feindre un secret commerce avec quelque divinité, ou dresser un oiseau pour lui parler à l'oreille, ou trouver d'autres moyens grossiers d'en imposer au peuple. Celui qui ne saura que cela pourra même assembler par hasard une troupe d'insensés, mais il ne fondera jamais un empire, et son extravagant ouvrage périra bientôt avec lui. De vains prestiges forment un lien passager, il n'y a que la sagesse qui le rende durable. La loi judaïque toujours subsistante, celle de l'enfant d'Ismaël qui depuis dix siècles régit la moitié du monde, annoncent encore aujourd'hui les grands hommes qui les ont dictées ; et tandis que l'orgueilleuse philosophie ou l'aveugle esprit de parti ne voit en eux que d'heureux imposteurs, le vrai politique admire dans leurs institutions ce grand et puissant génie qui préside aux établissements durables."
+  tables:
+  - table: "procede-fondateur-qu-il-evoque"
+    exercises:
+    - {kind: bank, column: "Fondateur qu'il évoque"}
+  points:
+  - id: "rousseau-legislateur-p11b-c1"
+    sentence: "« De ___ forment un lien passager, il n'y a que la sagesse qui le rende durable. »"
+    answer: "vains prestiges"
+    alt: []
+  - id: "rousseau-legislateur-p11b-c2"
+    sentence: "« De vains prestiges forment ___, il n'y a que ___ qui le rende durable. »"
+    answer: "un lien passager ; la sagesse"
+    alt: []
+  - id: "rousseau-legislateur-p11b-c3"
+    sentence: "« ___. »"
+    answer: "De vains prestiges forment un lien passager, il n'y a que la sagesse qui le rende durable"
+    alt: []
+  - id: "rousseau-legislateur-p11b-c4"
+    sentence: "« ne voit en eux que ___ »"
+    answer: "d'heureux imposteurs"
+    alt: []
+  - id: "rousseau-legislateur-p11b-e1"
+    sentence: "La fin du §11 de II, 7 donne le **critère** qui distingue le sage de l'imposteur : __la ___ de son ouvrage.__"
+    answer: "durée"
+    alt: []
+  - id: "rousseau-legislateur-p11b-x1"
+    sentence: "L'imposteur peut **assembler** une troupe, __mais il ne peut ___ un empire__ (II, 7, §11)."
+    answer: "fonder"
+    alt: []
+  - id: "rousseau-legislateur-p11b-x2"
+    sentence: "« Tout homme peut **graver des tables de pierre** » (II, 7, §11) : __la formule évoque ___,__ dont la grandeur était ailleurs."
+    answer: "Moïse"
+    alt: []
+  - id: "rousseau-legislateur-p11b-x3"
+    sentence: "« L'enfant d'Ismaël » dont la loi régit la moitié du monde (II, 7, §11) __est ___.__"
+    answer: "Mahomet"
+    alt: []
+  - id: "rousseau-legislateur-p11b-x4"
+    sentence: "*Considérations sur le gouvernement de Pologne*, II : **Moïse** osa faire d'une « troupe errante et servile __un corps politique, un ___ »__."
+    answer: "peuple libre"
+    alt: []
 - id: "rousseau-legislateur-p12"
   title: "La religion, instrument de la politique à l'origine"
-  notes: ""
+  notes: |-
+    **Rousseau borne sa conclusion : {coral}la religion n'a pas le même but que la politique, elle lui sert de moyen, et seulement à l'origine des nations{/coral}.**
+
+    **Ce dernier paragraphe prévient une conséquence abusive.** Les §10 et §11 ont montré la politique appuyée sur le ciel ; un lecteur pourrait en conclure que l'État doit rester {red}l'allié d'une Église{/red}. Rousseau coupe court ici, et garde la question pour IV, 8, où il traitera de la religion dans l'État déjà formé.
+
+    **L'adversaire est {sky}Warburton{/sky}**, évêque anglais, auteur de dissertations sur l'union de la religion, de la morale et de la politique. IV, 8 lui prêtera la thèse que le christianisme est le plus ferme appui du corps politique, et lui répondra que {teal}« la loi chrétienne{/teal} est au fond {teal}plus nuisible qu'utile{/teal} à la forte constitution de l'État ».
+
+    **Deux restrictions distinguent les thèses :**
+
+    | | Warburton, selon Rousseau | Rousseau |
+    | Rapport | un objet commun | l'une sert d'instrument à l'autre |
+    | Moment | parmi nous | dans l'origine des nations |
+
+    **« Instrument » s'oppose à « objet commun ».** Avoir {amber}un objet commun{/amber}, c'est viser la même fin ; être {amber}un instrument{/amber}, c'est servir la fin d'un autre. La politique vise la {violet}félicité publique{/violet} ; la religion regarde autre chose, et prête seulement son crédit.
+
+    **« Dans l'origine » limite l'usage au moment du cercle.** L'instrument était nécessaire parce que le peuple ne pouvait pas encore comprendre (§9). Une fois formé par ses lois, il a l'esprit qui lui manquait ; {coral}la raison qui justifiait le recours aux Dieux disparaît avec l'enfance du peuple{/coral}.
+
+    ! L'instrument est {green}la religion{/green}, et celle qui s'en sert {green}la politique{/green}. Lire l'inverse, {red}la politique au service de la religion{/red}, retournerait le chapitre.
   passage:
     label: "§12"
     part: "L'autorité du ciel"
     text: "Il ne faut pas de tout ceci conclure avec Warburton que la politique et la religion aient parmi nous un objet commun, mais que dans l'origine des nations l'une sert d'instrument à l'autre."
-  points: []
+  points:
+  - id: "rousseau-legislateur-p12-c1"
+    sentence: "« dans l'origine des nations l'une sert d'___ à l'autre »"
+    answer: "instrument"
+    alt: []
+  - id: "rousseau-legislateur-p12-c2"
+    sentence: "« ___ l'une sert d'___ à l'autre »"
+    answer: "dans l'origine des nations ; instrument"
+    alt: []
+  - id: "rousseau-legislateur-p12-e1"
+    sentence: "Le §12 de II, 7 borne la solution : la religion sert la politique __à l'___ des nations,__ quand le peuple ne peut pas encore comprendre ses lois."
+    answer: "origine"
+    alt: []
+  - id: "rousseau-legislateur-p12-x1"
+    sentence: "Contre ___, __Rousseau nie que politique et religion aient « parmi nous un **objet commun** »__ (II, 7, §12)."
+    answer: "Warburton"
+    alt: []
+  - id: "rousseau-legislateur-p12-x2"
+    sentence: "*Du contrat social*, IV, 8 : la loi chrétienne est au fond « __plus ___ qu'utile__ à la forte constitution de l'État »."
+    answer: "nuisible"
+    alt: []
+- id: "rousseau-legislateur-o1"
+  title: "Ce que le chapitre établit, et sa portée"
+  notes: |-
+    **Le chapitre établit {coral}qu'on peut donner des lois à un peuple sans être son maître{/coral} ; il laisse sans preuve {amber}qu'un tel homme se trouve{/amber}.**
+
+    **Trois choses sont démontrées** : que la tâche dépasse les règlements, puisqu'il faut changer les hommes (§3) ; que le Législateur n'a aucun droit de faire la loi, parce que seul le vote révèle la volonté générale (§7) ; que ni la force ni le raisonnement ne suffisent à l'origine (§9). **Une chose est seulement supposée** : l'existence du Législateur, que l'histoire atteste sans que Rousseau l'explique. Un homme formé par de bonnes lois avant qu'il y en ait renvoie au même cercle que le peuple.
+
+    **La difficulté est de savoir ce qu'il reste au peuple.** S'il ne fait que dire oui ou non à ce qu'un autre a conçu, sa souveraineté paraît maigre. Bernardi répond de deux manières (note 94) :
+    - le Législateur n'intervient que {amber}pour instituer la société{/amber} ; une fois instituée, c'est le peuple qui légifère ;
+    - il ne peut donner que {amber}ce que le peuple porte déjà{/amber}, dont il est la voix. La *Lettre à d'Alembert* demande ainsi, comme {yellow}Solon{/yellow}, {teal}« moins{/teal} les meilleures lois {teal}en elles-mêmes{/teal}, que les meilleures {teal}qu'il puisse comporter{/teal} dans la situation donnée ».
+
+    De là vient que trois chapitres sur le peuple (II, 8 à 10) suivent celui-ci.
+
+    **Les vraies lois du Législateur sont les mœurs.** II, 12 le dira de la plus importante de toutes, qui ne se grave {teal}« ni sur le marbre{/teal} ni sur l'airain, {teal}mais dans les cœurs{/teal} des citoyens ». On comprend pourquoi il lui fallait persuader : un décret n'atteint pas le cœur.
+
+    | Domaine | Ce que le chapitre en dit ou en permet |
+    | politique | concevoir la loi et la décider sont deux actes, que nul ne doit réunir |
+    | anthropologique | l'homme n'est pas citoyen par nature, il le devient par l'institution |
+    | religieux | la religion compte ici par son effet sur les hommes, non par sa vérité |
+    | moral | on peut obéir librement à une loi dont on ne saisit pas encore les raisons : c'est ce que le texte affirme, et le plus discuté |
+
+    ! Le Législateur n'est pas {red}un personnage permanent de l'État{/red} : il est {green}ce qui manque à un peuple qui commence{/green}.
+  passage:
+    label: "Prolongement"
+  tables:
+  - table: "domaine-ce-que-le-chapitre-en-dit-ou-en-permet"
+    exercises:
+    - {kind: bank, column: "Domaine"}
+  points:
+  - id: "rousseau-legislateur-o1-x1"
+    sentence: "II, 7 démontre qu'on peut donner des lois **sans être maître**, __mais il ne prouve pas que le Législateur ___.__"
+    answer: "existe"
+    alt: ["se trouve"]
+  - id: "rousseau-legislateur-o1-x2"
+    sentence: "Selon Bernardi, le Législateur n'intervient que __pour ___ la société ;__ ensuite, le **peuple** légifère lui-même."
+    answer: "instituer"
+    alt: []
+  - id: "rousseau-legislateur-o1-x3"
+    sentence: "*Lettre à d'Alembert* : il faut donner au peuple moins les meilleures lois en elles-mêmes __que les meilleures qu'il puisse ___.__"
+    answer: "comporter"
+    alt: []
+  - id: "rousseau-legislateur-o1-x4"
+    sentence: "*Du contrat social*, II, 12 : la plus importante des lois « ne se grave ni sur le marbre ni sur l'airain, __mais dans les ___ des citoyens »__."
+    answer: "cœurs"
+    alt: []
+- id: "rousseau-legislateur-o2"
+  title: "Confrontations : Platon et Machiavel"
+  notes: |-
+    **Rousseau hérite sa figure du Législateur de {sky}Platon{/sky} et de {sky}Machiavel{/sky}, mais il est le seul à {coral}lui ôter le pouvoir{/coral}.**
+
+    **Platon, dans le** *Politique* **: la loi remplace le roi qu'on ne trouve pas.** Un homme vraiment royal gouvernerait mieux que toute loi, car celle-ci {teal}« ne pourrait{/teal} jamais {teal}embrasser avec exactitude{/teal} ce qui est {teal}le meilleur et le plus juste{/teal} pour tous » (294a-b, trad. Brisson et Pradeau) ; faute de le voir paraître, il faut {teal}« nous rassembler{/teal} pour consigner {teal}par écrit des lois »{/teal} (301e). La loi est alors {red}un pis-aller{/red}. Pour Rousseau, elle est {green}le bien même{/green}, puisqu'elle seule rend libre ; l'homme rare sert à la faire naître, jamais à s'en passer.
+
+    **Platon, dans les** *Lois* **: le législateur doit persuader.** L'Athénien reproche aux législateurs d'ignorer qu'ils ont {teal}« deux instruments{/teal} pour légiférer, {teal}la persuasion et la contrainte »{/teal} (IV, 722b) ; chaque loi recevra donc {amber}un préambule{/amber}, qui y dispose les esprits. Rousseau garde la persuasion, mais son Législateur n'a pas {red}la contrainte{/red}.
+
+    **Machiavel, I, 11 : l'accord sur la religion.** Nul législateur, écrit-il, {teal}« qui n'ait eu recours{/teal} à l'entremise {teal}d'un dieu{/teal} pour faire accepter des lois {teal}exceptionnelles »{/teal} (*Discours sur la première décade de Tite-Live*, trad. Barincou). Rousseau le cite en note.
+
+    **Machiavel, I, 9 : le désaccord sur le pouvoir.** Pour fonder une république, il faut être seul, et le sage législateur {teal}« ne doit rien épargner{/teal} pour {teal}posséder lui seul toute l'autorité »{/teal} (trad. Périès) ; {yellow}Romulus{/yellow} est ainsi excusé du meurtre de son frère. Rousseau pose la règle contraire (§4), et son exemple est {yellow}Lycurgue{/yellow}, qui abdique.
+
+    | Texte | Le législateur dispose | Sa place |
+    | Platon, *Politique* | de la science royale | au-dessus des lois, s'il existait |
+    | Platon, *Lois* | de la persuasion et de la contrainte | auteur des lois et de leurs préambules |
+    | Machiavel, *Discours* | de toute l'autorité et de la religion | seul maître, le temps de fonder |
+    | Rousseau, *Contrat social* | de la persuasion seule | hors de la constitution |
+
+    ! Rousseau n'est pas {red}l'adversaire de Machiavel sur toute la ligne{/red} : il lui prend {green}le recours aux Dieux{/green} et lui refuse {green}la réunion des pouvoirs{/green}.
+  passage:
+    label: "Prolongement"
+  tables:
+  - table: "texte-le-legislateur-dispose-sa-place"
+    exercises:
+    - {kind: bank, column: "Le législateur dispose"}
+  points:
+  - id: "rousseau-legislateur-o2-x1"
+    sentence: "**Platon**, *Politique*, 301e : faute d'un roi véritable, il faut « nous rassembler __pour consigner par écrit des ___ »__."
+    answer: "lois"
+    alt: []
+  - id: "rousseau-legislateur-o2-x2"
+    sentence: "Pour le Platon du *Politique*, la **loi** est un pis-aller ; __pour Rousseau, elle est ce qui rend ___.__"
+    answer: "libre"
+    alt: []
+  - id: "rousseau-legislateur-o2-x3"
+    sentence: "**Platon**, *Lois*, IV, 722b : le législateur a « deux instruments pour légiférer, __la ___ »__."
+    answer: "persuasion et la contrainte"
+    alt: []
+  - id: "rousseau-legislateur-o2-x4"
+    sentence: "**Machiavel**, *Discours*, I, 9 : le législateur ne doit rien épargner « pour posséder __lui seul toute l'___ »__."
+    answer: "autorité"
+    alt: []
+  - id: "rousseau-legislateur-o2-x5"
+    sentence: "Machiavel prend pour modèle Romulus, resté seul maître ; __Rousseau, contre lui, choisit ___, qui **abdique**.__"
+    answer: "Lycurgue"
+    alt: []
+- id: "rousseau-legislateur-o3"
+  title: "Le peuple est-il encore libre ? Constant, Bastiat"
+  notes: |-
+    **Les libéraux du XIXe siècle lisent dans ce chapitre {red}la mise en tutelle du peuple{/red}. La question porte sur {amber}ce que vaut un consentement qu'on a entraîné{/amber}.**
+
+    **L'objection a un appui chez Rousseau lui-même.** *Émile*, II, conseille au précepteur de laisser croire à l'enfant qu'il est le maître : {teal}« Il n'y a point{/teal} d'{teal}assujettissement si parfait{/teal} que celui qui garde {teal}l'apparence de la liberté »{/teal}. Si le Législateur est au peuple ce que le précepteur est à l'enfant, les « suffrages libres » du §7 pourraient n'être {red}qu'une apparence{/red}.
+
+    **Benjamin Constant vise l'étendue du pouvoir.** Dans *De la liberté des Anciens comparée à celle des Modernes*, il reproche à Rousseau d'avoir transporté chez les Modernes la souveraineté des cités antiques, et d'avoir ainsi {teal}« fourni{/teal} néanmoins de {teal}funestes prétextes{/teal} à plus d'un genre de {teal}tyrannie »{/teal}. Changer la nature humaine serait, pour un Moderne, toucher à l'{violet}indépendance individuelle{/violet}, qu'aucune autorité ne doit atteindre.
+
+    **Frédéric Bastiat vise le rapport du Législateur au peuple.** *La Loi* cite les §2 et §3 de notre chapitre et demande ce que deviennent les hommes dans l'image du mécanicien : {teal}« La machine{/teal} qu'on monte et qui marche, ou plutôt {teal}la matière brute{/teal} dont la machine est faite ! » Rousseau supposerait {red}« l'entière passivité du genre humain »{/red}, dans le rapport de {yellow}l'argile au potier{/yellow}.
+
+    **Le chapitre a de quoi répondre**, sans lever toute la difficulté :
+
+    | Objection | Réponse du texte | Ce qui reste en question |
+    | Le Législateur est un maître. | §4 et §7 : il n'a aucun droit, le peuple vote. | un vote entraîné par les Dieux est-il éclairé ? |
+    | Le peuple n'est qu'une matière. | §5 : il est nommé auteur de ses lois. | il est auteur de lois qu'il n'a pas conçues |
+    | On lui ment sur l'origine des lois. | §11 et §12 : la ruse seule ne dure pas, et l'usage est limité à l'origine. | qui dira quand l'origine est finie ? |
+
+    **L'enjeu dépasse Rousseau** : toute éducation à la liberté commence par agir sur quelqu'un qui n'est pas encore libre. Le cercle du §9 est aussi {coral}celui de l'éducation{/coral}.
+
+    ! Bastiat prend le Législateur pour {red}un maître du peuple{/red} parce qu'il s'arrête aux §2 et §3 : le §7, qu'il ne cite pas, {green}soumet sa proposition au vote{/green}.
+  passage:
+    label: "Prolongement"
+  tables:
+  - table: "objection-reponse-du-texte-ce-qui-reste-en-question"
+    exercises:
+    - {kind: bank, column: "Réponse du texte"}
+  points:
+  - id: "rousseau-legislateur-o3-x1"
+    sentence: "*Émile*, II : « Il n'y a point d'assujettissement si parfait __que celui qui garde l'___ de la liberté »__."
+    answer: "apparence"
+    alt: []
+  - id: "rousseau-legislateur-o3-x2"
+    sentence: "Selon **Constant**, Rousseau a « fourni néanmoins __de funestes prétextes à plus d'un genre de ___ »__, en transportant chez les Modernes la souveraineté antique."
+    answer: "tyrannie"
+    alt: []
+  - id: "rousseau-legislateur-o3-x3"
+    sentence: "**Bastiat** reproche à Rousseau de supposer __« l'entière ___ du genre humain »__ devant le Législateur (*La Loi*)."
+    answer: "passivité"
+    alt: []
+  - id: "rousseau-legislateur-o3-x4"
+    sentence: "À qui fait du Législateur un maître, II, 7, §7 répond __que sa proposition est soumise aux ___ du peuple.__"
+    answer: "suffrages"
+    alt: ["suffrages libres"]
+  - id: "rousseau-legislateur-o3-x5"
+    sentence: "Le cercle du §9 de II, 7 vaut pour toute ___ : __elle agit sur quelqu'un qui n'est pas encore **libre**, afin qu'il le devienne.__"
+    answer: "éducation"
+    alt: []
