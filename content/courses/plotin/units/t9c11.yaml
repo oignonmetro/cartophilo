@@ -1,6 +1,8 @@
 # Unité de texte (voir content/textes.md) : Plotin, traité 9 [VI, 9], Sur le
 # Bien ou l'Un, chapitre 11, traduction GF (éd. L. Brisson et J.-F. Pradeau).
-# Découpage seul : rappels et cartes à écrire.
+# Remplie le 2026-12-24 d'après le plan et les notes 173 à 199 de la GF et les
+# chapitres 3 à 10 du traité. Citations réduites à trois formules clefs, à la
+# demande de l'utilisateur.
 
 id: "t9c11"
 title: "Fuir seul vers lui seul (traité 9, chap. 11)"
@@ -10,111 +12,519 @@ icon: "page"
 color: "coral"
 depth: "normale"
 lessons:
+- id: "t9c11-i1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le chapitre 11 clôt le traité 9,** {sky}***Sur le Bien ou l'Un***{/sky} **: il décrit {coral}l'union de l'âme avec l'Un{/coral} après coup, à partir de l'{amber}image{/amber} qu'elle en garde, et montre que {green}s'unir à lui, c'est parvenir à soi-même{/green}.**
+
+    **Pourquoi décrire l'union seulement à la fin.** Le traité a d'abord démontré que tout être est par l'unité (chap. 1), que cette unité n'est ni l'être ni l'Intellect (chap. 2), et que la science ne peut donc l'atteindre, puisque « la science est un discours, et le discours est multiple » (chap. 4). Il ne restait qu'une voie : non plus connaître l'Un, mais {coral}s'unir à lui{/coral}. Le chapitre 10 l'a dit ; le chapitre 11 en tire ce qu'on peut en dire.
+
+    __Comment parler d'une expérience où il n'y avait plus personne pour regarder, ni rien à regarder ?__ C'est la difficulté du chapitre. Il y répond en donnant ses mots pour des images, et en indiquant le chemin plutôt que l'objet.
+
+    | Lieu | Ce qui s'y joue |
+    | l. 1-4 | Le divin **ne peut être révélé** à qui ne l'a pas vu. |
+    | l. 4-16 | Celui qui voyait **ne faisait qu'un** avec ce qu'il voyait : plus de désir, plus de pensée, un repos. |
+    | l. 16-23 | Il a dépassé le beau et les vertus, comme on laisse les statues pour entrer dans le **sanctuaire**. |
+    | l. 23-33 | Ce n'était pas une contemplation, mais une **extase** ; tout cela n'est qu'image. |
+    | l. 33-43 | En montant, l'âme ne parvient pas à autre chose, mais à **elle-même**. |
+    | l. 43-51 | Quand on retombe, la **vertu** permet de remonter ; telle est la vie des dieux : **fuir seul** vers lui seul. |
+
+    **Une fin célèbre.** Porphyre a placé ce traité au bout des *Ennéades* : dans son ordre, ces lignes sont les dernières de toute l'œuvre.
+
+    ! Le traité 9 est l'un des premiers que Plotin ait écrits. Cette page n'est pas l'aboutissement de sa vie, mais une position qu'il a tenue tôt.
+  passage:
+    label: "Introduction"
+  tables:
+  - table: "lieu-ce-qui-s-y-joue"
+    exercises:
+    - kind: "bank"
+      column: "Ce qui s'y joue"
+  points:
+  - id: "t9c11-i1-e1"
+    sentence: "Au chapitre 4 du traité 9, l'Un échappe à la science parce que « la science est un **___** », __et que celui-ci est multiple__."
+    answer: "discours"
+    alt: []
+  - id: "t9c11-i1-e2"
+    sentence: "L'Un ne pouvant être __connu__ sans devenir deux, il ne reste à l'âme qu'à **___** à lui."
+    answer: "s'unir"
+    alt:
+    - "être unie"
+  - id: "t9c11-i1-e3"
+    sentence: "Dans __l'ordre de Porphyre__, le chapitre 11 du traité 9 est **la ___ des *Ennéades***."
+    answer: "fin"
+    alt:
+    - "dernière page"
 - id: "t9c11-p1"
   title: "Ne rien révéler aux non-initiés"
-  notes: ""
+  notes: |-
+    **Les Mystères interdisent de parler aux non-initiés, et Plotin en donne la raison :** {coral}**ce n'est pas que le divin doive être caché, c'est qu'il ne peut pas être montré.**{/coral}
+
+    **L'ouverture prévient le lecteur sur ce qui va suivre.** Avant de décrire l'union, Plotin dit qu'aucune description n'en tiendra lieu. Elle recueille le chapitre 10, qui s'achevait sur la difficulté de parler de la contemplation.
+
+    **L'interdiction devient une impossibilité.** Dans les cultes à mystères, le secret est une règle : l'initié pourrait parler, il n'en a pas le droit. Plotin inverse l'explication. On n'interdit pas ici de livrer une information ; {amber}il n'y a pas d'information à livrer{/amber}, parce que voir l'Un, c'est l'avoir été. {yellow}On peut décrire une ville à qui ne l'a pas visitée, non une couleur à qui ne l'a jamais vue{/yellow}.
+
+    **Un écho de {sky}Platon{/sky}.** La *Lettre VII* (341c) dit de même que les choses les plus importantes ne s'enseignent pas comme les autres sciences : elles naissent dans l'âme « soudain », comme une lumière. La philosophie peut {green}conduire{/green} jusqu'au seuil ; elle ne franchit pas le seuil pour un autre.
+
+    ! Ce n'est pas un ésotérisme : Plotin ne cache rien à personne. Chacun peut voir, s'il fait le chemin.
   passage:
     label: "l. 1-4"
     part: "L'interdiction des Mystères"
     text: |-
       C'est ce que veut dire l'interdiction, faite dans les Mystères d'ici-bas, de ne rien révéler aux non-initiés ; c'est parce que le divin ne peut être révélé qu'elle interdit de le montrer à quelqu'un qui n'a pas eu le bonheur de le voir.
-  points: []
+  points:
+  - id: "t9c11-p1-e1"
+    sentence: "Pour Plotin, l'interdiction des Mystères signifie que le divin __n'est pas tenu secret__, mais qu'il **ne peut être ___**."
+    answer: "révélé"
+    alt:
+    - "montré"
+  - id: "t9c11-p1-e2"
+    sentence: "On ne peut transmettre la vision de l'Un parce que __voir l'Un, c'est l'avoir **___**__."
+    answer: "été"
+    alt: []
+  - id: "t9c11-p1-e3"
+    sentence: "Dans la ***Lettre VII***, Platon dit que le savoir le plus important naît dans l'âme « **___** », __comme une lumière__."
+    answer: "soudain"
+    alt: []
 - id: "t9c11-p2"
   title: "Il n'y avait pas deux choses"
-  notes: ""
+  notes: |-
+    {coral}**Dans l'union, il n'y a plus un voyant et une chose vue**{/coral} **; il en reste pourtant** {amber}**une image**{/amber}**, dont tout le chapitre se nourrit.**
+
+    **Ce passage dit à la fois pourquoi l'union est indicible et comment on peut en parler.** Indicible, puisque parler suppose un objet distinct de celui qui parle. Dicible tout de même, à cause du souvenir : {amber}la suite du chapitre est écrite d'après cette image{/amber}.
+
+    **« Comme si ce qui était vu n'était pas vu, mais était uni ».** Voir demande une distance : l'œil ne voit pas ce qui est collé à lui. Or l'Un n'a ni parties ni différence. S'il restait en face de l'âme, il serait un terme d'un couple, donc plus l'Un. {coral}C'est l'objet lui-même qui exige que la vision se change en union.{/coral} Le chapitre 10 donnait l'image de deux centres qui coïncident : « ils sont un et ne redeviennent deux que s'ils se séparent ».
+
+    **Le temps des verbes.** « Il n'y avait pas », « il était devenu » : tout est au passé. Celui qui parle est redescendu. Dans l'union, personne ne dit « je suis uni ».
+
+    ! L'image gardée n'est pas l'Un, ni un portrait de l'Un, qui n'a pas de forme. C'est la trace de ce que l'âme était devenue.
   passage:
     label: "l. 4-16"
     part: "Ne faire qu'un avec ce qu'on voit"
     text: |-
       Donc, puisqu'il n'y avait pas deux choses, mais que celui qui voyait ne faisait qu'un avec ce qui était vu, comme si ce qui était vu n'était pas vu, mais était uni à celui qui voyait, s'il peut se souvenir de ce qu'il était devenu quand il était uni à lui, il en gardera en lui-même l'image.
-  points: []
+  points:
+  - id: "t9c11-p2-c1"
+    sentence: "« celui qui voyait ___ avec ce qui était vu »"
+    answer: "ne faisait qu'un"
+    alt: []
+  - id: "t9c11-p2-e1"
+    sentence: "Dans l'union, l'âme et l'Un sont comme __deux **___** qui coïncident__ : deux seulement s'ils se séparent."
+    answer: "centres"
+    alt: []
+  - id: "t9c11-p2-e2"
+    sentence: "Celui qui a été uni à l'Un peut en parler parce qu'il en garde en lui **l'___**."
+    answer: "image"
+    alt: []
+  - id: "t9c11-p2-e3"
+    sentence: "L'Un ne peut rester __en face__ de l'âme : il serait l'un des termes d'**un ___**, et ne serait plus l'Un."
+    answer: "couple"
+    alt: []
+  - id: "t9c11-p2-e4"
+    sentence: "Plotin décrit l'union **au ___**, parce que __celui qui parle en est redescendu__."
+    answer: "passé"
+    alt: []
 - id: "t9c11-p2b"
   title: "Ni passion, ni désir, ni intellection"
-  notes: ""
+  notes: |-
+    **Uni à l'Un, l'homme n'a plus en lui** {pink}**ni différence, ni passion, ni désir**{/pink}**,** {coral}**ni même raison ou intellection : il n'est plus lui-même.**{/coral}
+
+    **La phrase tire les conséquences de l'unité, dans un ordre qui monte.** Elle ôte d'abord ce que chacun accepterait de perdre, les passions ; puis ce que le philosophe tient pour le meilleur, la pensée ; enfin le moi. {amber}Chaque retrait est plus coûteux que le précédent.{/amber}
+
+    **Pourquoi le désir cesse.** Désirer, c'est viser ce qu'on n'a pas. Uni à ce que tout désire, on n'a plus rien devant soi. Le désir ne s'éteint pas par ascèse, mais parce qu'il est comblé.
+
+    **Pourquoi même l'intellection disparaît.** Penser, c'est distinguer : il y a ce qui pense et ce qui est pensé, et les objets pensés sont plusieurs. L'Intellect lui-même est donc multiple. {coral}Pour être un avec l'Un, il faut laisser ce que l'âme a de plus haut.{/coral}
+
+    **« Plus du tout lui-même ».** Le « lui-même » que chacun connaît est un être distinct des autres. Sans différence, ce moi n'a plus de contour. Plotin ajoute « s'il faut dire cela aussi » : il sent la phrase dangereuse, et la corrigera plus loin, en disant que l'âme parvient {green}à elle-même{/green}.
+
+    ! Dépasser la raison n'est pas tomber au-dessous d'elle : l'âme ne la quitte qu'après l'avoir exercée jusqu'au bout.
   passage:
     label: "l. 4-16"
     part: "Ne faire qu'un avec ce qu'on voit"
     text: |-
       Il était lui-même un, car il n'avait en lui-même aucune différence, ni par rapport à lui-même ni par rapport aux autres choses ; en effet, rien ne s'agitait en lui, il n'y avait ni passion, ni désir d'autre chose lorsqu'il était parvenu là-bas. Mais il n'y avait même plus de raison, ni d'intellection, et il n'était plus du tout lui-même, s'il faut dire cela aussi.
-  points: []
+  points:
+  - id: "t9c11-p2b-e1"
+    sentence: "Dans l'union avec l'Un, **le désir** cesse non par ascèse, mais parce qu'il est **___**."
+    answer: "comblé"
+    alt: []
+  - id: "t9c11-p2b-e2"
+    sentence: "Dans l'union, il n'y a plus d'**intellection**, car penser suppose __une **___**__ entre ce qui pense et ce qui est pensé."
+    answer: "distinction"
+    alt:
+    - "différence"
+    - "dualité"
+  - id: "t9c11-p2b-e3"
+    sentence: "L'âme unie à l'Un perd d'abord les passions, puis **la ___**, __enfin le moi__."
+    answer: "pensée"
+    alt:
+    - "raison"
+  - id: "t9c11-p2b-e4"
+    sentence: "« Il n'était plus du tout **lui-même** » : le moi ordinaire se définit par sa **___** __avec les autres choses__."
+    answer: "différence"
+    alt: []
 - id: "t9c11-p2c"
   title: "Devenu lui-même le repos"
-  notes: ""
+  notes: |-
+    **L'homme uni à l'Un est** {amber}**comme possédé par le dieu**{/amber}**, et pourtant** {green}**tranquille**{/green} **: il n'est pas seulement en repos,** {coral}**il est devenu le repos.**{/coral}
+
+    **Le passage passe des négations à ce qu'elles laissent.** On vient d'apprendre tout ce qui a disparu ; il fallait montrer que le résultat n'est pas un vide, mais un état plein, « calme parfait ».
+
+    **Une possession sans délire.** « Possédé par le dieu » traduit un verbe apparenté à notre mot « enthousiasme ». Chez {sky}Platon{/sky}, il dit la fureur du poète (*Ion*) ou de l'amant (*Phèdre*), que le dieu met hors d'eux. Plotin garde l'idée que {amber}l'initiative n'est plus dans l'homme{/amber}, mais il en retire l'agitation : ce possédé est tranquille.
+
+    **« Sans plus tourner autour de lui-même ».** Au chapitre 8, l'âme est comme un cercle qui tourne autour de son centre. Tourner, c'est encore être à distance. Une fois au centre, il n'y a plus de cercle à parcourir.
+
+    **Avoir le repos, être le repos.** Une chose en repos pourrait se remettre en mouvement : le repos lui arrive. Devenir le repos, c'est n'avoir plus en soi aucun principe d'agitation. {coral}La formule dit l'union par sa conséquence : l'âme est devenue ce qu'elle a rejoint.{/coral}
+
+    ! « Dans la solitude » ne veut pas dire abandonné : rien n'est là avec lui, parce que rien n'est plus autre que lui.
   passage:
     label: "l. 4-16"
     part: "Ne faire qu'un avec ce qu'on voit"
     text: |-
       Mais comme s'il était ravi, ou plutôt possédé par le dieu, il se trouvait tranquillement dans la solitude et dans un état de calme parfait, sans s'éloigner d'aucune manière de sa propre réalité, sans plus tourner autour de lui-même, mais en restant « en repos », et en étant, pour ainsi dire, devenu lui-même le repos.
-  points: []
+  points:
+  - id: "t9c11-p2c-e1"
+    sentence: "Plotin reprend à Platon **la possession divine** du poète et de l'amant, mais il en retire **l'___**."
+    answer: "agitation"
+    alt:
+    - "délire"
+    - "fureur"
+  - id: "t9c11-p2c-e2"
+    sentence: "Uni à l'Un, l'homme n'est pas seulement tranquille : il est **devenu lui-même le ___**."
+    answer: "repos"
+    alt: []
+  - id: "t9c11-p2c-e3"
+    sentence: "Au chapitre 8 du traité 9, l'âme est __un cercle qui tourne__ ; dans l'union, elle ne tourne plus, car elle a rejoint **le ___**."
+    answer: "centre"
+    alt: []
+  - id: "t9c11-p2c-e4"
+    sentence: "« Dans la **solitude** » : l'homme uni à l'Un est seul parce que rien n'est plus **___** que lui."
+    answer: "autre"
+    alt: []
 - id: "t9c11-p3"
   title: "Au-delà du beau et du chœur des vertus"
-  notes: ""
+  notes: |-
+    **L'âme laisse derrière elle** {pink}**le beau et les vertus**{/pink}**, comme on passe** {yellow}**devant les statues d'un temple**{/yellow} **pour entrer dans le sanctuaire où est** {coral}**le dieu lui-même**{/coral}**.**
+
+    **L'image met en ordre tout le chemin du traité.** Elle dit ce que valent les étapes précédentes : elles sont nécessaires, et elles ne sont pas le terme.
+
+    | Le temple | Ce qu'il figure |
+    | entrer dans le temple | passer du sensible à l'intelligible |
+    | les statues | le beau et les vertus, images du dieu |
+    | entrer dans le sanctuaire | passer de l'intelligible à l'Un |
+    | les statues revues en sortant | une contemplation secondaire |
+
+    **Un pas de plus que {sky}Platon{/sky}.** Dans le *Banquet*, l'amant monte de la beauté des corps jusqu'au beau en soi, qui est le terme. Ici, le beau est à son tour dépassé. {coral}Ce qui fait la beauté des Formes n'est pas une Forme de plus, mais leur source.{/coral}
+
+    **Les statues sont les premières choses revues.** Le détail compte : celui qui redescend ne retombe pas d'un coup dans le sensible. Il retrouve d'abord les vertus et le beau, {amber}qui lui serviront à remonter{/amber} : la fin du chapitre le dira.
+
+    ! Dépasser les vertus n'est pas s'en dispenser. On ne parvient au sanctuaire qu'en traversant le temple.
   passage:
     label: "l. 16-23"
     part: "Les statues et le sanctuaire"
     text: |-
       Il n'était plus parmi les belles choses, et sa course l'avait déjà conduit au-delà du beau et il avait même déjà dépassé le chœur des vertus, comme celui qui est rentré à l'intérieur d'un sanctuaire, après avoir laissé derrière lui les statues élevées dans le temple, et qui sont cependant les premières qu'il verra lorsqu'il sortira à nouveau après la contemplation et l'union qu'il aura eues à l'intérieur, non pas avec une statue ou avec une image, mais avec le dieu lui-même. Les statues ne feront l'objet que d'une contemplation secondaire.
-  points: []
+  points:
+  - id: "t9c11-p3-e1"
+    sentence: "Dans l'image du temple, au traité 9, **les statues** figurent __le beau et les **___**__."
+    answer: "vertus"
+    alt: []
+  - id: "t9c11-p3-e2"
+    sentence: "Dans l'image du temple, passer __de l'intelligible à l'Un__, c'est entrer dans **le ___**."
+    answer: "sanctuaire"
+    alt: []
+  - id: "t9c11-p3-e3"
+    sentence: "Le *Banquet* de Platon s'arrête **au ___ en soi** ; __Plotin le dépasse__ vers sa source, l'Un."
+    answer: "beau"
+    alt: []
+  - id: "t9c11-p3-e4"
+    sentence: "Dans le sanctuaire, l'âme s'unit non pas __à une statue ou à une image__, mais **au ___**."
+    answer: "dieu lui-même"
+    alt:
+    - "dieu"
+  - id: "t9c11-p3-e5"
+    sentence: "Celui qui sort du sanctuaire revoit **d'abord les ___** : les vertus et le beau l'aideront __à remonter__."
+    answer: "statues"
+    alt: []
 - id: "t9c11-p4"
   title: "Extase, simplification et donation de soi"
-  notes: ""
+  notes: |-
+    **Plotin corrige son propre mot :** {pink}**« contemplation »**{/pink} **suppose encore deux termes ;** {coral}**l'union est plutôt une extase, une simplification et une donation de soi.**{/coral}
+
+    **La phrase cherche le mot juste et n'en trouve pas un seul.** Le vocabulaire de la vue a conduit le traité jusqu'ici ; au moment de l'union, il devient trompeur. D'où la série de termes, dont chacun corrige ce que les autres laisseraient croire.
+
+    ? Extase (*ekstasis*) : littéralement, la sortie de soi. Le mot ne désigne pas un transport ni une vision extraordinaire, mais le fait de n'être plus enfermé dans ce qu'on était. Voir [[g-henosis|l'entrée Hénose du glossaire]].
+
+    **Ce que chaque mot apporte.**
+
+    | Mot | Ce qu'il dit de l'union |
+    | extase (*ekstasis*) | on sort de son moi distinct |
+    | simplification (*haplôsis*) | on retranche le multiple, on n'ajoute rien |
+    | donation de soi (*epidosis*) | on s'abandonne, et l'on s'accroît |
+    | contact (*haphê*) | plus aucune distance, à la différence de la vue |
+    | repos (*stasis*) | aucun mouvement vers autre chose |
+
+    **Simplifier, c'est ressembler.** L'Un est simple. {coral}On ne le rejoint donc pas en acquérant quelque chose, mais en se défaisant de tout ce qui n'est pas simple.{/coral} Le traité 1 (chap. 9) le disait du sculpteur, qui embellit la statue {yellow}en enlevant{/yellow}.
+
+    **« S'il regarde d'une autre manière, il ne trouve plus rien ».** Qui cherche l'Un comme un objet ne le trouve pas : non qu'il soit absent, mais parce qu'{amber}il n'est pas un objet{/amber}.
+
+    ! Donner et sortir de soi ne sont pas une perte. *Epidosis* veut dire à la fois « abandon » et « accroissement ».
   passage:
     label: "l. 23-33"
     part: "Une autre manière de voir"
     text: |-
       Et peut-être n'était-ce pas une contemplation, mais une autre manière de voir, une extase, une simplification et une donation de soi, une aspiration au contact, une forme de repos, une méditation qui aspire à l'union dans la coïncidence, si l'on veut contempler ce qui se trouve à l'intérieur du sanctuaire. Mais s'il regarde d'une autre manière, il ne trouve plus rien.
-  points: []
+  points:
+  - id: "t9c11-p4-c1"
+    sentence: "« Et peut-être n'était-ce pas une contemplation, mais une autre manière de voir, une extase, ___ et une donation de soi »"
+    answer: "une simplification"
+    alt: []
+  - id: "t9c11-p4-c2"
+    sentence: "« Et peut-être n'était-ce pas une contemplation, mais une autre manière de voir, ___ »"
+    answer: "une extase, une simplification et une donation de soi"
+    alt: []
+  - id: "t9c11-p4-e1"
+    sentence: "Le mot « **contemplation** » ne convient plus à l'union, car il suppose encore __deux **___**__."
+    answer: "termes"
+    alt:
+    - "choses"
+  - id: "t9c11-p4-e2"
+    sentence: "**L'extase** (*ekstasis*) désigne littéralement __la **___** de soi__."
+    answer: "sortie"
+    alt: []
+  - id: "t9c11-p4-e3"
+    sentence: "L'âme rejoint l'Un, qui est simple, __non en acquérant__, mais **en ___**."
+    answer: "retranchant"
+    alt:
+    - "se simplifiant"
+    - "enlevant"
+  - id: "t9c11-p4-e4"
+    sentence: "Le terme grec *epidosis*, « donation de soi », signifie à la fois __« abandon »__ et **« ___ »**."
+    answer: "accroissement"
+    alt: []
+  - id: "t9c11-p4-e5"
+    sentence: "Qui cherche l'Un __comme un **___**__ ne trouve rien."
+    answer: "objet"
+    alt: []
 - id: "t9c11-p4b"
   title: "Des images et leur énigme"
-  notes: ""
+  notes: |-
+    {coral}**Tout ce qui vient d'être dit n'est qu'image**{/coral} **: le discours** {amber}**suggère par énigmes**{/amber}**, et** {green}**seul celui qui entre dans le sanctuaire voit**{/green}**.**
+
+    **Plotin fixe ici la valeur de ses propres pages.** Le chapitre 11 est plein d'images, le temple, les statues, l'extase. Sans cet avertissement, on les prendrait pour un compte rendu.
+
+    **Une énigme n'est pas une erreur.** Elle dit vrai à condition d'être déchiffrée. Plotin compare le philosophe au prêtre qui sait interpréter les rites : l'un voit des gestes, l'autre ce qu'ils signifient. De même, « sanctuaire » ne dit rien de l'Un, mais {amber}indique ce qu'il faut faire{/amber} : laisser l'extérieur, aller vers le dedans.
+
+    **Deux degrés de savoir.** Résoudre l'énigme n'est pas encore contempler. Le prêtre avisé « peut avoir la contemplation véritable en entrant » : {coral}la compréhension ouvre la porte, elle ne remplace pas l'entrée.{/coral} {yellow}Bien lire une carte n'est pas être arrivé{/yellow}.
+
+    ! Dire que ce sont des images ne revient pas à dire que tout discours se vaut : certaines images orientent, d'autres égarent.
   passage:
     label: "l. 23-33"
     part: "Une autre manière de voir"
     text: |-
       Il faut le dire, tout cela ce ne sont que des images ; elles suggèrent donc énigmatiquement aux interprètes avisés comment ce dieu peut être vu ; mais un prêtre avisé, qui trouve la solution de l'énigme, peut avoir la contemplation véritable en entrant dans le sanctuaire.
-  points: []
+  points:
+  - id: "t9c11-p4b-e1"
+    sentence: "À la fin du traité 9, Plotin avertit que tout ce qu'il a dit de l'union n'est que **des ___**, __à interpréter comme des énigmes__."
+    answer: "images"
+    alt: []
+  - id: "t9c11-p4b-e2"
+    sentence: "Pour Plotin, __résoudre l'énigme__ de l'union ne suffit pas : il faut **___ dans le sanctuaire**."
+    answer: "entrer"
+    alt: []
+  - id: "t9c11-p4b-e3"
+    sentence: "Les images de l'union ne décrivent pas l'Un : elles indiquent __ce que l'**___** doit faire__."
+    answer: "âme"
+    alt: []
 - id: "t9c11-p4c"
   title: "Le semblable s'unit au semblable"
-  notes: ""
+  notes: |-
+    **Même sans entrer, le sage sait à quelle condition on voit :** {coral}**on voit le principe par le principe, et le semblable s'unit au semblable.**{/coral}
+
+    **Le passage donne la loi dont l'union est l'application.** Les images ont suggéré ; voici la raison. Elle vaut même pour qui n'a pas fait l'expérience, et c'est pourquoi la philosophie garde un sens hors de l'extase.
+
+    **Une très vieille règle.** Que le semblable soit connu par le semblable se trouve déjà chez {sky}Empédocle{/sky} : nous connaissons la terre par la terre qui est en nous, l'eau par l'eau. Le traité 1 (chap. 9) en avait tiré que {yellow}l'œil ne verrait pas le soleil sans être devenu de la même nature que lui{/yellow}.
+
+    **Appliquée à l'Un, la règle change de portée.** D'ordinaire, elle explique une connaissance. Mais l'Un n'a pas de qualité par laquelle on lui ressemblerait. {coral}La seule manière de lui être semblable est d'être un.{/coral} Et il faut bien qu'il y ait déjà en nous quelque chose de lui, sinon rien en nous ne pourrait s'unir à lui : c'est le sens de « voir le principe {amber}par{/amber} le principe ».
+
+    ! « La source et le principe » est une expression du *Phèdre* (245c), où elle se dit de l'âme, principe du mouvement. Plotin la reporte sur l'Un.
   passage:
     label: "l. 23-33"
     part: "Une autre manière de voir"
     text: |-
       Et même s'il n'y entre pas, parce qu'il estime que ce sanctuaire est une chose invisible, et qu'il est « la source et le principe », il saura qu'on voit le principe par le principe et que le semblable s'unit au semblable.
-  points: []
+  points:
+  - id: "t9c11-p4c-e1"
+    sentence: "L'union est possible parce qu'il y a __déjà en nous__ quelque chose de l'Un : « on voit **___** »."
+    answer: "le principe par le principe"
+    alt: []
+  - id: "t9c11-p4c-e2"
+    sentence: "Que __le semblable connaisse le semblable__ est une idée ancienne, déjà présente chez **___**, pour qui nous connaissons la terre par la terre."
+    answer: "Empédocle"
+    alt: []
+  - id: "t9c11-p4c-e3"
+    sentence: "Le premier principe n'ayant __aucune qualité__, on ne lui devient **semblable** qu'en étant **___**."
+    answer: "un"
+    alt:
+    - "simple"
+  - id: "t9c11-p4c-e4"
+    sentence: "« La **source et le principe** », que le *Phèdre* disait __de l'**___**__, Plotin le dit de l'Un."
+    answer: "âme"
+    alt: []
 - id: "t9c11-p5"
   title: "Le reste de la contemplation"
-  notes: ""
+  notes: |-
+    **Qui attend l'union** {green}**ne néglige rien de ce qui y prépare**{/green} **: au-delà de toutes choses, il ne reste que** {coral}**ce qui est avant toutes choses**{/coral}**.**
+
+    **La phrase ramène de l'union au chemin.** On pourrait conclure de l'extase que les vertus et le savoir sont inutiles. Plotin l'exclut : le sage prend soin de tout ce que « l'âme peut avoir avant même de contempler ».
+
+    **Attendre n'est pas ne rien faire.** L'union ne se produit pas à volonté, puisqu'on n'y agit plus. {amber}Ce qui dépend de nous, c'est d'être prêt.{/amber} {yellow}On ne fait pas se lever le soleil, mais on peut se tourner vers l'horizon{/yellow} : le traité 32 emploiera cette image.
+
+    **« Le reste » est le principal.** Le mot étonne. Une fois passées toutes les choses, il n'y a plus de chose à atteindre. Ce qui « reste » n'en est donc pas une de plus, au bout de la série : {coral}c'est ce dont toute la série dépend.{/coral} Monter jusqu'au bout, c'est revenir à l'origine.
+
+    ! « Avant » n'a pas un sens temporel : l'Un est premier en ce que tout vient de lui, non parce qu'il aurait existé plus tôt.
   passage:
     label: "l. 33-43"
     part: "L'âme parvient à elle-même"
     text: |-
       Il ne négligera aucune des choses divines que l'âme peut avoir avant même de contempler, tandis qu'il attend le reste de la contemplation : le reste, pour celui qui est monté au-delà de toutes choses, c'est ce qui se trouve avant toutes choses.
-  points: []
+  points:
+  - id: "t9c11-p5-e1"
+    sentence: "L'union avec l'Un ne dépend pas de la volonté ; ce qui dépend de l'âme est **la ___**, __qu'il ne faut pas négliger__."
+    answer: "préparation"
+    alt: []
+  - id: "t9c11-p5-e2"
+    sentence: "Celui qui est monté __au-delà de toutes choses__ atteint ce qui est **___ toutes choses**."
+    answer: "avant"
+    alt: []
+  - id: "t9c11-p5-e3"
+    sentence: "L'Un est « **avant** toutes choses » non dans le temps, mais parce que __tout **___** de lui__."
+    answer: "vient"
+    alt:
+    - "dépend"
+    - "provient"
 - id: "t9c11-p5b"
   title: "En elle-même, donc en lui"
-  notes: ""
+  notes: |-
+    **L'âme peut** {pink}**descendre vers le mal**{/pink}**, jamais vers le néant ; et en montant,** {coral}**elle ne parvient pas à autre chose, mais à elle-même.**{/coral}
+
+    **Voici le résultat philosophique du chapitre.** « Il n'était plus du tout lui-même », disait Plotin de l'homme uni. On pouvait craindre un anéantissement. Le passage lève la crainte par une comparaison des deux directions.
+
+    **Vers le bas.** L'âme s'altère en se mêlant à ce qui n'est pas elle, le corps, la matière. Elle va « au mal, et de cette manière au non-être », mais pas jusqu'au « non-être absolu » : quelque chose la rattache toujours à son principe.
+
+    **Vers le haut.** L'âme quitte au contraire tout ce qui lui est étranger. Elle n'est plus « en autre chose », elle est donc en elle-même. Reste un pas : {amber}être en elle seule, c'est être en lui{/amber}. Car ce qu'elle a de plus intérieur n'est pas une chose à elle, c'est sa source. Le chapitre 7 l'avait annoncé : « celui qui s'est reconnu lui-même saura aussi d'où il vient ».
+
+    **« Au-delà de la réalité ».** {sky}Platon{/sky} le dit du Bien (*République*, VI, 509b). Plotin l'étend à l'âme unie, « dans la mesure où » elle est en relation avec lui.
+
+    | Direction | Où l'âme se trouve | Ce qu'elle devient |
+    | vers le bas | en autre chose | mauvaise, sans être anéantie |
+    | vers le haut | en elle-même, donc en l'Un | au-delà de la réalité |
+
+    ! L'âme ne se change pas en l'Un comme une chose en une autre. Il n'y a plus de différence à marquer entre eux tant que dure l'union.
   passage:
     label: "l. 33-43"
     part: "L'âme parvient à elle-même"
     text: |-
       Car l'âme ne parviendra certainement pas au non-être absolu, mais, si elle descend vers le bas, elle parviendra au mal, et de cette manière au non-être, mais non pas au non-être absolu ; tandis que, en courant dans la direction contraire, elle ne parviendra pas à quelque chose d'autre, mais à elle-même ; et de cette manière, parce qu'elle n'est pas en autre chose, elle ne sera en rien, mais en elle-même ; et le fait d'être en elle seule, et non pas en ce qui est, implique qu'elle est en lui ; car, dans la mesure où l'on est en relation avec lui, on n'est pas une réalité, mais on se trouve « au-delà de la réalité ».
-  points: []
+  points:
+  - id: "t9c11-p5b-c1"
+    sentence: "« en courant dans la direction contraire, elle ne parviendra pas à quelque chose d'autre, mais ___ »"
+    answer: "à elle-même"
+    alt: []
+  - id: "t9c11-p5b-e1"
+    sentence: "Même en descendant vers le mal, l'âme ne tombe jamais dans **le ___ absolu**, car __quelque chose la rattache à son principe__."
+    answer: "non-être"
+    alt: []
+  - id: "t9c11-p5b-e2"
+    sentence: "Pour l'âme, être __en elle seule__, c'est être **en ___**."
+    answer: "lui"
+    alt:
+    - "l'Un"
+  - id: "t9c11-p5b-e3"
+    sentence: "« **Au-delà de la réalité** » : Platon le dit __du **___**__ dans la *République*, Plotin l'étend à l'âme unie à l'Un."
+    answer: "Bien"
+    alt: []
+  - id: "t9c11-p5b-e4"
+    sentence: "En descendant, l'âme est **en autre chose** ; en montant, elle est **en ___**."
+    answer: "elle-même"
+    alt: []
 - id: "t9c11-p6"
   title: "De l'image au modèle"
-  notes: ""
+  notes: |-
+    **L'âme est** {violet}**une image de l'Un**{/violet} **: la remontée va de la copie au modèle ; et** {green}**si l'on retombe, la vertu ramène au savoir, et le savoir à lui**{/green}**.**
+
+    **Le passage répond à une question pratique : que faire quand l'union cesse ?** Elle cesse, puisque nous avons un corps (chap. 10). Il fallait donc que le chapitre ne laisse pas l'âme avec un simple regret.
+
+    **De l'image au modèle.** Si l'âme n'avait aucun rapport de ressemblance avec l'Un, partir de soi ne mènerait qu'à soi. Parce qu'elle en est l'image, {coral}se connaître est déjà être sur le chemin.{/coral} La « fin du voyage » vient de la *République* (VII, 532e), où elle nomme le terme de la dialectique.
+
+    **Un second chemin, ouvert à tous les moments.** Il a trois étapes : éveiller {amber}la vertu{/amber}, parvenir par elle à {amber}l'Intellect et au savoir{/amber}, puis par le savoir à {amber}lui{/amber}. Ce sont les statues du temple, retrouvées en sortant. L'extase ne se commande pas ; la vertu et l'étude, si.
+
+    **« Éveillant de nouveau ».** La vertu n'est pas perdue quand l'union s'interrompt : elle sommeille.
+
+    ! Le mystique de Plotin n'est pas dispensé de morale ni de philosophie : c'est par elles qu'il revient.
   passage:
     label: "l. 43-51"
     part: "La fin du voyage"
     text: |-
       Si donc on se voyait devenu cela, on se considérerait comme une copie de lui ; et si l'on partait de soi-même pour aller de l'image vers son modèle, on parviendrait à la « fin du voyage ». Si l'on déchoit de la contemplation, éveillant de nouveau la vertu qui est en lui et comprenant que l'on est ainsi embelli par les vertus, on se sentira à nouveau léger, en parvenant par l'intermédiaire de la vertu jusqu'à l'Intellect et au savoir, et par l'intermédiaire du savoir jusqu'à lui.
-  points: []
+  points:
+  - id: "t9c11-p6-e1"
+    sentence: "Quand l'union avec l'Un cesse, l'âme remonte par **la ___**, puis par __l'Intellect et le savoir__."
+    answer: "vertu"
+    alt: []
+  - id: "t9c11-p6-e2"
+    sentence: "Partir de soi mène jusqu'à l'Un parce que l'âme est **l'___** de l'Un, __qui est son modèle__."
+    answer: "image"
+    alt:
+    - "copie"
+  - id: "t9c11-p6-e3"
+    sentence: "La **« fin du voyage »**, que Plotin dit de l'union, nomme dans la *République* le terme de **la ___**."
+    answer: "dialectique"
+    alt: []
+  - id: "t9c11-p6-e4"
+    sentence: "Après l'union, la vertu n'est pas à acquérir, mais à **___** de nouveau."
+    answer: "éveiller"
+    alt: []
 - id: "t9c11-p6b"
   title: "Fuir seul vers lui seul"
-  notes: ""
+  notes: |-
+    {coral}**Telle est la vie des dieux et des hommes bienheureux : se libérer d'ici, n'y pas trouver son plaisir,**{/coral} {amber}**fuir seul vers lui seul**{/amber}**.**
+
+    **La dernière phrase donne à l'union son nom le plus simple : une vie.** Tout le chapitre a parlé d'un instant ; il s'achève sur une manière de vivre, que l'instant éclaire.
+
+    **« Seul vers lui seul ».** Le grec, *phugê monou pros monon*, répète le même mot. Le premier « seul » dit une condition : l'âme dépouillée de ce qui n'est pas elle. Le second dit la nature de l'Un, qui n'a rien avec lui. {coral}Il faut être seul pour rejoindre ce qui est seul{/coral} : c'est encore le semblable uni au semblable. La formule est chère à Plotin ; on trouve aux traités 1, 10 et 38 l'idée de le voir ou de le prier « seul à seul ».
+
+    **Fuir n'est pas changer de lieu.** Le *Théétète* (176a-b) disait déjà : fuir d'ici, c'est se rendre semblable au dieu. On ne quitte pas le monde, on cesse d'y mettre son bien. « Vivre sans trouver son plaisir dans les choses d'ici-bas » le précise.
+
+    **Une solitude qui n'exclut pas les autres.** Le chapitre 7 demandait à celui qui a vu de « venir annoncer aux autres » ce qu'est cette fréquentation. {sky}O'Meara{/sky} parle ainsi d'une éthique de la fuite qui devient une éthique du don.
+
+    ! La fuite n'est pas le suicide, que Plotin refuse : c'est en cette vie que l'âme se libère.
   passage:
     label: "l. 43-51"
     part: "La fin du voyage"
     text: |-
       Telle est la vie que mènent les dieux et les hommes divins et bienheureux : être libéré des choses d'ici-bas, vivre sans trouver son plaisir dans les choses d'ici-bas, fuir seul vers lui seul.
-  points: []
+  points:
+  - id: "t9c11-p6b-c1"
+    sentence: "« vivre sans trouver son plaisir dans les choses d'ici-bas, ___. »"
+    answer: "fuir seul vers lui seul"
+    alt: []
+  - id: "t9c11-p6b-e1"
+    sentence: "« Fuir **seul** vers lui **seul** » : le premier « seul » dit l'âme __dépouillée__, le second dit **la nature de ___**."
+    answer: "l'Un"
+    alt: []
+  - id: "t9c11-p6b-e2"
+    sentence: "Dans le *Théétète* (176a-b), **fuir d'ici**, c'est __se rendre **___** au dieu__."
+    answer: "semblable"
+    alt: []
+  - id: "t9c11-p6b-e3"
+    sentence: "La fuite plotinienne ne consiste pas à changer de **___**, mais __à cesser de placer son bien ici__."
+    answer: "lieu"
+    alt: []
+  - id: "t9c11-p6b-e4"
+    sentence: "Au chapitre 7 du traité 9, celui qui a été uni à l'Un doit, s'il le peut, **l'___ aux autres**."
+    answer: "annoncer"
+    alt: []
+  - id: "t9c11-p6b-e5"
+    sentence: "Le traité 9 finit moins sur un instant d'extase que sur **une ___**, __celle des dieux et des hommes divins__."
+    answer: "vie"
+    alt: []

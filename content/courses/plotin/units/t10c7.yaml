@@ -1,6 +1,9 @@
-# Unité de texte (voir content/textes.md) : Plotin, traité 10 [V, 1], Des
+# Unité de texte (voir content/textes.md) : Plotin, traité 10 [V, 1], Sur les
 # trois hypostases qui ont rang de principes, chapitre 7, traduction GF (éd.
-# L. Brisson et J.-F. Pradeau). Découpage seul : rappels et cartes à écrire.
+# L. Brisson et J.-F. Pradeau). Remplie le 2026-12-24 d'après le plan et les
+# notes 115 à 132 de la GF et les chapitres 4 à 6 du traité. Le texte grec est
+# corrompu par endroits : les lectures suivies sont celles de la GF. Citations
+# réduites à trois formules clefs, à la demande de l'utilisateur.
 
 id: "t10c7"
 title: "La naissance de l'Intellect (traité 10, chap. 7)"
@@ -10,36 +13,173 @@ icon: "page"
 color: "coral"
 depth: "normale"
 lessons:
+- id: "t10c7-i1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le chapitre 7 du traité 10,** {sky}***Des trois hypostases qui ont rang de principes***{/sky}**, explique comment {coral}l'Intellect naît de l'Un en se tournant vers lui{/coral}, puis comment {green}l'Âme naît à son tour de l'Intellect{/green}.**
+
+    **Ce que le chapitre 6 laissait ouvert.** Il a montré que l'Un produit sans bouger, comme le soleil rayonne, et que tout ce qui est parfait engendre. On sait donc {green}qu'{/green}il y a un produit. Mais pourquoi ce produit est-il un {amber}intellect{/amber}, alors que l'Un n'en est pas un ? __Comment ce qui est absolument un peut-il donner naissance à une pensée, qui est multiple ?__
+
+    **La réponse tient en un partage.** L'Un donne la puissance ; {coral}ce qui vient de lui se fait Intellect en le regardant{/coral}. L'Un n'a donc pas à contenir la pensée ni les Formes pour en être la cause.
+
+    | Lieu | Ce qui s'y joue |
+    | l. 1-4 | L'Intellect est un **reflet** de l'Un : il garde beaucoup de lui. |
+    | l. 4-8 | L'Un n'est pas intellect ; l'Intellect naît en **se tournant vers lui** : il est cette vision. |
+    | l. 8-17 | L'Un est **puissance de toutes choses** ; l'Intellect les distingue et se définit par lui. |
+    | l. 17-27 | L'Un donne toutes choses parce qu'il **n'est aucune d'elles** ; l'être, lui, a une limite. |
+    | l. 27-35 | L'Intellect garde en lui ce qu'il engendre, comme **Kronos** ses enfants. |
+    | l. 36-42 | Rassasié, il engendre l'**Âme**, comme Kronos Zeus. |
+    | l. 42-49 | L'Âme est **réflexion discursive**, dernière des choses divines. |
+
+    **Après ce chapitre,** l'exposé des trois principes est complet : le chapitre 8 pourra en chercher la trace chez Platon et Parménide.
+
+    ! Le texte grec est abîmé en plusieurs endroits, surtout l. 5 à 13. Le sens d'ensemble est sûr ; le détail de certaines phrases dépend du choix des éditeurs.
+  passage:
+    label: "Introduction"
+  tables:
+  - table: "lieu-ce-qui-s-y-joue"
+    exercises:
+    - kind: "bank"
+      column: "Ce qui s'y joue"
+  points:
+  - id: "t10c7-i1-e1"
+    sentence: "Le chapitre 6 du traité 10 montre __que__ l'Un produit ; le chapitre 7 explique pourquoi son produit est **un ___**."
+    answer: "intellect"
+    alt: []
+  - id: "t10c7-i1-e2"
+    sentence: "L'Un donne la puissance ; ce qui vient de lui se fait **Intellect** __en le **___**__."
+    answer: "regardant"
+    alt: []
+  - id: "t10c7-i1-e3"
+    sentence: "L'exposé du chapitre 7 du traité 10 s'achève avec **l'___**, __troisième et dernière des réalités divines__."
+    answer: "Âme"
+    alt: []
 - id: "t10c7-p1"
   title: "Garder beaucoup de l'Un"
-  notes: ""
+  notes: |-
+    **L'Intellect est un** {violet}**reflet**{/violet} **de l'Un :** {coral}**né de lui, il doit garder beaucoup de lui**{/coral}**, comme la lumière tient du soleil.**
+
+    **La phrase reprend le résultat du chapitre 6 pour l'éclaircir.** « Il faut s'exprimer plus clairement » : dire « reflet » laisse dans l'ombre ce que le reflet partage avec le modèle, et ce qui l'en sépare. Le chapitre donne d'abord la {green}ressemblance{/green} ; la {pink}différence{/pink} viendra aussitôt.
+
+    **Pourquoi l'engendré ressemble.** Il ne tient ce qu'il est que de sa cause. S'il n'avait rien d'elle, il ne viendrait pas d'elle. Mais « en quelque manière » nuance : l'Intellect est un, d'une unité moindre, puisqu'elle rassemble des Formes multiples.
+
+    **La lumière et le soleil.** L'image vient de {sky}Platon{/sky}, qui compare le Bien au soleil (*République*, VI, 508e). Elle sert ici à deux choses : {yellow}la lumière n'est pas le soleil, mais n'existe pas sans lui{/yellow} ; et le soleil n'a rien perdu en la donnant.
+
+    ! La ressemblance ne joue que dans un sens : l'Intellect ressemble à l'Un, l'Un ne ressemble pas à l'Intellect. Un portrait ressemble à son modèle, non l'inverse.
   passage:
     label: "l. 1-4"
     part: "L'Intellect, reflet de l'Un"
     text: |-
       Nous disons que l'Intellect est un reflet de l'Un. En fait, il faut s'exprimer plus clairement. Tout d'abord, il faut dire que ce qui a été engendré doit être en quelque manière l'Un, qu'il doit garder beaucoup de choses de lui et lui ressembler comme la lumière ressemble au soleil.
-  points: []
+  points:
+  - id: "t10c7-p1-e1"
+    sentence: "L'Intellect garde beaucoup de l'Un, __comme **la ___** tient du soleil__."
+    answer: "lumière"
+    alt: []
+  - id: "t10c7-p1-e2"
+    sentence: "L'Intellect est un __d'une unité moindre__ que l'Un, car elle rassemble des Formes **___**."
+    answer: "multiples"
+    alt: []
+  - id: "t10c7-p1-e3"
+    sentence: "La ressemblance entre l'Un et l'Intellect ne joue que **dans un ___** : __l'Un ne ressemble pas à l'Intellect__."
+    answer: "sens"
+    alt: []
+  - id: "t10c7-p1-e4"
+    sentence: "La comparaison du premier principe avec **le soleil** vient de *la ___* de Platon."
+    answer: "République"
+    alt: []
 - id: "t10c7-p2"
   title: "La question : l'Un n'est pas intellect"
-  notes: ""
+  notes: |-
+    {pink}**L'Un n'est pas intellect.**{/pink} {amber}**Comment donc peut-il engendrer l'Intellect ?**{/amber}
+
+    **L'objection est celle qui commande tout le chapitre.** Après la ressemblance, elle fait valoir la différence, et oblige à chercher une autre explication qu'une simple transmission.
+
+    **Le raisonnement implicite.** On pense d'ordinaire qu'une cause ne donne que ce qu'elle a : {yellow}le feu chauffe parce qu'il est chaud{/yellow}. Si l'Un n'est pas intellect, il semble donc incapable de produire l'Intellect. Or il ne peut pas l'être : penser suppose au moins deux termes, ce qui pense et ce qui est pensé, et l'Un n'en admet pas deux.
+
+    **L'enjeu.** Deux solutions faciles se présentent. Faire penser l'Un, {pink}ce serait en faire une dualité{/pink} : c'est le reproche que Plotin adresse au dieu d'{sky}Aristote{/sky}, au chapitre 9. Rendre la naissance de l'Intellect inexplicable, ce serait {pink}couper le monde de son principe{/pink}. {coral}Il faut une cause qui donne ce qu'elle n'a pas.{/coral}
+
+    ! « Il n'est pas intellect » n'est pas un défaut de l'Un, comme si la pensée lui manquait : il est au-dessus d'elle.
   passage:
     label: "l. 4-8"
     part: "Comment l'Un engendre-t-il l'Intellect ?"
     text: |-
       – Mais lui, il n'est pas intellect. Comment donc engendre-t-il l'Intellect ?
-  points: []
+  points:
+  - id: "t10c7-p2-e1"
+    sentence: "L'Un n'est pas intellect, car **penser** suppose __au moins **___** termes__."
+    answer: "deux"
+    alt: []
+  - id: "t10c7-p2-e2"
+    sentence: "Le chapitre 7 du traité 10 doit expliquer __une cause qui donne ce qu'elle n'**___** pas__."
+    answer: "a"
+    alt: []
+  - id: "t10c7-p2-e3"
+    sentence: "Au chapitre 9 du traité 10, Plotin reproche à **___** d'avoir fait __d'un intellect__ le premier principe."
+    answer: "Aristote"
+    alt: []
 - id: "t10c7-p2b"
   title: "Se tourner vers l'Un et voir"
-  notes: ""
+  notes: |-
+    {coral}**Ce qui vient de l'Un se tourne vers lui et se met à voir : cette vision est l'Intellect.**{/coral}
+
+    **C'est la réponse, et le cœur du chapitre.** L'Un ne fabrique pas un Intellect tout fait. Il produit quelque chose d'encore indéterminé, et {amber}c'est le regard porté sur l'Un qui en fait un Intellect{/amber}.
+
+    **« Et cette vision, c'est l'Intellect ».** Le texte ne dit pas que l'Intellect, une fois né, se met à voir, comme un homme ouvre les yeux. Il n'y a pas d'abord l'Intellect, ensuite sa vision : {coral}il est l'acte de voir.{/coral} Le chapitre 5 l'avait préparé : « l'intellection est une vision qui voit, et les deux ne font qu'un ».
+
+    **Pourquoi un intellect, et non une sensation ?** La dernière phrase le justifie. Ce qui saisit quelque chose est ou sensation ou intellect. Or l'Un n'est pas sensible. La vision qui se tourne vers lui ne peut donc être qu'intellect.
+
+    **Deux moments sans durée.** On distingue la {violet}procession{/violet}, où quelque chose sort de l'Un, et la {violet}conversion{/violet}, où ce quelque chose se tourne vers lui et reçoit sa forme. L'ordre est de dépendance, non de temps : le chapitre 6 a exclu toute naissance temporelle.
+
+    ? Conversion (*epistrophê*) : le mouvement par lequel ce qui est sorti d'un principe se retourne vers lui et en reçoit son achèvement. Voir [[g-epistrophe|l'entrée du glossaire]].
+
+    ! La phrase grecque peut aussi se lire « en se tournant vers lui-même, l'Un voyait ». {sky}Hadot{/sky} l'entendait ainsi. La GF l'écarte : l'Un vient d'être dit étranger à l'intellect, et cette vision est l'Intellect.
   passage:
     label: "l. 4-8"
     part: "Comment l'Un engendre-t-il l'Intellect ?"
     text: |-
       – Parce que, en se tournant vers l'Un, l'Intellect s'est mis à voir : et cette vision, c'est l'Intellect. Car ce qui appréhende quelque chose, c'est soit la sensation soit l'Intellect.
-  points: []
+  points:
+  - id: "t10c7-p2b-c1"
+    sentence: "« en se tournant vers l'Un, l'Intellect s'est mis à voir : ___. »"
+    answer: "et cette vision, c'est l'Intellect"
+    alt: []
+  - id: "t10c7-p2b-e1"
+    sentence: "L'Un ne produit pas un Intellect tout fait : le produit se fait Intellect **en se ___** __vers l'Un__."
+    answer: "tournant"
+    alt:
+    - "retournant"
+  - id: "t10c7-p2b-e2"
+    sentence: "L'Intellect n'a pas __d'abord__ l'être, __puis__ la vision : il **est ___** de voir."
+    answer: "l'acte"
+    alt: []
+  - id: "t10c7-p2b-e3"
+    sentence: "Ce qui saisit est ou sensation ou intellect ; l'Un n'étant pas **___**, la vision qui s'y tourne est __intellect__."
+    answer: "sensible"
+    alt: []
+  - id: "t10c7-p2b-e4"
+    sentence: "Le mouvement par lequel ce qui est né de l'Un revient vers lui et se détermine s'appelle **la ___** (*epistrophê*)."
+    answer: "conversion"
+    alt: []
+  - id: "t10c7-p2b-e5"
+    sentence: "Dans la naissance de l'Intellect, __procession et conversion__ se suivent **sans ___** : l'ordre est de dépendance."
+    answer: "durée"
+    alt:
+    - "temps"
 - id: "t10c7-p3"
   title: "L'objection du cercle"
-  notes: ""
+  notes: |-
+    **L'Un est indivisible, l'Intellect divisible ; mais l'Un n'est pas pauvre pour autant :** {coral}**il est puissance de toutes choses.**{/coral}
+
+    **L'objection prend l'image du cercle.** L'Intellect est comme un cercle, l'Un comme son centre (l'image est au traité 9, chap. 8). Le cercle se divise, le centre non. Comment l'indivisible donnerait-il le divisible ? C'est la question précédente sous une forme plus aiguë : non plus « comment naît la pensée ? », mais {amber}« comment naît le multiple ? »{/amber}
+
+    **La réponse a deux temps.** D'abord, l'écart est moins grand qu'on ne croit : « dans l'Intellect aussi, il y a une certaine unité ». Ensuite, et surtout, la comparaison boite. Le centre d'un cercle n'est qu'un point, il ne produit rien. {coral}L'Un est indivisible par excès, non par petitesse.{/coral}
+
+    ? Puissance de toutes choses (*dunamis pantôn*) : la capacité active de les produire toutes. Ce n'est pas une possibilité en attente, comme le marbre est une statue possible. Voir [[g-dunamis|l'entrée du glossaire]].
+
+    **Ce que la formule résout.** L'Un ne contient pas les choses comme un sac contient des billes : il serait alors multiple. Il {green}peut{/green} toutes les produire, et ce pouvoir est un. {yellow}Une source n'est pas la somme des fleuves qui en sortent{/yellow}.
+
+    ! Ne pas confondre avec la puissance de la matière chez {sky}Aristote{/sky} : la matière peut tout recevoir, l'Un peut tout donner.
   passage:
     label: "l. 8-17"
     part: "La puissance de toutes choses"
@@ -47,94 +187,382 @@ lessons:
       – Mais le cercle a la capacité d'être divisé, tandis que lui ne le peut pas.
 
       – Dans l'Intellect aussi, il y a une certaine unité, mais l'Un est puissance de toutes choses.
-  points: []
+  points:
+  - id: "t10c7-p3-c1"
+    sentence: "« Dans l'Intellect aussi, il y a une certaine unité, mais l'Un est ___. »"
+    answer: "puissance de toutes choses"
+    alt: []
+  - id: "t10c7-p3-e1"
+    sentence: "**L'Un, puissance de toutes choses**, est capable de tout __donner__, alors que la **matière** est capable de tout **___**."
+    answer: "recevoir"
+    alt: []
+  - id: "t10c7-p3-e2"
+    sentence: "Dans l'image du cercle, __l'Intellect est le cercle__, l'Un est **le ___**."
+    answer: "centre"
+    alt: []
+  - id: "t10c7-p3-e3"
+    sentence: "L'Un est indivisible __par excès__, non **par ___** comme le point au centre d'un cercle."
+    answer: "petitesse"
+    alt: []
+  - id: "t10c7-p3-e4"
+    sentence: "L'Un ne contient pas toutes choses, car il serait alors **___**."
+    answer: "multiple"
+    alt: []
 - id: "t10c7-p3b"
   title: "L'intellection se sépare de la puissance"
-  notes: ""
+  notes: |-
+    {coral}**L'Intellect voit distinctement ce dont l'Un est la puissance indistincte**{/coral} **: pour voir, il doit** {amber}**se séparer en quelque sorte**{/amber} **de cette puissance.**
+
+    **Le passage montre où naît la multiplicité.** On cherchait comment l'un donne le multiple. {coral}Réponse : dans le regard de l'Intellect.{/coral} L'Un ne se divise pas ; c'est l'Intellect qui, en le voyant, distingue ce que l'Un peut.
+
+    **Se séparer pour voir.** Voir demande un écart. Resté dans la puissance de l'Un, le produit ne verrait rien et « ne serait pas Intellect ». La séparation n'est donc pas une perte accidentelle, c'est {amber}la condition de la pensée{/amber}. {yellow}Un rayon blanc traverse le prisme et devient couleurs : elles viennent toutes de lui, aucune n'y était visible{/yellow}.
+
+    **« En quelque sorte conscience ».** L'Intellect sent en lui-même que l'Un est capable de produire une réalité, puisque lui-même en est une. {coral}En se voyant exister, il voit la puissance de sa cause.{/coral}
+
+    ! Dans la phrase sur la conscience, le sujet grec est sous-entendu. Certains la rapportent à l'Un, qui aurait conscience de sa propre puissance. La GF la rapporte à l'Intellect, parce que dans tout le passage c'est lui qui voit.
   passage:
     label: "l. 8-17"
     part: "La puissance de toutes choses"
     text: |-
       L'intellection voit les choses dont l'Un est la puissance, en se séparant en quelque sorte de cette puissance ; autrement, elle ne serait pas Intellect. Car l'Intellect a aussi par lui-même en quelque sorte conscience de la puissance que l'Un possède de produire une réalité.
-  points: []
+  points:
+  - id: "t10c7-p3b-e1"
+    sentence: "La multiplicité naît non __dans l'Un__, mais **dans le ___ de l'Intellect**."
+    answer: "regard"
+    alt: []
+  - id: "t10c7-p3b-e2"
+    sentence: "L'Intellect doit **se séparer** de la puissance de l'Un, car __voir suppose un **___**__."
+    answer: "écart"
+    alt: []
+  - id: "t10c7-p3b-e3"
+    sentence: "L'Intellect voit __distinctes__ les choses dont l'Un est la puissance **___**."
+    answer: "indistincte"
+    alt:
+    - "indivise"
+  - id: "t10c7-p3b-e4"
+    sentence: "En se voyant exister, l'Intellect prend conscience de **la ___ de l'Un**, __qui l'a produit__."
+    answer: "puissance"
+    alt: []
 - id: "t10c7-p3c"
   title: "Définir son être au moyen de l'Un"
-  notes: ""
+  notes: |-
+    {green}**L'Intellect se définit par lui-même**{/green}**, mais** {coral}**au moyen de la puissance qui vient de l'Un**{/coral} **: sa force, sa perfection et son origine sont en lui.**
+
+    **La phrase tient ensemble l'autonomie et la dépendance.** Ce qui précède pouvait faire croire que l'Intellect se fait seul, puisque tout naît de son regard. Plotin corrige : {amber}il se fait lui-même, avec ce qu'il a reçu{/amber}.
+
+    **Deux causes d'un même effet.** Le chapitre 5 disait déjà de l'Intellect qu'« il est mis en forme d'une certaine manière par l'Un, et d'une autre par lui-même ». {yellow}L'œil voit par lui-même, mais non sans la lumière{/yellow}. L'Un ne lui impose pas une forme, puisqu'il n'en a pas ; il donne la puissance grâce à laquelle l'Intellect se donne la sienne.
+
+    **Le triple « lui » final.** « Il tire sa force de lui, il est rendu parfait […] par lui, et il vient de lui. » L'insistance vise la même erreur : prendre l'Intellect pour un principe premier parce qu'il se définit. {coral}Se définir n'est pas être sans cause.{/coral}
+
+    ! « Une partie unique de ce qui appartient à l'Un » est corrigé par « pour ainsi dire » : l'Un n'a pas de parties. L'expression dit seulement que la réalité vient de lui sans l'épuiser.
   passage:
     label: "l. 8-17"
     part: "La puissance de toutes choses"
     text: |-
       Certes, c'est par lui-même que l'Intellect définit son être pour lui-même au moyen de la puissance qui vient de l'Un et en raison du fait que la réalité existante est, pour ainsi dire, une partie unique de ce qui appartient à l'Un et vient de lui ; il tire sa force de lui, il est rendu parfait quant à sa réalité par lui, et il vient de lui.
-  points: []
+  points:
+  - id: "t10c7-p3c-e1"
+    sentence: "L'Intellect définit son être **par ___**, mais __au moyen de la puissance qui vient de l'Un__."
+    answer: "lui-même"
+    alt: []
+  - id: "t10c7-p3c-e2"
+    sentence: "L'Un ne donne pas à l'Intellect __une forme toute faite__, mais **la ___** de s'en donner une."
+    answer: "puissance"
+    alt: []
+  - id: "t10c7-p3c-e3"
+    sentence: "L'Intellect n'est pas premier : __se définir soi-même__ n'est pas **être sans ___**."
+    answer: "cause"
+    alt: []
+  - id: "t10c7-p3c-e4"
+    sentence: "Au chapitre 5 du traité 10, l'Intellect est mis en forme « d'une certaine manière **par l'___**, et d'une autre par lui-même »."
+    answer: "Un"
+    alt: []
 - id: "t10c7-p4"
   title: "Le divisé vient de l'indivisé"
-  notes: ""
+  notes: |-
+    **Toutes choses viennent de l'Un** {coral}**parce qu'il n'est aucune d'elles**{/coral} **:** {amber}**s'il avait une forme, il ne pourrait les donner toutes.**{/amber}
+
+    **Voici le principe qui justifie la réponse.** On demandait comment l'Un donne ce qu'il n'a pas. Plotin retourne l'objection : {coral}c'est précisément parce qu'il ne l'a pas qu'il peut le donner.{/coral}
+
+    **L'argument.** Avoir une forme, c'est être ceci et non cela. Ce qui est ceci peut produire des choses de son genre, mais pas tout. Donc ce dont tout vient ne peut avoir aucune forme. {yellow}Une eau déjà colorée ne prend plus toutes les couleurs{/yellow} : l'image vaut pour ce qui reçoit ; Plotin la transporte à ce qui donne.
+
+    **« S'il était toutes choses ».** On pourrait répondre que l'Un est tout à la fois. Mais alors « il ferait partie des choses qui sont », et il faudrait une cause à cet ensemble. Il ne suffit pas d'être la totalité pour être principe : {coral}il faut être hors d'elle.{/coral}
+
+    **Ce que l'Intellect découvre.** La vie, la pensée, « toutes choses lui viennent de là-bas ». L'Intellect reconnaît comme reçu cela même qui fait sa richesse.
+
+    ! « Il n'est aucune de ces choses » ne fait pas de l'Un un néant : il est au-delà de l'être, non en deçà.
   passage:
     label: "l. 17-27"
     part: "L'Un sans forme et les réalités délimitées"
     text: |-
       Il voit que la vie, la pensée et toutes choses lui viennent de là-bas, à lui qui est pour ainsi dire quelque chose de divisé qui vient de l'indivisé, même si l'Un n'est rien de tout cela, car toutes choses viennent de lui, parce que lui n'est contenu en aucune forme. En effet, il n'est qu'« Un » ; et s'il était toutes choses, il ferait partie des choses qui sont.
-  points: []
+  points:
+  - id: "t10c7-p4-e1"
+    sentence: "Toutes choses viennent de l'Un __parce qu'il n'est **___** d'elles__."
+    answer: "aucune"
+    alt: []
+  - id: "t10c7-p4-e2"
+    sentence: "L'Un peut donner toutes les formes parce qu'il n'a lui-même **aucune ___**."
+    answer: "forme"
+    alt: []
+  - id: "t10c7-p4-e3"
+    sentence: "Si l'Un __était toutes choses__, il ferait partie **des choses qui ___**, et demanderait une cause."
+    answer: "sont"
+    alt: []
+  - id: "t10c7-p4-e4"
+    sentence: "L'Un n'est aucune chose, sans être un néant : il est **___**, __non en deçà__."
+    answer: "au-delà de l'être"
+    alt: []
 - id: "t10c7-p4b"
   title: "Des réalités délimitées"
-  notes: ""
+  notes: |-
+    **Ce qui est dans l'Intellect** {coral}**est, au sens propre, parce que c'est délimité**{/coral} **: chaque chose y a** {violet}**une sorte de forme**{/violet}**.**
+
+    **La phrase tire de l'Un sans forme une définition de l'être.** « Voilà pourquoi » marque le renversement : si l'absence de forme place l'Un au-delà de l'être, c'est que {amber}la forme fait être{/amber}.
+
+    **Être, c'est être quelque chose.** On ne peut penser une réalité qui ne serait rien de précis. {yellow}Un nuage dont on ne pourrait fixer aucun contour ne serait pas un nuage{/yellow}. L'être et la limite vont donc ensemble, et {coral}les premiers êtres sont les Formes intelligibles{/coral}, entièrement déterminées.
+
+    **« D'entrée de jeu ».** Les choses sensibles reçoivent une forme dans une matière, et peuvent la perdre. Les intelligibles n'ont pas été d'abord flous, puis fixés : leur limite est leur être même.
+
+    ! Le mot « limite » n'a ici rien de négatif. Pour l'Un, une limite serait une diminution ; pour un être, c'est ce qui le fait exister.
   passage:
     label: "l. 17-27"
     part: "L'Un sans forme et les réalités délimitées"
     text: |-
       Pour cette raison, il n'est aucune des choses qui sont dans l'Intellect, même si toutes choses viennent de lui. Voilà pourquoi ces choses sont des réalités : en effet, elles sont délimitées d'entrée de jeu, et chacune d'elles possède une sorte de forme.
-  points: []
+  points:
+  - id: "t10c7-p4b-e1"
+    sentence: "Pour Plotin, être, c'est **être ___** : __les premiers êtres sont les Formes__."
+    answer: "délimité"
+    alt:
+    - "déterminé"
+  - id: "t10c7-p4b-e2"
+    sentence: "L'Un est au-delà de l'être parce qu'__il est sans forme__ : c'est donc **la ___** qui fait être."
+    answer: "forme"
+    alt:
+    - "limite"
+  - id: "t10c7-p4b-e3"
+    sentence: "Les choses sensibles peuvent __perdre leur forme__ ; les intelligibles sont délimités **d'___**."
+    answer: "entrée de jeu"
+    alt:
+    - "emblée"
 - id: "t10c7-p4c"
   title: "La limite et le repos"
-  notes: ""
+  notes: |-
+    **Ce qui est ne doit pas** {pink}**flotter dans l'indétermination**{/pink} **:** {coral}**la limite lui donne le repos, et avec lui l'existence.**{/coral}
+
+    **Le passage ajoute à la limite sa conséquence : la stabilité.** Le portrait de l'Intellect peut alors s'achever ; la suite passera à ce qu'il fait de ces réalités fixées.
+
+    **Pourquoi le repos.** Ce qui flotte est à chaque instant autre, et l'on ne peut dire ce que c'est. {coral}Pour être une chose, il faut rester la même.{/coral} Le « repos » n'est donc pas l'inertie : c'est l'identité maintenue. Plotin pense au *Sophiste* (254d-255e), où {sky}Platon{/sky} compte le repos parmi les plus grands genres, avec l'être, le mouvement, le même et l'autre.
+
+    **« La définition et la forme ».** Les deux mots disent la même limite de deux côtés : la {violet}forme{/violet} est ce qui fixe la chose, la {violet}définition{/violet} ce qui permet de la dire. Ce qui n'a pas de forme n'a pas de définition : c'est pourquoi l'Un ne se laisse pas définir.
+
+    ! Le repos des intelligibles n'exclut pas la vie. L'Intellect est vivant et pense ; il ne change pas, parce qu'il n'a rien à acquérir.
   passage:
     label: "l. 17-27"
     part: "L'Un sans forme et les réalités délimitées"
     text: |-
       Ce qui est ne doit pas flotter, pour ainsi dire, dans l'indétermination, mais se voir fixé par une limite et trouver le repos ; le repos est, pour les intelligibles, la définition et la forme, grâce auxquelles ils acquièrent aussi leur existence.
-  points: []
+  points:
+  - id: "t10c7-p4c-e1"
+    sentence: "Pour les intelligibles, **le repos** n'est pas l'inertie, mais __l'**___** maintenue__."
+    answer: "identité"
+    alt: []
+  - id: "t10c7-p4c-e2"
+    sentence: "Le repos est, pour les intelligibles, « **la ___ et la forme** », grâce auxquelles ils existent."
+    answer: "définition"
+    alt: []
+  - id: "t10c7-p4c-e3"
+    sentence: "Plotin tient du ***Sophiste*** l'idée que **le ___** compte __parmi les genres premiers__."
+    answer: "repos"
+    alt: []
+  - id: "t10c7-p4c-e4"
+    sentence: "L'Un ne se laisse pas __définir__, parce qu'il est **sans ___**."
+    answer: "forme"
+    alt:
+    - "limite"
 - id: "t10c7-p5"
   title: "Reprendre en soi ce qu'on engendre"
-  notes: ""
+  notes: |-
+    {coral}**L'Intellect garde en lui tout ce qu'il engendre**{/coral}**, comme** {yellow}**Kronos avalant ses enfants**{/yellow}**, pour que les Formes ne tombent pas dans la matière.**
+
+    **Le mythe résume ce que l'analyse vient d'établir.** L'Intellect est né de l'Un et a fait naître en lui les Formes. Reste à dire où elles sont : {coral}en lui, non au-dehors.{/coral}
+
+    **Le mythe déchiffré.** Dans la *Théogonie* d'{sky}Hésiode{/sky}, Kronos dévore ses enfants par crainte d'être détrôné. Plotin efface la violence et garde la structure.
+
+    | Figure | Ce qu'elle désigne |
+    | Ouranos | l'Un |
+    | Kronos | l'Intellect, plein de ses Formes |
+    | les enfants avalés | les Formes intelligibles |
+    | Rhéa | l'écoulement vers la matière |
+    | Zeus | l'Âme |
+
+    **Deux étymologies de {sky}Platon{/sky}.** Le *Cratyle* rapproche Kronos de *koros*, la satiété, et Rhéa de *rhein*, couler. D'où l'« Intellect qui connaît la satiété », opposé à ce qui s'écoule. {amber}Être rassasié, c'est n'avoir rien à chercher hors de soi.{/amber}
+
+    **Pourquoi cela importe.** Si les Formes étaient hors de lui, l'Intellect n'en aurait que des images et pourrait se tromper. Les avoir en lui, c'est posséder la vérité même (voir [[g-intelligibles-dans-l-intellect|les intelligibles dans l'Intellect]]).
+
+    ! Plotin ne démontre rien par le mythe : il dit que les mythes « expriment de façon voilée » ce que la philosophie dit en clair.
   passage:
     label: "l. 27-35"
     part: "L'Intellect rassasié : Kronos"
     text: |-
       « De cette lignée » provient l'Intellect dont nous avons parlé, une lignée digne de l'Intellect le plus pur, qui ne pouvait pas provenir d'autre chose que du premier principe, et qui, une fois né, a engendré toutes les choses qui vont avec lui, toute la beauté des formes, tous les dieux intelligibles ; il est plein des choses qu'il a engendrées, comme s'il les avait avalées pour les avoir de nouveau en lui-même et ne pas permettre qu'elles tombent dans la matière ou qu'elles soient nourries par Rhéa, comme l'expriment de façon voilée les mystères et les mythes qui parlent des dieux, en disant que Kronos, le dieu le plus sage, vient avant Zeus, et qu'il reprend en lui-même ce qu'il engendre, de sorte qu'il est rempli, qu'il est un Intellect qui connaît la satiété.
-  points: []
+  points:
+  - id: "t10c7-p5-e1"
+    sentence: "Kronos avalant ses enfants figure **l'Intellect** qui __garde en lui__ **les ___**."
+    answer: "Formes"
+    alt:
+    - "intelligibles"
+  - id: "t10c7-p5-e2"
+    sentence: "Dans l'interprétation de Plotin, __Ouranos, Kronos et Zeus__ figurent l'Un, l'Intellect et **l'___**."
+    answer: "Âme"
+    alt: []
+  - id: "t10c7-p5-e3"
+    sentence: "D'après le *Cratyle*, le nom de **Kronos** se rapproche de *koros*, **la ___**."
+    answer: "satiété"
+    alt: []
+  - id: "t10c7-p5-e4"
+    sentence: "D'après le *Cratyle*, le nom de **Rhéa** évoque __ce qui **___**__, vers la matière."
+    answer: "s'écoule"
+    alt:
+    - "coule"
+  - id: "t10c7-p5-e5"
+    sentence: "Si les Formes étaient __hors de l'Intellect__, il n'en aurait que **des ___**, et pourrait se tromper."
+    answer: "images"
+    alt: []
 - id: "t10c7-p6"
   title: "La naissance de Zeus"
-  notes: ""
+  notes: |-
+    **L'Intellect,** {green}**parfait et rassasié**{/green}**,** {coral}**engendre l'Âme**{/coral} **:** {amber}**une telle puissance ne pouvait rester sans descendance.**{/amber}
+
+    **La même loi sert une seconde fois.** Le chapitre 6 l'avait posée à propos de l'Un : tout ce qui est parfait engendre. {coral}En l'appliquant à l'Intellect, Plotin montre qu'une seule règle explique toute la suite des réalités.{/coral}
+
+    **Pourquoi la perfection fait produire.** Ce qui manque de quelque chose cherche à prendre. Ce qui est comblé n'a rien à prendre ; sa plénitude s'étend au-dehors. {yellow}Un vivant se reproduit une fois adulte{/yellow}. L'image du rassasiement le dit bien : Kronos engendre Zeus « une fois rassasié », non par besoin.
+
+    **« Ne pouvait rester sans descendance ».** C'est une nécessité, non un choix. L'Intellect ne décide pas de faire l'Âme : sa puissance, étant grande, se montre par un effet.
+
+    ! « Ensuite », « une fois » sont les mots du récit. Le mythe raconte dans le temps ce qui est un ordre éternel.
   passage:
     label: "l. 36-42"
     part: "L'Intellect engendre l'Âme"
     text: |-
       On raconte ensuite que, une fois rassasié, il engendre Zeus : et c'est en effet dans la mesure où il est parfait que l'Intellect engendre l'Âme. Car puisqu'il est parfait, il devait engendrer, parce qu'une puissance aussi grande ne pouvait rester sans descendance.
-  points: []
+  points:
+  - id: "t10c7-p6-e1"
+    sentence: "L'Intellect engendre l'Âme parce qu'il est **___**, __non parce qu'il manque de quelque chose__."
+    answer: "parfait"
+    alt: []
+  - id: "t10c7-p6-e2"
+    sentence: "La naissance de l'Âme suit la loi posée au chapitre 6 du traité 10 : **tout ce qui est parfait ___**."
+    answer: "engendre"
+    alt: []
+  - id: "t10c7-p6-e3"
+    sentence: "Dans le mythe de Kronos et Zeus, __les mots du temps__ figurent **un ordre ___**."
+    answer: "éternel"
+    alt: []
 - id: "t10c7-p6b"
   title: "Une image inférieure"
-  notes: ""
+  notes: |-
+    **L'engendré** {pink}**ne peut dépasser**{/pink} **celui qui l'engendre :** {coral}**l'Âme est une image de l'Intellect, donc moindre que lui, illimitée par elle-même et limitée par lui.**{/coral}
+
+    **La phrase borne la loi précédente.** Produire est nécessaire, mais produire {red}mieux{/red} que soi est impossible. {amber}C'est pourquoi la suite des réalités descend, et finit par s'arrêter.{/amber} « Dans ce cas non plus » rappelle qu'il en allait de même pour l'Un et l'Intellect.
+
+    **Image, donc inférieure.** L'image n'a que ce qu'elle reçoit de son modèle, et ne le reçoit pas tout. Dire que l'Âme est image, c'est dire à la fois sa parenté et son infériorité.
+
+    **Illimitée, puis limitée.** On retrouve la naissance de l'Intellect, un degré plus bas. Ce qui sort est d'abord sans détermination ; ce vers quoi il se tourne le détermine. L'Âme est « comme conformée » par l'Intellect, {coral}de même que l'Intellect s'était défini par l'Un.{/coral}
+
+    ! « Illimité » n'est pas ici un éloge. Pour l'Un, l'absence de limite est un excès de puissance ; pour l'Âme avant sa conversion, c'est un manque de forme.
   passage:
     label: "l. 36-42"
     part: "L'Intellect engendre l'Âme"
     text: |-
       Mais dans ce cas non plus, il n'était pas possible que l'être engendré soit supérieur à celui qui l'engendre ; parce qu'il est une image de lui, il lui est inférieur, et pour la même raison il est illimité, même s'il est limité par ce qui l'a engendré et qu'il est comme conformé par lui.
-  points: []
+  points:
+  - id: "t10c7-p6b-e1"
+    sentence: "L'Âme est inférieure à l'Intellect parce qu'elle en est **une ___**."
+    answer: "image"
+    alt: []
+  - id: "t10c7-p6b-e2"
+    sentence: "L'Âme est __par elle-même illimitée__ ; elle est **limitée** par **l'___** qui l'engendre."
+    answer: "Intellect"
+    alt: []
+  - id: "t10c7-p6b-e3"
+    sentence: "La suite des réalités descend parce que __l'engendré n'est jamais **___**__ à ce qui l'engendre."
+    answer: "supérieur"
+    alt: []
+  - id: "t10c7-p6b-e4"
+    sentence: "L'illimité de l'Un est __un excès de puissance__ ; celui de l'Âme, **un manque de ___**."
+    answer: "forme"
+    alt: []
 - id: "t10c7-p7"
   title: "La trace de l'Intellect"
-  notes: ""
+  notes: |-
+    **Le produit de l'Intellect est** {violet}**la réflexion discursive**{/violet} **:** {coral}**l'Âme est encore une pensée, mais une pensée qui se meut.**{/coral}
+
+    **On apprend enfin ce qu'est l'Âme, et non plus seulement d'où elle vient.** Venue d'un intellect, elle ne peut être que pensée ; inférieure à lui, elle ne peut l'être de la même façon.
+
+    **Tout ensemble, ou l'un après l'autre.** L'Intellect saisit ses objets d'un coup. L'Âme les parcourt. {yellow}Celui qui connaît une mélodie l'a tout entière présente ; celui qui la chante passe de note en note{/yellow}. {coral}Penser discursivement, c'est déplier ce que l'Intellect tient replié.{/coral}
+
+    **Trois images, trois rapports.** Elle « se meut autour » de l'Intellect : elle en dépend sans l'être. Elle est sa « lumière » : elle vient de lui sans l'amoindrir. Elle est sa « trace » : elle le rappelle, en plus faible.
+
+    ? Raison (*logos*) : ici, l'expression d'une réalité supérieure à un niveau inférieur. L'Âme est la raison de l'Intellect comme la parole prononcée exprime la pensée. Voir [[g-logos|l'entrée du glossaire]].
+
+    ! « Réflexion discursive » ne signifie pas que toute âme fait des raisonnements : c'est le mode de pensée propre au niveau de l'Âme.
   passage:
     label: "l. 42-49"
     part: "L'Âme, raison et réflexion discursive"
     text: |-
       Le produit de l'Intellect est donc une raison et une réalité existante : c'est la réflexion discursive. C'est ce qui se meut autour de l'Intellect, la lumière qui émane de l'Intellect et la trace qu'il laisse de lui.
-  points: []
+  points:
+  - id: "t10c7-p7-e1"
+    sentence: "Le produit de l'Intellect est l'Âme, dont la pensée propre est **la réflexion ___**."
+    answer: "discursive"
+    alt: []
+  - id: "t10c7-p7-e2"
+    sentence: "L'Intellect saisit ses objets __tout ensemble__ ; l'Âme les pense **l'un ___ l'autre**."
+    answer: "après"
+    alt: []
+  - id: "t10c7-p7-e3"
+    sentence: "L'Âme est **la raison** (*___*) de l'Intellect, __comme la parole prononcée exprime la pensée__."
+    answer: "logos"
+    alt: []
+  - id: "t10c7-p7-e4"
+    sentence: "L'Âme est dite « **la ___** » de l'Intellect, parce qu'elle __le rappelle en plus faible__."
+    answer: "trace"
+    alt: []
 - id: "t10c7-p7b"
   title: "Où s'arrêtent les choses divines"
-  notes: ""
+  notes: |-
+    **L'Âme** {green}**tient à l'Intellect par le haut**{/green} **et** {amber}**touche par le bas à ce qui lui est inférieur**{/amber} **:** {coral}**avec elle s'arrêtent les choses divines.**{/coral}
+
+    **La conclusion ferme la liste des principes.** Le titre du traité en annonce trois ; après l'Âme, on ne trouve plus que des choses qui ne sont pas des principes.
+
+    **Le côté tourné vers l'Intellect.** Quatre verbes disent une dépendance heureuse : elle lui est attachée, elle en est remplie, elle en jouit, elle en participe. « Et il pense » en est le résultat : {coral}l'Âme pense parce qu'elle reçoit.{/coral}
+
+    **Le côté tourné vers le bas.** Plotin se corrige : l'Âme est au contact « ou plutôt » de ce qui, en elle, produit les choses inférieures. Ce ne sont donc pas les corps qui la touchent ; {amber}c'est par sa partie la plus basse qu'elle les fait naître{/amber}.
+
+    **Pourquoi s'arrêter là.** L'Un, l'Intellect et l'Âme sont hors du temps et du lieu. Le monde sensible, lui, dépend de l'Âme pour être et pour durer. Le chapitre 10 en tirera la leçon : ces trois réalités, qui sont dans la nature, « sont aussi en nous ».
+
+    ! « S'arrêtent » ne veut pas dire que le monde soit abandonné du divin : l'Âme y est présente. C'est le rang de principe qui s'arrête, non l'influence.
   passage:
     label: "l. 42-49"
     part: "L'Âme, raison et réflexion discursive"
     text: |-
       D'un côté, il est attaché à lui, il est rempli de lui, il en jouit, il en participe et il pense ; d'un autre, il est en contact avec ce qui vient après lui, ou plutôt avec cela même qui produit les choses qui sont nécessairement inférieures à l'Âme. Nous en reparlerons plus tard. Les choses divines s'arrêtent bien à l'Âme.
-  points: []
+  points:
+  - id: "t10c7-p7b-e1"
+    sentence: "Les choses divines s'arrêtent **à l'___** : au-delà commence __le monde sensible__."
+    answer: "Âme"
+    alt: []
+  - id: "t10c7-p7b-e2"
+    sentence: "L'Âme pense parce qu'elle est **___ de l'Intellect**, __auquel elle est attachée__."
+    answer: "remplie"
+    alt: []
+  - id: "t10c7-p7b-e3"
+    sentence: "L'Âme produit les choses inférieures __par sa partie la plus **___**__."
+    answer: "basse"
+    alt: []
+  - id: "t10c7-p7b-e4"
+    sentence: "Au chapitre 10 du traité 10, les trois réalités qui sont dans la nature « **sont aussi en ___** »."
+    answer: "nous"
+    alt: []

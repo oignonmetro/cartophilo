@@ -1,7 +1,9 @@
-# Unité de texte (voir content/textes.md) : Plotin, traité 6 [IV, 8], Sur la descente de l'âme dans les corps,
-# chapitres 7-8, traduction GF (éd. L. Brisson et J.-F. Pradeau). Découpage seul :
-# rappels et cartes à écrire. Les numéros de ligne sont estimés d'après les
-# repères de cinq en cinq de la GF.
+# Unité de texte (voir content/textes.md) : Plotin, traité 6 [IV, 8], Sur la
+# descente de l'âme dans les corps, chapitres 7-8, traduction GF (éd.
+# L. Brisson et J.-F. Pradeau). Les numéros de ligne sont estimés d'après les
+# repères de cinq en cinq de la GF. Remplie le 2026-12-24 d'après le plan et les
+# notes 95 à 114 de la GF et les chapitres 1 à 6 du traité. Citations réduites
+# à trois formules clefs, à la demande de l'utilisateur.
 
 id: "t6c7"
 title: "L'âme au rang moyen (traité 6, chap. 7-8)"
@@ -11,120 +13,553 @@ icon: "page"
 color: "coral"
 depth: "normale"
 lessons:
+- id: "t6c7-i1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Les chapitres 7 et 8 concluent le traité 6,** {sky}***Sur la descente de l'âme dans les corps***{/sky} **: l'âme tient {violet}le rang moyen{/violet} entre l'intelligible et le sensible ; {coral}sa descente est donc conforme à sa nature{/coral}, et {green}elle n'est jamais complète{/green}.**
+
+    **Le problème reçu des chapitres précédents.** Le chapitre 1 demandait comment une âme divine a pu entrer dans un corps. Le chapitre 5 a répondu que la descente est à la fois volontaire et nécessaire ; le chapitre 6, que toute puissance doit produire ce qui vient après elle. Reste une inquiétude : __si l'âme devait descendre, est-elle perdue pour l'intelligible ?__ Le chapitre 7 montre ce qu'elle risque et ce qu'elle gagne ici ; le chapitre 8, pourquoi elle peut toujours remonter.
+
+    | Lieu | Ce qui s'y joue |
+    | chap. 7, l. 1-11 | L'âme est double : elle doit participer au sensible, car elle tient le **rang moyen**, à la **frontière**. |
+    | chap. 7, l. 10-18 | Elle peut remonter, et **l'expérience du mal** lui fait mieux connaître le bien. |
+    | chap. 7, l. 17-25 | Comme l'Intellect va jusqu'à l'âme, l'âme va jusqu'au **sensible**, tout en regardant vers le haut. |
+    | chap. 7, l. 24-33 | L'**âme de l'univers** fait sans effort ce que les autres font peu à peu. |
+    | chap. 8, l. 1-4 | Notre âme **n'a pas plongé tout entière** ici-bas. |
+    | chap. 8, l. 3-12 | Si nous l'ignorons, c'est que la partie sensible, troublée, empêche la **perception** de ce que contemple la partie supérieure. |
+    | chap. 8, l. 11-24 | Toute âme a **deux parties** ; seule l'âme du tout gouverne sans peine. |
+
+    **Le tournant est au début du chapitre 8.** Le chapitre 7 parle encore d'une âme qui descend, puis remonte. Le chapitre 8 dit davantage : {coral}une part d'elle n'est jamais descendue{/coral}. La remontée n'est donc pas la conquête d'un lieu étranger.
+
+    ! « Rang moyen » ne veut pas dire que l'âme serait à moitié corporelle : elle reste une réalité intelligible, la dernière.
+  passage:
+    label: "Introduction"
+  tables:
+  - table: "lieu-ce-qui-s-y-joue"
+    exercises:
+    - kind: "bank"
+      column: "Ce qui s'y joue"
+  points:
+  - id: "t6c7-i1-e1"
+    sentence: "Le chapitre 7 du traité 6 décrit une âme qui descend et remonte ; le chapitre 8 ajoute qu'**une part d'elle n'est jamais ___**."
+    answer: "descendue"
+    alt: []
+  - id: "t6c7-i1-e2"
+    sentence: "Les chapitres 7 et 8 du traité 6 répondent à une inquiétude : __si l'âme devait descendre__, est-elle **perdue pour l'___** ?"
+    answer: "intelligible"
+    alt: []
+  - id: "t6c7-i1-e3"
+    sentence: "Au chapitre 6 du traité 6, l'âme doit descendre parce que **toute ___** __produit ce qui vient après elle__."
+    answer: "puissance"
+    alt: []
 - id: "t6c7-c7p1"
   title: "Participer au sensible, sans s'irriter"
-  notes: ""
+  notes: |-
+    **L'intelligible vaut mieux pour l'âme, mais** {coral}**participer au sensible appartient à sa nature**{/coral} **: elle n'a donc pas à** {red}**s'irriter contre elle-même**{/red}**.**
+
+    **Cette phrase ouvre la conclusion du traité en refusant deux excès.** L'un ferait de la descente un pur malheur ; l'autre oublierait que l'intelligible est meilleur. Plotin tient les deux : « il est meilleur » d'être là-bas, « cependant, il est assurément nécessaire » de participer à l'ici-bas.
+
+    **La nécessité vient de la nature double.** Une chose doit exercer ce qu'elle est. Si l'âme est à la fois intelligible et sensible, demander qu'elle n'ait aucun rapport au sensible, c'est lui demander d'être autre chose qu'une âme, à savoir l'Intellect.
+
+    **Le rang moyen transforme un reproche en constat.** On ne se plaint d'un défaut que par rapport à ce qu'on devrait être. Or l'âme est au milieu des êtres : ne pas être ce qu'il y a de mieux n'est pas pour elle une {pink}déchéance{/pink}, c'est {green}sa place{/green}. Le traité 47 (chap. 8) dira de même que « l'homme occupe un rang intermédiaire entre les dieux et les bêtes », et qu'on a tort de s'étonner qu'il ne soit pas parfait.
+
+    ! Accepter ce rang n'est pas s'y résigner. La phrase commence par rappeler où est le meilleur : le milieu est un lieu d'où l'on peut monter autant que descendre.
   passage:
     label: "chap. 7, l. 1-11"
     part: "Une nature double, au rang moyen"
     text: |-
-      Même si sa nature est double, intelligible et sensible, il est meilleur pour l'âme d'être dans l'intelligible; cependant, il est assurément nécessaire qu'elle puisse participer aussi au sensible, puisque c'est là sa nature, et elle ne doit pas s'irriter contre elle-même, si tout n'est pas ce qu'il y a de mieux, étant donné qu'elle occupe un rang moyen au sein des êtres.
-  points: []
+      Même si sa nature est double, intelligible et sensible, il est meilleur pour l'âme d'être dans l'intelligible ; cependant, il est assurément nécessaire qu'elle puisse participer aussi au sensible, puisque c'est là sa nature, et elle ne doit pas s'irriter contre elle-même, si tout n'est pas ce qu'il y a de mieux, étant donné qu'elle occupe un rang moyen au sein des êtres.
+  points:
+  - id: "t6c7-c7p1-c1"
+    sentence: "« et elle ne doit pas s'irriter contre elle-même, si tout n'est pas ce qu'il y a de mieux, étant donné qu'elle occupe ___. »"
+    answer: "un rang moyen au sein des êtres"
+    alt: []
+  - id: "t6c7-c7p1-e1"
+    sentence: "L'âme ne doit pas s'irriter de ne pas être ce qu'il y a de mieux : __ce n'est pas une déchéance__, c'est **sa ___** parmi les êtres."
+    answer: "place"
+    alt: []
+  - id: "t6c7-c7p1-e2"
+    sentence: "Demander à l'âme de n'avoir __aucun rapport au sensible__, ce serait lui demander d'être l'**___**."
+    answer: "Intellect"
+    alt: []
+  - id: "t6c7-c7p1-e3"
+    sentence: "Au traité 47, chap. 8, c'est l'homme qui « occupe un **rang intermédiaire** entre les ___ et les ___ »."
+    answer: "dieux ; bêtes"
+    alt: []
 - id: "t6c7-c7p2"
   title: "La frontière de la nature sensible"
-  notes: ""
+  notes: |-
+    **Placée** {violet}**à la frontière**{/violet}**, l'âme donne quelque chose au sensible, mais** {red}**elle en reçoit aussi**{/red} **quand elle s'y jette avec trop d'ardeur.**
+
+    **Le passage explique comment une place naturelle peut devenir un danger.** Sans lui, on ne comprendrait plus pourquoi le traité parle ailleurs de faute et de chaînes : le mal n'est pas d'être à la frontière, mais {amber}la manière d'y agir{/amber}.
+
+    **Dernier rang de l'intelligible, donc contact avec le sensible.** Ce qui vient en dernier dans un ordre touche à l'ordre suivant. L'âme peut ainsi donner aux corps ce qu'ils n'ont pas : une raison (*logos*) qui les organise et les unifie. Ce don est bon, et le chapitre 6 l'a montré nécessaire.
+
+    **L'échange s'inverse sous deux conditions.** L'âme reçoit quelque chose du corps, c'est-à-dire du trouble, « dans le cas où » elle ne préserve pas sa sécurité et s'élance « avec une trop grande ardeur ». Le chapitre 2 distinguait déjà deux soins : commander « avec une autorité royale sans intervenir », ou agir soi-même, au contact, ce qui provoque {red}« la contamination du premier par le second »{/red}. {yellow}Un roi peut gouverner une ville sans y éteindre lui-même les incendies{/yellow} ; l'âme trop zélée court elle-même au feu.
+
+    **« Tout entière avec l'âme entière ».** L'âme totale est l'unité dont viennent toutes les âmes. S'en séparer, c'est devenir une simple partie, occupée d'un seul corps : le chapitre 4 décrivait cette âme qui « s'isole, s'affaiblit, s'affaire ».
+
+    ! Ce n'est pas le don au corps qui abaisse l'âme : c'est de s'y perdre. L'âme de l'univers donne bien davantage, et ne reçoit rien en retour.
   passage:
     label: "chap. 7, l. 1-11"
     part: "Une nature double, au rang moyen"
     text: |-
       Elle a certes une partie d'elle-même qui est divine, mais elle occupe le dernier rang des intelligibles, de sorte que, puisqu'elle est située à la frontière de la nature sensible, elle donne à ce monde quelque chose qui vient d'elle-même, mais qu'en retour elle reçoit aussi de lui, dans le cas où elle le met en ordre sans préserver sa propre sécurité et où elle se précipite à l'intérieur de lui avec une trop grande ardeur sans rester tout entière avec l'âme entière.
-  points: []
+  points:
+  - id: "t6c7-c7p2-e1"
+    sentence: "L'âme touche au sensible parce qu'elle est __la dernière des réalités intelligibles__ : elle est à sa **___**."
+    answer: "frontière"
+    alt: []
+  - id: "t6c7-c7p2-e2"
+    sentence: "Ce que l'âme donne au monde sensible est __ce qui l'organise et l'unifie__ : une raison, en grec **___**."
+    answer: "logos"
+    alt:
+    - "λόγος"
+  - id: "t6c7-c7p2-e3"
+    sentence: "L'âme reçoit du corps un trouble quand elle le met en ordre avec **une trop grande ___**, __sans préserver sa propre sécurité__."
+    answer: "ardeur"
+    alt: []
+  - id: "t6c7-c7p2-e4"
+    sentence: "Au chapitre 2 du traité 6, l'âme peut soigner le corps en commandant **« avec une autorité ___ »**, __sans intervenir elle-même__."
+    answer: "royale"
+    alt: []
+  - id: "t6c7-c7p2-e5"
+    sentence: "Agir __au contact du corps__ provoque, selon le chapitre 2 du traité 6, une **___** de l'âme par le corps."
+    answer: "contamination"
+    alt: []
 - id: "t6c7-c7p3"
   title: "Remonter après avoir éprouvé"
-  notes: ""
+  notes: |-
+    {coral}**L'âme peut remonter, et elle remonte instruite**{/coral} **: ayant éprouvé la vie d'ici, elle sait** {amber}**par comparaison**{/amber} **laquelle des deux est la meilleure.**
+
+    **Le passage retourne la descente en gain.** On vient de voir le risque ; voici ce que l'âme peut en tirer. Cette étape prépare la formule générale qui suit sur le mal et le bien.
+
+    **« Remonter à la surface ».** L'image est celle du plongeur : l'âme est sous l'eau, mais elle n'est pas devenue poisson. Le chapitre 4 disait les âmes « pour ainsi dire amphibies », vivant une partie de leur vie ici et l'autre là-bas.
+
+    **Deux savoirs, non un seul.** L'âme apprend ce qu'elle a « vu et éprouvé ici », puis « ce que c'est que d'être là-bas ». Le second savoir est surprenant, puisqu'elle en venait. Mais on peut vivre un bien sans en connaître le prix : {yellow}qui n'a jamais été malade sait mal ce qu'est la santé{/yellow}. {coral}La comparaison fait connaître clairement ce que l'âme possédait sans le mesurer.{/coral}
+
+    ! L'âme n'est pas descendue pour s'instruire : la descente a sa cause dans la nature de l'âme. Le savoir est un fruit de la descente, pas son but.
   passage:
     label: "chap. 7, l. 10-18"
     part: "L'expérience du mal, connaissance du bien"
     text: |-
       Par ailleurs, il lui est possible de remonter à la surface après avoir fait l'expérience de ce qu'elle a vu et éprouvé ici, et après avoir appris à connaître ce que c'est que d'être là-bas, et appris aussi, par la comparaison de ces conditions qui sont en quelque sorte contraires, à connaître plus clairement laquelle des deux est la meilleure.
-  points: []
+  points:
+  - id: "t6c7-c7p3-e1"
+    sentence: "L'âme qui a éprouvé la vie d'ici connaît plus clairement la meilleure des deux conditions, grâce à leur **___**."
+    answer: "comparaison"
+    alt: []
+  - id: "t6c7-c7p3-e2"
+    sentence: "Au chapitre 4 du traité 6, les âmes sont **___**, parce qu'elles __vivent en partie ici, en partie là-bas__."
+    answer: "amphibies"
+    alt: []
+  - id: "t6c7-c7p3-e3"
+    sentence: "Dans le traité 6, la connaissance que l'âme rapporte de sa descente est __un fruit__ de celle-ci, non son **___**."
+    answer: "but"
+    alt: []
 - id: "t6c7-c7p4"
   title: "Connaître le mal pour connaître le bien"
-  notes: ""
+  notes: |-
+    {coral}**Le mal éprouvé fait mieux connaître le bien**{/coral}**, mais seulement à ceux dont** {pink}**la puissance est trop faible**{/pink} **pour connaître le mal sans l'éprouver.**
+
+    **« Car » : la phrase donne la raison de ce qui précède.** Si la comparaison instruit, c'est qu'un contraire fait ressortir l'autre. Mais Plotin borne aussitôt cette règle, et {amber}la restriction compte autant que la règle{/amber}.
+
+    **Deux manières de connaître le mal.** Les âmes puissantes le connaissent « par une science qui précède l'expérience » : elles savent ce qu'il est comme on sait ce qu'est l'absence de ce qu'on possède. Les plus faibles ont besoin de l'éprouver. {yellow}Le médecin sait ce qu'est une maladie qu'il n'a pas eue ; un autre ne l'apprend qu'en tombant malade{/yellow}.
+
+    **Plotin va plus loin qu'au chapitre 5.** L'âme pouvait y acquérir « la connaissance du mal » sans dommage, pourvu qu'elle s'enfuie rapidement. Ici, il ne s'agit plus seulement de connaître, mais de {violet}faire l'expérience{/violet} : l'épreuve même sert à quelque chose.
+
+    ! Ce n'est pas un éloge du mal, ni un conseil de mal faire pour bien savoir. L'expérience est un remède de la faiblesse : une âme plus forte s'en passe, et c'est mieux ainsi.
   passage:
     label: "chap. 7, l. 10-18"
     part: "L'expérience du mal, connaissance du bien"
     text: |-
       Car l'expérience du mal offre une connaissance plus manifeste du bien à ceux dont la puissance est trop faible pour connaître le mal par une science qui précède l'expérience.
-  points: []
+  points:
+  - id: "t6c7-c7p4-c1"
+    sentence: "« Car ___ offre une connaissance plus manifeste du bien »"
+    answer: "l'expérience du mal"
+    alt: []
+  - id: "t6c7-c7p4-c2"
+    sentence: "« Car l'expérience du mal offre ___ »"
+    answer: "une connaissance plus manifeste du bien"
+    alt: []
+  - id: "t6c7-c7p4-e1"
+    sentence: "L'expérience du mal n'instruit que __les âmes trop **___**__ pour le connaître sans l'éprouver."
+    answer: "faibles"
+    alt: []
+  - id: "t6c7-c7p4-e2"
+    sentence: "Les âmes les plus puissantes connaissent le mal **par une ___** __qui précède l'expérience__."
+    answer: "science"
+    alt: []
+  - id: "t6c7-c7p4-e3"
+    sentence: "Au chapitre 5 du traité 6, l'âme acquérait la __connaissance__ du mal ; au chapitre 7, elle en fait l'**___**."
+    answer: "expérience"
+    alt:
+    - "épreuve"
 - id: "t6c7-c7p5"
   title: "La descente de l'Intellect s'arrête à l'âme"
-  notes: ""
+  notes: |-
+    {coral}**L'âme fait à son niveau ce que l'Intellect fait au sien**{/coral} **: la sortie de l'Intellect descend jusqu'à l'âme ; l'activité de l'âme va jusqu'au monde sensible, tout en gardant** {green}**le spectacle de ce qui la précède**{/green}**.**
+
+    **L'analogie rattache le sort de l'âme à une loi.** Jusqu'ici, le texte parlait de l'âme seule. En la comparant à l'Intellect, Plotin montre que produire plus bas que soi n'est pas une bizarrerie de l'âme : c'est « une loi nécessaire de la nature ».
+
+    **Pourquoi l'Intellect ne va que vers le bas.** Ce qui agit hors de soi doit aller quelque part. Vers le haut, l'Intellect ne peut pas produire, car au-delà de lui il n'y a que l'Un, dont il dépend. Il reste une direction. Et le mouvement a un terme : « c'est là en effet son point final », l'âme. {amber}Le relais passe alors à elle{/amber}, et c'est elle, non l'Intellect, qui prend en charge les corps.
+
+    **Une différence dans la ressemblance.** L'activité de l'âme a deux côtés : « après elle ce qui est ici », et « le spectacle des réalités qui sont avant elle ». Produire en bas ne l'empêche pas de voir en haut. {coral}C'est cette simultanéité que la fin du chapitre va appuyer.{/coral}
+
+    ? Procession (*proodos*) : la venue des réalités les unes des autres, chacune produisant la suivante, moins parfaite qu'elle, sans rien perdre d'elle-même. Voir [[g-procession|l'entrée du glossaire]].
+
+    ! « Incapable de rester en lui-même » se dit du mouvement de sortie de l'Intellect, non de l'Intellect en personne : au traité 11, chap. 1, celui-ci demeure immobile pendant que l'âme naît de lui.
   passage:
     label: "chap. 7, l. 17-25"
     part: "La sortie de l'Intellect et l'activité de l'âme"
     text: |-
-      Et de même que le mouvement de sortie de l'Intellect est une descente vers le plus bas degré de ce qui lui est inférieur – car il ne peut pas remonter jusqu'à ce qui est au-delà, mais puisqu'il agit hors de lui-même et qu'il est incapable de rester en lui-même, il doit par une loi nécessaire de la nature parvenir jusqu'à l'âme; c'est là en effet son point final; et quand il remonte, il abandonne à l'âme la réalité qui lui succède –, il en va de même aussi pour l'activité de l'âme: d'une part, il y a après elle ce qui est ici, et d'autre part il y a le spectacle des réalités qui sont avant elle.
-  points: []
+      Et de même que le mouvement de sortie de l'Intellect est une descente vers le plus bas degré de ce qui lui est inférieur – car il ne peut pas remonter jusqu'à ce qui est au-delà, mais puisqu'il agit hors de lui-même et qu'il est incapable de rester en lui-même, il doit par une loi nécessaire de la nature parvenir jusqu'à l'âme ; c'est là en effet son point final ; et quand il remonte, il abandonne à l'âme la réalité qui lui succède –, il en va de même aussi pour l'activité de l'âme : d'une part, il y a après elle ce qui est ici, et d'autre part il y a le spectacle des réalités qui sont avant elle.
+  points:
+  - id: "t6c7-c7p5-e1"
+    sentence: "Dans le traité 6, l'âme produit le sensible comme l'Intellect produit l'âme : c'est **une ___ nécessaire** __de la nature__."
+    answer: "loi"
+    alt: []
+  - id: "t6c7-c7p5-e2"
+    sentence: "Le mouvement de sortie de l'Intellect a **pour point final l'___** ; __c'est elle qui prend en charge les corps__."
+    answer: "âme"
+    alt: []
+  - id: "t6c7-c7p5-e3"
+    sentence: "L'Intellect ne peut produire vers le haut, car __au-delà de lui__ il n'y a que **___**."
+    answer: "l'Un"
+    alt:
+    - "Un"
+  - id: "t6c7-c7p5-e4"
+    sentence: "L'activité de l'âme a deux côtés : elle produit ce qui vient après elle, et garde **le ___** des réalités __qui sont avant elle__."
+    answer: "spectacle"
+    alt: []
 - id: "t6c7-c7p6"
   title: "Une conversion qui passe par le pire, ou non"
-  notes: ""
+  notes: |-
+    **Nos âmes reviennent au meilleur** {pink}**peu à peu, dans le temps, au milieu du pire**{/pink} **;** {green}**l'âme de l'univers n'a pas à revenir**{/green}**, car elle n'a jamais été atteinte.**
+
+    **La comparaison montre que gouverner un corps n'est pas en soi un malheur.** Si toute âme liée à un corps en souffrait, la cause serait le corps. Or il y a une âme qui gouverne le plus grand de tous, l'univers, sans être « affectée par aucun mal ». {coral}La peine de nos âmes vient donc de leur manière d'être au corps.{/coral}
+
+    **Effort d'un côté, contemplation de l'autre.** Nos âmes, engagées dans un corps, doivent s'en dégager : cela prend du temps et du travail. L'âme de l'univers « peut observer par la contemplation les choses qui sont sous elle » : elle les voit sans s'y rendre. {yellow}On peut surveiller un chantier depuis la hauteur, ou s'y embourber{/yellow}.
+
+    **Ce qui fait la différence.** Le chapitre 2 l'explique par le corps gouverné : celui de l'univers, complet, n'a rien hors de lui qui le menace, et ne demande « qu'une sorte de commandement bref ». Les nôtres, heurtés de toutes parts, réclament des secours continuels.
+
+    ? Âme de l'univers : l'âme qui anime le monde dans son ensemble ; elle est du même genre que les nôtres, mais ne quitte pas l'intelligible des yeux. Voir [[g-ame-du-monde|l'entrée du glossaire]].
+
+    ! « Dans ce qui est pire » désigne le corporel, non un vice : c'est parmi les corps que nos âmes doivent se convertir.
   passage:
     label: "chap. 7, l. 24-33"
     part: "L'âme du monde et les âmes particulières"
     text: |-
       Pour certaines âmes une telle expérience a lieu petit à petit et dans le temps et la conversion vers le meilleur se fait dans ce qui est pire, alors que pour celle que l'on appelle âme de l'univers cela n'est pas arrivé par suite d'un effort accompli dans ce qui est pire, mais, tout en n'étant affectée par aucun mal, elle peut observer par la contemplation les choses qui sont sous elle, et rester toujours suspendue à ce qui la précède.
-  points: []
+  points:
+  - id: "t6c7-c7p6-e1"
+    sentence: "L'âme de l'univers prouve que __gouverner un corps__ n'est pas en soi un **___**."
+    answer: "mal"
+    alt:
+    - "malheur"
+  - id: "t6c7-c7p6-e2"
+    sentence: "Nos âmes se convertissent __petit à petit__, **dans le ___** ; l'âme de l'univers n'a pas cette peine."
+    answer: "temps"
+    alt: []
+  - id: "t6c7-c7p6-e3"
+    sentence: "L'âme de l'univers voit ce qui est sous elle **par la ___**, __sans s'y rendre__."
+    answer: "contemplation"
+    alt: []
+  - id: "t6c7-c7p6-e4"
+    sentence: "Le corps de l'univers ne demande « qu'une sorte de commandement **bref** » parce qu'il n'a rien __hors de lui__ qui le **___**."
+    answer: "menace"
+    alt: []
 - id: "t6c7-c7p7"
   title: "Recevoir de là-bas, subvenir aux besoins d'ici"
-  notes: ""
+  notes: |-
+    {coral}**Recevoir d'en haut et pourvoir au monde d'en bas sont compatibles**{/coral}**, puisqu'une âme** {amber}**ne peut exister sans être en contact avec les deux**{/amber}**.**
+
+    **La phrase recueille tout le chapitre 7.** L'âme double du début, la frontière, l'activité à deux côtés : tout menait à ce « à la fois ». Elle prépare aussi le chapitre 8, qui va dire ce qui, en nous, continue de recevoir.
+
+    **Pourquoi il fallait l'affirmer.** On pourrait croire qu'il faut choisir : ou contempler, ou s'occuper du monde. Pour un être situé d'un seul côté, ce serait vrai. Mais le contact avec les deux ordres n'est pas un accident de l'âme : {coral}il la définit.{/coral} Supprimer l'un des deux, ce ne serait pas la purifier, ce serait {red}la supprimer{/red}.
+
+    **L'enjeu pour la vie humaine.** Vivre selon l'Intellect n'exige donc pas d'abandonner le soin du corps, seulement de ne pas s'y laisser absorber. Le traité 46 (chap. 16) en donnera l'image : {yellow}le sage prend soin de son corps comme le musicien de sa lyre{/yellow}, tant qu'elle peut servir.
+
+    ! « Possibles à la fois » dit une possibilité, pas un fait acquis : l'âme de l'univers l'accomplit toujours, nos âmes difficilement.
   passage:
     label: "chap. 7, l. 24-33"
     part: "L'âme du monde et les âmes particulières"
     text: |-
-      Les deux sont possibles à la fois: que l'âme reçoive ce qui vient de là-bas et qu'elle subvienne aux besoins de ce monde, puisqu'il n'y a pas moyen que l'âme existe sans être aussi en contact avec ces réalités.
-  points: []
+      Les deux sont possibles à la fois : que l'âme reçoive ce qui vient de là-bas et qu'elle subvienne aux besoins de ce monde, puisqu'il n'y a pas moyen que l'âme existe sans être aussi en contact avec ces réalités.
+  points:
+  - id: "t6c7-c7p7-e1"
+    sentence: "Pour l'âme, recevoir d'en haut et pourvoir au monde sont possibles **à la ___** : __être en contact avec les deux ordres la définit__."
+    answer: "fois"
+    alt: []
+  - id: "t6c7-c7p7-e2"
+    sentence: "Au traité 46, le sage prend soin de son corps comme __le musicien__ de sa **___**."
+    answer: "lyre"
+    alt: []
+  - id: "t6c7-c7p7-e3"
+    sentence: "Retirer à l'âme __tout contact avec le sensible__ ne serait pas la purifier, mais la **___**."
+    answer: "supprimer"
+    alt: []
 - id: "t6c7-c8p1"
   title: "Notre âme n'a pas plongé tout entière"
-  notes: ""
+  notes: |-
+    {coral}**Notre âme n'est pas descendue tout entière**{/coral} **:** {green}**quelque chose d'elle reste toujours dans l'intelligible**{/green}**. C'est la thèse la plus personnelle du traité, et Plotin le sait.**
+
+    **La phrase est le sommet du traité.** Elle répond enfin au chapitre 1. Plotin s'y étonnait qu'une âme découverte divine fût dans un corps : {coral}elle n'y est pas toute{/coral}. L'expérience décrite alors, « lorsque je m'éveille à moi-même », était celle de cette part demeurée là-bas.
+
+    **Une précaution qui est une audace.** « S'il faut oser dire contre l'opinion des autres » : les platoniciens tiennent d'ordinaire que l'âme tombée est tombée entière, comme semblent le dire les ailes perdues du *Phèdre*. Plotin, qui se présente d'habitude comme l'interprète de Platon, reconnaît ici un désaccord.
+
+    **Ce que « toujours » change.** Le chapitre 7 disait que l'âme peut remonter. « Toujours » dit plus : cette part n'a pas à remonter, puisqu'elle n'est jamais partie. Le retour devient compréhensible : on ne rejoint pas ce dont on serait entièrement coupé. Le chapitre 4 l'annonçait : l'âme enchaînée « possède toujours quelque chose qui détient une certaine supériorité ».
+
+    ? Âme non descendue : la part supérieure de notre âme, qui demeure dans l'intelligible et ne cesse pas de contempler, même quand nous ne le savons pas. Voir [[g-ame-non-descendue|l'entrée du glossaire]].
+
+    ! « Quelque chose d'elle » n'est pas un morceau resté au ciel : l'âme n'a pas de parties étendues. C'est une activité qui n'a pas cessé.
   passage:
     label: "chap. 8, l. 1-4"
     part: "Une partie de l'âme reste dans l'intelligible"
     text: |-
       Et s'il faut oser dire contre l'opinion des autres plus clairement ce que l'on pense, notre âme n'a pas plongé tout entière ici-bas, mais quelque chose d'elle reste toujours dans l'intelligible.
-  points: []
+  points:
+  - id: "t6c7-c8p1-c1"
+    sentence: "« notre âme ___ ici-bas, mais quelque chose d'elle reste toujours dans l'intelligible. »"
+    answer: "n'a pas plongé tout entière"
+    alt: []
+  - id: "t6c7-c8p1-c2"
+    sentence: "« notre âme n'a pas plongé tout entière ici-bas, mais quelque chose d'elle ___. »"
+    answer: "reste toujours dans l'intelligible"
+    alt: []
+  - id: "t6c7-c8p1-c3"
+    sentence: "« notre âme ___. »"
+    answer: "n'a pas plongé tout entière ici-bas, mais quelque chose d'elle reste toujours dans l'intelligible"
+    alt: []
+  - id: "t6c7-c8p1-e1"
+    sentence: "Plotin sait que la thèse de **l'âme non descendue** va **contre l'___** __des autres platoniciens__."
+    answer: "opinion"
+    alt: []
+  - id: "t6c7-c8p1-e2"
+    sentence: "La thèse de l'âme non descendue rend __le retour__ compréhensible : on ne rejoint pas ce dont on serait entièrement **___**."
+    answer: "coupé"
+    alt:
+    - "séparé"
+  - id: "t6c7-c8p1-e3"
+    sentence: "L'**âme non descendue** répond à la question du chapitre 1 du traité 6 : __comment une âme divine__ peut-elle être dans un **___** ?"
+    answer: "corps"
+    alt: []
+  - id: "t6c7-c8p1-e4"
+    sentence: "L'âme non descendue n'est pas __un morceau resté au ciel__, mais une **___** qui n'a pas cessé."
+    answer: "activité"
+    alt: []
 - id: "t6c7-c8p2"
   title: "Une partie supérieure que nous ne percevons plus"
-  notes: ""
+  notes: |-
+    {coral}**Si nous ignorons ce que contemple notre partie supérieure, c'est que la partie sensible, dominée et troublée, nous empêche de le percevoir.**{/coral}
+
+    **Le passage répond à l'objection que la thèse appelle aussitôt.** Si une part de nous contemple toujours, pourquoi n'en savons-nous rien ? Sans réponse, l'âme non descendue semblerait inventée. Plotin répond en séparant deux choses que l'on confond : {amber}penser, et s'apercevoir que l'on pense.{/amber}
+
+    **« Domine, ou plutôt est dominée ».** La correction est précise. La partie sensible paraît commander quand le corps nous occupe ; en réalité, elle est elle-même soumise au corps et {red}troublée{/red} par lui. L'obstacle n'est donc pas une force, mais un désordre.
+
+    **Il faut descendre pour être perçu.** La pensée d'en haut « ne parvient jusqu'à nous que lorsqu'en descendant » elle atteint notre perception. Le traité 46 (chap. 10) donnera l'image : {yellow}un miroir calme renvoie l'image ; brisé, il ne renvoie rien, et l'objet est pourtant toujours là{/yellow}. De même, dans une âme agitée, {coral}ce n'est pas la pensée qui manque, c'est son reflet{/coral}.
+
+    ? Perception intérieure (*aisthêsis*) : non les cinq sens, mais la saisie de ce qui se passe en nous ; proche de ce que nous appelons la conscience. Voir [[g-conscience|l'entrée du glossaire]].
+
+    ! « Nous » ne se confond donc pas ici avec toute notre âme : ce qui n'est pas perçu est bien en nous, sans être encore pour nous.
   passage:
     label: "chap. 8, l. 3-12"
     part: "Ce que nous ne percevons pas"
     text: |-
       Cependant, si la partie qui est dans le sensible domine, ou plutôt si elle est dominée et troublée, elle ne nous permet pas de percevoir les choses que contemple la partie supérieure de notre âme. Car dans ce cas, ce qui est pensé par cette partie supérieure ne parvient jusqu'à nous que lorsqu'en descendant il arrive jusqu'à notre perception.
-  points: []
+  points:
+  - id: "t6c7-c8p2-e1"
+    sentence: "Pour expliquer que nous ignorions **l'âme non descendue**, Plotin distingue __penser__ et **s'___** que l'on pense."
+    answer: "apercevoir"
+    alt: []
+  - id: "t6c7-c8p2-e2"
+    sentence: "Dans le traité 6, la partie sensible semble dominer ; en réalité, elle est elle-même **dominée et ___** __par le corps__."
+    answer: "troublée"
+    alt: []
+  - id: "t6c7-c8p2-e3"
+    sentence: "Au traité 46, chap. 10, l'âme qui ne perçoit plus sa propre pensée est comme **un ___ brisé** : __l'objet reste là, le reflet manque__."
+    answer: "miroir"
+    alt: []
+  - id: "t6c7-c8p2-e4"
+    sentence: "Au chapitre 8 du traité 6, *aisthêsis* ne désigne pas les cinq sens, mais **la perception ___**, __proche de la conscience__."
+    answer: "intérieure"
+    alt:
+    - "interne"
 - id: "t6c7-c8p3"
   title: "Connaître une partie de l'âme, c'est la saisir par l'âme entière"
-  notes: ""
+  notes: |-
+    {coral}**Ce qui se passe dans une partie de l'âme n'est connu de nous que s'il atteint l'âme entière**{/coral} **:** {yellow}**même le désir, si proche de nous, doit être saisi pour être su**{/yellow}**.**
+
+    **Un cas familier vient appuyer un cas étonnant.** Qu'une contemplation nous échappe surprend ; qu'un désir nous échappe, beaucoup moins. {amber}En montrant que la même règle vaut en bas, Plotin rend croyable ce qu'il dit du haut.{/amber}
+
+    **L'exemple du désir.** Il « réside » dans la partie désirante avant que nous le connaissions. Il faut, pour le connaître, « la faculté de perception qui est intérieure, ou […] la raison discursive », ou les deux. {yellow}On peut avoir faim depuis un moment, être irritable, et ne s'en rendre compte qu'ensuite{/yellow} : le désir était là, non sa connaissance.
+
+    **La symétrie.** Il y a donc deux inconnus en nous, l'un au-dessous, le désir qui n'a pas encore été remarqué, l'autre au-dessus, la pensée intelligible. {coral}La conscience est au milieu, et ne couvre pas toute l'âme.{/coral}
+
+    ! Il ne s'agit pas d'un inconscient au sens de {sky}Freud{/sky} : rien n'est refoulé. Ce qui nous échappe est seulement inaperçu, et l'attention peut l'atteindre.
   passage:
     label: "chap. 8, l. 3-12"
     part: "Ce que nous ne percevons pas"
     text: |-
       Nous ne connaissons pas en effet tout ce qui a lieu dans une partie quelconque de l'âme avant que cela n'atteigne l'âme tout entière. Ainsi, le désir qui réside dans la partie désirante de l'âme est connu par nous mais seulement lorsque nous le saisissons au moyen de la faculté de perception qui est intérieure, ou par la raison discursive, ou encore par les deux à la fois.
-  points: []
+  points:
+  - id: "t6c7-c8p3-e1"
+    sentence: "Plotin prend l'exemple du **___**, présent en nous avant d'être connu, __pour rendre croyable une contemplation inaperçue__."
+    answer: "désir"
+    alt: []
+  - id: "t6c7-c8p3-e2"
+    sentence: "Nous ne connaissons ce qui a lieu dans une partie de l'âme que lorsque cela atteint **l'âme ___**."
+    answer: "tout entière"
+    alt:
+    - "entière"
+  - id: "t6c7-c8p3-e3"
+    sentence: "Deux choses peuvent nous échapper en nous : __au-dessous, le désir__ ; __au-dessus__, la **___ de l'intelligible**."
+    answer: "pensée"
+    alt:
+    - "contemplation"
+  - id: "t6c7-c8p3-e4"
+    sentence: "Ce qui nous échappe en notre âme n'est pas, comme chez Freud, __refoulé__, mais seulement **___**."
+    answer: "inaperçu"
+    alt: []
 - id: "t6c7-c8p4"
   title: "Une partie tournée vers le corps, une vers l'Intellect"
-  notes: ""
+  notes: |-
+    **Toute âme a** {coral}**une partie tournée vers le corps et une partie tournée vers l'Intellect**{/coral}**.**
+
+    **La phrase étend à toutes les âmes ce qui vient d'être dit de la nôtre.** « Car » en fait la raison de l'ensemble : si une part de nous contemple pendant qu'une autre désire, c'est que telle est la structure de l'âme comme telle. Elle prépare la comparaison finale : {amber}l'âme du tout et les nôtres ont même structure, et pourtant des vies très différentes.{/amber}
+
+    **Une orientation, non deux morceaux.** Le texte ne dit pas que l'âme est composée de deux choses, mais que ses parties sont « orientées ». Ce sont deux directions d'une même vie. Le traité 8 (chap. 3) le dira autrement : l'âme est une réalité indivisible qui se partage entre les corps.
+
+    **Retour au rang moyen.** Le chapitre 7 plaçait l'âme entre l'intelligible et le sensible ; {coral}on voit maintenant que ce milieu est aussi à l'intérieur d'elle.{/coral} La question morale devient : laquelle des deux parties conduit ?
+
+    ! La partie inférieure n'est pas mauvaise par elle-même : l'âme du tout en a une aussi, et c'est par elle qu'elle met l'univers en ordre.
   passage:
     label: "chap. 8, l. 11-24"
     part: "L'âme du tout et les âmes partielles"
     text: |-
       Car toute âme possède une partie inférieure orientée vers le corps et une partie supérieure orientée vers l'Intellect.
-  points: []
+  points:
+  - id: "t6c7-c8p4-e1"
+    sentence: "Toute âme a une partie orientée vers le corps, et une partie orientée vers **l'___**."
+    answer: "Intellect"
+    alt: []
+  - id: "t6c7-c8p4-e2"
+    sentence: "Les deux parties de l'âme ne sont pas deux morceaux, mais **deux ___** __d'une même vie__."
+    answer: "directions"
+    alt:
+    - "orientations"
+  - id: "t6c7-c8p4-e3"
+    sentence: "La partie inférieure de l'âme n'est __pas mauvaise par elle-même__ : **l'âme du ___** en a une aussi."
+    answer: "tout"
+    alt:
+    - "monde"
 - id: "t6c7-c8p5"
   title: "L'âme du tout ordonne sans délibérer"
-  notes: ""
+  notes: |-
+    **L'âme du tout ordonne l'univers** {green}**sans aucune peine**{/green}**, parce qu'elle** {coral}**ne raisonne pas, comme nous, mais use de l'Intellect**{/coral}**.**
+
+    **L'exemple montre jusqu'où peut aller l'accord des deux parties.** Il donne le modèle dont les âmes partielles, juste après, s'écartent.
+
+    **Raisonner est un signe de manque.** L'idée surprend, car nous tenons le raisonnement pour une force. Mais on délibère quand on ne sait pas encore quoi faire ; {yellow}celui qui possède son métier ne se demande pas où poser les doigts{/yellow}. D'où la citation d'{sky}Aristote{/sky} (*Physique*, II, 8) : « la technique qui ne délibère pas ». Aristote voulait montrer que la nature peut agir en vue d'une fin sans délibérer, puisque l'art parfait n'en a pas besoin non plus. {coral}Plotin l'applique à l'âme du tout : son ordre ne vient pas d'un calcul, mais de ce qu'elle contemple.{/coral}
+
+    **« En demeurant au-dessus de lui ».** Elle agit par sa partie tournée vers le corps, et pourtant ne descend pas. C'est le gouvernement royal du chapitre 2, qui commande sans se mêler.
+
+    ! Ne pas délibérer n'est pas agir au hasard : l'ordre produit est plus sûr que celui d'un calcul, parce qu'il a sa source dans l'Intellect.
   passage:
     label: "chap. 8, l. 11-24"
     part: "L'âme du tout et les âmes partielles"
     text: |-
       Et l'âme qui est totale et qui est l'âme du tout met en ordre le tout par la partie d'elle-même qui est orientée vers le corps en demeurant au-dessus de lui sans aucune peine, parce qu'elle ne procède pas en raisonnant, comme nous, mais en usant de l'Intellect, comme « la technique qui ne délibère pas », ce qui appartient au tout ordonnant ce qui est inférieur à l'âme.
-  points: []
+  points:
+  - id: "t6c7-c8p5-e1"
+    sentence: "L'âme du tout gouverne sans peine parce qu'elle use de l'**Intellect** __au lieu de **___**__ comme nous."
+    answer: "raisonner"
+    alt: []
+  - id: "t6c7-c8p5-e2"
+    sentence: "Pour décrire l'action de l'âme du tout, Plotin cite Aristote : « **la ___** qui ne délibère pas »."
+    answer: "technique"
+    alt: []
+  - id: "t6c7-c8p5-e3"
+    sentence: "Délibérer est, pour Plotin, __le signe d'un manque__ : on délibère quand on ne **___** pas encore."
+    answer: "sait"
+    alt: []
+  - id: "t6c7-c8p5-e4"
+    sentence: "Au chapitre 8 du traité 6, __la formule « la technique qui ne délibère pas »__ vient de la *___* d'Aristote."
+    answer: "Physique"
+    alt: []
 - id: "t6c7-c8p6"
   title: "Les âmes partielles, occupées par le sensible"
-  notes: ""
+  notes: |-
+    **Nos âmes aussi** {green}**possèdent le principe supérieur**{/green}**, mais** {red}**sont occupées sans répit par le sensible**{/red} **;** {coral}**une partie d'elles, pourtant, ne partage pas ces plaisirs.**{/coral}
+
+    **La fin du traité tient ensemble la misère et la grandeur de l'âme humaine.** Elle répond à la question d'ouverture par un double constat : tout nous trouble, et quelque chose n'est pas troublé.
+
+    **Ce qui nous distingue est l'attention.** Les âmes partielles « possèdent elles aussi » le principe : la différence avec l'âme du tout n'est donc pas de nature. Elle tient à « ce qui mobilise leur attention », une partie défectueuse, c'est-à-dire incomplète, entourée de choses étrangères. {coral}Parce que le corps particulier manque, l'âme qui s'en occupe désire et craint pour lui.{/coral}
+
+    **Le plaisir trompeur.** Il trompe en se donnant pour un bien complet, alors qu'il ne fait que répondre à un manque et passe avec lui. Le traité 46 (chap. 12) lui opposera le plaisir du sage, qui n'est pas dans le mouvement.
+
+    **Le dernier mot.** Plotin ne finit pas sur le trouble. « Néanmoins » ramène à la part « dont l'existence est semblable à celle de là-bas ». {amber}Le traité s'était ouvert sur un éveil ; il se ferme sur ce qui, en nous, ne s'était jamais endormi.{/amber}
+
+    ! L'âme non descendue n'excuse pas la négligence : elle rend le retour possible, elle ne le fait pas à notre place.
   passage:
     label: "chap. 8, l. 11-24"
     part: "L'âme du tout et les âmes partielles"
     text: |-
       Cependant les âmes qui sont partielles et qui occupent une partie de l'univers possèdent elles aussi le principe supérieur, mais elles sont sans répit occupées par la faculté de sentir et par la perception de beaucoup de choses contraires à leurs natures, et qui les font souffrir et les troublent, puisque ce qui mobilise leur attention est une partie défectueuse qui a autour d'elle beaucoup de choses étrangères, et qui en désire beaucoup d'autres. Elle éprouve du plaisir, mais ce plaisir s'avère trompeur. Néanmoins il existe aussi une partie de l'âme qui ne partage pas ces plaisirs éphémères, et dont l'existence est semblable à celle de là-bas.
-  points: []
+  points:
+  - id: "t6c7-c8p6-e1"
+    sentence: "Les âmes partielles ont le même principe supérieur que l'âme du tout ; ce qui les en sépare est **leur ___**, __mobilisée par le sensible__."
+    answer: "attention"
+    alt: []
+  - id: "t6c7-c8p6-e2"
+    sentence: "Dans le traité 6, le plaisir de la partie sensible est **___** : __il répond à un manque et passe avec lui__."
+    answer: "trompeur"
+    alt: []
+  - id: "t6c7-c8p6-e3"
+    sentence: "Nos âmes sont troublées parce qu'elles s'occupent d'__un corps particulier__, **partie ___** entourée de choses étrangères."
+    answer: "défectueuse"
+    alt:
+    - "incomplète"
+  - id: "t6c7-c8p6-e4"
+    sentence: "Le traité 6 s'achève non sur le trouble, mais sur la partie de l'âme dont l'existence est **___ à celle de là-bas**."
+    answer: "semblable"
+    alt: []
+- id: "t6c7-o1"
+  title: "La thèse contestée, et ce qu'elle dit de la vie humaine"
+  notes: |-
+    **L'âme non descendue a** {pink}**divisé les platoniciens**{/pink}**, parce qu'elle change** {amber}**ce que l'homme doit attendre de lui-même**{/amber}**.**
+
+    **L'objection des successeurs.** {sky}Jamblique{/sky}, puis {sky}Proclus{/sky}, rejettent la thèse : pour eux, l'âme descend tout entière. Leur raison est forte. Si une part de nous contemple toujours, nous devrions être toujours heureux ; et l'on ne comprend plus qu'une âme dont le sommet est parfait puisse fauter. {coral}Une âme descendue tout entière a besoin d'une aide qui vienne d'en haut{/coral} : les dieux et les rites prennent alors plus de place.
+
+    **Ce que Plotin peut répondre.** Le chapitre 8 distingue ce qui a lieu en nous et ce qui parvient jusqu'à nous. La part supérieure peut être heureuse sans que « nous » le soyons, tant que notre attention est ailleurs. Et la faute vient de la part tournée vers le corps, non du sommet.
+
+    | | Plotin | Jamblique et Proclus |
+    | L'âme descendue | en partie seulement | tout entière |
+    | Ce qui permet le retour | ce qui en nous n'est jamais parti | une aide venue des dieux |
+    | Ce qui demande explication | que nous l'ignorions | que nous puissions remonter |
+
+    **Ce que le texte dit de la vie.** Vivre, pour l'homme, c'est mener deux vies à la fois, et {amber}n'en remarquer qu'une{/amber}. Le travail philosophique ne consiste donc pas à acquérir une vie meilleure, mais à {green}devenir attentif à celle que nous menons déjà{/green}.
+
+    ! Plotin ne sépare pas deux âmes, dont l'une serait bonne et l'autre mauvaise : c'est la même, prise par ses deux côtés.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "t6c7-o1-e1"
+    sentence: "Contre Plotin, **Jamblique et Proclus** soutiennent que l'âme descend **___**."
+    answer: "tout entière"
+    alt:
+    - "entièrement"
+  - id: "t6c7-o1-e2"
+    sentence: "Objection à l'âme non descendue : si une part de nous __contemple toujours__, nous devrions être toujours **___**."
+    answer: "heureux"
+    alt: []
+  - id: "t6c7-o1-e3"
+    sentence: "Si l'âme descend __tout entière__, son retour demande **une aide venue des ___**."
+    answer: "dieux"
+    alt: []
+  - id: "t6c7-o1-e4"
+    sentence: "Selon le traité 6, la philosophie ne donne pas une vie nouvelle : elle rend **___** à celle que __nous menons déjà__."
+    answer: "attentif"
+    alt:
+    - "attentifs"

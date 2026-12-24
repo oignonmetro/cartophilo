@@ -1,7 +1,9 @@
 # Unité de texte (voir content/textes.md) : Plotin, traité 46 [I, 4], Sur le
 # bonheur, chapitres 3 et 4, traduction GF (éd. L. Brisson et J.-F. Pradeau).
 # Parties d'après le plan détaillé de la GF. Numéros de notes et de lignes ôtés.
-# Découpage seul : rappels et cartes à écrire.
+# Remplie le 2026-12-24 d'après les notes 35 à 62 de la GF et les chapitres 1,
+# 2, 5, 9, 10 et 16 du traité. Citations réduites à trois formules clefs, à la
+# demande de l'utilisateur.
 
 id: "t46c3"
 title: "Le bonheur est dans la vie parfaite (traité 46, chap. 3-4)"
@@ -11,101 +13,395 @@ icon: "page"
 color: "coral"
 depth: "normale"
 lessons:
+- id: "t46c3-i1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Les chapitres 3 et 4 du traité 46,** {sky}***Sur le bonheur***{/sky}**, donnent la réponse de Plotin : {coral}le bonheur est la vie parfaite{/coral}, celle de l'Intellect, et {green}l'homme peut non seulement l'avoir, mais l'être{/green}.**
+
+    **Ce qui précède est une critique.** Le chapitre 1 a montré que si le bonheur est le bien-être, ou l'accomplissement d'une fonction, il faut l'accorder aux animaux et même aux plantes. Le chapitre 2 a montré que ni la sensation ni la raison, telles que d'autres les invoquent, n'expliquent pourquoi l'homme en aurait le privilège. {amber}Tous supposaient sans le dire que « vivre » a un seul sens.{/amber}
+
+    __Si le bonheur est dans la vie, pourquoi tous les vivants ne sont-ils pas heureux ? Et s'il est réservé à la vie la plus haute, comment un homme pourrait-il y prétendre ?__ Le chapitre 3 répond à la première question, le chapitre 4 à la seconde.
+
+    | Lieu | Ce qui s'y joue |
+    | chap. 3, début | Le bonheur est **dans la vie** ; si elle avait un seul sens, tous les vivants l'auraient. |
+    | chap. 3, critique | Le placer dans la **vie rationnelle**, c'est ne plus le placer dans la vie. |
+    | chap. 3, milieu | La vie a **plusieurs sens**, ordonnés du clair à l'obscur. |
+    | chap. 3, fin | Le bonheur est la vie **parfaite**, celle de l'Intellect, dont les autres sont des images. |
+    | chap. 4, début | L'homme la possède **en puissance** ou **en acte** ; l'homme heureux **est** cette vie. |
+    | chap. 4, milieu | Le reste l'entoure comme des **vêtements** ; il est son propre bien. |
+    | chap. 4, fin | Il **se suffit** ; les malheurs ne touchent pas cette vie. |
+
+    **Ce que la suite en fera.** Les chapitres 5 à 10 mettront la thèse à l'épreuve : la douleur, la maladie, la perte même de la conscience.
+
+    ! La vie dont parle Plotin n'est pas l'existence biologique, à laquelle le bonheur s'ajouterait : c'est elle qui, à son plus haut degré, est le bonheur.
+  passage:
+    label: "Introduction"
+  tables:
+  - table: "lieu-ce-qui-s-y-joue"
+    exercises:
+    - kind: "bank"
+      column: "Ce qui s'y joue"
+  points:
+  - id: "t46c3-i1-e1"
+    sentence: "Au chapitre 1 du traité 46, si le bonheur est __le bien-être ou l'accomplissement d'une fonction__, il faut l'accorder même aux **___**."
+    answer: "plantes"
+    alt: []
+  - id: "t46c3-i1-e2"
+    sentence: "Plotin reproche aux théories du bonheur de supposer que **« vivre »** a __un seul **___**__."
+    answer: "sens"
+    alt: []
+  - id: "t46c3-i1-e3"
+    sentence: "Dans le traité 46, le chapitre 3 dit __ce qu'est le bonheur__, le chapitre 4 **comment l'___ le possède**."
+    answer: "homme"
+    alt: []
 - id: "t46c3-p1"
   title: "Le bonheur se trouve dans la vie"
-  notes: ""
+  notes: |-
+    {coral}**Le bonheur se trouve dans la vie**{/coral} **: Plotin** {amber}**pose**{/amber} **cette thèse avant de demander dans quelle vie.**
+
+    **« Quant à nous » marque le passage de la critique à la doctrine.** Après deux chapitres de réfutation, il fallait repartir d'un point que personne ne refuse.
+
+    **Pourquoi commencer là.** Un être sans vie, une pierre, n'est ni heureux ni malheureux. Être heureux est donc une façon de vivre, et non une chose que l'on aurait en plus, comme un bien ou un titre. {coral}Cette place donnée à la vie commande tout l'argument{/coral} : si le bonheur est dans la vie, il sera d'autant plus grand que la vie sera plus pleinement vie.
+
+    **Une thèse posée, non démontrée.** « Posons » le dit franchement. C'est une hypothèse dont la suite va tirer les conséquences, et d'abord une difficulté : elle semble rendre heureux tout ce qui vit.
+
+    ! Plotin ne dit pas que vivre suffit au bonheur. Il dit où chercher, pas encore ce qu'on trouvera.
   passage:
     label: "chap. 3"
     part: "Le bonheur doit être placé dans la vie"
     text: |-
       Quant à nous, reprenons depuis le début et disons en quoi, selon nous, consiste le bonheur. Posons que le bonheur se trouve dans la vie.
-  points: []
+  points:
+  - id: "t46c3-p1-e1"
+    sentence: "Le traité 46 pose que **le bonheur** n'est pas une chose que l'on __aurait en plus__ : il se trouve **dans la ___**."
+    answer: "vie"
+    alt: []
+  - id: "t46c3-p1-e2"
+    sentence: "Si le bonheur est dans la vie, il croît avec __le **___** de la vie__."
+    answer: "degré"
+    alt: []
 - id: "t46c3-p2"
   title: "Si vivre se disait de même de tous"
-  notes: ""
+  notes: |-
+    **Si « vivre » avait** {amber}**le même sens pour tous**{/amber}**,** {pink}**tous les vivants pourraient être heureux**{/pink} **: refuser le bonheur à l'être sans raison deviendrait arbitraire.**
+
+    **Le passage fait apparaître la prémisse cachée des adversaires.** Ils partent de la vie, puis réservent le bonheur à l'homme. Plotin montre qu'on ne peut faire les deux à la fois, {amber}tant que la vie est une même chose chez tous{/amber}.
+
+    **L'argument.** Une propriété qui tient à ce qui est commun appartient à tous ceux qui ont ce commun. Si le bonheur se trouve dans la vie, et si la vie est identique chez l'homme et chez la plante, l'une peut le recevoir comme l'autre. {yellow}Si toute eau désaltère parce qu'elle est de l'eau, on ne peut réserver ce pouvoir à celle d'une seule source{/yellow}.
+
+    ? Univoque, équivoque : un mot est univoque quand il s'applique à plusieurs choses avec la même définition (« animal » pour l'homme et le bœuf), équivoque quand la définition change. La distinction vient des *Catégories* d'{sky}Aristote{/sky} (chap. 1).
+
+    **Où l'on va.** L'absurdité de la conséquence invite à rejeter l'une des deux prémisses. Plotin gardera la première, le bonheur est dans la vie, et {coral}rejettera la seconde : la vie n'est pas univoque.{/coral}
+
+    ! Le conditionnel est essentiel : « si nous supposions ». Plotin ne soutient pas que les plantes sont heureuses.
   passage:
     label: "chap. 3"
     part: "Le bonheur doit être placé dans la vie"
     text: |-
       Si nous supposions que « vivre » s'applique de la même façon à tous les êtres vivants, alors nous admettrions que tous les vivants connaissent le bonheur, nous soutiendrions que ceux qui sont pourvus de cette seule et même disposition que par nature tous les vivants sont portés à posséder mènent une vie bonne en acte, et nous accorderions à l'être rationnel la capacité de mener cette vie pour la refuser à celui qui est privé de raison. Car la vie est ce qui est commun à tous les vivants et ce qui peut recevoir la même disposition au bonheur, s'il est vrai que c'est dans n'importe quelle vie que se trouve le bonheur.
-  points: []
+  points:
+  - id: "t46c3-p2-e1"
+    sentence: "Un terme est **___** quand il s'applique à plusieurs choses __avec la même définition__."
+    answer: "univoque"
+    alt: []
+  - id: "t46c3-p2-e2"
+    sentence: "Si la vie était **univoque**, le bonheur, qui est dans la vie, pourrait appartenir __à **___** les vivants__."
+    answer: "tous"
+    alt: []
+  - id: "t46c3-p2-e3"
+    sentence: "Pour éviter que tout vivant soit heureux, Plotin garde que __le bonheur est dans la vie__, et rejette que **la vie soit ___**."
+    answer: "univoque"
+    alt: []
+  - id: "t46c3-p2-e4"
+    sentence: "La distinction de l'univoque et de l'équivoque vient des *___* d'**Aristote**."
+    answer: "Catégories"
+    alt: []
 - id: "t46c3-p3"
   title: "La vie rationnelle n'est plus la vie"
-  notes: ""
+  notes: |-
+    **Placer le bonheur dans** {pink}**la vie rationnelle**{/pink}**, c'est, sans s'en rendre compte,** {coral}**ne plus le placer dans la vie.**{/coral}
+
+    **Le reproche vise surtout les stoïciens.** Le chapitre 2 les a déjà interrogés : pourquoi le bonheur n'appartiendrait-il qu'au vivant rationnel ? Plotin dégage ici ce que leur réponse leur coûte.
+
+    **Ce qui se cache dans l'adjectif.** Deux termes sont en jeu, la vie et la raison. Si tous les vivants ont la première et qu'un seul est heureux, {amber}ce n'est donc pas la vie qui rend heureux, c'est la raison{/amber}. {yellow}Si parmi tous les métaux seul l'aimanté attire, ce n'est pas d'être un métal qui le fait attirer{/yellow}. Ils disaient « dans la vie » ; ils pensent « dans la raison ».
+
+    **Un malentendu, plus qu'une erreur complète.** Le chapitre 2 admettait qu'ils parlent peut-être « comme il convient ». Plotin aussi placera le bonheur dans une vie de pensée. Mais il pourra dire en quoi elle est {green}davantage vie{/green}, quand eux ajoutent la raison à la vie {pink}du dehors{/pink}.
+
+    ! Plotin ne nie pas que l'homme heureux soit rationnel. Il nie que « rationnel » soit un simple qualificatif joint à une vie par ailleurs identique à celle des bêtes.
   passage:
     label: "chap. 3"
     part: "Le bonheur doit être placé dans la vie"
     text: |-
       Donc, à mon avis, ceux qui disent que le bonheur réside dans la vie rationnelle ne se rendent pas compte que, parce qu'ils ne le placent pas dans la vie qui est commune à tous les êtres, ils ne le posent plus dans la vie.
-  points: []
+  points:
+  - id: "t46c3-p3-e1"
+    sentence: "Ceux qui placent le bonheur dans **la vie rationnelle** le placent en réalité __dans la **___**__, non dans la vie."
+    answer: "raison"
+    alt: []
+  - id: "t46c3-p3-e2"
+    sentence: "La critique de la « vie rationnelle », au traité 46, vise surtout les **___**."
+    answer: "stoïciens"
+    alt: []
+  - id: "t46c3-p3-e3"
+    sentence: "Chez Plotin, la raison ne s'ajoute pas à la vie __du **___**__ : la pensée est elle-même davantage vie."
+    answer: "dehors"
+    alt: []
 - id: "t46c3-p4"
   title: "Une autre espèce de vie"
-  notes: ""
+  notes: |-
+    {coral}**La vie heureuse est une autre espèce de vie**{/coral}**, mais non comme** {pink}**deux espèces côte à côte**{/pink} **:** {amber}**l'une vient avant, l'autre après.**{/amber}
+
+    **Le passage prépare la solution en corrigeant un mot.** Les adversaires doivent choisir : ou la raison est une qualité ajoutée à la vie, et le bonheur tient à elle seule ; ou il tient à l'ensemble, la vie rationnelle, {amber}et c'est alors une espèce particulière de vie{/amber}. Plotin accepte le second parti, à condition de bien entendre « espèce ».
+
+    **Deux manières de distinguer.** Quand on divise un genre, les espèces sont égales : {yellow}le cheval n'est pas plus animal que le bœuf{/yellow}. Mais il y a des choses de même nom qui se rangent selon l'antérieur et le postérieur : {yellow}le modèle, le portrait, la copie du portrait{/yellow}. {coral}Les vies sont de cette seconde sorte.{/coral}
+
+    **Ce que cela change.** Entre espèces égales, rien n'expliquerait que le bonheur aille à l'une. Dans une série ordonnée, le premier terme a pleinement ce que les suivants n'ont que par lui. L'inégalité devant le bonheur devient {green}intelligible{/green}.
+
+    ? Antérieur et postérieur : rapport de choses dont l'une dépend de l'autre, sans réciproque. Aristote et Plotin en concluent qu'elles ne forment pas un genre commun.
+
+    ! « Autre espèce » ne veut pas dire autre que la vie rationnelle : elle est autre que la vie en général.
   passage:
     label: "chap. 3"
     part: "Le bonheur doit être placé dans la vie"
     text: |-
       Que la faculté rationnelle, en laquelle consiste le bonheur, soit une qualité, voilà ce qu'ils seraient contraints de dire. Mais le substrat est pour eux la vie rationnelle, car c'est en ce tout que consiste le bonheur : par conséquent, c'est en une autre espèce de vie que consiste le bonheur. Or, j'emploie ce terme au sens non pas où il s'agirait du résultat d'une division rationnelle, mais au sens où nous prétendons qu'une chose est antérieure et l'autre postérieure.
-  points: []
+  points:
+  - id: "t46c3-p4-e1"
+    sentence: "Les différentes vies ne se distinguent pas comme __des espèces égales__ d'un genre, mais selon **l'antérieur et le ___**."
+    answer: "postérieur"
+    alt: []
+  - id: "t46c3-p4-e2"
+    sentence: "Dans une série ordonnée, le premier terme a **___** ce que __les suivants n'ont que par lui__."
+    answer: "pleinement"
+    alt: []
+  - id: "t46c3-p4-e3"
+    sentence: "Entre __espèces **égales**__ de vie, rien n'expliquerait que **le ___** revienne à une seule."
+    answer: "bonheur"
+    alt: []
 - id: "t46c3-p5"
   title: "La vie se dit en plusieurs sens"
-  notes: ""
+  notes: |-
+    {coral}**La vie se dit en plusieurs sens, ordonnés du plus clair au plus obscur**{/coral} **: il en va donc de même du bonheur, et** {amber}**chaque degré est l'image du précédent.**{/amber}
+
+    **C'est le tournant du chapitre.** L'univocité menait à l'absurde ; Plotin la remplace par une {violet}hiérarchie{/violet}. Il n'a plus à choisir entre rendre la plante heureuse et couper le bonheur de la vie.
+
+    **Clarté et obscurité.** La plante vit, l'animal vit, l'homme vit, mais non autant. L'image de la lumière dit exactement cela : {yellow}une lampe lointaine et le plein jour sont tous deux de la lumière{/yellow}, et pourtant ils ne diffèrent pas comme deux couleurs. {coral}La différence est de degré, et tous les degrés dépendent d'une source.{/coral} Au traité 30 (chap. 8), Plotin disait déjà : « toute vie est une intellection, mais l'une est plus obscure que l'autre ».
+
+    **Plus qu'une équivoque ordinaire.** {sky}Aristote{/sky} disait lui aussi que « vivre » se dit en plusieurs sens (*De l'âme*, II, 2) : se nourrir, sentir, penser. Mais, chez Plotin, les sens ne sont pas seulement plusieurs : {amber}les inférieurs sont les images des supérieurs{/amber}. La plante imite, de très loin, la vie de l'Intellect.
+
+    ? Degrés de vie : la série ordonnée des vies, depuis celle de l'Intellect jusqu'à celle de la plante, chacune étant une image affaiblie de la précédente. Voir [[g-degres-de-vie|l'entrée du glossaire]].
+
+    ! La fin du passage peut dérouter (« la vie bonne de la première est à son tour l'image de celle de la seconde ») : la « première » est ici l'image, la « seconde » son modèle.
   passage:
     label: "chap. 3"
     part: "Le bonheur doit être placé dans la vie"
     text: |-
       Puis donc que la vie se dit en plusieurs sens et qu'elle a une signification différente selon qu'elle s'applique à ce qui est premier, à ce qui est second et ainsi de suite, et que « vivre » se dit de façon équivoque, selon qu'il s'agit d'une plante ou d'un être privé de raison, la différence entre eux tenant à la clarté et à l'obscurité, il est évident que l'on peut tenir un raisonnement semblable pour la vie bonne aussi. Et si une chose est l'image d'une autre, il est évident que la vie bonne de la première est à son tour l'image de celle de la seconde.
-  points: []
+  points:
+  - id: "t46c3-p5-c1"
+    sentence: "« Puis donc que ___ et qu'elle a une signification différente selon qu'elle s'applique à ce qui est premier, à ce qui est second et ainsi de suite »"
+    answer: "la vie se dit en plusieurs sens"
+    alt: []
+  - id: "t46c3-p5-e1"
+    sentence: "Les vies de la plante, de l'animal et de l'homme diffèrent par **la ___ et l'obscurité** : __une différence de degré__."
+    answer: "clarté"
+    alt: []
+  - id: "t46c3-p5-e2"
+    sentence: "Chez Plotin, les degrés inférieurs de la vie sont **des ___** des degrés supérieurs."
+    answer: "images"
+    alt: []
+  - id: "t46c3-p5-e3"
+    sentence: "**Aristote** disait que « vivre » __a plusieurs sens__ ; Plotin ajoute que ces sens **dépendent d'un ___**."
+    answer: "premier"
+    alt: []
+  - id: "t46c3-p5-e4"
+    sentence: "Au traité 30, chap. 8, « toute vie est **une ___** », __plus ou moins obscure__."
+    answer: "intellection"
+    alt: []
+  - id: "t46c3-p5-e5"
+    sentence: "Puisque la vie a des degrés, __la vie **___**__, ou bonheur, **en a aussi**."
+    answer: "bonne"
+    alt: []
 - id: "t46c3-p6"
   title: "Le bonheur de celui qui vit dans la plénitude"
-  notes: ""
+  notes: |-
+    {coral}**Seul est heureux celui à qui rien de la vie ne manque**{/coral} **: le bonheur est** {green}**la plénitude de la vie.**{/green}
+
+    **La conclusion découle de la hiérarchie.** Si la vie a des degrés, et si le bonheur suit la vie, le bonheur au sens propre appartient au degré le plus haut. La difficulté du début est résolue : tous les vivants ont part à la vie, {amber}mais un seul degré est le bonheur{/amber}.
+
+    **La plénitude, non la durée ni la quantité.** « Rien de la vie ne manque » ne veut pas dire vivre longtemps, ni accumuler les expériences. {coral}Il s'agit de vivre sans que la vie soit diminuée.{/coral} Le traité 36 l'avait soutenu : le bonheur ne s'accroît pas avec le temps.
+
+    **La raison donnée par « car ».** Dans les êtres, l'excellence véritable, ce qui fait qu'un être est au mieux, « se trouve dans la vie ». Être heureux, ce n'est donc pas recevoir une récompense pour avoir bien vécu : c'est vivre au plus haut point.
+
+    ! La plénitude n'est pas une vie intense au sens moderne, pleine d'émotions ou d'événements. Elle est sans manque, donc sans recherche.
   passage:
     label: "chap. 3"
     part: "Le bonheur doit être placé dans la vie"
     text: |-
-      Or, si la vie bonne appartient à celui qui possède la vie dans sa plénitude
-
-      – j'entends par là l'être auquel rien de la vie ne manque –, alors le bonheur ne saurait appartenir qu'à celui qui vit dans la plénitude. Car il possède l'excellence, s'il est vrai que dans les êtres, l'excellence véritable se trouve dans la vie et qu'elle est la vie parfaite.
-  points: []
+      Or, si la vie bonne appartient à celui qui possède la vie dans sa plénitude – j'entends par là l'être auquel rien de la vie ne manque –, alors le bonheur ne saurait appartenir qu'à celui qui vit dans la plénitude. Car il possède l'excellence, s'il est vrai que dans les êtres, l'excellence véritable se trouve dans la vie et qu'elle est la vie parfaite.
+  points:
+  - id: "t46c3-p6-c1"
+    sentence: "« le bonheur ne saurait appartenir qu'à celui qui ___. »"
+    answer: "vit dans la plénitude"
+    alt: []
+  - id: "t46c3-p6-e1"
+    sentence: "Au traité 46, **vivre dans la plénitude** signifie que __rien de la vie__ ne **___**."
+    answer: "manque"
+    alt: []
+  - id: "t46c3-p6-e2"
+    sentence: "La plénitude de la vie n'est pas sa **___** : le traité 36 montre que __le bonheur ne croît pas avec le temps__."
+    answer: "durée"
+    alt: []
+  - id: "t46c3-p6-e3"
+    sentence: "Dans les êtres, **l'excellence** véritable __se trouve dans la **___**__ : le bonheur n'est pas une récompense ajoutée."
+    answer: "vie"
+    alt: []
 - id: "t46c3-p7"
   title: "Le bien qui se trouve dans cette vie"
-  notes: ""
+  notes: |-
+    {coral}**À la vie parfaite, rien ne peut s'ajouter pour la rendre bonne**{/coral} **: le bien n'y vient pas du dehors,** {green}**il est en elle.**{/green}
+
+    **Le passage écarte une objection.** On pourrait dire : la vie parfaite ne rend heureux que si un bien s'y joint. Plotin répond par une question : {amber}que pourrait-on ajouter à ce qui est parfait ?{/amber} Si on y ajoutait quelque chose, c'est qu'il ne l'était pas.
+
+    **Pourtant, « le Bien » est bien la doctrine de Plotin.** Pour lui, tout dépend du Bien, qui est au-delà de la vie même. N'est-ce pas un ajout ? Il distingue alors deux sens.
+
+    | | Le Bien | Le bien de cette vie |
+    | Ce qu'il est | la cause de tout, au-delà | ce qui rend cette vie bonne |
+    | Où il est | hors de la vie qu'il cause | dans cette vie |
+    | Ce que l'on cherche ici | non | oui |
+
+    {yellow}Le soleil est cause de la chaleur de la pierre ; mais ce qui la rend chaude au toucher, c'est la chaleur qui est en elle{/yellow}. La vie parfaite vient du Bien, et elle est pourtant bonne par ce qu'elle est.
+
+    ! Dire que le bien est dans cette vie n'en fait pas un premier principe : elle dépend de lui, sans avoir à l'attendre du dehors.
   passage:
     label: "chap. 3"
     part: "Le bonheur doit être placé dans la vie"
     text: |-
       Ainsi en effet le bien ne lui vient pas de l'extérieur, et ce n'est pas non plus un autre substrat, venu d'ailleurs, qui lui permettra de bénéficier du bien. Qu'est-ce qui en effet pourrait s'ajouter à la vie parfaite pour qu'elle soit excellente ? Si on répond que c'est le bien, il s'agit de notre propre doctrine, mais ce qu'à présent nous cherchons n'est pas le bien entendu comme cause, c'est le bien qui se trouve dans cette vie.
-  points: []
+  points:
+  - id: "t46c3-p7-e1"
+    sentence: "Vouloir __ajouter un bien__ à la vie de l'Intellect pour la rendre bonne, c'est nier qu'elle soit **___**."
+    answer: "parfaite"
+    alt: []
+  - id: "t46c3-p7-e2"
+    sentence: "Au chapitre 3 du traité 46, Plotin cherche non __le Bien comme **___**__, mais le bien qui est **dans** cette vie."
+    answer: "cause"
+    alt: []
+  - id: "t46c3-p7-e3"
+    sentence: "Le bien de la vie parfaite ne lui vient pas **de l'___**."
+    answer: "extérieur"
+    alt: []
 - id: "t46c3-p8"
   title: "La vie parfaite est dans la nature intellective"
-  notes: ""
+  notes: |-
+    {coral}**La vie parfaite et véritable est celle de l'Intellect**{/coral} **;** {pink}**les autres ne sont que des images de la vie**{/pink}**, mêlées de ce qui n'est pas elle.**
+
+    **Il restait à dire où se trouve cette vie.** Le chapitre avait défini le bonheur par la plénitude, sans la situer. Plotin le fait en une phrase, parce que cela « a été dit à de nombreuses occasions » : il s'appuie sur ses autres traités.
+
+    **Pourquoi la pensée serait une vie.** Nous opposons souvent vivre et penser. Mais vivre, c'est être actif par soi ; et {amber}aucune activité n'est plus entière que celle qui possède son objet et n'a rien à attendre{/amber}. Telle est l'intellection. Notre vie, au contraire, dépend de ce qu'elle mange, de ce qu'elle rencontre, et s'use. {coral}L'Intellect n'est pas un vivant plus savant : il est la vie sans mélange.{/coral}
+
+    **« Pas plus des vies que le contraire ».** La formule est rude. Une vie imparfaite est mêlée de ce qui l'arrête, sommeil, oubli, mort. Le traité 38 (chap. 15) parlera ici-bas d'« une trace de vie ».
+
+    ? Vie parfaite (*teleia zôê*) : la vie de l'Intellect, à laquelle rien ne manque et dont les autres sont les images. Voir [[g-vie-parfaite|l'entrée du glossaire]].
+
+    ! Dire que notre vie est une image ne la réduit pas à une illusion : une image tient quelque chose de son modèle, et peut y reconduire.
   passage:
     label: "chap. 3"
     part: "Le bonheur doit être placé dans la vie"
     text: |-
       Mais que la vie parfaite, celle qui est véritable et réelle, réside dans cette nature intellective, et que les autres vies sont imparfaites, qu'elles ne sont que des images de la vie, qu'elles ne sont pas parfaites ni même pures et qu'elles ne sont pas plus des vies que le contraire, cela a été dit à de nombreuses occasions.
-  points: []
+  points:
+  - id: "t46c3-p8-e1"
+    sentence: "**La vie parfaite**, véritable et réelle, est celle de **l'___**."
+    answer: "Intellect"
+    alt: []
+  - id: "t46c3-p8-e2"
+    sentence: "Penser est, pour l'Intellect, **vivre** au plus haut point : une activité __qui possède son **___**__ et n'attend rien."
+    answer: "objet"
+    alt: []
+  - id: "t46c3-p8-e3"
+    sentence: "Au traité 38, chap. 15, il n'y a ici-bas qu'**une ___** __de vie et d'intellect__."
+    answer: "trace"
+    alt: []
+  - id: "t46c3-p8-e4"
+    sentence: "Les vies imparfaites « ne sont pas plus des vies que **le ___** » : __elles sont mêlées de ce qui les arrête__."
+    answer: "contraire"
+    alt: []
 - id: "t46c3-p9"
   title: "Le principe est la vie première"
-  notes: ""
+  notes: |-
+    {coral}**Si tous les vivants viennent d'un seul principe et vivent inégalement, ce principe est la vie première et la plus parfaite.**{/coral}
+
+    **Le chapitre s'achève par une preuve.** Jusqu'ici, Plotin renvoyait à ce qu'il a dit ailleurs. Il ajoute « en peu de mots » une raison qui se suffit.
+
+    **Les deux prémisses.** D'abord, tous les vivants ont une même origine : sinon, « vie » ne serait qu'un nom commun à des choses sans rapport. Ensuite, ils n'ont pas « le même degré de vie ». {amber}Or une chose présente plus ou moins dans une série se rapporte à un terme où elle est entière{/amber} ; et ce qui donne la vie à tous ne peut en avoir moins que ceux qui la reçoivent.
+
+    **Ce que la preuve apporte.** Elle montre que la hiérarchie n'est pas une préférence de philosophe pour la pensée. {coral}Dès qu'on admet que certains vivent davantage que d'autres, on admet un premier.{/coral}
+
+    ! Le « principe » est ici l'Intellect, vie première, et non l'Un, qui est au-delà de la vie.
   passage:
     label: "chap. 3"
     part: "Le bonheur doit être placé dans la vie"
     text: |-
       Maintenant, voici ce qu'il faut que nous ajoutions, en peu de mots : aussi longtemps que tous les êtres vivants viennent d'un seul principe et qu'ils ne possèdent pas, pour le reste, le même degré de vie, il est nécessaire que le principe soit la vie première et la plus parfaite.
-  points: []
+  points:
+  - id: "t46c3-p9-e1"
+    sentence: "Si les vivants ont __un même principe__ et **des degrés de vie ___**, ce principe est la vie première."
+    answer: "inégaux"
+    alt:
+    - "différents"
+  - id: "t46c3-p9-e2"
+    sentence: "Ce qui **donne la vie** à tous les vivants ne peut en avoir **___** que ceux qui la reçoivent."
+    answer: "moins"
+    alt: []
+  - id: "t46c3-p9-e3"
+    sentence: "Au chapitre 3 du traité 46, le principe qui est « **la vie première** » est __non pas l'Un__, mais **l'___**."
+    answer: "Intellect"
+    alt: []
 - id: "t46c3-q1"
   title: "L'homme peut-il posséder la vie parfaite ?"
-  notes: ""
+  notes: |-
+    **L'homme heureux est** {coral}**celui qui possède la vie parfaite ; mais un homme en est-il capable ?**{/coral} **Sinon,** {pink}**le bonheur serait réservé aux dieux.**{/pink}
+
+    **Le chapitre 4 s'ouvre sur la difficulté que le succès du chapitre 3 a créée.** Plus la vie heureuse est haute, moins elle semble à notre portée. Il faut donc {amber}une seconde enquête, sur l'homme cette fois{/amber}.
+
+    **L'alternative.** Ou l'homme peut posséder la vie de l'Intellect, ou l'on parle de bonheur humain par abus. {sky}Aristote{/sky} hésitait devant cette difficulté (*Éthique à Nicomaque*, X, 7-8) : la vie contemplative appartient surtout aux dieux, et l'homme n'y a part qu'autant qu'il a en lui quelque chose de divin.
+
+    **Ce que Plotin tient pour acquis.** « Nous affirmons que l'on trouve également ce bonheur chez les hommes. » Le fait n'est pas discuté ; reste à voir {coral}« comment »{/coral}. La fin du traité 9 disait déjà que cette vie est celle des « dieux » et des « hommes divins et bienheureux ».
+
+    ! Plotin ne propose pas un bonheur humain de second rang, à côté de celui des dieux. C'est la même vie, ou ce n'est pas le bonheur.
   passage:
     label: "chap. 4"
     part: "La possession par l'homme de la vie parfaite"
     text: |-
       Si donc l'homme est capable de posséder la vie parfaite, alors celui qui la possède est heureux. Autrement, il faudrait réserver le bonheur aux dieux, s'il est vrai que l'on ne peut trouver une telle vie que chez eux. Mais puisque nous affirmons que l'on trouve également ce bonheur chez les hommes, il faut examiner comment cela se peut faire.
-  points: []
+  points:
+  - id: "t46c3-q1-e1"
+    sentence: "Le chapitre 4 du traité 46 demande __comment l'homme__ peut avoir **la vie parfaite**, sans quoi le bonheur serait **réservé aux ___**."
+    answer: "dieux"
+    alt: []
+  - id: "t46c3-q1-e2"
+    sentence: "Pour Plotin, le bonheur de l'homme et celui des dieux sont **la ___ vie**."
+    answer: "même"
+    alt: []
+  - id: "t46c3-q1-e3"
+    sentence: "Dans l'*Éthique à Nicomaque*, **Aristote** rattache la vie contemplative de l'homme à ce qu'il a en lui de **___**."
+    answer: "divin"
+    alt: []
 - id: "t46c3-q2"
   title: "Sensation, raisonnement et intellect véritable"
-  notes: ""
+  notes: |-
+    **L'homme a la vie parfaite quand il a, avec la sensation,** {coral}**le raisonnement et l'intellect véritable**{/coral} **;** {amber}**en puissance, elle fait l'homme ; en acte, elle fait l'homme heureux.**{/amber}
+
+    **Le passage donne la réponse de principe.** L'homme peut être heureux parce que la vie parfaite ne lui est pas étrangère : tout homme l'a, d'une certaine manière.
+
+    **Pourquoi l'intellect ne saurait manquer à un homme.** On demande s'il possède cette vie « comme quelque chose de différent de lui ». Si elle était un ajout, comme une fortune, certains hommes en seraient tout à fait privés. Plotin répond qu'un être qui ne l'aurait « ni en puissance ni en acte » {coral}« n'est même pas un homme »{/coral} : elle entre dans ce que nous sommes.
+
+    ? En puissance, en acte : {yellow}l'architecte endormi sait construire, il l'est en puissance ; quand il bâtit, il l'est en acte{/yellow}. Avoir l'intellect en puissance, c'est pouvoir vivre selon lui sans le faire.
+
+    **Ce que le bonheur demande.** Il ne reste donc pas à acquérir quelque chose, mais à {green}exercer{/green} ce que l'on a. La différence entre l'homme ordinaire et le sage n'est pas de nature.
+
+    ! « Non seulement la vie sensitive, mais aussi » : la vie parfaite de l'homme n'ampute pas sa sensation. Elle ne la prend pas pour le tout.
   passage:
     label: "chap. 4"
     part: "La possession par l'homme de la vie parfaite"
@@ -115,10 +411,33 @@ lessons:
       – Mais cette vie, la possède-t-il comme quelque chose de différent de lui ?
 
       – En réalité, s'il ne la possède ni en puissance ni en acte, il n'est même pas un homme ; pour sa part, celui qui la possède en acte, nous disons précisément qu'il est heureux.
-  points: []
+  points:
+  - id: "t46c3-q2-e1"
+    sentence: "Tout homme a la vie parfaite __au moins en **___**__ ; **l'homme heureux** l'a **en acte**."
+    answer: "puissance"
+    alt: []
+  - id: "t46c3-q2-e2"
+    sentence: "Un être privé de l'intellect, même en puissance, « n'est même pas **un ___** »."
+    answer: "homme"
+    alt: []
+  - id: "t46c3-q2-e3"
+    sentence: "Pour être heureux, l'homme n'a pas à __acquérir__ la vie parfaite, mais à l'**___**."
+    answer: "exercer"
+    alt: []
 - id: "t46c3-q3"
   title: "L'homme heureux est cette vie"
-  notes: ""
+  notes: |-
+    **L'homme ordinaire** {pink}**a**{/pink} **cette vie comme une partie de lui ;** {coral}**l'homme heureux** {green}est{/green} **cette vie.**{/coral}
+
+    **La phrase va au bout de la distinction précédente.** On croyait avoir affaire à deux façons de posséder ; {amber}la seconde n'est plus une possession{/amber}.
+
+    **Avoir et être.** Ce que j'ai se distingue de moi : je pourrais le perdre, ou ne pas m'en servir. L'intellect qui sommeille en l'homme est ainsi « une partie de lui », parmi d'autres. Mais quand toute son activité est celle de l'intellect, il n'y a plus d'un côté lui, de l'autre cette vie. {yellow}On a une voix ; pendant qu'on chante de tout son être, on est ce chant{/yellow}.
+
+    **« Il en est venu à coïncider ».** Le mot suppose un chemin. L'homme n'est pas heureux de naissance : il a déplacé ce qu'il appelait « moi ». {coral}Le soi, chez Plotin, n'est pas donné une fois pour toutes ; il se trouve là où l'on vit.{/coral}
+
+    **Pourquoi c'est décisif.** Un bonheur que l'on aurait pourrait être ôté. Une vie que l'on est ne peut l'être sans qu'on cesse d'être soi.
+
+    ! L'homme heureux ne se fond pas dans un Intellect anonyme en cessant d'être homme : il vit pleinement ce qui, en l'homme, est le meilleur.
   passage:
     label: "chap. 4"
     part: "La possession par l'homme de la vie parfaite"
@@ -126,19 +445,65 @@ lessons:
       – Mais dirons-nous de cette espèce de vie, qui se trouve en lui et qui est parfaite, qu'elle est comme une partie de lui ?
 
       – Eh bien, nous dirons qu'un autre homme possède cette espèce de vie comme une partie de lui, parce qu'il l'a en puissance, alors que l'homme qui est désormais heureux, étant donné qu'il est déjà en acte cette espèce de vie et qu'il en est venu à coïncider avec elle, est cette vie.
-  points: []
+  points:
+  - id: "t46c3-q3-c1"
+    sentence: "« l'homme qui est désormais heureux, étant donné qu'il est déjà en acte cette espèce de vie et qu'il en est venu à coïncider avec elle, ___. »"
+    answer: "est cette vie"
+    alt: []
+  - id: "t46c3-q3-e1"
+    sentence: "L'homme ordinaire **___** la vie parfaite comme une partie de lui ; **l'homme heureux** __l'est__."
+    answer: "a"
+    alt: []
+  - id: "t46c3-q3-e2"
+    sentence: "Un bonheur que l'on __aurait__ pourrait être perdu ; l'homme heureux **___** sa vie, et ne peut en être séparé."
+    answer: "est"
+    alt: []
+  - id: "t46c3-q3-e3"
+    sentence: "L'homme heureux « en est venu à **___** » avec la vie parfaite : __son soi s'est déplacé__."
+    answer: "coïncider"
+    alt: []
 - id: "t46c3-q4"
   title: "Le reste comme des vêtements"
-  notes: ""
+  notes: |-
+    **Tout le reste, l'homme heureux le porte** {yellow}**comme des vêtements**{/yellow} **:** {coral}**cela l'entoure sans être lui, faute d'être voulu par lui.**{/coral}
+
+    **Le passage règle le sort de ce qui n'est pas la vie parfaite.** Si l'homme heureux est cette vie, que deviennent son corps, ses biens, ses liens ? Il les a toujours ; {amber}mais ils ont changé de place{/amber}.
+
+    **L'image du vêtement.** On le porte, il touche le corps, il peut s'user et se remplacer ; {coral}personne ne se croit détruit quand son manteau se déchire.{/coral} {sky}Sénèque{/sky} l'employait déjà pour le corps (*Lettres à Lucilius*, 92).
+
+    **Le critère de la volonté.** « Sans qu'il le veuille » : le corps nous est échu, nous ne l'avons pas choisi. Une chose n'est vraiment mienne que si je m'y rattache par ma volonté. Or la volonté du sage se porte vers le bien, qui est en lui. {amber}Ce qui est à moi et ce que je suis se séparent alors nettement.{/amber}
+
+    ! « Des vêtements » n'est pas une injure. Le sage ne maltraite pas son corps ; il en prend soin comme de ce qui lui est confié.
   passage:
     label: "chap. 4"
     part: "La possession par l'homme de la vie parfaite"
     text: |-
       Nous dirons tout simplement qu'il porte les autres choses comme des vêtements ; on ne saurait même les considérer comme des parties de lui, parce qu'elles l'entourent sans qu'il le veuille. Elles ne sauraient être siennes que si elles sont rattachées à lui par sa volonté.
-  points: []
+  points:
+  - id: "t46c3-q4-e1"
+    sentence: "L'homme heureux porte tout ce qui n'est pas la vie parfaite **comme des ___**."
+    answer: "vêtements"
+    alt: []
+  - id: "t46c3-q4-e2"
+    sentence: "Dans le traité 46, une chose n'est vraiment nôtre que si elle nous est rattachée **par notre ___**."
+    answer: "volonté"
+    alt: []
+  - id: "t46c3-q4-e3"
+    sentence: "Avant Plotin, **___** comparait déjà __le corps__ à **un vêtement** porté par l'âme."
+    answer: "Sénèque"
+    alt: []
 - id: "t46c3-q5"
   title: "Il est pour lui-même le bien qu'il possède"
-  notes: ""
+  notes: |-
+    {coral}**L'homme heureux est pour lui-même le bien qu'il possède**{/coral} **; et la preuve en est qu'**{green}**il ne cherche plus rien.**{/green}
+
+    **La question du bien revient, appliquée à l'homme.** Le chapitre 3 distinguait le Bien, cause de tout, et le bien présent dans la vie parfaite. L'homme heureux étant cette vie, {amber}le bien qui était en elle est maintenant en lui{/amber}. Plotin répète la distinction, pour qu'on ne croie pas que le sage se prend pour le principe.
+
+    **La preuve par l'arrêt du désir.** On cherche ce qui manque. {coral}Celui qui ne cherche rien a donc ce qu'il lui faut.{/coral} L'argument passe en revue les deux possibilités : chercher quelque chose de pire serait absurde ; chercher quelque chose de meilleur, impossible, puisque « ce qu'il y a de meilleur est en lui ».
+
+    **Un signe plutôt qu'une cause.** Il n'est pas heureux parce qu'il a cessé de désirer, comme on se résigne. {yellow}Celui qui n'a plus soif parce qu'il a bu diffère de celui qui s'est habitué à la soif{/yellow}.
+
+    ! « Il est pour lui-même le bien » n'est pas de l'égoïsme : le « lui-même » est ici la vie de l'Intellect, non ses intérêts particuliers.
   passage:
     label: "chap. 4"
     part: "La possession par l'homme de la vie parfaite"
@@ -146,22 +511,125 @@ lessons:
       – Qu'est-ce alors que le bien pour cet homme ?
 
       – Il est pour lui-même le bien qu'il possède. Mais le Bien qui se trouve au-delà et qui est la cause du bien qui est en lui est une chose, le bien qui est présent en lui en est une autre. Une preuve en est que celui qui se trouve dans cette disposition ne cherche rien d'autre. Que pourrait-il en effet rechercher d'autre ? C'est qu'il ne pourrait rien rechercher de pire et que ce qu'il y a de meilleur est en lui.
-  points: []
+  points:
+  - id: "t46c3-q5-e1"
+    sentence: "L'homme heureux **ne cherche rien d'autre** : c'est __la preuve__ que ce qu'il y a de **___** est en lui."
+    answer: "meilleur"
+    alt: []
+  - id: "t46c3-q5-e2"
+    sentence: "Le **bien** présent en l'homme heureux se distingue du **Bien** __qui est au-delà__, et qui en est **la ___**."
+    answer: "cause"
+    alt: []
+  - id: "t46c3-q5-e3"
+    sentence: "Le sage cesse de désirer non __par résignation__, mais parce qu'il est **___**."
+    answer: "comblé"
+    alt: []
 - id: "t46c3-q6"
   title: "Le sage se suffit à lui-même"
-  notes: ""
+  notes: |-
+    {coral}**Le sage se suffit à lui-même**{/coral} **: ce qu'il recherche encore, il le recherche** {amber}**non pour lui, mais pour ce qui lui appartient.**{/amber}
+
+    **Le passage répond à un fait évident : le sage mange, dort, se soigne.** N'est-ce pas chercher ? Si l'on ne pouvait l'expliquer, la preuve précédente tomberait.
+
+    **Le nécessaire n'est pas le bien.** {sky}Platon{/sky}, dans l'*Alcibiade* (128a-d), distinguait soi-même et ce qui est à soi : {yellow}prendre soin de ses chaussures n'est pas prendre soin de ses pieds{/yellow}. Le sage nourrit son corps parce que le corps en a besoin. {coral}Le corps y gagne quelque chose ; le sage n'en devient pas plus heureux.{/coral}
+
+    ? Autarcie (*autarkeia*) : le fait de se suffire. Presque toutes les écoles antiques l'attribuent au sage ; Plotin la fonde sur l'identité du sage et de la vie parfaite, non sur la réduction des besoins.
+
+    **« Sans rien retrancher à sa propre vie ».** Le sage donne au corps comme les principes donnent chez Plotin : le don ne le diminue pas. {amber}Il est, à son échelle, comme l'âme de l'univers{/amber}, qui gouverne sans se perdre.
+
+    ! Se suffire n'est pas être indifférent aux autres ni au corps : il « connaît » ces besoins et y pourvoit.
   passage:
     label: "chap. 4"
     part: "La possession par l'homme de la vie parfaite"
     text: |-
       Le mode de vie de celui qui conduit sa vie de cette manière se suffit donc à lui-même. Et il est un sage dans la mesure où, pour parvenir au bonheur et acquérir le bien, il se suffit à lui-même. Car il n'est rien de bien qu'il ne possède. Et les choses qu'il recherche, il les recherche parce qu'elles sont nécessaires, non pas à lui-même mais à ce qui lui appartient. Car c'est pour le corps qui lui est joint qu'il les recherche. Et même dans le cas d'un corps vivant, il recherche les choses qui sont relatives à ce corps vivant et non pas à tel homme. Il les connaît et il donne ce qu'il donne sans rien retrancher à sa propre vie.
-  points: []
+  points:
+  - id: "t46c3-q6-e1"
+    sentence: "Le sage recherche les choses nécessaires __non pour lui-même__, mais pour **ce qui lui ___**, son corps."
+    answer: "appartient"
+    alt: []
+  - id: "t46c3-q6-e2"
+    sentence: "Le fait de **se suffire à soi-même**, propre au sage, se dit en grec ___."
+    answer: "autarkeia"
+    alt:
+    - "autarcie"
+    - "αὐτάρκεια"
+  - id: "t46c3-q6-e3"
+    sentence: "La distinction entre **soi-même** et __ce qui est à soi__ vient de *l'___* de Platon."
+    answer: "Alcibiade"
+    alt: []
+  - id: "t46c3-q6-e4"
+    sentence: "Les soins donnés au corps sont **___**, __mais n'accroissent pas le bonheur__."
+    answer: "nécessaires"
+    alt: []
 - id: "t46c3-q7"
   title: "Dans les circonstances défavorables"
-  notes: ""
+  notes: |-
+    **Les malheurs** {green}**ne rendent pas le sage moins heureux**{/green} **:** {coral}**ils atteignent ce qui, en lui, n'est pas lui.**{/coral}
+
+    **La conséquence la plus dure est tirée tout de suite.** Le chapitre s'achève sur la mort des proches, pour montrer que la thèse va jusque-là ; les chapitres 5 à 10 en examineront les objections.
+
+    **L'argument.** Le bonheur est une vie « immuable », celle de l'Intellect. Les événements touchent le corps et la partie de l'âme liée à lui. {coral}Ils ne peuvent donc diminuer le bonheur, parce qu'ils n'arrivent pas là où il est.{/coral}
+
+    **Le chagrin n'est pas nié.** « Même si la perte […] cause du chagrin » : Plotin l'admet. Mais il le situe dans « ce qui, en lui, est dépourvu d'intellect ». {yellow}Le fond de la mer reste calme sous la tempête{/yellow}. Le sage éprouve la peine sans y placer son moi.
+
+    **Face aux autres écoles.** {sky}Aristote{/sky} pensait que de grands malheurs « rétrécissent et corrompent » le bonheur (*Éthique à Nicomaque*, I, 11). Pour les {sky}stoïciens{/sky}, le sage ne se trouble pas de ces morts, conformes à la nature. {amber}Plotin arrive près des stoïciens par une autre voie{/amber} : non par un jugement corrigé, mais par la distance entre deux parties de nous.
+
+    ! « Il sait ce qu'est la mort » : pour l'âme, non pas une fin, mais une séparation d'avec le corps. Le sage n'est pas insensible, il est informé.
   passage:
     label: "chap. 4"
     part: "La possession par l'homme de la vie parfaite"
     text: |-
       Dans des circonstances défavorables, il ne sera pas pour autant moins heureux. Même alors, cette vie reste en effet immuable ; quand ses parents et ses amis meurent, il sait ce qu'est la mort, et ceux qui la subissent le savent aussi, si ce sont des sages. Et même si la perte de parents et de proches cause du chagrin, ce n'est pas à lui qu'elle en cause, mais à ce qui, en lui, est dépourvu d'intellect et dont il ne partagera pas les souffrances.
-  points: []
+  points:
+  - id: "t46c3-q7-e1"
+    sentence: "Les malheurs ne diminuent pas le bonheur du sage : __ils n'atteignent pas__ la vie de l'Intellect, qui reste **___**."
+    answer: "immuable"
+    alt: []
+  - id: "t46c3-q7-e2"
+    sentence: "Le chagrin du sage existe, mais __dans ce qui, en lui, est **dépourvu d'___**__."
+    answer: "intellect"
+    alt: []
+  - id: "t46c3-q7-e3"
+    sentence: "Pour **___**, à la différence de Plotin, de grands malheurs __« rétrécissent et corrompent »__ le bonheur."
+    answer: "Aristote"
+    alt: []
+- id: "t46c3-o1"
+  title: "Ce que le texte dit de la vie"
+  notes: |-
+    **Le texte fait du bonheur** {coral}**un degré de la vie, et de la vie un ordre de degrés**{/coral} **: c'est là son apport à la question de la vie.**
+
+    **La vie n'est pas un fait commun, mais une perfection inégale.** Nous disons d'ordinaire qu'un être est vivant ou ne l'est pas. Plotin répond qu'on vit {amber}plus ou moins{/amber}. Le mot « vivant » ne désigne donc pas d'abord un genre d'organismes, étudié par la biologie : il désigne une activité, dont l'organisme n'a qu'une image.
+
+    | | La vie comme fait | La vie chez Plotin |
+    | Qui l'a | tous les vivants également | chacun à son degré |
+    | Son modèle | l'organisme | l'Intellect |
+    | Son contraire | la mort | l'obscurité, l'affaiblissement |
+    | Le bonheur | s'y ajoute | en est la plénitude |
+
+    **Bien vivre et vivre.** {sky}Aristote{/sky} distinguait vivre et bien vivre : le second suppose le premier, et y ajoute une activité réglée par la raison. {coral}Chez Plotin, bien vivre, c'est vivre davantage.{/coral} La question « comment vivre ? » et la question « qu'est-ce que vivre ? » n'en font plus qu'une.
+
+    **Une difficulté demeure.** Si la vie véritable est la pensée pure, que vaut la vie que nous partageons avec les bêtes et les plantes ? Le texte dit qu'elle n'est « pas plus » vie que son contraire. Mais il dit aussi qu'elle est une image, et {green}une image tient sa valeur de son modèle{/green}.
+
+    ! Plotin ne méprise pas la vie au nom de la pensée : c'est au nom de la vie qu'il préfère la pensée.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "t46c3-o1-e1"
+    sentence: "Chez Plotin, **la vie** n'est pas un fait que l'on a ou que l'on n'a pas : on vit __**___** ou moins__."
+    answer: "plus"
+    alt: []
+  - id: "t46c3-o1-e2"
+    sentence: "Pour Plotin, **bien vivre**, ce n'est pas ajouter quelque chose à la vie, c'est **vivre ___**."
+    answer: "davantage"
+    alt:
+    - "plus"
+  - id: "t46c3-o1-e3"
+    sentence: "La vie prise comme fait a pour modèle __l'organisme__ ; la vie, chez Plotin, a pour modèle **l'___**."
+    answer: "Intellect"
+    alt: []
+  - id: "t46c3-o1-e4"
+    sentence: "Si la vie a des degrés, la question « **qu'est-ce que vivre ?** » rejoint la question « **___** »."
+    answer: "comment vivre ?"
+    alt:
+    - "comment vivre"
