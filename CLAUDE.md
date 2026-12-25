@@ -51,7 +51,9 @@ l'épreuve :
     la traduction GF (2026-12-02). Le groupe « L'unité des sens de la vie » (`plvie1` à
     `plvie3`) est tiré du chapitre de Michalewski dans le collectif *La vie
     comme problème pour la pensée* (scan ; citations de Plotin remises en GF le
-    2026-12-02). Chez Marx, la piste s'ouvre sur le
+    2026-12-02). Le groupe « Le néoplatonisme » (`sep-neo1`, `sep-neo2`, 2026-12-25)
+    est tiré de l'article « Neoplatonism » de la SEP avec `cours-sep` : tout expliquer par un seul
+    principe, puis le mal, l'éthique, l'école après Plotin et sa postérité. Chez Marx, la piste s'ouvre sur le
     cours tiré de l'article « Karl Marx » de la SEP (`sep-marx1` à
     `sep-marx4`, groupées sous « Idées générales »), écrit avec la
     skill `cours-sep`, puis sur le cours tiré de l'introduction de Lucien Sève

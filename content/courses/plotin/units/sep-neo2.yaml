@@ -1,0 +1,432 @@
+# Cours tiré de l'article « Neoplatonism » de la Stanford Encyclopedia of Philosophy
+# (Christian Wildberg, 11 janvier 2016). Sections 1 et 5 à 8.
+#
+# Citations de Plotin et de la Vie de Plotin de Porphyre : traduction GF.
+#
+# Complété, parce que l'article passe vite : sur Jamblique, l'article « Iamblichus » de la
+# même encyclopédie (révision de 2023) ; sur Proclus (le mal, la théurgie, Denys, le Livre
+# des causes), l'article « Proclus » (révision de 2026). Aucune citation de ces deux
+# auteurs : paraphrase.
+# Écarté : la liste complète des philosophes de l'école ; le débat sur la
+# transsubstantiation, que l'article place dans l'Antiquité.
+
+id: "sep-neo2"
+title: "Remonter au principe : le mal, l'âme et l'école"
+subtitle: "Le regard vers le bas, la vie divine, puis ce que deviennent ces thèses de Porphyre à la Renaissance"
+icon: map
+color: "sky"
+group: "Le néoplatonisme"
+lessons:
+- id: "sep-neo2-l1"
+  title: "D'où vient le mal si tout vient du Bien ?"
+  notes: |-
+    **Tout dérive du Bien, et pourtant il y a du mal. D'où vient-il ? Pour Plotin,** {coral}**non d'en haut, mais d'en bas : l'âme devient mauvaise quand elle se tourne vers la matière**{/coral}**. La réponse divisera l'école.**
+
+    **Le problème est propre au monisme.** Avec deux principes, l'explication est facile : l'un fait le bien, l'autre le mal. Avec un seul, il faut {amber}accuser le Bien, nier le mal, ou trouver une troisième voie{/amber}.
+
+    **Plotin suit d'abord la série des réalités.** Ni l'Un, ni l'Intellect, ni l'Âme ne contiennent de mal. Reste le dernier terme, {coral}la matière, qui n'a plus aucune part au bien{/coral}. Un être peut manquer d'un peu de bien sans être mauvais ; mais {teal}« la déficience totale, c'est le mal »{/teal} (traité 51, chap. 5), et la matière manque de tout : de mesure, de limite, de forme. Plotin l'appelle {teal}« le mal premier »{/teal} (traité 51, chap. 3).
+
+    **Mais une absence peut-elle agir ?** La matière n'a pas {pink}de volonté mauvaise{/pink}. Le mal moral demande un second élément, {green}le regard de l'âme{/green}. L'âme mauvaise {teal}« s'est inclinée vers la matière »{/teal} et regarde {teal}« vers le devenir »{/teal} (chap. 4). {yellow}L'avare n'est pas corrompu par l'or, mais par l'attention sans partage qu'il lui donne.{/yellow} {coral}On devient ce que l'on regarde.{/coral}
+
+    | Sorte de mal | Où il se trouve | Ce qu'il est |
+    | Le mal premier | la matière | l'absence totale de mesure |
+    | Le mal second | les corps | une forme mal assurée |
+    | Le vice | l'âme qui se tourne vers le bas | une pureté obscurcie |
+
+    **L'âme n'est donc pas mauvaise en elle-même.** Elle est comme recouverte ; {green}qu'elle se détourne, et elle retrouve sa pureté{/green}. Voilà ce que {sky}Proclus{/sky}, au Ve siècle, refuse. Son argument tient en un dilemme. La matière vient du Bien, ou elle n'en vient pas :
+    - si {amber}elle en vient{/amber}, et qu'elle est le mal, {pink}le Bien a produit le mal{/pink} ;
+    - si {amber}elle n'en vient pas{/amber}, {pink}il y a deux principes{/pink}.
+
+    **Il conclut que la matière n'est pas le mal.** Le mal n'a pas d'existence propre : il {violet}existe en parasite{/violet} ({blue}*parhypostasis*{/blue}), {amber}sur un bien qu'il dévie{/amber}. Et c'est {coral}l'âme elle-même qui peut se dépraver{/coral}, sans que la matière l'y pousse.
+
+    ! Dire que la matière est le mal n'est pas dire que {pink}le corps est à haïr{/pink} : les astres ont un corps, et {green}aucun mal n'est en eux{/green} (chap. 5).
+  points:
+  - id: "sep-neo2-l1-p1"
+    sentence: "Pour Plotin, le mal vient à l'âme, non d'en **haut**, mais __quand elle se tourne vers la ___.__"
+    answer: "matière"
+    alt: []
+  - id: "sep-neo2-l1-p2"
+    sentence: "L'origine du mal est un problème aigu pour les néoplatoniciens, parce qu'__ils n'admettent qu'___ principe.__"
+    answer: "un seul"
+    alt: []
+  - id: "sep-neo2-l1-p3"
+    sentence: "Plotin appelle la matière « le mal ___ »"
+    answer: "premier"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 51, chap. 3."
+  - id: "sep-neo2-l1-p4"
+    sentence: "« ___, c'est le mal »"
+    answer: "la déficience totale"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 51, chap. 5."
+  - id: "sep-neo2-l1-p5"
+    sentence: "L'âme mauvaise, dit Plotin, « ___ vers la matière »"
+    answer: "s'est inclinée"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 51, chap. 4."
+  - id: "sep-neo2-l1-p6"
+    sentence: "Au mal de la **matière**, le mal moral ajoute, chez Plotin, __le ___ que l'âme porte vers elle__."
+    answer: "regard"
+    alt: []
+  - id: "sep-neo2-l1-p7"
+    sentence: "Chez Plotin, après la matière, le mal **second** est celui des ___."
+    answer: "corps"
+    alt: []
+  - id: "sep-neo2-l1-p8"
+    sentence: "L'âme mauvaise n'est pas corrompue **en elle-même**, selon Plotin : __elle redevient pure dès qu'elle se ___.__"
+    answer: "détourne"
+    alt: []
+  - id: "sep-neo2-l1-p9"
+    sentence: "Le philosophe du Ve siècle qui réfute l'**identification du mal et de la matière** est ___."
+    answer: "Proclus"
+    alt: []
+  - id: "sep-neo2-l1-p10"
+    sentence: "Si la matière, qui vient du Bien, est le mal, alors, objecte Proclus, __le ___ a produit le **mal**__."
+    answer: "Bien"
+    alt: []
+  - id: "sep-neo2-l1-p11"
+    sentence: "Si la matière ne vient **pas** du Bien, objecte Proclus, __il y a ___ principes__."
+    answer: "deux"
+    alt: []
+  - id: "sep-neo2-l1-p12"
+    sentence: "Pour Proclus, le mal n'a pas d'existence propre : __il existe en ___ sur un **bien**__."
+    answer: "parasite"
+    alt: []
+  - id: "sep-neo2-l1-p13"
+    sentence: "L'existence **parasite** du mal se dit chez Proclus *___*."
+    answer: "parhypostasis"
+    alt: ["parupostasis", "parypostasis"]
+  - id: "sep-neo2-l1-p14"
+    sentence: "Contre Plotin, Proclus soutient que __l'___ peut se dépraver d'elle-même__, sans la **matière**."
+    answer: "âme"
+    alt: []
+  - id: "sep-neo2-l1-p15"
+    sentence: "Pour montrer qu'un corps n'implique pas le mal, Plotin donne l'exemple des ___, __dieux **sensibles** sans aucun vice__."
+    answer: "astres"
+    alt: []
+- id: "sep-neo2-l2"
+  title: "L'homme, abrégé de l'univers"
+  notes: |-
+    **Que devons-nous faire de notre vie ? L'éthique néoplatonicienne se déduit de la métaphysique :** {amber}**l'homme contient tous les degrés du réel**{/amber}**, il peut donc les remonter. Son but n'est pas** {pink}**d'être un homme accompli**{/pink}**, mais** {green}**de devenir dieu**{/green}**.**
+
+    **L'homme est un {violet}microcosme{/violet}.** Tout ce qui se trouve dans l'univers se trouve en lui :
+
+    | Degré du réel | En nous |
+    | L'Un | notre unité d'individu |
+    | L'Intellect | la pensée qui saisit le vrai d'un coup |
+    | L'Âme | le raisonnement, le désir, la mémoire |
+    | La nature | la croissance et la digestion |
+    | La matière | le fond de notre corps |
+
+    **Une expérience le confirme.** Nous pouvons {amber}nous opposer à notre corps{/amber}, refuser de boire malgré la soif, juger notre propre vie. {coral}Rien de purement corporel ne pourrait prendre ce recul.{/coral} Quelque chose en nous vient donc d'en haut.
+
+    **De là se tire une fin.** Si notre origine est divine, notre vie doit être {green}un retour{/green}. {sky}Porphyre{/sky} rapporte que Plotin mourant s'efforçait de {teal}« faire remonter{/teal} le {teal}divin qui est en nous{/teal} vers le {teal}divin qui est dans l'univers »{/teal} (*Vie de Plotin*, 2). La philosophie est cet effort : {coral}non seulement une connaissance, mais un salut{/coral}.
+
+    **Que deviennent alors les vertus ?** Justice, sagesse, courage, tempérance gardent leur valeur : elles mettent {amber}de la mesure dans les passions{/amber} et rendent possible la vie en commun. Mais elles ne sont qu'un début. Leur rôle le plus haut est de {violet}purifier{/violet} : {coral}détacher l'âme de ce qui la retient en bas{/coral}. Plotin le dit sans détour : {teal}« nous ne mettons pas notre zèle{/teal} à {teal}être sans faute, mais à être dieu »{/teal} (traité 19, chap. 6).
+
+    **Deux conséquences distinguent cette éthique :**
+    - elle est {amber}individuelle{/amber}. {sky}Aristote{/sky} faisait de l'homme un animal politique ; ici, {coral}le lien essentiel de l'âme est avec son principe{/coral} ;
+    - elle est {amber}sans médiateur{/amber}. Chacun remonte par son propre effort. D'où l'hostilité à l'idée chrétienne d'{pink}un salut déjà accompli par un autre{/pink}.
+
+    ! {pink}« Devenir dieu »{/pink} n'est pas se prendre pour le premier principe : c'est {green}vivre de la vie de l'Intellect{/green}, d'où l'âme est venue.
+  points:
+  - id: "sep-neo2-l2-p1"
+    sentence: "Le but de l'éthique néoplatonicienne n'est pas d'être un **homme** accompli, mais __de devenir ___.__"
+    answer: "dieu"
+    alt: ["un dieu", "divin"]
+  - id: "sep-neo2-l2-p2"
+    sentence: "Parce qu'il contient **tous les degrés du réel**, l'homme est un ___."
+    answer: "microcosme"
+    alt: []
+  - id: "sep-neo2-l2-p3"
+    sentence: "Chez l'homme, la croissance et la digestion relèvent, __parmi les degrés du **réel**__, de la ___."
+    answer: "nature"
+    alt: []
+  - id: "sep-neo2-l2-p4"
+    sentence: "Que nous puissions nous **opposer** à notre corps prouve, selon les néoplatoniciens, __que l'âme n'est pas ___.__"
+    answer: "corporelle"
+    alt: ["un corps", "matérielle"]
+  - id: "sep-neo2-l2-p5"
+    sentence: "Plotin mourant s'efforçait de « faire remonter ___ vers le divin qui est dans l'univers »"
+    answer: "le divin qui est en nous"
+    alt: []
+    citation: true
+    explanation: "Porphyre, *Vie de Plotin*, 2."
+  - id: "sep-neo2-l2-p6"
+    sentence: "Plotin mourant s'efforçait de « faire remonter le divin qui est en nous vers ___ »"
+    answer: "le divin qui est dans l'univers"
+    alt: []
+    citation: true
+    explanation: "Porphyre, *Vie de Plotin*, 2."
+  - id: "sep-neo2-l2-p7"
+    sentence: "Plotin mourant s'efforçait de « ___ »"
+    answer: "faire remonter le divin qui est en nous vers le divin qui est dans l'univers"
+    alt: []
+    citation: true
+    explanation: "Porphyre, *Vie de Plotin*, 2."
+  - id: "sep-neo2-l2-p8"
+    sentence: "« faire remonter le divin qui est en nous vers le divin qui est dans l'univers » (Porphyre, *Vie de Plotin*, ___)"
+    answer: "2"
+    alt: []
+    citation: true
+  - id: "sep-neo2-l2-p9"
+    sentence: "Au-delà de la mesure mise dans les passions, le rôle le plus haut des **vertus** est de ___ l'âme."
+    answer: "purifier"
+    alt: []
+  - id: "sep-neo2-l2-p10"
+    sentence: "Plotin fixe ainsi le but de la vertu : « nous ne mettons pas notre zèle à être ___, mais à être dieu »"
+    answer: "sans faute"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 19, chap. 6."
+  - id: "sep-neo2-l2-p11"
+    sentence: "Plotin fixe ainsi le but de la vertu : « nous ne mettons pas notre zèle à être sans faute, mais à ___ »"
+    answer: "être dieu"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 19, chap. 6."
+  - id: "sep-neo2-l2-p12"
+    sentence: "Plotin fixe ainsi le but de la vertu : « ___ »"
+    answer: "nous ne mettons pas notre zèle à être sans faute, mais à être dieu"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 19, chap. 6."
+  - id: "sep-neo2-l2-p13"
+    sentence: "« nous ne mettons pas notre zèle à être sans faute, mais à être dieu » (Plotin, traité 19, ___)"
+    answer: "chap. 6"
+    alt: []
+    citation: true
+  - id: "sep-neo2-l2-p14"
+    sentence: "À l'animal **politique** d'Aristote, le néoplatonisme oppose un homme dont __le lien essentiel est avec son ___.__"
+    answer: "principe"
+    alt: []
+  - id: "sep-neo2-l2-p15"
+    sentence: "Les néoplatoniciens rejettent l'idée **chrétienne** d'un salut __déjà accompli par un ___.__"
+    answer: "autre"
+    alt: ["médiateur"]
+  - id: "sep-neo2-l2-p16"
+    sentence: "L'homme qui « devient dieu » vit __de la vie de l'___,__ non de celle de l'**Un**."
+    answer: "Intellect"
+    alt: []
+- id: "sep-neo2-l3"
+  title: "De Plotin à Justinien : trois siècles d'école"
+  notes: |-
+    **Le néoplatonisme est d'abord un enseignement, porté de ville en ville. Son histoire a une direction :** {amber}**la recherche libre de Plotin**{/amber} **devient** {coral}**un système, qu'on enseigne et qu'on défend contre le christianisme**{/coral}**.**
+
+    **Tout commence par un maître qui n'a rien écrit.** {sky}Ammonius Saccas{/sky} enseigne à Alexandrie au début du IIIe siècle. {sky}Plotin{/sky} (205-270) l'écoute onze ans, puis ouvre son école à Rome vers 245. Lui aussi s'en tient longtemps à la parole. {sky}Porphyre{/sky}, son élève, publie ses écrits après sa mort, en six groupes de neuf traités : les {sky}*Ennéades*{/sky}.
+
+    **De qui part-il ?** Des textes de Platon et de la *Métaphysique* d'Aristote, lus avec leurs commentateurs. Les plus proches sont {sky}Numénius{/sky}, un {violet}médioplatonicien{/violet} du IIe siècle, et {sky}Alexandre d'Aphrodise{/sky}, l'interprète d'Aristote.
+
+    **L'école se déplace ensuite.**
+
+    | Époque | Figure | Lieu | Ce qu'elle apporte |
+    | IIIe siècle | Plotin | Rome | les trois hypostases |
+    | Fin du IIIe siècle | Porphyre | Rome | les *Ennéades*, la logique d'Aristote |
+    | Vers 300 | Jamblique | Syrie | les rites, des degrés intermédiaires |
+    | Ve siècle | Proclus | Athènes | le système en propositions |
+    | VIe siècle | Damascius | Athènes | la dernière école païenne |
+
+    **Qu'est-ce qui pousse au système ?** La concurrence. L'Empire se remplit de cultes qui promettent le salut au nom d'une révélation. Pour être entendu, il faut {amber}une doctrine claire, complète, appuyée sur des autorités{/amber}. {sky}Platon{/sky} et {sky}Aristote{/sky} deviennent presque infaillibles ; on les commente ligne à ligne, et {coral}on démontre qu'ils s'accordent{/coral}.
+
+    **La politique décide de la fin.** L'empereur {sky}Julien{/sky}, lui-même néoplatonicien, tente de rétablir la religion grecque ; il meurt en 363. En 529, la législation de {sky}Justinien{/sky} met fin à l'école d'Athènes. À Alexandrie, l'enseignement continue, {coral}mais devant un public chrétien{/coral}, et bientôt par des maîtres chrétiens, comme {sky}Jean Philopon{/sky}.
+
+    ? Médioplatonisme : le platonisme des siècles qui précèdent Plotin, qui place déjà les Idées dans la pensée du dieu.
+
+    ! L'école que ferme Justinien n'est pas {pink}l'Académie de Platon restée ouverte neuf siècles{/pink} : c'est {green}une école néoplatonicienne, qui s'en réclamait{/green}.
+  points:
+  - id: "sep-neo2-l3-p1"
+    sentence: "De Plotin à Proclus, le néoplatonisme passe d'une **recherche libre** __à un ___ qu'on enseigne__."
+    answer: "système"
+    alt: []
+  - id: "sep-neo2-l3-p2"
+    sentence: "Le maître de Plotin à Alexandrie, __qui n'a **rien écrit**__, est ___."
+    answer: "Ammonius Saccas"
+    alt: ["Ammonius"]
+  - id: "sep-neo2-l3-p3"
+    sentence: "Vers 245, Plotin ouvre son **école** __dans la ville de ___.__"
+    answer: "Rome"
+    alt: []
+  - id: "sep-neo2-l3-p4"
+    sentence: "L'élève de Plotin qui **publie** ses traités en *Ennéades* est ___."
+    answer: "Porphyre"
+    alt: []
+  - id: "sep-neo2-l3-p5"
+    sentence: "Le **médioplatonicien** du IIe siècle __le plus proche de Plotin__ est ___."
+    answer: "Numénius"
+    alt: []
+  - id: "sep-neo2-l3-p6"
+    sentence: "Le commentateur d'**Aristote** dont Plotin est le plus proche est ___."
+    answer: "Alexandre d'Aphrodise"
+    alt: ["Alexandre"]
+  - id: "sep-neo2-l3-p7"
+    sentence: "Vers l'an 300, c'est en Syrie qu'enseigne ___, __l'élève de Porphyre qui fait place aux **rites**__."
+    answer: "Jamblique"
+    alt: []
+  - id: "sep-neo2-l3-p8"
+    sentence: "Au Ve siècle, l'école d'**Athènes** est dirigée par ___, __qui met la doctrine en **propositions**__."
+    answer: "Proclus"
+    alt: []
+  - id: "sep-neo2-l3-p9"
+    sentence: "Les derniers néoplatoniciens s'efforcent de démontrer que __Platon et Aristote ___.__"
+    answer: "s'accordent"
+    alt: []
+  - id: "sep-neo2-l3-p10"
+    sentence: "L'empereur **néoplatonicien** qui tenta de __rétablir la religion grecque__ est ___."
+    answer: "Julien"
+    alt: ["Julien l'Apostat"]
+  - id: "sep-neo2-l3-p11"
+    sentence: "L'école d'**Athènes** disparaît après la législation de 529, __due à l'empereur ___.__"
+    answer: "Justinien"
+    alt: []
+  - id: "sep-neo2-l3-p12"
+    sentence: "Après 529, le néoplatonisme s'enseigne encore à ___, __devant un public **chrétien**__."
+    answer: "Alexandrie"
+    alt: []
+- id: "sep-neo2-l4"
+  title: "Après Plotin : l'âme a-t-elle besoin des dieux ?"
+  notes: |-
+    **Porphyre reste proche de son maître ; Jamblique rompt. Le désaccord porte sur un point :** {amber}**l'âme est-elle descendue tout entière ?**{/amber} **De la réponse dépend** {coral}**si la philosophie suffit à nous sauver**{/coral}**.**
+
+    **Pour Plotin, une part de nous est restée là-haut.** Notre intellect n'a jamais quitté l'intelligible, même si nous n'en avons pas conscience. {coral}Il suffit donc de rentrer en soi.{/coral} La pensée est le chemin, et chacun le porte en lui.
+
+    **{sky}Jamblique{/sky} trouve cela démenti par l'expérience.** Si une part de nous contemplait toujours, {amber}pourquoi serions-nous malheureux et ignorants ?{/amber} L'âme est donc descendue {coral}tout entière{/coral}. Entre elle et le divin, il y a une distance qu'elle ne peut franchir seule. {yellow}Qui est tombé au fond d'un puits ne remonte pas en songeant à la lumière : il faut qu'on lui tende une corde.{/yellow}
+
+    **Cette corde est la {violet}théurgie{/violet}** : des rites {amber}institués par les dieux eux-mêmes{/amber}, qui élèvent l'âme au-delà de ce que peut la raison.
+
+    | Question | Plotin et Porphyre | Jamblique et Proclus |
+    | L'âme descend-elle tout entière ? | non | oui |
+    | Qu'est-ce qui sauve ? | la philosophie | la théurgie, avec la philosophie |
+    | Où chercher le divin ? | en soi-même | dans ce que les dieux ont donné |
+
+    **Est-ce la fin de la raison ?** On l'a cru longtemps. Mais le théurge ne prétend pas {pink}contraindre les dieux, comme le magicien{/pink} : ils sont immuables. Il {green}se rend capable de les recevoir{/green}. Et c'est {coral}par un argument sur l'âme{/coral} que Jamblique justifie le rite.
+
+    **Le même souci de la distance multiplie les degrés.** Comment de l'Un absolu peut-il venir du multiple ? Plotin mettait l'Intellect aussitôt après lui. Ses successeurs trouvent le saut trop grand, et {coral}intercalent des intermédiaires{/coral}. {sky}Proclus{/sky} en fait une loi : {amber}tout ce qui produit produit d'abord ce qui lui ressemble{/amber}. Il distingue dans l'Intellect {violet}l'être, la vie et l'intellect{/violet}, et décrit toute production en trois moments : {coral}demeurer, procéder, se convertir{/coral}. Ses {sky}*Éléments de théologie*{/sky} le démontrent en propositions enchaînées, à la manière d'{sky}Euclide{/sky}.
+
+    ! Les deux camps se disent {green}fidèles à Platon{/green}. Jamblique ne croit pas {pink}quitter la philosophie{/pink} : il pense que Plotin a surestimé l'âme.
+  points:
+  - id: "sep-neo2-l4-p1"
+    sentence: "Contre Plotin, Jamblique soutient que l'âme est descendue __dans le corps ___.__"
+    answer: "tout entière"
+    alt: []
+  - id: "sep-neo2-l4-p2"
+    sentence: "Pour Plotin, une part de l'âme est **restée** là-haut : __il suffit donc, pour se sauver, de rentrer en ___.__"
+    answer: "soi"
+    alt: ["soi-même"]
+  - id: "sep-neo2-l4-p3"
+    sentence: "Si une part de nous **contemplait** toujours, objecte Jamblique, __pourquoi serions-nous ___ ?__"
+    answer: "malheureux"
+    alt: ["ignorants"]
+  - id: "sep-neo2-l4-p4"
+    sentence: "__Les **rites** institués par les dieux pour élever l'âme__ s'appellent la ___."
+    answer: "théurgie"
+    alt: []
+  - id: "sep-neo2-l4-p5"
+    sentence: "Sur la descente de l'âme, le philosophe qui reste du côté de **Plotin**, __contre Jamblique__, est ___."
+    answer: "Porphyre"
+    alt: []
+  - id: "sep-neo2-l4-p6"
+    sentence: "Pour Jamblique, la **philosophie** seule ne sauve pas, parce que __l'âme ne peut franchir seule la ___ qui la sépare du divin__."
+    answer: "distance"
+    alt: []
+  - id: "sep-neo2-l4-p7"
+    sentence: "À la différence du **magicien**, le théurge __ne prétend pas ___ les dieux__."
+    answer: "contraindre"
+    alt: ["forcer"]
+  - id: "sep-neo2-l4-p8"
+    sentence: "Entre l'Un et le multiple, les successeurs de Plotin __intercalent des ___.__"
+    answer: "intermédiaires"
+    alt: []
+  - id: "sep-neo2-l4-p9"
+    sentence: "Selon la loi de Proclus, tout ce qui **produit** produit d'abord __ce qui lui ___.__"
+    answer: "ressemble"
+    alt: []
+  - id: "sep-neo2-l4-p10"
+    sentence: "Proclus distingue dans l'intelligible __trois termes__ : l'être, la ___ et l'intellect."
+    answer: "vie"
+    alt: []
+  - id: "sep-neo2-l4-p11"
+    sentence: "Pour Proclus, toute production a trois moments : __**demeurer**, ___, se **convertir**__."
+    answer: "procéder"
+    alt: []
+  - id: "sep-neo2-l4-p12"
+    sentence: "L'exposé de la métaphysique en **propositions enchaînées**, à la manière d'Euclide, est l'ouvrage de Proclus intitulé ___."
+    answer: "*Éléments de théologie*"
+    alt: ["Éléments de théologie", "Eléments de théologie"]
+- id: "sep-neo2-l5"
+  title: "Une postérité sous d'autres noms"
+  notes: |-
+    **Cette philosophie de païens a formé trois religions du Livre. Elle y est entrée** {coral}**sans dire son nom, sous celui de saint Paul ou d'Aristote**{/coral}**, et en heurtant à chaque fois** {pink}**les mêmes dogmes**{/pink}**.**
+
+    **Pourquoi des croyants l'ont-ils adoptée ?** Elle leur donnait ce que leurs textes n'avaient pas : {amber}un vocabulaire pour penser un dieu unique, immatériel, source de tout être{/amber}. {sky}Augustin{/sky} (354-430) dit devoir aux {sky}« livres des platoniciens »{/sky} d'avoir pu concevoir une réalité qui ne soit pas un corps. Le mot d'{violet}hypostase{/violet} sert aux Pères grecs à formuler la Trinité.
+
+    **Trois textes l'ont transmise sous un faux nom :**
+
+    | Ce qu'on lisait | À qui on l'attribuait | Ce que c'était |
+    | Les traités de Denys l'Aréopagite | un disciple de saint Paul | un chrétien, lecteur de Proclus, vers 500 |
+    | La *Théologie d'Aristote* | Aristote | des pages de Plotin, en arabe |
+    | Le *Livre des causes* | Aristote | une adaptation de Proclus, en arabe |
+
+    {coral}L'erreur a fait leur autorité.{/coral} {sky}Al-Farabi{/sky} et {sky}Avicenne{/sky} ont ainsi pensé trouver chez Aristote l'idée que tout découle d'un Premier. {sky}Thomas d'Aquin{/sky} découvrit que le *Livre des causes* venait de Proclus.
+
+    **L'accord n'était pourtant pas complet.** Sur trois points, la doctrine résiste à la foi :
+    - {amber}le monde{/amber} : est-il {pink}éternel{/pink}, ou {green}créé avec un commencement{/green} ?
+    - {amber}la production{/amber} : découle-t-elle {pink}nécessairement{/pink} du principe, ou d'{green}une volonté libre{/green} ?
+    - {amber}le principe{/amber} : est-il {pink}l'Un sans visage{/pink}, ou {green}quelqu'un qui parle et qui aime{/green} ?
+
+    **La Renaissance le lit enfin sous son vrai nom.** À Florence, {sky}Marsile Ficin{/sky} (1433-1499) traduit en latin tout Platon, puis tout Plotin. Philosophes, poètes et peintres y puisent. On en suit la trace jusqu'à {sky}Leibniz{/sky}, {sky}Schelling{/sky}, {sky}Hegel{/sky} et {sky}Bergson{/sky}.
+
+    **Pourquoi nous paraît-il étrange ?** L'article de {sky}Wildberg{/sky} donne deux raisons. Nous expliquons {pink}le haut par le bas{/pink}, la pensée par la matière ; lui, {green}le bas par le haut{/green}. Et nous imaginons un principe divin {pink}comme un auteur qui décide{/pink}. {coral}Les derniers païens ont voulu penser une origine qui ne soit personne.{/coral}
+
+    ! Plotin n'est pas {pink}un chrétien qui s'ignore{/pink} : Porphyre a écrit {green}un traité *Contre les chrétiens*{/green}.
+  points:
+  - id: "sep-neo2-l5-p1"
+    sentence: "Le néoplatonisme est entré dans la théologie médiévale **sans dire son nom**, __sous celui de saint Paul ou d'___.__"
+    answer: "Aristote"
+    alt: []
+  - id: "sep-neo2-l5-p2"
+    sentence: "Pour concevoir une réalité qui ne soit **pas un corps**, ___, __au IVe siècle__, dut lire les « livres des platoniciens »."
+    answer: "Augustin"
+    alt: ["saint Augustin"]
+  - id: "sep-neo2-l5-p3"
+    sentence: "Le mot néoplatonicien qui sert aux Pères grecs à formuler la **Trinité** est ___."
+    answer: "hypostase"
+    alt: []
+  - id: "sep-neo2-l5-p4"
+    sentence: "L'auteur chrétien, lecteur de Proclus, __qu'on prenait pour un disciple de **saint Paul**__, est ___."
+    answer: "Denys l'Aréopagite"
+    alt: ["Denys", "le Pseudo-Denys", "Pseudo-Denys"]
+  - id: "sep-neo2-l5-p5"
+    sentence: "La ***Théologie* d'Aristote**, lue par les philosophes arabes, contenait __en réalité des pages de ___.__"
+    answer: "Plotin"
+    alt: []
+  - id: "sep-neo2-l5-p6"
+    sentence: "Le ***Livre des causes***, attribué à Aristote, est __en réalité une adaptation de ___.__"
+    answer: "Proclus"
+    alt: []
+  - id: "sep-neo2-l5-p7"
+    sentence: "Le théologien qui découvrit __la véritable origine du ***Livre des causes***__ est ___."
+    answer: "Thomas d'Aquin"
+    alt: ["saint Thomas d'Aquin"]
+  - id: "sep-neo2-l5-p8"
+    sentence: "Au croyant pour qui le monde a **commencé**, le néoplatonisme oppose un monde ___."
+    answer: "éternel"
+    alt: []
+  - id: "sep-neo2-l5-p9"
+    sentence: "Pour les religions du Livre, le monde dépend d'une **volonté libre** ; pour les néoplatoniciens, __il découle ___ de son principe__."
+    answer: "nécessairement"
+    alt: []
+  - id: "sep-neo2-l5-p10"
+    sentence: "Le premier à traduire **tout Plotin** en latin, __à Florence, au XVe siècle__, est ___."
+    answer: "Marsile Ficin"
+    alt: ["Ficin"]
+  - id: "sep-neo2-l5-p11"
+    sentence: "Le néoplatonisme explique __le bas par le ___,__ et non la pensée par la **matière**."
+    answer: "haut"
+    alt: []
+  - id: "sep-neo2-l5-p12"
+    sentence: "L'élève de Plotin qui écrivit un traité **contre les chrétiens** est ___."
+    answer: "Porphyre"
+    alt: []
