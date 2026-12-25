@@ -1,0 +1,591 @@
+# Cours tiré de l'article « Stoicism » de la Stanford Encyclopedia of Philosophy
+# (Marion Durand, Simon Shogry, Dirk Baltzly ; 20 janvier 2023). Sections 2.5
+# (cycle cosmique), 2.7 (Dieu), 2.8 (causes et déterminisme), 2.9 (psychologie).
+#
+# Citations, jamais retraduites de l'anglais de l'article : Diogène Laërce, Vies,
+# VII, trad. Zévort (1847, Wikisource) ; Cicéron, Du destin, trad. sous la dir. de
+# Nisard, et Secondes Académiques, trad. Lorquet ; Aulu-Gelle, Nuits attiques, VII,
+# 2, tel que le donne la même édition de Cicéron à la suite du Du destin (PDF de
+# l'utilisateur). Cette traduction rend par « sabot » (la toupie) le turbo que
+# l'article rend par « cône ». Alexandre, Origène, Némésius, Plutarque, Stobée :
+# paraphrase, faute de traduction française vérifiée.
+
+id: "sep-stoi2"
+title: "Dieu, le destin et l'âme"
+subtitle: "La raison du monde et l'embrasement, l'argument paresseux, le cylindre, l'âme, l'assentiment"
+icon: "infinity"
+color: "blue"
+group: "Le stoïcisme"
+lessons:
+- id: "sep-stoi2-l1"
+  title: "Dieu est la raison du monde"
+  notes: |-
+    **Le principe actif qui façonne la matière, les stoïciens l'appellent** {violet}**Dieu**{/violet} **: non** {pink}**un artisan extérieur au monde**{/pink}**, mais** {green}**une raison corporelle présente en lui tout entier**{/green}**. Il s'ensuit que** {coral}**rien n'arrive au hasard**{/coral}**.**
+
+    **Dieu est immanent parce qu'il agit.** Seul un corps agit, et il n'agit que là où il est : pour tout organiser, Dieu doit être {coral}partout{/coral}. Il est à l'univers ce que la vie est à l'animal : {teal}« L'intelligence pénètre le monde{/teal} tout entier, {teal}comme l'âme remplit{/teal} tout {teal}notre corps »{/teal} (Diogène Laërce, *Vies*, VII, 138). Le monde n'est donc pas une machine que Dieu ferait marcher : {coral}c'est un vivant raisonnable{/coral}.
+
+    **Dieu travaille comme une semence.** Il est la {violet}raison séminale{/violet} du monde ({blue}*logos spermatikos*{/blue}). {yellow}Un gland contient déjà l'ordre dans lequel le chêne poussera{/yellow} : de même, ce feu divin renferme les plans de tout ce qui se développera. Les stoïciens définissent ainsi la nature comme {teal}« un feu industrieux{/teal} marchant {teal}avec ordre à la production »{/teal} (VII, 156). Elle est {amber}artiste{/amber}, et non force aveugle.
+
+    **De là vient la {violet}providence{/violet}.** Les dieux de la mythologie ont des caprices ; une raison parfaite n'en a pas. {coral}Ce qui arrive obéit à un plan, jusque dans le détail.{/coral} La morale en dépendra : on peut vouloir ce qui arrive si ce qui arrive est rationnel.
+
+    ? Embrasement (*ekpurôsis*) : l'état où, à la fin de chaque cycle du monde, tout se résout en feu, avant que l'ordre ne renaisse.
+
+    **Le monde ordonné a un commencement et une fin, Dieu n'en a pas.** Dieu {teal}« après certaines périodes de temps, absorbe en soi{/teal} cette substance, {teal}pour l'en tirer ensuite et produire de nouveau »{/teal} (VII, 137). C'est l'{violet}éternel retour{/violet} : la même raison, agissant sur la même matière, reproduit le même ordre. Tous n'y souscrivent pas : {sky}Panétius{/sky} tenait le monde pour impérissable.
+
+    **Serai-je de nouveau là au prochain cycle ?** Les témoignages divergent. Selon {sky}Alexandre d'Aphrodise{/sky}, ce sera {amber}la même personne{/amber} ; selon {sky}Origène{/sky}, {amber}quelqu'un d'indiscernable, mais non d'identique{/amber}. L'enjeu touche le temps : si c'est exactement le même Socrate, est-ce un moment futur, ou le même moment qui revient ?
+
+    ! Le retour n'est pas une punition ni une usure : si le meilleur ordre possible a été réalisé, {coral}une raison parfaite n'a aucun motif d'en produire un autre{/coral}.
+  points:
+  - id: "sep-stoi2-l1-p1"
+    sentence: "__Le Dieu des stoïciens n'est pas un artisan extérieur au monde__ : c'est une raison corporelle qui lui est ___."
+    answer: "immanente"
+    alt: ["immanent"]
+  - id: "sep-stoi2-l1-p2"
+    sentence: "« ___ le monde tout entier, comme l'âme remplit tout notre corps »"
+    answer: "L'intelligence pénètre"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 138."
+  - id: "sep-stoi2-l1-p3"
+    sentence: "« L'intelligence pénètre le monde tout entier, comme ___ »"
+    answer: "l'âme remplit tout notre corps"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 138."
+  - id: "sep-stoi2-l1-p4"
+    sentence: "Comment **Dieu** est présent au monde, selon les stoïciens : « ___ »"
+    answer: "L'intelligence pénètre le monde tout entier, comme l'âme remplit tout notre corps"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 138."
+  - id: "sep-stoi2-l1-p5"
+    sentence: "« L'intelligence pénètre le monde tout entier, comme l'âme remplit tout notre corps » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 138"
+    alt: ["VII 138"]
+    citation: true
+  - id: "sep-stoi2-l1-p6"
+    sentence: "Puisque Dieu le pénètre comme l'âme pénètre le corps, __le **monde**__ est pour les stoïciens un ___ raisonnable."
+    answer: "vivant"
+    alt: ["animal"]
+  - id: "sep-stoi2-l1-p7"
+    sentence: "Comme un gland contient l'ordre dans lequel le chêne poussera, __Dieu contient les plans de tout ce qui se développera__ : il est la ___ du monde."
+    answer: "raison séminale"
+    alt: []
+  - id: "sep-stoi2-l1-p8"
+    sentence: "La « raison séminale » des stoïciens se dit en grec *___*."
+    answer: "logos spermatikos"
+    alt: []
+  - id: "sep-stoi2-l1-p9"
+    sentence: "La **nature** est « ___ marchant avec ordre à la production »"
+    answer: "un feu industrieux"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 156."
+  - id: "sep-stoi2-l1-p10"
+    sentence: "La **nature** est « un feu industrieux marchant ___ »"
+    answer: "avec ordre à la production"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 156."
+  - id: "sep-stoi2-l1-p11"
+    sentence: "La **nature** est « ___ »"
+    answer: "un feu industrieux marchant avec ordre à la production"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 156."
+  - id: "sep-stoi2-l1-p12"
+    sentence: "« un feu industrieux marchant avec ordre à la production » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 156"
+    alt: ["VII 156"]
+    citation: true
+  - id: "sep-stoi2-l1-p13"
+    sentence: "Parce que Dieu est une raison parfaite, sans caprice, __ce qui arrive obéit à un plan__ : le monde est gouverné par une ___."
+    answer: "providence"
+    alt: []
+  - id: "sep-stoi2-l1-p14"
+    sentence: "À la fin de chaque cycle, tout se résout en feu : c'est l'**embrasement**, en grec *___*."
+    answer: "ekpurôsis"
+    alt: ["ekpurosis", "ekpyrosis"]
+  - id: "sep-stoi2-l1-p15"
+    sentence: "Dieu, « après certaines périodes de temps, ___ cette substance, pour l'en tirer ensuite et produire de nouveau »"
+    answer: "absorbe en soi"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 137."
+  - id: "sep-stoi2-l1-p16"
+    sentence: "Dieu, « après certaines périodes de temps, absorbe en soi cette substance, pour l'en tirer ensuite et ___ »"
+    answer: "produire de nouveau"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 137."
+  - id: "sep-stoi2-l1-p17"
+    sentence: "Dieu, « ___ »"
+    answer: "après certaines périodes de temps, absorbe en soi cette substance, pour l'en tirer ensuite et produire de nouveau"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 137."
+  - id: "sep-stoi2-l1-p18"
+    sentence: "« après certaines périodes de temps, absorbe en soi cette substance, pour l'en tirer ensuite et produire de nouveau » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 137"
+    alt: ["VII 137"]
+    citation: true
+  - id: "sep-stoi2-l1-p19"
+    sentence: "__La même raison, agissant sur la même matière, reproduit le même ordre__ : c'est la doctrine stoïcienne de l'___."
+    answer: "éternel retour"
+    alt: []
+  - id: "sep-stoi2-l1-p20"
+    sentence: "Contre l'embrasement périodique, le stoïcien ___ tenait __le monde pour **impérissable**__."
+    answer: "Panétius"
+    alt: []
+  - id: "sep-stoi2-l1-p21"
+    sentence: "Dans le prochain cycle du monde, reviendra selon Alexandre d'Aphrodise la même personne, et selon ___ __quelqu'un d'**indiscernable**, mais non d'identique__."
+    answer: "Origène"
+    alt: []
+- id: "sep-stoi2-l2"
+  title: "Le destin et l'argument paresseux"
+  notes: |-
+    **Si tout suit d'un plan, tout a des causes, et ces causes en ont d'autres : c'est le** {violet}**destin**{/violet}**. Une première objection en tire que** {pink}**nos actes ne servent à rien**{/pink} **; Chrysippe répond que** {green}**le destin passe par eux**{/green}**.**
+
+    **Le destin n'est pas une puissance mystérieuse.** C'est {teal}« l'enchaînement des causes{/teal} de tous les êtres, ou {teal}la raison{/teal} qui {teal}gouverne le monde »{/teal} (Diogène Laërce, *Vies*, VII, 149). Les deux définitions disent la même chose de deux côtés : {amber}vu dans le détail, un réseau de causes ; vu dans son ensemble, le plan de Zeus{/amber}. Les stoïciens sont donc déterministes : {coral}aucun mouvement n'est sans cause{/coral}.
+
+    **Chrysippe l'établit par la logique.** Toute proposition est vraie ou fausse, même sur l'avenir. Or ce qui n'aurait pas de cause ne serait, dit-il, ni vrai ni faux. {coral}Donc tout ce qui arrive a une cause qui précède.{/coral} {sky}Épicure{/sky}, qui veut éviter cette conclusion, doit imaginer {pink}une déviation des atomes sans cause{/pink}.
+
+    **Une cause stoïcienne n'est pas un événement, c'est un corps.** Un corps est cause, pour un autre corps, d'un effet incorporel : {yellow}le scalpel est cause, pour la chair, du fait d'être coupée{/yellow}. Le scalpel et la chair sont des corps ; {amber}« être coupé » est un exprimable{/amber}, quelque chose que l'on dit de la chair.
+
+    **Voici l'objection, nommée {violet}argument paresseux{/violet}** ({blue}*argos logos*{/blue}) : {teal}« Si votre destinée est de guérir{/teal} de cette maladie, {teal}appelez un médecin ou n'en appelez pas, vous guérirez. »{/teal} (Cicéron, *Du destin*, XII, 28). Si au contraire elle est de ne pas guérir, le médecin n'y changera rien. {pink}Il est donc inutile de l'appeler{/pink}, et, de même, inutile d'agir en général.
+
+    **L'argument suppose que l'événement est fixé séparément de ses moyens.** Voilà l'erreur. Chrysippe distingue les événements {amber}simples{/amber} et les événements {amber}liés{/amber}, qu'il appelle {violet}confatals{/violet}. {yellow}S'il est fixé qu'Œdipe naîtra de Laïus{/yellow}, on ne peut ajouter {teal}« que Laïus ait ou non commerce avec une femme »{/teal} : la naissance contient l'union. De même {teal}« l'appel du médecin{/teal} est {teal}tout autant que la guérison{/teal} dans {teal}l'arrêt de la destinée »{/teal} (XIII, 30). {coral}Le destin n'a pas fixé ma guérison malgré mes actes, mais par eux.{/coral}
+
+    ! Déterminisme n'est pas fatalisme. Le fataliste dit : « cela arrivera {pink}quoi que je fasse{/pink} » ; Chrysippe : « cela arrivera {green}parce que je le ferai{/green} ».
+  points:
+  - id: "sep-stoi2-l2-p1"
+    sentence: "Au paresseux qui juge l'action inutile puisque tout est fixé, Chrysippe répond que __le **destin**__ s'accomplit ___."
+    answer: "par nos actes"
+    alt: ["à travers nos actes", "par nos actions"]
+  - id: "sep-stoi2-l2-p2"
+    sentence: "Le **destin** est « ___ de tous les êtres, ou la raison qui gouverne le monde »"
+    answer: "l'enchaînement des causes"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 149."
+  - id: "sep-stoi2-l2-p3"
+    sentence: "Le **destin** est « l'enchaînement des causes de tous les êtres, ou ___ »"
+    answer: "la raison qui gouverne le monde"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 149."
+  - id: "sep-stoi2-l2-p4"
+    sentence: "Le **destin** est « ___ »"
+    answer: "l'enchaînement des causes de tous les êtres, ou la raison qui gouverne le monde"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 149."
+  - id: "sep-stoi2-l2-p5"
+    sentence: "« l'enchaînement des causes de tous les êtres, ou la raison qui gouverne le monde » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 149"
+    alt: ["VII 149"]
+    citation: true
+  - id: "sep-stoi2-l2-p6"
+    sentence: "Pour Chrysippe, __tout ce qui arrive a une cause__, puisque **toute proposition**, même sur l'avenir, est ___."
+    answer: "vraie ou fausse"
+    alt: []
+  - id: "sep-stoi2-l2-p7"
+    sentence: "Pour échapper au destin, ___ doit __imaginer une **déviation des atomes** sans cause__."
+    answer: "Épicure"
+    alt: []
+  - id: "sep-stoi2-l2-p8"
+    sentence: "Le scalpel est cause, pour la chair, du fait d'être coupée : __chez les stoïciens, une **cause** est toujours__ un ___."
+    answer: "corps"
+    alt: []
+  - id: "sep-stoi2-l2-p9"
+    sentence: "« Être coupé » n'est pas un corps, mais ce que l'on dit de la chair : __chez les stoïciens, l'**effet** d'une cause est__ un ___."
+    answer: "incorporel"
+    alt: ["exprimable"]
+  - id: "sep-stoi2-l2-p10"
+    sentence: "L'argument selon lequel, __si tout est fixé, il est inutile d'agir__, s'appelle l'argument ___."
+    answer: "paresseux"
+    alt: []
+  - id: "sep-stoi2-l2-p11"
+    sentence: "« Si votre destinée est de guérir de cette maladie, ___, vous guérirez. »"
+    answer: "appelez un médecin ou n'en appelez pas"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XII, 28 : l'argument paresseux."
+  - id: "sep-stoi2-l2-p12"
+    sentence: "« Si ___ de cette maladie, appelez un médecin ou n'en appelez pas, vous guérirez. »"
+    answer: "votre destinée est de guérir"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XII, 28 : l'argument paresseux."
+  - id: "sep-stoi2-l2-p13"
+    sentence: "L'**argument paresseux**, tel que Cicéron le rapporte : « ___ »"
+    answer: "Si votre destinée est de guérir de cette maladie, appelez un médecin ou n'en appelez pas, vous guérirez."
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XII, 28 : l'argument paresseux."
+  - id: "sep-stoi2-l2-p14"
+    sentence: "« Si votre destinée est de guérir de cette maladie, appelez un médecin ou n'en appelez pas, vous guérirez. » (Cicéron, *Du destin*, ___)"
+    answer: "XII, 28"
+    alt: ["XII 28"]
+    citation: true
+  - id: "sep-stoi2-l2-p15"
+    sentence: "L'argument paresseux et la réponse de Chrysippe sont exposés par Cicéron dans le traité ___ (XII-XIII)."
+    answer: "*Du destin*"
+    alt: ["Du destin", "De fato"]
+    citation: true
+  - id: "sep-stoi2-l2-p16"
+    sentence: "__L'argument paresseux se trompe__ en supposant que l'événement est fixé **séparément** de ses ___."
+    answer: "moyens"
+    alt: ["causes"]
+  - id: "sep-stoi2-l2-p17"
+    sentence: "Appeler le médecin et guérir sont **liés** dans le destin : Chrysippe dit que de tels événements sont ___."
+    answer: "confatals"
+    alt: ["confatales"]
+  - id: "sep-stoi2-l2-p18"
+    sentence: "Exemple de Chrysippe : __on ne peut dire que ___ naîtra de Laïus, que Laïus s'unisse ou non à une femme__, car la naissance contient l'union."
+    answer: "Œdipe"
+    alt: []
+  - id: "sep-stoi2-l2-p19"
+    sentence: "« ___ est tout autant que la guérison dans l'arrêt de la destinée »"
+    answer: "l'appel du médecin"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XIII, 30."
+  - id: "sep-stoi2-l2-p20"
+    sentence: "« l'appel du médecin est ___ dans l'arrêt de la destinée »"
+    answer: "tout autant que la guérison"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XIII, 30."
+  - id: "sep-stoi2-l2-p21"
+    sentence: "Ce que Chrysippe répond à l'**argument paresseux**, qui juge inutile de se faire soigner : « ___ »"
+    answer: "l'appel du médecin est tout autant que la guérison dans l'arrêt de la destinée"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XIII, 30."
+  - id: "sep-stoi2-l2-p22"
+    sentence: "« l'appel du médecin est tout autant que la guérison dans l'arrêt de la destinée » (Cicéron, *Du destin*, ___)"
+    answer: "XIII, 30"
+    alt: ["XIII 30"]
+    citation: true
+  - id: "sep-stoi2-l2-p23"
+    sentence: "Le **fataliste** dit : « cela arrivera ___ que je fasse » ; Chrysippe : « cela arrivera parce que je le ferai »."
+    answer: "quoi"
+    alt: []
+- id: "sep-stoi2-l3"
+  title: "Le cylindre : être déterminé et être responsable"
+  notes: |-
+    **Agir n'est pas inutile, soit ; mais si mes actes ont des causes antérieures, sont-ils** {amber}**les miens**{/amber} **? Chrysippe soutient que oui :** {coral}**l'impulsion vient du dehors, la manière d'y répondre vient de ma nature**{/coral}**.**
+
+    **L'objection est redoutable.** Si mes impulsions ont leur cause hors de moi, elles ne sont pas en mon pouvoir ; ni, par suite, les actes qui en découlent. Alors {pink}la louange et le blâme n'ont plus de sens{/pink}. {sky}Chrysippe{/sky} ne veut {amber}ni d'un acte sans cause{/amber}, qui ruinerait le destin, {amber}ni d'un acte contraint{/amber}, qui ruinerait la morale. Cette position qui tient ensemble déterminisme et responsabilité s'appelle aujourd'hui {violet}compatibilisme{/violet}.
+
+    **Tout dépend de ce qu'on appelle cause.** {teal}« Parmi les causes{/teal}, dit-il, les unes sont {teal}parfaites et principales{/teal}, les autres {teal}auxiliaires et prochaines »{/teal} (Cicéron, *Du destin*, XVIII, 41). Une cause principale {amber}suffit à produire tel effet{/amber}. Une cause auxiliaire {amber}le déclenche{/amber}, sans décider à elle seule de ce qu'il sera. Or l'objection ne vaut que si la cause extérieure est principale.
+
+    **Un exemple le montre.** Poussons sur une même pente {yellow}un cylindre et une toupie{/yellow} : le premier roule, l'autre tourne. La poussée est la même, donc {coral}elle n'explique pas la différence{/coral}. Celle-ci vient de la forme de chacun : {teal}« Celui qui chasse le sabot le met en mouvement{/teal}, mais {teal}ne lui donne pas sa volubilité. »{/teal} (XIX, 43 ; le sabot est la toupie, la volubilité son aptitude à tourner).
+
+    | Le cylindre | L'agent |
+    | la poussée | la représentation |
+    | la forme du solide | la nature de l'âme |
+    | rouler | donner son assentiment |
+
+    **Il en va de même de nous.** {yellow}Un gourmand et un homme sobre voient le même gâteau{/yellow}. Tous deux en reçoivent la {violet}représentation{/violet} ; l'un se jette dessus, l'autre non. Puisque la cause extérieure est commune, {coral}ce qui fait la différence est leur caractère{/coral}. L'objet imprime son image dans l'âme, {teal}« mais notre consentement{/teal} reste {teal}en notre pouvoir »{/teal} (XIX, 43). Le destin agit donc {amber}à travers ce que nous sommes{/amber} : nos actions {teal}« reçoivent l'empreinte{/teal} des {teal}qualités de notre âme »{/teal} (Aulu-Gelle, *Nuits attiques*, VII, 2).
+
+    ! « En notre pouvoir » ne signifie pas {pink}« j'aurais pu, tel que je suis, faire autrement »{/pink} : le cylindre ne pouvait que rouler. Cela signifie {green}« c'est moi, et non la chose vue, qui suis la cause décisive de mon acte »{/green}.
+  points:
+  - id: "sep-stoi2-l3-p1"
+    sentence: "Pour Chrysippe, un acte déterminé reste le mien, car __l'impulsion vient du dehors, mais **la manière d'y répondre**__ vient de ma ___."
+    answer: "nature"
+    alt: []
+  - id: "sep-stoi2-l3-p2"
+    sentence: "__La position qui tient ensemble **déterminisme et responsabilité**__, comme celle de Chrysippe, s'appelle le ___."
+    answer: "compatibilisme"
+    alt: []
+  - id: "sep-stoi2-l3-p3"
+    sentence: "__Si la cause de mes actes est hors de moi__, objecte-t-on à Chrysippe, la louange et le ___ n'ont **plus de sens**."
+    answer: "blâme"
+    alt: []
+  - id: "sep-stoi2-l3-p4"
+    sentence: "« Parmi les causes, dit-il, les unes sont ___, les autres auxiliaires et prochaines »"
+    answer: "parfaites et principales"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XVIII, 41, sur Chrysippe."
+  - id: "sep-stoi2-l3-p5"
+    sentence: "« Parmi les causes, dit-il, les unes sont parfaites et principales, les autres ___ »"
+    answer: "auxiliaires et prochaines"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XVIII, 41, sur Chrysippe."
+  - id: "sep-stoi2-l3-p6"
+    sentence: "La distinction par laquelle Chrysippe sauve la **responsabilité** sans nier le destin : « ___ »"
+    answer: "Parmi les causes, dit-il, les unes sont parfaites et principales, les autres auxiliaires et prochaines"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XVIII, 41, sur Chrysippe."
+  - id: "sep-stoi2-l3-p7"
+    sentence: "« Parmi les causes, dit-il, les unes sont parfaites et principales, les autres auxiliaires et prochaines » (Cicéron, *Du destin*, ___)"
+    answer: "XVIII, 41"
+    alt: ["XVIII 41"]
+    citation: true
+  - id: "sep-stoi2-l3-p8"
+    sentence: "Chez Chrysippe, une cause qui __**déclenche** l'effet sans décider à elle seule de ce qu'il sera__ est une cause ___."
+    answer: "auxiliaire"
+    alt: ["auxiliaire et prochaine", "prochaine"]
+  - id: "sep-stoi2-l3-p9"
+    sentence: "Sous la même poussée, le cylindre roule et la toupie tourne : __la différence vient donc__ non de la **poussée**, mais de leur ___."
+    answer: "forme"
+    alt: ["nature", "propre nature"]
+  - id: "sep-stoi2-l3-p10"
+    sentence: "« Celui qui chasse le sabot ___, mais ne lui donne pas sa volubilité. »"
+    answer: "le met en mouvement"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XIX, 43."
+  - id: "sep-stoi2-l3-p11"
+    sentence: "« Celui qui chasse le sabot le met en mouvement, mais ne lui donne pas ___. »"
+    answer: "sa volubilité"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XIX, 43."
+  - id: "sep-stoi2-l3-p12"
+    sentence: "Ce que montre l'exemple de la **toupie**, sur ce qui vient du dehors et ce qui vient d'elle : « ___ »"
+    answer: "Celui qui chasse le sabot le met en mouvement, mais ne lui donne pas sa volubilité."
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XIX, 43."
+  - id: "sep-stoi2-l3-p13"
+    sentence: "« Celui qui chasse le sabot le met en mouvement, mais ne lui donne pas sa volubilité. » (Cicéron, *Du destin*, ___)"
+    answer: "XIX, 43"
+    alt: ["XIX 43"]
+    citation: true
+  - id: "sep-stoi2-l3-p14"
+    sentence: "Dans l'image du cylindre, __la **poussée**__ correspond, chez l'homme, à la ___ qu'il reçoit d'un objet."
+    answer: "représentation"
+    alt: []
+  - id: "sep-stoi2-l3-p15"
+    sentence: "Un gourmand et un homme sobre voient le même gâteau : __la **cause décisive** de leur conduite__ est donc leur ___."
+    answer: "caractère"
+    alt: ["nature"]
+  - id: "sep-stoi2-l3-p16"
+    sentence: "« mais ___ reste en notre pouvoir »"
+    answer: "notre consentement"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XIX, 43, sur Chrysippe."
+  - id: "sep-stoi2-l3-p17"
+    sentence: "« mais notre consentement reste ___ »"
+    answer: "en notre pouvoir"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XIX, 43, sur Chrysippe."
+  - id: "sep-stoi2-l3-p18"
+    sentence: "L'objet imprime son image en notre âme, « ___ »"
+    answer: "mais notre consentement reste en notre pouvoir"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XIX, 43, sur Chrysippe."
+  - id: "sep-stoi2-l3-p19"
+    sentence: "« mais notre consentement reste en notre pouvoir » (Cicéron, *Du destin*, ___)"
+    answer: "XIX, 43"
+    alt: ["XIX 43"]
+    citation: true
+  - id: "sep-stoi2-l3-p20"
+    sentence: "Nos actions « reçoivent l'empreinte des ___ »"
+    answer: "qualités de notre âme"
+    alt: []
+    citation: true
+    explanation: "Aulu-Gelle, *Nuits attiques*, VII, 2, sur Chrysippe."
+  - id: "sep-stoi2-l3-p21"
+    sentence: "L'image du cylindre pour penser la responsabilité sous le destin est due à ___."
+    answer: "Chrysippe"
+    alt: []
+  - id: "sep-stoi2-l3-p22"
+    sentence: "« **En notre pouvoir** », chez Chrysippe, ne veut pas dire que j'aurais pu faire autrement, mais que __la cause décisive de mon acte__, c'est ___."
+    answer: "moi"
+    alt: ["moi-même"]
+- id: "sep-stoi2-l4"
+  title: "L'âme est un corps qui perçoit et se meut"
+  notes: |-
+    **Entre la poussée du monde et la réponse de l'agent, il y a l'**{violet}**âme**{/violet}**. Pour qu'elle puisse recevoir l'une et donner l'autre,** {coral}**elle doit être un corps**{/coral}**.**
+
+    **L'interaction le prouve.** {yellow}Quand le corps est blessé, l'âme souffre ; quand elle a honte, le visage rougit.{/yellow} L'âme et le corps agissent donc l'un sur l'autre. Or, observe {sky}Cléanthe{/sky}, {coral}rien d'incorporel ne peut agir sur un corps ni en pâtir{/coral}. {sky}Chrysippe{/sky} ajoute un argument tiré de la mort : mourir, c'est, pour l'âme, se séparer du corps ; or on ne se sépare que de ce qu'on touchait, et {coral}seuls des corps se touchent{/coral}. Les {pink}platoniciens{/pink}, qui la veulent incorporelle, rendent l'union de l'âme et du corps inexplicable.
+
+    **Quel corps est-elle ?** Un {violet}souffle{/violet}, plus tendu et plus subtil que celui qui tient la pierre ou fait croître la plante. L'âme est {teal}« un souffle ardent{/teal} auquel nous devons {teal}la respiration et le mouvement »{/teal} (Diogène Laërce, *Vies*, VII, 157). Deux pouvoirs la distinguent :
+    - la {amber}représentation{/amber} ({blue}*phantasia*{/blue}), par laquelle l'animal est informé de ce qui l'entoure ;
+    - l'{amber}impulsion{/amber} ({blue}*hormê*{/blue}), par laquelle il se porte vers une chose ou s'en écarte.
+
+    **Les plantes n'ont donc pas d'âme.** Elles se nourrissent et croissent, mais {yellow}une vigne ne voit pas l'eau et ne marche pas vers elle{/yellow}. La rupture est nette avec {sky}Aristote{/sky}, pour qui {pink}l'âme est le principe de toute vie{/pink}, végétative comprise. Pour les stoïciens, {green}vivre relève de la nature ; l'âme commence avec la perception{/green}. L'âme cesse d'être ce qui fait vivre pour devenir ce qui se représente et désire : c'est déjà, en partie, {coral}notre idée de l'esprit{/coral}.
+
+    ? Partie directrice (*hêgemonikon*) : le centre de l'âme, où arrivent les représentations et d'où partent les impulsions.
+
+    **L'âme a des parties, mais une seule commande.** On en compte huit : {amber}les cinq sens, la voix, la génération{/amber} et la partie directrice. Les sept premières ne sont pas des sources rivales de désir : ce sont, {yellow}comme les bras d'un poulpe{/yellow}, des prolongements du centre. Il n'y a donc pas chez l'homme adulte, comme chez {sky}Platon{/sky}, {pink}une part irrationnelle qui tire contre la raison{/pink}.
+
+    ! « L'âme est un corps » ne veut pas dire {pink}qu'elle est un organe{/pink} : elle est un souffle mêlé au corps tout entier, et s'en sépare à la mort.
+  points:
+  - id: "sep-stoi2-l4-p1"
+    sentence: "La blessure fait souffrir l'âme, et la honte fait rougir le visage : __puisqu'il y a action de part et d'autre__, l'**âme** doit être un ___."
+    answer: "corps"
+    alt: []
+  - id: "sep-stoi2-l4-p2"
+    sentence: "L'argument selon lequel rien d'**incorporel** ne peut agir sur un corps ni en pâtir est attribué au stoïcien ___."
+    answer: "Cléanthe"
+    alt: []
+  - id: "sep-stoi2-l4-p3"
+    sentence: "Mourir, c'est pour l'âme se séparer du corps ; or, dit Chrysippe, __on ne se sépare que de ce qu'on ___.__"
+    answer: "touchait"
+    alt: ["touche"]
+  - id: "sep-stoi2-l4-p4"
+    sentence: "Pour les stoïciens, l'**âme** est « ___ auquel nous devons la respiration et le mouvement »"
+    answer: "un souffle ardent"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 157."
+  - id: "sep-stoi2-l4-p5"
+    sentence: "Pour les stoïciens, l'**âme** est « un souffle ardent auquel nous devons ___ »"
+    answer: "la respiration et le mouvement"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 157."
+  - id: "sep-stoi2-l4-p6"
+    sentence: "Pour les stoïciens, l'**âme** est « ___ »"
+    answer: "un souffle ardent auquel nous devons la respiration et le mouvement"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 157."
+  - id: "sep-stoi2-l4-p7"
+    sentence: "« un souffle ardent auquel nous devons la respiration et le mouvement » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 157"
+    alt: ["VII 157"]
+    citation: true
+  - id: "sep-stoi2-l4-p8"
+    sentence: "Deux pouvoirs distinguent l'âme stoïcienne : l'**impulsion** et la ___, __par laquelle l'animal est informé de ce qui l'entoure__."
+    answer: "représentation"
+    alt: ["phantasia"]
+  - id: "sep-stoi2-l4-p9"
+    sentence: "Deux pouvoirs distinguent l'âme stoïcienne : la **représentation** et l'___, __par laquelle l'animal se porte vers une chose ou s'en écarte__."
+    answer: "impulsion"
+    alt: ["hormê"]
+  - id: "sep-stoi2-l4-p10"
+    sentence: "La **représentation** se dit chez les stoïciens *___*."
+    answer: "phantasia"
+    alt: []
+  - id: "sep-stoi2-l4-p11"
+    sentence: "L'**impulsion** se dit chez les stoïciens *___*."
+    answer: "hormê"
+    alt: ["horme"]
+  - id: "sep-stoi2-l4-p12"
+    sentence: "Une vigne croît, mais ne perçoit rien et ne se déplace pas : pour les stoïciens, __les ___ n'ont **pas d'âme**__."
+    answer: "plantes"
+    alt: []
+  - id: "sep-stoi2-l4-p13"
+    sentence: "En refusant une âme aux plantes, les stoïciens rompent avec ___, __pour qui l'âme est le principe de **toute vie**__."
+    answer: "Aristote"
+    alt: []
+  - id: "sep-stoi2-l4-p14"
+    sentence: "Le **centre de l'âme**, où arrivent les représentations et d'où partent les impulsions, est la partie ___."
+    answer: "directrice"
+    alt: ["hégémonique"]
+  - id: "sep-stoi2-l4-p15"
+    sentence: "La **partie directrice** de l'âme se dit en grec *___*."
+    answer: "hêgemonikon"
+    alt: ["hegemonikon"]
+  - id: "sep-stoi2-l4-p16"
+    sentence: "__Combien l'âme stoïcienne a-t-elle de **parties** ?__ Les cinq sens, la voix, la génération et la partie directrice, soit ___."
+    answer: "huit"
+    alt: []
+  - id: "sep-stoi2-l4-p17"
+    sentence: "Les stoïciens refusent, contre ___, qu'il y ait dans l'âme adulte __une **part irrationnelle** qui tire contre la raison__."
+    answer: "Platon"
+    alt: []
+- id: "sep-stoi2-l5"
+  title: "L'assentiment : ce qui dépend de nous"
+  notes: |-
+    **L'animal suit ses représentations ; l'homme peut** {coral}**les juger avant de les suivre**{/coral}**. Ce pouvoir, l'**{violet}**assentiment**{/violet}**, est** {amber}**le point exact où se loge notre responsabilité**{/amber}**.**
+
+    **Une représentation n'est pas encore un jugement.** {yellow}Le bâton plongé dans l'eau me paraît brisé{/yellow} : je n'y peux rien. Mais je peux l'admettre ou non. L'{violet}assentiment{/violet} ({blue}*sunkatathesis*{/blue}) est cet acte par lequel la raison {amber}tient pour vrai{/amber} ce qui lui apparaît ; si elle ne le fait pas, elle {amber}suspend{/amber}. Zénon le prétend {teal}« être en notre puissance{/teal} et {teal}dépendre de notre volonté »{/teal} (Cicéron, *Secondes Académiques*, I, 11).
+
+    **Tout ce que nous valons en dépend.** Nous ne choisissons pas {pink}ce qui nous apparaît{/pink}, mais {green}ce que nous en faisons{/green}. Être savant ou ignorant, vertueux ou vicieux : {coral}c'est chaque fois avoir bien ou mal donné son assentiment{/coral}.
+
+    **L'action elle-même sort d'un jugement.** Chez l'homme, l'impulsion ne vient pas seulement après la représentation :
+
+    | Étape | Exemple du gâteau |
+    | Représentation | « il convient de manger ce gâteau » |
+    | Assentiment | oui, cela convient |
+    | Impulsion | se porter vers le gâteau |
+    | Action | le manger |
+
+    L'assentiment est donc {amber}nécessaire et suffisant{/amber} : {coral}agir, c'est avoir jugé qu'il convenait d'agir ainsi{/coral}.
+
+    **Peut-on alors agir contre son propre jugement ?** On l'appelle {violet}*akrasia*{/violet} : {yellow}je sais que je devrais m'arrêter, et je me ressers{/yellow}. Platon et Aristote l'expliquent par un désir irrationnel plus fort que la raison. Les stoïciens n'ont pas cette ressource, puisque {coral}l'âme adulte n'est que raison{/coral}, et qu'une même raison ne peut juger au même instant qu'une chose convient et ne convient pas. Certains répondent qu'elle {green}oscille très vite entre deux jugements{/green}, si vite que nous croyons les avoir ensemble. Ils reviennent par là à {sky}Socrate{/sky} : {coral}on agit toujours selon ce qu'on juge bon{/coral}.
+
+    **Les sceptiques en sont embarrassés.** S'ils {pink}suspendent leur jugement sur tout{/pink}, ils n'assentent à rien, donc n'ont aucune impulsion : ils devraient rester {pink}inactifs{/pink}. C'est l'objection d'{violet}*apraxia*{/violet}.
+
+    ! L'enfant n'a pas encore l'assentiment : la {amber}raison{/amber} s'acquiert, vers sept ans selon un témoignage. Avant cet âge, l'impulsion suit directement la représentation, comme chez l'animal.
+  points:
+  - id: "sep-stoi2-l5-p1"
+    sentence: "Le bâton dans l'eau me paraît brisé, mais je peux refuser de l'admettre : __l'acte par lequel la raison **tient pour vrai** ce qui lui apparaît__ est l'___."
+    answer: "assentiment"
+    alt: ["sunkatathesis"]
+  - id: "sep-stoi2-l5-p2"
+    sentence: "L'**assentiment** se dit en grec *___*."
+    answer: "sunkatathesis"
+    alt: ["synkatathesis", "sugkatathesis"]
+  - id: "sep-stoi2-l5-p3"
+    sentence: "Nous ne choisissons pas nos ___, __mais l'assentiment que nous leur donnons__ : c'est là que se loge la **responsabilité**."
+    answer: "représentations"
+    alt: []
+  - id: "sep-stoi2-l5-p4"
+    sentence: "Zénon prétend l'assentiment « ___ et dépendre de notre volonté »"
+    answer: "être en notre puissance"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Secondes Académiques*, I, 11."
+  - id: "sep-stoi2-l5-p5"
+    sentence: "Zénon prétend l'assentiment « être en notre puissance et ___ »"
+    answer: "dépendre de notre volonté"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Secondes Académiques*, I, 11."
+  - id: "sep-stoi2-l5-p6"
+    sentence: "Zénon prétend l'assentiment « ___ »"
+    answer: "être en notre puissance et dépendre de notre volonté"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Secondes Académiques*, I, 11."
+  - id: "sep-stoi2-l5-p7"
+    sentence: "« être en notre puissance et dépendre de notre volonté » (Cicéron, *Secondes Académiques*, ___)"
+    answer: "I, 11"
+    alt: ["I 11"]
+    citation: true
+  - id: "sep-stoi2-l5-p8"
+    sentence: "Ne pas donner son assentiment à une représentation, sans la déclarer fausse, c'est ___ son jugement."
+    answer: "suspendre"
+    alt: []
+  - id: "sep-stoi2-l5-p9"
+    sentence: "Chez l'homme, l'**impulsion** à manger ce gâteau naît __quand la raison a ___ qu'il convenait de le manger.__"
+    answer: "jugé"
+    alt: ["admis"]
+  - id: "sep-stoi2-l5-p10"
+    sentence: "Agir contre son propre jugement s'appelle en grec *___*."
+    answer: "akrasia"
+    alt: ["acrasie"]
+  - id: "sep-stoi2-l5-p11"
+    sentence: "__Les stoïciens ne peuvent expliquer l'*akrasia* par un désir irrationnel__, puisque l'**âme adulte** n'est pour eux que ___."
+    answer: "raison"
+    alt: []
+  - id: "sep-stoi2-l5-p12"
+    sentence: "Certains stoïciens expliquent l'*akrasia* par __une ___ très rapide__ entre **deux jugements** opposés."
+    answer: "oscillation"
+    alt: ["alternance"]
+  - id: "sep-stoi2-l5-p13"
+    sentence: "En soutenant qu'__on agit toujours selon ce qu'on **juge bon**__, les stoïciens reviennent, contre Platon et Aristote, à ___."
+    answer: "Socrate"
+    alt: []
+  - id: "sep-stoi2-l5-p14"
+    sentence: "__S'il suspend son jugement sur tout, le sceptique n'a plus d'**impulsion**__ et devrait rester inactif : c'est l'objection d'*___*."
+    answer: "apraxia"
+    alt: ["apraxie"]
+  - id: "sep-stoi2-l5-p15"
+    sentence: "__Avant d'acquérir la ___, l'enfant__ a, comme l'animal, des **impulsions sans assentiment**."
+    answer: "raison"
+    alt: []

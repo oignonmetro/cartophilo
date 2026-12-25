@@ -1,0 +1,507 @@
+# Cours tiré de l'article « Stoicism » de la Stanford Encyclopedia of Philosophy
+# (Marion Durand, Simon Shogry, Dirk Baltzly ; 20 janvier 2023). Section 3
+# (Logique) : dialectique, exprimables, propositions, syllogistique, modalité,
+# théorie de la connaissance.
+#
+# Citations, jamais retraduites de l'anglais de l'article : Diogène Laërce, Vies,
+# VII, trad. Zévort (1847, Wikisource) ; Cicéron, Du destin (sous la dir. de
+# Nisard) et Secondes Académiques (trad. Lorquet), PDF de l'utilisateur.
+# Vocabulaire de ces traductions : « représentation », « compréhension »
+# (katalêpsis), « assentiment ». Zévort garde « représentation cataleptique »,
+# rendu ici par « compréhensive ». Sextus Empiricus, Stobée, Plutarque : paraphrase.
+#
+# Écarté : la rhétorique, la liste des parties du discours, les paradoxes logiques
+# (la SEP renvoie elle-même à d'autres études), les thèmata.
+
+id: "sep-stoi3"
+title: "La logique et la connaissance"
+subtitle: "L'exprimable, la proposition, les cinq indémontrables, le possible, la science, la représentation compréhensive"
+icon: "bulb"
+color: "blue"
+group: "Le stoïcisme"
+lessons:
+- id: "sep-stoi3-l1"
+  title: "Ce qui signifie et ce qui est signifié"
+  notes: |-
+    **Pour les stoïciens, bien juger suppose de savoir** {amber}**ce que l'on juge**{/amber}**. Ce n'est ni** {pink}**le mot prononcé**{/pink}**, ni** {pink}**la chose elle-même**{/pink}**, mais** {green}**ce que le mot veut dire**{/green}**, l'**{violet}**exprimable**{/violet}**.**
+
+    **La logique est plus large que la nôtre.** Elle comprend la {violet}rhétorique{/violet}, science du bien parler, et la {violet}dialectique{/violet}, science du vrai, du faux et de ce qui n'est ni l'un ni l'autre. Cette dernière étudie les arguments, mais aussi le langage et la connaissance. Elle est pour eux {teal}« une vertu »{/teal} (Diogène Laërce, *Vies*, VII, 46), et non un simple instrument : {yellow}celui qui se laisse prendre à un raisonnement trompeur finira par agir mal{/yellow}. D'où leur formule : {teal}« le sage{/teal} doit nécessairement {teal}être dialecticien »{/teal} (VII, 83).
+
+    **Une expérience fait voir l'exprimable.** {yellow}Un Grec et un étranger qui ignore le grec entendent la même phrase : « Dion marche. »{/yellow} Le même son frappe leurs oreilles ; ils voient le même Dion. Pourtant {coral}l'un saisit quelque chose que l'autre ne saisit pas{/coral}. Ce quelque chose n'est donc ni le son, ni Dion. Il y a trois termes, non deux :
+
+    | Terme | Nature | Dans l'exemple |
+    | Ce qui signifie | un corps | le son « Dion marche » |
+    | Ce qui est signifié | un incorporel | que Dion marche |
+    | La chose | un corps | Dion |
+
+    ? Exprimable (*lekton*) : ce qui peut être dit, et qui forme le contenu d'une représentation rationnelle. Il est signifié par les mots sans être un mot.
+
+    **L'exprimable relie la pensée au langage.** Il est {amber}ce que je dis{/amber} et {amber}ce que je pense{/amber}. C'est en quoi la représentation d'un homme diffère de celle d'un chien : {yellow}tous deux voient la pluie{/yellow}, mais seule la première peut s'énoncer, « il pleut ». Aussi {teal}« les représentations rationnelles{/teal} sont {teal}les pensées »{/teal} (VII, 51).
+
+    **Tous les exprimables ne se jugent pas vrais ou faux.** Certains sont {amber}incomplets{/amber} : {yellow}« écrit »{/yellow} attend un sujet. D'autres sont {amber}complets{/amber} : {yellow}« Socrate écrit »{/yellow}. Parmi les complets, il y a des questions, des ordres, des souhaits, et {coral}la proposition, seule à être vraie ou fausse{/coral}.
+
+    ! L'exprimable n'est pas {pink}une idée platonicienne{/pink} : il subsiste en accord avec une représentation rationnelle. Savoir s'il dépend ou non de l'esprit reste discuté.
+  points:
+  - id: "sep-stoi3-l1-p1"
+    sentence: "Ce que je juge vrai n'est ni le son prononcé ni la chose, mais __ce que le mot veut dire__, que les stoïciens appellent l'___."
+    answer: "exprimable"
+    alt: ["lekton", "dicible"]
+  - id: "sep-stoi3-l1-p2"
+    sentence: "Les deux branches de la **logique** stoïcienne sont la rhétorique et la ___."
+    answer: "dialectique"
+    alt: []
+  - id: "sep-stoi3-l1-p3"
+    sentence: "La ___ est pour les stoïciens __la science du **vrai**, du **faux** et de ce qui n'est ni l'un ni l'autre__."
+    answer: "dialectique"
+    alt: []
+  - id: "sep-stoi3-l1-p4"
+    sentence: "« le ___ doit nécessairement être dialecticien »"
+    answer: "sage"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 83."
+  - id: "sep-stoi3-l1-p5"
+    sentence: "« le sage doit nécessairement ___ »"
+    answer: "être dialecticien"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 83."
+  - id: "sep-stoi3-l1-p6"
+    sentence: "Pourquoi la **logique** n'est pas facultative pour les stoïciens : « ___ »"
+    answer: "le sage doit nécessairement être dialecticien"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 83."
+  - id: "sep-stoi3-l1-p7"
+    sentence: "« le sage doit nécessairement être dialecticien » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 83"
+    alt: ["VII 83"]
+    citation: true
+  - id: "sep-stoi3-l1-p8"
+    sentence: "La dialectique n'est pas pour les stoïciens un simple instrument : __puisque mal raisonner conduit à mal agir__, elle est une ___."
+    answer: "vertu"
+    alt: []
+  - id: "sep-stoi3-l1-p9"
+    sentence: "Un Grec et un étranger entendent le même son et voient le même Dion : __ce que seul le premier saisit__ est donc distinct du son et de la chose, c'est le ___."
+    answer: "signifié"
+    alt: ["sens", "lekton", "exprimable"]
+  - id: "sep-stoi3-l1-p10"
+    sentence: "Dans « Dion marche », __**ce qui signifie**__, le son, est pour les stoïciens un ___."
+    answer: "corps"
+    alt: []
+  - id: "sep-stoi3-l1-p11"
+    sentence: "Dans « Dion marche », __**ce qui est signifié**__, que Dion marche, est pour les stoïciens un ___."
+    answer: "incorporel"
+    alt: ["exprimable"]
+  - id: "sep-stoi3-l1-p12"
+    sentence: "Un homme et un chien voient la pluie, mais __seule la représentation de l'homme__, dite **rationnelle**, peut ___."
+    answer: "s'énoncer"
+    alt: ["s'exprimer", "se dire"]
+  - id: "sep-stoi3-l1-p13"
+    sentence: "« les représentations rationnelles sont ___ »"
+    answer: "les pensées"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 51."
+  - id: "sep-stoi3-l1-p14"
+    sentence: "« Écrit », qui attend un sujet, est pour les stoïciens __un exprimable ___.__"
+    answer: "incomplet"
+    alt: []
+  - id: "sep-stoi3-l1-p15"
+    sentence: "Parmi les exprimables complets, questions, ordres ou souhaits, __seule la ___ est **vraie ou fausse**__."
+    answer: "proposition"
+    alt: []
+- id: "sep-stoi3-l2"
+  title: "La proposition et les cinq raisonnements indémontrables"
+  notes: |-
+    **Aristote raisonnait sur des** {sky}**termes**{/sky} **(homme, mortel). Les stoïciens raisonnent sur des** {coral}**propositions entières**{/coral}**, qu'ils relient par « si », « et », « ou » : ils inventent** {amber}**la logique des propositions**{/amber}**.**
+
+    **La {violet}proposition{/violet} ({blue}*axiôma*{/blue}) est ce qui est vrai ou faux, et son vrai peut changer.** {yellow}« Il fait jour »{/yellow} est vrai à midi, faux à minuit, vrai de nouveau le lendemain. Pour nous, une proposition contient sa date et garde toujours sa valeur ; {coral}pour eux, une même proposition devient vraie ou fausse{/coral}.
+
+    **Les propositions simples se distinguent par leur sujet** :
+
+    | Proposition | Exemple |
+    | Définie | celui-ci marche |
+    | Moyenne | Socrate marche |
+    | Indéfinie | quelqu'un marche |
+
+    La première a une propriété étonnante : pour dire « celui-ci », il faut {amber}pouvoir montrer quelqu'un{/amber}. {yellow}« Celui-ci est mort »{/yellow} ne peut donc jamais être vrai, puisque, si l'homme est mort, il n'y a plus personne à montrer. Chrysippe s'en servira pour défendre le possible.
+
+    **Reliées, elles forment des propositions complexes** : la conditionnelle (« si »), la conjonction (« et »), la disjonction (« ou »). Le « ou » stoïcien est {amber}exclusif{/amber} : l'un des deux, pas les deux. Un raisonnement part de telles propositions : {teal}« s'il fait jour, il fait clair{/teal} ; or {teal}il fait jour ; donc il fait clair »{/teal} (Diogène Laërce, *Vies*, VII, 76).
+
+    **D'où vient alors la certitude ?** Si chaque raisonnement devait être démontré par un autre, on n'en finirait pas. Il faut des formes évidentes par elles-mêmes, qui {teal}« n'ont pas besoin de démonstration »{/teal} (VII, 79). {sky}Chrysippe{/sky} en compte cinq, les {violet}indémontrables{/violet}, et tout raisonnement valide s'y ramène :
+
+    | Indémontrable | Forme | Conclusion |
+    | Premier | si p, q ; or p | donc q |
+    | Deuxième | si p, q ; or non q | donc non p |
+    | Troisième | non (p et q) ; or p | donc non q |
+    | Quatrième | p ou q ; or p | donc non q |
+    | Cinquième | p ou q ; or non p | donc q |
+
+    Le premier s'appellera plus tard {violet}*modus ponens*{/violet}, le deuxième {violet}*modus tollens*{/violet}.
+
+    ! « Indémontrable » ne veut pas dire {pink}incertain{/pink}. C'est le contraire : ces formes sont {green}si évidentes{/green} qu'elles servent à démontrer les autres.
+
+    ! Un raisonnement {amber}concluant{/amber} n'est pas forcément {amber}vrai{/amber}. {yellow}« Si la terre vole, elle a des ailes ; or elle vole ; donc elle a des ailes »{/yellow} conclut bien, à partir d'une prémisse fausse.
+  points:
+  - id: "sep-stoi3-l2-p1"
+    sentence: "Aristote raisonne sur des termes, les stoïciens sur des ___ **entières** : __c'est ce qui sépare leurs deux logiques__."
+    answer: "propositions"
+    alt: []
+  - id: "sep-stoi3-l2-p2"
+    sentence: "La **proposition** se dit chez les stoïciens *___*."
+    answer: "axiôma"
+    alt: ["axioma"]
+  - id: "sep-stoi3-l2-p3"
+    sentence: "« Il fait jour » est vrai à midi et faux à minuit : __pour les stoïciens, la **valeur de vérité** d'une même proposition__ peut ___."
+    answer: "changer"
+    alt: ["varier"]
+  - id: "sep-stoi3-l2-p4"
+    sentence: "« Celui-ci marche » est, chez les stoïciens, une proposition ___, __parce qu'on **montre** celui dont on parle__."
+    answer: "définie"
+    alt: []
+  - id: "sep-stoi3-l2-p5"
+    sentence: "« Celui-ci est mort » ne peut jamais être vrai, pour Chrysippe : __si l'homme est mort, il n'y a plus personne à ___.__"
+    answer: "montrer"
+    alt: ["désigner"]
+  - id: "sep-stoi3-l2-p6"
+    sentence: "Quand un stoïcien dit « p **ou** q », __il entend l'un des deux, mais pas les deux__ : sa disjonction est ___."
+    answer: "exclusive"
+    alt: []
+  - id: "sep-stoi3-l2-p7"
+    sentence: "« ___, il fait clair ; or il fait jour ; donc il fait clair »"
+    answer: "s'il fait jour"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 76 : l'exemple type du raisonnement stoïcien."
+  - id: "sep-stoi3-l2-p8"
+    sentence: "« s'il fait jour, il fait clair ; or il fait jour ; ___ »"
+    answer: "donc il fait clair"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 76 : l'exemple type du raisonnement stoïcien."
+  - id: "sep-stoi3-l2-p9"
+    sentence: "L'exemple type du **premier indémontrable** : « ___ »"
+    answer: "s'il fait jour, il fait clair ; or il fait jour ; donc il fait clair"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 76 : l'exemple type du raisonnement stoïcien."
+  - id: "sep-stoi3-l2-p10"
+    sentence: "« s'il fait jour, il fait clair ; or il fait jour ; donc il fait clair » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 76"
+    alt: ["VII 76"]
+    citation: true
+  - id: "sep-stoi3-l2-p11"
+    sentence: "__Pour ne pas démontrer à l'infini__, Chrysippe pose **cinq formes** de raisonnement évidentes, les ___."
+    answer: "indémontrables"
+    alt: ["anapodictiques"]
+  - id: "sep-stoi3-l2-p12"
+    sentence: "Les indémontrables sont ainsi nommés parce qu'ils « n'ont pas besoin de ___ »"
+    answer: "démonstration"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 79."
+  - id: "sep-stoi3-l2-p13"
+    sentence: "Les cinq raisonnements **indémontrables** ont été fixés par ___."
+    answer: "Chrysippe"
+    alt: []
+  - id: "sep-stoi3-l2-p14"
+    sentence: "« Si p, q ; or p ; donc q » : premier indémontrable de Chrysippe, __ce raisonnement__ s'appellera plus tard *___*."
+    answer: "modus ponens"
+    alt: []
+  - id: "sep-stoi3-l2-p15"
+    sentence: "« Si p, q ; or non q ; donc non p » : deuxième indémontrable de Chrysippe, __ce raisonnement__ s'appellera plus tard *___*."
+    answer: "modus tollens"
+    alt: []
+  - id: "sep-stoi3-l2-p16"
+    sentence: "Un raisonnement peut être __bien conduit à partir d'une prémisse fausse__ : il est alors ___ sans être **vrai**."
+    answer: "concluant"
+    alt: ["valide"]
+- id: "sep-stoi3-l3"
+  title: "Ce qui n'arrivera pas est-il possible ?"
+  notes: |-
+    **Si tout est fixé par le destin, ce qui n'arrive pas était-il seulement possible ? L'**{violet}**argument dominateur**{/violet} **de Diodore conclut que** {pink}**non**{/pink}**. Chrysippe doit y répondre, sans quoi** {coral}**destin et nécessité se confondraient**{/coral}**.**
+
+    **L'enjeu est la responsabilité.** Si {yellow}un homme n'a pas tenu sa promesse{/yellow}, le blâmer suppose qu'il était possible de la tenir. Il faut donc qu'il y ait {amber}des choses possibles qui n'arrivent jamais{/amber}. Or les stoïciens admettent par ailleurs que tout ce qui arrive est déterminé.
+
+    **{sky}Diodore Cronos{/sky} montre que trois thèses, toutes plausibles, sont incompatibles** (Épictète, *Entretiens*, II, 19) :
+    - {amber}ce qui est passé et vrai est nécessaire{/amber} : {yellow}on ne peut plus faire que la bataille n'ait pas eu lieu{/yellow} ;
+    - {amber}de l'impossible ne suit pas du possible{/amber} : si une chose est possible, ses conséquences le sont aussi ;
+    - {amber}il y a du possible qui n'est pas vrai et ne le sera pas{/amber} : {yellow}ce coquillage aurait pu être brisé, et ne le sera jamais{/yellow}.
+
+    Le détail de sa démonstration est perdu, mais tous admettaient qu'il faut {coral}renoncer à l'une des trois{/coral}. Le choix engage toute une philosophie :
+
+    | Philosophe | Thèse rejetée |
+    | Diodore | il y a du possible qui ne sera jamais vrai |
+    | Cléanthe | le passé est nécessaire |
+    | Chrysippe | l'impossible ne suit pas du possible |
+
+    **Diodore rabat le possible sur le réel.** Il soutient {teal}« qu'il n'y a de possible{/teal} que {teal}ce qui est vrai actuellement{/teal} ou {teal}le deviendra un jour »{/teal} (Cicéron, *Du destin*, IX, 17). Alors {pink}celui qui a manqué à sa promesse ne pouvait pas la tenir{/pink}.
+
+    **{sky}Chrysippe{/sky} garde le possible par un contre-exemple.** Soit : {yellow}« si Dion est mort, celui-ci est mort »{/yellow}, dit en montrant Dion. La première partie est possible, car Dion mourra. La seconde est {amber}impossible{/amber}, puisqu'on ne peut montrer un homme qui n'est plus. {coral}Voilà donc de l'impossible qui suit du possible.{/coral} La deuxième thèse tombe, et la troisième est sauvée.
+
+    **Il peut alors distinguer {violet}destin{/violet} et {violet}nécessité{/violet}.** Ce qui arrive est déterminé par ses causes ; son contraire n'en est pas pour autant {amber}impossible en lui-même{/amber}. Est nécessaire ce qui {teal}« ne peut même pas être faux »{/teal} (Diogène Laërce, *Vies*, VII, 75) ; {yellow}« Dion se promène »{/yellow}, au contraire, est vrai, mais aurait pu être faux.
+
+    ! « Destiné » n'est pas « {pink}nécessaire{/pink} ». Confondre les deux, c'est donner raison à Diodore.
+  points:
+  - id: "sep-stoi3-l3-p1"
+    sentence: "Chrysippe répond à Diodore pour __que tout soit **destiné**__ sans que tout soit ___."
+    answer: "nécessaire"
+    alt: []
+  - id: "sep-stoi3-l3-p2"
+    sentence: "Blâmer celui qui a manqué à sa promesse suppose qu'il était ___ de la tenir : __d'où l'enjeu moral de l'argument dominateur__."
+    answer: "possible"
+    alt: []
+  - id: "sep-stoi3-l3-p3"
+    sentence: "L'argument qui montre l'incompatibilité de __trois thèses sur le **passé**, le **possible** et l'**impossible**__ est l'argument ___."
+    answer: "dominateur"
+    alt: ["maître"]
+  - id: "sep-stoi3-l3-p4"
+    sentence: "L'argument dominateur est l'œuvre du Mégarique ___."
+    answer: "Diodore Cronos"
+    alt: ["Diodore"]
+  - id: "sep-stoi3-l3-p5"
+    sentence: "Première thèse de l'argument dominateur : __toute vérité portant sur le **passé**__ est ___."
+    answer: "nécessaire"
+    alt: []
+  - id: "sep-stoi3-l3-p6"
+    sentence: "Deuxième thèse de l'argument dominateur : __d'une chose **possible**__ ne peut suivre une chose ___."
+    answer: "impossible"
+    alt: []
+  - id: "sep-stoi3-l3-p7"
+    sentence: "Pour Diodore, « il n'y a de possible que ___ ou le deviendra un jour »"
+    answer: "ce qui est vrai actuellement"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, IX, 17."
+  - id: "sep-stoi3-l3-p8"
+    sentence: "Pour Diodore, « il n'y a de possible que ce qui est vrai actuellement ou ___ »"
+    answer: "le deviendra un jour"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, IX, 17."
+  - id: "sep-stoi3-l3-p9"
+    sentence: "Pour Diodore, « ___ »"
+    answer: "il n'y a de possible que ce qui est vrai actuellement ou le deviendra un jour"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, IX, 17."
+  - id: "sep-stoi3-l3-p10"
+    sentence: "« il n'y a de possible que ce qui est vrai actuellement ou le deviendra un jour » (Cicéron, *Du destin*, ___)"
+    answer: "IX, 17"
+    alt: ["IX 17"]
+    citation: true
+  - id: "sep-stoi3-l3-p11"
+    sentence: "Chrysippe réfute la thèse que l'impossible ne suit pas du possible par cet exemple, dit en montrant Dion : « si Dion est mort, ___ est mort »."
+    answer: "celui-ci"
+    alt: []
+  - id: "sep-stoi3-l3-p12"
+    sentence: "« Si Dion est mort, celui-ci est mort » : __la **seconde partie** est impossible__, car on ne peut ___ un homme qui n'est plus."
+    answer: "montrer"
+    alt: ["désigner"]
+  - id: "sep-stoi3-l3-p13"
+    sentence: "Est nécessaire ce qui « ne peut même pas ___ »"
+    answer: "être faux"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 75."
+  - id: "sep-stoi3-l3-p14"
+    sentence: "L'argument dominateur est rapporté par ___, dans les *Entretiens*, II, 19."
+    answer: "Épictète"
+    alt: []
+- id: "sep-stoi3-l4"
+  title: "Science, compréhension, ignorance"
+  notes: |-
+    **Dire vrai, est-ce savoir ? Non, répondent les stoïciens :** {coral}**la**{/coral} {violet}**science**{/violet} {coral}**est une vérité que rien ne peut plus ébranler**{/coral}**, et** {amber}**seul le sage la possède**{/amber}**.**
+
+    **L'exigence vient des dialogues de {sky}Socrate{/sky}.** {yellow}Un interlocuteur affirme que le courage est une vertu, puis, pressé de questions, finit par admettre le contraire.{/yellow} Il avait dit vrai ; il ne savait pas, puisqu'{coral}un argument a suffi à le faire changer d'avis{/coral}. La science est donc {teal}« une aperception sûre{/teal}, ou {teal}une disposition{/teal} de l'intelligence {teal}à ne jamais dévier de la vérité »{/teal} (Diogène Laërce, *Vies*, VII, 47).
+
+    **Cette fermeté n'est pas de l'entêtement.** L'obstiné ne cède pas {pink}parce qu'il n'écoute pas{/pink} ; le savant ne cède pas {green}parce qu'il voit où l'objection se trompe{/green}. Deux conséquences :
+    - il faut {amber}maîtriser la dialectique{/amber}, pour démonter les mauvais arguments ;
+    - la science est {amber}systématique{/amber} : on ne sait vraiment une chose que si l'on voit comment elle tient aux autres.
+
+    **Entre savoir et ignorer, Zénon place la {violet}compréhension{/violet}** ({blue}*katalêpsis*{/blue}) : la saisie d'une vérité qui ne peut tromper. Le mot vient de la main qui prend, car nous possédons alors la chose {teal}« comme ces objets que la main a saisis »{/teal} (Cicéron, *Secondes Académiques*, I, 11). {yellow}En plein midi, je saisis qu'il fait jour.{/yellow}
+
+    | État | Ce qu'il est | Qui l'a |
+    | Science | une saisie inébranlable | le sage seul |
+    | Compréhension | une saisie vraie, garantie | le sage et l'insensé |
+    | Ignorance | un assentiment faible, changeant | l'insensé seul |
+
+    **Tout le monde comprend, mais tous ne savent pas.** La même saisie est {coral}science chez le sage, ignorance chez les autres{/coral}. La différence n'est pas dans ce qui est saisi, mais dans {amber}la solidité de l'esprit qui le tient{/amber} : l'insensé lâchera ce vrai à la première objection habile.
+
+    **{sky}Arcésilas{/sky} y voit une faute.** Si toute compréhension est ou science ou ignorance, {pink}elle n'est rien par elle-même{/pink}. La réponse stoïcienne est qu'elle sert de {coral}point de départ{/coral} : sans elle, nul ne passerait de l'ignorance à la science. Zénon en fait {teal}« l'unique fondement de notre créance »{/teal} (I, 11).
+
+    ! La science n'a pas de degrés : {coral}on l'a ou on ne l'a pas{/coral}. Les chefs de l'école eux-mêmes ne prétendaient pas l'avoir atteinte.
+  points:
+  - id: "sep-stoi3-l4-p1"
+    sentence: "Pour les stoïciens, dire vrai n'est pas encore savoir : __la **science**__ est une vérité que rien ne peut plus ___."
+    answer: "ébranler"
+    alt: ["renverser"]
+  - id: "sep-stoi3-l4-p2"
+    sentence: "L'interlocuteur de Socrate dit vrai, puis se contredit : __il ne **savait** donc pas__, puisqu'un ___ a suffi à le faire changer d'avis."
+    answer: "argument"
+    alt: []
+  - id: "sep-stoi3-l4-p3"
+    sentence: "La **science** est « ___, ou une disposition de l'intelligence à ne jamais dévier de la vérité »"
+    answer: "une aperception sûre"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 47."
+  - id: "sep-stoi3-l4-p4"
+    sentence: "La **science** est « une aperception sûre, ou une disposition de l'intelligence à ne jamais ___ »"
+    answer: "dévier de la vérité"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 47."
+  - id: "sep-stoi3-l4-p5"
+    sentence: "La **science** est « ___ »"
+    answer: "une aperception sûre, ou une disposition de l'intelligence à ne jamais dévier de la vérité"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 47."
+  - id: "sep-stoi3-l4-p6"
+    sentence: "« une aperception sûre, ou une disposition de l'intelligence à ne jamais dévier de la vérité » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 47"
+    alt: ["VII 47"]
+    citation: true
+  - id: "sep-stoi3-l4-p7"
+    sentence: "__On ne sait vraiment une chose que si l'on voit comment elle tient aux autres__ : la **science** stoïcienne est ___."
+    answer: "systématique"
+    alt: []
+  - id: "sep-stoi3-l4-p8"
+    sentence: "Pour les stoïciens, la **science** __n'appartient qu'au ___.__"
+    answer: "sage"
+    alt: []
+  - id: "sep-stoi3-l4-p9"
+    sentence: "Entre la science et l'ignorance, Zénon place __la **saisie** d'une vérité qui ne peut tromper__, la ___."
+    answer: "compréhension"
+    alt: ["katalêpsis"]
+  - id: "sep-stoi3-l4-p10"
+    sentence: "La **compréhension** se dit chez Zénon *___*."
+    answer: "katalêpsis"
+    alt: ["katalepsis"]
+  - id: "sep-stoi3-l4-p11"
+    sentence: "Par la compréhension, nous possédons une vérité « comme ___ »"
+    answer: "ces objets que la main a saisis"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Secondes Académiques*, I, 11."
+  - id: "sep-stoi3-l4-p12"
+    sentence: "Un sage et un insensé saisissent tous deux qu'il fait jour : __chez l'**insensé**__, cette compréhension n'est qu'___, car il la lâchera à la première objection."
+    answer: "ignorance"
+    alt: []
+  - id: "sep-stoi3-l4-p13"
+    sentence: "__Une même compréhension est science ou ignorance__ selon la ___ de l'esprit qui la tient, **non selon ce qui est saisi**."
+    answer: "solidité"
+    alt: ["fermeté"]
+  - id: "sep-stoi3-l4-p14"
+    sentence: "Si toute compréhension est ou science ou ignorance, __elle n'est rien par elle-même__ : l'objection est du sceptique ___."
+    answer: "Arcésilas"
+    alt: []
+  - id: "sep-stoi3-l4-p15"
+    sentence: "Zénon fait de la compréhension « l'unique ___ de notre créance »"
+    answer: "fondement"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Secondes Académiques*, I, 11."
+  - id: "sep-stoi3-l4-p16"
+    sentence: "L'ignorance est pour les stoïciens __un **assentiment**__ changeant et ___."
+    answer: "faible"
+    alt: []
+- id: "sep-stoi3-l5"
+  title: "La représentation qui ne peut tromper"
+  notes: |-
+    **Toute la connaissance repose sur la compréhension ; mais qu'est-ce qui garantit celle-ci ? Une représentation d'un genre particulier, la** {violet}**représentation compréhensive**{/violet}**,** {coral}**dont la vérité se montre d'elle-même**{/coral}**.**
+
+    **Il faut un point d'arrêt.** Pour vérifier une représentation, je ne peux {pink}sortir de moi et la comparer à la chose{/pink} : j'aurais seulement une autre représentation. S'il y a un {violet}critère de la vérité{/violet}, il doit donc se trouver {green}parmi les représentations elles-mêmes{/green}. Comprendre, c'est {amber}donner son assentiment à une représentation de cette sorte{/amber}.
+
+    **Zénon la définit par trois conditions.** Elle est celle qui, {teal}« produite par un objet réel{/teal}, est {teal}gravée, empreinte, imprimée{/teal} dans l'esprit de telle sorte qu'{teal}elle ne puisse être produite également par un objet non réel »{/teal} (Diogène Laërce, *Vies*, VII, 50).
+
+    | Condition | Ce qu'elle écarte |
+    | Venir de ce qui est | l'hallucination |
+    | Être imprimée conformément à ce qui est | la vue confuse ou déformée |
+    | Ne pouvoir venir de ce qui n'est pas | le sosie, la copie parfaite |
+
+    **La troisième répond aux {sky}Académiciens{/sky}.** Arcésilas, puis {sky}Carnéade{/sky}, objectent : {yellow}de deux jumeaux, ou de deux œufs, l'un peut être pris pour l'autre{/yellow} ; ma représentation est alors aussi nette, et fausse. {pink}Aucune représentation ne porterait donc en elle la marque du vrai{/pink}, et la compréhension serait impossible. Les stoïciens répondent que {coral}deux choses ne sont jamais tout à fait identiques{/coral} : un œil exercé les distingue.
+
+    **Que veut dire « conformément à ce qui est » ?** Deux lectures s'opposent :
+    - pour la lecture {amber}internaliste{/amber} ({sky}Sedley{/sky}), la représentation a {amber}une clarté propre{/amber}, que le sujet peut remarquer ;
+    - pour la lecture {amber}externaliste{/amber} ({sky}Frede{/sky}), elle est {amber}causée comme il faut{/amber} par son objet, que le sujet le remarque ou non. {yellow}Un bon thermomètre donne la bonne température sans savoir qu'il est bon.{/yellow}
+
+    **De là une règle de conduite pour l'esprit** : {coral}ne donner son assentiment qu'aux représentations compréhensives{/coral}. Le sage n'y manque jamais, et suspend son jugement ailleurs. L'insensé accepte aussi les autres : il a des {violet}opinions{/violet} ({blue}*doxa*{/blue}). Se tromper n'est donc pas un malheur, mais {amber}un assentiment donné trop vite{/amber}.
+
+    ! Une représentation {pink}vraie{/pink} n'est pas encore {green}compréhensive{/green}. {yellow}Un homme ivre qui croit qu'il fait jour, et a raison par chance{/yellow}, ne comprend rien.
+  points:
+  - id: "sep-stoi3-l5-p1"
+    sentence: "Pour les stoïciens, le **critère de la vérité** est __une représentation qui ne peut tromper__, dite ___."
+    answer: "compréhensive"
+    alt: ["cataleptique", "kataleptique"]
+  - id: "sep-stoi3-l5-p2"
+    sentence: "Je ne peux comparer ce qui m'apparaît à la chose nue : __le **critère de la vérité**__ doit donc se trouver parmi les ___ elles-mêmes."
+    answer: "représentations"
+    alt: []
+  - id: "sep-stoi3-l5-p3"
+    sentence: "La représentation vraie est celle qui, « ___, est gravée, empreinte, imprimée dans l'esprit de telle sorte qu'elle ne puisse être produite également par un objet non réel »"
+    answer: "produite par un objet réel"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 50."
+  - id: "sep-stoi3-l5-p4"
+    sentence: "La représentation vraie est celle qui, « produite par un objet réel, est ___ dans l'esprit de telle sorte qu'elle ne puisse être produite également par un objet non réel »"
+    answer: "gravée, empreinte, imprimée"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 50."
+  - id: "sep-stoi3-l5-p5"
+    sentence: "La représentation vraie est celle qui, « produite par un objet réel, est gravée, empreinte, imprimée dans l'esprit de telle sorte qu'elle ne puisse ___ »"
+    answer: "être produite également par un objet non réel"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 50."
+  - id: "sep-stoi3-l5-p6"
+    sentence: "La représentation vraie est celle qui, « ___ »"
+    answer: "produite par un objet réel, est gravée, empreinte, imprimée dans l'esprit de telle sorte qu'elle ne puisse être produite également par un objet non réel"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 50."
+  - id: "sep-stoi3-l5-p7"
+    sentence: "La définition de la représentation vraie, « gravée, empreinte, imprimée dans l'esprit », est rapportée par Diogène Laërce, *Vies*, ___."
+    answer: "VII, 50"
+    alt: ["livre VII, 50", "VII"]
+    citation: true
+  - id: "sep-stoi3-l5-p8"
+    sentence: "Que la représentation compréhensive **vienne de ce qui est** : __cette première condition écarte__ l'___."
+    answer: "hallucination"
+    alt: []
+  - id: "sep-stoi3-l5-p9"
+    sentence: "De deux ___, l'un peut être pris pour l'autre : __c'est ainsi que les Académiciens contestent toute **représentation compréhensive**__."
+    answer: "jumeaux"
+    alt: ["œufs", "jumeaux ou deux œufs"]
+  - id: "sep-stoi3-l5-p10"
+    sentence: "Les Académiciens Arcésilas et ___ nient qu'__une représentation porte en elle la **marque du vrai**__."
+    answer: "Carnéade"
+    alt: []
+  - id: "sep-stoi3-l5-p11"
+    sentence: "Aux jumeaux des Académiciens, les stoïciens répondent que __deux choses ne sont jamais tout à fait ___.__"
+    answer: "identiques"
+    alt: []
+  - id: "sep-stoi3-l5-p12"
+    sentence: "La lecture ___ de la représentation compréhensive, celle de Sedley, lui prête __une **clarté** que le sujet peut remarquer__."
+    answer: "internaliste"
+    alt: []
+  - id: "sep-stoi3-l5-p13"
+    sentence: "La lecture ___ de la représentation compréhensive, celle de Frede, exige qu'elle soit __**causée** comme il faut par son objet__."
+    answer: "externaliste"
+    alt: []
+  - id: "sep-stoi3-l5-p14"
+    sentence: "__Donner son assentiment à une représentation non compréhensive__, c'est avoir une ___."
+    answer: "opinion"
+    alt: []
+  - id: "sep-stoi3-l5-p15"
+    sentence: "Devant une représentation non compréhensive, __le **sage**__ ___ son jugement."
+    answer: "suspend"
+    alt: []
+  - id: "sep-stoi3-l5-p16"
+    sentence: "Un homme ivre croit qu'il fait jour, et a raison par chance : sa représentation est ___, __mais non **compréhensive**__."
+    answer: "vraie"
+    alt: []

@@ -1,0 +1,454 @@
+# Cours tiré de l'article « Stoicism » de la Stanford Encyclopedia of Philosophy
+# (Marion Durand, Simon Shogry, Dirk Baltzly ; première publication le 20 janvier
+# 2023). Sections 1 (Préliminaires) et 2.1 à 2.4, 2.6 (corps et incorporels, genre
+# suprême, principes et mélange, éléments, genres de l'être).
+#
+# Citations, jamais retraduites de l'anglais de l'article : Diogène Laërce, Vies,
+# VII, trad. Zévort (1847, Wikisource) ; Cicéron, Secondes Académiques, trad.
+# Lorquet (Œuvres complètes, PDF de l'utilisateur). Les textes que l'article cite
+# d'après des recueils sans traduction française vérifiée (Stobée, Sextus Empiricus,
+# Alexandre, Némésius, Cléomède, Galien) sont donnés en paraphrase.
+#
+# Écarté : l'image de l'animal (VII, 40), où Zévort intervertit physique et morale
+# (le grec met la morale dans les chairs, la physique dans l'âme) ; la phrase du
+# § 134 qui dit les principes « incorporels » (leçon contestée des manuscrits,
+# contraire à la doctrine) ; le détail des sources et des collections de fragments.
+
+id: "sep-stoi1"
+title: "Un système et une physique des corps"
+subtitle: "Les trois parties de la philosophie, les corps et les incorporels, les deux principes, les genres"
+icon: "page"
+color: "blue"
+group: "Le stoïcisme"
+lessons:
+- id: "sep-stoi1-l1"
+  title: "Physique, logique, morale : trois parties d'un seul tout"
+  notes: |-
+    **Pour les** {sky}**stoïciens**{/sky}**, la philosophie a** {amber}**trois parties**{/amber}**,** {violet}**physique, logique et morale**{/violet}**, mais** {coral}**aucune ne se possède sans les deux autres**{/coral} **: c'est un** {violet}**système**{/violet}**.**
+
+    L'école naît à Athènes vers 300 av. J.-C., sous un portique peint (la {blue}*stoa poikilê*{/blue}) qui lui donne son nom, peu après celle d'{sky}Épicure{/sky}, sa rivale. {sky}Zénon de Citium{/sky} la fonde, {sky}Cléanthe{/sky} lui succède, puis {sky}Chrysippe{/sky}, qui en est le grand théoricien.
+
+    **Dire « trois parties » pose un problème : qu'est-ce qui les tient ensemble ?** On pourrait les prendre pour trois matières rangées côte à côte, dont chacun choisirait la sienne. Les stoïciens répondent par des images où {amber}chaque partie a une fonction dans un tout vivant{/amber}. La philosophie est comme un œuf, où {teal}« la coque{/teal} est {teal}la logique, ce qui vient ensuite{/teal} est {teal}la morale, le centre{/teal} est {teal}la physique »{/teal} (Diogène Laërce, *Vies*, VII, 40). Elle est encore comme un champ, où {teal}« la haie{/teal} qui l'entoure est {teal}la logique, les fruits{/teal} sont {teal}la morale, la terre ou les arbres{/teal} représentent {teal}la physique »{/teal} (VII, 40).
+
+    | Partie | Dans l'œuf | Dans le champ | Son rôle |
+    | Logique | la coque | la haie | protéger de l'erreur |
+    | Morale | ce qui vient ensuite | les fruits | le but : la vie bonne |
+    | Physique | le centre | la terre ou les arbres | nourrir la morale |
+
+    **Les images disent aussi quel est le but.** On cultive un champ {yellow}pour ses fruits{/yellow} : {coral}la philosophie a pour fin la vertu, donc la vie heureuse{/coral}. Mais un fruit ne pousse ni sans terre ni sans protection. Prenons {yellow}le courage devant la maladie{/yellow}. Il suppose de savoir que la maladie n'est pas un mal, ce qui relève de la morale ; qu'elle arrive selon un ordre rationnel du monde, ce qui relève de la physique ; et de ne pas se laisser ébranler par un mauvais argument, ce qui relève de la logique.
+
+    **Jusqu'où va cette unité ?** La question divise les interprètes. Pour {sky}Annas{/sky}, la morale stoïcienne est {pink}largement indépendante{/pink} de la physique : on peut l'établir en partant de ce que tous pensent du bonheur. Pour {sky}Cooper{/sky}, elles sont {green}entièrement entrelacées{/green} : « vivre selon la nature » ne veut rien dire tant qu'on ignore ce qu'est la nature.
+
+    ! Ne pas réduire le stoïcisme à une morale de l'endurance. L'impression vient des textes conservés : seules les œuvres d'époque impériale ({sky}Sénèque, Épictète, Marc Aurèle{/sky}), surtout morales, nous sont parvenues entières. De Zénon, Cléanthe et Chrysippe, il ne reste que des {amber}fragments{/amber}, souvent transmis par des adversaires.
+  points:
+  - id: "sep-stoi1-l1-p1"
+    sentence: "__La philosophie stoïcienne a **trois parties**__, la physique, la logique et la morale, dont aucune ne se possède sans les deux autres : elle forme un ___."
+    answer: "système"
+    alt: []
+  - id: "sep-stoi1-l1-p2"
+    sentence: "Chez les stoïciens, __la morale est comme les fruits d'un champ__ : la **philosophie entière** a donc pour fin la ___, par laquelle la vie est heureuse."
+    answer: "vertu"
+    alt: []
+  - id: "sep-stoi1-l1-p3"
+    sentence: "« ___ est la logique, ce qui vient ensuite est la morale, le centre est la physique »"
+    answer: "la coque"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 40 : l'image de l'œuf."
+  - id: "sep-stoi1-l1-p4"
+    sentence: "« la coque est la logique, ce qui vient ensuite est ___, le centre est la physique »"
+    answer: "la morale"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 40 : l'image de l'œuf."
+  - id: "sep-stoi1-l1-p5"
+    sentence: "« la coque est la logique, ce qui vient ensuite est la morale, ___ est la physique »"
+    answer: "le centre"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 40 : l'image de l'œuf."
+  - id: "sep-stoi1-l1-p6"
+    sentence: "Diogène Laërce rapporte ainsi l'image de l'**œuf**, qui figure les trois parties de la philosophie : « ___ »"
+    answer: "la coque est la logique, ce qui vient ensuite est la morale, le centre est la physique"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 40 : l'image de l'œuf."
+  - id: "sep-stoi1-l1-p7"
+    sentence: "« la coque est la logique, ce qui vient ensuite est la morale, le centre est la physique » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 40"
+    alt: ["VII 40"]
+    citation: true
+  - id: "sep-stoi1-l1-p8"
+    sentence: "« ___ qui l'entoure est la logique, les fruits sont la morale, la terre ou les arbres représentent la physique »"
+    answer: "la haie"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 40 : l'image du champ."
+  - id: "sep-stoi1-l1-p9"
+    sentence: "« la haie qui l'entoure est la logique, ___ sont la morale, la terre ou les arbres représentent la physique »"
+    answer: "les fruits"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 40 : l'image du champ."
+  - id: "sep-stoi1-l1-p10"
+    sentence: "« la haie qui l'entoure est la logique, les fruits sont la morale, ___ représentent la physique »"
+    answer: "la terre ou les arbres"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 40 : l'image du champ."
+  - id: "sep-stoi1-l1-p11"
+    sentence: "Diogène Laërce rapporte ainsi l'image du **champ**, qui figure les trois parties de la philosophie : « ___ »"
+    answer: "la haie qui l'entoure est la logique, les fruits sont la morale, la terre ou les arbres représentent la physique"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 40 : l'image du champ."
+  - id: "sep-stoi1-l1-p12"
+    sentence: "« la haie qui l'entoure est la logique, les fruits sont la morale, la terre ou les arbres représentent la physique » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 40"
+    alt: ["VII 40"]
+    citation: true
+  - id: "sep-stoi1-l1-p13"
+    sentence: "Les images de l'œuf et du champ, qui figurent l'unité de la philosophie stoïcienne, sont rapportées par ___ (*Vies*, VII, 40)."
+    answer: "Diogène Laërce"
+    alt: []
+    citation: true
+  - id: "sep-stoi1-l1-p14"
+    sentence: "__Être **courageux** devant la maladie__ suppose de savoir qu'elle arrive selon un ordre rationnel du monde : la morale stoïcienne a ici besoin de la ___."
+    answer: "physique"
+    alt: []
+  - id: "sep-stoi1-l1-p15"
+    sentence: "__Être **courageux** devant la maladie__ suppose de ne pas se laisser ébranler par un mauvais argument : la morale stoïcienne a ici besoin de la ___."
+    answer: "logique"
+    alt: []
+  - id: "sep-stoi1-l1-p16"
+    sentence: "Contre l'idée que morale et physique stoïciennes seraient entrelacées, ___ soutient que __la morale est **largement indépendante** de la physique__."
+    answer: "Annas"
+    alt: []
+  - id: "sep-stoi1-l1-p17"
+    sentence: "Pour ___, la morale stoïcienne est __entièrement **entrelacée** à la physique__ : « vivre selon la nature » ne veut rien dire tant qu'on ignore ce qu'est la nature."
+    answer: "Cooper"
+    alt: []
+  - id: "sep-stoi1-l1-p18"
+    sentence: "Le **fondateur** de l'école stoïcienne, vers 300 av. J.-C., est ___."
+    answer: "Zénon de Citium"
+    alt: ["Zénon"]
+  - id: "sep-stoi1-l1-p19"
+    sentence: "Troisième chef de l'école après Zénon et Cléanthe, ___ est __le grand **théoricien** du stoïcisme ancien__."
+    answer: "Chrysippe"
+    alt: []
+  - id: "sep-stoi1-l1-p20"
+    sentence: "Le stoïcisme tire son nom du portique peint d'Athènes, la ___ *poikilê*."
+    answer: "stoa"
+    alt: []
+  - id: "sep-stoi1-l1-p21"
+    sentence: "__On réduit à tort le stoïcisme à une morale__, parce que les seules **œuvres conservées entières** datent de l'époque ___."
+    answer: "impériale"
+    alt: []
+- id: "sep-stoi1-l2"
+  title: "Seuls les corps existent"
+  notes: |-
+    **Qu'est-ce qui est réel ? Pour les stoïciens,** {coral}**seuls les corps existent**{/coral}**, car** {amber}**exister, c'est pouvoir agir ou subir**{/amber}**. Il reste pourtant quatre choses qui ne sont pas des corps et ne sont pas rien : les** {violet}**incorporels**{/violet}**.**
+
+    **Le principe est un critère d'existence.** Est réel ce qui a des effets ou en reçoit. Or seul un corps peut toucher, pousser, être modifié. {sky}Zénon{/sky} soutenait donc, contre les platoniciens, {teal}« qu'aucun être{/teal} ne pouvait {teal}produire ou être produit{/teal} qui ne fût {teal}un corps »{/teal} (Cicéron, *Secondes Académiques*, I, 11). La même règle sert partout : la voix elle-même est un corps, puisque {teal}« tout ce qui agit est corps{/teal}, et la voix agit en allant de ceux qui parlent à ceux qui entendent{teal} »{/teal} (Diogène Laërce, *Vies*, VII, 55).
+
+    La conséquence surprend : {coral}l'âme est un corps, et la sagesse aussi{/coral}. Il faut l'accepter si l'on admet le critère. {yellow}La sagesse change la conduite d'un homme{/yellow} : elle agit, donc elle est un corps, à savoir l'âme elle-même dans un certain état.
+
+    ? Incorporel (*asômaton*) : ce qui n'agit ni ne subit, et qui, sans exister, « subsiste » (*huphistanai*).
+
+    **Pourquoi ne pas s'en tenir aux corps ?** Parce qu'on ne peut décrire le monde des corps sans des choses qui n'en sont pas. Il y en a quatre :
+
+    | Incorporel | Pourquoi il en faut un |
+    | Le vide | recevoir le monde quand il se dilate |
+    | Le lieu | être occupé par un corps |
+    | Le temps | mesurer l'intervalle d'un mouvement |
+    | L'exprimable | être ce que l'on dit ou pense |
+
+    {yellow}Un lieu ne pousse pas le corps qui s'y trouve{/yellow}, et n'est pas modifié par lui : il n'agit ni ne subit. De même le {violet}temps{/violet} n'est rien qui agisse, il est {teal}« l'intervalle{/teal} du {teal}mouvement du monde »{/teal} (VII, 141). Quant à l'{violet}exprimable{/violet} ({blue}*lekton*{/blue}), c'est le sens de nos paroles : {yellow}le son « il fait jour » frappe l'air, mais ce qu'il veut dire ne frappe rien{/yellow}.
+
+    **Il faut alors un genre plus large que l'être.** Si les incorporels n'existent pas et ne sont pas rien, « être » ne couvre pas tout ce dont on parle. Le {violet}genre suprême{/violet} est donc {coral}le « quelque chose »{/coral} ({blue}*ti*{/blue}), qui réunit {green}les corps, qui existent{/green}, et {pink}les incorporels, qui subsistent{/pink}. Les {amber}universaux{/amber}, eux, n'y entrent pas : {yellow}« l'homme » en général, qui n'est ni Socrate ni Dion{/yellow}, n'est qu'une fiction de la pensée, un « non-quelque chose ».
+
+    ! « Seuls les corps existent » ne veut pas dire « il n'y a que des corps ». Les stoïciens distinguent {amber}exister{/amber} et {amber}être quelque chose{/amber}.
+  points:
+  - id: "sep-stoi1-l2-p1"
+    sentence: "Pour les stoïciens, __seuls les ___ **existent**__, car exister, c'est pouvoir agir ou subir."
+    answer: "corps"
+    alt: []
+  - id: "sep-stoi1-l2-p2"
+    sentence: "Pour les stoïciens, __le **critère de l'existence**__ est la capacité d'___ : c'est pourquoi seuls les corps existent."
+    answer: "agir ou subir"
+    alt: ["agir ou de subir", "agir et subir", "agir ou pâtir"]
+  - id: "sep-stoi1-l2-p3"
+    sentence: "Zénon soutenait « qu'aucun être ne pouvait ___ qui ne fût un corps »"
+    answer: "produire ou être produit"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Secondes Académiques*, I, 11."
+  - id: "sep-stoi1-l2-p4"
+    sentence: "Zénon soutenait « qu'aucun être ne pouvait produire ou être produit qui ne fût ___ »"
+    answer: "un corps"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Secondes Académiques*, I, 11."
+  - id: "sep-stoi1-l2-p5"
+    sentence: "Zénon soutenait « ___ »"
+    answer: "qu'aucun être ne pouvait produire ou être produit qui ne fût un corps"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Secondes Académiques*, I, 11."
+  - id: "sep-stoi1-l2-p6"
+    sentence: "« qu'aucun être ne pouvait produire ou être produit qui ne fût un corps » (Cicéron, *Secondes Académiques*, ___)"
+    answer: "I, 11"
+    alt: ["I 11"]
+    citation: true
+  - id: "sep-stoi1-l2-p7"
+    sentence: "La thèse de Zénon « qu'aucun être ne pouvait produire ou être produit qui ne fût un corps » est rapportée par Cicéron dans les ___, I, 11."
+    answer: "*Secondes Académiques*"
+    alt: ["Secondes Académiques", "Académiques"]
+    citation: true
+  - id: "sep-stoi1-l2-p8"
+    sentence: "À propos de la voix : « ___, et la voix agit en allant de ceux qui parlent à ceux qui entendent »"
+    answer: "tout ce qui agit est corps"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 55."
+  - id: "sep-stoi1-l2-p9"
+    sentence: "Pour les stoïciens, la **sagesse** est elle-même un corps : __elle change la conduite d'un homme__, c'est-à-dire qu'elle ___."
+    answer: "agit"
+    alt: []
+    explanation: "C'est l'âme dans un certain état."
+  - id: "sep-stoi1-l2-p10"
+    sentence: "Le vide, le lieu, le temps et l'exprimable n'agissent ni ne subissent : __ce sont les **quatre** ___ des stoïciens__."
+    answer: "incorporels"
+    alt: []
+  - id: "sep-stoi1-l2-p11"
+    sentence: "__Un incorporel n'existe pas__ : on dit en grec qu'il *huphistanai*, c'est-à-dire qu'il **___**."
+    answer: "subsiste"
+    alt: []
+  - id: "sep-stoi1-l2-p12"
+    sentence: "Parmi les quatre incorporels stoïciens, le ___ est ce qui __reçoit le monde quand il se dilate__."
+    answer: "vide"
+    alt: []
+  - id: "sep-stoi1-l2-p13"
+    sentence: "Parmi les quatre incorporels stoïciens, le ___ est __ce que l'on dit ou pense__, par différence avec le son de la voix."
+    answer: "*lekton*"
+    alt: ["lekton", "exprimable", "dicible"]
+  - id: "sep-stoi1-l2-p14"
+    sentence: "Définition stoïcienne du **temps** : « ___ du mouvement du monde »"
+    answer: "l'intervalle"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 141."
+  - id: "sep-stoi1-l2-p15"
+    sentence: "Définition stoïcienne du **temps** : « l'intervalle du ___ »"
+    answer: "mouvement du monde"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 141."
+  - id: "sep-stoi1-l2-p16"
+    sentence: "Définition stoïcienne du **temps** : « ___ »"
+    answer: "l'intervalle du mouvement du monde"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 141."
+  - id: "sep-stoi1-l2-p17"
+    sentence: "« l'intervalle du mouvement du monde » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 141"
+    alt: ["VII 141"]
+    citation: true
+  - id: "sep-stoi1-l2-p18"
+    sentence: "Les incorporels ne sont ni des êtres ni rien : il faut donc __un **genre suprême** plus large que l'être__, le « ___ »."
+    answer: "quelque chose"
+    alt: []
+  - id: "sep-stoi1-l2-p19"
+    sentence: "Le « quelque chose », genre suprême des stoïciens, se dit en grec *___*."
+    answer: "ti"
+    alt: []
+  - id: "sep-stoi1-l2-p20"
+    sentence: "« L'homme » en général n'est ni un corps ni un incorporel : pour les stoïciens, __les ___ sont des **fictions de la pensée**__, des « non-quelque chose »."
+    answer: "universaux"
+    alt: ["concepts"]
+- id: "sep-stoi1-l3"
+  title: "Deux principes et un souffle"
+  notes: |-
+    **Si tout est corps, comment expliquer que les corps aient une** {amber}**unité**{/amber} **et des** {amber}**qualités**{/amber} **? Par** {coral}**deux principes partout mêlés, l'un qui agit, l'autre qui subit**{/coral}**, et par un** {violet}**souffle**{/violet} **qui porte l'action du premier.**
+
+    **Le critère de l'existence donne les principes.** Puisque être, c'est agir ou subir, il faut au fond de toute chose {amber}ce qui agit{/amber} et {amber}ce qui subit{/amber}. Le {violet}principe passif{/violet} est {teal}« la substance indéterminée, la matière »{/teal} (Diogène Laërce, *Vies*, VII, 134) : éternelle, inerte, sans forme ni qualité. Seule, elle ne serait {yellow}ni pierre, ni plante, ni rien de reconnaissable{/yellow}. Le {violet}principe actif{/violet} lui donne forme : c'est {teal}« la raison répandue dans la matière{/teal}, c'est-à-dire {teal}Dieu lui-même »{/teal} (VII, 134).
+
+    **L'agent n'est pas hors de ce qu'il façonne.** {yellow}Un sculpteur reste à l'extérieur de son bronze{/yellow}, et n'en touche que la surface. Mais un principe qui donne à la chose sa cohésion et ses qualités doit être {coral}présent en chacun de ses points{/coral}. D'où la théorie du {violet}mélange total{/violet} : deux corps peuvent s'étendre l'un dans l'autre de part en part et {amber}occuper le même lieu{/amber}. Les mélanges se font en effet {teal}« par la fusion de toutes les parties{/teal}, et non par un simple enveloppement ou {teal}par juxtaposition »{/teal} (VII, 151). {yellow}Un peu de vin jeté dans la mer{/yellow} finit ainsi par s'étendre à toute la masse.
+
+    ? Souffle (*pneuma*) : le corps subtil, fait de feu et d'air, qui traverse tous les autres et y porte l'action du principe actif.
+
+    **Le souffle unifie et qualifie par sa {violet}tension{/violet}.** Il se meut à la fois dans deux sens. Son mouvement {amber}vers l'extérieur{/amber} donne aux corps leurs qualités ; son mouvement {amber}vers l'intérieur{/amber} en fait des choses unes. Si {yellow}une pierre ne tombe pas en poussière{/yellow}, c'est que ce souffle la tient.
+
+    **Un même souffle explique alors toute l'échelle des êtres**, selon son degré de tension :
+
+    | Degré du souffle | Terme grec | Ce qu'il explique |
+    | Tenue | *hexis* | la cohésion d'une pierre |
+    | Nature | *phusis* | la nutrition et la croissance d'une plante |
+    | Âme | *psuchê* | la représentation et l'impulsion d'un animal |
+
+    Entre la pierre et l'animal, il n'y a donc {coral}pas deux substances, mais des degrés d'une même force{/coral}.
+
+    ! Ne pas confondre principes et {violet}éléments{/violet}. Les principes sont éternels ; les quatre éléments (feu, air, eau, terre) naissent et périssent : {teal}« un embrasement{/teal} peut {teal}détruire »{/teal} ceux-ci (VII, 134).
+  points:
+  - id: "sep-stoi1-l3-p1"
+    sentence: "__Au fond de toute chose__, les stoïciens posent **deux principes**, l'un qui agit, l'autre qui ___."
+    answer: "subit"
+    alt: ["pâtit"]
+  - id: "sep-stoi1-l3-p2"
+    sentence: "Le **principe passif** est « ___, la matière »"
+    answer: "la substance indéterminée"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 134."
+  - id: "sep-stoi1-l3-p3"
+    sentence: "Le **principe actif** est « ___, c'est-à-dire Dieu lui-même »"
+    answer: "la raison répandue dans la matière"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 134."
+  - id: "sep-stoi1-l3-p4"
+    sentence: "Le **principe actif** est « la raison répandue dans la matière, c'est-à-dire ___ »"
+    answer: "Dieu lui-même"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 134."
+  - id: "sep-stoi1-l3-p5"
+    sentence: "Le **principe actif** est « ___ »"
+    answer: "la raison répandue dans la matière, c'est-à-dire Dieu lui-même"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 134."
+  - id: "sep-stoi1-l3-p6"
+    sentence: "« la raison répandue dans la matière, c'est-à-dire Dieu lui-même » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 134"
+    alt: ["VII 134"]
+    citation: true
+  - id: "sep-stoi1-l3-p7"
+    sentence: "Un sculpteur ne touche que la surface du bronze ; __le principe actif, qui donne à la chose sa cohésion__, doit au contraire être ___ de ses points."
+    answer: "présent en chacun"
+    alt: ["en chacun"]
+  - id: "sep-stoi1-l3-p8"
+    sentence: "Pour les stoïciens, deux corps peuvent s'étendre l'un dans l'autre de part en part et occuper le même lieu : __c'est la théorie du ___.__"
+    answer: "mélange total"
+    alt: []
+  - id: "sep-stoi1-l3-p9"
+    sentence: "Les mélanges se font « par ___, et non par un simple enveloppement ou par juxtaposition »"
+    answer: "la fusion de toutes les parties"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 151."
+  - id: "sep-stoi1-l3-p10"
+    sentence: "Les mélanges se font « par la fusion de toutes les parties, et non par un simple enveloppement ou par ___ »"
+    answer: "juxtaposition"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 151."
+  - id: "sep-stoi1-l3-p11"
+    sentence: "Les mélanges se font « ___ »"
+    answer: "par la fusion de toutes les parties, et non par un simple enveloppement ou par juxtaposition"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 151."
+  - id: "sep-stoi1-l3-p12"
+    sentence: "« par la fusion de toutes les parties, et non par un simple enveloppement ou par juxtaposition » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 151"
+    alt: ["VII 151"]
+    citation: true
+  - id: "sep-stoi1-l3-p13"
+    sentence: "Exemple stoïcien du **mélange** : __un peu de ___ jeté dans la mer__ finit par s'étendre à toute la masse."
+    answer: "vin"
+    alt: []
+  - id: "sep-stoi1-l3-p14"
+    sentence: "Le corps subtil qui traverse tous les autres et y porte l'action du principe actif est le **souffle**, en grec *___*."
+    answer: "pneuma"
+    alt: []
+  - id: "sep-stoi1-l3-p15"
+    sentence: "Le souffle stoïcien est fait de deux des quatre éléments, le ___."
+    answer: "feu et l'air"
+    alt: ["feu et air", "l'air et le feu"]
+  - id: "sep-stoi1-l3-p16"
+    sentence: "__Le souffle se meut à la fois vers l'intérieur et vers l'extérieur__ : ce double mouvement est sa **___**."
+    answer: "tension"
+    alt: []
+  - id: "sep-stoi1-l3-p17"
+    sentence: "Par son mouvement **vers l'extérieur**, le souffle stoïcien __donne aux corps__ leurs ___."
+    answer: "qualités"
+    alt: []
+  - id: "sep-stoi1-l3-p18"
+    sentence: "Par son mouvement **vers l'intérieur**, le souffle stoïcien __donne aux corps__ leur ___."
+    answer: "unité"
+    alt: ["cohésion"]
+  - id: "sep-stoi1-l3-p19"
+    sentence: "La pierre, la plante et l'animal ne sont pas de substances différentes : __ils diffèrent par le ___ de tension d'un même souffle__."
+    answer: "degré"
+    alt: []
+  - id: "sep-stoi1-l3-p20"
+    sentence: "À la différence des quatre **éléments**, qu'un embrasement peut détruire, __les deux **principes** stoïciens sont ___.__"
+    answer: "éternels"
+    alt: ["impérissables"]
+- id: "sep-stoi1-l4"
+  title: "Quatre manières de considérer une chose"
+  notes: |-
+    **Si seuls les corps existent, que sont une qualité, un poing fermé, une relation de voisinage ? Les stoïciens répondent par** {amber}**quatre genres**{/amber} {coral}**qui ne sont pas quatre sortes de choses, mais quatre façons de décrire un même corps**{/coral}**.**
+
+    **Le problème est de tout dire sans ajouter d'être.** {sky}Aristote{/sky} distinguait la substance de ce qui existe en elle (qualité, quantité, relation). Les stoïciens ne peuvent admettre {pink}des propriétés incorporelles posées sur les corps{/pink} : ce qui n'est pas un corps n'agit pas. Ils ramènent donc chaque propriété {green}au corps lui-même, autrement considéré{/green}.
+
+    | Genre | Terme grec | Exemple |
+    | Substrat | *hupokeimenon* | ce morceau de matière |
+    | Qualifié | *poion* | Socrate, homme |
+    | Disposé d'une certaine manière | *pôs echon* | le poing : la main fermée |
+    | Disposé relativement à autre chose | *pros ti pôs echon* | être à droite de Dion |
+
+    **Le {violet}substrat{/violet} est une portion de matière ; le {violet}qualifié{/violet}, cette matière organisée par une portion de souffle.** Parmi les qualités, la {amber}qualité commune{/amber} fait de Socrate {yellow}un homme{/yellow}, la {amber}qualité propre{/amber} fait de lui {yellow}Socrate{/yellow}. La seconde répond à une vraie difficulté : {yellow}la matière d'un corps vivant se renouvelle sans cesse{/yellow}, et pourtant Socrate reste le même. {coral}C'est sa qualité propre qui assure son identité{/coral}, non sa matière.
+
+    **Le troisième genre évite de multiplier les choses.** {yellow}Quand je ferme la main, un poing apparaît{/yellow} : une chose nouvelle est-elle venue au monde ? Non, le poing est {coral}la main disposée d'une certaine manière{/coral}. L'exemple prépare la psychologie et la morale : la {violet}science{/violet} est de même l'âme directrice disposée d'une certaine manière. Voilà comment une vertu peut être un corps.
+
+    **Le quatrième dépend d'autre chose que du corps décrit.** {yellow}Si Dion se déplace, je cesse d'être à sa droite sans avoir changé moi-même{/yellow}. La relation disparaît donc quand l'autre terme change.
+
+    ! On parle souvent des « catégories » stoïciennes, mais une chose {pink}n'appartient pas à un seul genre{/pink} : Socrate est à la fois substrat, qualifié, disposé et en relation.
+  points:
+  - id: "sep-stoi1-l4-p1"
+    sentence: "__Les **quatre genres** stoïciens__ ne sont pas quatre sortes de choses, mais quatre façons de décrire un même ___."
+    answer: "corps"
+    alt: []
+  - id: "sep-stoi1-l4-p2"
+    sentence: "Les stoïciens ne peuvent admettre des propriétés incorporelles posées sur les corps, car __ce qui n'est pas un corps__ n'___ pas."
+    answer: "agit"
+    alt: []
+  - id: "sep-stoi1-l4-p3"
+    sentence: "Premier des quatre genres stoïciens, le ___ est __la chose prise comme **portion de matière**__."
+    answer: "substrat"
+    alt: ["hupokeimenon"]
+  - id: "sep-stoi1-l4-p4"
+    sentence: "Second des quatre genres stoïciens, le ___ est __la matière **organisée par le souffle**__."
+    answer: "qualifié"
+    alt: ["poion", "qualité"]
+  - id: "sep-stoi1-l4-p5"
+    sentence: "La qualité ___ fait de Socrate __un **homme**__."
+    answer: "commune"
+    alt: []
+  - id: "sep-stoi1-l4-p6"
+    sentence: "La qualité ___ fait de Socrate __**Socrate**__, et non un autre homme."
+    answer: "propre"
+    alt: []
+  - id: "sep-stoi1-l4-p7"
+    sentence: "__La matière d'un vivant se renouvelle sans cesse, et Socrate reste le même__ : pour les stoïciens, son **identité** tient à sa ___."
+    answer: "qualité propre"
+    alt: []
+  - id: "sep-stoi1-l4-p8"
+    sentence: "Fermer la main ne crée pas une chose nouvelle : __le **poing**__ est la main ___."
+    answer: "disposée d'une certaine manière"
+    alt: []
+  - id: "sep-stoi1-l4-p9"
+    sentence: "Comme le poing est la main dans un certain état, __la **science**__ est, pour les stoïciens, ___ disposée d'une certaine manière."
+    answer: "l'âme directrice"
+    alt: ["l'âme", "la partie directrice de l'âme"]
+  - id: "sep-stoi1-l4-p10"
+    sentence: "« Être à droite de Dion » cesse si Dion se déplace, __sans que j'aie changé__ : c'est une façon d'être disposé ___."
+    answer: "relativement à autre chose"
+    alt: ["relativement"]
+  - id: "sep-stoi1-l4-p11"
+    sentence: "__Une chose appartient-elle à un seul des quatre genres stoïciens ?__ Non : Socrate relève de **___** à la fois."
+    answer: "tous"
+    alt: ["tous les quatre", "quatre", "les quatre"]

@@ -105,7 +105,10 @@ l'épreuve :
     provisoire, puis la lecture linéaire en profondeur, partie par partie et
     mot par mot, puis le retour au global qui corrige, une étape à la fois.
 - **Hors-programme**, un sous-onglet par domaine philosophique :
-  - La morale
+  - La morale (dont, depuis le 2026-12-25, le groupe « Le stoïcisme », `sep-stoi1` à
+    `sep-stoi4`, tiré de l'article « Stoicism » de la SEP avec `cours-sep` : système et
+    physique, Dieu, destin et âme, logique et connaissance, morale ; citations de Diogène
+    Laërce, *Vies*, VII, dans la traduction Zévort)
   - La métaphysique (dont, depuis le 2026-12-02, le groupe « La métaphysique d'Aristote (SEP) »,
     `sep-meta1` à `sep-meta4`, tiré de l'article de Reeve et écrit avec `cours-sep`, citations de la
     *Métaphysique* dans la traduction GF de Duminil et Jaulin, et l'unité-texte `lambda6` ; et,
