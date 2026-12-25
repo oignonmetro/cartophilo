@@ -1,0 +1,613 @@
+# Cours tiré de l'article « Ancient Theories of Freedom and Determinism » de la
+# Stanford Encyclopedia of Philosophy (Tim O'Keefe, révision du 19 novembre 2024).
+# Sections 2.5 à 2.7 (stoïciens, Alexandre d'Aphrodise, Plotin).
+#
+# Citations, jamais retraduites de l'anglais de l'article : Plotin, traités 3, 15, 39 et
+# 47 (GF, dir. Brisson et Pradeau) ; Platon, République (dir. Brisson, Flammarion) ;
+# Alexandre d'Aphrodise, Traité du destin et du libre pouvoir (traduction ancienne
+# reproduite par remacle.org, dont les chapitres sont ceux de l'article, sauf pour
+# l'exemple du cylindre, qui s'y lit au chapitre XIX) ; Diogène Laërce, Vies, VII
+# (Zévort) ; Marc Aurèle, Pensées (la même édition que le cours sur le stoïcisme).
+#
+# L'article renvoie à Diogène Laërce, VII, 33 pour la liberté du sage ; le texte cité
+# ici est VII, 121. Le cylindre et l'assentiment, expliqués dans le cours sur le
+# stoïcisme, ne sont que rappelés.
+
+id: "sep-lib3"
+title: "Être maître de soi : des stoïciens à Plotin"
+subtitle: "La responsabilité sans alternative, la réplique d'Alexandre, la liberté comme pouvoir d'aller au bien"
+icon: "key"
+color: "coral"
+group: "La liberté chez les Anciens"
+lessons:
+- id: "sep-lib3-l1"
+  title: "Les stoïciens : responsable sans pouvoir faire autrement"
+  notes: |-
+    **Peut-on être responsable d'un acte qu'on ne pouvait pas éviter ? Oui, répondent les stoïciens, car** {green}**ce qui dépend de nous, c'est ce qui se fait par nous**{/green}**, non** {pink}**ce dont nous aurions pu faire le contraire**{/pink}**.**
+
+    **Leur point de départ est la source de l'acte.** Une pierre roule selon sa forme, un animal suit son appétit, un homme agit après avoir donné son {violet}assentiment{/violet} : il a jugé que {amber}l'acte convenait{/amber}. {yellow}On m'insulte, je frappe : j'ai admis, même sans y réfléchir, qu'il fallait me venger.{/yellow} L'insulte n'a fait que déclencher. La cause principale est {coral}ce que je suis{/coral}.
+
+    **D'où une définition sans alternative.** {sky}Alexandre d'Aphrodise{/sky}, leur adversaire, la rapporte ainsi : est en notre pouvoir {teal}« ce qui arrive{/teal} avec {teal}notre concours »{/teal} (*Traité du destin*, XIII). Dans les mêmes circonstances, le même homme {coral}ferait toujours la même chose{/coral}. Cela n'ôte rien à sa responsabilité, puisque c'est justement {amber}parce qu'il est cet homme{/amber} qu'il le fait.
+
+    **Reste à réfuter le principe adverse**, celui des {violet}possibilités alternatives{/violet}. Les stoïciens le poussent à l'absurde :
+    - supposons qu'on ne soit loué que de ce dont on pouvait {amber}faire le contraire{/amber} ;
+    - or l'homme vertueux est {amber}incapable d'une vilenie{/amber} ;
+    - donc {pink}il ne faudrait pas louer l'homme vertueux de sa vertu{/pink}.
+
+    La conclusion est insoutenable : {coral}le principe est donc faux{/coral} (XXVI).
+
+    **Pourquoi « incapable » ?** {yellow}J'ai promis un gâteau à ma fille ; elle le réclame. Si j'étais capable de lui mentir pour le manger moi-même, c'est que quelque chose en moi clocherait déjà.{/yellow} La vertu est une disposition {amber}sur laquelle on peut compter{/amber}. Pouvoir la trahir n'est pas un pouvoir de plus, c'est {coral}un défaut{/coral}.
+
+    | Question | Aristote | Les stoïciens |
+    | Le vertueux fera-t-il le mal ? | non | non |
+    | Pourrait-il le faire ? | oui | non |
+    | D'où vient son mérite ? | il pouvait s'abstenir | l'acte exprime ce qu'il est |
+
+    ! Ne pas pouvoir faire autrement n'est pas {pink}être contraint{/pink}. Rien ne force le père à tenir parole : {green}il ne peut pas vouloir autre chose{/green}.
+  points:
+  - id: "sep-lib3-l1-p1"
+    sentence: "Pour les stoïciens, **ce qui dépend de nous**, c'est __ce qui se fait ___ nous__, et non ce dont nous pourrions faire le contraire."
+    answer: "par"
+    alt: []
+  - id: "sep-lib3-l1-p2"
+    sentence: "Pour les stoïciens, une insulte ne fait que **déclencher** ma colère : __la cause principale est mon ___ au désir de me venger__."
+    answer: "assentiment"
+    alt: []
+  - id: "sep-lib3-l1-p3"
+    sentence: "Selon Alexandre, les stoïciens disent en notre pouvoir « ___ »"
+    answer: "ce qui arrive avec notre concours"
+    alt: []
+    citation: true
+    explanation: "Alexandre d'Aphrodise, *Traité du destin*, XIII."
+  - id: "sep-lib3-l1-p4"
+    sentence: "Les stoïciens rejettent __le principe des ___ **alternatives**__."
+    answer: "possibilités"
+    alt: []
+  - id: "sep-lib3-l1-p5"
+    sentence: "Contre l'idée qu'on n'est loué que si l'on pouvait faire le contraire, les stoïciens objectent que __l'homme ___ est **incapable** du mal__, et pourtant louable."
+    answer: "vertueux"
+    alt: ["sage", "de bien"]
+  - id: "sep-lib3-l1-p6"
+    sentence: "Pour les stoïciens, pouvoir trahir sa vertu __n'est pas un **pouvoir** de plus, mais un ___.__"
+    answer: "défaut"
+    alt: ["manque"]
+  - id: "sep-lib3-l1-p7"
+    sentence: "Le vertueux ne fera pas le mal, mais il le **pourrait** : __ainsi pense ___,__ contre qui les stoïciens tiennent qu'il en est incapable."
+    answer: "Aristote"
+    alt: []
+  - id: "sep-lib3-l1-p8"
+    sentence: "Le père stoïcien ne peut manquer à sa promesse, mais __il n'est pas pour autant **contraint**__ : il ne peut pas ___ autre chose."
+    answer: "vouloir"
+    alt: []
+  - id: "sep-lib3-l1-p9"
+    sentence: "Pour les stoïciens, replacé dans des **circonstances identiques**, un homme donné ferait __toujours ___.__"
+    answer: "la même chose"
+    alt: []
+- id: "sep-lib3-l2"
+  title: "Les stoïciens : punir sans se venger, et n'être libre que sage"
+  notes: |-
+    **Si tout est déterminé, à quoi bon des lois, des reproches, des peines ? Les stoïciens gardent tout cela, mais en changent le sens :** {green}**la peine corrige**{/green}**,** {pink}**elle ne fait pas payer**{/pink}**. Et ils séparent la responsabilité, commune à tous, de** {coral}**la liberté, réservée au sage**{/coral}**.**
+
+    **Le destin ne supprime ni le bien ni le mal.** {yellow}J'étais déterminé à trahir ma promesse ; je peux dire pourtant ce que cette trahison a de déraisonnable.{/yellow} De là toute une chaîne (Alexandre, *Traité du destin*, XXXV) :
+
+    | S'il y a… | il y a aussi… |
+    | une droite raison qui ordonne et défend | des actions bonnes et mauvaises |
+    | des actions bonnes et mauvaises | des vertus et des vices |
+    | des vertus et des vices | du louable et du blâmable |
+    | du louable et du blâmable | des récompenses et des peines |
+
+    Aucun maillon ne demande que {pink}l'agent ait pu faire le contraire{/pink}. Il faut seulement que {green}l'acte vienne de lui{/green}.
+
+    **Que peut être alors une peine juste ?** Le sage, comme le dieu, {amber}ne veut nuire à personne{/amber}. Il ne peut donc vouloir la souffrance du coupable pour elle-même. La peine est {teal}« une correction »{/teal} (XXXV). {yellow}Un père prive son fils de sortie après une bagarre : non pour qu'il souffre, mais pour qu'il change.{/yellow} C'est une {violet}peine réhabilitative{/violet}, et non {violet}rétributive{/violet}. Les stoïciens suivent {sky}Platon{/sky} (*Protagoras*, 323d-324d), pour qui {coral}nul ne fait le mal de son plein gré{/coral}.
+
+    **Mais être responsable n'est pas encore être libre.** Le sage et l'insensé agissent tous deux par leur assentiment ; tous deux répondent de leurs actes. Pourtant le sage {teal}« est seul libre{/teal}, au lieu que {teal}les méchants sont esclaves »{/teal} (Diogène Laërce, *Vies*, VII, 121). De qui ? De désirs {amber}étrangers à leur nature{/amber}, puisque leur nature est la raison. {sky}Marc Aurèle{/sky} compare cet homme à un pantin : ce qui suscite ses passions {teal}« t'agite comme une marionnette »{/teal}, écrit-il pour lui-même (*Pensées*, XII, 19).
+
+    **« Liberté » ne désigne donc pas ici une condition, mais un but.** La liberté est {teal}« le pouvoir d'agir{/teal} d'après {teal}ses propres inspirations »{/teal} (VII, 121) : {coral}être en accord avec soi, et par là maître de soi{/coral}. Tous sont responsables ; {coral}presque personne n'est libre{/coral}.
+
+    ! Le méchant n'est pas excusé par son esclavage : {green}c'est par son propre assentiment{/green} qu'il est esclave, non {pink}par une force extérieure{/pink}.
+  points:
+  - id: "sep-lib3-l2-p1"
+    sentence: "Pour les stoïciens, tous sont **responsables**, mais __seul le ___ est **libre**__."
+    answer: "sage"
+    alt: []
+  - id: "sep-lib3-l2-p2"
+    sentence: "Pour les stoïciens, la peine juste ne fait pas **payer** le coupable : __elle le ___.__"
+    answer: "corrige"
+    alt: []
+  - id: "sep-lib3-l2-p3"
+    sentence: "Le destin n'abolit pas la morale, disent les stoïciens, car __la droite ___ ordonne et défend toujours__, même si l'acte était **déterminé**."
+    answer: "raison"
+    alt: []
+  - id: "sep-lib3-l2-p4"
+    sentence: "Une peine qui vise à __rendre meilleur__ celui qu'elle frappe est dite ___, par opposition à **rétributive**."
+    answer: "réhabilitative"
+    alt: ["corrective"]
+  - id: "sep-lib3-l2-p5"
+    sentence: "Une peine qui vise à __faire souffrir le coupable parce qu'il le **mérite**__ est dite ___."
+    answer: "rétributive"
+    alt: []
+  - id: "sep-lib3-l2-p6"
+    sentence: "En refusant la peine rétributive, les stoïciens suivent ___, __pour qui nul ne fait le **mal** de son plein gré__."
+    answer: "Platon"
+    alt: []
+  - id: "sep-lib3-l2-p7"
+    sentence: "Les stoïciens disent du sage qu'« il est ___, au lieu que les méchants sont esclaves »"
+    answer: "seul libre"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 121."
+  - id: "sep-lib3-l2-p8"
+    sentence: "Les stoïciens disent du sage qu'« il est seul libre, au lieu que ___ »"
+    answer: "les méchants sont esclaves"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 121."
+  - id: "sep-lib3-l2-p9"
+    sentence: "Les stoïciens disent du sage qu'« ___ »"
+    answer: "il est seul libre, au lieu que les méchants sont esclaves"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 121."
+  - id: "sep-lib3-l2-p10"
+    sentence: "« il est seul libre, au lieu que les méchants sont esclaves » (Diogène Laërce, *Vies*, ___)"
+    answer: "VII, 121"
+    alt: ["VII 121"]
+    citation: true
+  - id: "sep-lib3-l2-p11"
+    sentence: "Les stoïciens définissent ainsi la **liberté** : « le pouvoir d'___ d'après ses propres inspirations »"
+    answer: "agir"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 121."
+  - id: "sep-lib3-l2-p12"
+    sentence: "Les stoïciens définissent ainsi la **liberté** : « le pouvoir d'agir d'après ___ »"
+    answer: "ses propres inspirations"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 121."
+  - id: "sep-lib3-l2-p13"
+    sentence: "Les stoïciens définissent ainsi la **liberté** : « ___ »"
+    answer: "le pouvoir d'agir d'après ses propres inspirations"
+    alt: []
+    citation: true
+    explanation: "Diogène Laërce, *Vies*, VII, 121."
+  - id: "sep-lib3-l2-p14"
+    sentence: "Pour les stoïciens, l'insensé est esclave de désirs étrangers à sa ___, __qui est la **raison**__."
+    answer: "nature"
+    alt: []
+  - id: "sep-lib3-l2-p15"
+    sentence: "L'homme livré à ses passions est comparé par Marc Aurèle à une ___, __**tirée** en tous sens__."
+    answer: "marionnette"
+    alt: ["pantin"]
+- id: "sep-lib3-l3"
+  title: "Alexandre : délibérer suppose deux issues ouvertes"
+  notes: |-
+    **Alexandre d'Aphrodise (vers 200) défend Aristote contre les stoïciens, et rend net ce qu'Aristote laissait ouvert :** {coral}**si tout a des causes antérieures suffisantes, délibérer est vain, et rien ne dépend de nous**{/coral}**. Sa position est un** {violet}**incompatibilisme**{/violet} **déclaré.**
+
+    **Il part de ce que nous faisons quand nous délibérons.** On ne délibère ni sur ce qui est éternel, ni sur le passé, ni sur ce qui dépend d'autrui. {yellow}Personne ne se demande s'il doit voler comme un oiseau ou mourir un jour.{/yellow} Nous délibérons {teal}« uniquement sur les choses{/teal} qui doivent être {teal}faites par nous{/teal} et qui {teal}dépendent de nous »{/teal} (*Traité du destin*, XI). {coral}Délibérer, c'est donc se croire devant deux issues.{/coral}
+
+    **Or le destin n'en laisse qu'une.** Si l'acte découle de causes déjà posées, il aurait été le même {amber}sans délibération{/amber}. La délibération {teal}« ne nous apporterait rien de plus que la délibération »{/teal} (XI). La nature nous aurait donné en vain ce qui nous distingue des bêtes. Mais elle {teal}« ne fait rien en vain »{/teal} : les stoïciens l'accordent eux-mêmes. {coral}Leur thèse contredit donc un principe qu'ils admettent.{/coral}
+
+    **Les stoïciens ont une réponse, qu'il faut peser.** Pour eux, la délibération est l'une des causes : sans elle, l'acte n'aurait pas eu lieu. L'enjeu est alors de savoir {amber}à quoi elle sert{/amber} :
+
+    | Délibérer sert à… | Thèse | Alternative requise ? |
+    | produire l'acte | stoïciens | non |
+    | choisir entre deux actes possibles | Alexandre | oui |
+
+    **D'où une autre définition de {violet}ce qui dépend de nous{/violet}** : {amber}ce dont nous pouvons choisir aussi le contraire{/amber} (XII). Alexandre en voit la preuve dans le {violet}regret{/violet}. {yellow}Je me reproche d'avoir menti.{/yellow} Je ne me reproche pas d'avoir eu la fièvre : {coral}c'est que je tiens pour acquis que je pouvais ne pas mentir{/coral}. De même quand nous blâmons autrui, ou lui demandons conseil.
+
+    **Qui nie cela le reconnaît encore en agissant.** Le stoïcien aussi pèse le pour et le contre avant de se décider. {teal}« La vérité réfute{/teal} dans la pratique {teal}les opinions erronées »{/teal} qui concernent la pratique (XII).
+
+    ! L'exemple du {pink}hasard{/pink} ne suffit pas à Alexandre : il ne défend pas {pink}l'imprévisible{/pink}, mais {green}un pouvoir de choisir entre des contraires{/green}.
+  points:
+  - id: "sep-lib3-l3-p1"
+    sentence: "Pour Alexandre, __le **déterminisme** rend la délibération ___ :__ l'acte aurait été le même sans elle."
+    answer: "vaine"
+    alt: ["inutile"]
+  - id: "sep-lib3-l3-p2"
+    sentence: "Soutenir que __le déterminisme **exclut** la liberté__, comme le fait Alexandre, c'est être ___."
+    answer: "incompatibiliste"
+    alt: []
+  - id: "sep-lib3-l3-p3"
+    sentence: "Nous délibérons, dit Alexandre, « ___ qui doivent être faites par nous et qui dépendent de nous »"
+    answer: "uniquement sur les choses"
+    alt: []
+    citation: true
+    explanation: "Alexandre d'Aphrodise, *Traité du destin*, XI."
+  - id: "sep-lib3-l3-p4"
+    sentence: "Nous délibérons, dit Alexandre, « uniquement sur les choses qui ___ »"
+    answer: "doivent être faites par nous et qui dépendent de nous"
+    alt: []
+    citation: true
+    explanation: "Alexandre d'Aphrodise, *Traité du destin*, XI."
+  - id: "sep-lib3-l3-p5"
+    sentence: "Nous délibérons, dit Alexandre, « ___ »"
+    answer: "uniquement sur les choses qui doivent être faites par nous et qui dépendent de nous"
+    alt: []
+    citation: true
+    explanation: "Alexandre d'Aphrodise, *Traité du destin*, XI."
+  - id: "sep-lib3-l3-p6"
+    sentence: "« uniquement sur les choses qui doivent être faites par nous et qui dépendent de nous » (Alexandre d'Aphrodise, *Traité du destin*, ___)"
+    answer: "XI"
+    alt: []
+    citation: true
+  - id: "sep-lib3-l3-p7"
+    sentence: "Si tout est fixé, dit Alexandre, la délibération « ne nous apporterait rien de plus que ___ »"
+    answer: "la délibération"
+    alt: []
+    citation: true
+    explanation: "Alexandre d'Aphrodise, *Traité du destin*, XI."
+  - id: "sep-lib3-l3-p8"
+    sentence: "Si le destin était vrai, nous aurions **en vain** reçu le pouvoir de délibérer ; or, __les stoïciens l'accordent, la ___ ne fait rien en vain__."
+    answer: "nature"
+    alt: []
+  - id: "sep-lib3-l3-p9"
+    sentence: "Délibérer sert à **produire** l'acte, disent les stoïciens ; __à ___ entre deux actes possibles__, répond Alexandre."
+    answer: "choisir"
+    alt: []
+  - id: "sep-lib3-l3-p10"
+    sentence: "Pour Alexandre, dépend de nous __ce dont nous pouvons choisir aussi le ___.__"
+    answer: "contraire"
+    alt: []
+  - id: "sep-lib3-l3-p11"
+    sentence: "Alexandre tire du ___ la preuve que nous **pouvions** agir autrement : __on se reproche un mensonge, non une fièvre__."
+    answer: "regret"
+    alt: []
+  - id: "sep-lib3-l3-p12"
+    sentence: "Contre le stoïcien qui délibère comme tout le monde, Alexandre écrit : « ___ dans la pratique les opinions erronées »"
+    answer: "la vérité réfute"
+    alt: []
+    citation: true
+    explanation: "Alexandre d'Aphrodise, *Traité du destin*, XII."
+  - id: "sep-lib3-l3-p13"
+    sentence: "Contre le stoïcien qui délibère comme tout le monde, Alexandre écrit : « la vérité réfute dans la pratique ___ »"
+    answer: "les opinions erronées"
+    alt: []
+    citation: true
+    explanation: "Alexandre d'Aphrodise, *Traité du destin*, XII."
+  - id: "sep-lib3-l3-p14"
+    sentence: "Contre le stoïcien qui délibère comme tout le monde, Alexandre écrit : « ___ »"
+    answer: "la vérité réfute dans la pratique les opinions erronées"
+    alt: []
+    citation: true
+    explanation: "Alexandre d'Aphrodise, *Traité du destin*, XII."
+  - id: "sep-lib3-l3-p15"
+    sentence: "« la vérité réfute dans la pratique les opinions erronées » (Alexandre d'Aphrodise, *Traité du destin*, ___)"
+    answer: "XII"
+    alt: []
+    citation: true
+  - id: "sep-lib3-l3-p16"
+    sentence: "Alexandre d'Aphrodise écrit contre les stoïciens, mais __c'est la doctrine d'___ qu'il entend **exposer**__."
+    answer: "Aristote"
+    alt: []
+- id: "sep-lib3-l4"
+  title: "Alexandre : la contrainte peut venir du dedans"
+  notes: |-
+    **Le stoïcien croit sauver la responsabilité en disant : c'est ta nature qui agit. Alexandre répond :** {coral}**si ma nature me nécessite, elle me contraint aussi sûrement qu'une force extérieure**{/coral}**. Il faut donc que l'homme soit** {green}**principe de ses actes, sans être déterminé par ce qu'il est déjà**{/green}**.**
+
+    **Il retourne l'image de {sky}Chrysippe{/sky}.** Le cylindre, disait celui-ci, roule par sa propre forme. Mais un corps rond placé sur une pente {amber}ne peut pas ne pas rouler{/amber}. Si les méchants sont faits ainsi, leurs fautes sont du même ordre. Les punir reviendrait à juger {teal}« un cheval digne de châtiment{/teal}, parce qu'il {teal}n'est pas un homme »{/teal} (*Traité du destin*, XIX). {coral}Ce qui excuse, c'est la nécessité, d'où qu'elle vienne.{/coral}
+
+    **Le stoïcien contre-attaque : un acte que rien ne détermine serait {pink}sans cause{/pink}.** Alexandre répond comme {sky}Carnéade{/sky} : {coral}sans cause extérieure n'est pas sans cause{/coral}. L'homme {teal}« est le principe et la cause{/teal} des {teal}actes qu'il accomplit »{/teal} (XV). Et si l'on demande pourquoi il choisit tantôt ceci, tantôt cela ? C'est qu'il a plusieurs mobiles, {amber}l'honnête, l'agréable, l'utile{/amber}, et qu'aucun ne l'emporte d'avance. {coral}Il ne faut pas chercher d'autre cause au-delà de l'homme lui-même.{/coral}
+
+    **Reste l'homme vertueux, qui ne peut plus mal agir.** Alexandre l'accorde, mais refuse d'en conclure que son mérite n'exige aucune alternative. Il la place ailleurs, en deux endroits :
+
+    | Où est l'alternative ? | Ce que le vertueux pouvait ou peut encore |
+    | Avant la vertu | ne pas la devenir : elle s'acquiert par l'exercice |
+    | Dans l'acte vertueux | choisir entre plusieurs façons de bien faire |
+
+    {yellow}Il peut même s'abstenir d'un acte raisonnable pour démentir un devin qui le lui prédit{/yellow} (XXIX).
+
+    **Les dieux confirment la règle.** Leur bonté leur est naturelle, ils ne pouvaient être mauvais. Aussi {coral}on les honore, on ne les loue pas{/coral}. L'homme bon, lui, est loué, car il l'est devenu {teal}« avec peines, avec fatigues »{/teal} (XXXII) quand il pouvait ne pas l'être.
+
+    **Ce que coûte la réponse.** Si rien, dans mon caractère et mes raisons, n'explique que j'aie choisi l'honnête plutôt que l'agréable, {amber}mon choix ne semble-t-il pas arbitraire ?{/amber} L'objection faite à la déclinaison d'{sky}Épicure{/sky} revient ici.
+
+    ! Alexandre n'abolit pas le destin : il l'identifie à {green}la nature{/green}, qui agit {green}le plus souvent{/green}, non {pink}nécessairement{/pink} (VI).
+  points:
+  - id: "sep-lib3-l4-p1"
+    sentence: "À Chrysippe, Alexandre répond qu'être nécessité par **sa propre nature**, c'est encore être ___."
+    answer: "contraint"
+    alt: ["forcé"]
+  - id: "sep-lib3-l4-p2"
+    sentence: "Alexandre retourne contre Chrysippe l'image du ___ : __placé sur une pente, il ne peut pas ne pas **rouler**__."
+    answer: "cylindre"
+    alt: []
+  - id: "sep-lib3-l4-p3"
+    sentence: "Punir des méchants nécessités par leur nature serait, dit Alexandre, juger « ___, parce qu'il n'est pas un homme »"
+    answer: "un cheval digne de châtiment"
+    alt: []
+    citation: true
+    explanation: "Alexandre d'Aphrodise, *Traité du destin*, XIX."
+  - id: "sep-lib3-l4-p4"
+    sentence: "Alexandre refuse de chercher la cause de l'acte au-delà de l'homme, qui « est ___ des actes qu'il accomplit »"
+    answer: "le principe et la cause"
+    alt: []
+    citation: true
+    explanation: "Alexandre d'Aphrodise, *Traité du destin*, XV."
+  - id: "sep-lib3-l4-p5"
+    sentence: "Alexandre explique que nos choix varient par la pluralité des **mobiles** : __l'honnête, l'agréable et l'___.__"
+    answer: "utile"
+    alt: []
+  - id: "sep-lib3-l4-p6"
+    sentence: "Pour Alexandre, le vertueux ne peut plus être méchant, mais est louable, car __il pouvait ne pas le ___.__"
+    answer: "devenir"
+    alt: []
+  - id: "sep-lib3-l4-p7"
+    sentence: "Pour Alexandre, même le vertueux garde un choix : __entre plusieurs ___ de bien faire__."
+    answer: "façons"
+    alt: ["manières"]
+  - id: "sep-lib3-l4-p8"
+    sentence: "Selon Alexandre, un sage pourrait s'abstenir d'un acte raisonnable __pour démentir un ___ qui le lui **prédit**__."
+    answer: "devin"
+    alt: []
+  - id: "sep-lib3-l4-p9"
+    sentence: "Pour Alexandre, on honore les ___ mais on ne les loue pas, __parce que leur **bonté** leur est naturelle__."
+    answer: "dieux"
+    alt: []
+  - id: "sep-lib3-l4-p10"
+    sentence: "Alexandre ne nie pas le destin : __il l'identifie à la ___,__ dont les effets se produisent **le plus souvent**, non toujours."
+    answer: "nature"
+    alt: []
+  - id: "sep-lib3-l4-p11"
+    sentence: "Si rien n'explique que je choisisse l'honnête plutôt que l'agréable, __mon choix paraît ___ :__ c'est l'objection à laquelle s'expose Alexandre."
+    answer: "arbitraire"
+    alt: ["fortuit"]
+- id: "sep-lib3-l5"
+  title: "Plotin : être libre, c'est pouvoir aller vers son bien"
+  notes: |-
+    **Plotin tient avec les stoïciens que seul le sage est libre, mais il en donne une raison platonicienne :** {coral}**être esclave, ce n'est pas être privé du mal, c'est être détourné de son bien**{/coral}**. La liberté n'est donc pas** {pink}**le choix entre les contraires**{/pink}**, mais** {green}**le pouvoir d'atteindre ce qu'on désire vraiment**{/green}**.**
+
+    **Il part d'une expérience.** Quand les hasards, la nécessité et les passions nous emportent, nous nous demandons {amber}si rien dépend encore de nous{/amber}. La question vient donc de l'asservissement ; la réponse sera une {violet}maîtrise{/violet}. Mais que faut-il pour qu'un acte soit pleinement à nous ? Deux choses, qu'il distingue (traité 39, chap. 1) :
+
+    | Notion | Ce qu'elle exige | Ce qui la supprime |
+    | Le volontaire | agir sans contrainte et en sachant | l'ignorance |
+    | Ce qui dépend de nous | en être aussi le maître | l'impuissance |
+
+    {yellow}Œdipe était maître de tuer ; mais, ignorant que c'était son père, il n'a pas commis volontairement un parricide.{/yellow}
+
+    **Or de quel savoir s'agit-il ?** Ici, Plotin quitte {sky}Aristote{/sky}. Pour celui-ci, n'excuse que l'ignorance des circonstances. Plotin demande {teal}« la connaissance des détails{/teal} [...] mais aussi {teal}celle de l'ensemble »{/teal}. Pourquoi serait-on excusé d'ignorer que cet homme est son père, et non d'ignorer {amber}qu'il ne faut pas tuer{/amber} ? {coral}Qui se trompe sur le bien ne fait pas ce qu'il veut, puisque tous veulent le bien.{/coral}
+
+    **On comprend alors ce qu'est l'esclavage.** On le condamne {teal}« non pas parce que l'esclave{/teal} ne possède pas la {teal}faculté d'aller vers le mal{/teal}, mais parce qu'il {teal}n'a pas la faculté d'aller vers son bien propre »{/teal} (chap. 4). L'homme que mène sa passion est dans le même cas : il croit faire ce qu'il veut, et {coral}il va vers le bien d'un autre{/coral}.
+
+    **D'où le refus de l'alternative.** Peut-on être libre et ne pas pouvoir faire autrement ? {yellow}Un père sait quel traitement sauvera sa fille ; il ne peut pas ne pas le vouloir.{/yellow} Rien ne l'empêche de l'abandonner : {coral}c'est de lui-même qu'il n'y va pas{/coral}. L'impossibilité d'aller vers le pire ne signifie {teal}« pas une impuissance »{/teal} (chap. 10). Plotin le dit du Bien lui-même, et l'Intellect, qui le contemple toujours, est libre au plus haut point.
+
+    ? Libre disposition de soi (*autexousion*) : le pouvoir de n'agir que de soi-même, sans être mené par autre chose.
+
+    ! Suivre sa nature n'est pas {pink}lui être asservi{/pink} : il faudrait être {green}deux{/green}, un maître et un esclave.
+  points:
+  - id: "sep-lib3-l5-p1"
+    sentence: "Pour Plotin, l'**esclave** n'est pas celui à qui le mal est interdit, mais celui __qui est détourné de son ___.__"
+    answer: "bien"
+    alt: []
+  - id: "sep-lib3-l5-p2"
+    sentence: "L'esclavage est condamné, dit Plotin, « non pas parce que l'esclave ne possède pas la faculté d'___ »"
+    answer: "aller vers le mal"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 39, chap. 4."
+  - id: "sep-lib3-l5-p3"
+    sentence: "On condamne l'asservissement, dit Plotin, parce que l'esclave « n'a pas la faculté d'___ »"
+    answer: "aller vers son bien propre"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 39, chap. 4."
+  - id: "sep-lib3-l5-p4"
+    sentence: "Pour Plotin, est ___ __ce qui se fait sans contrainte et avec un **savoir**__ ; ce qui **dépend de nous** exige en outre d'en être le maître."
+    answer: "volontaire"
+    alt: []
+  - id: "sep-lib3-l5-p5"
+    sentence: "Pour Plotin, à la différence du seul volontaire, __ce qui **dépend de nous**__ exige que nous en soyons les ___."
+    answer: "maîtres"
+    alt: []
+  - id: "sep-lib3-l5-p6"
+    sentence: "L'exemple par lequel Plotin sépare le **volontaire** de __ce dont on est **maître**__ est celui du parricide, commis par qui ___ que la victime est son père."
+    answer: "ignore"
+    alt: []
+  - id: "sep-lib3-l5-p7"
+    sentence: "Pour le volontaire, Plotin exige « la connaissance des détails [...] mais aussi ___ »"
+    answer: "celle de l'ensemble"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 39, chap. 1."
+  - id: "sep-lib3-l5-p8"
+    sentence: "Contre Aristote, Plotin tient que l'ignorance du ___ **excuse** autant que __celle des circonstances__."
+    answer: "bien"
+    alt: []
+  - id: "sep-lib3-l5-p9"
+    sentence: "Pour Plotin, celui qui fait une faute ne fait pas ce qu'il **veut**, __puisque tous veulent le ___.__"
+    answer: "bien"
+    alt: []
+  - id: "sep-lib3-l5-p10"
+    sentence: "Ne pas pouvoir aller vers le pire, dit Plotin, « ne signifie pas une ___ »"
+    answer: "impuissance"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 39, chap. 10."
+  - id: "sep-lib3-l5-p11"
+    sentence: "Le principe des **possibilités alternatives** est rejeté par les stoïciens et, __pour une raison tirée du **Bien**__, par ___."
+    answer: "Plotin"
+    alt: []
+  - id: "sep-lib3-l5-p12"
+    sentence: "Suivre sa nature n'est pas lui être asservi, dit Plotin : __il faudrait être ___,__ un **maître** et un esclave."
+    answer: "deux"
+    alt: []
+  - id: "sep-lib3-l5-p13"
+    sentence: "La **libre disposition de soi** se dit en grec *___*."
+    answer: "autexousion"
+    alt: []
+- id: "sep-lib3-l6"
+  title: "Plotin : la liberté est avant l'action"
+  notes: |-
+    **Celui qui sait le bien en est maître : est-il pour autant maître de ce qu'il fait ? Non, et Plotin en tire la conséquence :** {coral}**la liberté ne se trouve pas dans l'action, mais dans la volonté et la pensée qui la précèdent**{/coral}**.**
+
+    **Trois choses échappent même au sage** (traité 39, chap. 5) :
+    - la {amber}réussite{/amber} : {teal}« nous ne sommes pas maîtres du hasard »{/teal}. {yellow}Le meilleur médecin peut perdre son malade{/yellow} ;
+    - l'{amber}occasion{/amber} : {yellow}sans guerre, pas d'acte de courage{/yellow} ;
+    - la {amber}demande{/amber} : la vertu qui agit répond à un besoin qu'elle n'a pas créé.
+
+    Ce troisième point est le plus fort. Si la vertu tenait à ses actes, {coral}elle devrait souhaiter les guerres et les injustices{/coral} pour s'exercer. Or elle préfère le repos, comme Hippocrate, qui voudrait {teal}« que personne n'ait besoin de son art »{/teal}. L'acte lui est donc imposé par le dehors.
+
+    **Que reste-t-il de libre ?** Ce que le dehors n'atteint pas : {amber}l'acte intérieur{/amber}, juger, vouloir, contempler. La vertu {teal}« nous procure la liberté »{/teal} en nous délivrant de ce dont nous étions esclaves. Et Plotin conclut : {teal}« ce qui est immatériel est ce qui est libre »{/teal} (chap. 6).
+
+    | Dans l'acte vertueux | Dépend de nous ? |
+    | La raison et la volonté | oui |
+    | L'occasion | non |
+    | L'exécution et le succès | non |
+
+    **L'action n'est pas abandonnée pour autant.** Ce qui dérive de cette volonté et s'accomplit grâce à elle dépend de nous aussi, même au-dehors. Mais {coral}elle en dépend par sa source, non par son résultat{/coral}.
+
+    **{sky}Épictète{/sky} avait ouvert cette voie.** Il séparait ce qui dépend de nous de ce qui n'en dépend pas, et ne mettait du premier côté que {amber}l'usage de nos représentations{/amber}. {yellow}Mon corps, mes biens, ma réputation peuvent m'être pris ; mon jugement, non.{/yellow} L'historien {sky}Michael Frede{/sky} voit dans ce {violet}pouvoir intérieur d'assentir{/violet} la première apparition d'une {coral}« volonté libre »{/coral}.
+
+    **Le bonheur n'y perd rien.** S'il consiste dans la sagesse et la vertu, et si celles-ci sont intérieures, {coral}le sage tient en son pouvoir la seule chose qui compte{/coral}.
+
+    ! Ce n'est pas un appel à {pink}l'inaction{/pink} : le sage agit, mais {green}sa liberté ne se mesure pas à ce qu'il accomplit{/green}.
+  points:
+  - id: "sep-lib3-l6-p1"
+    sentence: "Pour Plotin, la liberté n'est pas dans l'**action**, mais dans __la ___ et la pensée qui la précèdent__."
+    answer: "volonté"
+    alt: []
+  - id: "sep-lib3-l6-p2"
+    sentence: "Plotin retire à notre pouvoir la **réussite** de l'action : « nous ne sommes pas maîtres ___ »"
+    answer: "du hasard"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 39, chap. 5."
+  - id: "sep-lib3-l6-p3"
+    sentence: "Pour montrer que l'**occasion** de l'acte courageux ne dépend pas de nous, Plotin prend l'exemple de __la ___.__"
+    answer: "guerre"
+    alt: []
+  - id: "sep-lib3-l6-p4"
+    sentence: "Si la vertu tenait à ses actes, objecte Plotin, elle devrait ___ __les guerres et les **injustices**__."
+    answer: "souhaiter"
+    alt: ["désirer"]
+  - id: "sep-lib3-l6-p5"
+    sentence: "La vertu préfère le repos, dit Plotin, comme Hippocrate, qui voudrait « que ___ »"
+    answer: "personne n'ait besoin de son art"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 39, chap. 5."
+  - id: "sep-lib3-l6-p6"
+    sentence: "Plotin conclut ainsi sa recherche de la liberté : « ___ est ce qui est libre »"
+    answer: "ce qui est immatériel"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 39, chap. 6."
+  - id: "sep-lib3-l6-p7"
+    sentence: "L'action extérieure dépend encore de nous, pour Plotin, __par sa ___,__ non par son **résultat**."
+    answer: "source"
+    alt: ["volonté"]
+  - id: "sep-lib3-l6-p8"
+    sentence: "Épictète ne fait dépendre de nous que __l'usage de nos ___.__"
+    answer: "représentations"
+    alt: []
+  - id: "sep-lib3-l6-p9"
+    sentence: "Selon Michael Frede, l'idée de **volonté libre** apparaît pour la première fois chez ___, __avec le pouvoir intérieur d'assentir__."
+    answer: "Épictète"
+    alt: []
+  - id: "sep-lib3-l6-p10"
+    sentence: "Que l'action échappe au sage ne trouble pas son ___, dit Plotin, __puisqu'il consiste dans la **sagesse** et la vertu__."
+    answer: "bonheur"
+    alt: []
+- id: "sep-lib3-l7"
+  title: "Plotin : contre le destin, responsable même de ses fautes"
+  notes: |-
+    **Le méchant agit par ignorance, donc malgré lui. Et pourtant, soutient Plotin, il en est bien l'auteur. Pour le comprendre, il faut d'abord établir que** {coral}**chaque âme est elle-même une cause**{/coral}**, et non** {pink}**un rouage du destin**{/pink}**.**
+
+    **Contre les atomes, d'abord.** Quel choc d'atomes expliquerait un raisonnement ou une décision ? {coral}Ce qui pense ne peut être l'effet de ce qui ne pense pas.{/coral}
+
+    **Contre les stoïciens, ensuite.** Un seul dieu traverse tout et meut tout ; nous en sommes des parties. Alors, dit Plotin, {teal}« nous ne sommes pas nous-mêmes{/teal}, et il n'y a {teal}aucune action qui soit nôtre »{/teal} ; {teal}« nos décisions sont les raisonnements d'un autre »{/teal} (traité 3, chap. 4). {yellow}Quand je frappe le sol du pied, ce n'est pas mon pied qui agit, c'est moi{/yellow} : de même, le dieu agirait, et moi non. Il serait donc aussi {pink}l'auteur du mal{/pink}. Un stoïcien répondrait que {amber}les deux agissent à la fois{/amber}. Pour Plotin, il faut choisir : si nos élans suivent de causes antérieures, {teal}« notre libre arbitre ne sera qu'un vain nom »{/teal} (chap. 7).
+
+    **Sa solution : l'âme est un principe.** Elle est {teal}« une cause qui est elle-même{/teal} à {teal}l'origine de sa propre activité »{/teal} (chap. 8). Elle n'est pas toujours maîtresse pour autant. Quand elle suit la droite raison, elle agit ; quand les passions l'entraînent, elle {teal}« pâtit »{/teal} plutôt, et {coral}rentre sous le destin{/coral} (chap. 9-10).
+
+    **La faute est donc involontaire, sans cesser d'être nôtre.** Que l'homme se trompe malgré lui {teal}« n'annule pas le fait{/teal} que {teal}les hommes sont des êtres qui agissent par eux-mêmes »{/teal} (traité 47, chap. 10). Il ne pourrait pas même fauter s'il n'agissait pas.
+
+    **Comment alors le punir ?** À vrai dire, les peines sont ici des {violet}conséquences{/violet} :
+
+    | Conséquence de la faute | En quoi elle consiste |
+    | Dès cette vie | devenir mauvais, être loup parmi les hommes |
+    | Dans une autre vie | renaître selon ce qu'on a cultivé en soi |
+
+    {sky}Platon{/sky} avait raconté que les âmes choisissent leur vie avant de naître : {teal}« La responsabilité appartient{/teal} à {teal}celui qui choisit »{/teal} (*République*, X, 617e). Pris à la lettre, le mythe déciderait tout {pink}avant la naissance{/pink}. Plotin y lit une image : ce choix {teal}« désigne, à mots couverts »{/teal} {green}l'orientation de l'âme{/green} (traité 15, chap. 5). Le corps reçu rend le bien plus ou moins facile ; {coral}il ne décide pas de ce que l'âme fera{/coral}.
+
+    ! Involontaire ne veut pas dire {pink}« causé par un autre »{/pink} : la faute est {green}à nous comme agents{/green}, sans être {green}ce que nous voulions{/green}.
+  points:
+  - id: "sep-lib3-l7-p1"
+    sentence: "Contre le destin stoïcien, Plotin soutient que __chaque ___ **individuelle** est elle-même une cause__."
+    answer: "âme"
+    alt: []
+  - id: "sep-lib3-l7-p2"
+    sentence: "Aux partisans des **atomes**, Plotin objecte que __leurs ___ n'expliquent aucun raisonnement__."
+    answer: "chocs"
+    alt: []
+  - id: "sep-lib3-l7-p3"
+    sentence: "Si tout est mû par une seule âme, dit Plotin, « ___, et il n'y a aucune action qui soit nôtre »"
+    answer: "nous ne sommes pas nous-mêmes"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 3, chap. 4."
+  - id: "sep-lib3-l7-p4"
+    sentence: "Si tout est mû par une seule âme, dit Plotin, « nous ne sommes pas nous-mêmes, et il n'y a ___ »"
+    answer: "aucune action qui soit nôtre"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 3, chap. 4."
+  - id: "sep-lib3-l7-p5"
+    sentence: "Si tout est mû par une seule âme, dit Plotin, « ___ »"
+    answer: "nous ne sommes pas nous-mêmes, et il n'y a aucune action qui soit nôtre"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 3, chap. 4."
+  - id: "sep-lib3-l7-p6"
+    sentence: "« nous ne sommes pas nous-mêmes, et il n'y a aucune action qui soit nôtre » (Plotin, traité 3, ___)"
+    answer: "chap. 4"
+    alt: []
+    citation: true
+  - id: "sep-lib3-l7-p7"
+    sentence: "Contre le dieu stoïcien, Plotin écrit qu'alors « nos décisions sont ___ »"
+    answer: "les raisonnements d'un autre"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 3, chap. 4."
+  - id: "sep-lib3-l7-p8"
+    sentence: "Si le dieu stoïcien fait tout en nous, il est aussi, objecte Plotin, __l'auteur du ___.__"
+    answer: "mal"
+    alt: []
+  - id: "sep-lib3-l7-p9"
+    sentence: "Si nos tendances suivent de causes antécédentes, dit Plotin, « notre libre arbitre ne sera qu'___ »"
+    answer: "un vain nom"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 3, chap. 7."
+  - id: "sep-lib3-l7-p10"
+    sentence: "Plotin définit l'**âme** comme « une cause qui est elle-même à l'origine de ___ »"
+    answer: "sa propre activité"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 3, chap. 8."
+  - id: "sep-lib3-l7-p11"
+    sentence: "Selon Plotin, l'âme __entraînée par ses **passions**__ n'agit pas, elle ___."
+    answer: "pâtit"
+    alt: ["subit"]
+  - id: "sep-lib3-l7-p12"
+    sentence: "La faute est involontaire, mais cela, dit Plotin, « n'annule pas le fait que les hommes sont des êtres qui ___ »"
+    answer: "agissent par eux-mêmes"
+    alt: []
+    citation: true
+    explanation: "Plotin, traité 47, chap. 10."
+  - id: "sep-lib3-l7-p13"
+    sentence: "Pour Plotin, la première peine du méchant est __de ___ **mauvais**__."
+    answer: "devenir"
+    alt: []
+  - id: "sep-lib3-l7-p14"
+    sentence: "Dans le mythe d'Er, Platon fait dire que « la responsabilité appartient à ___ »"
+    answer: "celui qui choisit"
+    alt: []
+    citation: true
+    explanation: "Platon, *République*, X, 617e."
+  - id: "sep-lib3-l7-p15"
+    sentence: "Pour Plotin, le ___ reçu à la naissance __facilite ou gêne le **bien**__, mais ne décide pas de ce que fera l'âme."
+    answer: "corps"
+    alt: []
+  - id: "sep-lib3-l7-p16"
+    sentence: "Le choix d'une vie avant la naissance est, pour Plotin, l'image de __l'___ de l'âme__."
+    answer: "orientation"
+    alt: ["disposition"]

@@ -1,0 +1,451 @@
+# Cours tiré de l'article « Ancient Theories of Freedom and Determinism » de la
+# Stanford Encyclopedia of Philosophy (Tim O'Keefe ; 30 octobre 2020, révisé le
+# 19 novembre 2024). Introduction et section 1 (fatalisme, bivalence, déterminisme).
+#
+# Citations, jamais retraduites de l'anglais de l'article : Aristote, De
+# l'interprétation, 9, trad. Dalimier (GF, reprise dans les Œuvres complètes,
+# Flammarion) ; Cicéron, Du destin (sous la dir. de Nisard, 1841) ; Épicure, Lettre à
+# Ménécée, trad. Hamelin (1910) : la GF de Morel n'est pas dans les fichiers de
+# l'utilisateur. L'image du chien et de la charrette (Hippolyte) : paraphrase.
+#
+# Au-delà de l'article : la distinction de la nécessité du tout et de celle de chaque
+# membre (19a27-32), que l'article ne fait que mentionner.
+# Renvoyé au cours sur le stoïcisme : l'argument dominateur, l'argument paresseux en
+# détail, le cylindre.
+
+id: "sep-lib1"
+title: "L'avenir est-il déjà fixé ?"
+subtitle: "L'argument fataliste et ses quatre réponses : Aristote, Épicure, Carnéade, les stoïciens"
+icon: "compass"
+color: "coral"
+group: "La liberté chez les Anciens"
+lessons:
+- id: "sep-lib1-l1"
+  title: "L'argument fataliste"
+  notes: |-
+    **Avant de se demander si la volonté est libre, les Anciens se demandent si** {amber}**agir sert à quelque chose**{/amber}**. Un argument de pure logique, l'**{violet}**argument fataliste**{/violet}**, conclut que non :** {coral}**si l'avenir est vrai d'avance, il est inévitable**{/coral}**.**
+
+    **Il faut d'abord séparer deux questions**, que nous mêlons sous le nom de « libre arbitre » :
+    - celle de l'{violet}action efficace{/violet} : {amber}mes délibérations changent-elles ce qui arrive ?{/amber}
+    - celle de la {violet}responsabilité morale{/violet} : {amber}mérite-t-on d'être loué ou blâmé pour ce qu'on fait ?{/amber}
+
+    L'argument fataliste menace la première. Aucune expression ancienne ne correspond exactement à « libre arbitre » : les Grecs parlent de {coral}ce qui « dépend de nous »{/coral} ({blue}*eph' hêmin*{/blue}).
+
+    **Le point de départ paraît innocent.** C'est le {violet}principe de bivalence{/violet} : {amber}tout énoncé est ou vrai ou faux{/amber}. S'il vaut pour tout énoncé, il vaut aussi pour ceux qui portent sur l'avenir. {yellow}De « tu guériras » et « tu ne guériras pas », l'un est donc déjà vrai{/yellow}, et l'était il y a mille ans.
+
+    **De là, trois pas mènent au fatalisme :**
+
+    | Étape | Ce qu'elle affirme |
+    | Vérité | l'un des deux énoncés est vrai de toute éternité |
+    | Nécessité | ce qui est vrai de toute éternité ne peut pas ne pas arriver |
+    | Vanité | il est inutile de délibérer sur ce qui ne peut être changé |
+
+    **Le pas décisif est le deuxième.** Pourquoi le vrai serait-il nécessaire ? Parce que {coral}le passé ne se change plus{/coral}. Or « il était vrai hier que tu guérirais » est un fait passé : je n'y peux plus rien, ni, semble-t-il, à ce qu'il annonce. « Nécessaire » ne veut pas dire ici « démontrable », ni « produit par une cause », mais {amber}inévitable, hors de notre pouvoir{/amber}.
+
+    **Deux déterminismes sont donc à distinguer.** Le {violet}déterminisme logique{/violet} part de {amber}la vérité des énoncés{/amber} ; le {violet}déterminisme causal{/violet}, de {amber}l'enchaînement des causes{/amber}. L'argument ne parle d'aucune cause. Toute la discussion ancienne demandera {coral}si le premier entraîne le second{/coral}.
+
+    ! Le fatalisme n'est pas le déterminisme. Le {pink}fataliste{/pink} dit que nos actes ne changent rien ; un {green}déterministe{/green} peut soutenir qu'ils ont des causes et qu'ils changent tout.
+  points:
+  - id: "sep-lib1-l1-p1"
+    sentence: "__Si l'avenir est vrai d'avance__, conclut l'argument **fataliste**, il est ___."
+    answer: "inévitable"
+    alt: ["nécessaire"]
+  - id: "sep-lib1-l1-p2"
+    sentence: "L'argument fataliste menace d'abord, non la responsabilité morale, mais ___ de l'action : __pourquoi **délibérer** si rien ne peut être changé ?__"
+    answer: "l'efficacité"
+    alt: []
+  - id: "sep-lib1-l1-p3"
+    sentence: "Là où nous disons « libre arbitre », les Grecs parlent de ce qui « **dépend de nous** », en grec *___*."
+    answer: "eph' hêmin"
+    alt: ["eph hemin", "eph' hemin"]
+  - id: "sep-lib1-l1-p4"
+    sentence: "« **Tout énoncé est ou vrai ou faux** » : __c'est le principe de ___.__"
+    answer: "bivalence"
+    alt: []
+  - id: "sep-lib1-l1-p5"
+    sentence: "L'argument fataliste applique le **principe de bivalence** __aux énoncés qui portent sur ___.__"
+    answer: "l'avenir"
+    alt: ["le futur"]
+  - id: "sep-lib1-l1-p6"
+    sentence: "Dans l'argument fataliste, on passe du **vrai** au **nécessaire** __parce qu'on ne peut plus changer le ___.__"
+    answer: "passé"
+    alt: []
+  - id: "sep-lib1-l1-p7"
+    sentence: "Dans l'argument fataliste, « **nécessaire** » ne veut pas dire « produit par une cause », mais __hors de notre ___.__"
+    answer: "pouvoir"
+    alt: []
+  - id: "sep-lib1-l1-p8"
+    sentence: "Le déterminisme qui part de __la **vérité** des énoncés__ sur l'avenir est dit ___."
+    answer: "logique"
+    alt: []
+  - id: "sep-lib1-l1-p9"
+    sentence: "Le déterminisme qui part de __l'enchaînement des **événements** qui se produisent les uns les autres__ est dit ___."
+    answer: "causal"
+    alt: []
+  - id: "sep-lib1-l1-p10"
+    sentence: "Soutenir que __nos actes **ne changent rien** à ce qui arrive__, c'est être ___, ce qu'un déterministe n'est pas forcément."
+    answer: "fataliste"
+    alt: []
+- id: "sep-lib1-l2"
+  title: "Aristote : la bataille navale de demain"
+  notes: |-
+    **Aristote prend l'argument au sérieux, puis le retourne :** {amber}**il est évident que délibérer n'est pas vain**{/amber}**, donc** {coral}**l'une des prémisses est fausse**{/coral}**. Celle qu'il rejette, selon la lecture la plus répandue, est** {violet}**l'universalité de la bivalence**{/violet}**.**
+
+    **Il commence par montrer ce que coûte la conclusion.** Si tout ce qui sera est nécessaire, il n'y a plus ni hasard ni choix. Alors {teal}« on n'aurait pas besoin de délibérer{/teal} ni de {teal}se donner du mal »{/teal} (*De l'interprétation*, 9, 18b31-32). Peu importe que quelqu'un ait réellement prédit l'événement {yellow}dix mille ans à l'avance{/yellow} : il suffit que l'énoncé ait été vrai.
+
+    **Or la conclusion contredit ce que nous voyons.** Nous délibérons, nous agissons, et des choses arrivent qui ne seraient pas arrivées sans cela : {teal}« il y a un principe des choses futures{/teal} dans {teal}notre délibération et notre action »{/teal} (19a7-9). Et il en va de même hors de nous. {yellow}Ce manteau s'usera sans avoir jamais été coupé ; il pouvait pourtant l'être.{/yellow} Il existe donc du {violet}contingent{/violet} : {amber}ce qui peut être et ne pas être{/amber}.
+
+    **Où est l'erreur ?** Aristote distingue ce qui est nécessaire du *tout* et ce qui l'est de *chaque partie*. {teal}« Nécessairement demain{/teal} il {teal}y aura ou il n'y aura pas une bataille navale »{/teal} (19a30-31) : l'alternative est nécessaire. Mais aucun de ses deux membres, pris à part, ne l'est.
+
+    | Énoncé | Statut |
+    | Il y aura ou il n'y aura pas bataille | nécessairement vrai |
+    | Il y aura bataille | ni nécessaire, ni déjà vrai |
+    | Il n'y aura pas bataille | ni nécessaire, ni déjà vrai |
+
+    **D'où la réponse attribuée à Aristote.** De l'un des deux membres, il écrit que, même plus probable, {teal}« il n'est pas déjà vrai ou faux »{/teal} (19a39). {coral}La bivalence vaut pour le passé et le présent, non pour les futurs contingents.{/coral} Une fois la bataille livrée, l'énoncé devient vrai, et nécessaire : {coral}« nécessaire » s'entend alors de ce qui ne peut plus être changé{/coral}.
+
+    ? Tiers exclu : la loi selon laquelle « p ou non-p » est toujours vrai. Aristote la garde, alors qu'il limite la bivalence.
+
+    ! Ne pas dire qu'{pink}Aristote abandonne le tiers exclu{/pink}. Il nie que {green}l'un des deux membres soit déjà vrai{/green}, non que l'alternative le soit. Le texte est très serré, et cette lecture reste discutée.
+  points:
+  - id: "sep-lib1-l2-p1"
+    sentence: "Selon la lecture la plus répandue, Aristote répond à l'argument fataliste que __la **bivalence** ne vaut pas pour les futurs ___.__"
+    answer: "contingents"
+    alt: []
+  - id: "sep-lib1-l2-p2"
+    sentence: "Si tout arrivait par nécessité, écrit Aristote, « on n'aurait pas besoin de ___ ni de se donner du mal »"
+    answer: "délibérer"
+    alt: []
+    citation: true
+    explanation: "Aristote, *De l'interprétation*, 9, 18b31-32."
+  - id: "sep-lib1-l2-p3"
+    sentence: "Si tout arrivait par nécessité, écrit Aristote, « on n'aurait pas besoin de délibérer ni de ___ »"
+    answer: "se donner du mal"
+    alt: []
+    citation: true
+    explanation: "Aristote, *De l'interprétation*, 9, 18b31-32."
+  - id: "sep-lib1-l2-p4"
+    sentence: "Si tout arrivait par nécessité, écrit Aristote, « ___ »"
+    answer: "on n'aurait pas besoin de délibérer ni de se donner du mal"
+    alt: []
+    citation: true
+    explanation: "Aristote, *De l'interprétation*, 9, 18b31-32."
+  - id: "sep-lib1-l2-p5"
+    sentence: "Contre le fatalisme, Aristote en appelle à l'expérience : « il y a ___ dans notre délibération et notre action »"
+    answer: "un principe des choses futures"
+    alt: []
+    citation: true
+    explanation: "Aristote, *De l'interprétation*, 9, 19a7-9."
+  - id: "sep-lib1-l2-p6"
+    sentence: "Contre le fatalisme, Aristote en appelle à l'expérience : « il y a un principe des choses futures dans ___ »"
+    answer: "notre délibération et notre action"
+    alt: []
+    citation: true
+    explanation: "Aristote, *De l'interprétation*, 9, 19a7-9."
+  - id: "sep-lib1-l2-p7"
+    sentence: "Contre le fatalisme, Aristote en appelle à l'expérience : « ___ »"
+    answer: "il y a un principe des choses futures dans notre délibération et notre action"
+    alt: []
+    citation: true
+    explanation: "Aristote, *De l'interprétation*, 9, 19a7-9."
+  - id: "sep-lib1-l2-p8"
+    sentence: "__Ce qui **peut être et ne pas être**__, comme pour un manteau d'être coupé, est dit ___."
+    answer: "contingent"
+    alt: []
+  - id: "sep-lib1-l2-p9"
+    sentence: "L'exemple d'Aristote pour une chose qui pouvait arriver et n'arrivera pas est celui du ___, __qui s'usera sans avoir été **coupé**__."
+    answer: "manteau"
+    alt: []
+  - id: "sep-lib1-l2-p10"
+    sentence: "« ___ demain il y aura ou il n'y aura pas une bataille navale »"
+    answer: "Nécessairement"
+    alt: []
+    citation: true
+    explanation: "Aristote, *De l'interprétation*, 9, 19a30-31."
+  - id: "sep-lib1-l2-p11"
+    sentence: "L'exemple d'Aristote sur les futurs contingents : « nécessairement demain il y aura ou il n'y aura pas ___ »"
+    answer: "une bataille navale"
+    alt: []
+    citation: true
+    explanation: "Aristote, *De l'interprétation*, 9, 19a30-31."
+  - id: "sep-lib1-l2-p12"
+    sentence: "L'exemple d'Aristote sur les **futurs contingents** : « ___ »"
+    answer: "Nécessairement demain il y aura ou il n'y aura pas une bataille navale"
+    alt: []
+    citation: true
+    explanation: "Aristote, *De l'interprétation*, 9, 19a30-31."
+  - id: "sep-lib1-l2-p13"
+    sentence: "« Il y aura ou il n'y aura pas bataille » : pour Aristote, __ce qui est **nécessaire**__, c'est ___, et non l'un de ses deux membres."
+    answer: "l'alternative"
+    alt: ["le tout", "la disjonction"]
+  - id: "sep-lib1-l2-p14"
+    sentence: "De l'énoncé « demain il y aura une bataille navale », Aristote dit : « il n'est pas ___ »"
+    answer: "déjà vrai ou faux"
+    alt: []
+    citation: true
+    explanation: "Aristote, *De l'interprétation*, 9, 19a39."
+  - id: "sep-lib1-l2-p15"
+    sentence: "« p ou non-p » est toujours vrai : __cette loi, qu'Aristote conserve en limitant la **bivalence**__, est celle du ___."
+    answer: "tiers exclu"
+    alt: []
+  - id: "sep-lib1-l2-p16"
+    sentence: "La discussion de la bataille navale se trouve au chapitre 9 du traité d'Aristote intitulé ___."
+    answer: "*De l'interprétation*"
+    alt: ["De l'interprétation", "De interpretatione", "Peri hermeneias"]
+- id: "sep-lib1-l3"
+  title: "Épicure : ni vrai, ni causé d'avance"
+  notes: |-
+    **Épicure accepte, comme Aristote, que** {pink}**vrai d'avance veuille dire inévitable**{/pink}**. Mais il ajoute une question nouvelle, celle des causes : pour lui,** {coral}**un énoncé n'est vrai d'avance que si ses causes existent déjà**{/coral}**. Il lui faut donc briser** {amber}**et la bivalence, et la chaîne des causes**{/amber}**.**
+
+    **Son point de départ est moral.** Le sage distingue ce qui arrive par nécessité, par hasard, et par nous. Seul le troisième compte : notre pouvoir propre {teal}« est proprement ce à quoi s'adressent{/teal} le {teal}blâme et son contraire »{/teal} (*Lettre à Ménécée*, 133). Nier ce pouvoir serait pire que croire aux fables. {teal}« Mieux vaudrait s'incliner{/teal} devant toutes les {teal}opinions mythiques sur les dieux{/teal} que de se faire {teal}les esclaves de la fatalité des physiciens »{/teal} (134) : {coral}des dieux se laissent fléchir, la nécessité jamais{/coral}.
+
+    **Les « physiciens » visés sont ses propres prédécesseurs.** Pour {sky}Démocrite{/sky}, tout se réduit à {amber}des atomes dans le vide{/amber}, mus par leur poids et leurs chocs. Épicure garde ce monde. Mais si chaque mouvement suit du précédent, {pink}mes décisions étaient fixées avant ma naissance{/pink}.
+
+    **Vérité et causes vont ensemble.** Qu'est-ce qui rendrait vrai aujourd'hui « tu guériras demain » ? La guérison n'existe pas encore. {coral}Seul le pourrait un état présent du monde qui suffise à la produire.{/coral} Épicure et les stoïciens s'accordent là-dessus :
+
+    | Si… | alors… |
+    | tout énoncé sur l'avenir est vrai ou faux | tout a des causes suffisantes |
+    | un mouvement est sans cause | certains énoncés ne sont ni vrais ni faux |
+
+    **Épicure entre donc par la seconde ligne.** Il admet un troisième mouvement des atomes : outre la chute et le choc, une {violet}déclinaison{/violet} (*clinamen*) {amber}minuscule, sans cause, sans lieu ni moment fixes{/amber}. L'avenir redevient ouvert, et {coral}les énoncés sur les futurs contingents ne sont ni vrais ni faux{/coral}.
+
+    **Il va plus loin qu'Aristote : il rejette aussi le {violet}tiers exclu{/violet}.** Si « p ou non-p » était vrai, pense-t-il, {amber}l'un des deux devrait l'être{/amber}, et serait alors nécessaire. {sky}Cicéron{/sky} juge la position absurde : {teal}« déclarer qu'une proposition n'est ni vraie ni fausse{/teal}, c'est {teal}avouer qu'elle n'est pas vraie, partant qu'elle est fausse »{/teal} (*Du destin*, XVI, 38).
+
+    ! La déclinaison n'est pas {pink}une volonté des atomes{/pink} : c'est un écart {green}fortuit{/green}, qui ne vise rien.
+  points:
+  - id: "sep-lib1-l3-p1"
+    sentence: "Pour Épicure, comme pour les stoïciens, un énoncé sur l'avenir n'est **vrai d'avance** que __si ses ___ existent déjà__."
+    answer: "causes"
+    alt: []
+  - id: "sep-lib1-l3-p2"
+    sentence: "Pour garder l'avenir ouvert, Épicure rejette à la fois la **bivalence** et __le déterminisme ___.__"
+    answer: "causal"
+    alt: []
+  - id: "sep-lib1-l3-p3"
+    sentence: "Pour Épicure, ce qui dépend de nous « est proprement ce à quoi s'adressent ___ »"
+    answer: "le blâme et son contraire"
+    alt: []
+    citation: true
+    explanation: "Épicure, *Lettre à Ménécée*, 133."
+  - id: "sep-lib1-l3-p4"
+    sentence: "Pour Épicure, « mieux vaudrait s'incliner devant toutes ___ que de se faire les esclaves de la fatalité des physiciens »"
+    answer: "les opinions mythiques sur les dieux"
+    alt: []
+    citation: true
+    explanation: "Épicure, *Lettre à Ménécée*, 134."
+  - id: "sep-lib1-l3-p5"
+    sentence: "Pour Épicure, « mieux vaudrait s'incliner devant toutes les opinions mythiques sur les dieux que de se faire ___ »"
+    answer: "les esclaves de la fatalité des physiciens"
+    alt: []
+    citation: true
+    explanation: "Épicure, *Lettre à Ménécée*, 134."
+  - id: "sep-lib1-l3-p6"
+    sentence: "Pour Épicure, « ___ »"
+    answer: "mieux vaudrait s'incliner devant toutes les opinions mythiques sur les dieux que de se faire les esclaves de la fatalité des physiciens"
+    alt: []
+    citation: true
+    explanation: "Épicure, *Lettre à Ménécée*, 134."
+  - id: "sep-lib1-l3-p7"
+    sentence: "Épicure préfère encore les fables sur les dieux à la fatalité, parce qu'__on peut **fléchir** les dieux, mais non la ___.__"
+    answer: "nécessité"
+    alt: ["fatalité"]
+  - id: "sep-lib1-l3-p8"
+    sentence: "La « fatalité des physiciens » que combat Épicure est celle de l'atomiste ___, __dont il reprend pourtant la **physique**__."
+    answer: "Démocrite"
+    alt: []
+  - id: "sep-lib1-l3-p9"
+    sentence: "À la **chute** et au **choc** des atomes, Épicure ajoute __un troisième mouvement__, la ___."
+    answer: "déclinaison"
+    alt: ["clinamen", "déviation"]
+  - id: "sep-lib1-l3-p10"
+    sentence: "La **déclinaison** des atomes se dit en latin *___*."
+    answer: "clinamen"
+    alt: []
+  - id: "sep-lib1-l3-p11"
+    sentence: "Un écart des atomes sans lieu, sans moment fixes, et surtout __sans ___ :__ c'est la **déclinaison** d'Épicure."
+    answer: "cause"
+    alt: []
+  - id: "sep-lib1-l3-p12"
+    sentence: "À la différence d'Aristote, Épicure rejette, outre la bivalence, __la loi du ___,__ parce que, si **« p ou non-p »** est vrai, l'un des deux doit l'être."
+    answer: "tiers exclu"
+    alt: []
+  - id: "sep-lib1-l3-p13"
+    sentence: "Contre Épicure, Cicéron objecte que « déclarer qu'une proposition n'est ni vraie ni fausse, c'est avouer ___ »"
+    answer: "qu'elle n'est pas vraie, partant qu'elle est fausse"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XVI, 38."
+- id: "sep-lib1-l4"
+  title: "Carnéade : vrai d'avance, mais non causé"
+  notes: |-
+    **Faut-il vraiment payer la liberté d'un atome qui dévie ? Non, répond l'académicien** {sky}**Carnéade**{/sky}**.** {coral}**Qu'une chose soit vraie d'avance n'oblige rien à la produire**{/coral} **: on peut garder** {green}**la bivalence**{/green} **et rejeter** {pink}**l'enchaînement universel des causes**{/pink}**.**
+
+    **Il sépare ce que tous confondaient.** Demandons ce qui rend vrai « tu guériras » : c'est {amber}ta guérison{/amber}, quand elle aura lieu. Demandons ce qui cause ta guérison : c'est {amber}le médecin, et ta décision de l'appeler{/amber}. {coral}La vérité de l'énoncé dépend de l'événement ; elle ne le produit pas.{/coral}
+
+    **La symétrie avec le passé le fait voir.** {yellow}« Scipion a pris Numance » est vrai aujourd'hui.{/yellow} Est-ce à cause des traces que l'événement a laissées ? Non : ce serait vrai même si tout était effacé. C'est vrai {amber}parce que cela a eu lieu{/amber}. De même, {teal}« nous appelons vrai l'événement futur{/teal} qui {teal}sera réel dans l'un des moments de l'avenir »{/teal} (Cicéron, *Du destin*, XII, 27). Le vrai futur n'a pas plus besoin de {amber}causes présentes{/amber} que le vrai passé n'a besoin d'{amber}effets présents{/amber}.
+
+    **D'où vient alors l'action ?** Non du hasard, mais de l'âme. Elle a un {violet}mouvement volontaire{/violet}, dont {teal}« la nature{/teal} [...] {teal}implique qu'il soit en notre puissance et dépende de nous »{/teal} (XI, 25). Dire qu'on veut « sans cause », c'est comme dire {yellow}qu'un vase est vide{/yellow} : il ne contient ni eau ni vin, mais il contient de l'air. De même, la volonté est {amber}sans cause extérieure et antérieure{/amber}, {coral}non sans cause du tout{/coral} : sa cause est sa propre nature.
+
+    **Carnéade retourne alors l'argument contre les stoïciens.** Ce n'est pas la vérité qui menace la liberté, ce sont les causes. {coral}Si tout découle de causes antérieures, tout est nécessaire, et rien n'est en notre pouvoir ; or quelque chose l'est ; donc tout n'arrive pas par le destin{/coral} (XIV, 31).
+
+    **Conséquence : même un dieu ne peut tout prévoir.** On ne connaît l'avenir que par ses causes présentes. Or le meurtre de Laïus n'en avait pas. {yellow}Il a toujours été vrai qu'Œdipe tuerait son père ;{/yellow} {coral}Apollon ne pouvait pourtant pas le savoir{/coral} (XIV, 33).
+
+    ! Pour Carnéade, être {green}certain{/green} n'est pas être {pink}nécessaire{/pink} : l'avenir est aussi vrai que le passé, sans être pour cela fixé par des causes.
+  points:
+  - id: "sep-lib1-l4-p1"
+    sentence: "À l'argument fataliste, Carnéade répond qu'__être **vrai** d'avance n'est pas être ___ d'avance__."
+    answer: "causé"
+    alt: ["nécessaire"]
+  - id: "sep-lib1-l4-p2"
+    sentence: "Contre Épicure, Carnéade conserve la ___ : __tout énoncé sur l'avenir est **vrai ou faux**__."
+    answer: "bivalence"
+    alt: []
+  - id: "sep-lib1-l4-p3"
+    sentence: "Pour Carnéade, « tu guériras » est rendu vrai par ta guérison, mais __ta guérison a pour ___ le **médecin** et ta décision de l'appeler__."
+    answer: "cause"
+    alt: []
+  - id: "sep-lib1-l4-p4"
+    sentence: "« Scipion a pris Numance » est vrai sans dépendre de ses traces : Carnéade raisonne sur l'avenir __par **symétrie** avec le ___.__"
+    answer: "passé"
+    alt: []
+  - id: "sep-lib1-l4-p5"
+    sentence: "Carnéade définit ainsi le **vrai futur** : « nous appelons vrai l'événement futur qui ___ dans l'un des moments de l'avenir »"
+    answer: "sera réel"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XII, 27."
+  - id: "sep-lib1-l4-p6"
+    sentence: "Carnéade définit ainsi le **vrai futur** : « nous appelons vrai l'événement futur qui sera réel ___ »"
+    answer: "dans l'un des moments de l'avenir"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XII, 27."
+  - id: "sep-lib1-l4-p7"
+    sentence: "Carnéade définit ainsi le **vrai futur** : « ___ »"
+    answer: "nous appelons vrai l'événement futur qui sera réel dans l'un des moments de l'avenir"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XII, 27."
+  - id: "sep-lib1-l4-p8"
+    sentence: "« nous appelons vrai l'événement futur qui sera réel dans l'un des moments de l'avenir » (Cicéron, *Du destin*, ___)"
+    answer: "XII, 27"
+    alt: ["XII 27"]
+    citation: true
+  - id: "sep-lib1-l4-p9"
+    sentence: "Au lieu de la déclinaison des atomes, Carnéade pose dans l'âme un mouvement ___."
+    answer: "volontaire"
+    alt: []
+  - id: "sep-lib1-l4-p10"
+    sentence: "La nature du **mouvement volontaire**, dit Carnéade, implique « qu'il soit ___ et dépende de nous »"
+    answer: "en notre puissance"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XI, 25."
+  - id: "sep-lib1-l4-p11"
+    sentence: "La nature du **mouvement volontaire**, dit Carnéade, implique « qu'il soit en notre puissance et ___ »"
+    answer: "dépende de nous"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XI, 25."
+  - id: "sep-lib1-l4-p12"
+    sentence: "La nature du **mouvement volontaire**, dit Carnéade, implique « ___ »"
+    answer: "qu'il soit en notre puissance et dépende de nous"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XI, 25."
+  - id: "sep-lib1-l4-p13"
+    sentence: "« qu'il soit en notre puissance et dépende de nous » (Cicéron, *Du destin*, ___)"
+    answer: "XI, 25"
+    alt: ["XI 25"]
+    citation: true
+  - id: "sep-lib1-l4-p14"
+    sentence: "Un vase « vide » contient de l'air : de même, chez Carnéade, __vouloir « sans cause »__ veut dire sans cause ___, **non sans aucune cause**."
+    answer: "extérieure"
+    alt: ["externe", "extérieure et antérieure", "antérieure"]
+  - id: "sep-lib1-l4-p15"
+    sentence: "Selon Carnéade, ce qui ruinerait notre pouvoir n'est pas la **vérité** des énoncés, mais __l'enchaînement universel des ___.__"
+    answer: "causes"
+    alt: []
+  - id: "sep-lib1-l4-p16"
+    sentence: "Selon Carnéade, __Apollon lui-même ne pouvait prévoir__ le parricide d'___, faute de **causes** où le lire."
+    answer: "Œdipe"
+    alt: []
+  - id: "sep-lib1-l4-p17"
+    sentence: "Que l'avenir soit aussi **vrai** que le passé, sans être fixé par des causes, est la thèse de l'académicien ___, __contre Épicure et contre les **stoïciens**__."
+    answer: "Carnéade"
+    alt: []
+- id: "sep-lib1-l5"
+  title: "Les stoïciens : le destin passe par nos actes"
+  notes: |-
+    **Les stoïciens tiennent à la fois** {amber}**la bivalence**{/amber} **et** {amber}**le déterminisme causal**{/amber}**, c'est-à-dire tout ce que leurs adversaires craignent. Ils soutiennent pourtant que l'action reste efficace, car** {coral}**être causé n'est pas être inévitable quoi qu'on fasse**{/coral}**.**
+
+    **Le destin n'est pas une force qui s'ajoute aux causes : il est leur enchaînement.** Un dieu sage et bon organise le monde du dedans. Son moyen n'est pas le miracle, mais {amber}l'ordre des causes{/amber}. S'il veut ma guérison, il ne l'impose pas du dehors : il a disposé le monde de façon que {coral}les causes qui me guérissent se produisent{/coral}, ma décision comprise.
+
+    **La réponse tient dans la distinction de Chrysippe** (Cicéron, *Du destin*, XIII, 30) :
+
+    | Événement | Exemple | Mes actes y changent-ils quelque chose ? |
+    | Simple | un mortel mourra | non |
+    | Lié | un malade guérit | oui, il n'arrive que par eux |
+
+    {yellow}Milon luttera à Olympie{/yellow} : cela ne veut pas dire {teal}« soit que Milon ait un adversaire, soit qu'il n'en ait point »{/teal}. L'adversaire est compris dans la lutte. De tels événements sont {violet}confatals{/violet} : {coral}le destin fixe ensemble la fin et le moyen{/coral}.
+
+    **Délibérer garde donc son sens.** {yellow}Je reçois une offre d'emploi, je la pèse, je l'accepte.{/yellow} Mon acceptation était déterminée ; mais elle l'était {amber}à travers ma délibération{/amber}, et sans celle-ci je n'aurais pas accepté. {coral}Pour qu'elle serve, il suffit qu'elle soit cause ; il n'est pas besoin que je puisse choisir le contraire.{/coral} C'est ce que Carnéade refuse.
+
+    **Reste une image embarrassante.** {yellow}Un chien est attaché à une charrette : s'il veut suivre, il suit ; s'il ne veut pas, il est traîné.{/yellow} À la lettre, elle dirait que {pink}l'issue est la même quoi que nous décidions{/pink}, ce que Chrysippe nie. Il faut sans doute l'entendre autrement : {green}nul ne sort du plan divin, pas même celui qui se révolte{/green}. Sa révolte aussi était prévue ; il n'y gagne que {amber}son propre malheur{/amber}. Le sage, lui, veut ce qui arrive.
+
+    **Les quatre réponses se rangent selon ce qu'elles gardent :**
+
+    | Philosophe | Bivalence | Déterminisme causal |
+    | Aristote | limitée | question non posée |
+    | Épicure | rejetée | rejeté |
+    | Carnéade | admise | rejeté |
+    | Chrysippe | admise | admis |
+
+    ! Les stoïciens ne disent pas que {pink}l'avenir est ouvert{/pink} : ils disent que {green}nos actes sont parmi les causes qui le font{/green}.
+  points:
+  - id: "sep-lib1-l5-p1"
+    sentence: "Pour les stoïciens, l'action reste efficace parce qu'être **causé** n'est pas être ___ __quoi qu'on fasse__."
+    answer: "inévitable"
+    alt: []
+  - id: "sep-lib1-l5-p2"
+    sentence: "De nos quatre philosophes, le seul à admettre __**et** la bivalence **et** le déterminisme causal__ est ___."
+    answer: "Chrysippe"
+    alt: []
+  - id: "sep-lib1-l5-p3"
+    sentence: "Pour les stoïciens, le **destin** n'est pas une force ajoutée aux causes : __il est leur ___.__"
+    answer: "enchaînement"
+    alt: ["ordre"]
+  - id: "sep-lib1-l5-p4"
+    sentence: "Qu'un mortel meure, quoi qu'il fasse, est pour Chrysippe un événement ___, __à la différence des événements **liés**__."
+    answer: "simple"
+    alt: []
+  - id: "sep-lib1-l5-p5"
+    sentence: "On ne peut dire que Milon luttera à Olympie, note Chrysippe, « soit que Milon ait ___, soit qu'il n'en ait point »"
+    answer: "un adversaire"
+    alt: []
+    citation: true
+    explanation: "Cicéron, *Du destin*, XIII, 30."
+  - id: "sep-lib1-l5-p6"
+    sentence: "« Confatal » veut dire que __le destin fixe ensemble la **fin** et le ___.__"
+    answer: "moyen"
+    alt: []
+  - id: "sep-lib1-l5-p7"
+    sentence: "Pour les stoïciens, délibérer est utile parce que __ma **délibération**__ est une ___ de ce que je fais, même si je ne pouvais choisir le contraire."
+    answer: "cause"
+    alt: []
+  - id: "sep-lib1-l5-p8"
+    sentence: "Pour que délibérer ait un sens, il faut, selon ___ et contre les stoïciens, __pouvoir choisir le **contraire**__."
+    answer: "Carnéade"
+    alt: []
+  - id: "sep-lib1-l5-p9"
+    sentence: "L'image stoïcienne de l'homme et du destin est celle d'un ___ **attaché à une charrette**."
+    answer: "chien"
+    alt: []
+  - id: "sep-lib1-l5-p10"
+    sentence: "__L'image de la charrette ne doit pas se prendre à la lettre__, car Chrysippe nie que **l'issue soit la même** quoi que nous ___."
+    answer: "décidions"
+    alt: ["fassions"]
+  - id: "sep-lib1-l5-p11"
+    sentence: "Dans la lecture stoïcienne de l'image, __celui qui se **révolte** contre le destin__ n'y gagne que son propre ___."
+    answer: "malheur"
+    alt: []

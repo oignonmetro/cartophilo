@@ -118,7 +118,11 @@ l'épreuve :
     réuni à « Spinoza : l'Éthique » sous le grand groupe « Spinoza », citations de l'*Éthique*
     dans la traduction Appuhn ; puis, le même jour, « Spinoza : la physique », `sep-phys1` à
     `sep-phys4`, tiré de l'article de Manning « Spinoza's Physical Theory », dans le même grand
-    groupe)
+    groupe ; et,
+    depuis le 2026-12-25, le groupe « La liberté chez les Anciens », `sep-lib1` à `sep-lib3`, tiré de
+    l'article d'O'Keefe « Ancient Theories of Freedom and Determinism » avec `cours-sep`, après le
+    stoïcisme : Aristote et Plotin cités en GF, Cicéron, Lucrèce, Épicure et Alexandre d'Aphrodise dans
+    des traductions anciennes)
   - L'esthétique
   - La politique (dont, depuis le 2026-12-03, le groupe « Locke : la philosophie politique »,
     `sep-locke1` à `sep-locke5`, tiré de l'article de Tuckness dans la SEP et écrit avec

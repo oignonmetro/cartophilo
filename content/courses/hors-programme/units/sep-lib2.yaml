@@ -1,0 +1,551 @@
+# Cours tiré de l'article « Ancient Theories of Freedom and Determinism » de la
+# Stanford Encyclopedia of Philosophy (Tim O'Keefe, révision du 19 novembre 2024).
+# Sections 2.1 à 2.4 (Aristote, Épicure, Lucrèce).
+#
+# Citations, jamais retraduites de l'anglais de l'article : Aristote, Éthique à
+# Nicomaque, trad. Bodéüs (GF), avec sa numérotation des chapitres (III, 1-3 et 7 ;
+# ailleurs III, 1 et 5) et son vocabulaire : « consenti » (hekousion), « décision »
+# (prohairesis) ; Platon, Timée, dans les Œuvres complètes dir. Brisson (Flammarion) ;
+# Lucrèce, De la nature des choses (sous la dir. de Nisard, 1868) ; Cicéron, Du destin
+# (Nisard). Épicure, De la nature, XXV (papyrus très mutilé) : paraphrase.
+#
+# Écarté : la bibliographie détaillée des débats sur la déclinaison ; les exemples
+# contemporains de l'article (Winston Smith, Donald Trump) sont remplacés.
+
+id: "sep-lib2"
+title: "Ce qui dépend de nous : Aristote et Épicure"
+subtitle: "L'acte consenti, la responsabilité du caractère, la raison contre la nécessité, la déclinaison"
+icon: "scale"
+color: "coral"
+group: "La liberté chez les Anciens"
+lessons:
+- id: "sep-lib2-l1"
+  title: "Aristote : l'acte consenti"
+  notes: |-
+    **De quoi peut-on nous louer ou nous blâmer ? Aristote ne part pas de la volonté, mais de l'excuse : on nous pardonne** {pink}**ce qui nous est arraché par la force ou l'ignorance**{/pink}**. Est donc à nous l'acte** {green}**dont le principe est en nous, et que nous accomplissons en connaissance de cause**{/green}**.**
+
+    **La question est pratique.** Les actes consentis reçoivent {amber}louange ou blâme{/amber}, les autres {amber}l'indulgence, parfois la pitié{/amber}. Il faut savoir où passe la limite, ne serait-ce que pour punir justement.
+
+    **Première excuse : la {violet}violence{/violet}.** {yellow}Le vent emporte un navigateur ; des ravisseurs l'emmènent.{/yellow} Le mouvement a lieu en lui, mais il {coral}n'y contribue en rien{/coral} : le principe est extérieur.
+
+    **Seconde excuse : l'{violet}ignorance{/violet}.** Elle n'excuse pourtant que dans certaines limites :
+
+    | Ignorance | Exemple | Excuse-t-elle ? |
+    | d'une circonstance | donner un poison qu'on croit un remède | oui |
+    | dont on est cause | l'ivrogne qui ne sait plus ce qu'il fait | non |
+    | du bien et du mal | le méchant qui croit bien faire | non |
+
+    La dernière est la plus délicate. {coral}Ignorer ce qu'il faut faire n'excuse pas le méchant, c'est ce qui le rend méchant.{/coral} Encore faut-il, pour être excusé, {amber}regretter{/amber} ce qu'on a fait sans le savoir. Qui a tué sans le vouloir et s'en réjouit n'a pas agi contre son gré ; on dira seulement qu'il {amber}n'a pas consenti{/amber}.
+
+    **La définition réunit les deux conditions**, à l'envers des deux excuses. L'acte {violet}consenti{/violet} ({blue}*hekousion*{/blue}) est {teal}« celui dont le principe réside dans l'agent{/teal} qui {teal}connaît chacune des circonstances particulières »{/teal} de son action (*Éthique à Nicomaque*, III, 3, 1111a22-24).
+
+    **Que veut dire « le principe est dans l'agent » ?** Que l'acte s'explique par {amber}ses désirs, ses croyances, son caractère{/amber}. {yellow}Si j'empoisonne un parent pour hériter, mon geste s'explique par mon avidité.{/yellow} Cela n'exige pas que {pink}rien n'ait précédé ces désirs{/pink} : la décision est le principe de l'action, le désir et la raison sont à leur tour {coral}le principe de la décision{/coral} (VI, 2).
+
+    **Il y a donc plus d'actes consentis que d'actes décidés.** Les enfants et les animaux agissent de plein gré, sans délibérer. La {violet}décision{/violet} ({blue}*prohairesis*{/blue}), qui suppose la raison, est propre à l'adulte, et {coral}lui seul est capable de vertu et de vice{/coral}.
+
+    ! « Consenti » ne veut pas dire {pink}« choisi après réflexion »{/pink} : un geste de colère l'est aussi, puisque son principe est {green}en nous{/green}.
+  points:
+  - id: "sep-lib2-l1-p1"
+    sentence: "Aristote définit l'acte qu'on peut louer ou blâmer à partir des **excuses** : __la ___ et l'ignorance__."
+    answer: "violence"
+    alt: ["force", "contrainte"]
+  - id: "sep-lib2-l1-p2"
+    sentence: "Pour Aristote, un acte est accompli par **violence** quand __son principe est ___ à l'agent__, qui n'y contribue en rien."
+    answer: "extérieur"
+    alt: []
+  - id: "sep-lib2-l1-p3"
+    sentence: "Donner un poison qu'on croit un remède : pour Aristote, __l'ignorance n'excuse que si elle porte sur une ___ de l'acte.__"
+    answer: "circonstance"
+    alt: ["circonstance particulière"]
+  - id: "sep-lib2-l1-p4"
+    sentence: "Ignorer ce qu'est le **bien** n'excuse pas, selon Aristote : __c'est cette ignorance qui rend l'homme ___.__"
+    answer: "méchant"
+    alt: ["mauvais", "vicieux"]
+  - id: "sep-lib2-l1-p5"
+    sentence: "L'ivrogne ne sait plus ce qu'il fait, mais il est puni, parce qu'__il est lui-même ___ de son ignorance__."
+    answer: "responsable"
+    alt: ["cause"]
+  - id: "sep-lib2-l1-p6"
+    sentence: "Celui qui a mal agi sans le savoir n'a agi **contre son gré**, dit Aristote, que __s'il en éprouve du ___.__"
+    answer: "regret"
+    alt: []
+  - id: "sep-lib2-l1-p7"
+    sentence: "Aristote définit ainsi l'acte **consenti** : « celui dont ___ qui connaît chacune des circonstances particulières »"
+    answer: "le principe réside dans l'agent"
+    alt: []
+    citation: true
+    explanation: "Aristote, *Éthique à Nicomaque*, III, 3, 1111a22-24."
+  - id: "sep-lib2-l1-p8"
+    sentence: "Aristote définit ainsi l'acte **consenti** : « celui dont le principe réside dans l'agent qui ___ »"
+    answer: "connaît chacune des circonstances particulières"
+    alt: []
+    citation: true
+    explanation: "Aristote, *Éthique à Nicomaque*, III, 3, 1111a22-24."
+  - id: "sep-lib2-l1-p9"
+    sentence: "Aristote définit ainsi l'acte **consenti** : « ___ »"
+    answer: "celui dont le principe réside dans l'agent qui connaît chacune des circonstances particulières"
+    alt: []
+    citation: true
+    explanation: "Aristote, *Éthique à Nicomaque*, III, 3, 1111a22-24."
+  - id: "sep-lib2-l1-p10"
+    sentence: "« celui dont le principe réside dans l'agent qui connaît chacune des circonstances particulières » (Aristote, *Éthique à Nicomaque*, ___)"
+    answer: "III, 3"
+    alt: ["III 3"]
+    citation: true
+  - id: "sep-lib2-l1-p11"
+    sentence: "L'acte **consenti**, ou volontaire, se dit chez Aristote *___*."
+    answer: "hekousion"
+    alt: ["hekôn"]
+  - id: "sep-lib2-l1-p12"
+    sentence: "Chez Aristote, la **décision** est le principe de l'action, et a elle-même pour principe __le ___ et la raison__."
+    answer: "désir"
+    alt: []
+  - id: "sep-lib2-l1-p13"
+    sentence: "La **décision** se dit chez Aristote *___*."
+    answer: "prohairesis"
+    alt: ["proairesis"]
+  - id: "sep-lib2-l1-p14"
+    sentence: "Enfants et animaux agissent de plein gré, mais __seul l'homme adulte est capable de vertu__, parce qu'il agit par ___."
+    answer: "décision"
+    alt: ["choix"]
+- id: "sep-lib2-l2"
+  title: "Aristote : pouvoir ne pas agir"
+  notes: |-
+    **Un capitaine jette sa cargaison à la mer pour sauver son navire. L'a-t-il voulu ? Le cas oblige Aristote à préciser son critère :** {coral}**est à nous ce qu'il est en notre pouvoir de faire et de ne pas faire**{/coral}**, même quand les circonstances nous pressent.**
+
+    **Ces actes « {violet}mêlés{/violet} » semblent tirer des deux côtés.** {pink}Personne ne jette ses biens pour les jeter{/pink} ; {green}tout marin sensé le fait dans la tempête{/green}. De même {yellow}celui qu'un tyran force à une vilenie en menaçant ses enfants{/yellow}. Aristote tranche : ils ressemblent plutôt à des actes consentis, car {coral}un acte se juge au moment où il s'accomplit{/coral}. Or, à ce moment-là, le capitaine choisit, et ce sont ses bras qui agissent.
+
+    **D'où le critère.** Les actes {teal}« dont le principe se trouve dans l'agent{/teal}, il est {teal}en son pouvoir de les exécuter ou non »{/teal} (*Éthique à Nicomaque*, III, 1, 1110a17-18). La vertu et le vice en dépendent également : {teal}« là où il est en notre pouvoir d'agir{/teal}, il est aussi {teal}en notre pouvoir de ne pas agir »{/teal} (III, 7, 1113b7-8). {coral}Qui pouvait faire le bien pouvait donc ne pas le faire ; qui a fait le mal pouvait s'en abstenir.{/coral}
+
+    ? Principe des possibilités alternatives : on n'est responsable de ce qu'on a fait que si l'on pouvait faire autrement.
+
+    **Les circonstances changent alors la valeur de l'acte, non son auteur.** Selon les cas, l'acte mêlé reçoit :
+    - la {amber}louange{/amber}, si l'on supporte une honte pour un grand bien ;
+    - le {amber}blâme{/amber}, si on la supporte pour presque rien ;
+    - l'{amber}indulgence{/amber}, quand on cède à des maux {teal}« qui dépassent la nature humaine{/teal} et que {teal}nul ne peut supporter »{/teal} (III, 1, 1110a25-26). {yellow}Celui qui parle sous une longue torture{/yellow} ne montre rien de son caractère : {coral}tout autre aurait cédé{/coral}.
+
+    **Aristote est-il donc contre le déterminisme ?** Il ne pose pas la question : il n'énonce nulle part la thèse que {amber}tout événement a une cause suffisante{/amber}. On ne peut que demander avec quoi ses thèses s'accordent :
+
+    | Lecture | Son appui |
+    | Incompatibiliste | l'agent est principe de l'acte et pouvait s'abstenir |
+    | Compatibiliste | le vertueux ne fera jamais le mal, et reste louable |
+
+    {yellow}L'homme juste ne vole pas ; il le pourrait, mais rien en lui ne l'y pousse.{/yellow} Son caractère suffit à assurer sa conduite. La conclusion la plus prudente est que la théorie d'Aristote {coral}n'exclut pas le compatibilisme{/coral}.
+
+    ! Le plaisir n'est pas {pink}une contrainte{/pink}. S'il en était une, {coral}tout acte serait forcé{/coral}, puisque nous agissons tous en vue de l'agréable ou du beau.
+  points:
+  - id: "sep-lib2-l2-p1"
+    sentence: "Pour Aristote, un acte dont le principe est en nous est celui __qu'il est en notre pouvoir de faire et de ___.__"
+    answer: "ne pas faire"
+    alt: []
+  - id: "sep-lib2-l2-p2"
+    sentence: "L'exemple d'Aristote pour l'acte **mêlé** est celui du marin qui, dans la tempête, __jette sa ___ à la mer__."
+    answer: "cargaison"
+    alt: []
+  - id: "sep-lib2-l2-p3"
+    sentence: "Les actes **mêlés** ressemblent plutôt à des actes consentis, dit Aristote, parce qu'__un acte se juge au ___ où il s'accomplit__."
+    answer: "moment"
+    alt: []
+  - id: "sep-lib2-l2-p4"
+    sentence: "Des actes « dont le principe se trouve dans l'agent », Aristote dit qu'« il est ___ de les exécuter ou non »"
+    answer: "en son pouvoir"
+    alt: []
+    citation: true
+    explanation: "Aristote, *Éthique à Nicomaque*, III, 1, 1110a17-18."
+  - id: "sep-lib2-l2-p5"
+    sentence: "Aristote fait dépendre de nous vertu et vice : « ___, il est aussi en notre pouvoir de ne pas agir »"
+    answer: "là où il est en notre pouvoir d'agir"
+    alt: []
+    citation: true
+    explanation: "Aristote, *Éthique à Nicomaque*, III, 7, 1113b7-8."
+  - id: "sep-lib2-l2-p6"
+    sentence: "Aristote fait dépendre de nous vertu et vice : « là où il est en notre pouvoir d'agir, il est aussi ___ »"
+    answer: "en notre pouvoir de ne pas agir"
+    alt: []
+    citation: true
+    explanation: "Aristote, *Éthique à Nicomaque*, III, 7, 1113b7-8."
+  - id: "sep-lib2-l2-p7"
+    sentence: "Aristote fait dépendre de nous vertu et vice : « ___ »"
+    answer: "là où il est en notre pouvoir d'agir, il est aussi en notre pouvoir de ne pas agir"
+    alt: []
+    citation: true
+    explanation: "Aristote, *Éthique à Nicomaque*, III, 7, 1113b7-8."
+  - id: "sep-lib2-l2-p8"
+    sentence: "« là où il est en notre pouvoir d'agir, il est aussi en notre pouvoir de ne pas agir » (Aristote, *Éthique à Nicomaque*, ___)"
+    answer: "III, 7"
+    alt: ["III 7"]
+    citation: true
+  - id: "sep-lib2-l2-p9"
+    sentence: "__On n'est responsable que si l'on pouvait **faire autrement**__ : c'est le principe des possibilités ___."
+    answer: "alternatives"
+    alt: []
+  - id: "sep-lib2-l2-p10"
+    sentence: "Aristote accorde l'**indulgence** à qui cède à des maux « ___ et que nul ne peut supporter »"
+    answer: "qui dépassent la nature humaine"
+    alt: []
+    citation: true
+    explanation: "Aristote, *Éthique à Nicomaque*, III, 1, 1110a25-26."
+  - id: "sep-lib2-l2-p11"
+    sentence: "Aristote accorde l'**indulgence** à qui cède à des maux « qui dépassent la nature humaine et que ___ »"
+    answer: "nul ne peut supporter"
+    alt: []
+    citation: true
+    explanation: "Aristote, *Éthique à Nicomaque*, III, 1, 1110a25-26."
+  - id: "sep-lib2-l2-p12"
+    sentence: "Aristote accorde l'**indulgence** à qui cède à des maux « ___ »"
+    answer: "qui dépassent la nature humaine et que nul ne peut supporter"
+    alt: []
+    citation: true
+    explanation: "Aristote, *Éthique à Nicomaque*, III, 1, 1110a25-26."
+  - id: "sep-lib2-l2-p13"
+    sentence: "« qui dépassent la nature humaine et que nul ne peut supporter » (Aristote, *Éthique à Nicomaque*, ___)"
+    answer: "III, 1"
+    alt: ["III 1"]
+    citation: true
+  - id: "sep-lib2-l2-p14"
+    sentence: "Céder à une longue torture mérite l'indulgence, car cela __ne révèle rien du ___ de l'homme__ : **tout autre aurait cédé**."
+    answer: "caractère"
+    alt: []
+  - id: "sep-lib2-l2-p15"
+    sentence: "Se demander si Aristote est compatibiliste est peut-être mal poser la question, car __il n'énonce jamais la thèse du ___ causal__."
+    answer: "déterminisme"
+    alt: []
+  - id: "sep-lib2-l2-p16"
+    sentence: "Le ___ ne fera jamais le mal, et reste louable : __c'est l'appui de la lecture **compatibiliste** d'Aristote__."
+    answer: "vertueux"
+    alt: ["juste"]
+  - id: "sep-lib2-l2-p17"
+    sentence: "Si le ___ était une contrainte, objecte Aristote, __**tout** acte serait forcé__."
+    answer: "plaisir"
+    alt: ["agréable"]
+- id: "sep-lib2-l3"
+  title: "Aristote : sommes-nous responsables de notre caractère ?"
+  notes: |-
+    **Admettons que l'acte vienne de moi : encore faut-il que** {amber}**ce « moi » ne me soit pas imposé**{/amber}**. Or je vois le bien selon mon caractère, et je ne l'ai pas choisi. Aristote répond que si :** {coral}**nous sommes responsables de ce que nous sommes devenus, parce que nos actes nous ont faits**{/coral}**.**
+
+    **L'objection est plus redoutable que la contrainte**, car elle s'installe au-dedans. On peut l'appeler {violet}déterminisme psychologique{/violet} :
+    - on fait toujours {amber}ce qui paraît bon{/amber} ;
+    - ce qui paraît bon dépend {amber}du caractère{/amber} ;
+    - donc {pink}le méchant ne pouvait vouloir autre chose que ce qu'il a voulu{/pink}.
+
+    {sky}Platon{/sky} en avait tiré l'innocence du méchant : {teal}« personne n'est méchant de son plein gré »{/teal} ; on le devient {teal}« sous l'effet de quelque disposition maligne du corps{/teal}, et {teal}par suite d'une éducation mal réglée »{/teal} (*Timée*, 86d-e). Il faudrait alors accuser {coral}ses parents et ses maîtres{/coral}.
+
+    **Aristote accorde les deux prémisses et refuse la conclusion.** Oui, chacun voit le bien selon ce qu'il est. Mais {coral}le caractère n'est pas donné, il se contracte{/coral}. On devient bâtisseur en bâtissant ; {yellow}on devient ivrogne à force de boire, injuste à force de tricher{/yellow}. Nul ne peut l'ignorer : ce sont {teal}« les activités{/teal} auxquelles ils se livrent en chaque domaine {teal}qui les rendent tels »{/teal} (*Éthique à Nicomaque*, III, 7, 1114a7).
+
+    **Mais le méchant endurci ne peut plus changer ?** Aristote l'admet, et répond par deux images :
+
+    | Image | Avant | Après |
+    | La pierre | il tenait à nous de la lancer | on ne peut plus la rattraper |
+    | Le malade | il pouvait suivre le médecin | il ne suffit plus de vouloir guérir |
+
+    De même les injustes {teal}« avaient aussi au départ la faculté{/teal} de {teal}ne pas devenir »{/teal} ce qu'ils sont (1114a20-21). {coral}Il n'est pas nécessaire de pouvoir changer aujourd'hui : il suffit d'avoir pu ne pas en arriver là.{/coral}
+
+    **La réponse n'ouvre-t-elle pas une régression ?** Mes premiers actes venaient eux-mêmes d'un caractère, celui-ci d'actes antérieurs, et l'on remonte à {pink}la naissance et l'éducation{/pink}. Certains interprètes ({sky}Furley{/sky}) supposent chez Aristote des {amber}commencements absolus{/amber}, où l'acte ne suivrait d'aucun état passé. Mais un acte sans lien avec ce que je suis {coral}serait-il davantage le mien ?{/coral} Aristote semble ne pas voir la difficulté. Il lui suffit que {green}nos actes entrent dans l'explication de ce que nous sommes{/green}.
+
+    ! Aristote dit que nous sommes responsables {teal}« en un sens »{/teal} de nos états (1114b2) : il ne prétend pas que {pink}nous nous sommes faits de rien{/pink}.
+  points:
+  - id: "sep-lib2-l3-p1"
+    sentence: "Pour Aristote, nous sommes responsables de notre **caractère**, parce qu'__il a été formé par nos propres ___.__"
+    answer: "actes"
+    alt: ["actions", "activités"]
+  - id: "sep-lib2-l3-p2"
+    sentence: "On fait ce qui paraît bon, et ce qui paraît bon dépend du caractère : __l'objection vient ici d'un déterminisme ___, non **causal** en général__."
+    answer: "psychologique"
+    alt: []
+  - id: "sep-lib2-l3-p3"
+    sentence: "Dans l'objection qu'Aristote examine, __chacun voit le **bien** selon son ___.__"
+    answer: "caractère"
+    alt: []
+  - id: "sep-lib2-l3-p4"
+    sentence: "Platon innocente le méchant : « personne n'est ___ »"
+    answer: "méchant de son plein gré"
+    alt: []
+    citation: true
+    explanation: "Platon, *Timée*, 86d-e."
+  - id: "sep-lib2-l3-p5"
+    sentence: "Selon Platon, on devient méchant « ___, et par suite d'une éducation mal réglée »"
+    answer: "sous l'effet de quelque disposition maligne du corps"
+    alt: []
+    citation: true
+    explanation: "Platon, *Timée*, 86d-e."
+  - id: "sep-lib2-l3-p6"
+    sentence: "Selon Platon, on devient méchant « sous l'effet de quelque disposition maligne du corps, et par suite d'___ »"
+    answer: "une éducation mal réglée"
+    alt: []
+    citation: true
+    explanation: "Platon, *Timée*, 86d-e."
+  - id: "sep-lib2-l3-p7"
+    sentence: "Selon Platon, on devient méchant « ___ »"
+    answer: "sous l'effet de quelque disposition maligne du corps, et par suite d'une éducation mal réglée"
+    alt: []
+    citation: true
+    explanation: "Platon, *Timée*, 86d-e."
+  - id: "sep-lib2-l3-p8"
+    sentence: "« sous l'effet de quelque disposition maligne du corps, et par suite d'une éducation mal réglée » (Platon, *Timée*, ___)"
+    answer: "86d-e"
+    alt: []
+    citation: true
+  - id: "sep-lib2-l3-p9"
+    sentence: "Des hommes injustes ou intempérants, Aristote dit que ce sont « ___ auxquelles ils se livrent en chaque domaine qui les rendent tels »"
+    answer: "les activités"
+    alt: []
+    citation: true
+    explanation: "Aristote, *Éthique à Nicomaque*, III, 7, 1114a7."
+  - id: "sep-lib2-l3-p10"
+    sentence: "L'homme injuste ne peut plus cesser de l'être à volonté, dit Aristote, __pas plus qu'on ne rattrape une ___ qu'on a lancée__."
+    answer: "pierre"
+    alt: []
+  - id: "sep-lib2-l3-p11"
+    sentence: "Par l'exemple du ___ qui a désobéi au médecin, Aristote montre qu'__on peut être responsable d'un état dont on ne sort plus à volonté__."
+    answer: "malade"
+    alt: []
+  - id: "sep-lib2-l3-p12"
+    sentence: "Les injustes, dit Aristote, « avaient aussi au départ ___ » ce qu'ils sont."
+    answer: "la faculté de ne pas devenir"
+    alt: []
+    citation: true
+    explanation: "Aristote, *Éthique à Nicomaque*, III, 7, 1114a20-21."
+  - id: "sep-lib2-l3-p13"
+    sentence: "Pour être responsable de son caractère, il suffit, selon Aristote, d'__avoir ___ ne pas en arriver là__, même si l'on ne peut **plus** changer."
+    answer: "pu"
+    alt: []
+  - id: "sep-lib2-l3-p14"
+    sentence: "Si mes actes viennent de mon caractère et mon caractère de mes actes, on remonte jusqu'à la **naissance** : __Aristote s'expose à une ___.__"
+    answer: "régression"
+    alt: ["régression à l'infini"]
+  - id: "sep-lib2-l3-p15"
+    sentence: "Pour arrêter la régression, certains supposent des actes qui ne suivent d'aucun état passé ; mais __un acte sans lien avec ce que je suis__ ne serait pas davantage le ___."
+    answer: "mien"
+    alt: []
+- id: "sep-lib2-l4"
+  title: "Épicure : la raison contre la nécessité"
+  notes: |-
+    **Dans un monde d'atomes, où loger une responsabilité ? Épicure répond comme Aristote : dans** {coral}**le pouvoir de nous former nous-mêmes**{/coral}**, que donne** {amber}**la raison**{/amber}**. Et il ajoute un argument nouveau :** {violet}**nier ce pouvoir, c'est se réfuter soi-même**{/violet}**.**
+
+    **Tous nos actes visent le plaisir, mais selon nos croyances.** L'homme cherche le plaisir et fuit la douleur ; il se trompe sur les moyens. {yellow}Qui croit la richesse nécessaire au bonheur trahira pour en avoir.{/yellow} Cela ne nous enchaîne pas, car {coral}une croyance se corrige{/coral}. Apprendre quels désirs répondent à un besoin, c'est déjà cesser de désirer le reste.
+
+    **C'est ce qui nous sépare des bêtes.** Tous naissent avec un tempérament, dû aux atomes de leur esprit :
+
+    | Vivant | Tempérament naturel | Peut-il le corriger ? |
+    | Le lion | la colère | non |
+    | Le cerf | la crainte | non |
+    | L'homme | l'une ou l'autre, selon les individus | oui, par la raison |
+
+    Les traces que la raison ne peut effacer sont si minces, dit {sky}Lucrèce{/sky}, que {coral}rien n'empêche de vivre une vie digne des dieux{/coral} (III, 319-322). Voilà pourquoi {yellow}on reproche sa violence à un homme, non à un lion{/yellow}. Nous portons des {amber}« semences »{/amber} de plusieurs caractères ; {coral}celle qui lève dépend de nous{/coral} (*De la nature*, XXV).
+
+    **L'adversaire dira : cette correction même était nécessaire.** Épicure lui fait remarquer ce qu'il est en train de faire. Il discute, il reproche à autrui de mal raisonner, il veut le {amber}faire changer d'avis{/amber}. Or on ne reproche rien à {yellow}une pierre qui tombe{/yellow}. {coral}En argumentant, il traite l'autre et lui-même comme responsables de ce qu'ils pensent.{/coral} C'est l'{violet}argument d'autoréfutation{/violet}.
+
+    **Le déterministe peut répliquer :** {pink}« Je suis moi-même déterminé à argumenter, et toi à être convaincu. »{/pink} Où est la contradiction ? Épicure répond qu'il ne fait alors que {coral}changer un nom{/coral}. D'où tirons-nous, en effet, la différence entre « nécessaire » et « dépendant de nous » ? De l'expérience : {yellow}on dissuade un ami, jamais une fièvre ; on accepte la douleur du dentiste pour en éviter une pire{/yellow}. Appeler tout cela « nécessaire » {green}laisse la différence intacte{/green}. Pour l'abolir, il faudrait montrer que persuader est une illusion, et on ne le ferait… qu'en persuadant.
+
+    ! L'argument ne prouve pas que {pink}le déterminisme physique est faux{/pink} : il montre que {green}nul ne peut discuter en tenant tout pour nécessaire{/green}.
+  points:
+  - id: "sep-lib2-l4-p1"
+    sentence: "Pour Épicure, nos actes dépendent de nous parce que nous pouvons __nous former nous-mêmes par la ___.__"
+    answer: "raison"
+    alt: []
+  - id: "sep-lib2-l4-p2"
+    sentence: "Chez Épicure, le désir du plaisir ne nous enchaîne pas, car il est guidé par des ___, __et celles-ci se **corrigent**__."
+    answer: "croyances"
+    alt: ["opinions"]
+  - id: "sep-lib2-l4-p3"
+    sentence: "À la différence du lion et du cerf, l'homme peut __corriger son **tempérament** naturel__ : c'est pourquoi on peut lui faire des ___."
+    answer: "reproches"
+    alt: []
+  - id: "sep-lib2-l4-p4"
+    sentence: "L'exemple épicurien d'un animal que ses atomes portent à **la colère** est le ___."
+    answer: "lion"
+    alt: []
+  - id: "sep-lib2-l4-p5"
+    sentence: "L'exemple épicurien d'un animal que ses atomes portent à **la crainte** est le ___."
+    answer: "cerf"
+    alt: []
+  - id: "sep-lib2-l4-p6"
+    sentence: "Pour Épicure, nous portons en nous les ___ de plusieurs caractères, et __celle qui **lève** dépend de nous__."
+    answer: "semences"
+    alt: ["germes"]
+  - id: "sep-lib2-l4-p7"
+    sentence: "__Qui argumente pour prouver que tout est nécessaire traite l'autre en être responsable__ : c'est l'argument épicurien d'___."
+    answer: "autoréfutation"
+    alt: ["auto-réfutation"]
+  - id: "sep-lib2-l4-p8"
+    sentence: "Au déterministe qui se dit lui-même déterminé à argumenter, Épicure répond qu'il ne fait que __changer un ___.__"
+    answer: "nom"
+    alt: ["mot"]
+  - id: "sep-lib2-l4-p9"
+    sentence: "Pour Épicure, la différence entre le nécessaire et ce qui dépend de nous nous vient de l'___ : __on **dissuade** un ami, non une fièvre__."
+    answer: "expérience"
+    alt: []
+  - id: "sep-lib2-l4-p10"
+    sentence: "L'argument d'Épicure contre « tout est nécessaire » se lit au livre XXV de son traité ___, connu par des **papyrus** brûlés."
+    answer: "*De la nature*"
+    alt: ["De la nature", "Peri phuseôs"]
+- id: "sep-lib2-l5"
+  title: "Lucrèce : ce que montre un cheval qui s'élance"
+  notes: |-
+    **La déclinaison des atomes est invisible. Comment l'établir ? Lucrèce la déduit de** {amber}**ce que chacun peut voir**{/amber} **:** {coral}**les vivants se meuvent d'eux-mêmes ; ils ne le pourraient pas si les atomes ne déviaient ; donc les atomes dévient**{/coral}**.**
+
+    **La première prémisse est affaire d'observation.** Se mouvoir librement, c'est {amber}aller où l'esprit veut aller{/amber}. Il faut donc montrer que le mouvement a sa source au-dedans, non dans un choc.
+
+    **Premier exemple : les chevaux de course.** Quand la barrière s'ouvre, {teal}« l'impatient coursier{/teal} ne peut {teal}s'élancer aussi vite{/teal} que le {teal}voudrait son âme ardente »{/teal} (*De la nature des choses*, II, 263-265). {coral}Ce léger retard est une preuve.{/coral} Si l'ouverture de la barrière le poussait comme une bille en pousse une autre, il partirait aussitôt. Il faut du temps parce que {green}l'esprit doit d'abord ébranler tout le corps{/green}.
+
+    **Second exemple : la foule.** {yellow}Une bousculade nous emporte malgré nous{/yellow} : tout le corps cède. Mais nous pouvons {amber}résister, nous arrêter, revenir en arrière{/amber}. L'expérience de la différence suffit :
+
+    | Mouvement | D'où il vient | Ce que nous éprouvons |
+    | Subi | un choc extérieur | être emporté |
+    | Libre | l'esprit | se porter, ou résister |
+
+    **Reste à remonter aux atomes.** Rien ne naît de rien : {coral}un pouvoir présent dans les vivants doit avoir sa cause dans leurs éléments{/coral}. Or la chute et les chocs ne donnent que des mouvements qui suivent d'autres mouvements. Si tout s'enchaînait ainsi, demande Lucrèce, {teal}« d'où vient ici-bas cette volonté libre, cette volonté indépendante du sort »{/teal} (II, 256-257) ? Pour que l'esprit n'obéisse pas à {teal}« une nécessité intérieure »{/teal}, {teal}« il faut un léger écart des atomes{/teal}, et {teal}non pas à temps fixe ni dans un espace déterminé »{/teal} (II, 289-293).
+
+    ? Volonté libre (*libera voluntas*) : chez Lucrèce, le pouvoir qu'a tout vivant d'aller où le plaisir l'appelle.
+
+    **Ce n'est donc pas encore notre libre arbitre.** Cette volonté appartient {amber}à tous les animaux{/amber}, qu'on ne blâme pas ; et Lucrèce ne parle ni de {pink}choisir entre des contraires{/pink}, ni de {pink}mérite{/pink}. Il s'agit de {green}l'action efficace{/green} : faire ce que l'on veut.
+
+    ! Lucrèce affirme que la déclinaison est {green}nécessaire{/green} à la liberté ; il ne dit presque rien de {pink}la façon dont elle la produit{/pink}. Toutes les difficultés viennent de là.
+  points:
+  - id: "sep-lib2-l5-p1"
+    sentence: "Lucrèce déduit la **déclinaison** invisible d'un fait visible : __les vivants se meuvent d'___.__"
+    answer: "eux-mêmes"
+    alt: []
+  - id: "sep-lib2-l5-p2"
+    sentence: "L'exemple de la barrière, chez Lucrèce : « ___ ne peut s'élancer aussi vite que le voudrait son âme ardente »"
+    answer: "l'impatient coursier"
+    alt: []
+    citation: true
+    explanation: "Lucrèce, *De la nature des choses*, II, 263-265."
+  - id: "sep-lib2-l5-p3"
+    sentence: "L'exemple de la barrière, chez Lucrèce : « l'impatient coursier ne peut ___ que le voudrait son âme ardente »"
+    answer: "s'élancer aussi vite"
+    alt: []
+    citation: true
+    explanation: "Lucrèce, *De la nature des choses*, II, 263-265."
+  - id: "sep-lib2-l5-p4"
+    sentence: "L'exemple de la barrière, chez Lucrèce : « ___ »"
+    answer: "l'impatient coursier ne peut s'élancer aussi vite que le voudrait son âme ardente"
+    alt: []
+    citation: true
+    explanation: "Lucrèce, *De la nature des choses*, II, 263-265."
+  - id: "sep-lib2-l5-p5"
+    sentence: "Entre l'ouverture de la barrière et l'élan du cheval, Lucrèce observe un léger ___, __signe que le mouvement part de l'**esprit**__."
+    answer: "retard"
+    alt: ["délai"]
+  - id: "sep-lib2-l5-p6"
+    sentence: "Emportés par une foule, nous pouvons encore ___ : __Lucrèce y voit la preuve d'un mouvement qui vient **du dedans**__."
+    answer: "résister"
+    alt: []
+  - id: "sep-lib2-l5-p7"
+    sentence: "Lucrèce passe des vivants à leurs atomes en vertu du principe que __rien ne naît de ___.__"
+    answer: "rien"
+    alt: []
+  - id: "sep-lib2-l5-p8"
+    sentence: "Lucrèce demande, si tout s'enchaîne, « d'où vient ici-bas cette ___, cette volonté indépendante du sort »"
+    answer: "volonté libre"
+    alt: []
+    citation: true
+    explanation: "Lucrèce, *De la nature des choses*, II, 256-257."
+  - id: "sep-lib2-l5-p9"
+    sentence: "Lucrèce demande, si tout s'enchaîne, « d'où vient ici-bas cette volonté libre, cette volonté ___ »"
+    answer: "indépendante du sort"
+    alt: []
+    citation: true
+    explanation: "Lucrèce, *De la nature des choses*, II, 256-257."
+  - id: "sep-lib2-l5-p10"
+    sentence: "Lucrèce demande, si tout s'enchaîne, « ___ »"
+    answer: "d'où vient ici-bas cette volonté libre, cette volonté indépendante du sort"
+    alt: []
+    citation: true
+    explanation: "Lucrèce, *De la nature des choses*, II, 256-257."
+  - id: "sep-lib2-l5-p11"
+    sentence: "Pour que l'esprit échappe à la nécessité, dit Lucrèce, « il faut ___, et non pas à temps fixe ni dans un espace déterminé »"
+    answer: "un léger écart des atomes"
+    alt: []
+    citation: true
+    explanation: "Lucrèce, *De la nature des choses*, II, 292-293."
+  - id: "sep-lib2-l5-p12"
+    sentence: "Pour que l'esprit échappe à la nécessité, dit Lucrèce, « il faut un léger écart des atomes, et ___ »"
+    answer: "non pas à temps fixe ni dans un espace déterminé"
+    alt: []
+    citation: true
+    explanation: "Lucrèce, *De la nature des choses*, II, 292-293."
+  - id: "sep-lib2-l5-p13"
+    sentence: "Pour que l'esprit échappe à la nécessité, dit Lucrèce, « ___ »"
+    answer: "il faut un léger écart des atomes, et non pas à temps fixe ni dans un espace déterminé"
+    alt: []
+    citation: true
+    explanation: "Lucrèce, *De la nature des choses*, II, 292-293."
+  - id: "sep-lib2-l5-p14"
+    sentence: "La déclinaison épargne à l'esprit, selon Lucrèce, « une nécessité ___ »"
+    answer: "intérieure"
+    alt: []
+    citation: true
+    explanation: "Lucrèce, *De la nature des choses*, II, 289-291."
+  - id: "sep-lib2-l5-p15"
+    sentence: "La « **volonté libre** » de Lucrèce se dit en latin *___*."
+    answer: "libera voluntas"
+    alt: []
+  - id: "sep-lib2-l5-p16"
+    sentence: "La *libera voluntas* de Lucrèce n'est pas notre libre arbitre, puisqu'__elle appartient à tous les ___.__"
+    answer: "animaux"
+    alt: ["vivants"]
+- id: "sep-lib2-l6"
+  title: "À quoi sert la déclinaison ?"
+  notes: |-
+    **Un atome qui dévie au hasard peut-il me rendre libre ?** {coral}**Le hasard n'est pas plus à moi que la nécessité**{/coral}**. Quatre lectures essaient de sauver Épicure ; chacune bute sur** {amber}**le texte ou sur le problème**{/amber}**.**
+
+    **Première lecture : elle permet d'{violet}agir autrement{/violet}** ({sky}Purinton{/sky}). Mes décisions sont des mouvements d'atomes ; si ceux-ci peuvent dévier, {green}une autre décision était possible{/green}. Mais une déviation fortuite n'est pas un choix. {yellow}J'ai bien réfléchi, je vais accepter un emploi ; un atome dévie, et je me mets à chanter.{/yellow} {coral}Ce chant n'est pas un acte libre, c'est un spasme.{/coral}
+
+    **Deuxième lecture : elle permet de {violet}former son caractère{/violet}** ({sky}Furley, Bobzien{/sky}). Elle romprait la chaîne qui va de la naissance à ce que je suis. Mais {pink}un caractère façonné par le hasard{/pink} m'appartient-il mieux qu'un caractère façonné par la nécessité ? Ce qu'il faut sauver, c'est {amber}le pouvoir de la raison sur nous{/amber}, et le hasard n'y aide pas.
+
+    **Troisième lecture : elle laisse agir un {violet}moi émergent{/violet}** ({sky}Sedley{/sky}). La raison naîtrait des atomes sans s'y réduire, et pourrait {green}agir sur eux en retour{/green}. La déclinaison lui donnerait du jeu. Mais les textes clairs disent que {coral}l'esprit est un corps{/coral}. Et si un tel moi existait, il serait {amber}une cause de plus{/amber} : il pousserait les atomes sans avoir besoin qu'ils dévient d'abord.
+
+    **Quatrième lecture : elle ne sert qu'à {violet}ouvrir l'avenir{/violet}** ({sky}O'Keefe{/sky}). C'est la fonction que lui donne {sky}Cicéron{/sky} : grâce à elle, {green}les énoncés sur l'avenir ne sont pas encore vrais{/green}, et délibérer n'est pas vain. Elle n'entre alors dans la production d'aucun acte. Mais que veut dire, en ce cas, la « nécessité intérieure » dont parle Lucrèce ?
+
+    | Lecture | Ce que sauverait la déclinaison | Objection principale |
+    | Purinton | le pouvoir d'agir autrement | le hasard n'est pas un choix |
+    | Furley, Bobzien | la formation du caractère | un caractère fortuit n'est pas mieux à nous |
+    | Sedley | l'action d'un moi émergent | ce moi n'en aurait pas besoin |
+    | O'Keefe | l'ouverture de l'avenir | la nécessité intérieure reste inexpliquée |
+
+    **L'échec commun est instructif.** Il montre que {coral}l'absence de cause n'est pas la liberté{/coral}. Entre {pink}un acte nécessité{/pink} et {pink}un acte fortuit{/pink}, il faut penser {green}un acte dont je suis la cause{/green}. C'est ce que visait {sky}Carnéade{/sky} : si l'âme a un mouvement volontaire qui lui obéit, {teal}« cette déclinaison chimérique »{/teal} est inutile (*Du destin*, XI, 23).
+
+    ! Aucun texte conservé d'{sky}Épicure{/sky} lui-même ne parle de la déclinaison : nous la connaissons par {amber}Lucrèce, Cicéron{/amber} et d'autres témoins plus tardifs.
+  points:
+  - id: "sep-lib2-l6-p1"
+    sentence: "L'objection de fond à la déclinaison est que le ___ **ne m'appartient pas plus que la nécessité**."
+    answer: "hasard"
+    alt: []
+  - id: "sep-lib2-l6-p2"
+    sentence: "Selon Purinton, la déclinaison donne __le pouvoir d'agir ___.__"
+    answer: "autrement"
+    alt: []
+  - id: "sep-lib2-l6-p3"
+    sentence: "Un atome dévie, et je chante au lieu de répondre : __un acte ___ n'est pas un acte **libre**__."
+    answer: "fortuit"
+    alt: []
+  - id: "sep-lib2-l6-p4"
+    sentence: "Selon Furley et Bobzien, la déclinaison sert à __sauver la **formation** de notre ___.__"
+    answer: "caractère"
+    alt: []
+  - id: "sep-lib2-l6-p5"
+    sentence: "Selon ___, la déclinaison laisse agir __un **moi émergent**, irréductible aux atomes__."
+    answer: "Sedley"
+    alt: []
+  - id: "sep-lib2-l6-p6"
+    sentence: "On objecte à Sedley que son **moi émergent**, __étant une ___ de plus__, n'aurait pas besoin que les atomes dévient."
+    answer: "cause"
+    alt: []
+  - id: "sep-lib2-l6-p7"
+    sentence: "Selon O'Keefe, qui suit Cicéron, la déclinaison sert seulement à __**ouvrir** l'___.__"
+    answer: "avenir"
+    alt: []
+  - id: "sep-lib2-l6-p8"
+    sentence: "O'Keefe explique mal la « nécessité ___ » dont, __selon **Lucrèce**__, la déclinaison délivre l'esprit."
+    answer: "intérieure"
+    alt: []
+  - id: "sep-lib2-l6-p9"
+    sentence: "L'échec des lectures de la déclinaison montre qu'un acte libre n'est ni nécessité ni fortuit, mais __un acte dont je suis la ___.__"
+    answer: "cause"
+    alt: []
+  - id: "sep-lib2-l6-p10"
+    sentence: "La **déclinaison** n'est mentionnée dans aucun texte conservé d'___ lui-même."
+    answer: "Épicure"
+    alt: []
