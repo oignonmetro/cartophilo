@@ -1,9 +1,13 @@
 # Unité de texte (voir content/textes.md) : Locke, Second Traité du gouvernement civil,
-# traduction de David Mazel (PDF « Traité du Gouvernement civil » de l'utilisateur) ;
-# chapitres numérotés comme chez Locke (Mazel les numérote autrement). Notes de Mazel
-# ôtées. Italiques de l'original à remettre au remplissage, d'après Laslett, et
-# segments faussés par Mazel à corriger entre crochets. Découpage seul : rappels et
-# cartes à écrire (2026-12-26).
+# chap. II, §6, traduction de David Mazel (PDF « Traité du Gouvernement civil » de
+# l'utilisateur) ; chapitres numérotés comme chez Locke (Mazel les numérote autrement).
+# Note de Mazel ôtée (Pythagoriciens, Montaigne, Virgile, Martial). Italiques de l'original
+# remis d'après Laslett (Two Treatises, Cambridge), anglais de Laslett entre crochets dans
+# les rappels. Un segment où Mazel fausse le sens corrigé entre crochets, comme dans la
+# leçon sep-locke1-t6 (« non plus que de faire tort à aucune autre personne […] que sa
+# propre conservation demande de lui »). Sans commentaire : analyse propre ; confrontations
+# d'après le Léviathan (Mairet) et le Phédon (Dixsaut) déjà dans le dépôt. Rempli le
+# 2026-12-26.
 
 id: "locke-st6"
 title: "Liberté, non licence (§6)"
@@ -13,39 +17,455 @@ color: "red"
 group: "Locke : les textes politiques"
 depth: "normale"
 lessons:
+- id: "locke-st6-i1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le §6 fixe la borne de la liberté naturelle :** {coral}**l'état de nature est un état de liberté, mais il a une loi, que la raison fait connaître et qui interdit de nuire à soi-même et aux autres**{/coral}**.** Il appartient au chapitre II du {sky}*Second Traité*{/sky}, « De l'état de nature », dans la traduction de {sky}David Mazel{/sky}.
+
+    **Le paragraphe corrige aussitôt ce que le §4 venait de poser.** Pour savoir d'où vient le pouvoir politique, Locke part de l'état où les hommes sont naturellement : {teal}« {/teal}C'est {teal}un état de parfaite liberté »{/teal}, où ils peuvent faire ce qu'il leur plaît {teal}« {/teal}sans dépendre de la volonté d'aucun autre homme{teal} »{/teal}, et {teal}« {/teal}aussi {teal}un état d'égalité »{/teal} (§4). Une telle liberté pourrait passer pour le droit de tout faire. Le §6 l'exclut, et c'est lui qui rend possible tout le reste : le pouvoir de punir de chacun (§7-8), puis le pouvoir politique, qui n'est que ce pouvoir remis à la société (chap. IX).
+
+    **Le texte pose la borne, la fonde par deux raisons, puis en tire deux devoirs.**
+
+    | Lieu | Ce qui s'y joue |
+    | §6, première phrase | L'état de nature est un état de **liberté**, non de **licence** : on peut disposer de soi et de ses biens, mais non se détruire ni rien détruire sans raison. |
+    | §6, « L'état de nature a la loi de la nature » | Il a une **loi**, qui est la raison même : des égaux et indépendants ne doivent pas se nuire dans leur vie, leur santé, leur liberté, leurs biens. |
+    | §6, « car, les hommes étant tous l'ouvrage » | Première raison : les hommes sont l'**ouvrage** de Dieu, donc sa propriété, et ne peuvent disposer de la durée de leur vie. |
+    | §6, « Et étant doués des mêmes facultés » | Seconde raison : égaux en facultés, ils ne sont pas les uns pour les autres des **instruments**, comme les bêtes le sont pour eux. |
+    | §6, fin | D'où deux devoirs : **se conserver**, et conserver les autres autant qu'on le peut, sauf à punir le coupable. |
+
+    ! Le §6 ne décrit pas une époque : comme chez Hobbes, l'état de nature est ce que seraient les hommes sans pouvoir commun. Mais, chez Locke, il n'est pas sans loi.
+  tables:
+  - table: lieu-ce-qui-s-y-joue
+    exercises:
+    - {kind: order, column: Lieu}
+    - {kind: bank, column: Lieu}
+  passage:
+    label: "Introduction"
+  points:
+  - id: "locke-st6-i1-1"
+    sentence: "Le §6 du *Second Traité* appartient au chapitre II, « De l'___ »."
+    answer: "état de nature"
+    alt: []
+  - id: "locke-st6-i1-2"
+    sentence: "*Second Traité*, §4 : l'état de nature est « un état de ___ », et « aussi un état d'égalité »."
+    answer: "parfaite liberté"
+    alt: []
+  - id: "locke-st6-i1-3"
+    sentence: "*Second Traité*, §4 : dans l'état de nature, les hommes font ce qu'il leur plaît « sans dépendre de la ___ d'aucun autre homme »."
+    answer: "volonté"
+    alt: []
+  - id: "locke-st6-i1-4"
+    sentence: "Le pouvoir politique, chez Locke, n'est que le **pouvoir de punir** de l'état de nature, __remis__ à la ___."
+    answer: "société"
+    alt: ["communauté"]
+  - id: "locke-st6-i1-e1"
+    sentence: "Le §6 corrige le §4 : la **parfaite liberté** de l'état de nature pourrait passer pour le droit de ___, et il l'exclut."
+    answer: "tout faire"
+    alt: []
+- id: "locke-st6-i2"
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **Le texte se demande** {amber}**si des hommes libres, sans maître ni juge commun, se doivent encore quelque chose**{/amber}**.** Il semble que non : être libre, c'est ne dépendre de la volonté de personne, et personne n'est là pour dire la règle. C'est la conclusion de {sky}Hobbes{/sky} : sans puissance commune, {teal}« {/teal}rien ne peut être injuste{teal} »{/teal} et {teal}« {/teal}les notions du bon et du mauvais, du juste et de l'injuste {teal}n'ont pas leur place ici »{/teal} (*Léviathan*, XIII), chacun ayant {teal}« {/teal}un droit sur toutes choses{teal} »{/teal} (XIV).
+
+    {coral}**La liberté naturelle est réglée par une loi, connue par la seule raison, qui oblige avant tout gouvernement.**{/coral} Le juste et l'injuste ne naissent donc pas de l'État ; {green}__l'État vient protéger un droit qui le précède__{/green}, et ne pourra le violer sans perdre son titre.
+
+    __Mais d'où une loi peut-elle tirer son autorité là où il n'y a encore aucun législateur humain, et comment des égaux peuvent-ils être liés sans être soumis à personne ?__
+
+    | Difficulté | Où elle se trouve | Réponse du texte |
+    | Une liberté bornée n'est plus parfaite | §6, première phrase | La borne n'ôte rien de ce qui est permis : elle exclut la seule destruction. |
+    | Pas de loi sans législateur | §6, « la raison, qui est cette loi » | La loi est connue par la raison, et son auteur est Dieu. |
+    | Pourquoi ne pas disposer de sa vie ? | §6, « l'ouvrage d'un ouvrier » | Elle n'est pas à nous : nous sommes l'ouvrage de Dieu. |
+    | Le plus fort peut user des autres | §6, « aucune subordination » | Égaux en facultés, nous ne sommes pas faits pour l'usage les uns des autres. |
+
+    ! La loi de nature n'est pas une simple loi morale sans effet : faute de juge, chacun en est l'exécuteur (§7), et c'est ce pouvoir qui fondera le pouvoir politique.
+  tables:
+  - table: difficulte-ou-elle-se-trouve-reponse-du-texte
+    exercises:
+    - {kind: bank, column: Où elle se trouve}
+    - {kind: bank, column: Difficulté}
+  passage:
+    label: "Introduction"
+  points:
+  - id: "locke-st6-i2-1"
+    sentence: "Hobbes, *Léviathan*, XIII : dans la guerre de chacun contre chacun, « rien ne peut être ___ »."
+    answer: "injuste"
+    alt: []
+  - id: "locke-st6-i2-2"
+    sentence: "Pour Hobbes, dans l'état de nature, chacun a « un droit sur ___ » (*Léviathan*, XIV)."
+    answer: "toutes choses"
+    alt: []
+  - id: "locke-st6-i2-3"
+    sentence: "Contre Hobbes, le §6 soutient que le juste et l'injuste ne naissent pas de l'**État** : l'État vient protéger un ___ qui le précède."
+    answer: "droit"
+    alt: []
+  - id: "locke-st6-i2-e1"
+    sentence: "Le §6 doit établir qu'une **loi** oblige là où il n'y a encore aucun ___ humain."
+    answer: "législateur"
+    alt: []
 - id: "locke-st6-p1"
   title: "Un état de liberté, non de licence"
-  notes: ""
+  notes: |-
+    {coral}**La liberté de l'état de nature n'est pas la licence :**{/coral} **on y dispose de soi et de ses biens comme on veut, mais** {pink}**on n'a pas le droit de se détruire, ni de détruire sans raison ce que l'on possède**{/pink}**.**
+
+    **La phrase reprend la liberté du §4 pour en retirer ce qu'on en conclurait.** Le « Cependant » l'annonce : la liberté parfaite venait d'être posée, et elle risquait d'être prise pour un droit sans limite. Sans cette borne, l'état de nature serait celui de {sky}Hobbes{/sky}, la guerre (chap. III, §19), et l'on ne verrait plus quel droit le gouvernement aurait pour fin de protéger.
+
+    ? Licence (*Licence*) : {red}liberté sans règle{/red}, qui s'étendrait jusqu'à détruire ce que l'on veut, soi-même compris.
+
+    **Locke accorde d'abord tout ce que la liberté permet.** On peut {amber}disposer comme on veut de sa personne et de ses biens{/amber}, et nul sur terre ne contrôle cet usage : *uncontroleable* dit {green}« que nul ne peut contrôler »{/green}, plus fort que l'« incontestable » de Mazel. La borne ne vient donc pas d'un supérieur humain.
+
+    **La borne porte sur la destruction, même sans victime.** Me détruire ne fait tort à aucun voisin, {yellow}abattre sans besoin une bête qui est à moi{/yellow} non plus : Locke exclut pourtant les deux, sauf si {amber}un usage plus noble que la simple conservation de la chose{/amber} le réclame (on tue l'animal pour se nourrir). {coral}La limite ne vient donc pas seulement des droits d'autrui{/coral} : elle vient de ce que ni ma vie ni les créatures ne sont faites pour être détruites en vain, ce que les raisons suivantes établiront.
+
+    ! Mazel écrit « non plus que de faire tort à aucune autre personne […] il doit faire de sa liberté le meilleur et le plus noble usage, que sa propre conservation demande de lui » : il perd l'interdiction de détruire {green}aucune créature{/green} en sa possession, qui est corrigée entre crochets [*or so much as any Creature in his Possession, but where some nobler use, than its bare Preservation calls for it*].
   passage:
     label: "§6"
     part: "La liberté et ses bornes"
     text: |-
-      Cependant, quoique l'état de nature soit un état de liberté, ce n'est nullement un état de licence. Certainement, un homme, en cet état, a une liberté incontestable, par laquelle il peut disposer comme il veut, de sa personne ou de ce qu'il possède : mais il n'a pas la liberté et le droit de se détruire lui-même, non plus que de faire tort à aucune autre personne, ou de la troubler dans ce dont elle jouit, il doit faire de sa liberté le meilleur et le plus noble usage, que sa propre conservation demande de lui.
-  points: []
+      Cependant, quoique l'état de nature soit un {green}*état de liberté*{/green}, ce n'est nullement un {red}*état de licence*{/red}. Certainement, un homme, en cet état, a une liberté incontestable, par laquelle {amber}il peut disposer comme il veut, de sa personne ou de ce qu'il possède{/amber} : mais {pink}il n'a pas la liberté et le droit de se détruire lui-même{/pink}, [ni même de détruire aucune créature en sa possession, sauf si un usage plus noble que sa simple conservation le réclame].
+  points:
+  - id: "locke-st6-p1-1"
+    sentence: "« Cependant, quoique l'état de nature soit un *état de liberté*, ce n'est nullement un *état de ___*. »"
+    answer: "licence"
+    alt: []
+  - id: "locke-st6-p1-2"
+    sentence: "« Cependant, quoique l'état de nature soit un *état de ___*, ce n'est nullement un *état de ___*. »"
+    answer: "liberté ; licence"
+    alt: []
+  - id: "locke-st6-p1-3"
+    sentence: "« Certainement, un homme, en cet état, a une liberté incontestable, par laquelle il peut ___, de sa personne ou de ce qu'il possède : mais il n'a pas la liberté et le droit de se détruire lui-même, »"
+    answer: "disposer comme il veut"
+    alt: []
+  - id: "locke-st6-p1-4"
+    sentence: "« Certainement, un homme, en cet état, a une liberté incontestable, par laquelle il peut disposer comme il veut, de sa personne ou de ce qu'il possède : mais il n'a pas la liberté et le droit de ___, »"
+    answer: "se détruire lui-même"
+    alt: []
+  - id: "locke-st6-p1-x1"
+    sentence: "La **licence** serait une liberté sans ___, allant jusqu'à détruire ce qu'on veut, soi-même compris."
+    answer: "règle"
+    alt: []
+  - id: "locke-st6-p1-x2"
+    sentence: "Dans l'état de nature, Locke interdit aussi de détruire sans besoin __une créature qui est à soi__, sauf si un usage plus ___ que sa simple conservation le réclame."
+    answer: "noble"
+    alt: []
+    explanation: "En anglais : « *but where some nobler use, than its bare Preservation calls for it* »."
+  - id: "locke-st6-p1-x3"
+    sentence: "Se détruire ne lèse aucun voisin, et c'est pourtant interdit : la borne de la liberté ne vient donc pas seulement des **droits d'___**."
+    answer: "autrui"
+    alt: []
+  - id: "locke-st6-p1-x4"
+    sentence: "« Une liberté incontestable » rend l'anglais *uncontroleable* : une liberté que nul sur terre ne peut ___."
+    answer: "contrôler"
+    alt: []
+  - id: "locke-st6-p1-e1"
+    sentence: "Sans la borne du §6, l'état de nature serait celui de Hobbes, la ___, et le gouvernement n'aurait aucun droit à protéger."
+    answer: "guerre"
+    alt: []
 - id: "locke-st6-p2"
   title: "La raison, loi de nature"
-  notes: ""
+  notes: |-
+    {coral}**L'état de nature a une loi, qui est la raison :**{/coral} **elle enseigne que des êtres** {amber}**égaux et indépendants**{/amber} **ne doivent pas se nuire dans leur vie, leur santé, leur liberté, leurs biens.**
+
+    **Après la borne, la loi qui la trace.** La première phrase disait ce qu'on ne peut pas faire ; celle-ci dit d'où vient l'interdit. C'est sur cette {violet}loi de nature{/violet} que reposera tout le *Second Traité* : le droit de punir (§7), la propriété (chap. V), et les limites du législateur, qui ne peut rien commander contre elle (chap. XI, §135).
+
+    ? Loi de nature (*Law of Nature*) : la règle qui oblige tous les hommes avant tout gouvernement, que {coral}la raison fait connaître{/coral} et dont Dieu est l'auteur. Elle commande, pour l'essentiel, la {amber}conservation du genre humain{/amber}.
+
+    **La loi est la raison même.** Locke n'écrit pas que la raison découvre la loi, mais {coral}« la raison, qui est cette loi »{/coral} [*And Reason, which is that Law*]. Il n'y a donc besoin ni de code ni de magistrat pour la connaître : chacun la porte en lui. Mais elle n'instruit que ceux qui {amber}« veulent bien la consulter »{/amber} : on peut l'ignorer par négligence ou par intérêt, ce qui rendra nécessaire, plus tard, un juge impartial (chap. IX, §124).
+
+    **L'interdit se tire des prémisses mêmes de la liberté.** L'**indépendance** fait que l'autre n'est pas à mon service ; l'**égalité**, qu'il ne vaut pas moins que moi. Ce que le §4 donnait à chacun devient ainsi {amber}ce que chacun doit respecter en tous{/amber}. La liste des biens protégés, {yellow}la vie, la santé, la liberté, les biens{/yellow}, annonce la {violet}propriété{/violet} au sens large que la société aura pour fin de conserver (§123).
+
+    ! « Nul ne doit nuire à un autre » n'est pas une règle de prudence, que l'on suivrait pour être en paix : c'est une obligation, et elle vaut même pour celui qui serait assez fort pour nuire impunément.
   passage:
     label: "§6"
     part: "La loi de nature"
     text: |-
-      L'état de nature a la loi de la nature, qui doit le régler, et à laquelle chacun est obligé de se soumettre et d'obéir : la raison, qui est cette loi, enseigne à tous les hommes, s'ils veulent bien la consulter, qu'étant tous égaux et indépendants, nul ne doit nuire à un autre, par rapport à sa vie, à sa santé, à sa liberté, à son bien : car, les hommes étant tous l'ouvrage d'un ouvrier tout-puissant et infiniment sage, les serviteurs d'un souverain maître, placés dans le monde par lui et pour ses intérêts, ils lui appartiennent en propre, et son ouvrage doit durer autant qu'il lui plait, non autant qu'il plait à un autre.
-  points: []
+      L'*état de nature* a {violet}la loi de la nature{/violet}, qui doit le régler, et à laquelle chacun est obligé de se soumettre et d'obéir : {coral}la raison, qui est cette loi{/coral}, enseigne à tous les hommes, {amber}s'ils veulent bien la consulter{/amber}, qu'étant tous {amber}égaux et indépendants{/amber}, {green}nul ne doit nuire à un autre{/green}, par rapport à sa {yellow}vie{/yellow}, à sa {yellow}santé{/yellow}, à sa {yellow}liberté{/yellow}, à son {yellow}bien{/yellow} :
+  points:
+  - id: "locke-st6-p2-1"
+    sentence: "« L'*état de nature* a ___, qui doit le régler, et à laquelle chacun est obligé de se soumettre et d'obéir : »"
+    answer: "la loi de la nature"
+    alt: []
+  - id: "locke-st6-p2-2"
+    sentence: "« ___, qui est cette loi, enseigne à tous les hommes, s'ils veulent bien la consulter, qu'étant tous égaux et indépendants, nul ne doit nuire à un autre, »"
+    answer: "la raison"
+    alt: []
+  - id: "locke-st6-p2-3"
+    sentence: "« la raison, qui est cette loi, enseigne à tous les hommes, s'ils veulent bien la consulter, qu'étant tous ___, nul ne doit nuire à un autre, »"
+    answer: "égaux et indépendants"
+    alt: []
+  - id: "locke-st6-p2-4"
+    sentence: "« la raison, qui est cette loi, enseigne à tous les hommes, s'ils veulent bien la consulter, qu'étant tous égaux et indépendants, ___, »"
+    answer: "nul ne doit nuire à un autre"
+    alt: []
+  - id: "locke-st6-p2-5"
+    sentence: "« nul ne doit nuire à un autre, par rapport à sa ___, à sa ___, à sa ___, à son ___ : »"
+    answer: "vie ; santé ; liberté ; bien"
+    alt: []
+  - id: "locke-st6-p2-x1"
+    sentence: "La **loi de nature** oblige tous les hommes avant tout gouvernement ; elle est connue par la ___, et Dieu en est l'auteur."
+    answer: "raison"
+    alt: []
+  - id: "locke-st6-p2-x2"
+    sentence: "La loi de nature n'instruit que ceux qui veulent bien la ___ : on peut l'ignorer par négligence ou par intérêt."
+    answer: "consulter"
+    alt: []
+  - id: "locke-st6-p2-x3"
+    sentence: "Que la loi de nature soit souvent ignorée par intérêt rendra nécessaire, dans la société, un ___ (chap. IX, §124)."
+    answer: "juge impartial"
+    alt: []
+  - id: "locke-st6-p2-x4"
+    sentence: "L'**indépendance** fait que l'autre n'est pas à mon service ; l'**___**, qu'il ne vaut pas moins que moi."
+    answer: "égalité"
+    alt: []
+  - id: "locke-st6-p2-e1"
+    sentence: "Le législateur ne peut rien commander contre la **loi de nature** posée au §6 (chap. ___, §135)."
+    answer: "XI"
+    alt: []
+- id: "locke-st6-p2b"
+  title: "L'ouvrage de Dieu"
+  notes: |-
+    {coral}**Les hommes ne peuvent se nuire parce qu'ils ne s'appartiennent pas entièrement :**{/coral} **ils sont** {yellow}**l'ouvrage de Dieu**{/yellow}**, sa propriété, et la durée de leur vie relève de lui, non d'un autre homme.**
+
+    **Première raison de la loi, théologique.** Le « car » donne le fondement de l'interdit qui vient d'être posé : il faut montrer pourquoi la raison commande de ne pas nuire, et pourquoi elle interdit aussi de se détruire, ce que l'égalité seule n'expliquerait pas.
+
+    **Le raisonnement est celui du droit de l'artisan.** {amber}__Qui fait une chose en est le propriétaire__{/amber} ; {amber}__or Dieu a fait les hommes__{/amber} ; {coral}donc ils sont sa propriété{/coral} [*they are his Property, whose Workmanship they are*]. Trois images le disent ensemble : l'{yellow}ouvrage d'un ouvrier{/yellow}, le {yellow}serviteur d'un maître{/yellow}, l'{yellow}envoyé{/yellow} placé dans le monde pour les affaires d'un autre.
+
+    ? Argument de l'ouvrage (*Workmanship*) : Dieu, auteur des hommes, en est le propriétaire, comme l'artisan l'est de ce qu'il fabrique ; {coral}aucun homme ne peut donc disposer de la vie d'un autre, ni de la sienne{/coral}.
+
+    **L'interdit a une portée politique.** Si ma vie n'est pas à ma disposition, {coral}je ne peux donner à personne un pouvoir absolu sur elle{/coral}, ni en me vendant comme esclave (chap. IV, §23), ni en entrant en société : personne ne peut transférer plus de pouvoir qu'il n'en a (chap. XI, §135). {green}L'absolutisme est exclu à la racine{/green}, puisque aucun contrat ne peut le produire.
+
+    ! La propriété que chacun aura sur sa personne (chap. V, §27) vaut contre les autres hommes, non contre Dieu : elle n'autorise ni à se détruire ni à se vendre.
+  passage:
+    label: "§6"
+    part: "La loi de nature"
+    text: |-
+      car, les hommes étant tous {yellow}*l'ouvrage* d'un ouvrier tout-puissant et infiniment sage{/yellow}, {yellow}les serviteurs d'un souverain maître{/yellow}, placés dans le monde par lui et pour ses intérêts, {coral}ils lui appartiennent en propre{/coral}, et {amber}son ouvrage doit durer autant qu'il lui plait, non autant qu'il plait à un autre{/amber}.
+  points:
+  - id: "locke-st6-p2b-1"
+    sentence: "« car, les hommes étant tous *l'ouvrage* d'___, les serviteurs d'un souverain maître, placés dans le monde par lui et pour ses intérêts, ils lui appartiennent en propre, »"
+    answer: "un ouvrier tout-puissant et infiniment sage"
+    alt: []
+  - id: "locke-st6-p2b-2"
+    sentence: "« car, les hommes étant tous *l'ouvrage* d'un ouvrier tout-puissant et infiniment sage, les ___ d'un souverain maître, placés dans le monde par lui et pour ses intérêts, ils lui appartiennent en propre, »"
+    answer: "serviteurs"
+    alt: []
+  - id: "locke-st6-p2b-3"
+    sentence: "« car, les hommes étant tous *l'ouvrage* d'un ouvrier tout-puissant et infiniment sage, les serviteurs d'un souverain maître, placés dans le monde par lui et pour ses intérêts, ___, »"
+    answer: "ils lui appartiennent en propre"
+    alt: []
+  - id: "locke-st6-p2b-4"
+    sentence: "« et son ouvrage doit durer ___, non autant qu'il plait à un autre. »"
+    answer: "autant qu'il lui plait"
+    alt: []
+  - id: "locke-st6-p2b-x1"
+    sentence: "**Argument de l'ouvrage** : qui fait une chose en est le ___ ; or Dieu a fait les hommes ; donc ils sont à lui."
+    answer: "propriétaire"
+    alt: []
+    explanation: "En anglais : « *they are his Property, whose Workmanship they are* »."
+  - id: "locke-st6-p2b-x2"
+    sentence: "Trois images, au §6, disent que nous sommes à Dieu : l'ouvrage d'un ouvrier, le **serviteur** d'un maître, l'**___** placé dans le monde pour ses affaires."
+    answer: "envoyé"
+    alt: []
+  - id: "locke-st6-p2b-x3"
+    sentence: "Ma vie n'étant pas à ma disposition, je ne peux donner à personne un **pouvoir ___** sur elle, ni en me faisant esclave, ni en entrant en société."
+    answer: "absolu"
+    alt: []
+  - id: "locke-st6-p2b-x4"
+    sentence: "Que nul ne puisse se faire esclave, puisque nul n'a de pouvoir sur sa propre vie, est établi au chapitre IV, §___."
+    answer: "23"
+    alt: []
+  - id: "locke-st6-p2b-e1"
+    sentence: "La raison **théologique** du §6 explique ce que l'égalité seule n'expliquerait pas : l'interdit de ___."
+    answer: "se détruire"
+    alt: ["se détruire soi-même", "se tuer"]
 - id: "locke-st6-p3"
-  title: "Ni subordination ni destruction"
-  notes: ""
+  title: "Des égaux ne sont pas des instruments"
+  notes: |-
+    {coral}**Égaux en facultés, les hommes ne sont pas faits pour l'usage les uns des autres :**{/coral} **rien ne les autorise à se détruire, comme ils le font des bêtes.**
+
+    **La seconde raison se passe du maître.** Après l'argument de l'ouvrage, Locke en donne un qui tient par la seule {violet}égalité{/violet} : il reprend le §4, où des créatures {teal}« {/teal}d'une même espèce et d'un même ordre{teal} »{/teal} devaient être égales {teal}« {/teal}sans nulle subordination{teal} »{/teal}, sauf déclaration manifeste de Dieu. Le §6 en tire la conséquence morale.
+
+    **L'argument tient à une prémisse sur l'usage.** {amber}__Une chose est faite pour l'usage d'une autre quand elle lui est inférieure__{/amber} : {yellow}les créatures d'un rang inférieur{/yellow} sont pour notre usage. {amber}__Or entre les hommes il n'y a pas de différence de rang__{/amber}, puisqu'ils ont les mêmes facultés et partagent une même {violet}communauté de nature{/violet}. {coral}Donc aucun homme n'est un moyen pour un autre{/coral}, et rien ne l'autorise à le détruire [*as if we were made for one anothers uses, as the inferior ranks of Creatures are for ours*].
+
+    ? Subordination (*Subordination*) : relation d'un être à un être de rang supérieur, qui l'autoriserait à en user. Locke la nie entre les hommes, non entre l'homme et les bêtes.
+
+    **La seconde raison complète la première.** L'ouvrage interdisait de disposer de la vie, la sienne comme celle d'autrui ; l'égalité interdit de faire d'autrui {red}un instrument{/red}. Elle prépare le refus de l'esclavage et de la domination naturelle que {sky}Filmer{/sky} donnait aux pères et aux rois.
+
+    ! L'égalité de Locke n'est pas celle de Hobbes, une égale capacité de se tuer : c'est une égalité de rang, qui fonde un interdit.
   passage:
     label: "§6"
     part: "La loi de nature"
     text: |-
-      Et étant doués des mêmes facultés dans la communauté de nature, on ne peut supposer aucune subordination entre nous, qui puisse nous autoriser à nous détruire les uns les autres, comme si nous étions faits pour les usages les uns des autres, de la même manière que les créatures d'un rang inférieur au nôtre, sont faites pour notre usage.
-  points: []
+      Et étant doués des mêmes facultés dans la {violet}communauté de nature{/violet}, {red}on ne peut supposer aucune *subordination* entre nous{/red}, qui puisse nous autoriser à nous détruire les uns les autres, {pink}comme si nous étions faits pour les usages les uns des autres{/pink}, de la même manière que {yellow}les créatures d'un rang inférieur au nôtre{/yellow}, sont faites pour notre usage.
+  points:
+  - id: "locke-st6-p3-1"
+    sentence: "« Et étant doués des mêmes facultés dans la communauté de nature, on ne peut supposer aucune *___* entre nous, qui puisse nous autoriser à nous détruire les uns les autres, »"
+    answer: "subordination"
+    alt: []
+  - id: "locke-st6-p3-2"
+    sentence: "« Et étant doués des ___ dans la communauté de nature, on ne peut supposer aucune *subordination* entre nous, qui puisse nous autoriser à nous détruire les uns les autres, »"
+    answer: "mêmes facultés"
+    alt: []
+  - id: "locke-st6-p3-3"
+    sentence: "« comme si nous étions faits pour ___, de la même manière que les créatures d'un rang inférieur au nôtre, sont faites pour notre usage. »"
+    answer: "les usages les uns des autres"
+    alt: []
+  - id: "locke-st6-p3-x1"
+    sentence: "Seconde raison du §6 : une chose est faite pour l'usage d'une autre quand elle lui est ___ ; or les hommes sont de même rang."
+    answer: "inférieure"
+    alt: []
+  - id: "locke-st6-p3-x2"
+    sentence: "Partageant une même **communauté de nature**, aucun homme n'est pour un autre un ___."
+    answer: "instrument"
+    alt: ["moyen"]
+  - id: "locke-st6-p3-x3"
+    sentence: "*Second Traité*, §4 : des créatures « d'une même espèce et d'un même ordre » doivent être égales « sans nulle ___ »."
+    answer: "subordination"
+    alt: []
+  - id: "locke-st6-p3-x4"
+    sentence: "L'égalité de Locke n'est pas, comme chez Hobbes, une égale capacité de **se tuer** : c'est une égalité de ___."
+    answer: "rang"
+    alt: []
+  - id: "locke-st6-p3-e1"
+    sentence: "La seconde raison du §6 prépare le refus de la domination naturelle que ___ donnait aux pères et aux rois."
+    answer: "Filmer"
+    alt: []
 - id: "locke-st6-p4"
-  title: "Se conserver et conserver les autres"
-  notes: ""
+  title: "Se conserver, conserver autrui"
+  notes: |-
+    {coral}**De la loi suivent deux devoirs :**{/coral} {green}**se conserver**{/green}**, et, quand sa propre conservation n'est pas en jeu,** {green}**conserver le reste des hommes**{/green}**, sans jamais attenter à leur vie ni à ce qui sert à la conserver, sauf pour punir un coupable.**
+
+    **Le « donc » tire les devoirs des deux raisons.** Le paragraphe s'achève là où la suite commence : l'exception {amber}« pour faire justice de quelque coupable »{/amber} ouvre le §7, où chacun reçoit le pouvoir d'exécuter la loi de nature. C'est ce pouvoir que les hommes remettront à la société (chap. IX, §128-130) : {coral}le droit de punir du gouvernement vient de là{/coral}.
+
+    **Le devoir envers soi est celui d'un soldat à son poste.** Envoyé au monde par un autre, je ne peux {yellow}quitter ma place de mon propre chef{/yellow} [*and not to quit his Station wilfully*]. La {sky}note de Mazel{/sky}, ôtée du texte, rapporte l'image aux Pythagoriciens et à {sky}Platon{/sky}. {coral}Le suicide est une désertion.{/coral}
+
+    **Le devoir envers autrui suit de la même raison, mais en second.** Les autres sont envoyés au même titre que moi : {amber}l'argument ne change pas, seul l'ordre de priorité change{/amber}. Ma conservation passe d'abord quand les deux entrent en conflit [*when his own Preservation comes not in competition*], et je ne dois que ce que je peux, {amber}« selon ses forces »{/amber} : {yellow}je n'ai pas à donner le pain sans lequel je mourrais{/yellow}.
+
+    **La liberté et les biens sont protégés parce qu'ils servent à vivre.** Locke étend l'interdit de tuer à {amber}ce qui tend à la conservation de la vie{/amber} : la liberté, la santé, les membres, les biens. {coral}Qui m'ôte ma liberté s'en prend déjà à ma vie{/coral}, ce qui fondera l'état de guerre contre celui qui veut me soumettre à son pouvoir absolu (chap. III, §17).
+
+    ! Le devoir de conserver autrui est positif, non seulement un devoir de ne pas nuire ; mais il est conditionné : il ne commande pas le sacrifice de soi.
   passage:
     label: "§6"
     part: "Les deux devoirs"
     text: |-
-      Chacun donc est obligé de se conserver lui-même, et de ne quitter point volontairement son poste, pour parler ainsi. Et lorsque sa propre conservation n'est point en danger, il doit, selon ses forces, conserver le reste des hommes, et à moins que ce ne soit pour faire justice de quelque coupable, il ne doit jamais ôter la vie à un autre, ou préjudicier à ce qui tend à la conservation de sa vie, par exemple, à sa liberté, à sa santé, à ses membres, à ses biens.
-  points: []
+      Chacun donc est {green}*obligé de se conserver lui-même*{/green}, et de {yellow}ne quitter point volontairement son poste{/yellow}, pour parler ainsi. Et lorsque sa propre conservation n'est point en danger, il doit, {amber}selon ses forces{/amber}, {green}*conserver le reste des hommes*{/green}, et à moins que ce ne soit {amber}pour faire justice de quelque coupable{/amber}, {pink}il ne doit jamais ôter la vie à un autre{/pink}, ou préjudicier à {violet}ce qui tend à la conservation de sa vie{/violet}, par exemple, à sa liberté, à sa santé, à ses membres, à ses biens.
+  points:
+  - id: "locke-st6-p4-1"
+    sentence: "« Chacun donc est *obligé de ___*, et de ne quitter point volontairement son poste, pour parler ainsi. »"
+    answer: "se conserver lui-même"
+    alt: []
+  - id: "locke-st6-p4-2"
+    sentence: "« Chacun donc est *obligé de se conserver lui-même*, et de ___, pour parler ainsi. »"
+    answer: "ne quitter point volontairement son poste"
+    alt: []
+  - id: "locke-st6-p4-3"
+    sentence: "« Et lorsque sa propre conservation n'est point en danger, il doit, selon ses forces, *___*, et à moins que ce ne soit pour faire justice de quelque coupable, il ne doit jamais ôter la vie à un autre, »"
+    answer: "conserver le reste des hommes"
+    alt: []
+  - id: "locke-st6-p4-4"
+    sentence: "« Et lorsque sa propre conservation n'est point en danger, il doit, selon ses forces, *conserver le reste des hommes*, et à moins que ce ne soit ___, il ne doit jamais ôter la vie à un autre, »"
+    answer: "pour faire justice de quelque coupable"
+    alt: []
+  - id: "locke-st6-p4-5"
+    sentence: "« il ne doit jamais ôter la vie à un autre, ou préjudicier à ___, par exemple, à sa liberté, à sa santé, à ses membres, à ses biens. »"
+    answer: "ce qui tend à la conservation de sa vie"
+    alt: []
+  - id: "locke-st6-p4-x1"
+    sentence: "Au §6, le **suicide** est une ___ : envoyé au monde par un autre, je ne peux quitter mon poste de mon propre chef."
+    answer: "désertion"
+    alt: []
+  - id: "locke-st6-p4-x2"
+    sentence: "Le devoir de conserver autrui passe __après__ le devoir de se conserver : il ne vaut que lorsque ma propre conservation n'entre pas en ___."
+    answer: "concurrence"
+    alt: ["conflit"]
+    explanation: "En anglais : « *when his own Preservation comes not in competition* »."
+  - id: "locke-st6-p4-x3"
+    sentence: "La liberté, la santé, les membres et les biens sont protégés au §6 parce qu'ils tendent à la ___ de la vie."
+    answer: "conservation"
+    alt: []
+  - id: "locke-st6-p4-x4"
+    sentence: "Qui veut m'ôter ma liberté s'en prend déjà à ma vie, ce qui fonde l'**état de ___** (chap. III, §17)."
+    answer: "guerre"
+    alt: []
+  - id: "locke-st6-p4-e1"
+    sentence: "L'exception « pour faire justice de quelque coupable » ouvre le §7, où chacun reçoit le **pouvoir d'___** la loi de nature."
+    answer: "exécuter"
+    alt: []
+- id: "locke-st6-o1"
+  title: "Ce que le texte fait penser de la liberté et du droit naturel"
+  notes: |-
+    **Le §6 fournit à la dissertation une thèse sur la** {violet}**liberté**{/violet}**, une sur le** {violet}**droit**{/violet}**, une sur la** {violet}**vie**{/violet}**.**
+
+    **La liberté n'est pas la licence.** {coral}Être libre, ce n'est pas pouvoir tout faire, c'est ne dépendre d'aucune volonté arbitraire, dans les bornes d'une loi.{/coral} La borne ne retire rien à la liberté : elle exclut ce qui la détruirait (la destruction de soi, la domination d'autrui). Le texte répond aux sujets du type « Être libre, est-ce faire ce que l'on veut ? », « La liberté a-t-elle des limites ? ».
+
+    **Le droit précède l'État.** Le juste et l'injuste ne sont pas des créations du souverain : {green}__la loi de nature oblige avant tout gouvernement__{/green}, et le gouvernement n'a de légitimité qu'à la protéger. C'est la racine du {violet}libéralisme politique{/violet} : des droits que nul pouvoir ne donne, donc que nul ne peut ôter. Sujets : « Le droit naturel est-il un droit ? », « L'État est-il la source du droit ? ».
+
+    **La vie n'est pas une propriété dont on dispose.** L'argument de l'ouvrage fait de la vie {amber}un dépôt, non une possession{/amber} : je la garde, je ne peux ni la détruire ni la vendre. Sujets : « Ma vie m'appartient-elle ? », « A-t-on le droit de disposer de soi ? ».
+
+    **Ce que le texte suppose sans le prouver.** Que Dieu existe et soit l'auteur des hommes, et que la raison connaisse sa loi. Sans Dieu, il reste la seconde raison, l'égalité de rang : elle interdit de faire d'autrui un instrument, mais {red}non de se détruire soi-même{/red}. C'est le point où une lecture laïque de Locke doit trouver un autre fondement.
+
+    ! Le §6 ne fait pas de la conservation de soi un simple droit, comme chez Hobbes : c'est un devoir, qui découle de ce que nous ne nous appartenons pas.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "locke-st6-o1-1"
+    sentence: "D'après le §6, la borne de la liberté ne lui retire rien : elle exclut ce qui la ___."
+    answer: "détruirait"
+    alt: []
+  - id: "locke-st6-o1-2"
+    sentence: "La loi de nature, qui oblige avant tout gouvernement, est la racine du **___ politique** : des droits que nul pouvoir ne donne."
+    answer: "libéralisme"
+    alt: []
+  - id: "locke-st6-o1-3"
+    sentence: "L'argument de l'ouvrage fait de la vie un ___, non une possession : je la garde, je ne peux ni la détruire ni la vendre."
+    answer: "dépôt"
+    alt: []
+  - id: "locke-st6-o1-4"
+    sentence: "Sans Dieu, l'égalité de rang interdit encore de faire d'autrui un instrument, mais non de ___."
+    answer: "se détruire soi-même"
+    alt: ["se détruire", "se tuer"]
+  - id: "locke-st6-o1-5"
+    sentence: "Chez Locke, la conservation de soi n'est pas un simple droit, comme chez Hobbes : c'est un ___."
+    answer: "devoir"
+    alt: []
+- id: "locke-st6-o2"
+  title: "Hobbes et Platon : le droit de nature et le poste"
+  notes: |-
+    **Deux confrontations éclairent le §6 : {sky}Hobbes{/sky}, dont il prend le contre-pied, et {sky}Platon{/sky}, dont il reprend l'image.**
+
+    **Le droit de nature de Hobbes est une liberté sans loi.** Le {violet}droit de nature{/violet} est {teal}« {/teal}la liberté que chacun a {teal}d'user de sa propre puissance, comme il le veut lui-même{/teal} pour la préservation de sa propre nature{teal} »{/teal} (*Léviathan*, XIV) ; dans la guerre de chacun contre chacun, {teal}« {/teal}rien ne peut être injuste{teal} »{/teal} (XIII). Le droit y est une {red}permission{/red}, la loi une {red}obligation qui la restreint{/red}, et les deux s'opposent. Chez Locke, {green}la liberté est d'emblée sous une loi{/green}, et la conservation de soi est un devoir avant d'être un droit.
+
+    | Point | Hobbes | Locke |
+    | L'état de nature | Sans loi : rien n'y est injuste | Sous la loi de nature, que la raison enseigne |
+    | La liberté naturelle | User de sa puissance comme on veut | Disposer de soi dans les bornes de la loi |
+    | La conservation de soi | Un droit | Un devoir |
+    | Le pouvoir politique | Institué pour sortir de la guerre | Institué pour protéger le droit qui le précède |
+
+    **Le poste de Locke est celui du *Phédon*.** Socrate y rapporte la formule des Mystères : {teal}« {/teal}Nous, les humains, sommes comme {teal}assignés à résidence et nul ne doit s'affranchir lui-même de ces liens ni s'évader »{/teal} (62b). L'argument est le même que celui de l'ouvrage : nous sommes {yellow}les troupeaux des dieux{/yellow}, et un maître s'irriterait qu'un esclave se tue sans son ordre. Locke y ajoute ce que Platon n'en tire pas : {coral}la conséquence politique{/coral}, qu'on ne peut donner à un autre un pouvoir qu'on n'a pas sur soi.
+
+    ! Ne pas confondre le droit de nature de Hobbes, qui est une liberté, et la loi de nature de Locke, qui est une obligation : Hobbes lui-même distingue *jus* et *lex*, mais sa loi de nature ne naît qu'avec la recherche de la paix, après le droit.
+  tables:
+  - table: point-hobbes-locke
+    exercises:
+    - {kind: bank, column: Locke}
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "locke-st6-o2-1"
+    sentence: "*Léviathan*, XIV : le droit de nature est « la liberté que chacun a d'___, comme il le veut lui-même pour la préservation de sa propre nature »."
+    answer: "user de sa propre puissance"
+    alt: []
+  - id: "locke-st6-o2-2"
+    sentence: "Chez Hobbes, le **droit de nature** est une ___, que la loi restreint ; chez Locke, la liberté est d'emblée sous une loi."
+    answer: "permission"
+    alt: ["liberté"]
+  - id: "locke-st6-o2-3"
+    sentence: "Platon, *Phédon*, 62b : « Nous, les humains, sommes comme ___ et nul ne doit s'affranchir lui-même de ces liens ni s'évader »."
+    answer: "assignés à résidence"
+    alt: []
+  - id: "locke-st6-o2-4"
+    sentence: "La formule du *Phédon* sur l'interdit de se donner la mort se trouve en ___."
+    answer: "62b"
+    alt: []
+  - id: "locke-st6-o2-5"
+    sentence: "À l'image du *Phédon*, Locke ajoute la **conséquence politique** : on ne peut donner à un autre un ___ qu'on n'a pas sur soi."
+    answer: "pouvoir"
+    alt: []
