@@ -145,7 +145,9 @@ l'épreuve :
   - L'épistémologie (dont, depuis le 2026-12-18, le groupe « Wittgenstein : le Tractatus »,
     `witt-tractatus1` à `witt-tractatus4`, tiré du Quizlet de l'utilisateur et de l'introduction
     de Chiara Pastorini ; citations du *Tractatus*, Préface et lettre à Ficker comprises, dans
-    la traduction de référence, celle de Chauviré et Plaud, GF, 2021, depuis le 2026-12-19)
+    la traduction de référence, celle de Chauviré et Plaud, GF, 2021, depuis le 2026-12-19 ; puis « Popper : conjectures et
+    réfutations », `sep-popper1` à `sep-popper3`, 2026-12-26, tiré de l'article de la SEP avec
+    `cours-sep`, Popper paraphrasé avec ses références faute de traduction fournie)
 - **La vie** : les sous-onglets de Plotin et Marx (Idées, Textes), le
   Repérage s'y appelant **Œuvres** (unités-œuvres sur les œuvres classiques
   du thème), et, à la place du Glossaire, **Sujets** : la liste des sujets

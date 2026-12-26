@@ -1,0 +1,397 @@
+# Cours tiré de l'article « Karl Popper » de la Stanford Encyclopedia of Philosophy
+# (révision du 31 juillet 2026), sections 5 à 7.
+#
+# Popper est paraphrasé, avec sa référence, faute de traduction disponible (voir sep-popper1).
+# Œuvres : La Logique de la découverte scientifique (1934), Conjectures et réfutations (1963),
+# La Connaissance objective (1972).
+# Laissé de côté : la section 11 (écrits de logique).
+
+id: "sep-popper2"
+title: "Comment le savoir progresse"
+subtitle: "Essais et erreurs, l'audace contre la probabilité, la vérisimilitude, les trois mondes"
+icon: "magnify"
+color: "orange"
+group: "Popper : conjectures et réfutations"
+lessons:
+- id: "sep-popper2-l1"
+  title: "Essayer, se tromper, recommencer"
+  notes: |-
+    **Aucune théorie n'est jamais prouvée. La science avance pourtant, parce qu'**{coral}**on apprend de ses erreurs**{/coral}**.**
+
+    **Tout commence par un problème.** Une attente est déçue, une explication manque. Le savant propose une réponse, qui va plus loin que ce qu'il sait : c'est une {violet}conjecture{/violet}. Puis il cherche à la réfuter. Le titre *Conjectures et réfutations* (1963) nomme ces deux temps.
+
+    **Comment la met-il à l'épreuve ?** En en tirant des conséquences. Popper compte quatre contrôles (*La Logique de la découverte scientifique*, §3) :
+
+    | Contrôle | Question posée |
+    | La cohérence | la théorie se contredit-elle ? |
+    | La forme | parle-t-elle du monde, ou est-ce une tautologie ? |
+    | La comparaison | fait-elle mieux que les théories connues ? |
+    | L'application | ce qu'elle annonce arrive-t-il ? |
+
+    **Seul le dernier fait appel à l'expérience.** Si la prédiction échoue, la théorie est {pink}falsifiée{/pink}. Si elle réussit, la théorie est {green}corroborée{/green}, jamais vérifiée.
+
+    **Faut-il abandonner aussitôt une théorie falsifiée ?** Non. {coral}On la garde tant qu'on n'en a pas de meilleure.{/coral} Savoir qu'une carte est fausse n'oblige pas à marcher sans carte.
+
+    **Et quand une théorie est-elle meilleure ?** Quand elle explique {amber}tout ce que l'autre expliquait{/amber}, et {amber}quelque chose de plus{/amber}. {yellow}Einstein rend compte de ce que Newton expliquait, et aussi du mouvement de Mercure, qui restait une énigme.{/yellow}
+
+    **De là une idée de la raison.** On la croit volontiers capable de {pink}prouver{/pink}. Pour Popper, être rationnel, c'est {coral}accepter la critique{/coral}. Il nomme cette position {violet}rationalisme critique{/violet}. Elle repose sur le {violet}faillibilisme{/violet} : {amber}toute connaissance peut être fausse{/amber}.
+
+    ! Le faillibilisme n'est pas le scepticisme. Le sceptique dit que nous ne savons rien. Popper dit que nous pouvons toujours nous tromper, donc aussi nous corriger.
+  points:
+  - id: "sep-popper2-l1-p1"
+    sentence: "Selon Popper, la science progresse parce qu'elle apprend de ses ___."
+    answer: "erreurs"
+    alt: []
+  - id: "sep-popper2-l1-p2"
+    sentence: "Une réponse **inventée**, qui dépasse ce que l'on sait et reste à tester, est une ___."
+    answer: "conjecture"
+    alt: []
+  - id: "sep-popper2-l1-p3"
+    sentence: "Popper demande d'abord à une théorie si elle ne se contredit pas : c'est le contrôle de sa ___."
+    answer: "cohérence"
+    alt: []
+  - id: "sep-popper2-l1-p4"
+    sentence: "Une théorie falsifiée est gardée tant qu'on n'en a pas de ___."
+    answer: "meilleure"
+    alt: []
+  - id: "sep-popper2-l1-p5"
+    sentence: "Une théorie est meilleure si elle explique tout ce que l'autre expliquait, et quelque chose de ___."
+    answer: "plus"
+    alt: []
+  - id: "sep-popper2-l1-p6"
+    sentence: "Pour Popper, être **rationnel**, ce n'est pas prouver, c'est accepter la ___."
+    answer: "critique"
+    alt: []
+  - id: "sep-popper2-l1-p7"
+    sentence: "La thèse selon laquelle **toute connaissance peut être fausse** est le ___."
+    answer: "faillibilisme"
+    alt: []
+  - id: "sep-popper2-l1-p8"
+    sentence: "Popper nomme sa propre position **rationalisme** ___."
+    answer: "critique"
+    alt: []
+  - id: "sep-popper2-l1-p9"
+    sentence: "Le dernier des quatre contrôles, le seul qui fasse appel à l'**expérience**, est celui de l'___."
+    answer: "application"
+    alt: []
+  - id: "sep-popper2-l1-p10"
+    sentence: "L'énigme que la relativité explique, et que Newton n'expliquait pas, est le mouvement de la planète ___."
+    answer: "Mercure"
+    alt: []
+- id: "sep-popper2-l2"
+  title: "Pourquoi préférer l'improbable"
+  notes: |-
+    **Entre deux théories, on croit devoir choisir la plus probable. Popper soutient l'inverse :** {coral}**la meilleure théorie est la plus improbable**{/coral}**.**
+
+    **L'idée choque. Un exemple la rend évidente.**
+    - {pink}« Il pleuvra ou il ne pleuvra pas. »{/pink} C'est certain, et cela n'apprend rien.
+    - « Il pleuvra demain. » C'est moins sûr, et plus instructif.
+    - {green}« Il pleuvra demain à Lyon à huit heures. »{/green} C'est très improbable, et cela apprend beaucoup.
+
+    **Ce que l'on gagne en information, on le perd en probabilité.** Popper appelle {violet}contenu{/violet} d'une théorie {amber}l'ensemble de ce qu'elle affirme{/amber}. {coral}Le contenu et la probabilité varient en sens inverse{/coral} (*Conjectures et réfutations*, chap. X).
+
+    **Or la science veut du contenu.** Une théorie qui dit beaucoup se laisse prendre en défaut en beaucoup de points. {green}Elle est donc plus testable.{/green} D'où cette chaîne :
+
+    | Quand le contenu augmente | Effet |
+    | La probabilité | baisse |
+    | La testabilité | augmente |
+    | L'intérêt pour la science | augmente |
+
+    **Mais une théorie audacieuse peut être fausse.** C'est pourquoi l'audace ne suffit pas : il faut encore que la théorie {coral}surmonte des tests sévères{/coral}. {yellow}Un fou aussi dit des choses improbables.{/yellow} On cherche {green}des idées hardies qui résistent{/green}.
+
+    **Peut-on tout mettre en question à la fois ?** Non. Tester une idée suppose d'en admettre d'autres : {yellow}le bon état du télescope, les lois de l'optique{/yellow}. Popper parle de {violet}savoir d'arrière-plan{/violet}. {amber}On l'admet pour un temps, sans le tenir pour établi.{/amber} S'il devient suspect, on le testera à son tour. {coral}La critique avance donc morceau par morceau.{/coral}
+
+    **Comment savoir alors ce qu'il faut incriminer ?** Aucune règle ne le garantit. Les tests répétés montrent le plus souvent d'où vient le mal. Cette réponse modeste sera le point où ses critiques l'attendent.
+  points:
+  - id: "sep-popper2-l2-p1"
+    sentence: "Contre l'opinion courante, Popper préfère la théorie la plus ___, parce qu'elle en dit davantage."
+    answer: "improbable"
+    alt: []
+  - id: "sep-popper2-l2-p2"
+    sentence: "L'ensemble de ce qu'une théorie **affirme** est appelé par Popper son ___."
+    answer: "contenu"
+    alt: []
+  - id: "sep-popper2-l2-p3"
+    sentence: "Quand le contenu d'une théorie augmente, sa ___ diminue."
+    answer: "probabilité"
+    alt: []
+  - id: "sep-popper2-l2-p4"
+    sentence: "Une théorie qui dit beaucoup peut être prise en défaut en beaucoup de points : elle est plus ___."
+    answer: "testable"
+    alt: ["falsifiable"]
+  - id: "sep-popper2-l2-p5"
+    sentence: "« Il pleuvra ou il ne pleuvra pas » : la phrase est certaine, mais elle n'___ rien."
+    answer: "apprend"
+    alt: []
+  - id: "sep-popper2-l2-p6"
+    sentence: "L'audace d'une théorie ne suffit pas : elle doit encore surmonter des ___ sévères."
+    answer: "tests"
+    alt: ["contrôles", "épreuves"]
+  - id: "sep-popper2-l2-p7"
+    sentence: "Ce qu'on **admet provisoirement** pour pouvoir tester une idée est le savoir d'___."
+    answer: "arrière-plan"
+    alt: []
+  - id: "sep-popper2-l2-p8"
+    sentence: "On ne peut mettre toute une théorie en question d'un seul coup : la critique avance par ___."
+    answer: "morceaux"
+    alt: ["parties", "étapes"]
+  - id: "sep-popper2-l2-p9"
+    sentence: "Pour Popper, le savoir d'arrière-plan est admis, sans jamais être tenu pour ___."
+    answer: "établi"
+    alt: ["certain", "prouvé"]
+- id: "sep-popper2-l3"
+  title: "S'approcher de la vérité"
+  notes: |-
+    **Une objection se présente. Si toute théorie peut être fausse, passer de l'une à l'autre, est-ce progresser, ou seulement changer d'erreur ?** Popper répond : {coral}**une théorie fausse peut être plus proche de la vérité qu'une autre**{/coral}**.**
+
+    **Il s'était d'abord méfié du mot vérité.** Le logicien {sky}Tarski{/sky} le rassure. Il montre qu'on peut parler sans confusion de la vérité comme {violet}correspondance{/violet} : {amber}un énoncé est vrai s'il s'accorde avec les faits{/amber}. {yellow}« La neige est blanche » est vrai si la neige est blanche.{/yellow}
+
+    **Popper compare la vérité à un sommet dans les nuages.** L'alpiniste peut ignorer s'il l'a atteint. {green}Il n'en a pas moins un but{/green} (*Conjectures et réfutations*, chap. X). {coral}La vérité règle la recherche, même si rien ne nous dit que nous la tenons.{/coral}
+
+    **Comment mesurer la distance ?** Par la {violet}vérisimilitude{/violet}, ou proximité à la vérité. Toute théorie a des conséquences. Rangeons-les en deux tas :
+
+    | | Ce qu'il contient |
+    | Contenu de vérité | les conséquences vraies de la théorie |
+    | Contenu de fausseté | ses conséquences fausses |
+
+    **Une théorie est plus proche de la vérité qu'une autre** si elle a {green}plus de conséquences vraies, sans en avoir plus de fausses{/green}, ou {green}moins de fausses, sans perdre de vraies{/green}. {yellow}Newton est réfuté. Il reste bien plus proche de la vérité que Ptolémée.{/yellow}
+
+    **L'idée change le visage de la doctrine.** Jusqu'ici, la science semblait seulement {pink}éliminer des erreurs{/pink}. Elle peut maintenant se dire {coral}en marche vers le vrai{/coral}. Popper se déclare {violet}réaliste{/violet} : {amber}les théories parlent d'un monde qui ne dépend pas de nous{/amber}, elles ne sont pas de simples outils de calcul.
+
+    ! Vérisimilitude n'est pas probabilité. Une phrase banale est très probable, mais elle nous laisse loin de la vérité entière, car elle n'en dit presque rien.
+  points:
+  - id: "sep-popper2-l3-p1"
+    sentence: "Pour Popper, passer d'une théorie fausse à une autre peut être un progrès, si la seconde est plus ___ de la vérité."
+    answer: "proche"
+    alt: []
+  - id: "sep-popper2-l3-p2"
+    sentence: "La **proximité d'une théorie à la vérité** est appelée par Popper ___."
+    answer: "vérisimilitude"
+    alt: ["vérissimilitude"]
+  - id: "sep-popper2-l3-p3"
+    sentence: "Le logicien qui a convaincu Popper qu'on pouvait parler de **vérité** est ___."
+    answer: "Tarski"
+    alt: ["Alfred Tarski"]
+  - id: "sep-popper2-l3-p4"
+    sentence: "Dire qu'un énoncé est vrai s'il s'accorde avec les faits, c'est concevoir la vérité comme ___."
+    answer: "correspondance"
+    alt: []
+  - id: "sep-popper2-l3-p5"
+    sentence: "Popper compare la vérité à un ___ dans les nuages : on peut ignorer si on l'a atteint."
+    answer: "sommet"
+    alt: []
+  - id: "sep-popper2-l3-p6"
+    sentence: "L'ensemble des **conséquences vraies** d'une théorie est son contenu de ___."
+    answer: "vérité"
+    alt: []
+  - id: "sep-popper2-l3-p7"
+    sentence: "Une théorie gagne en vérisimilitude si elle perd des conséquences ___ sans en perdre de vraies."
+    answer: "fausses"
+    alt: []
+  - id: "sep-popper2-l3-p8"
+    sentence: "Contre ceux qui font des théories de simples outils de calcul, Popper se dit ___."
+    answer: "réaliste"
+    alt: []
+  - id: "sep-popper2-l3-p9"
+    sentence: "L'exemple d'une théorie **réfutée**, mais bien plus proche de la vérité que celle de Ptolémée, est celle de ___."
+    answer: "Newton"
+    alt: []
+  - id: "sep-popper2-l3-p10"
+    sentence: "Une phrase banale est très probable, mais de faible vérisimilitude, car elle ne dit presque ___."
+    answer: "rien"
+    alt: []
+- id: "sep-popper2-l4"
+  title: "Une définition qui échoue"
+  notes: |-
+    **L'idée de vérisimilitude est claire, mais sa définition ne l'est pas. En 1974,** {coral}**deux logiciens montrent qu'elle ne s'applique jamais là où l'on en a besoin**{/coral}**.**
+
+    **Où en a-t-on besoin ?** Pour comparer deux théories {amber}fausses{/amber}. C'est le cas courant : nos théories sont des approximations. {yellow}Un économiste sait que son modèle simplifie. Il veut savoir s'il simplifie moins mal qu'un autre.{/yellow}
+
+    **{sky}Miller{/sky} et {sky}Tichý{/sky} font voir ce qui bloque.** Prenons une théorie fausse, A. J'en propose une autre, B, qui en dit plus, mais qui est encore fausse.
+    - B a {green}une conséquence vraie de plus{/green}. Appelons-la V.
+    - B contient aussi une erreur. Appelons-la E.
+    - Alors B affirme {pink}« V et E »{/pink}. Cette phrase est fausse, puisque E est fausse. Et A ne l'affirmait pas.
+
+    {coral}En gagnant une vérité, B a donc gagné une fausseté.{/coral} Dans l'autre sens, retirer une erreur fait aussi perdre une vérité. {amber}La comparaison n'aboutit jamais entre deux théories fausses.{/amber}
+
+    **Popper reconnaît la faute** (*La Connaissance objective*, appendice). Mais il distingue deux choses :
+
+    | | Ce qu'il en pense |
+    | La définition | elle est mauvaise |
+    | L'idée | elle reste bonne |
+
+    **Un échec de définition ne prouve pas que le problème soit vain.** Peut-être faut-il comparer les théories {green}par rapport à un problème donné{/green}, et non dans l'absolu. Popper ajoute qu'il n'a jamais cru possible de {pink}chiffrer{/pink} cette proximité. L'idée a une valeur {violet}heuristique{/violet} : {amber}elle guide la recherche, sans se calculer{/amber}.
+
+    **La réponse n'a pas convaincu tout le monde.** L'enjeu est lourd. {coral}Si l'on ne peut pas dire qu'une théorie fausse est plus vraie qu'une autre, que veut dire le progrès ?{/coral} {sky}Kuhn{/sky} répondra qu'il faut le définir sans la vérité.
+  points:
+  - id: "sep-popper2-l4-p1"
+    sentence: "La définition de la vérisimilitude échoue dès qu'on compare deux théories ___."
+    answer: "fausses"
+    alt: []
+  - id: "sep-popper2-l4-p2"
+    sentence: "Les deux logiciens qui ont ruiné en 1974 la définition de Popper sont Tichý et ___."
+    answer: "Miller"
+    alt: ["David Miller"]
+  - id: "sep-popper2-l4-p3"
+    sentence: "Entre deux théories fausses, gagner une vérité, c'est aussi gagner une ___."
+    answer: "fausseté"
+    alt: ["erreur"]
+  - id: "sep-popper2-l4-p4"
+    sentence: "Si V est vrai et E est faux, la phrase « V et E » est ___."
+    answer: "fausse"
+    alt: []
+  - id: "sep-popper2-l4-p5"
+    sentence: "Popper abandonne sa définition de la vérisimilitude, mais il garde l'___."
+    answer: "idée"
+    alt: []
+  - id: "sep-popper2-l4-p6"
+    sentence: "Une notion qui **guide la recherche** sans se laisser calculer a une valeur ___."
+    answer: "heuristique"
+    alt: []
+  - id: "sep-popper2-l4-p7"
+    sentence: "Popper suggère de comparer les théories non dans l'absolu, mais par rapport à un ___ donné."
+    answer: "problème"
+    alt: []
+  - id: "sep-popper2-l4-p8"
+    sentence: "Comparer des théories fausses est le cas courant, car nos théories ne sont que des ___."
+    answer: "approximations"
+    alt: []
+  - id: "sep-popper2-l4-p9"
+    sentence: "Celui qui définira le progrès de la science **sans la vérité** est ___."
+    answer: "Kuhn"
+    alt: ["Thomas Kuhn"]
+- id: "sep-popper2-l5"
+  title: "Une connaissance sans sujet"
+  notes: |-
+    **On dit : « je sais ». La connaissance serait un état de l'esprit. Popper le conteste dans** ***La Connaissance objective*** **(1972) :** {coral}**le savoir scientifique existe hors des têtes**{/coral}**.**
+
+    **Il combat le {violet}psychologisme{/violet}.** On entend par là l'idée que la connaissance s'explique {amber}par ce que ressent celui qui connaît{/amber} : sa conviction, son sentiment d'évidence. Or {pink}une conviction ne prouve rien{/pink}. On peut être sûr et se tromper.
+
+    **Il faut donc distinguer deux sens du mot.**
+
+    | | En quel sens | Où elle est |
+    | Connaissance subjective | je sais, je crois, je m'attends à | dans un esprit |
+    | Connaissance objective | ce que dit une théorie | dans les livres, les bibliothèques |
+
+    {yellow}Une table de logarithmes contient des résultats que personne n'a jamais lus. Ils y sont pourtant, vrais ou faux.{/yellow} {coral}C'est une connaissance {violet}sans sujet connaissant{/violet}{/coral} (chap. III).
+
+    **Pourquoi y tenir ?** Parce que {green}seul ce qui est formulé peut être critiqué{/green}. Une croyance enfermée en moi échappe à la discussion. Écrite, elle est livrée à tous. {coral}L'objectivité est la condition de la critique.{/coral}
+
+    **D'où vient cette connaissance ? De l'évolution.** Les vivants façonnent leur milieu : {yellow}l'abeille fait la ruche, le castor le barrage{/yellow}. L'homme produit {green}des mythes, des œuvres, des théories{/green}. Ce sont des outils hors du corps.
+
+    **Et ces outils évoluent.** Popper en donne le schéma (chap. VII) :
+
+    | Étape | Ce qui se passe |
+    | P1 | un problème se pose |
+    | TT | on essaie une théorie |
+    | EE | on élimine les erreurs |
+    | P2 | de nouveaux problèmes naissent |
+
+    **Les théories luttent donc comme des espèces.** Il y a cependant une différence. {pink}L'animal périt avec son erreur.{/pink} {green}L'homme laisse mourir ses théories à sa place.{/green}
+  points:
+  - id: "sep-popper2-l5-p1"
+    sentence: "Pour Popper, le savoir scientifique n'est pas un état de l'esprit : il existe hors des ___."
+    answer: "têtes"
+    alt: ["esprits"]
+  - id: "sep-popper2-l5-p2"
+    sentence: "Expliquer la connaissance par les **convictions** de celui qui connaît, c'est tomber dans le ___."
+    answer: "psychologisme"
+    alt: []
+  - id: "sep-popper2-l5-p3"
+    sentence: "Une table de logarithmes que nul n'a lue contient une connaissance sans ___ connaissant."
+    answer: "sujet"
+    alt: []
+  - id: "sep-popper2-l5-p4"
+    sentence: "La connaissance **contenue dans les livres** est dite par Popper ___."
+    answer: "objective"
+    alt: []
+  - id: "sep-popper2-l5-p5"
+    sentence: "Une croyance ne peut être critiquée que si elle est d'abord ___."
+    answer: "formulée"
+    alt: ["exprimée", "écrite"]
+  - id: "sep-popper2-l5-p6"
+    sentence: "Les théories sont pour l'homme ce que le barrage est au ___ : un outil hors du corps."
+    answer: "castor"
+    alt: []
+  - id: "sep-popper2-l5-p7"
+    sentence: "Dans le schéma de Popper, l'étape **EE** est l'élimination des ___."
+    answer: "erreurs"
+    alt: []
+  - id: "sep-popper2-l5-p8"
+    sentence: "Le schéma de Popper part d'un problème et aboutit à de nouveaux ___."
+    answer: "problèmes"
+    alt: []
+  - id: "sep-popper2-l5-p9"
+    sentence: "L'animal périt avec son erreur ; l'homme laisse mourir à sa place ses ___."
+    answer: "théories"
+    alt: []
+  - id: "sep-popper2-l5-p10"
+    sentence: "Le livre où Popper expose la **connaissance sans sujet** est *La Connaissance* ___."
+    answer: "*objective*"
+    alt: ["objective"]
+- id: "sep-popper2-l6"
+  title: "Les trois mondes"
+  notes: |-
+    **Si les théories ne sont ni des choses ni des états d'âme, où sont-elles ? Popper répond qu'**{coral}**il y a trois mondes, et non un ou deux**{/coral}**.**
+
+    | Monde | Ce qu'il contient | Exemple |
+    | Monde 1 | les corps et leurs états | un bloc de marbre |
+    | Monde 2 | les états de conscience | l'émotion de Michel-Ange |
+    | Monde 3 | les produits de l'esprit | *L'Esclave mourant* |
+
+    **Il se sépare ainsi de deux doctrines.** Le {pink}physicalisme{/pink} ramène tout au monde 1. Le {pink}dualisme{/pink}, celui de {sky}Descartes{/sky}, compte {amber}les corps et les esprits{/amber}. {green}Aucun ne fait place aux contenus de pensée.{/green}
+
+    **Mais le monde 3 n'est-il pas une façon de parler ?** Une symphonie n'est-elle pas faite de sons, et de ce qu'on ressent ? Popper donne deux raisons.
+    - **{green}Les œuvres dépassent leur auteur.{/green}** Une théorie a des conséquences que son inventeur n'a pas vues. {yellow}Nous avons créé les nombres. Nous n'avons pas décidé qu'il y aurait une infinité de nombres premiers : nous l'avons découvert.{/yellow}
+    - **{green}Elles ont entre elles des liens logiques.{/green}** Deux théories peuvent {amber}se contredire{/amber}. Deux émotions ne le peuvent pas : elles se succèdent, ou se combattent.
+
+    **Le monde 3 a donc un statut singulier.** {coral}Nous l'avons fait, et il ne dépend plus de nous.{/coral} Les Idées de {sky}Platon{/sky} sont {pink}éternelles{/pink}. Celles de Popper sont {green}produites{/green}, et elles ont une histoire.
+
+    **Est-il réel ?** Popper répond par un critère : {amber}est réel ce qui peut agir{/amber}. {yellow}Une théorie physique a changé des villes.{/yellow} {coral}Le monde 3 agit sur le monde 1{/coral}, mais {green}toujours par le monde 2{/green} : il faut quelqu'un qui comprenne la théorie et s'en serve.
+
+    ! Le livre imprimé appartient au monde 1. Ce qu'il dit appartient au monde 3. On peut brûler l'un sans réfuter l'autre.
+  points:
+  - id: "sep-popper2-l6-p1"
+    sentence: "Aux corps et aux esprits, Popper ajoute un ___ monde, celui des produits de l'esprit."
+    answer: "troisième"
+    alt: []
+  - id: "sep-popper2-l6-p2"
+    sentence: "Les **états de conscience** appartiennent, chez Popper, au monde ___."
+    answer: "2"
+    alt: ["deux"]
+  - id: "sep-popper2-l6-p3"
+    sentence: "Les **théories et les œuvres**, prises dans leur contenu, appartiennent au monde ___."
+    answer: "3"
+    alt: ["trois"]
+  - id: "sep-popper2-l6-p4"
+    sentence: "La doctrine qui ramène tout au **monde 1** est le ___."
+    answer: "physicalisme"
+    alt: ["matérialisme"]
+  - id: "sep-popper2-l6-p5"
+    sentence: "La doctrine de Descartes, qui ne compte que des corps et des esprits, est le ___."
+    answer: "dualisme"
+    alt: []
+  - id: "sep-popper2-l6-p6"
+    sentence: "Les objets du monde 3 dépassent leur auteur : nous avons créé les nombres, nous avons ___ l'infinité des nombres premiers."
+    answer: "découvert"
+    alt: []
+  - id: "sep-popper2-l6-p7"
+    sentence: "Deux théories peuvent se ___, ce que deux émotions ne peuvent pas faire."
+    answer: "contredire"
+    alt: []
+  - id: "sep-popper2-l6-p8"
+    sentence: "Les Idées de Platon sont éternelles ; les objets du monde 3 sont au contraire ___ par l'homme."
+    answer: "produits"
+    alt: ["créés"]
+  - id: "sep-popper2-l6-p9"
+    sentence: "Popper tient pour **réel** ce qui peut ___."
+    answer: "agir"
+    alt: []
+  - id: "sep-popper2-l6-p10"
+    sentence: "Le monde 3 n'agit sur les choses que par l'intermédiaire du monde ___."
+    answer: "2"
+    alt: ["deux"]
+  - id: "sep-popper2-l6-p11"
+    sentence: "Un livre imprimé, comme **objet de papier**, appartient au monde ___."
+    answer: "1"
+    alt: ["un"]

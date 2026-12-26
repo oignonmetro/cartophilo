@@ -1,0 +1,376 @@
+# Cours tiré de l'article « Karl Popper » de la Stanford Encyclopedia of Philosophy
+# (révision du 31 juillet 2026), introduction et sections 1 à 4.
+#
+# Popper est paraphrasé, avec sa référence : les traductions françaises (La Logique de la
+# découverte scientifique, trad. Thyssen-Rutten et Devaux, Payot ; Conjectures et réfutations,
+# trad. de Launay, Payot) sont sous droits et n'étaient pas disponibles. Seule phrase citée :
+# Conjectures et réfutations, trad. de Launay, p. 64, d'après Wikiquote. À citer quand les textes
+# seront fournis.
+# Laissé de côté : la biographie, sauf ce qui explique la naissance du critère.
+
+id: "sep-popper1"
+title: "La science prend des risques"
+subtitle: "Le problème de la démarcation, l'induction refusée, la falsifiabilité, les énoncés de base"
+icon: "magnify"
+color: "orange"
+group: "Popper : conjectures et réfutations"
+lessons:
+- id: "sep-popper1-l1"
+  title: "Freud, Marx, Einstein"
+  notes: |-
+    **Popper part d'un étonnement de jeunesse :** {coral}**les théories qui expliquent tout sont les plus suspectes**{/coral}**.**
+
+    **La scène est Vienne, en 1919.** {sky}Popper{/sky} a dix-sept ans. Il est quelque temps marxiste, travaille auprès d'enfants dans une clinique d'{sky}Adler{/sky}, et entend {sky}Einstein{/sky} parler de la relativité. Tous se disent savants. Pourtant quelque chose les sépare (*Conjectures et réfutations*, chap. I).
+
+    **Prenons la psychanalyse.** {yellow}Un homme pousse un enfant à l'eau. Un autre se jette à l'eau pour le sauver.{/yellow} Le premier souffre d'un refoulement, le second a réussi sa sublimation. Quoi que fasse un homme, la théorie {pink}a une explication prête{/pink}. On y voit une force. {coral}C'est sa faiblesse{/coral} : {amber}aucune conduite concevable ne pourrait la contredire{/amber}. Elle n'annonce donc rien.
+
+    **Prenons Einstein.** Sa théorie annonce que la lumière d'une étoile est déviée près du Soleil. C'était {green}très improbable{/green} aux yeux de la physique de Newton. {sky}Eddington{/sky} le vérifie lors de l'éclipse de 1919. {green}Si la lumière n'avait pas dévié, la théorie tombait.{/green}
+
+    **Le marxisme est un troisième cas.** Il a d'abord fait de vraies prédictions : il était scientifique. Elles ont échoué. Ses partisans l'ont alors {pink}réinterprété pour le sauver{/pink}. Ils y ont ajouté des hypothèses {violet}*ad hoc*{/violet}, c'est-à-dire {amber}faites seulement pour échapper à l'échec{/amber}.
+
+    | | Face aux faits | Statut |
+    | Relativité | elle pourrait être démentie | science |
+    | Psychanalyse | rien ne peut la démentir | non-science |
+    | Marxisme | démenti, puis rafistolé | science devenue dogme |
+
+    **D'où la phrase qui résume tout.** Pour une théorie, {teal}« l'irréfutabilité n'est pas (comme on l'imagine souvent) vertu mais défaut »{/teal} (*Conjectures et réfutations*, chap. I).
+
+    ! Popper ne dit pas que Freud a tort, ni que ses idées sont sans valeur. Il y voit des suggestions intéressantes, comme dans les mythes, mais qu'on ne peut pas encore mettre à l'épreuve.
+  points:
+  - id: "sep-popper1-l1-p1"
+    sentence: "Pour Popper, une théorie qui **explique tout** n'en est pas plus forte : c'est au contraire le signe de sa ___."
+    answer: "faiblesse"
+    alt: []
+  - id: "sep-popper1-l1-p2"
+    sentence: "Ce que Popper reproche à la psychanalyse, c'est qu'aucune conduite humaine concevable ne pourrait la ___."
+    answer: "contredire"
+    alt: ["réfuter", "démentir"]
+  - id: "sep-popper1-l1-p3"
+    sentence: "La théorie qui sert à Popper de **modèle** de science, parce qu'elle risquait d'être démentie, est la ___."
+    answer: "relativité"
+    alt: ["théorie de la relativité"]
+  - id: "sep-popper1-l1-p4"
+    sentence: "La relativité a été mise à l'épreuve en 1919 par l'observation d'une ___ de Soleil."
+    answer: "éclipse"
+    alt: []
+  - id: "sep-popper1-l1-p5"
+    sentence: "Celui qui confirma en 1919 la **déviation de la lumière** près du Soleil est ___."
+    answer: "Eddington"
+    alt: []
+  - id: "sep-popper1-l1-p6"
+    sentence: "Une hypothèse ajoutée à une théorie **seulement pour lui éviter l'échec** est dite ___."
+    answer: "*ad hoc*"
+    alt: ["ad hoc"]
+  - id: "sep-popper1-l1-p7"
+    sentence: "À la différence de la psychanalyse, le ___ a d'abord été scientifique, car il faisait de vraies prédictions."
+    answer: "marxisme"
+    alt: []
+  - id: "sep-popper1-l1-p8"
+    sentence: "Popper renverse l'opinion courante sur les théories que rien ne **dément** : « l'irréfutabilité n'est pas (comme on l'imagine souvent) vertu mais ___ »"
+    answer: "défaut"
+    alt: []
+    citation: true
+    explanation: "Popper, *Conjectures et réfutations*, chap. I, trad. de Launay."
+  - id: "sep-popper1-l1-p9"
+    sentence: "Popper juge la psychanalyse proche des ___ : ils peuvent éclairer, sans être des sciences."
+    answer: "mythes"
+    alt: []
+- id: "sep-popper1-l2"
+  title: "Le problème de la démarcation"
+  notes: |-
+    **Ce que l'expérience de Vienne révélait est un problème général :** {coral}**à quoi reconnaît-on qu'une théorie est scientifique ?**{/coral} Popper l'appelle le {violet}problème de la démarcation{/violet}, et il en fait la question centrale de la philosophie des sciences (*La Logique de la découverte scientifique*, §4).
+
+    **Deux réponses étaient alors en faveur.**
+    - {pink}L'ancienne{/pink} vient de {sky}Bacon{/sky} : la science se distingue {amber}par sa méthode, l'induction{/amber}. Elle observe, puis généralise.
+    - {pink}La nouvelle{/pink} est celle du {violet}cercle de Vienne{/violet} : un énoncé qu'on ne peut pas {amber}vérifier{/amber} n'a {amber}pas de sens{/amber}. La métaphysique serait un bruit sans signification.
+
+    **Popper les refuse toutes deux.** Contre la première, il montre que l'induction n'existe pas. Contre la seconde, il fait une remarque simple : {coral}les lois de la nature non plus ne se vérifient pas{/coral}. {yellow}« Tous les corps s'attirent » porte sur une infinité de cas.{/yellow} À vouloir détruire la métaphysique, on détruit la physique avec elle.
+
+    **Il propose un autre critère, la {violet}falsifiabilité{/violet}.** {green}Une théorie est scientifique si une observation possible peut la contredire{/green} (§6). *Possible* est le mot important. Une théorie falsifiable {amber}n'est pas une théorie fausse{/amber} : c'est une théorie dont on sait dire {coral}ce qui la rendrait fausse{/coral}.
+
+    **La question n'est plus celle du sens.** Le critère sépare deux sortes d'énoncés qui veulent tous dire quelque chose :
+
+    | | Cercle de Vienne | Popper |
+    | Critère | vérifier | falsifier |
+    | Ce qu'il sépare | le sens et le non-sens | la science et la non-science |
+    | La métaphysique | n'a pas de sens | a un sens, sans être une science |
+
+    **La métaphysique est donc sauvée.** Elle peut même servir la science. {yellow}L'atomisme fut une idée de philosophe avant d'être une théorie qu'on teste.{/yellow}
+
+    ? Falsifiable : se dit d'une théorie qu'une observation possible pourrait contredire. On dit aussi *réfutable*.
+  points:
+  - id: "sep-popper1-l2-p1"
+    sentence: "Distinguer la science de ce qui n'en est pas une, c'est ce que Popper appelle le problème de la ___."
+    answer: "démarcation"
+    alt: []
+  - id: "sep-popper1-l2-p2"
+    sentence: "Le **critère** de la science, pour Popper, est la ___ : une observation possible doit pouvoir contredire la théorie."
+    answer: "falsifiabilité"
+    alt: ["réfutabilité"]
+  - id: "sep-popper1-l2-p3"
+    sentence: "Pour le **cercle de Vienne**, un énoncé qu'on ne peut pas vérifier n'a pas de ___."
+    answer: "sens"
+    alt: []
+  - id: "sep-popper1-l2-p4"
+    sentence: "Popper objecte au cercle de Vienne que les ___ de la nature, elles non plus, ne se vérifient pas."
+    answer: "lois"
+    alt: []
+  - id: "sep-popper1-l2-p5"
+    sentence: "Dire qu'une théorie est falsifiable, ce n'est pas dire qu'elle est ___, mais qu'on sait ce qui la démentirait."
+    answer: "fausse"
+    alt: []
+  - id: "sep-popper1-l2-p6"
+    sentence: "Selon Popper, la **métaphysique** n'est pas une science, mais elle garde un ___."
+    answer: "sens"
+    alt: []
+  - id: "sep-popper1-l2-p7"
+    sentence: "Selon la tradition issue de **Bacon**, la science se reconnaît à sa méthode, l'___."
+    answer: "induction"
+    alt: []
+  - id: "sep-popper1-l2-p8"
+    sentence: "L'exemple d'une idée **métaphysique** devenue plus tard une théorie testable est l'___."
+    answer: "atomisme"
+    alt: []
+  - id: "sep-popper1-l2-p9"
+    sentence: "La question que le critère de Popper ne pose plus, au contraire de celui du cercle de Vienne, est celle de la ___ des énoncés."
+    answer: "signification"
+    alt: []
+- id: "sep-popper1-l3"
+  title: "La science se passe d'induction"
+  notes: |-
+    **Reste à prouver que la science ne procède pas par induction.** Popper va plus loin qu'une critique : {coral}**l'induction n'est pas une mauvaise méthode, c'est une méthode que personne n'emploie**{/coral}**.**
+
+    **Il part de {sky}Hume{/sky}.** L'{violet}induction{/violet} passe de {amber}cas observés{/amber} à {amber}une loi universelle{/amber}. {yellow}J'ai vu mille cygnes blancs, donc tous les cygnes sont blancs.{/yellow} Or mille cas ne prouvent pas le suivant. Dira-t-on que l'induction a toujours réussi ? C'est encore une induction : {pink}on tourne en rond{/pink}.
+
+    **Hume en tirait une conclusion inquiétante.** Nous croyons aux lois {pink}par habitude{/pink}, sans raison. La science reposerait sur une croyance aveugle.
+
+    **Popper garde l'argument et refuse la conclusion.** {green}Si la science n'induit jamais, l'échec de l'induction ne la touche pas.{/green}
+
+    **Mais ne commence-t-elle pas par observer ?** Non, car {coral}on n'observe jamais sans une question{/coral}. {yellow}Popper raconte qu'il disait à ses étudiants : « Observez. » Ils demandaient : « Quoi ? »{/yellow} (*Conjectures et réfutations*, chap. I) Il faut un intérêt, un problème, une attente. Toute observation est {violet}chargée de théorie{/violet} : {amber}ce que je vois dépend de ce que je cherche{/amber}.
+
+    **D'où viennent alors les théories ?** De l'imagination. Popper cite {sky}Einstein{/sky} : aucun chemin logique ne mène aux lois, on n'y parvient que par une {green}intuition{/green} nourrie d'une sorte d'amour des objets de l'expérience (*La Logique de la découverte scientifique*, §2). Le savant {coral}invente d'abord, et contrôle ensuite{/coral}.
+
+    | | L'inductiviste | Popper |
+    | Au départ | des observations | un problème |
+    | La théorie est | tirée des faits | inventée |
+    | L'expérience sert à | la prouver | l'éprouver |
+
+    **La logique n'a donc de rôle que dans le second temps.** Trouver une idée relève de la psychologie. La mettre à l'épreuve relève de la logique, et cette logique est {coral}déductive{/coral}.
+  points:
+  - id: "sep-popper1-l3-p1"
+    sentence: "Selon Popper, la science n'emploie pas l'induction : elle ne l'emploie même ___."
+    answer: "jamais"
+    alt: []
+  - id: "sep-popper1-l3-p2"
+    sentence: "Le philosophe à qui Popper reprend la **critique de l'induction** est ___."
+    answer: "Hume"
+    alt: ["David Hume"]
+  - id: "sep-popper1-l3-p3"
+    sentence: "Passer de cas observés à une **loi universelle**, c'est faire une ___."
+    answer: "induction"
+    alt: []
+  - id: "sep-popper1-l3-p4"
+    sentence: "Justifier l'induction par ses succès passés, c'est commettre un ___, car c'est encore induire."
+    answer: "cercle"
+    alt: ["cercle vicieux"]
+  - id: "sep-popper1-l3-p5"
+    sentence: "Pour Hume, nous croyons aux lois de la nature par ___, et non par raison."
+    answer: "habitude"
+    alt: []
+  - id: "sep-popper1-l3-p6"
+    sentence: "Toute observation suppose un intérêt et une attente : elle est chargée de ___."
+    answer: "théorie"
+    alt: []
+  - id: "sep-popper1-l3-p7"
+    sentence: "Pour Popper, le savant ne part pas des observations, mais d'un ___."
+    answer: "problème"
+    alt: []
+  - id: "sep-popper1-l3-p8"
+    sentence: "Popper cite **Einstein** : aucun chemin logique ne mène aux lois, seule l'___ y conduit."
+    answer: "intuition"
+    alt: []
+  - id: "sep-popper1-l3-p9"
+    sentence: "Pour Popper, une théorie n'est pas tirée des faits, elle est ___."
+    answer: "inventée"
+    alt: ["imaginée"]
+  - id: "sep-popper1-l3-p10"
+    sentence: "La **logique** qui met une théorie à l'épreuve n'est pas inductive, mais ___."
+    answer: "déductive"
+    alt: []
+- id: "sep-popper1-l4"
+  title: "Un seul contre-exemple suffit"
+  notes: |-
+    **Puisqu'aucune somme d'observations ne prouve une loi, à quoi sert l'expérience ? Elle peut réfuter.** {coral}**Vérifier et falsifier ne sont pas deux opérations symétriques**{/coral}**.**
+
+    **Comparons.** La loi dit : « Tous les cygnes sont blancs. »
+    - {pink}Un cygne blanc de plus{/pink} ne la prouve pas. Il en reste toujours d'autres à voir.
+    - {green}Un seul cygne noir{/green} prouve qu'elle est fausse.
+
+    {coral}C'est l'{violet}asymétrie{/violet} entre vérification et falsification{/coral} (*La Logique de la découverte scientifique*, §6). Elle ne tient pas à notre ignorance. Elle tient à {amber}la forme logique des lois, qui sont universelles{/amber}.
+
+    **La falsification suit un raisonnement valide.** Si la théorie est vraie, tel fait doit se produire. Or il ne se produit pas. Donc la théorie est fausse. On nomme ce schéma {violet}*modus tollens*{/violet}. Il est {green}déductif{/green}, sans aucune induction.
+
+    **Une loi est donc une interdiction.** {yellow}« L'énergie se conserve » veut dire : il n'existe pas de machine à mouvement perpétuel.{/yellow} {coral}Plus une théorie interdit, plus elle en dit{/coral}, car elle exclut plus de possibles. Une théorie qui n'interdit rien ne dit rien du monde.
+
+    **Que penser d'une théorie qui a résisté à tout ?** Elle n'est {pink}ni vraie ni même probable{/pink}. Elle est {violet}corroborée{/violet} : {amber}elle a passé des tests sévères, et c'est la meilleure dont on dispose{/amber}. On la garde {green}provisoirement{/green}.
+
+    **Tout succès ne compte pas.** Il est facile de trouver des faits qui vont dans le sens d'une théorie. {yellow}L'astrologue en trouve tous les jours.{/yellow} Seul compte le succès d'une prédiction {coral}risquée{/coral}, qui aurait pu échouer.
+
+    ! Corroborée n'est pas *confirmée*. La corroboration dit ce qu'une théorie a surmonté jusqu'ici. Elle ne promet rien pour demain.
+  points:
+  - id: "sep-popper1-l4-p1"
+    sentence: "Un seul contre-exemple réfute une loi, mais aucun nombre d'exemples ne la prouve : il y a une ___ entre vérification et falsification."
+    answer: "asymétrie"
+    alt: []
+  - id: "sep-popper1-l4-p2"
+    sentence: "L'asymétrie entre vérifier et falsifier tient à la **forme** des lois, qui sont des énoncés ___."
+    answer: "universels"
+    alt: []
+  - id: "sep-popper1-l4-p3"
+    sentence: "« Si la théorie est vraie, tel fait se produit ; or il ne se produit pas ; donc elle est fausse » : ce schéma est le ___."
+    answer: "*modus tollens*"
+    alt: ["modus tollens"]
+  - id: "sep-popper1-l4-p4"
+    sentence: "Dire que l'**énergie se conserve**, c'est dire qu'il n'existe pas de machine à mouvement ___."
+    answer: "perpétuel"
+    alt: []
+  - id: "sep-popper1-l4-p5"
+    sentence: "Pour Popper, toute loi scientifique est une ___ : elle exclut certains faits."
+    answer: "interdiction"
+    alt: []
+  - id: "sep-popper1-l4-p6"
+    sentence: "Une théorie qui a résisté à des **tests sévères** n'est pas vérifiée, elle est ___."
+    answer: "corroborée"
+    alt: []
+  - id: "sep-popper1-l4-p7"
+    sentence: "Le succès d'une prédiction ne compte en faveur d'une théorie que si cette prédiction était ___."
+    answer: "risquée"
+    alt: []
+  - id: "sep-popper1-l4-p8"
+    sentence: "Même corroborée, une théorie n'est jamais acceptée qu'à titre ___."
+    answer: "provisoire"
+    alt: []
+  - id: "sep-popper1-l4-p9"
+    sentence: "Plus une théorie exclut de possibles, plus elle en ___ sur le monde."
+    answer: "dit"
+    alt: ["apprend"]
+- id: "sep-popper1-l5"
+  title: "Les énoncés de base"
+  notes: |-
+    **La logique est simple : un contre-exemple, et la loi tombe. La pratique l'est moins, car** {coral}**il faut d'abord être sûr du contre-exemple**{/coral}**.** {yellow}L'instrument était peut-être déréglé, l'œil fatigué.{/yellow}
+
+    **Popper distingue donc deux plans.**
+    - {green}La logique{/green} : un seul cas contraire suffit.
+    - {pink}La méthode{/pink} : en fait, {amber}un cas isolé ne suffit jamais{/amber}. On garde souvent une théorie malgré quelques anomalies.
+
+    **Qu'est-ce qui contredit une théorie ?** Pas un fait brut. {coral}Seul un énoncé peut contredire un énoncé.{/coral} Popper appelle {violet}énoncé de base{/violet} celui qui peut jouer ce rôle (*La Logique de la découverte scientifique*, §28). Il a deux traits :
+
+    | Exigence | Ce qu'elle demande |
+    | Forme | dire qu'il y a telle chose, à tel endroit, à tel moment |
+    | Matière | pouvoir être contrôlé par plusieurs observateurs |
+
+    {yellow}« Il y a dans ce laboratoire une machine à mouvement perpétuel » : vrai, cet énoncé ruinerait la conservation de l'énergie.{/yellow}
+
+    **La seconde exigence définit l'{violet}objectivité{/violet}.** Un énoncé est objectif non parce qu'un savant est neutre, mais parce que {coral}n'importe qui peut le contrôler{/coral}. On parle de contrôle {green}intersubjectif{/green} (§8). Ma conviction intime, si forte soit-elle, ne prouve rien.
+
+    **Popper se sépare ici du cercle de Vienne.** Celui-ci cherchait des {violet}énoncés protocolaires{/violet}, rapports directs de ce que l'on perçoit, {pink}placés hors de doute{/pink}. Or {yellow}« voici un verre d'eau »{/yellow} dit déjà plus que ce que je vois : {amber}verre et eau désignent des choses qui se comportent selon des lois{/amber}. {coral}Aucun énoncé n'est donc à l'abri d'un nouveau contrôle.{/coral}
+
+    **Une difficulté surgit aussitôt.** Si tout énoncé peut être testé, il faut tester les énoncés qui testent, et ainsi de suite. Où s'arrêter ?
+  points:
+  - id: "sep-popper1-l5-p1"
+    sentence: "L'énoncé singulier qui peut **contredire une théorie** est appelé par Popper énoncé de ___."
+    answer: "base"
+    alt: []
+  - id: "sep-popper1-l5-p2"
+    sentence: "Une théorie n'est pas contredite par un fait brut : seul un ___ peut la contredire."
+    answer: "énoncé"
+    alt: []
+  - id: "sep-popper1-l5-p3"
+    sentence: "Par sa **forme**, un énoncé de base dit qu'il y a telle chose à tel ___ et à tel moment."
+    answer: "endroit"
+    alt: ["lieu"]
+  - id: "sep-popper1-l5-p4"
+    sentence: "Un énoncé scientifique est **objectif** parce que son contrôle est ___, c'est-à-dire ouvert à tous."
+    answer: "intersubjectif"
+    alt: []
+  - id: "sep-popper1-l5-p5"
+    sentence: "En logique, un contre-exemple suffit ; dans la ___, un cas isolé ne suffit jamais."
+    answer: "méthode"
+    alt: ["pratique"]
+  - id: "sep-popper1-l5-p6"
+    sentence: "Le cercle de Vienne appelait énoncés ___ les rapports de perception qu'il croyait hors de doute."
+    answer: "protocolaires"
+    alt: []
+  - id: "sep-popper1-l5-p7"
+    sentence: "« Voici un verre d'eau » dit plus que ce que je vois, car ces mots supposent déjà des ___."
+    answer: "lois"
+    alt: []
+  - id: "sep-popper1-l5-p8"
+    sentence: "Popper refuse qu'il y ait dans la science un seul énoncé qu'on ne puisse plus ___."
+    answer: "contrôler"
+    alt: ["tester", "réfuter"]
+  - id: "sep-popper1-l5-p9"
+    sentence: "Puisque tout énoncé de base est testable, les tests risquent une régression à l'___."
+    answer: "infini"
+    alt: []
+- id: "sep-popper1-l6"
+  title: "Le jury et les pilotis"
+  notes: |-
+    **Les tests pourraient continuer sans fin. En fait ils s'arrêtent, et** {coral}**ce qui les arrête est une décision**{/coral}**.** Les savants s'accordent pour accepter un énoncé de base, et passent à la suite (*La Logique de la découverte scientifique*, §29).
+
+    **Cette décision ne se démontre pas par l'expérience.** L'expérience peut {green}motiver{/green} mon accord, {pink}elle ne peut pas le justifier{/pink}. Pourquoi ? {amber}Un énoncé ne se justifie que par un autre énoncé{/amber}, jamais par une sensation. {yellow}Taper du poing sur la table ne prouve rien non plus.{/yellow}
+
+    **Est-ce de l'arbitraire ? Popper répond par une image, celle du {violet}jury{/violet}** (§30) :
+
+    | Au tribunal | Dans la science |
+    | Le jury | les chercheurs |
+    | Le verdict sur les faits | l'énoncé de base accepté |
+    | Les règles du procès | les règles de la méthode |
+    | La révision du procès | un nouveau contrôle |
+
+    Un verdict est {green}une décision{/green}, mais {green}prise selon des règles{/green}. {coral}Il peut être faux{/coral} : c'est pourquoi on peut le casser. L'accord d'un jury ne rend pas vrai ce qu'il affirme.
+
+    **Popper passe ainsi entre deux positions.**
+    - {pink}Le positiviste{/pink} croit que l'expérience justifie les énoncés de base. Popper dit qu'ils sont {green}acceptés par décision{/green}.
+    - {pink}Le conventionnaliste{/pink}, comme {sky}Poincaré{/sky}, fait des {amber}lois universelles{/amber} une affaire de convention. Popper n'accorde la décision qu'aux {amber}énoncés singuliers{/amber}. {coral}La théorie, elle, reste exposée.{/coral}
+
+    **Une seconde image dit ce que devient le savoir.** La science n'est pas bâtie sur le roc. {coral}Elle est une construction sur pilotis au-dessus d'un marécage{/coral}. On enfonce les pieux, sans jamais toucher un sol ferme. On s'arrête quand {green}ils tiennent assez pour porter l'édifice, au moins pour le moment{/green} (§30).
+
+    **La certitude n'est donc plus ce qui fait la science.** {sky}Descartes{/sky} cherchait un point fixe. Popper s'en passe.
+  points:
+  - id: "sep-popper1-l6-p1"
+    sentence: "Pour Popper, la série des tests ne s'arrête pas à une certitude, mais à une ___."
+    answer: "décision"
+    alt: []
+  - id: "sep-popper1-l6-p2"
+    sentence: "L'expérience peut motiver l'acceptation d'un énoncé de base, elle ne peut pas la ___."
+    answer: "justifier"
+    alt: []
+  - id: "sep-popper1-l6-p3"
+    sentence: "Une sensation ne justifie pas ce qu'on affirme : seul un ___ peut en justifier un autre."
+    answer: "énoncé"
+    alt: []
+  - id: "sep-popper1-l6-p4"
+    sentence: "Popper compare l'acceptation d'un énoncé de base au verdict d'un ___."
+    answer: "jury"
+    alt: []
+  - id: "sep-popper1-l6-p5"
+    sentence: "Comme un verdict, un énoncé de base accepté peut toujours être ___."
+    answer: "révisé"
+    alt: ["cassé", "annulé"]
+  - id: "sep-popper1-l6-p6"
+    sentence: "Pour Popper, la science est bâtie sur ___, au-dessus d'un marécage."
+    answer: "pilotis"
+    alt: []
+  - id: "sep-popper1-l6-p7"
+    sentence: "À la différence du **conventionnaliste**, Popper ne laisse à la décision que les énoncés ___."
+    answer: "singuliers"
+    alt: ["de base"]
+  - id: "sep-popper1-l6-p8"
+    sentence: "Celui qui croit que l'**expérience justifie** les énoncés de base est le ___."
+    answer: "positiviste"
+    alt: ["empiriste"]
+  - id: "sep-popper1-l6-p9"
+    sentence: "L'image du sol **jamais atteint** signifie que la science n'a pas de ___ absolu."
+    answer: "fondement"
+    alt: []
