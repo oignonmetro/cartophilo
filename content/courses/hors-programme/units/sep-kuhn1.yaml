@@ -1,0 +1,427 @@
+# Cours tiré de l'article « Thomas Kuhn » de la Stanford Encyclopedia of Philosophy
+# (révision du 2 septembre 2025), introduction et sections 1 à 3.
+#
+# Kuhn est paraphrasé, avec sa référence : La Structure des révolutions scientifiques (1962,
+# postface de 1969 ; trad. Laure Meyer, Flammarion, « Champs ») est sous droits et n'était pas
+# disponible. Les chapitres sont désignés par leur sujet, faute d'avoir la numérotation française
+# sous les yeux. À citer quand le texte sera fourni.
+# Vocabulaire : « science normale », « énigme » (puzzle), « matrice disciplinaire », « exemple »
+# (exemplar).
+
+id: "sep-kuhn1"
+title: "Science normale et révolutions"
+subtitle: "Le paradigme, les énigmes, l'anomalie, la crise, ce que l'on perd en changeant de théorie"
+icon: "magnify"
+color: "red"
+group: "Kuhn : la structure des révolutions scientifiques"
+lessons:
+- id: "sep-kuhn1-l1"
+  title: "Lire Aristote sans le juger"
+  notes: |-
+    **En 1947, un jeune physicien ouvre la** ***Physique*** **d'Aristote et la trouve absurde. Puis, soudain, il la comprend. De cette surprise naît une thèse :** {coral}**la science n'avance pas en ajoutant des vérités à des vérités**{/coral}**.**
+
+    **Que s'était-il passé ?** {sky}Kuhn{/sky} lisait {sky}Aristote{/sky} {pink}comme un mauvais élève de Newton{/pink}. Or, chez Aristote, « mouvement » ne désigne pas seulement un déplacement. {yellow}Un fruit qui mûrit, un homme qui guérit sont aussi en mouvement.{/yellow} {green}Une fois les mots compris, tout devient cohérent.{/green} {coral}Aristote n'était pas un mauvais physicien : il faisait une autre physique.{/coral}
+
+    **Kuhn s'en prend donc à une image du passé.** Les manuels racontent l'histoire ainsi : chacun a apporté sa pierre, les erreurs ont été corrigées, et nous voici. C'est l'image {violet}cumulative{/violet}. Elle vient de ce qu'on lit le passé {amber}à partir du présent{/amber}.
+
+    | | L'image des manuels | Ce que montre l'histoire |
+    | Le savoir | s'accumule | s'accumule, puis se refait |
+    | Le savant du passé | s'est trompé | posait d'autres questions |
+    | Le progrès | assuré par la méthode | coupé de révolutions |
+
+    **L'enjeu est philosophique.** *La Structure des révolutions scientifiques* (1962) s'ouvre sur cette idée : l'histoire, si l'on y cherche autre chose que {pink}des anecdotes et des dates{/pink}, peut {green}transformer notre image de la science{/green} (introduction). Jusque-là, les philosophes disaient {pink}comment la science devrait procéder{/pink}. Kuhn regarde {green}comment elle procède{/green}.
+
+    **Il en tire un rythme.** {coral}Toute science mûre alterne deux phases{/coral} : de longues périodes calmes, la {violet}science normale{/violet}, et de brèves {violet}révolutions{/violet}. Reste à comprendre pourquoi le calme est si long, et pourquoi il finit.
+  points:
+  - id: "sep-kuhn1-l1-p1"
+    sentence: "Pour Kuhn, la science n'avance pas seulement en ___ des vérités à d'autres vérités."
+    answer: "ajoutant"
+    alt: ["accumulant"]
+  - id: "sep-kuhn1-l1-p2"
+    sentence: "La lecture qui a changé la pensée de Kuhn est celle de la *Physique* d'___."
+    answer: "Aristote"
+    alt: []
+  - id: "sep-kuhn1-l1-p3"
+    sentence: "Chez Aristote, « mouvement » ne désigne pas seulement le ___ : mûrir et guérir en sont aussi."
+    answer: "déplacement"
+    alt: []
+  - id: "sep-kuhn1-l1-p4"
+    sentence: "L'image d'un savoir où chacun apporte sa pierre est dite ___."
+    answer: "cumulative"
+    alt: []
+  - id: "sep-kuhn1-l1-p5"
+    sentence: "L'image des manuels vient de ce qu'on lit le passé à partir du ___."
+    answer: "présent"
+    alt: []
+  - id: "sep-kuhn1-l1-p6"
+    sentence: "Le livre publié par Kuhn en **1962** est *La Structure des* ___ *scientifiques*."
+    answer: "*révolutions*"
+    alt: ["révolutions"]
+  - id: "sep-kuhn1-l1-p7"
+    sentence: "Selon Kuhn, la discipline qui peut transformer notre image de la science est l'___."
+    answer: "histoire"
+    alt: []
+  - id: "sep-kuhn1-l1-p8"
+    sentence: "Les longues périodes **calmes** d'une science forment ce que Kuhn appelle la science ___."
+    answer: "normale"
+    alt: []
+  - id: "sep-kuhn1-l1-p9"
+    sentence: "Kuhn ne demande pas comment la science devrait procéder, mais comment elle ___."
+    answer: "procède"
+    alt: []
+- id: "sep-kuhn1-l2"
+  title: "Résoudre des énigmes"
+  notes: |-
+    **Que fait un savant la plupart du temps ? On le voit volontiers bouleverser les idées reçues. Kuhn répond :** {coral}**il résout des énigmes, sans mettre en doute les règles du jeu**{/coral}**.**
+
+    **Pourquoi le mot {violet}énigme{/violet} ?** Pensons à des mots croisés, à un problème d'échecs, à un puzzle. Tous ont trois traits (*La Structure des révolutions scientifiques*, chapitre sur les énigmes) :
+    - {amber}une solution existe{/amber}, on en est sûr ;
+    - {amber}les règles sont connues{/amber} ;
+    - si l'on échoue, {amber}c'est le joueur qui est en cause{/amber}, et non le jeu.
+
+    **Ce dernier trait est le plus important.** {yellow}Un étudiant ne trouve pas la valeur attendue. Il ne conclut pas que la loi est fausse : il refait son expérience.{/yellow} {coral}Dans la science normale, on ne teste pas la théorie. C'est elle qui teste le savant.{/coral}
+
+    **En quoi consiste ce travail ?** À préciser une constante, à étendre une loi à un cas nouveau, à mieux accorder la théorie et les mesures. {yellow}Après Newton, on a passé plus d'un siècle à calculer les mouvements de la Lune.{/yellow}
+
+    **N'est-ce pas un travail médiocre ?** Kuhn soutient le contraire. {pink}Celui qui discute sans fin les principes n'avance pas.{/pink} {green}Celui qui les admet peut entrer dans le détail{/green}, et dépenser des années sur un point que personne n'aurait remarqué. C'est ainsi que {coral}la science normale accumule des résultats{/coral}.
+
+    **Il y faut donc de l'attachement.** La formation du savant est {violet}dogmatique{/violet} : elle passe par des manuels et des exercices, non par des débats. Kuhn a nommé {violet}tension essentielle{/violet} ce qui en résulte : {amber}la science veut du nouveau, et elle demande des esprits fidèles à une tradition{/amber}.
+
+    ! *Normale* ne veut pas dire *banale*. La science normale demande de l'invention. Mais cette invention sert à trouver une solution, et non à changer de jeu.
+  points:
+  - id: "sep-kuhn1-l2-p1"
+    sentence: "Selon Kuhn, le savant passe l'essentiel de son temps à résoudre des ___."
+    answer: "énigmes"
+    alt: ["puzzles"]
+  - id: "sep-kuhn1-l2-p2"
+    sentence: "Une énigme se distingue d'un problème ouvert parce qu'on est sûr qu'elle a une ___."
+    answer: "solution"
+    alt: []
+  - id: "sep-kuhn1-l2-p3"
+    sentence: "Dans la science normale, un échec met en cause le ___, et non la théorie."
+    answer: "savant"
+    alt: ["chercheur"]
+  - id: "sep-kuhn1-l2-p4"
+    sentence: "La science normale ne ___ pas la théorie qui la guide."
+    answer: "teste"
+    alt: ["discute"]
+  - id: "sep-kuhn1-l2-p5"
+    sentence: "Admettre les principes permet d'entrer dans le ___, où se font les découvertes de la science normale."
+    answer: "détail"
+    alt: []
+  - id: "sep-kuhn1-l2-p6"
+    sentence: "Parce qu'elle passe par des manuels et non par des débats, la formation du savant est ___."
+    answer: "dogmatique"
+    alt: []
+  - id: "sep-kuhn1-l2-p7"
+    sentence: "Chercher du nouveau tout en restant fidèle à une tradition : c'est la **tension** ___."
+    answer: "essentielle"
+    alt: []
+  - id: "sep-kuhn1-l2-p8"
+    sentence: "L'exemple de travail normal après **Newton** est le calcul des mouvements de la ___."
+    answer: "Lune"
+    alt: []
+  - id: "sep-kuhn1-l2-p9"
+    sentence: "Pendant la science normale, les résultats s'___."
+    answer: "accumulent"
+    alt: []
+- id: "sep-kuhn1-l3"
+  title: "Deux sens du mot paradigme"
+  notes: |-
+    **Les savants d'une époque s'accordent sans discuter. Ce qui les accorde, Kuhn le nomme** {violet}**paradigme**{/violet}**. Mais** {coral}**le mot a deux sens, et c'est le plus étroit qui explique tout**{/coral}**.**
+
+    **Une critique le lui avait reproché.** {sky}Margaret Masterman{/sky} avait relevé dans le livre une vingtaine d'emplois du mot. Kuhn s'explique dans la postface de 1969 :
+
+    | | Ce que c'est | Son nom |
+    | Sens large | tout ce que partage un groupe de savants | matrice disciplinaire |
+    | Sens étroit | une solution modèle, qu'on imite | exemple |
+
+    **La {violet}matrice disciplinaire{/violet} rassemble** {amber}des lois, des instruments, des valeurs et même une métaphysique{/amber}. {yellow}Au XVIIe siècle, on admet que tout se fait par chocs de corpuscules.{/yellow}
+
+    **L'{violet}exemple{/violet}, lui, est une réussite précise** : {yellow}l'analyse du mouvement par Aristote, le calcul des positions des planètes par Ptolémée, l'usage de la balance par Lavoisier{/yellow}. Il a trois fonctions :
+    - {green}il suggère{/green} de nouvelles énigmes ;
+    - {green}il montre{/green} comment les aborder ;
+    - {green}il sert de mesure{/green} pour juger une solution.
+
+    **Pourquoi l'exemple passe-t-il avant les règles ?** Voyons comment on apprend la physique. {yellow}L'élève sait la formule, et ne sait pas faire l'exercice. Puis il voit que ce pendule est comme ce plan incliné.{/yellow} {coral}Il a appris à voir une ressemblance, et aucune règle ne la lui a dite.{/coral}
+
+    **La conséquence est grande.** On tenait la science pour {pink}l'application d'une méthode{/pink}. Kuhn dit qu'elle repose sur {green}la ressemblance avec un modèle{/green}. Or {amber}percevoir une ressemblance ne se réduit pas à appliquer des règles{/amber}.
+
+    **La science est-elle alors irrationnelle ?** On l'en a accusé. Mais {yellow}reconnaître un air de famille entre deux frères ne suit aucune règle, et n'a rien d'insensé{/yellow}. {coral}Ce qui échappe aux règles n'est pas pour autant contraire à la raison.{/coral}
+  points:
+  - id: "sep-kuhn1-l3-p1"
+    sentence: "Ce qui accorde entre eux les savants d'une époque est nommé par Kuhn ___."
+    answer: "paradigme"
+    alt: []
+  - id: "sep-kuhn1-l3-p2"
+    sentence: "Au **sens étroit**, un paradigme est une solution modèle, que Kuhn appelle ___."
+    answer: "exemple"
+    alt: ["exemplaire", "exemple modèle"]
+  - id: "sep-kuhn1-l3-p3"
+    sentence: "Au **sens large**, le paradigme est tout ce que partage un groupe de savants : c'est la ___ disciplinaire."
+    answer: "matrice"
+    alt: []
+  - id: "sep-kuhn1-l3-p4"
+    sentence: "La critique qui a relevé une **vingtaine d'emplois** du mot paradigme est Margaret ___."
+    answer: "Masterman"
+    alt: []
+  - id: "sep-kuhn1-l3-p5"
+    sentence: "L'instrument qui fait du travail de **Lavoisier** un exemple à imiter est la ___."
+    answer: "balance"
+    alt: []
+  - id: "sep-kuhn1-l3-p6"
+    sentence: "On apprend la physique en percevant une ___ entre un problème nouveau et un problème résolu."
+    answer: "ressemblance"
+    alt: ["analogie", "similitude"]
+  - id: "sep-kuhn1-l3-p7"
+    sentence: "Le paradigme suggère des énigmes, montre comment les aborder, et sert à ___ les solutions."
+    answer: "juger"
+    alt: ["mesurer", "évaluer"]
+  - id: "sep-kuhn1-l3-p8"
+    sentence: "Contre l'idée d'une méthode universelle, Kuhn soutient que le modèle passe avant les ___."
+    answer: "règles"
+    alt: []
+  - id: "sep-kuhn1-l3-p9"
+    sentence: "Percevoir une ressemblance échappe aux règles, sans être pour autant ___."
+    answer: "irrationnel"
+    alt: ["insensé"]
+  - id: "sep-kuhn1-l3-p10"
+    sentence: "Kuhn a précisé les deux sens du mot dans la ___ de 1969."
+    answer: "postface"
+    alt: []
+- id: "sep-kuhn1-l4"
+  title: "Avant le paradigme"
+  notes: |-
+    **Toute science n'a pas de paradigme. Au commencement,** {coral}**des écoles rivales discutent des principes, et rien ne s'accumule**{/coral}**.** Kuhn parle de période {violet}préparadigmatique{/violet}.
+
+    **Prenons l'électricité au début du XVIIIe siècle.** {yellow}L'un y voit un fluide, l'autre une vertu des corps. L'un commence par l'attraction, l'autre par les étincelles.{/yellow} Chacun recueille des faits. Mais {pink}chacun doit aussi tout reprendre depuis le début{/pink}, puisque rien n'est admis par tous. On écrit des livres pour convaincre, et non des articles pour préciser.
+
+    **Puis l'une des écoles réussit un coup d'éclat.** {sky}Franklin{/sky} rend compte de la bouteille de Leyde, un appareil qui se charge et se décharge. {green}Cette réussite attire les adversaires.{/green} En une génération, les autres écoles se vident. {coral}La science devient mûre.{/coral}
+
+    **Remarquons ce qui a fait l'accord.** On ne s'est pas entendu sur {pink}des principes{/pink}, dont on aurait tiré des résultats. {green}On s'est entendu sur un résultat{/green}, et {amber}les principes sont venus avec lui{/amber} : une théorie, des instruments, un vocabulaire.
+
+    | | Avant | Après |
+    | Les principes | sont discutés | sont admis |
+    | On écrit | des livres pour tous | des articles pour ses pairs |
+    | Le progrès | se voit mal | se voit partout |
+
+    **Pourquoi cette réussite devient-elle un modèle ?** Parce qu'elle est {amber}inachevée{/amber}. Elle laisse une constante à mesurer, une approximation à réduire, un cas voisin à traiter. {coral}Un bon paradigme donne du travail.{/coral}
+
+    **La description a fait rêver.** Sociologues et psychologues y ont reconnu leurs querelles d'écoles. Ils en ont conclu qu'ils étaient {pink}au seuil de la maturité{/pink}. Kuhn, lui, ne leur a rien promis.
+
+    ! Avant le paradigme, il y a déjà de la science. Les hommes qui observent et raisonnent sont des savants. C'est leur activité commune qui n'est pas encore une science mûre.
+  points:
+  - id: "sep-kuhn1-l4-p1"
+    sentence: "Avant tout paradigme, des ___ rivales discutent des principes."
+    answer: "écoles"
+    alt: []
+  - id: "sep-kuhn1-l4-p2"
+    sentence: "La période où rien n'est encore **admis par tous** est dite ___."
+    answer: "préparadigmatique"
+    alt: ["pré-paradigmatique"]
+  - id: "sep-kuhn1-l4-p3"
+    sentence: "Celui dont la réussite donne à l'**électricité** son premier paradigme est ___."
+    answer: "Franklin"
+    alt: ["Benjamin Franklin"]
+  - id: "sep-kuhn1-l4-p4"
+    sentence: "L'accord ne se fait pas d'abord sur des principes, mais sur un ___, qui les apporte avec lui."
+    answer: "résultat"
+    alt: ["exemple"]
+  - id: "sep-kuhn1-l4-p5"
+    sentence: "Quand un paradigme s'impose, la science devient, selon Kuhn, ___."
+    answer: "mûre"
+    alt: []
+  - id: "sep-kuhn1-l4-p6"
+    sentence: "Une réussite devient un modèle parce qu'elle est ___ : elle laisse du travail à faire."
+    answer: "inachevée"
+    alt: ["incomplète"]
+  - id: "sep-kuhn1-l4-p7"
+    sentence: "Sans paradigme, chaque auteur doit reprendre sa science depuis le ___."
+    answer: "début"
+    alt: ["commencement"]
+  - id: "sep-kuhn1-l4-p8"
+    sentence: "Avec un paradigme, le savant n'écrit plus de livres pour tous, mais des ___ pour ses pairs."
+    answer: "articles"
+    alt: []
+- id: "sep-kuhn1-l5"
+  title: "L'anomalie et la crise"
+  notes: |-
+    **La science normale ne cherche pas à se renverser. Elle finit pourtant par le faire, car** {coral}**c'est en suivant fidèlement un paradigme qu'on découvre où il échoue**{/coral}**.**
+
+    **Tout commence par une {violet}anomalie{/violet}.** On appelle ainsi {amber}une énigme qui résiste, un fait que le paradigme n'attendait pas{/amber}. Il fallait des attentes précises pour s'en étonner. {yellow}Celui qui ne sait pas quand doit revenir une planète ne voit pas qu'elle est en retard.{/yellow}
+
+    **Abandonne-t-on alors la théorie ?** Non. {pink}On met l'anomalie de côté{/pink}, ou on l'explique tant bien que mal. {green}C'est raisonnable{/green} : la plupart des anomalies finissent par céder. {coral}Une théorie a toujours des anomalies ; s'il fallait la rejeter pour cela, on les rejetterait toutes.{/coral}
+
+    **Quand une anomalie devient-elle grave ?** Quand elle {amber}empêche de travailler{/amber}. Elle touche un instrument dont tout dépend, elle dure, les meilleurs s'y usent. La confiance s'en va. C'est la {violet}crise{/violet}.
+
+    **La crise se reconnaît à des signes :**
+
+    | Signe | Ce qu'il révèle |
+    | Les versions de la théorie se multiplient | chacun bricole la sienne |
+    | On discute des principes | les règles ne sont plus sûres |
+    | On se tourne vers la philosophie | on cherche un autre point de vue |
+
+    {yellow}L'astronomie de Ptolémée ajoutait des cercles aux cercles. Elle corrigeait un écart, et il en paraissait un autre.{/yellow}
+
+    **La crise ne suffit pas à changer de théorie.** {coral}On ne quitte un paradigme que pour un autre.{/coral} Le rejeter sans rien mettre à la place, {pink}ce serait cesser de faire de la science{/pink}. {yellow}Le charpentier qui accuse ses outils passe pour un mauvais charpentier.{/yellow} (*La Structure des révolutions scientifiques*, chapitre sur la réponse à la crise)
+
+    **La décision compare donc trois termes** : {green}l'ancien paradigme, le nouveau, et le monde{/green}. Et non {pink}une théorie et le monde{/pink}, comme le voulait Popper.
+  points:
+  - id: "sep-kuhn1-l5-p1"
+    sentence: "Une énigme qui **résiste**, un fait que le paradigme n'attendait pas, est une ___."
+    answer: "anomalie"
+    alt: []
+  - id: "sep-kuhn1-l5-p2"
+    sentence: "Face à une anomalie isolée, les savants ne rejettent pas la théorie : ils la mettent de ___."
+    answer: "côté"
+    alt: []
+  - id: "sep-kuhn1-l5-p3"
+    sentence: "La perte générale de **confiance** dans un paradigme est appelée par Kuhn ___."
+    answer: "crise"
+    alt: []
+  - id: "sep-kuhn1-l5-p4"
+    sentence: "Une anomalie devient grave quand elle empêche de ___."
+    answer: "travailler"
+    alt: []
+  - id: "sep-kuhn1-l5-p5"
+    sentence: "Pour voir une anomalie, il faut avoir des ___ précises, que donne le paradigme."
+    answer: "attentes"
+    alt: []
+  - id: "sep-kuhn1-l5-p6"
+    sentence: "On ne quitte un paradigme que si l'on en a un ___."
+    answer: "autre"
+    alt: []
+  - id: "sep-kuhn1-l5-p7"
+    sentence: "Rejeter un paradigme sans le remplacer, ce serait cesser de faire de la ___."
+    answer: "science"
+    alt: []
+  - id: "sep-kuhn1-l5-p8"
+    sentence: "L'exemple d'une théorie en crise, qui **ajoute des cercles** aux cercles, est l'astronomie de ___."
+    answer: "Ptolémée"
+    alt: []
+  - id: "sep-kuhn1-l5-p9"
+    sentence: "Pendant la crise, les savants se tournent vers la ___, qu'ils ignoraient d'ordinaire."
+    answer: "philosophie"
+    alt: []
+  - id: "sep-kuhn1-l5-p10"
+    sentence: "Le choix d'une théorie compare deux ___ entre eux, et tous deux avec le monde."
+    answer: "paradigmes"
+    alt: []
+- id: "sep-kuhn1-l6"
+  title: "Ce qu'on perd dans une révolution"
+  notes: |-
+    **La crise s'achève quand un paradigme en remplace un autre.** {coral}**Ce changement n'est pas un ajout : on y perd aussi quelque chose**{/coral}**.**
+
+    **Pourquoi le mot {violet}révolution{/violet} ?** Kuhn suit la comparaison avec la politique. Une révolution éclate quand {amber}les institutions ne règlent plus les problèmes qu'elles ont créés{/amber}. Elle les change {amber}par des moyens qu'elles interdisaient{/amber}. {coral}Entre les deux camps, il n'y a plus de juge commun.{/coral}
+
+    **Voyons ce qui se perd.** Avant {sky}Lavoisier{/sky}, on expliquait la combustion par une substance, le phlogistique. La théorie était fausse. Elle disait pourtant {green}pourquoi les métaux se ressemblent{/green} : ils contiendraient tous ce principe. {yellow}La chimie nouvelle explique mieux le feu, et ne dit plus rien de cette ressemblance.{/yellow} Les commentateurs nomment cela la {violet}perte de Kuhn{/violet} : {amber}une question qui avait une réponse n'en a plus{/amber}.
+
+    **La raison oblige-t-elle à changer ?** Non, et le point est délicat. {coral}Aucune règle ne dit à quel moment une anomalie devient trop lourde.{/coral} Deux savants également raisonnables peuvent se séparer. {yellow}Priestley refusa jusqu'à sa mort la chimie de Lavoisier.{/yellow}
+
+    **Le choix est-il donc livré au hasard ?** Non plus. Un nouveau paradigme doit remplir deux conditions :
+
+    | Condition | Ce qu'elle demande |
+    | Résoudre | la plupart des anomalies qui ont fait la crise |
+    | Conserver | l'essentiel de ce que l'ancien savait résoudre |
+
+    {green}Les révolutions augmentent donc le nombre des problèmes résolus{/green}, malgré les pertes.
+
+    **Enfin, elles s'effacent.** Une fois gagnées, on récrit les manuels. {pink}L'ancienne théorie y devient une étape vers la nouvelle.{/pink} {coral}Voilà pourquoi la science paraît cumulative : l'histoire y est écrite par les vainqueurs.{/coral}
+  points:
+  - id: "sep-kuhn1-l6-p1"
+    sentence: "Dans une révolution, le nouveau paradigme ne s'ajoute pas à l'ancien, il le ___."
+    answer: "remplace"
+    alt: []
+  - id: "sep-kuhn1-l6-p2"
+    sentence: "Kuhn emprunte le mot « révolution » à la ___."
+    answer: "politique"
+    alt: []
+  - id: "sep-kuhn1-l6-p3"
+    sentence: "Pendant une révolution, il n'y a plus de ___ commun entre les deux camps."
+    answer: "juge"
+    alt: ["arbitre"]
+  - id: "sep-kuhn1-l6-p4"
+    sentence: "La substance par laquelle on expliquait la **combustion** avant Lavoisier est le ___."
+    answer: "phlogistique"
+    alt: []
+  - id: "sep-kuhn1-l6-p5"
+    sentence: "Une question qui avait une réponse n'en a plus après la révolution : c'est la ___ de Kuhn."
+    answer: "perte"
+    alt: []
+  - id: "sep-kuhn1-l6-p6"
+    sentence: "Le savant qui a refusé jusqu'au bout la chimie de **Lavoisier** est ___."
+    answer: "Priestley"
+    alt: ["Joseph Priestley"]
+  - id: "sep-kuhn1-l6-p7"
+    sentence: "Un nouveau paradigme doit résoudre les anomalies et ___ l'essentiel de ce que l'ancien résolvait."
+    answer: "conserver"
+    alt: ["garder"]
+  - id: "sep-kuhn1-l6-p8"
+    sentence: "Aucune ___ ne fixe le moment où une anomalie oblige à changer de théorie."
+    answer: "règle"
+    alt: []
+  - id: "sep-kuhn1-l6-p9"
+    sentence: "Les révolutions deviennent invisibles parce qu'on récrit les ___."
+    answer: "manuels"
+    alt: []
+  - id: "sep-kuhn1-l6-p10"
+    sentence: "Malgré les pertes, une révolution augmente le nombre des problèmes ___."
+    answer: "résolus"
+    alt: []
+- id: "sep-kuhn1-l7"
+  title: "Kuhn contre Popper"
+  notes: |-
+    **En 1965, à Londres, un colloque les oppose. Popper préside la séance. Leur désaccord tient en une question :** {coral}**le bon savant doute-t-il de sa théorie ?**{/coral}
+
+    | | Popper | Kuhn |
+    | Le bon savant | cherche à réfuter sa théorie | s'en sert sans la discuter |
+    | L'anomalie | un contre-exemple | une énigme à résoudre |
+    | La révolution | l'idéal de tous les jours | un événement rare |
+    | Ce qui fait la science | la critique | un paradigme et ses énigmes |
+
+    **Kuhn renverse la démarcation.** {pink}Ce n'est pas la critique qui signale une science.{/pink} Les philosophes se critiquent depuis les Présocratiques, et ne forment pas une science. {green}C'est l'abandon de cette discussion{/green} qui marque l'entrée dans la science. {yellow}L'astrologie avait des échecs, et ils la réfutaient bien. Mais ils ne donnaient pas d'énigmes à résoudre : elle n'était pas une science.{/yellow}
+
+    **La réfutation a pourtant sa place.** Dans la science normale, on réfute {amber}des solutions proposées{/amber}, jamais {amber}le paradigme{/amber}. Popper aurait pris {coral}ce qui n'arrive qu'aux révolutions pour la vie ordinaire de la science{/coral}.
+
+    **Popper répond.** Le savant normal existe, dit-il. {pink}Mais il est à plaindre{/pink} : on lui a appris une technique sans lui apprendre à demander pourquoi. {coral}Ce que Kuhn décrit, Popper le tient pour un danger.{/coral}
+
+    **Les deux parlent-ils de la même chose ?** Popper dit {pink}ce que la science doit être{/pink}. Kuhn dit {green}ce qu'elle est{/green}. Mais Kuhn va plus loin : {amber}si elle réussit, c'est justement parce qu'elle est ainsi{/amber}. {coral}L'entêtement des savants n'est pas un défaut, il fait durer une théorie assez longtemps pour qu'elle donne tout ce qu'elle peut.{/coral}
+
+    **Une voie moyenne a été cherchée.** {sky}Lakatos{/sky} garde de Kuhn {green}la ténacité{/green} et de Popper {green}l'exigence d'une règle{/green}. Le programme de recherche tient sa place entre les deux.
+  points:
+  - id: "sep-kuhn1-l7-p1"
+    sentence: "Pour Popper, le bon savant cherche à réfuter sa théorie ; pour Kuhn, il s'en sert sans la ___."
+    answer: "discuter"
+    alt: ["mettre en doute"]
+  - id: "sep-kuhn1-l7-p2"
+    sentence: "Là où Popper voit un contre-exemple, Kuhn voit une ___ à résoudre."
+    answer: "énigme"
+    alt: []
+  - id: "sep-kuhn1-l7-p3"
+    sentence: "Selon Kuhn, une discipline devient une science quand elle ___ la discussion de ses principes."
+    answer: "abandonne"
+    alt: ["cesse"]
+  - id: "sep-kuhn1-l7-p4"
+    sentence: "Kuhn refuse à l'**astrologie** le nom de science parce que ses échecs ne donnaient pas d'___."
+    answer: "énigmes"
+    alt: []
+  - id: "sep-kuhn1-l7-p5"
+    sentence: "Dans la science normale, on réfute des solutions, mais jamais le ___."
+    answer: "paradigme"
+    alt: []
+  - id: "sep-kuhn1-l7-p6"
+    sentence: "Pour Popper, le savant normal est à ___ : on ne lui a pas appris à demander pourquoi."
+    answer: "plaindre"
+    alt: []
+  - id: "sep-kuhn1-l7-p7"
+    sentence: "L'entêtement des savants est utile, car il laisse à une théorie le ___ de donner tout ce qu'elle peut."
+    answer: "temps"
+    alt: []
+  - id: "sep-kuhn1-l7-p8"
+    sentence: "Celui qui a cherché une **voie moyenne** entre Kuhn et Popper est ___."
+    answer: "Lakatos"
+    alt: ["Imre Lakatos"]
+  - id: "sep-kuhn1-l7-p9"
+    sentence: "Popper dit ce que la science doit être ; Kuhn prétend dire ce qu'elle ___."
+    answer: "est"
+    alt: []
