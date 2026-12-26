@@ -53,7 +53,11 @@ l'épreuve :
     comme problème pour la pensée* (scan ; citations de Plotin remises en GF le
     2026-12-02). Le groupe « Le néoplatonisme » (`sep-neo1`, `sep-neo2`, 2026-12-25)
     est tiré de l'article « Neoplatonism » de la SEP avec `cours-sep` : tout expliquer par un seul
-    principe, puis le mal, l'éthique, l'école après Plotin et sa postérité. Chez Marx, la piste s'ouvre sur le
+    principe, puis le mal, l'éthique, l'école après Plotin et sa postérité.
+    Juste avant lui, le groupe « Le stoïcisme » (`sep-stoi1` à `sep-stoi4`), tiré de l'article
+    « Stoicism » de la SEP, venu du Hors-programme le 2026-12-26 : système et physique, Dieu, destin
+    et âme, logique et connaissance, morale ; citations de Diogène Laërce, *Vies*, VII, dans la
+    traduction Zévort. Chez Marx, la piste s'ouvre sur le
     cours tiré de l'article « Karl Marx » de la SEP (`sep-marx1` à
     `sep-marx4`, groupées sous « Idées générales »), écrit avec la
     skill `cours-sep`, puis sur le cours tiré de l'introduction de Lucien Sève
@@ -113,11 +117,7 @@ l'épreuve :
     provisoire, puis la lecture linéaire en profondeur, partie par partie et
     mot par mot, puis le retour au global qui corrige, une étape à la fois.
 - **Hors-programme**, un sous-onglet par domaine philosophique :
-  - La morale (dont, depuis le 2026-12-25, le groupe « Le stoïcisme », tiré de l'article
-    « Stoicism » de la SEP avec `cours-sep` et réparti sur deux pistes : `sep-stoi4`, la morale,
-    ici ; `sep-stoi1` à `sep-stoi3`, système et physique, Dieu, destin et âme, logique et
-    connaissance, dans La métaphysique, après Platon ; citations de Diogène Laërce, *Vies*,
-    VII, dans la traduction Zévort)
+  - La morale
   - La métaphysique (dont, depuis le 2026-12-02, le groupe « La métaphysique d'Aristote (SEP) »,
     `sep-meta1` à `sep-meta4`, tiré de l'article de Reeve et écrit avec `cours-sep`, citations de la
     *Métaphysique* dans la traduction GF de Duminil et Jaulin, et l'unité-texte `lambda6` ; et,
@@ -128,8 +128,8 @@ l'épreuve :
     `sep-phys4`, tiré de l'article de Manning « Spinoza's Physical Theory », dans le même grand
     groupe ; et,
     depuis le 2026-12-25, le groupe « La liberté chez les Anciens », `sep-lib1` à `sep-lib3`, tiré de
-    l'article d'O'Keefe « Ancient Theories of Freedom and Determinism » avec `cours-sep`, après le
-    stoïcisme : Aristote et Plotin cités en GF, Cicéron, Lucrèce, Épicure et Alexandre d'Aphrodise dans
+    l'article d'O'Keefe « Ancient Theories of Freedom and Determinism » avec `cours-sep`, après les
+    cours sur Platon : Aristote et Plotin cités en GF, Cicéron, Lucrèce, Épicure et Alexandre d'Aphrodise dans
     des traductions anciennes)
   - L'esthétique
   - La politique (dont, depuis le 2026-12-03, le groupe « Locke : la philosophie politique »,
