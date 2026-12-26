@@ -148,7 +148,8 @@ l'épreuve :
     la traduction de référence, celle de Chauviré et Plaud, GF, 2021, depuis le 2026-12-19 ; puis « Popper : conjectures et
     réfutations », `sep-popper1` à `sep-popper3`, 2026-12-26, tiré de l'article de la SEP avec
     `cours-sep`, Popper paraphrasé avec ses références faute de traduction fournie ; et, de même,
-    « Kuhn : la structure des révolutions scientifiques », `sep-kuhn1` à `sep-kuhn3`)
+    « Kuhn : la structure des révolutions scientifiques », `sep-kuhn1` à `sep-kuhn3`, citations dans la
+    traduction Laure Meyer, « Champs »)
 - **La vie** : les sous-onglets de Plotin et Marx (Idées, Textes), le
   Repérage s'y appelant **Œuvres** (unités-œuvres sur les œuvres classiques
   du thème), et, à la place du Glossaire, **Sujets** : la liste des sujets
