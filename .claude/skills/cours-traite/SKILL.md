@@ -390,8 +390,9 @@ la sienne : par ses raisons, son principe, et ce qu'elle permet d'éviter.
   même (a, b, c).
 - **Des exemples concrets.** Partir de l'exemple de Plotin, en le signalant
   comme tel (« Plotin prend l'exemple de… », « selon l'exemple donné par
-  Plotin… ») ; on peut y ajouter un exemple familier, même moderne, quand il
-  rend l'argument tangible (au traité 2 : le golem et le tas de cailloux, la
+  Plotin… ») ; si Plotin n'en donne pas, et seulement alors, un exemple
+  familier peut rendre l'argument tangible, à condition d'être plus simple
+  que lui et amené par une phrase qui dit à quoi il sert (au traité 2 : le golem et le tas de cailloux, la
   rose rouge et odorante, la chaîne dont aucun maillon ne « sait » ce que
   subit le premier), sans jamais le présenter comme venant de Plotin.
 - **Pas d'analyse de l'argumentation pour elle-même.** Dire qu'une thèse est
@@ -638,7 +639,9 @@ questions :
    n'est pas un ensemble de règles de conduite.
 3. **Y a-t-il un argument ?** Alors le déplier jusqu'à convaincre : ses
    prémisses, le principe dont il dépend, l'enchaînement, la conclusion, et
-   l'objection qu'un lecteur raisonnable ferait, avec sa réponse. Se demander
+   l'objection qu'un lecteur raisonnable ferait, avec sa réponse, si elle porte
+   sur la preuve en cours (« On pourrait objecter à Plotin que… ») ; sans lien
+   dit avec ce qui précède, elle fait un coq-à-l'âne et n'a pas sa place. Se demander
    honnêtement : « si je ne croyais pas Plotin, est-ce que ce paragraphe me
    ferait changer d'avis ? » Sinon, il manque une étape.
 

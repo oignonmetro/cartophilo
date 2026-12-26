@@ -388,7 +388,38 @@ passer.
   de l'éternité, qui est une vie), « l'homme heureux est cette vie » aussi
   (parce que sans intellect il ne serait pas un homme). Si l'argument est
   long, une phrase et un renvoi vers l'entrée qui le déploie.
-- **Devancer les questions que l'étudiant se posera**, pour que les cartes
+- **Pas de coq-à-l'âne** (relecture d'Incorporel, Plotin, 2026-12-26). Une
+  étape est une seule démonstration, et chaque paragraphe y continue le
+  précédent. Un exemple, une objection ou une image n'entre que si la preuve
+  en cours en a besoin, et la phrase qui l'amène dit à quoi il sert : « Pour
+  montrer ce que cela suppose, Plotin prend l'exemple de… ». Le test : dire en
+  une phrase pourquoi on passe de ce paragraphe au suivant ; si on ne le peut
+  pas, déplacer le paragraphe là où il prouve quelque chose, ou le retirer.
+  Ce qui avait échoué : après « l'incorporel n'est pas affecté », l'âme
+  présente dans le pied et dans la main, sans un mot pour dire pourquoi ; ou
+  une alternative forgée pour la matière, employée sans dire ce qu'elle
+  venait faire là. Un argument vrai et bien cité, mais d'un autre problème,
+  embrouille.
+- **Le raisonnement est celui de Plotin, et cela se lit** (même relecture) :
+  « Plotin prend l'exemple de… », « Plotin anticipe une objection », « On pourrait
+  objecter à Plotin que… Il répond que… ». Pas de dialogue sans locuteur (« Le
+  choc fait pourtant mal. Oui, mais… »), pas de paragraphe « Est-ce
+  convaincant ? » qui juge l'argument de l'extérieur. Une réponse que Plotin ne
+  donne pas lui-même se signale en une phrase (« Plotin ne discute pas cet
+  exemple, mais… »).
+- **L'exemple de Plotin d'abord.** Avant d'en inventer un, chercher le sien
+  dans le chapitre et ses voisins (`gf.py chapitre`) : il en a presque toujours un (le chaud et
+  le froid, la douleur au doigt, le miel, la parole). Un
+  exemple de mon cru ne vient que s'il n'en a pas, et il doit être plus
+  simple que ce qu'il éclaire.
+- **Une image contre-intuitive se prépare** : dire d'abord ce qu'elle fait
+  croire à tort (« la formule trompe si l'on imagine un trajet »), puis ce
+  qu'elle veut dire, puis l'exemple terme à terme, puis sa limite.
+- **Une règle s'explique avant de servir** (« un genre dit ce que sont ses
+  espèces »), et l'on dit ce que Plotin accorde à l'adversaire avant ce qu'il
+  lui refuse : c'est ce qui rend l'objection exacte.
+- **Devancer les questions que l'étudiant se posera**, dans le fil de la
+  preuve et jamais en digression, pour que les cartes
   ne les laissent pas ouvertes : *pourquoi X plutôt que Y ?* (pourquoi
   parler de clarté plutôt que de présence ou d'absence de pensée : parce
   que Plotin refuse ce partage, traité 30, chap. 8) ; *pourquoi pas
@@ -404,6 +435,9 @@ passer.
   traduit *bios* » ne sert à rien sans la conséquence (l'âme garde une
   seule vie, *zôê*, dont le contenu, *bios*, change, et ce changement est
   le temps).
+- **Un ou deux mots clefs en gras par case des Passages clefs** (relecture de
+  Quelque chose, 2026-12-26), ceux qui portent l'idée ; dans le fil, la notion
+  dont on parle (« qualité ») prend le gras et sa couleur.
 - **Toute entrée qui repose sur plusieurs lieux a ses Passages clefs**
   (micro-section ci-dessous), sous-entrées comprises : leur absence a été
   relevée sur Vie parfaite et Bonheur.

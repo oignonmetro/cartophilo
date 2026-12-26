@@ -608,8 +608,11 @@ défendue comme on défendrait la sienne.
 - **Chaque image expliquée** : ce qu'elle montre, et où elle s'arrête.
 - **Les alternatives déployées** en liste, branche par branche, puis la
   conclusion dite explicitement.
-- **Des exemples concrets** : celui de l'auteur, signalé comme tel, et au
-  besoin un exemple familier, jamais présenté comme le sien.
+- **Des exemples concrets** : celui de l'auteur, signalé comme tel, et, s'il
+  n'en donne pas, un exemple familier, jamais présenté comme le sien.
+- **Pas de coq-à-l'âne** : un exemple, une objection ou une image n'entre que
+  si la preuve en cours en a besoin, et la phrase qui l'amène dit à quoi il
+  sert. Le raisonnement est attribué (« Kant anticipe une objection »).
 - **Pas d'analyse de l'argumentation pour elle-même** (« la thèse est
   posée, non démontrée ») sauf quand cela change sa portée.
 
