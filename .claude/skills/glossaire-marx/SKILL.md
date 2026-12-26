@@ -593,12 +593,12 @@ ses sous-entrées** (leçon de l'entrée Vie, 2026-10-21) :
   une ligne par lieu décisif, huit au plus, dans l'ordre chronologique, et
   dans la case **une phrase entière** (90 à 160 caractères) qui dit la thèse
   du passage et **la question de l'entrée qu'elle règle** : la difficulté
-  levée, le contresens écarté, la conséquence sur la notion. Ainsi
-  une phrase comme « L'Un n'est pas quelque chose, et ce n'est pas un défaut : s'il
-  avait une forme à lui, il ne pourrait pas donner à toutes les choses la leur », dans
-  l'entrée Quelque chose de Plotin. Le test : lue seule, sans le rappel, la case
-  laisse-t-elle voir le rapport avec l'entrée ? (« la matière est seulement
-  « autre » », dans Quelque chose, ne le laissait pas voir.) Pas de
+  levée, le contresens écarté, la conséquence sur la notion. Ainsi, dans
+  l'entrée Survie, pour le chap. IV du *Capital* : « La survie n'est pas la
+  mesure du salaire, elle n'en est que le plancher : payer l'ouvrier à ce
+  niveau, c'est le payer au-dessous de sa valeur. » Le test : lue seule, sans
+  le rappel, la case laisse-t-elle voir le rapport avec l'entrée ? Varier le
+  tour des cases d'un même tableau (pas « X n'est pas Y : … » partout). Pas de
   question suivie de sa réponse, pas de formule-étiquette, pas de repère
   dans la case, des cases bien distinctes entre elles.
   Écrire « et », jamais « & », que l'éditeur visuel

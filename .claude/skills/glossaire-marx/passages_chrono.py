@@ -9,6 +9,7 @@ import glob, re, sys, unicodedata
     ('vol de bois', 1842),
     ('critique du droit politique', 1843),
     ('philosophie du droit de hegel', 1843),
+    ('philosophie hegelienne du droit', 1843),  # avant « contribution » (1859), que son titre contient aussi
     ('question juive', 1844),
     ('manuscrits', 1844),
     ('james mill', 1844),
