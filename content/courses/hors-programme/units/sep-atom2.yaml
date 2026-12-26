@@ -1,0 +1,435 @@
+# Cours tiré de l'article « Wittgenstein's Logical Atomism » de la Stanford Encyclopedia of
+# Philosophy (Ian Proops, révision du 13 septembre 2022), sections 3 à 5.
+#
+# Citations : Tractatus, trad. C. Chauviré et S. Plaud, GF ; Recherches philosophiques, trad. F. Dastur
+# et al., Gallimard. « Quelques remarques sur la forme logique » (1929), les leçons de Cambridge
+# (1932-1933), les entretiens avec Waismann et le souvenir de Malcolm sont paraphrasés.
+# Ajout à l'article : la leçon 6, tirée des Recherches (§47, 60, 66, 91, 99), auxquelles l'article renvoie.
+
+id: "sep-atom2"
+title: "Des objets introuvables"
+subtitle: "La substance du monde, l'argument de 2.0211, la recherche des objets, les couleurs, la généralité et l'abandon de l'atomisme"
+icon: "bulb"
+color: "blue"
+group: "Wittgenstein : l'atomisme logique"
+lessons:
+- id: "sep-atom2-l1"
+  title: "La substance : ce qui reste dans tous les mondes"
+  notes: |-
+    **Tout aurait pu être autrement. Mais** *autrement* **que quoi ? Pour que les choses puissent varier,** {coral}**il faut que quelque chose ne varie pas**{/coral}**.**
+
+    **Kant l'avait vu à propos du temps.** {yellow}La bûche brûle, elle devient cendre et fumée.{/yellow} Nous disons qu'{green}une même chose{/green} a changé. S'il ne restait rien, il n'y aurait pas eu changement, mais remplacement. {sky}Kant{/sky} appelle {violet}substance{/violet} {amber}ce qui demeure à travers le temps{/amber} (*Critique de la raison pure*, première analogie).
+
+    **Wittgenstein transporte l'idée du temps au possible.** {yellow}Napoléon a perdu à Waterloo ; il aurait pu gagner.{/yellow} D'un monde possible à l'autre, les faits changent. Qu'est-ce qui permet de dire que ces mondes sont {green}des versions du nôtre{/green} ? Ils ont les mêmes éléments, autrement disposés.
+
+    | | La substance selon Kant | La substance selon Wittgenstein |
+    | Elle demeure | en tout temps | dans tout monde possible |
+    | Ce qui varie | ses états | les configurations |
+    | Ce qu'on explique | le changement | la possibilité |
+
+    ? Substance : dans le *Tractatus*, {teal}« ce qui existe indépendamment de ce qui est le cas »{/teal} (2.024), c'est-à-dire {amber}ce qui existerait quoi qu'il arrive{/amber}.
+
+    **Ce sont les objets qui jouent ce rôle** : {teal}« Les objets constituent la substance du monde. C'est pourquoi ils ne peuvent être composés »{/teal} (2.021). Pourquoi ? Parce que {pink}ce qui est composé peut se défaire{/pink}. {yellow}Une maison dont on ôte les pierres n'existe plus.{/yellow} {green}Ce qui n'a pas de parties ne peut pas se défaire.{/green}
+
+    **Tout tient en une phrase** : {teal}« L'objet est le fixe, l'existant ; la configuration est le changeant, l'instable »{/teal} (2.0271). {yellow}Les pièces du jeu d'échecs restent les mêmes, les parties diffèrent.{/yellow} {coral}Changer de monde, c'est disposer autrement les mêmes objets.{/coral}
+
+    ! **Fixe ne veut pas dire durable.** Il ne s'agit pas de petits grains {pink}qui dureraient toujours{/pink}, mais de ce que {green}toute possibilité suppose{/green}.
+  points:
+  - id: "sep-atom2-l1-p1"
+    sentence: "Pour que les choses puissent être autrement, il faut que quelque chose ne ___ pas."
+    answer: "varie"
+    alt: ["change"]
+  - id: "sep-atom2-l1-p2"
+    sentence: "Le philosophe qui définit la substance par ce qui demeure à travers le **temps** est ___."
+    answer: "Kant"
+    alt: []
+  - id: "sep-atom2-l1-p3"
+    sentence: "La substance de Wittgenstein demeure non pas en tout temps, mais dans tout ___ possible."
+    answer: "monde"
+    alt: []
+  - id: "sep-atom2-l1-p4"
+    sentence: "La substance de Kant explique le changement ; celle de Wittgenstein explique la ___."
+    answer: "possibilité"
+    alt: []
+  - id: "sep-atom2-l1-p5"
+    sentence: "Ce qui est composé peut se ___, donc ne peut être la substance du monde."
+    answer: "défaire"
+    alt: ["décomposer"]
+  - id: "sep-atom2-l1-p6"
+    sentence: "Passer d'un monde possible à un autre, c'est ___ autrement les mêmes objets."
+    answer: "disposer"
+    alt: ["combiner", "assembler"]
+  - id: "sep-atom2-l1-p7"
+    sentence: "Que les objets soient fixes ne veut pas dire qu'ils sont ___."
+    answer: "durables"
+    alt: []
+  - id: "sep-atom2-l1-p8"
+    sentence: "La définition de la **substance** : « ce qui existe ___ de ce qui est le cas »"
+    answer: "indépendamment"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.024, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l1-p9"
+    sentence: "Pourquoi les objets sont **simples** : « Les objets constituent la ___ du monde. C'est pourquoi ils ne peuvent être composés »"
+    answer: "substance"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.021, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l1-p10"
+    sentence: "Pourquoi les objets sont **simples** : « Les objets constituent la substance du monde. C'est pourquoi ils ne peuvent être ___ »"
+    answer: "composés"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.021, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l1-p11"
+    sentence: "Pourquoi les objets sont **simples** : « ___ »"
+    answer: "Les objets constituent la substance du monde. C'est pourquoi ils ne peuvent être composés"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.021, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l1-p12"
+    sentence: "Ce qui reste et ce qui **varie** : « L'objet est le ___, l'existant ; la configuration est le changeant, l'instable »"
+    answer: "fixe"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.0271, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l1-p13"
+    sentence: "Ce qui reste et ce qui **varie** : « L'objet est le fixe, l'existant ; la ___ est le changeant, l'instable »"
+    answer: "configuration"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.0271, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l1-p14"
+    sentence: "Ce qui reste et ce qui **varie** : « ___ »"
+    answer: "L'objet est le fixe, l'existant ; la configuration est le changeant, l'instable"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.0271, trad. C. Chauviré et S. Plaud."
+- id: "sep-atom2-l2"
+  title: "L'argument de la substance"
+  notes: |-
+    **Comment prouver qu'il existe des objets simples, si personne n'en a jamais montré ? En partant d'un fait que nul ne conteste :** {coral}**nos phrases ont un sens, vraies ou fausses**{/coral}**.**
+
+    **Le texte tient en deux phrases.** {teal}« Si le monde n'avait pas de substance, il en résulterait que pour une proposition, avoir un sens dépendrait de la vérité d'une autre proposition »{/teal} (*Tractatus*, 2.0211). {teal}« Il serait alors impossible d'esquisser une image du monde (vraie ou fausse) »{/teal} (2.0212).
+
+    **C'est un raisonnement par l'absurde.** On suppose le contraire de ce qu'on veut prouver :
+    1. {amber}Supposons que rien n'existe nécessairement.{/amber} Tout ce que les noms désignent est composé, et peut ne pas exister.
+    2. {amber}Soit une phrase qui nomme une de ces choses.{/amber} {yellow}« Nothung a une lame acérée. »{/yellow} Nothung est une épée (l'exemple est des *Recherches*, §39). Si elle est brisée, le nom ne désigne plus rien, et la phrase n'est ni vraie ni fausse.
+    3. {amber}Pour que la phrase ait un sens, il faut donc qu'une autre soit vraie{/amber} : « Nothung est entière ».
+    4. {amber}Mais cette autre phrase a le même défaut, et ainsi de suite.{/amber} Aucune n'a de sens assuré.
+    5. {amber}Or nous formons des phrases pourvues de sens.{/amber} {coral}Il y a donc des choses qui existent dans tout monde possible.{/coral}
+
+    **Pourquoi l'étape 4 est-elle absurde ?** Parce qu'il faut {green}comprendre une phrase avant de savoir si elle est vraie{/green}. Un juge comprend l'accusation, puis il enquête. {pink}S'il fallait enquêter pour comprendre, l'enquête ne commencerait jamais.{/pink} {coral}Le sens doit précéder la vérité.{/coral}
+
+    **Du nécessaire au simple, il reste un pas.** Une chose composée peut toujours se défaire. Ce qui existe nécessairement {green}n'est donc pas composé{/green}. L'atomisme métaphysique est établi.
+
+    **Que vaut l'argument ?** Deux points se discutent :
+    - {pink}un nom cesse-t-il de désigner quand son porteur n'existe plus ?{/pink} Nous parlons bien de Socrate ;
+    - {pink}un sens doit-il être parfaitement déterminé ?{/pink} {yellow}« Tiens-toi à peu près ici »{/yellow} se comprend très bien.
+  points:
+  - id: "sep-atom2-l2-p1"
+    sentence: "L'argument de la substance part d'un fait que nul ne conteste : nos phrases ont un ___."
+    answer: "sens"
+    alt: []
+  - id: "sep-atom2-l2-p2"
+    sentence: "L'argument de la substance suppose le contraire de ce qu'il veut prouver : c'est un raisonnement par l'___."
+    answer: "absurde"
+    alt: []
+  - id: "sep-atom2-l2-p3"
+    sentence: "Si rien n'existe nécessairement, le sens d'une phrase dépend de la vérité d'une ___ phrase."
+    answer: "autre"
+    alt: []
+  - id: "sep-atom2-l2-p4"
+    sentence: "Dans l'exemple de l'épée Nothung, la phrase perd son sens si l'épée est ___."
+    answer: "brisée"
+    alt: ["détruite"]
+  - id: "sep-atom2-l2-p5"
+    sentence: "Il faut pouvoir comprendre une phrase avant de savoir si elle est ___."
+    answer: "vraie"
+    alt: []
+  - id: "sep-atom2-l2-p6"
+    sentence: "De l'existence nécessaire des objets, on passe à leur ___, car une chose composée peut toujours se défaire."
+    answer: "simplicité"
+    alt: []
+  - id: "sep-atom2-l2-p7"
+    sentence: "« Tiens-toi à peu près ici » se comprend : un sens n'a donc pas besoin d'être parfaitement ___."
+    answer: "déterminé"
+    alt: ["précis"]
+  - id: "sep-atom2-l2-p8"
+    sentence: "Ce qui arriverait sans **substance** : « pour une proposition, avoir un sens ___ de la vérité d'une autre proposition »"
+    answer: "dépendrait"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.0211, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l2-p9"
+    sentence: "Ce qui arriverait sans **substance** : « pour une proposition, avoir un sens dépendrait de la ___ d'une autre proposition »"
+    answer: "vérité"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.0211, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l2-p10"
+    sentence: "Ce qui arriverait sans **substance** : « ___ »"
+    answer: "pour une proposition, avoir un sens dépendrait de la vérité d'une autre proposition"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.0211, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l2-p11"
+    sentence: "Ce qui deviendrait **impossible** : « Il serait alors impossible d'esquisser une ___ du monde (vraie ou fausse) »"
+    answer: "image"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.0212, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l2-p12"
+    sentence: "Ce qui deviendrait **impossible** : « ___ »"
+    answer: "Il serait alors impossible d'esquisser une image du monde (vraie ou fausse)"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.0212, trad. C. Chauviré et S. Plaud."
+- id: "sep-atom2-l3"
+  title: "Des objets que personne n'a vus"
+  notes: |-
+    **Wittgenstein affirme qu'il y a des objets simples. Lesquels ?** {coral}**Il n'en donne aucun, et pense que ce n'est pas à lui d'en donner**{/coral}**.**
+
+    **Il a pourtant cherché.** En juin 1915, dans ses *Carnets*, il croit en tenir : {yellow}une petite tache dans le champ visuel, une étoile qui n'est qu'un point{/yellow}. On n'y distingue pas de parties. L'idée ne dure pas, et le *Tractatus* n'en dit plus rien.
+
+    **Des années après, un ami l'interroge.** Norman Malcolm lui demande s'il avait alors un exemple. Wittgenstein répond, en substance, {coral}qu'il était logicien{/coral}, et que {green}décider si telle chose est simple ou complexe{/green} n'était pas l'affaire du logicien.
+
+    **Alors, comment les trouver ?** Deux voies semblent fermées :
+
+    | | Pourquoi elle est fermée |
+    | Les deviner d'avance | rien ne permet de dire *a priori* quelles sont les propositions élémentaires (5.5571) |
+    | Les observer au microscope | l'indivisible du physicien n'est pas le simple du logicien |
+
+    Il en reste une : {green}poursuivre l'analyse des phrases{/green}. Au bout, on connaîtrait les noms, et par eux les objets.
+
+    **Encore faut-il savoir qu'on est au bout.** Le *Tractatus* donne un seul indice. Quand une phrase parle encore d'un complexe, on le reconnaît {teal}« à une indétermination dans les propositions où il apparaît »{/teal} (3.24). {yellow}« Ma montre est sur la table » : à quel endroit, dans quelle position ?{/yellow} La phrase laisse des questions ouvertes. Mais {pink}l'indice est obscur{/pink}, et personne n'a su en tirer une règle.
+
+    **Il y a là une contradiction, que Wittgenstein a vue plus tard.** Le *Tractatus* dit qu'{teal}« il ne peut jamais y avoir de surprise en logique »{/teal} (6.1251). Et il attend de l'analyse logique {pink}qu'elle nous découvre un jour les objets{/pink}. {coral}Une découverte est une surprise.{/coral} Dans ses entretiens avec Waismann, il s'accuse d'avoir manqué à son propre principe : {green}en philosophie, on ne découvre rien{/green}.
+  points:
+  - id: "sep-atom2-l3-p1"
+    sentence: "D'objet simple, Wittgenstein ne donne aucun exemple, et pense que ce n'est pas l'affaire du ___."
+    answer: "logicien"
+    alt: []
+  - id: "sep-atom2-l3-p2"
+    sentence: "Dans les *Carnets* de 1915, Wittgenstein croit un moment tenir des objets simples dans les taches du champ ___."
+    answer: "visuel"
+    alt: []
+  - id: "sep-atom2-l3-p3"
+    sentence: "Le philosophe américain à qui Wittgenstein dit n'avoir eu aucun exemple d'objet simple est ___."
+    answer: "Malcolm"
+    alt: []
+  - id: "sep-atom2-l3-p4"
+    sentence: "Les objets simples ne se devinent pas *a priori* et ne s'observent pas : il faut poursuivre l'___ des phrases."
+    answer: "analyse"
+    alt: []
+  - id: "sep-atom2-l3-p5"
+    sentence: "L'indivisible du ___ n'est pas le simple du logicien."
+    answer: "physicien"
+    alt: []
+  - id: "sep-atom2-l3-p6"
+    sentence: "Wittgenstein s'accuse plus tard d'avoir cru qu'en philosophie on pouvait ___ quelque chose."
+    answer: "découvrir"
+    alt: []
+  - id: "sep-atom2-l3-p7"
+    sentence: "À quoi se reconnaît une phrase **inachevée** : « à une ___ dans les propositions où il apparaît »"
+    answer: "indétermination"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 3.24, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l3-p8"
+    sentence: "Ce qui rend étrange l'idée de **découvrir** les objets : « il ne peut jamais y avoir de ___ en logique »"
+    answer: "surprise"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 6.1251, trad. C. Chauviré et S. Plaud."
+- id: "sep-atom2-l4"
+  title: "Rouge et bleu : la première fissure"
+  notes: |-
+    **Un point ne peut pas être à la fois rouge et bleu. Cette remarque d'enfant a suffi à fissurer le *Tractatus*, car** {coral}**elle montre deux phrases très simples qui s'excluent**{/coral}**.**
+
+    **Pourquoi cela gêne-t-il ?** Parce que les propositions élémentaires doivent être {violet}indépendantes{/violet} : {amber}la vérité de l'une n'apprend rien sur celle des autres{/amber}. {yellow}Qu'il pleuve à Rome ne dit rien du temps à Oslo.{/yellow} Wittgenstein en fait un signe : aucune proposition élémentaire {teal}« ne peut être en contradiction avec elle »{/teal} (*Tractatus*, 4.211). Or « ce point est rouge » et « ce point est bleu » se contredisent.
+
+    **Première réponse, dans le *Tractatus* : ces phrases ne sont pas élémentaires.** Il en est sûr, car il a posé qu'{teal}« Il n'y a de nécessité que logique »{/teal} (6.37). Deux couleurs au même endroit, c'est {teal}« logiquement impossible, car cela est exclu par la structure logique des couleurs »{/teal} (6.3751). Une analyse plus poussée le montrera. {yellow}Pour le physicien, deux couleurs sont deux vitesses de particules, et rien n'a deux vitesses en même temps.{/yellow}
+
+    **{sky}Ramsey{/sky} répond dès 1923 : le problème n'a fait que se déplacer.** Pourquoi une particule ne peut-elle avoir {pink}deux vitesses{/pink} ? Voilà encore deux phrases qui s'excluent, et ce n'est toujours pas une contradiction de la logique.
+
+    **En 1929, Wittgenstein cède** (« Quelques remarques sur la forme logique »). Le cas décisif est celui des {violet}degrés{/violet}. {yellow}Une lampe a exactement un degré d'éclat, ou exactement deux.{/yellow} Dira-t-on que le degré deux {pink}contient{/pink} le degré un, plus un autre ? Lequel des deux avait la première lampe ? {coral}La question est absurde : un degré n'est pas une pièce qu'on ajoute.{/coral}
+
+    **Il faut donc mettre des nombres dans les propositions élémentaires**, et elles s'excluent alors comme {green}les graduations d'une règle{/green} : si l'objet mesure deux mètres, il n'en mesure pas trois.
+
+    | | En 1921 | En 1929 |
+    | Les propositions élémentaires | toutes indépendantes | certaines s'excluent |
+    | La nécessité | toujours logique | pas toujours logique |
+    | L'analyse | elle lèvera la difficulté | elle ne peut pas la lever |
+  points:
+  - id: "sep-atom2-l4-p1"
+    sentence: "« Ce point est rouge » et « ce point est bleu » gênent le *Tractatus*, car ces deux phrases très simples s'___."
+    answer: "excluent"
+    alt: []
+  - id: "sep-atom2-l4-p2"
+    sentence: "Dans le *Tractatus*, la vérité d'une proposition élémentaire n'apprend rien sur les autres : elles sont ___."
+    answer: "indépendantes"
+    alt: []
+  - id: "sep-atom2-l4-p3"
+    sentence: "Le philosophe qui objecte dès 1923 que l'analyse des couleurs déplace le problème est ___."
+    answer: "Ramsey"
+    alt: []
+  - id: "sep-atom2-l4-p4"
+    sentence: "En 1929, le cas décisif n'est plus la couleur en général, mais les ___ d'une qualité, comme l'éclat."
+    answer: "degrés"
+    alt: []
+  - id: "sep-atom2-l4-p5"
+    sentence: "En 1929, Wittgenstein admet des ___ dans les propositions élémentaires."
+    answer: "nombres"
+    alt: []
+  - id: "sep-atom2-l4-p6"
+    sentence: "À partir de 1929, les propositions élémentaires s'excluent comme les graduations d'une ___."
+    answer: "règle"
+    alt: []
+  - id: "sep-atom2-l4-p7"
+    sentence: "Le signe d'une proposition **élémentaire** : aucune autre « ne peut être en ___ avec elle »"
+    answer: "contradiction"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 4.211, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l4-p8"
+    sentence: "Le principe qui **oblige** à analyser les couleurs : « Il n'y a de nécessité que ___ »"
+    answer: "logique"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 6.37, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l4-p9"
+    sentence: "Deux **couleurs** au même endroit : « logiquement impossible, car cela est exclu par la ___ des couleurs »"
+    answer: "structure logique"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 6.3751, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom2-l4-p10"
+    sentence: "Deux **couleurs** au même endroit : « ___ »"
+    answer: "logiquement impossible, car cela est exclu par la structure logique des couleurs"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 6.3751, trad. C. Chauviré et S. Plaud."
+- id: "sep-atom2-l5"
+  title: "« Tous » : l'erreur la plus profonde"
+  notes: |-
+    **Que dit-on quand on dit « tous » ? Le *Tractatus* répondait : on énumère.** {coral}**C'est en revenant sur ce mot que Wittgenstein abandonne l'idée même d'analyse finale**{/coral}**.**
+
+    **La réponse semblait naturelle.** {yellow}« Tous les élèves de cette salle ont un chapeau » : Anne en a un, Paul en a un, Marie en a un.{/yellow} « Tous » est {green}une suite de « et »{/green}. « Quelques-uns » est {green}une suite de « ou »{/green}. Ces deux mots disparaissent à l'analyse, et il ne reste que des propositions élémentaires.
+
+    **Et si la suite est infinie ?** On écrit : « ceci, et ceci, et ceci… » Wittgenstein croyait que {pink}cela ne changeait rien{/pink}, et qu'on réglerait ce détail plus tard. En 1932, dans ses leçons de Cambridge, il y voit une faute. Les points de suspension ont {green}deux sens{/green} :
+
+    | | Ce que valent les points | Exemple |
+    | Les points de paresse | une liste finie qu'on n'a pas envie d'écrire | a, b, c… z |
+    | Les points de l'infini | une règle pour continuer toujours | 1, 2, 3… |
+
+    {yellow}« 1 + 1 + 1… » n'est pas une très longue addition : on n'en aura jamais le total.{/yellow} {coral}Une règle n'est pas une liste.{/coral} Or le *Tractatus* construisait {green}toutes les propositions{/green} à partir de telles listes. C'est donc {amber}la forme générale de la proposition{/amber} qui est atteinte.
+
+    **Il y avait plus grave encore.** Wittgenstein dit avoir confondu {violet}l'analyse logique{/violet} et {violet}l'analyse chimique{/violet}. {yellow}Le chimiste a devant lui un liquide inconnu. Sa composition existe déjà, il la découvrira.{/yellow} Wittgenstein raisonnait de même : la phrase a déjà ses atomes, {pink}je ne sais seulement pas encore lesquels{/pink}.
+
+    **Pourquoi est-ce une erreur ?** Parce que le sens d'une phrase n'est pas caché {pink}derrière elle{/pink}. Il est dans {green}l'usage que nous en faisons{/green}, et cet usage, nous le connaissons. {coral}Affirmer une structure que personne ne peut montrer, c'est du dogmatisme{/coral} : le mot est de Wittgenstein, sur lui-même.
+  points:
+  - id: "sep-atom2-l5-p1"
+    sentence: "Dans le *Tractatus*, « tous » équivaut à une suite de « ___ »."
+    answer: "et"
+    alt: []
+  - id: "sep-atom2-l5-p2"
+    sentence: "Dans le *Tractatus*, « quelques-uns » équivaut à une suite de « ___ »."
+    answer: "ou"
+    alt: []
+  - id: "sep-atom2-l5-p3"
+    sentence: "Des points de suspension qui remplacent une liste finie sont des points de ___."
+    answer: "paresse"
+    alt: []
+  - id: "sep-atom2-l5-p4"
+    sentence: "Les points de l'infini n'abrègent pas une liste, ils donnent une ___ pour continuer."
+    answer: "règle"
+    alt: []
+  - id: "sep-atom2-l5-p5"
+    sentence: "En confondant les deux sortes de points, le *Tractatus* compromet la forme générale de la ___."
+    answer: "proposition"
+    alt: []
+  - id: "sep-atom2-l5-p6"
+    sentence: "Wittgenstein se reproche d'avoir confondu l'analyse logique et l'analyse ___."
+    answer: "chimique"
+    alt: []
+  - id: "sep-atom2-l5-p7"
+    sentence: "Le sens d'une phrase n'est pas caché derrière elle, il est dans l'___ que nous en faisons."
+    answer: "usage"
+    alt: []
+  - id: "sep-atom2-l5-p8"
+    sentence: "Affirmer dans la phrase une structure que personne ne peut montrer, Wittgenstein l'appelle du ___."
+    answer: "dogmatisme"
+    alt: []
+- id: "sep-atom2-l6"
+  title: "Après les atomes"
+  notes: |-
+    **L'atomisme abandonné, que reste-t-il ? Une question retournée.** {coral}**On ne demande plus ce qui est simple, on demande ce que nous appelons simple**{/coral}**.**
+
+    **Simple, mais en quel sens ?** {teal}« Que sont les parties constituantes simples d'un fauteuil ? – Les pièces de bois à partir desquelles on l'a fabriqué ? Ou les molécules, ou bien les atomes ? »{/teal} (*Recherches philosophiques*, §47). {yellow}Pour le menuisier, ce sont les pièces ; pour le chimiste, les molécules.{/yellow} Aucune réponse n'est la bonne en soi. {coral}« Simple » n'a de sens qu'une fois dit de quelle composition l'on parle.{/coral} L'argument de la substance cherchait {pink}un simple absolu{/pink}, et ce mot ne voulait rien dire.
+
+    **L'analyse éclaire-t-elle davantage ?** {yellow}Au lieu de « Apporte-moi le balai », dites : « Apporte-moi le manche du balai avec la brosse qui y est fixée ».{/yellow} On vous répondra : {teal}« C'est le balai que tu veux ? Pourquoi donc t'exprimes-tu si bizarrement ? »{/teal} (§60). La phrase analysée {pink}n'est pas le vrai sens de l'autre{/pink}. {green}C'est une autre phrase{/green}, qui rend parfois service, et parfois non.
+
+    **Le sens doit-il être parfaitement net ?** Le *Tractatus* pensait qu'un sens indéterminé {teal}« ce ne serait en vérité pas un sens du tout »{/teal}, comme une clôture trouée n'enferme personne. Les *Recherches* rapportent ce raisonnement, puis demandent : {teal}« Mais est-ce bien vrai ? »{/teal} (§99). {yellow}Un terrain de jeu sans ligne tracée suffit à des enfants.{/yellow} {coral}Une frontière floue reste une frontière.{/coral}
+
+    **Enfin, y a-t-il une essence du langage ?** Le *Tractatus* cherchait {pink}la forme commune à toute proposition{/pink}. Prenons les jeux : échecs, cartes, ballon. Qu'ont-ils tous de commun ? {teal}« Ne pense pas, regarde plutôt ! »{/teal} (§66). On ne trouve pas un trait unique, mais {green}des ressemblances qui se croisent{/green}, comme dans une famille.
+
+    | | Le *Tractatus* | Les *Recherches* |
+    | Le simple | absolu | relatif à une question |
+    | Le sens | parfaitement déterminé | assez net pour l'usage |
+    | La philosophie | analyse ce qui est caché | décrit ce qui est sous nos yeux |
+  points:
+  - id: "sep-atom2-l6-p1"
+    sentence: "Les *Recherches* ne demandent plus ce qui est simple, mais ce que nous ___ simple."
+    answer: "appelons"
+    alt: []
+  - id: "sep-atom2-l6-p2"
+    sentence: "Le simple n'est pas absolu : il dépend du type de ___ dont on parle."
+    answer: "composition"
+    alt: []
+  - id: "sep-atom2-l6-p3"
+    sentence: "Pour les *Recherches*, la phrase analysée n'est pas le vrai sens de la première, c'est une ___ phrase."
+    answer: "autre"
+    alt: []
+  - id: "sep-atom2-l6-p4"
+    sentence: "Entre les jeux, on ne trouve pas un trait commun, mais des ___ qui se croisent."
+    answer: "ressemblances"
+    alt: ["parentés"]
+  - id: "sep-atom2-l6-p5"
+    sentence: "Dans les *Recherches*, la philosophie n'analyse plus ce qui est caché, elle ___ ce qui est sous nos yeux."
+    answer: "décrit"
+    alt: []
+  - id: "sep-atom2-l6-p6"
+    sentence: "Un sens n'a pas à être parfaitement net, il doit l'être assez pour l'___."
+    answer: "usage"
+    alt: []
+  - id: "sep-atom2-l6-p7"
+    sentence: "L'exemple qui **ruine** le simple absolu : « Que sont les parties constituantes simples d'un ___ ? »"
+    answer: "fauteuil"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Recherches philosophiques*, §47, trad. F. Dastur et al."
+  - id: "sep-atom2-l6-p8"
+    sentence: "Ce qu'on répond à qui **analyse** trop : « C'est le ___ que tu veux ? Pourquoi donc t'exprimes-tu si bizarrement ? »"
+    answer: "balai"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Recherches philosophiques*, §60, trad. F. Dastur et al."
+  - id: "sep-atom2-l6-p9"
+    sentence: "Ce qu'on répond à qui **analyse** trop : « C'est le balai que tu veux ? Pourquoi donc t'exprimes-tu si ___ ? »"
+    answer: "bizarrement"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Recherches philosophiques*, §60, trad. F. Dastur et al."
+  - id: "sep-atom2-l6-p10"
+    sentence: "Ce qu'on répond à qui **analyse** trop : « ___ »"
+    answer: "C'est le balai que tu veux ? Pourquoi donc t'exprimes-tu si bizarrement ?"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Recherches philosophiques*, §60, trad. F. Dastur et al."
+  - id: "sep-atom2-l6-p11"
+    sentence: "La méthode, contre la recherche d'une **essence** : « Ne pense pas, ___ plutôt ! »"
+    answer: "regarde"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Recherches philosophiques*, §66, trad. F. Dastur et al."

@@ -147,7 +147,9 @@ l'épreuve :
   - L'épistémologie (dont, depuis le 2026-12-18, le groupe « Wittgenstein : le Tractatus »,
     `witt-tractatus1` à `witt-tractatus4`, tiré du Quizlet de l'utilisateur et de l'introduction
     de Chiara Pastorini ; citations du *Tractatus*, Préface et lettre à Ficker comprises, dans
-    la traduction de référence, celle de Chauviré et Plaud, GF, 2021, depuis le 2026-12-19 ; puis « Popper : conjectures et
+    la traduction de référence, celle de Chauviré et Plaud, GF, 2021, depuis le 2026-12-19 ;
+    puis « Wittgenstein : l'atomisme logique », `sep-atom1` et `sep-atom2`, 2026-12-26, tiré de l'article de la SEP
+    avec `cours-sep`, redites voulues avec le précédent, *Recherches* citées en Dastur *et al.* ; puis « Popper : conjectures et
     réfutations », `sep-popper1` à `sep-popper3`, 2026-12-26, tiré de l'article de la SEP avec
     `cours-sep`, Popper paraphrasé avec ses références faute de traduction fournie ; et, de même,
     « Kuhn : la structure des révolutions scientifiques », `sep-kuhn1` à `sep-kuhn3`, citations dans la

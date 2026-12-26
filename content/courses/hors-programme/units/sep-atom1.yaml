@@ -1,0 +1,410 @@
+# Cours tiré de l'article « Wittgenstein's Logical Atomism » de la Stanford Encyclopedia of
+# Philosophy (Ian Proops, révision du 13 septembre 2022), introduction, sections 1 et 2.
+#
+# Citations du Tractatus : trad. C. Chauviré et S. Plaud, GF, 2021 (PDF de l'utilisateur) ; des
+# Recherches philosophiques : trad. F. Dastur et al., Gallimard (PDF de l'utilisateur).
+# Les Carnets, les leçons de Cambridge et les entretiens avec Waismann sont paraphrasés.
+# Ajouts à l'article : l'exemple du roi de France (Russell, « De la dénotation »), le balai et l'épée
+# Nothung (Recherches, §60 et §39). Les formules sont dites en français.
+# Redites voulues avec witt-tractatus1 et 2 (consigne de l'utilisateur).
+
+id: "sep-atom1"
+title: "Analyser jusqu'au bout"
+subtitle: "Les deux thèses de l'atomisme, le modèle de Russell, l'analyse des complexes, la fin de l'analyse et les noms"
+icon: "bulb"
+color: "blue"
+group: "Wittgenstein : l'atomisme logique"
+lessons:
+- id: "sep-atom1-l1"
+  title: "Deux atomismes en un"
+  notes: |-
+    **On découpe une phrase, puis ses morceaux, puis les morceaux de ses morceaux. Cela s'arrête-t-il ? Oui, répond le jeune Wittgenstein :** {coral}**au bout du langage il y a des noms, au bout du monde il y a des objets**{/coral}**.**
+
+    **Pourquoi parler d'atomes ?** *Atome* veut dire en grec « ce qu'on ne peut couper ». Le physicien décompose un corps. Le logicien, lui, décompose {green}ce que nous disons{/green}, et c'est pourquoi {sky}Russell{/sky} a parlé d'{violet}atomisme logique{/violet}. Wittgenstein n'emploie pas le mot dans le *Tractatus*, mais l'idée y est.
+
+    **Il faut y distinguer deux thèses**, car l'une peut être vraie sans l'autre.
+
+    | | L'atomisme linguistique | L'atomisme métaphysique |
+    | Il porte sur | le langage | le monde |
+    | Il affirme | toute analyse finit par des noms | ces noms désignent des choses simples |
+    | Exemple de texte | 4.221 | 2.02 |
+
+    **La première thèse** parle de {amber}propositions{/amber}. En les analysant, dit Wittgenstein, {teal}« nous devons parvenir à des propositions élémentaires, qui consistent en noms dans une combinaison immédiate »{/teal} (*Tractatus*, 4.221). *Immédiate* veut dire {amber}qu'aucun autre mot ne les relie{/amber}. Ils se tiennent directement, comme les maillons d'une chaîne.
+
+    **La seconde thèse** parle de {amber}choses{/amber} : {teal}« L'objet est simple »{/teal} (2.02). {pink}Elle ne découle pas de la première.{/pink} {yellow}Un mot sans parties, comme « Paris », peut désigner une chose qui en a beaucoup.{/yellow} Il faudra donc un argument de plus pour passer du mot simple à la chose simple.
+
+    **Qu'est-ce qui est en jeu ?** Une question sur le sens. Nous comprenons des phrases fausses, des phrases jamais entendues. Comment les mots touchent-ils le monde ? {coral}Si l'analyse a une fin, il y a un endroit où le langage touche directement les choses, et tout le reste en dépend.{/coral}
+
+    ! **Un nom du *Tractatus* n'est pas un nom de la grammaire.** {pink}« Socrate », « Londres »{/pink} n'en sont pas : ils désignent des choses composées. Wittgenstein {green}ne donne aucun exemple{/green} de vrai nom.
+  points:
+  - id: "sep-atom1-l1-p1"
+    sentence: "Pour le jeune Wittgenstein, l'analyse du langage aboutit à des ___."
+    answer: "noms"
+    alt: []
+  - id: "sep-atom1-l1-p2"
+    sentence: "Pour le jeune Wittgenstein, au bout du monde il y a des ___."
+    answer: "objets"
+    alt: []
+  - id: "sep-atom1-l1-p3"
+    sentence: "L'expression « atomisme logique » vient de ___."
+    answer: "Russell"
+    alt: []
+  - id: "sep-atom1-l1-p4"
+    sentence: "La thèse selon laquelle toute analyse finit par des noms est l'atomisme ___."
+    answer: "linguistique"
+    alt: []
+  - id: "sep-atom1-l1-p5"
+    sentence: "La thèse selon laquelle les noms désignent des choses simples est l'atomisme ___."
+    answer: "métaphysique"
+    alt: []
+  - id: "sep-atom1-l1-p6"
+    sentence: "Un mot sans parties, comme « Paris », peut désigner une chose qui en a : l'atomisme métaphysique ne ___ donc pas de l'atomisme linguistique."
+    answer: "découle"
+    alt: ["suit", "déduit"]
+  - id: "sep-atom1-l1-p7"
+    sentence: "Selon l'atomisme logique, si l'analyse a une fin, il y a un endroit où le langage touche directement les ___."
+    answer: "choses"
+    alt: []
+  - id: "sep-atom1-l1-p8"
+    sentence: "De vrai nom, au sens du *Tractatus*, Wittgenstein ne donne aucun ___."
+    answer: "exemple"
+    alt: []
+  - id: "sep-atom1-l1-p9"
+    sentence: "Où mène l'**analyse** des propositions : « nous devons parvenir à des propositions ___, qui consistent en noms dans une combinaison immédiate »"
+    answer: "élémentaires"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 4.221, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l1-p10"
+    sentence: "Où mène l'**analyse** des propositions : « nous devons parvenir à des propositions élémentaires, qui consistent en ___ dans une combinaison immédiate »"
+    answer: "noms"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 4.221, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l1-p11"
+    sentence: "Où mène l'**analyse** des propositions : « nous devons parvenir à des propositions élémentaires, qui consistent en noms dans une combinaison ___ »"
+    answer: "immédiate"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 4.221, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l1-p12"
+    sentence: "Où mène l'**analyse** des propositions : « ___ »"
+    answer: "nous devons parvenir à des propositions élémentaires, qui consistent en noms dans une combinaison immédiate"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 4.221, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l1-p13"
+    sentence: "La thèse de l'atomisme **métaphysique** : « L'objet est ___ »"
+    answer: "simple"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.02, trad. C. Chauviré et S. Plaud."
+- id: "sep-atom1-l2"
+  title: "Le modèle : Russell et le roi de France"
+  notes: |-
+    **D'où vient l'idée qu'une phrase cache sa vraie forme ? De Russell :** {coral}**un mot peut avoir l'air de nommer quelque chose et ne rien nommer du tout**{/coral}**.**
+
+    **Voici le problème.** {yellow}« L'actuel roi de France est chauve. »{/yellow} La phrase se comprend. Pourtant la France n'a pas de roi. {pink}De qui parle-t-on ?{/pink} Si le mot nommait quelqu'un, il faudrait inventer un roi qui n'existe pas.
+
+    **La solution de Russell est de réécrire la phrase** (« De la dénotation », 1905). Elle dit en fait trois choses :
+    - {amber}il existe un roi de France{/amber} ;
+    - {amber}il n'y en a qu'un{/amber} ;
+    - {amber}il est chauve{/amber}.
+
+    La première est fausse, donc {green}le tout est faux{/green}. Plus de mystère. Et surtout, l'expression « le roi de France » {coral}a disparu{/coral}.
+
+    ? Symbole incomplet : {amber}une expression qui n'a pas de sens isolément{/amber}, mais qui contribue au sens des phrases où elle figure.
+
+    **La grammaire nous trompait donc.** « Le roi de France est chauve » ressemble à {yellow}« Socrate est chauve »{/yellow}. L'une a l'air de l'autre et n'a pas la même structure. Wittgenstein en fait un principe : {teal}« Le mérite de Russell est d'avoir montré que la forme logique apparente de la proposition n'est pas nécessairement sa forme logique réelle »{/teal} (*Tractatus*, 4.0031).
+
+    **Il en tire toute une idée de la philosophie.** Si la langue déguise la pensée, il faut lui ôter son costume. La philosophie {pink}n'ajoute pas de connaissances{/pink}, {green}elle clarifie{/green}. Plus tard, Wittgenstein reconnaîtra qu'il avait en tête, assez vaguement, une définition comme celle de Russell, mais étendue à {coral}toutes les propositions{/coral} (*Grammaire philosophique*).
+
+    | | Ce qui semble | Ce que montre l'analyse |
+    | « Le roi de France » | un nom | un symbole incomplet |
+    | La phrase | un sujet et un attribut | trois affirmations |
+    | Si le roi n'existe pas | elle ne parle de rien | elle est fausse |
+  points:
+  - id: "sep-atom1-l2-p1"
+    sentence: "Selon Russell, un mot peut avoir l'air de ___ quelque chose et ne rien désigner du tout."
+    answer: "nommer"
+    alt: []
+  - id: "sep-atom1-l2-p2"
+    sentence: "Pour Russell, « L'actuel roi de France est chauve » n'est pas dépourvu de sens, c'est une phrase ___."
+    answer: "fausse"
+    alt: []
+  - id: "sep-atom1-l2-p3"
+    sentence: "Dans l'analyse de Russell, l'expression « le roi de France » finit par ___."
+    answer: "disparaître"
+    alt: []
+  - id: "sep-atom1-l2-p4"
+    sentence: "Une expression qui n'a pas de sens isolément, mais contribue au sens des phrases, est un symbole ___."
+    answer: "incomplet"
+    alt: []
+  - id: "sep-atom1-l2-p5"
+    sentence: "Dans le *Tractatus*, la philosophie n'ajoute pas de connaissances, elle ___."
+    answer: "clarifie"
+    alt: []
+  - id: "sep-atom1-l2-p6"
+    sentence: "Wittgenstein veut étendre à ___ les propositions l'analyse que Russell faisait des descriptions."
+    answer: "toutes"
+    alt: []
+  - id: "sep-atom1-l2-p7"
+    sentence: "Ce que Wittgenstein doit à **Russell** : « Le mérite de Russell est d'avoir montré que la forme logique ___ de la proposition n'est pas nécessairement sa forme logique réelle »"
+    answer: "apparente"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 4.0031, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l2-p8"
+    sentence: "Ce que Wittgenstein doit à **Russell** : « Le mérite de Russell est d'avoir montré que la forme logique apparente de la proposition n'est pas nécessairement sa forme logique ___ »"
+    answer: "réelle"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 4.0031, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l2-p9"
+    sentence: "Ce que Wittgenstein doit à **Russell** : « ___ »"
+    answer: "Le mérite de Russell est d'avoir montré que la forme logique apparente de la proposition n'est pas nécessairement sa forme logique réelle"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 4.0031, trad. C. Chauviré et S. Plaud."
+- id: "sep-atom1-l3"
+  title: "L'analyse des complexes"
+  notes: |-
+    **Comment parler d'une chose qui pourrait ne pas exister ? En parlant** {coral}**de ses parties et de la façon dont elles sont assemblées**{/coral}**.**
+
+    ? Complexe : {amber}une chose faite de parties assemblées{/amber}. Ses parties pourraient l'être autrement, et alors {amber}elle n'existerait pas{/amber}.
+
+    **Prenons l'exemple des *Recherches*.** {yellow}« Mon balai est dans le coin. »{/yellow} Analysons :
+    - {amber}le manche est dans le coin{/amber} ;
+    - {amber}la brosse est dans le coin{/amber} ;
+    - {amber}le manche est fixé à la brosse{/amber}.
+
+    Le mot « balai » a disparu. {teal}« Tout énoncé portant sur des complexes se laisse analyser en un énoncé sur leurs composantes et en propositions telles qu'elles décrivent complètement ces complexes »{/teal} (*Tractatus*, 2.0201). Les deux premières lignes portent sur {green}les composantes{/green}, la troisième {green}décrit l'assemblage{/green}.
+
+    **Que se passe-t-il si le balai est démonté ?** La troisième ligne devient fausse, donc l'ensemble aussi. Wittgenstein le dit : si le complexe n'existe pas, la proposition {teal}« ne relèvera pas du non-sens, mais sera simplement fausse »{/teal} (3.24). {coral}La phrase garde son sens quand la chose a disparu.{/coral} C'est le grand avantage de l'analyse.
+
+    **Même chose pour l'existence.** « Ce balai existe » veut seulement dire : {green}le manche est fixé à la brosse{/green}. {coral}Exister, pour un complexe, c'est être assemblé.{/coral}
+
+    **Une conséquence étrange s'ensuit.** Et le simple ? Il n'a pas de parties, donc pas d'assemblage. On ne peut dire de lui {pink}ni qu'il existe, ni qu'il n'existe pas{/pink}. {green}Cela se montre{/green}, par le seul fait que son nom sert dans une proposition.
+
+    **L'analyse a pourtant ses limites.** {yellow}« Ce balai pèse un kilo. »{/yellow} Dira-t-on que le manche pèse un kilo, et la brosse aussi ? {pink}La recette échoue{/pink} dès que la propriété appartient au tout et non aux parties. Wittgenstein le savait sans doute : il donnait {green}une illustration{/green}, non une méthode achevée.
+  points:
+  - id: "sep-atom1-l3-p1"
+    sentence: "On analyse une phrase sur un complexe en parlant de ses ___ et de la façon dont elles sont assemblées."
+    answer: "parties"
+    alt: ["composantes"]
+  - id: "sep-atom1-l3-p2"
+    sentence: "Une chose faite de parties assemblées est, dans le *Tractatus*, un ___."
+    answer: "complexe"
+    alt: []
+  - id: "sep-atom1-l3-p3"
+    sentence: "Dans l'exemple du **balai**, l'énoncé « le manche est fixé à la brosse » ne porte pas sur une composante, il décrit l'___."
+    answer: "assemblage"
+    alt: []
+  - id: "sep-atom1-l3-p4"
+    sentence: "Exister, pour un complexe, c'est être ___."
+    answer: "assemblé"
+    alt: []
+  - id: "sep-atom1-l3-p5"
+    sentence: "D'un objet **simple**, on ne peut dire ni qu'il existe, ni qu'il n'existe pas : cela se ___."
+    answer: "montre"
+    alt: []
+  - id: "sep-atom1-l3-p6"
+    sentence: "L'analyse échoue pour « ce balai pèse un kilo », car le poids appartient au ___ et non aux parties."
+    answer: "tout"
+    alt: []
+  - id: "sep-atom1-l3-p7"
+    sentence: "Comment **analyser** ce qu'on dit d'une chose composée : « Tout énoncé portant sur des complexes se laisse analyser en un énoncé sur leurs ___ et en propositions telles qu'elles décrivent complètement ces complexes »"
+    answer: "composantes"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.0201, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l3-p8"
+    sentence: "Comment **analyser** ce qu'on dit d'une chose composée : « Tout énoncé portant sur des complexes se laisse analyser en un énoncé sur leurs composantes et en propositions telles qu'elles ___ complètement ces complexes »"
+    answer: "décrivent"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.0201, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l3-p9"
+    sentence: "Comment **analyser** ce qu'on dit d'une chose composée : « ___ »"
+    answer: "Tout énoncé portant sur des complexes se laisse analyser en un énoncé sur leurs composantes et en propositions telles qu'elles décrivent complètement ces complexes"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 2.0201, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l3-p10"
+    sentence: "Ce que devient la phrase si le **complexe** n'existe pas : « ne relèvera pas du ___, mais sera simplement fausse »"
+    answer: "non-sens"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 3.24, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l3-p11"
+    sentence: "Ce que devient la phrase si le **complexe** n'existe pas : « ne relèvera pas du non-sens, mais sera simplement ___ »"
+    answer: "fausse"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 3.24, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l3-p12"
+    sentence: "Ce que devient la phrase si le **complexe** n'existe pas : « ___ »"
+    answer: "ne relèvera pas du non-sens, mais sera simplement fausse"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 3.24, trad. C. Chauviré et S. Plaud."
+- id: "sep-atom1-l4"
+  title: "Pourquoi l'analyse doit s'arrêter"
+  notes: |-
+    **On pourrait imaginer une analyse sans fin, comme on coupe une ligne en deux, puis encore en deux. Wittgenstein l'exclut :** {coral}**si l'analyse ne finissait pas, la phrase n'aurait jamais reçu de sens**{/coral}**.**
+
+    **Il donne peu d'explications.** Que l'analyse ait une fin, dit-il, est {teal}« évident »{/teal} (*Tractatus*, 4.221). Reconstruisons ce qui la rend telle.
+
+    **L'argument part de la définition.** {yellow}Un dictionnaire définit « célibataire » par « homme non marié ». Qui ignore « marié » n'a rien appris.{/yellow} Un mot défini {amber}emprunte son sens{/amber} aux mots qui le définissent : {teal}« Chaque signe défini désigne par-dessus les signes qui ont servi à le définir »{/teal} (3.261). *Par-dessus*, c'est-à-dire en passant par eux.
+
+    **Poursuivons.** Si ces mots sont eux-mêmes définis, ils empruntent à leur tour. {yellow}Une dette payée par une autre dette, puis par une autre, n'est jamais payée.{/yellow} Il faut donc des signes {green}qui n'empruntent rien{/green}. Or nos phrases ont un sens. {coral}Donc l'analyse a un terme.{/coral}
+
+    ? Nom : {amber}un signe qu'aucune définition ne peut décomposer{/amber}. Il ne se définit pas, {amber}il tient lieu d'un objet{/amber}.
+
+    {teal}« Le nom ne saurait être divisé davantage en éléments par une définition : c'est un signe primitif »{/teal} (3.26).
+
+    **Le terme est-il unique ?** Oui : {teal}« Il y a une et une seule analyse complète de la proposition »{/teal} (3.25). Le sens d'une phrase est {green}déterminé{/green}, et il n'y a pas deux façons d'en rendre compte jusqu'au bout.
+
+    **Un point reste supposé.** L'argument prouve qu'il y a des {green}signes sans définition{/green}. Prouve-t-il que ces signes ne font que {green}désigner{/green} ? {pink}Pas encore.{/pink} {sky}Frege{/sky} accordait à un nom deux choses : ce qu'il désigne et {amber}une manière de le présenter{/amber}. Wittgenstein refuse la seconde : {teal}« Seule la proposition a un sens »{/teal} (3.3). {coral}Le nom désigne, la proposition dit.{/coral}
+  points:
+  - id: "sep-atom1-l4-p1"
+    sentence: "Si l'analyse ne finissait pas, la phrase n'aurait jamais reçu de ___."
+    answer: "sens"
+    alt: []
+  - id: "sep-atom1-l4-p2"
+    sentence: "Un mot défini emprunte son sens aux mots qui le ___."
+    answer: "définissent"
+    alt: []
+  - id: "sep-atom1-l4-p3"
+    sentence: "Pour le *Tractatus*, le nom ne se définit pas, il tient lieu d'un ___."
+    answer: "objet"
+    alt: []
+  - id: "sep-atom1-l4-p4"
+    sentence: "L'image de la ___ jamais payée fait comprendre pourquoi l'analyse ne peut être infinie."
+    answer: "dette"
+    alt: []
+  - id: "sep-atom1-l4-p5"
+    sentence: "Le philosophe qui accordait au nom une manière de présenter ce qu'il désigne est ___."
+    answer: "Frege"
+    alt: []
+  - id: "sep-atom1-l4-p6"
+    sentence: "Dans le *Tractatus*, le nom désigne, seule la proposition ___."
+    answer: "dit"
+    alt: []
+  - id: "sep-atom1-l4-p7"
+    sentence: "Un signe **défini** emprunte son sens : « Chaque signe défini désigne ___ les signes qui ont servi à le définir »"
+    answer: "par-dessus"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 3.261, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l4-p8"
+    sentence: "Un signe **défini** emprunte son sens : « Chaque signe défini désigne par-dessus les signes qui ont servi à le ___ »"
+    answer: "définir"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 3.261, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l4-p9"
+    sentence: "Un signe **défini** emprunte son sens : « ___ »"
+    answer: "Chaque signe défini désigne par-dessus les signes qui ont servi à le définir"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 3.261, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l4-p10"
+    sentence: "Ce qui rend le **nom** ultime : « Le nom ne saurait être divisé davantage en éléments par une ___ : c'est un signe primitif »"
+    answer: "définition"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 3.26, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l4-p11"
+    sentence: "Ce qui rend le **nom** ultime : « Le nom ne saurait être divisé davantage en éléments par une définition : c'est un signe ___ »"
+    answer: "primitif"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 3.26, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l4-p12"
+    sentence: "Ce qui rend le **nom** ultime : « ___ »"
+    answer: "Le nom ne saurait être divisé davantage en éléments par une définition : c'est un signe primitif"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 3.26, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l4-p13"
+    sentence: "L'**unicité** de l'analyse : « Il y a une et ___ analyse complète de la proposition »"
+    answer: "une seule"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 3.25, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l4-p14"
+    sentence: "Ce qui est refusé au **nom** : « Seule la ___ a un sens »"
+    answer: "proposition"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 3.3, trad. C. Chauviré et S. Plaud."
+- id: "sep-atom1-l5"
+  title: "Que nomment les noms ?"
+  notes: |-
+    **Au bout de l'analyse il y a des noms. Mais des noms de quoi : de choses seulement, ou aussi de couleurs et de relations ?** {coral}**Le *Tractatus* ne tranche pas, et ce silence est peut-être volontaire**{/coral}**.**
+
+    **La question se comprend sur un exemple.** {yellow}« Socrate est assis à gauche de Platon. »{/yellow} On y trouve deux {amber}particuliers{/amber}, Socrate et Platon, et une {amber}relation{/amber}, être à gauche de. Cette relation est-elle un objet de plus ?
+
+    | | Les objets sont | Leur appui dans le texte |
+    | {sky}Anscombe{/sky} et Copi | des particuliers seulement | les propriétés naissent de la configuration (2.0231) |
+    | Stenius et les Hintikka | des particuliers, des propriétés et des relations | les *Carnets* le disent expressément |
+
+    **Le premier camp s'appuie sur une phrase célèbre.** {teal}« Non pas : « Le signe complexe “aRb” dit que a est dans la relation R avec b », mais bien : que « a » soit dans une relation déterminée avec « b » dit que aRb »{/teal} (*Tractatus*, 3.1432). Traduisons. {yellow}Sur un plan de table, je mets l'étiquette « Socrate » à gauche de l'étiquette « Platon ».{/yellow} Je n'ai pas écrit de troisième étiquette « à gauche ». {coral}C'est la place des signes qui dit la relation.{/coral} La relation ne serait donc pas nommée.
+
+    **L'autre camp a aussi ses raisons.** En 1915, les *Carnets* comptent les propriétés et les relations parmi les objets. Vers 1930, Wittgenstein l'explique encore à un étudiant.
+
+    **Faut-il choisir ?** Peut-être pas. Nous rangeons les mots en {pink}sujets, attributs, relations{/pink} parce que {pink}notre grammaire{/pink} le fait. Rien ne dit que les propositions élémentaires lui ressemblent : {teal}« Il ne peut y avoir de hiérarchie des formes de propositions élémentaires. Nous ne pouvons prévoir que ce que nous construisons nous-mêmes »{/teal} (5.556). Or ces formes, {green}nous ne les construisons pas{/green}, nous avons à les trouver. {coral}Le logicien sait qu'il y a des atomes, il ne sait pas à quoi ils ressemblent.{/coral}
+  points:
+  - id: "sep-atom1-l5-p1"
+    sentence: "Le *Tractatus* ne dit pas si les objets comprennent aussi les propriétés et les ___."
+    answer: "relations"
+    alt: []
+  - id: "sep-atom1-l5-p2"
+    sentence: "Pour ___ et Copi, les objets du *Tractatus* sont seulement des particuliers."
+    answer: "Anscombe"
+    alt: []
+  - id: "sep-atom1-l5-p3"
+    sentence: "Pour Stenius et les Hintikka, les propriétés et les relations sont aussi des ___."
+    answer: "objets"
+    alt: []
+  - id: "sep-atom1-l5-p4"
+    sentence: "Dans les *Carnets* de 1915, Wittgenstein compte les ___ et les relations parmi les objets."
+    answer: "propriétés"
+    alt: []
+  - id: "sep-atom1-l5-p5"
+    sentence: "Sur un plan de table, ce qui dit la relation n'est pas une étiquette de plus, c'est la ___ des étiquettes."
+    answer: "place"
+    alt: ["disposition", "position"]
+  - id: "sep-atom1-l5-p6"
+    sentence: "Ranger les mots en sujets, attributs et relations nous vient de notre ___, et rien ne dit que les propositions élémentaires lui ressemblent."
+    answer: "grammaire"
+    alt: []
+  - id: "sep-atom1-l5-p7"
+    sentence: "Le logicien du *Tractatus* sait qu'il y a des atomes, mais ignore à quoi ils ___."
+    answer: "ressemblent"
+    alt: []
+  - id: "sep-atom1-l5-p8"
+    sentence: "Comment la relation est **dite** sans être nommée : « que « a » soit dans une ___ avec « b » dit que aRb »"
+    answer: "relation déterminée"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 3.1432, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l5-p9"
+    sentence: "On n'**anticipe** pas les formes élémentaires : « Nous ne pouvons ___ que ce que nous construisons nous-mêmes »"
+    answer: "prévoir"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 5.556, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l5-p10"
+    sentence: "On n'**anticipe** pas les formes élémentaires : « Nous ne pouvons prévoir que ce que nous ___ nous-mêmes »"
+    answer: "construisons"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 5.556, trad. C. Chauviré et S. Plaud."
+  - id: "sep-atom1-l5-p11"
+    sentence: "On n'**anticipe** pas les formes élémentaires : « ___ »"
+    answer: "Nous ne pouvons prévoir que ce que nous construisons nous-mêmes"
+    alt: []
+    citation: true
+    explanation: "Wittgenstein, *Tractatus*, 5.556, trad. C. Chauviré et S. Plaud."
