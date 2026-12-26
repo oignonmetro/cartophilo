@@ -2,9 +2,13 @@
 # traduction de Jean Le Clerc, dans l'édition Nathan (« Les intégrales de philo », notes
 # de C. Courme-Thubert, 2003) de l'utilisateur ; appels de notes ôtés. Le texte de
 # l'ebook saute un segment de la deuxième raison, rétabli entre crochets d'après le
-# latin (vera religio in interna animi persuasione). Découpage seul : rappels et cartes
-# à écrire (2026-12-26). Deux coupes : la suite du devoir du magistrat (châtiment) et
-# la fin de la première raison (dogmes et culte sans conviction).
+# latin (vera religio in interna animi persuasione). Deux coupes : la suite du devoir du
+# magistrat (châtiment) et la fin de la première raison (dogmes et culte sans
+# conviction). Sans commentaire suivi : analyse propre, appuyée sur la présentation de
+# l'édition Nathan (limites de la tolérance) ; confrontations d'après la suite de la
+# Lettre (même traduction) et le Contrat social (GF, Bernardi). Rempli le 2026-12-26 :
+# les deux premières leçons du découpage réunies (p1), la première et la deuxième
+# raison coupées en leçons (p4, p4b, p4c ; p5, p5b).
 
 id: "locke-tolerance"
 title: "L'État et les intérêts civils (Lettre sur la tolérance)"
@@ -14,48 +18,520 @@ color: "red"
 group: "Locke : les textes politiques"
 depth: "normale"
 lessons:
+- id: "locke-tolerance-i1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le passage fonde la tolérance sur une définition de l'État :** {coral}**l'État n'a pour fin que les intérêts civils, et il n'a pour moyen que la force, qui ne peut rien sur la croyance ; le salut des âmes lui échappe donc**{/coral}**.** Il ouvre la {sky}*Lettre sur la tolérance*{/sky}, écrite en latin en Hollande, publiée en 1689, ici dans la traduction de {sky}Jean Le Clerc{/sky}.
+
+    **La Lettre répond aux guerres de religion et aux persécutions du temps.** Elle est écrite en exil, au moment où la {yellow}révocation de l'édit de Nantes{/yellow} (1685) jette les protestants hors de France, et où l'Angleterre se déchire sur la religion de ses rois. Avant de dire ce qu'il faut tolérer, Locke doit établir ce que l'État a le droit de faire : c'est pourquoi la Lettre commence par le définir. Tout le reste s'en déduit : l'Église comme {teal}« {/teal}société de personnes {teal}unies volontairement »{/teal}, la liberté des dogmes spéculatifs, et les limites de la tolérance.
+
+    **Le texte définit l'État, en tire le devoir du magistrat, puis démontre par deux raisons que le salut des âmes n'est pas de son ressort.**
+
+    | Lieu | Ce qui s'y joue |
+    | Définition de l'État | L'État est une société instituée pour les seuls **intérêts civils** : la vie, la liberté, la santé, les biens. |
+    | Le devoir du magistrat | Il doit assurer à tous, par des **lois équitables** impartialement exécutées, la possession de ce qui regarde cette vie. |
+    | Première raison | Dieu n'a confié le soin des âmes à aucun homme, et le peuple ne peut le lui **remettre** : nul ne peut croire sur l'ordre d'un autre. |
+    | Deuxième raison | Le magistrat n'a que la **force extérieure**, et l'entendement ne se laisse pas contraindre. |
+
+    ! La Lettre ne défend pas la tolérance par indifférence ou par scepticisme : Locke croit qu'il y a une vraie religion, et c'est parce qu'elle est affaire de persuasion que la force n'y peut rien.
+  tables:
+  - table: lieu-ce-qui-s-y-joue
+    exercises:
+    - {kind: bank, column: Lieu}
+  passage:
+    label: "Introduction"
+  points:
+  - id: "locke-tolerance-i1-1"
+    sentence: "La *Lettre sur la tolérance* de Locke, écrite en latin en Hollande, est publiée en ___."
+    answer: "1689"
+    alt: []
+  - id: "locke-tolerance-i1-2"
+    sentence: "La *Lettre sur la tolérance* est citée ici dans la traduction de ___."
+    answer: "Jean Le Clerc"
+    alt: ["Le Clerc"]
+  - id: "locke-tolerance-i1-3"
+    sentence: "La Lettre est écrite au moment de la révocation de l'**édit de Nantes**, en ___."
+    answer: "1685"
+    alt: []
+  - id: "locke-tolerance-i1-4"
+    sentence: "*Lettre sur la tolérance* : « Une Église donc est une société de personnes ___ ensemble pour arriver à cette fin. »"
+    answer: "unies volontairement"
+    alt: []
+  - id: "locke-tolerance-i1-e1"
+    sentence: "Avant de dire ce qu'il faut tolérer, la Lettre doit établir ce que l'**État** a le ___ de faire : c'est pourquoi elle commence par le définir."
+    answer: "droit"
+    alt: []
+- id: "locke-tolerance-i2"
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **Le texte se demande** {amber}**si le pouvoir politique peut imposer une religion**{/amber}**.** L'opinion commune du temps le veut, et elle a ses raisons : {red}l'unité de foi garantirait la paix civile{/red}, et un prince chrétien devrait mener ses sujets au salut. La règle des traités du siècle précédent le disait déjà : à chaque pays la religion de son prince. Les persécutions passent ainsi pour un devoir, non pour un abus.
+
+    {coral}**Le soin des âmes n'appartient pas au magistrat, parce que sa fin est civile et que son moyen, la force, ne peut produire la foi.**{/coral} {green}__La tolérance n'est pas une concession du souverain__{/green} : elle suit de ce qu'est l'État. Une contrainte en matière de religion n'est donc pas seulement cruelle ou maladroite ; elle est {pink}hors du droit{/pink}.
+
+    __Mais si l'on définit l'État par les seuls biens de cette vie, peut-on encore lui interdire tout ce qui touche à la religion, quand la religion touche à la paix civile ?__
+
+    | Difficulté | Où elle se trouve | Réponse du texte |
+    | L'État doit le bien de ses sujets | Définition de l'État | Il ne doit que leurs intérêts civils : c'est pour eux seuls qu'il est institué. |
+    | Le peuple peut confier son salut au prince | Première raison | Nul ne peut abandonner le soin de son salut, ni croire sur l'ordre d'un autre. |
+    | Les peines peuvent ramener l'égaré | Deuxième raison | La force n'atteint que les corps et les biens, non le jugement. |
+
+    ! La Lettre n'exclut pas toute limite : le magistrat ne tolère ni les dogmes contraires à la société civile, ni l'Église soumise à un prince étranger, ni l'athée. Ces exceptions se tirent du même critère, les intérêts civils.
+  tables:
+  - table: difficulte-ou-elle-se-trouve-reponse-du-texte
+    exercises:
+    - {kind: bank, column: Où elle se trouve}
+  passage:
+    label: "Introduction"
+  points:
+  - id: "locke-tolerance-i2-1"
+    sentence: "L'opinion que combat la Lettre : l'**unité de foi** garantirait la ___ civile."
+    answer: "paix"
+    alt: []
+  - id: "locke-tolerance-i2-2"
+    sentence: "Chez Locke, la **tolérance** n'est pas une concession du souverain : elle suit de ce qu'est l'___."
+    answer: "État"
+    alt: []
+  - id: "locke-tolerance-i2-3"
+    sentence: "Une contrainte en matière de religion n'est pas seulement maladroite, pour Locke : elle est hors du ___."
+    answer: "droit"
+    alt: []
+  - id: "locke-tolerance-i2-e1"
+    sentence: "Les exceptions à la tolérance se tirent, dans la Lettre, du même critère que la tolérance : les ___."
+    answer: "intérêts civils"
+    alt: []
 - id: "locke-tolerance-p1"
   title: "Une société pour les intérêts civils"
-  notes: ""
+  notes: |-
+    {coral}**L'État est une société instituée pour les seuls intérêts civils,**{/coral} **c'est-à-dire pour** {yellow}**la vie, la liberté, la santé et les biens extérieurs**{/yellow} **de ses membres.**
+
+    **La définition commande toute la Lettre.** Locke ne part pas de la religion, mais de l'État : s'il montre que l'État a une fin limitée, la question de la tolérance est tranchée d'avance, puisqu'il suffira de montrer que le salut n'est pas compris dans cette fin. C'est la même méthode que le *Second Traité*, où la société politique est instituée pour {teal}« {/teal}la conservation de {teal}leurs propriétés »{/teal} (chap. IX, §124).
+
+    **Trois mots font la définition.** L'État est {amber}« une société d'hommes »{/amber} : non un ordre voulu par Dieu ni une famille, mais une association. Il est {amber}« instituée »{/amber} : il a été fait, donc il a été fait pour quelque chose. Et il l'est {coral}« dans la seule vue »{/coral} de ses fins : le mot « seule » exclut d'emblée tout autre but, la religion comprise.
+
+    ? Intérêts civils (*bona civilia*) : les biens de cette vie, que l'État a pour fin d'établir, de conserver et d'accroître : {yellow}la vie, la liberté, la santé du corps, les biens extérieurs{/yellow}. Ils s'opposent aux biens de l'âme, dont le premier est le salut.
+
+    **La liste est celle du *Second Traité*.** Vie, liberté, santé, biens : ce sont les biens que la loi de nature interdisait déjà de léser (§6). L'État ne crée pas ces biens, {coral}il les trouve et les garde{/coral}. Les exemples matériels, {yellow}l'argent, les terres, les maisons, les meubles{/yellow}, disent bien qu'il s'agit de choses extérieures, que la force peut protéger et que d'autres peuvent prendre.
+
+    ! « Avancement » ne fait pas de l'État un guide moral : il s'agit d'accroître des biens civils, non de rendre les hommes meilleurs.
   passage:
     label: "Lettre sur la tolérance"
     part: "L'État et les intérêts civils"
     text: |-
-      L'État, selon mes idées, est une société d'hommes instituée dans la seule vue de l'établissement, de la conservation et de l'avancement de leurs *intérêts civils*.
-  points: []
-- id: "locke-tolerance-p2"
-  title: "Ce que sont les intérêts civils"
-  notes: ""
-  passage:
-    label: "Lettre sur la tolérance"
-    part: "L'État et les intérêts civils"
-    text: |-
-      J'appelle intérêts civils, la vie, la liberté, la santé du corps ; la possession des biens extérieurs, tels que sont l'argent, les terres, les maisons, les meubles, et autres choses de cette nature.
-  points: []
+      {violet}L'État{/violet}, selon mes idées, est {amber}une société d'hommes instituée{/amber} {coral}dans la seule vue{/coral} de l'établissement, de la conservation et de l'avancement de leurs {green}*intérêts civils*{/green}.
+
+      J'appelle intérêts civils, {yellow}la vie, la liberté, la santé du corps{/yellow} ; {yellow}la possession des biens extérieurs{/yellow}, tels que sont l'argent, les terres, les maisons, les meubles, et autres choses de cette nature.
+  points:
+  - id: "locke-tolerance-p1-1"
+    sentence: "« L'État, selon mes idées, est ___ instituée dans la seule vue de l'établissement, de la conservation et de l'avancement de leurs *intérêts civils*. »"
+    answer: "une société d'hommes"
+    alt: []
+  - id: "locke-tolerance-p1-2"
+    sentence: "« L'État, selon mes idées, est une société d'hommes instituée dans la seule vue de l'établissement, de la conservation et de l'avancement de leurs *___*. »"
+    answer: "intérêts civils"
+    alt: []
+  - id: "locke-tolerance-p1-3"
+    sentence: "« L'État, selon mes idées, est une société d'hommes instituée ___ de l'établissement, de la conservation et de l'avancement de leurs *intérêts civils*. »"
+    answer: "dans la seule vue"
+    alt: []
+  - id: "locke-tolerance-p1-4"
+    sentence: "« L'État, selon mes idées, est une société d'hommes instituée dans la seule vue de ___ de leurs *intérêts civils*. »"
+    answer: "l'établissement, de la conservation et de l'avancement"
+    alt: []
+  - id: "locke-tolerance-p1-5"
+    sentence: "« J'appelle intérêts civils, ___ ; la possession des biens extérieurs, tels que sont l'argent, les terres, les maisons, les meubles, et autres choses de cette nature. »"
+    answer: "la vie, la liberté, la santé du corps"
+    alt: []
+  - id: "locke-tolerance-p1-6"
+    sentence: "« J'appelle intérêts civils, la vie, la liberté, la santé du corps ; ___, tels que sont l'argent, les terres, les maisons, les meubles, et autres choses de cette nature. »"
+    answer: "la possession des biens extérieurs"
+    alt: []
+  - id: "locke-tolerance-p1-x1"
+    sentence: "Les **intérêts civils** sont les biens de cette vie ; ils s'opposent aux biens de l'âme, dont le premier est le ___."
+    answer: "salut"
+    alt: []
+  - id: "locke-tolerance-p1-x2"
+    sentence: "« Intérêts civils » rend le latin *___*."
+    answer: "bona civilia"
+    alt: []
+  - id: "locke-tolerance-p1-x3"
+    sentence: "Dans la définition de l'État, le mot « ___ » exclut d'emblée tout autre but que les intérêts civils, la religion comprise."
+    answer: "seule"
+    alt: []
+  - id: "locke-tolerance-p1-x4"
+    sentence: "L'État est « **instituée** » : il a été fait, donc il a été fait pour quelque chose. C'est une ___, non un ordre voulu par Dieu."
+    answer: "association"
+    alt: ["société"]
+  - id: "locke-tolerance-p1-x5"
+    sentence: "*Second Traité*, chap. IX, §124 : la société politique est instituée pour « la conservation de leurs ___ »."
+    answer: "propriétés"
+    alt: []
+  - id: "locke-tolerance-p1-e1"
+    sentence: "La Lettre part de l'État et non de la religion : si l'État a une fin ___, il suffira de montrer que le salut n'y est pas compris."
+    answer: "limitée"
+    alt: []
 - id: "locke-tolerance-p3"
   title: "Le devoir du magistrat"
-  notes: ""
+  notes: |-
+    {coral}**Le magistrat doit garantir à tous, par des lois équitables et impartialement exécutées, la possession de ce qui regarde cette vie.**{/coral}
+
+    **De la fin de l'État se tire le devoir de qui le gouverne.** La définition disait pourquoi l'État existe ; cette phrase dit ce que doit faire celui qui l'exerce, et donc {amber}ce qu'il ne doit pas faire{/amber}. Elle prépare la démonstration qui suit : il restera à montrer que le salut n'est pas compris dans {teal}« {/teal}les choses {teal}qui regardent cette vie »{/teal}.
+
+    ? Magistrat civil : quiconque détient le pouvoir politique, roi, parlement ou juge. Le mot ne désigne pas un juge seulement, mais {violet}l'autorité civile en général{/violet}.
+
+    **Les conditions de la loi sont celles de l'État de droit.** Les lois doivent être {green}« équitables »{/green}, et leur exécution {green}« impartiale »{/green} : le magistrat ne peut favoriser ni une Église ni une faction. Il les doit {amber}« à tout le peuple en général, et à chacun de ses sujets en particulier »{/amber} : la protection n'est pas due au corps politique seulement, elle l'est à chaque individu, {yellow}le dissident comme le fidèle{/yellow}.
+
+    **« Légitime » borne la possession protégée.** Le magistrat ne garantit pas tout ce qu'on détient, mais ce qu'on possède à bon droit. {coral}Un hérétique n'en perd pas pour autant ses biens{/coral} : sa religion ne rend pas sa possession illégitime, puisqu'elle ne touche en rien aux intérêts civils d'autrui.
+
+    ! « Cette vie » est le mot décisif : il oppose les biens temporels au salut, qui regarde l'autre vie.
   passage:
     label: "Lettre sur la tolérance"
     part: "Le magistrat"
     text: |-
-      Il est du devoir du magistrat civil d'assurer, par l'impartiale exécution de lois équitables, à tout le peuple en général, et à chacun de ses sujets en particulier, la possession légitime de toutes les choses qui regardent cette vie.
-  points: []
+      Il est du devoir du {violet}magistrat civil{/violet} d'assurer, par {green}l'impartiale exécution de lois équitables{/green}, {amber}à tout le peuple en général, et à chacun de ses sujets en particulier{/amber}, {coral}la possession légitime de toutes les choses qui regardent cette vie{/coral}.
+  points:
+  - id: "locke-tolerance-p3-1"
+    sentence: "« Il est du devoir du magistrat civil d'assurer, par ___, à tout le peuple en général, et à chacun de ses sujets en particulier, la possession légitime de toutes les choses qui regardent cette vie. »"
+    answer: "l'impartiale exécution de lois équitables"
+    alt: []
+  - id: "locke-tolerance-p3-2"
+    sentence: "« Il est du devoir du magistrat civil d'assurer, par l'impartiale exécution de lois équitables, à tout le peuple en général, et à chacun de ses sujets en particulier, ___. »"
+    answer: "la possession légitime de toutes les choses qui regardent cette vie"
+    alt: []
+  - id: "locke-tolerance-p3-x1"
+    sentence: "Le **magistrat civil**, dans la Lettre, désigne l'autorité civile en général : roi, ___ ou juge."
+    answer: "parlement"
+    alt: []
+  - id: "locke-tolerance-p3-x2"
+    sentence: "La protection du magistrat est due « à tout le peuple en général, et à chacun de ses sujets en particulier » : le ___ comme le fidèle."
+    answer: "dissident"
+    alt: ["hérétique"]
+  - id: "locke-tolerance-p3-x3"
+    sentence: "Dans le devoir du magistrat, « ___ » est le mot décisif : il oppose les biens temporels au salut."
+    answer: "cette vie"
+    alt: []
+  - id: "locke-tolerance-p3-e1"
+    sentence: "Le devoir du magistrat se tire de la ___ de l'État, et prépare la démonstration : le salut n'est pas compris dans ce qui regarde cette vie."
+    answer: "fin"
+    alt: []
 - id: "locke-tolerance-p4"
   title: "Le soin des âmes n'est pas commis au magistrat"
-  notes: ""
+  notes: |-
+    {coral}**Le pouvoir civil est borné aux biens temporels, et la première raison en est que Dieu n'a confié le soin des âmes à aucun homme.**{/coral}
+
+    **La phrase d'annonce dit exactement ce que les raisons vont prouver.** La juridiction du magistrat {amber}« se termine à ces biens temporels »{/amber} ; elle ne {red}« puisse ni »{/red} ne {pink}« doive »{/pink} s'étendre au salut : Locke écarte à la fois la possibilité et le droit. Il annonce des raisons {teal}« {/teal}démonstratives{teal} »{/teal} : non des considérations de prudence, mais des preuves.
+
+    **La première raison tient au mandat.** Un pouvoir sur autrui doit être donné. {amber}__Or Dieu ne l'a donné à aucun homme__{/amber} : le magistrat n'a pas plus de titre que {yellow}« toute autre personne »{/yellow}. Locke ne nie pas que le prince soit chrétien ni qu'il ait une religion ; il nie que sa fonction lui donne {coral}un droit sur celle des autres{/coral}. Le pouvoir de {red}forcer à recevoir une religion{/red} n'a donc pas d'auteur.
+
+    ! La première raison n'est pas que le magistrat se tromperait sur la vraie religion : même s'il la connaissait, il n'aurait pas reçu le pouvoir de l'imposer.
   passage:
     label: "Lettre sur la tolérance"
     part: "Première raison"
     text: |-
-      Or, pour convaincre que la juridiction du magistrat se termine à ces biens temporels, et que tout pouvoir civil est borné à l'unique soin de les maintenir et de travailler à leur augmentation, sans qu'il puisse ni qu'il doive en aucune manière s'étendre jusques au salut des âmes, il suffit de considérer les raisons suivantes, qui me paraissent démonstratives. Premièrement, parce que Dieu n'a pas commis le soin des âmes au magistrat civil, plutôt qu'à toute autre personne, et qu'il ne paraît pas qu'il ait jamais autorisé aucun homme à forcer les autres de recevoir sa religion. Le consentement du peuple même ne saurait donner ce pouvoir au magistrat ; puisqu'il est comme impossible qu'un homme abandonne le soin de son salut jusques à devenir aveugle lui-même et à laisser au choix d'un autre, soit prince ou sujet, de lui prescrire la foi ou le culte qu'il doit embrasser. Car il n'y a personne qui puisse, quand il le voudrait, régler sa foi sur les préceptes d'un autre. Toute l'essence et la force de la vraie religion consiste dans la persuasion absolue et intérieure de l'esprit ; et la foi n'est plus foi, si l'on ne croit point.
-  points: []
+      Or, pour convaincre que {violet}la juridiction du magistrat{/violet} {amber}se termine à ces biens temporels{/amber}, et que tout pouvoir civil est borné à l'unique soin de les maintenir et de travailler à leur augmentation, {red}sans qu'il puisse ni qu'il doive en aucune manière s'étendre jusques au salut des âmes{/red}, il suffit de considérer les raisons suivantes, qui me paraissent démonstratives. Premièrement, parce que {coral}Dieu n'a pas commis le soin des âmes au magistrat civil{/coral}, plutôt qu'à toute autre personne, et qu'il ne paraît pas qu'il ait jamais autorisé aucun homme {pink}à forcer les autres de recevoir sa religion{/pink}.
+  points:
+  - id: "locke-tolerance-p4-1"
+    sentence: "« Or, pour convaincre que la juridiction du magistrat ___, et que tout pouvoir civil est borné à l'unique soin de les maintenir et de travailler à leur augmentation, »"
+    answer: "se termine à ces biens temporels"
+    alt: []
+  - id: "locke-tolerance-p4-2"
+    sentence: "« sans qu'il puisse ni qu'il doive en aucune manière ___, il suffit de considérer les raisons suivantes, qui me paraissent démonstratives. »"
+    answer: "s'étendre jusques au salut des âmes"
+    alt: []
+  - id: "locke-tolerance-p4-3"
+    sentence: "« Premièrement, parce que Dieu n'a pas commis ___ au magistrat civil, plutôt qu'à toute autre personne, »"
+    answer: "le soin des âmes"
+    alt: []
+  - id: "locke-tolerance-p4-4"
+    sentence: "« et qu'il ne paraît pas qu'il ait jamais autorisé aucun homme ___. »"
+    answer: "à forcer les autres de recevoir sa religion"
+    alt: []
+  - id: "locke-tolerance-p4-x1"
+    sentence: "« Sans qu'il **puisse** ni qu'il **doive** » : Locke écarte à la fois la possibilité et le ___ d'étendre le pouvoir civil au salut."
+    answer: "droit"
+    alt: []
+  - id: "locke-tolerance-p4-x2"
+    sentence: "Locke annonce des raisons « ___ » : non des considérations de prudence, mais des preuves."
+    answer: "démonstratives"
+    alt: []
+  - id: "locke-tolerance-p4-x3"
+    sentence: "La première raison tient au ___ : un pouvoir sur autrui doit être donné, et Dieu ne l'a donné à aucun homme."
+    answer: "mandat"
+    alt: []
+  - id: "locke-tolerance-p4-x4"
+    sentence: "Même s'il connaissait la vraie religion, le magistrat n'aurait pas reçu le ___ de l'imposer."
+    answer: "pouvoir"
+    alt: ["droit"]
+  - id: "locke-tolerance-p4-e1"
+    sentence: "La phrase d'annonce dit ce que les raisons vont prouver : la **juridiction du magistrat** se termine aux biens ___."
+    answer: "temporels"
+    alt: []
+- id: "locke-tolerance-p4b"
+  title: "Le peuple ne peut donner ce pouvoir"
+  notes: |-
+    {coral}**Le consentement du peuple ne peut donner au magistrat ce que Dieu ne lui a pas donné, car nul ne peut régler sa foi sur les préceptes d'un autre.**{/coral}
+
+    **Locke prévient l'objection que sa propre théorie appelle.** Dans le *Second Traité*, le pouvoir politique vient du {violet}consentement{/violet} : on pourrait donc penser que le peuple, à défaut de Dieu, a confié au prince le soin de sa religion. Cette leçon ferme la seconde source possible du pouvoir religieux, après la première.
+
+    **Le contrat a une limite : on ne transfère pas ce qu'on ne peut aliéner.** Locke dit {amber}« comme impossible »{/amber}, et le mot est pesé : abandonner le soin de son salut, ce serait {yellow}« devenir aveugle lui-même »{/yellow}, renoncer à voir par ses propres yeux ce qui lui importe le plus. {pink}Aucun homme sensé ne le ferait{/pink}, et le contrat qui le supposerait n'a jamais eu lieu. Le titre ne dépend pas du rang : {yellow}« soit prince ou sujet »{/yellow}, nul n'a le droit de prescrire la foi d'autrui.
+
+    **Le « car » donne la raison de fond : l'impuissance.** Même qui le voudrait ne le pourrait pas : {coral}« il n'y a personne qui puisse, quand il le voudrait, régler sa foi sur les préceptes d'un autre »{/coral}. La croyance n'obéit pas à la volonté, la mienne comme celle d'autrui. On ne peut donc promettre de croire, ni céder ce pouvoir.
+
+    ! L'argument n'est pas que le peuple n'a pas consenti en fait : c'est qu'il ne pouvait pas consentir, la foi n'étant pas à la disposition de la volonté.
+  passage:
+    label: "Lettre sur la tolérance"
+    part: "Première raison"
+    text: |-
+      {violet}Le consentement du peuple{/violet} même {red}ne saurait donner ce pouvoir au magistrat{/red} ; puisqu'il est comme impossible qu'un homme {amber}abandonne le soin de son salut{/amber} jusques à {yellow}devenir aveugle lui-même{/yellow} et à laisser au choix d'un autre, soit prince ou sujet, de lui prescrire la foi ou le culte qu'il doit embrasser. Car {coral}il n'y a personne qui puisse, quand il le voudrait, régler sa foi sur les préceptes d'un autre{/coral}.
+  points:
+  - id: "locke-tolerance-p4b-1"
+    sentence: "« Le consentement du peuple même ___ ; puisqu'il est comme impossible qu'un homme abandonne le soin de son salut jusques à devenir aveugle lui-même »"
+    answer: "ne saurait donner ce pouvoir au magistrat"
+    alt: []
+  - id: "locke-tolerance-p4b-2"
+    sentence: "« puisqu'il est comme impossible qu'un homme abandonne le soin de son salut jusques à ___ »"
+    answer: "devenir aveugle lui-même"
+    alt: []
+  - id: "locke-tolerance-p4b-3"
+    sentence: "« Car il n'y a personne qui puisse, quand il le voudrait, ___. »"
+    answer: "régler sa foi sur les préceptes d'un autre"
+    alt: []
+  - id: "locke-tolerance-p4b-x1"
+    sentence: "Après Dieu, Locke ferme la seconde source possible d'un pouvoir religieux du magistrat : le ___ du peuple."
+    answer: "consentement"
+    alt: []
+  - id: "locke-tolerance-p4b-x2"
+    sentence: "Abandonner le soin de son salut à un autre, ce serait **devenir ___ lui-même** : renoncer à voir par ses propres yeux."
+    answer: "aveugle"
+    alt: []
+  - id: "locke-tolerance-p4b-x3"
+    sentence: "La **croyance** n'obéit pas à la ___ : on ne peut donc promettre de croire, ni céder ce pouvoir."
+    answer: "volonté"
+    alt: []
+  - id: "locke-tolerance-p4b-e1"
+    sentence: "Le pouvoir politique venant du consentement dans le *Second Traité*, Locke doit prévenir l'___ : le peuple aurait confié au prince sa religion."
+    answer: "objection"
+    alt: []
+- id: "locke-tolerance-p4c"
+  title: "La foi n'est plus foi, si l'on ne croit point"
+  notes: |-
+    {coral}**La vraie religion est tout entière dans la persuasion intérieure : une foi imposée n'est pas une foi.**{/coral}
+
+    **La phrase donne la prémisse sur laquelle reposent les deux raisons.** Elle dit {amber}ce qu'est la religion{/amber} : si elle consistait dans des gestes, la force pourrait les obtenir ; si elle est dans l'esprit, la force est hors de propos. La deuxième raison reprendra cette prémisse pour l'opposer au moyen du magistrat.
+
+    **Deux mots portent la définition.** La persuasion est {green}« absolue »{/green} : une adhésion entière, non une conformité de façade. Elle est {green}« intérieure »{/green} : elle a lieu dans l'esprit, où personne ne voit et où rien n'entre par la contrainte. {yellow}Celui qui va à la messe sous la menace{/yellow} n'a pas la religion qu'on lui impose : il n'en a que les gestes.
+
+    **La formule finale ferme l'argument par une évidence presque logique.** {coral}« La foi n'est plus foi, si l'on ne croit point »{/coral} : une foi qui ne croit pas est une contradiction. Une religion contrainte n'est donc pas une religion moins bonne ; {pink}ce n'est plus du tout une religion{/pink}. Locke en tirera, juste après, qu'un culte sans conviction est même une offense à Dieu, qui ajoute l'hypocrisie à l'erreur.
+
+    ? Persuasion intérieure : l'adhésion de l'esprit à ce qu'il tient pour vrai, qui ne s'obtient que par des raisons, et en quoi consiste, pour Locke, {coral}toute l'essence de la vraie religion{/coral}.
+
+    ! L'argument est d'un croyant, non d'un sceptique : il ne dit pas que la vérité religieuse est inconnaissable, mais qu'on ne peut l'atteindre que par soi-même.
+  passage:
+    label: "Lettre sur la tolérance"
+    part: "Première raison"
+    text: |-
+      Toute {violet}l'essence et la force de la vraie religion{/violet} consiste dans {green}la persuasion absolue et intérieure de l'esprit{/green} ; et {coral}la foi n'est plus foi, si l'on ne croit point{/coral}.
+  points:
+  - id: "locke-tolerance-p4c-1"
+    sentence: "« Toute l'essence et la force de la vraie religion consiste dans ___ ; et la foi n'est plus foi, si l'on ne croit point. »"
+    answer: "la persuasion absolue et intérieure de l'esprit"
+    alt: []
+  - id: "locke-tolerance-p4c-2"
+    sentence: "« Toute ___ de la vraie religion consiste dans la persuasion absolue et intérieure de l'esprit ; et la foi n'est plus foi, si l'on ne croit point. »"
+    answer: "l'essence et la force"
+    alt: []
+  - id: "locke-tolerance-p4c-3"
+    sentence: "« Toute l'essence et la force de la vraie religion consiste dans la persuasion absolue et intérieure de l'esprit ; et ___. »"
+    answer: "la foi n'est plus foi, si l'on ne croit point"
+    alt: []
+  - id: "locke-tolerance-p4c-x1"
+    sentence: "La **persuasion intérieure** ne s'obtient que par des ___, jamais par la contrainte."
+    answer: "raisons"
+    alt: []
+  - id: "locke-tolerance-p4c-x2"
+    sentence: "Une religion **contrainte** n'est pas une religion moins bonne : ce n'est plus du tout une ___."
+    answer: "religion"
+    alt: []
+  - id: "locke-tolerance-p4c-x3"
+    sentence: "Un culte sans conviction ajoute, pour Locke, l'___ à l'erreur, et offense Dieu."
+    answer: "hypocrisie"
+    alt: []
+  - id: "locke-tolerance-p4c-e1"
+    sentence: "La définition de la vraie religion par la persuasion intérieure est la ___ sur laquelle reposent les deux raisons."
+    answer: "prémisse"
+    alt: []
 - id: "locke-tolerance-p5"
-  title: "On ne contraint pas l'entendement"
-  notes: ""
+  title: "Le magistrat n'a que la force extérieure"
+  notes: |-
+    {coral}**Le magistrat ne dispose que de la force extérieure, et la vraie religion est dans la persuasion intérieure : son moyen ne peut atteindre ce qu'il faudrait produire.**{/coral}
+
+    **La deuxième raison passe du droit au moyen.** La première montrait que le magistrat n'a pas reçu le soin des âmes ; celle-ci montre qu'il ne pourrait pas l'exercer, même s'il l'avait reçu. Elle oppose terme à terme ce qu'il a et ce qu'il faudrait : {red}la force{/red} contre {green}la persuasion{/green}, {red}l'extérieur{/red} contre {green}l'intérieur{/green}.
+
+    **L'argument est un syllogisme sur l'inadéquation des moyens à la fin.** {amber}__Le pouvoir du magistrat est borné à la force extérieure__{/amber} [*his power consists only in outward force*] ; {amber}__or la vraie religion consiste dans la persuasion intérieure__{/amber} ; {coral}donc le magistrat ne peut produire la vraie religion{/coral}. La précision {teal}« {/teal}sans laquelle {teal}il est impossible de plaire à Dieu »{/teal} écarte l'issue d'une religion de façade : un culte extérieur, que la force obtiendrait, ne sert de rien au salut.
+
+    ! Le texte de l'ebook saute la seconde prémisse, que le latin donne (*vera religio in interna animi persuasione*) : elle est rétablie entre crochets, et sans elle « de l'esprit » se rattacherait absurdement à « la force extérieure ».
   passage:
     label: "Lettre sur la tolérance"
     part: "Deuxième raison"
     text: |-
-      En second lieu, le soin des âmes ne saurait appartenir au magistrat civil, parce que son pouvoir est borné à la force extérieure[, et que la vraie religion consiste dans la persuasion intérieure] de l'esprit, sans laquelle il est impossible de plaire à Dieu. Ajoutez à cela que notre entendement est d'une telle nature, qu'on ne saurait le porter à croire quoi que ce soit par la contrainte. La confiscation des biens, les cachots, les tourments et les supplices, rien de tout cela ne peut altérer ou anéantir le jugement intérieur que nous faisons des choses.
-  points: []
+      En second lieu, le soin des âmes ne saurait appartenir au magistrat civil, parce que {red}son pouvoir est borné à la force extérieure{/red}[, et que {green}la vraie religion consiste dans la persuasion intérieure{/green}] de l'esprit, {coral}sans laquelle il est impossible de plaire à Dieu{/coral}.
+  points:
+  - id: "locke-tolerance-p5-1"
+    sentence: "« En second lieu, le soin des âmes ne saurait appartenir au magistrat civil, parce que son pouvoir est borné à ___[, et que la vraie religion consiste dans la persuasion intérieure] de l'esprit, »"
+    answer: "la force extérieure"
+    alt: []
+  - id: "locke-tolerance-p5-2"
+    sentence: "« parce que son pouvoir est borné à la force extérieure[, et que la vraie religion consiste dans la persuasion intérieure] de l'esprit, ___. »"
+    answer: "sans laquelle il est impossible de plaire à Dieu"
+    alt: []
+  - id: "locke-tolerance-p5-x1"
+    sentence: "La première raison portait sur le droit du magistrat ; la deuxième porte sur son ___ : la force."
+    answer: "moyen"
+    alt: []
+  - id: "locke-tolerance-p5-x2"
+    sentence: "Deuxième raison : la **force extérieure** du magistrat ne peut produire la **persuasion ___** en quoi consiste la vraie religion."
+    answer: "intérieure"
+    alt: []
+    explanation: "En anglais : « *his power consists only in outward force* »."
+  - id: "locke-tolerance-p5-x3"
+    sentence: "« Sans laquelle il est impossible de plaire à Dieu » écarte l'issue d'une religion de ___, que la force obtiendrait."
+    answer: "façade"
+    alt: []
+  - id: "locke-tolerance-p5-e1"
+    sentence: "La deuxième raison montre que le magistrat ne pourrait pas exercer le soin des âmes, même s'il l'avait ___."
+    answer: "reçu"
+    alt: []
+- id: "locke-tolerance-p5b"
+  title: "On ne contraint pas l'entendement"
+  notes: |-
+    {coral}**L'entendement ne se laisse pas contraindre : aucune peine ne change le jugement que nous portons sur les choses.**{/coral}
+
+    **La phrase fonde la seconde prémisse dans la nature de l'esprit.** Il ne suffisait pas de dire que la religion est intérieure ; il fallait montrer que l'intérieur échappe à la force. {amber}« Ajoutez à cela »{/amber} l'annonce : c'est {amber}une thèse sur l'entendement{/amber}, non plus sur la religion, et elle vaut pour toute croyance.
+
+    **La croyance suit l'évidence, non la volonté.** Croire, c'est {violet}tenir pour vrai{/violet} ce qui nous paraît vrai ; on ne croit pas ce qu'on veut, mais ce que les raisons nous font voir. {yellow}Personne ne peut croire, sur ordre, qu'il fait nuit en plein jour.{/yellow} C'est la même impuissance qu'au peuple de la première raison, mais dite à présent de l'esprit lui-même.
+
+    **L'énumération des peines dit ce que la force atteint.** {yellow}La confiscation, les cachots, les tourments, les supplices{/yellow} : chacun frappe un bien civil, les biens, la liberté, le corps, la vie. {coral}La force n'a prise que sur les intérêts civils{/coral} : elle ne touche pas {green}« le jugement intérieur que nous faisons des choses »{/green}. La liste répond ainsi à la définition du début : l'État a les moyens de ses fins, et de ses fins seulement.
+
+    ! Les peines peuvent obtenir des gestes ou des paroles, et Locke ne le nie pas ; il nie qu'elles changent le jugement, seul à compter pour le salut.
+  passage:
+    label: "Lettre sur la tolérance"
+    part: "Deuxième raison"
+    text: |-
+      Ajoutez à cela que {violet}notre entendement{/violet} est d'une telle nature, {coral}qu'on ne saurait le porter à croire quoi que ce soit par la contrainte{/coral}. {yellow}La confiscation des biens, les cachots, les tourments et les supplices{/yellow}, rien de tout cela ne peut {red}altérer ou anéantir{/red} {green}le jugement intérieur que nous faisons des choses{/green}.
+  points:
+  - id: "locke-tolerance-p5b-1"
+    sentence: "« Ajoutez à cela que notre entendement est d'une telle nature, ___. »"
+    answer: "qu'on ne saurait le porter à croire quoi que ce soit par la contrainte"
+    alt: []
+  - id: "locke-tolerance-p5b-2"
+    sentence: "« Ajoutez à cela que notre ___ est d'une telle nature, qu'on ne saurait le porter à croire quoi que ce soit par la contrainte. »"
+    answer: "entendement"
+    alt: []
+  - id: "locke-tolerance-p5b-3"
+    sentence: "« La confiscation des biens, les cachots, les tourments et les supplices, rien de tout cela ne peut altérer ou anéantir ___. »"
+    answer: "le jugement intérieur que nous faisons des choses"
+    alt: []
+  - id: "locke-tolerance-p5b-4"
+    sentence: "« La confiscation des biens, ___, rien de tout cela ne peut altérer ou anéantir le jugement intérieur que nous faisons des choses. »"
+    answer: "les cachots, les tourments et les supplices"
+    alt: []
+  - id: "locke-tolerance-p5b-x1"
+    sentence: "La **croyance** suit l'___, non la volonté : on ne croit que ce que les raisons font voir."
+    answer: "évidence"
+    alt: []
+  - id: "locke-tolerance-p5b-x2"
+    sentence: "Chacune des peines énumérées frappe un **bien civil** : la force n'a prise que sur les ___."
+    answer: "intérêts civils"
+    alt: []
+  - id: "locke-tolerance-p5b-x3"
+    sentence: "Les peines peuvent obtenir des gestes, mais non changer le ___, seul à compter pour le salut."
+    answer: "jugement"
+    alt: []
+  - id: "locke-tolerance-p5b-e1"
+    sentence: "« Ajoutez à cela » introduit une thèse sur l'___, non plus sur la religion : elle vaut pour toute croyance."
+    answer: "entendement"
+    alt: []
+- id: "locke-tolerance-o1"
+  title: "Ce que le texte fait penser de l'État et de la tolérance"
+  notes: |-
+    **Le passage donne à la dissertation une thèse sur l'**{violet}**État**{/violet}**, une sur la** {violet}**tolérance**{/violet}**, une sur la** {violet}**croyance**{/violet}**.**
+
+    **L'État est défini par sa fin, et sa fin le borne.** {coral}Un pouvoir institué pour quelque chose n'a de droit que pour cela.{/coral} C'est l'argument fondateur de la séparation du politique et du religieux, et plus largement de l'{violet}État libéral{/violet} : il protège des biens, il ne fait pas le bonheur ni le salut de ses sujets. Sujets : « L'État doit-il se mêler de nos croyances ? », « Les fins de l'État ».
+
+    **La tolérance a des limites, tirées du même critère.** Locke exclut ce qui menace les intérêts civils : {red}les dogmes contraires à la société civile{/red}, {red}l'Église dont les membres passent au service d'un autre prince{/red}, et l'athée, pour qui {teal}« {/teal}les promesses, les contrats, les serments et la bonne foi, qui sont {teal}les principaux liens de la société civile »{/teal}, ne sauraient l'engager. La tolérance n'est donc pas l'indifférence : {coral}l'intolérable est défini, et il est civil{/coral}. Sujets : « Faut-il tolérer l'intolérant ? », « Peut-on tout tolérer ? ».
+
+    **La croyance échappe à la contrainte.** On peut forcer les gestes, non le jugement : {green}la liberté de conscience est d'abord un fait{/green}, avant d'être un droit. Sujets : « Peut-on obliger à croire ? », « La liberté de pensée ».
+
+    **Ce que le texte suppose sans le prouver.** Que la religion soit tout intérieure, ce qu'une religion de rites et de communauté contesterait ; et que la force soit sans effet sur l'esprit, alors que l'éducation, la pression sociale, la persécution de génération en génération façonnent les croyances. {pink}La force ne convainc pas un adulte, mais elle peut élever des enfants{/pink} : c'est l'objection la plus forte à la deuxième raison.
+
+    ! Locke n'est pas le premier défenseur d'une tolérance sans limite : il exclut catholiques et athées, et c'est la cohérence de son critère, non sa générosité, qui fait la force de l'argument.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "locke-tolerance-o1-1"
+    sentence: "Un pouvoir institué pour quelque chose n'a de ___ que pour cela : c'est l'argument fondateur de l'État libéral."
+    answer: "droit"
+    alt: []
+  - id: "locke-tolerance-o1-2"
+    sentence: "*Lettre sur la tolérance* : « ceux qui nient l'existence d'un Dieu, ne doivent pas être ___ »."
+    answer: "tolérés"
+    alt: []
+  - id: "locke-tolerance-o1-3"
+    sentence: "Pour Locke, les promesses, les contrats, les serments et la bonne foi, qui sont « les principaux ___ de la société civile », ne sauraient engager un athée."
+    answer: "liens"
+    alt: []
+  - id: "locke-tolerance-o1-4"
+    sentence: "Locke n'a pas à tolérer l'Église dont les membres passent, *ipso facto*, au service et sous la domination d'un autre ___."
+    answer: "prince"
+    alt: []
+  - id: "locke-tolerance-o1-5"
+    sentence: "*Lettre sur la tolérance* : le magistrat n'a nul droit d'empêcher qu'une Église croie ou enseigne des ___."
+    answer: "dogmes de spéculation"
+    alt: []
+  - id: "locke-tolerance-o1-6"
+    sentence: "Objection la plus forte à la deuxième raison : la force ne convainc pas un adulte, mais elle peut ___."
+    answer: "élever des enfants"
+    alt: []
+- id: "locke-tolerance-o2"
+  title: "Rousseau : la religion civile"
+  notes: |-
+    **{sky}Rousseau{/sky} reprend la séparation de Locke, et la retourne en partie : l'État ne juge pas des dogmes, mais il impose une profession de foi civile.**
+
+    **Rousseau accorde que le souverain n'a pas à juger du salut.** Il fixe pourtant les articles d'{teal}« {/teal}une {teal}profession de foi purement civile »{/teal}, {teal}« {/teal}non pas précisément comme dogmes de Religion, mais {teal}comme sentiments de sociabilité{/teal}, sans lesquels il est impossible d'être bon Citoyen ni sujet fidèle{teal} »{/teal} (*Du contrat social*, IV, 8). Le critère est celui de Locke, {coral}l'utilité civile{/coral} ; mais il en tire une obligation positive, non une simple limite.
+
+    **La sanction passe de l'exclusion à la peine.** Le souverain {teal}« {/teal}peut bannir de l'État quiconque ne les croit pas ; il peut le bannir, {teal}non comme impie, mais comme insociable »{/teal}. Et qui les renie après les avoir professés, {teal}« {/teal}qu'il soit {teal}puni de mort »{/teal}. Locke, lui, ne sanctionne que l'atteinte aux intérêts civils, {green}jamais une croyance comme telle{/green}, sauf l'athéisme.
+
+    **Les deux se rejoignent sur la tolérance mutuelle.** Rousseau écrit qu'{teal}« {/teal}on doit {teal}tolérer toutes celles qui tolèrent les autres{/teal}, autant que leurs dogmes n'ont rien de contraire aux devoirs du Citoyen{teal} »{/teal} : c'est la limite de Locke, l'intolérant exclu au nom de la paix civile.
+
+    | Point | Locke | Rousseau |
+    | Ce que l'État ignore | Les dogmes spéculatifs et le salut | Les dogmes de religion |
+    | Ce que l'État exige | Le respect des intérêts civils | Une profession de foi civile |
+    | Qui est exclu | L'athée, l'Église soumise à un prince étranger | Qui ne croit pas les dogmes civils, l'intolérant |
+
+    ! Ne pas faire de la religion civile une religion d'État au sens de l'intolérance que combat Locke : Rousseau ne punit pas l'hérétique comme impie, mais l'insociable.
+  tables:
+  - table: point-locke-rousseau
+    exercises:
+    - {kind: bank, column: Rousseau}
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "locke-tolerance-o2-1"
+    sentence: "Rousseau, *Du contrat social*, IV, 8 : « Il y a donc une profession de foi ___ dont il appartient au Souverain de fixer les articles »."
+    answer: "purement civile"
+    alt: []
+  - id: "locke-tolerance-o2-2"
+    sentence: "Rousseau : les articles de la religion civile sont fixés « non pas précisément comme dogmes de Religion, mais comme ___ »."
+    answer: "sentiments de sociabilité"
+    alt: []
+  - id: "locke-tolerance-o2-3"
+    sentence: "Rousseau : le souverain peut bannir qui ne croit pas la religion civile, « non comme impie, mais comme ___ »."
+    answer: "insociable"
+    alt: []
+  - id: "locke-tolerance-o2-4"
+    sentence: "Rousseau : « on doit tolérer toutes celles qui ___, autant que leurs dogmes n'ont rien de contraire aux devoirs du Citoyen »."
+    answer: "tolèrent les autres"
+    alt: []
+  - id: "locke-tolerance-o2-5"
+    sentence: "La religion civile de Rousseau se trouve au *Contrat social*, livre ___, chapitre ___."
+    answer: "IV ; 8"
+    alt: []
