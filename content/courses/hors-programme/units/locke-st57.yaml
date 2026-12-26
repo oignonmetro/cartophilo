@@ -1,9 +1,13 @@
 # Unité de texte (voir content/textes.md) : Locke, Second Traité du gouvernement civil,
-# traduction de David Mazel (PDF « Traité du Gouvernement civil » de l'utilisateur) ;
-# chapitres numérotés comme chez Locke (Mazel les numérote autrement). Notes de Mazel
-# ôtées. Italiques de l'original à remettre au remplissage, d'après Laslett, et
-# segments faussés par Mazel à corriger entre crochets. Découpage seul : rappels et
-# cartes à écrire (2026-12-26).
+# chap. VI, §57, traduction de David Mazel (PDF « Traité du Gouvernement civil » de
+# l'utilisateur), à partir de « En effet, une loi » ; chapitres numérotés comme chez Locke
+# (Mazel les numérote autrement). Italiques de l'original remis d'après Laslett (Two
+# Treatises, Cambridge), anglais de Laslett entre crochets dans les rappels. Deux segments
+# où Mazel fausse le sens corrigés entre crochets (« ce qui nous conduit dans des précipices
+# […] mérite sans doute d'être rejeté » ; « et où il n'y a point, selon ce que nous avons dit
+# ci-dessus, une liberté »). Sans commentaire : analyse propre, appuyée sur les notes de
+# Laslett et le guide de P. Kelly ; confrontations citées d'après le Léviathan (Mairet) et
+# le Contrat social (GF). Rempli le 2026-12-26.
 
 id: "locke-st57"
 title: "Pas de liberté sans loi (§57)"
@@ -13,30 +17,458 @@ color: "red"
 group: "Locke : les textes politiques"
 depth: "normale"
 lessons:
+- id: "locke-st57-i1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le §57 définit la** {violet}**loi**{/violet} **et la** {violet}**liberté**{/violet} **l'une par l'autre :** {coral}**la loi n'est pas une borne posée à la liberté, elle en est la condition**{/coral}**.** Il se trouve au chapitre VI du {sky}*Second Traité*{/sky}, « Du pouvoir paternel », dans la traduction de {sky}David Mazel{/sky}.
+
+    **Le paragraphe tranche une difficulté que le chapitre vient de soulever.** Locke a posé au chapitre II que les hommes naissent {amber}libres et égaux{/amber} (§4) ; or les enfants sont soumis à leurs parents. Le §55 l'accorde : {teal}« {/teal}les enfants ne naissent pas dans cet entier état d'égalité, {teal}quoiqu'ils naissent pour cet état »{/teal}. Le §57 en donne la raison : le début du paragraphe, laissé hors de l'extrait, montre que les enfants d'{yellow}Adam{/yellow}, nés sans l'usage de la raison, ne sont pas encore sous la {violet}loi de la raison{/violet}, {teal}« {/teal}et aussi […] ne sont point non plus d'abord {teal}libres »{/teal}. L'extrait commence là, sur un {amber}« En effet »{/amber} : il explique pourquoi qui n'est pas sous la loi n'est pas libre.
+
+    **L'extrait redéfinit la loi, en tire sa fin, puis redéfinit la liberté contre celle qu'on lui oppose.**
+
+    | Lieu | Ce qui s'y joue |
+    | §57, début de l'extrait | La loi n'est pas faite pour **limiter**, mais pour diriger un agent libre vers son propre bien : celle qui ne rendrait pas plus heureux s'évanouirait. |
+    | §57, milieu | Sa fin est donc de **conserver et augmenter** la liberté : là où il n'y a pas de loi, il n'y a pas de liberté. |
+    | §57, définition de la liberté | La liberté est d'être **exempt de violence** d'autrui, ce qu'aucun homme n'est sans loi : elle n'est pas de faire ce qui nous plaît. |
+    | §57, fin | Être libre, c'est disposer de soi et de ses biens dans les bornes de la loi, sans être sujet à la **volonté arbitraire** d'un autre. |
+
+    ! Le §57 ne parle pas d'abord de l'État : il porte sur toute loi, la loi de nature comprise, et vaut pour « toutes les sortes d'états des êtres créés capables de lois ». La loi civile n'en est qu'un cas.
+  tables:
+  - table: lieu-ce-qui-s-y-joue
+    exercises:
+    - {kind: order, column: Lieu}
+    - {kind: bank, column: Lieu}
+  passage:
+    label: "Introduction"
+  points:
+  - id: "locke-st57-i1-1"
+    sentence: "Le §57 du *Second Traité*, sur la loi et la liberté, appartient au chapitre VI, « Du ___ »."
+    answer: "pouvoir paternel"
+    alt: []
+  - id: "locke-st57-i1-2"
+    sentence: "*Second Traité*, §55 : « les enfants ne naissent pas dans cet entier état d'égalité, ___ »."
+    answer: "quoiqu'ils naissent pour cet état"
+    alt: []
+  - id: "locke-st57-i1-3"
+    sentence: "Au §57, les enfants d'Adam, nés sans l'usage de la raison, ne sont pas encore sous la **loi de la raison**, et pour cette raison ne sont pas encore ___."
+    answer: "libres"
+    alt: []
+  - id: "locke-st57-i1-e1"
+    sentence: "Le §57 explique pourquoi les enfants ne sont pas libres : qui n'est pas sous la ___ n'est pas __libre__."
+    answer: "loi"
+    alt: []
+- id: "locke-st57-i2"
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **Le texte se demande** {amber}**si la loi diminue la liberté**{/amber}**.** L'évidence semble l'affirmer : toute loi {red}commande ou interdit{/red}, donc retire une possibilité d'agir, et plus il y a de lois, moins il resterait de liberté. C'est la thèse de {sky}Hobbes{/sky}, pour qui la liberté est {teal}« {/teal}l'absence d'opposition{teal} »{/teal} et dépend du {teal}« {/teal}silence de la loi{teal} »{/teal} (*Léviathan*, XXI). C'est aussi, en sens inverse, celle de {sky}Filmer{/sky}, que Locke cite au §22 : la liberté serait {teal}« {/teal}une liberté, par laquelle {teal}chacun fait ce qu'il veut{/teal}, vit comme il lui plaît, et {teal}n'est lié par aucune loi »{/teal}, et, si c'est cela la liberté, il faut bien que les hommes la perdent sous un maître.
+
+    {coral}**La loi ne diminue pas la liberté : elle la rend possible.**{/coral} Locke écarte la prémisse commune à ses deux adversaires, que la liberté soit l'absence de loi. Être libre, c'est {green}__ne dépendre de la volonté arbitraire de personne__{/green} ; or seule une loi, connue et commune, protège chacun contre la volonté des autres.
+
+    __Mais comment ce qui oblige et interdit peut-il, non pas seulement laisser intacte, mais augmenter la liberté de celui qu'il oblige ?__
+
+    | Difficulté | Où elle se trouve | Réponse du texte |
+    | La loi commande et interdit | §57, début de l'extrait | Elle dirige vers notre propre bien ; ce qui ne nous garde que des précipices n'est pas une contrainte. |
+    | Sans loi, on pourrait tout faire | §57, milieu | Sans loi, on n'est à l'abri de rien : la liberté n'existe pas sans elle. |
+    | Être libre, c'est faire ce qui nous plaît | §57, définition de la liberté | Personne n'est libre là où l'humeur d'un autre peut le dominer. |
+    | La loi soumet à la volonté d'un autre | §57, fin | La loi soustrait à la volonté arbitraire des autres et laisse suivre la sienne. |
+
+    ! La thèse n'est pas que toute loi rend libre : la loi qui ne rendrait pas plus heureux « s'évanouit d'elle-même », et la loi civile n'oblige que dans les bornes que fixe la loi de nature (chap. XI, §135).
+  tables:
+  - table: difficulte-ou-elle-se-trouve-reponse-du-texte
+    exercises:
+    - {kind: bank, column: Où elle se trouve}
+    - {kind: bank, column: Difficulté}
+  passage:
+    label: "Introduction"
+  points:
+  - id: "locke-st57-i2-1"
+    sentence: "*Léviathan*, XXI : la liberté signifie proprement « l'absence d'___ »."
+    answer: "opposition"
+    alt: []
+  - id: "locke-st57-i2-2"
+    sentence: "Pour Hobbes, les libertés des sujets dépendent du « ___ de la loi » (*Léviathan*, XXI)."
+    answer: "silence"
+    alt: []
+  - id: "locke-st57-i2-3"
+    sentence: "*Second Traité*, §22 : la liberté n'est point ce que le Chevalier ___ nous marque, « une liberté, par laquelle chacun fait ce qu'il veut »."
+    answer: "Filmer"
+    alt: []
+  - id: "locke-st57-i2-4"
+    sentence: "Hobbes et Filmer ont une **prémisse commune**, que Locke écarte au §57 : la liberté serait __l'absence de__ ___."
+    answer: "loi"
+    alt: ["lois"]
+  - id: "locke-st57-i2-e1"
+    sentence: "Au §57, être libre, c'est __ne dépendre de la__ **volonté ___** de personne."
+    answer: "arbitraire"
+    alt: []
 - id: "locke-st57-p1"
   title: "Faire agir, non limiter"
-  notes: ""
+  notes: |-
+    {coral}**La loi n'est pas d'abord une limite :**{/coral} **elle** {green}**dirige un agent libre vers son propre bien**{/green}**, et celle qui ne servirait à rien s'évanouirait d'elle-même.**
+
+    **Cette phrase fonde tout le paragraphe : elle remplace la définition ordinaire de la loi.** Si la loi était une borne, elle retirerait de la liberté à chaque prescription, et la thèse finale (« où il n'y a point de loi, il n'y a point non plus de liberté ») serait absurde. Locke doit donc d'abord changer ce qu'on entend par *loi*, ici, avant d'en tirer la fin de la loi (phrase suivante) et une nouvelle définition de la liberté (fin du paragraphe).
+
+    **La loi, en sa {amber}« véritable notion »{/amber}, est une direction.** {sky}Locke{/sky} oppose deux fonctions, {red}limiter{/red} et {green}faire agir{/green} [*not so much the Limitation as the direction of a free and intelligent Agent to his proper Interest*]. Le « pas tant… que » n'efface pas la limite : il la subordonne. La loi interdit bien, mais elle interdit {coral}__ce qui nous détournerait de notre propre intérêt__{/coral}, comme le montre l'image finale.
+
+    **Seul un agent {violet}intelligent et libre{/violet} peut être sous une loi.** Une pierre suit les lois de la chute sans y obéir ; un enfant, faute de raison, ne peut encore se diriger par une loi qu'il ne connaît pas. La loi s'adresse à un être qui la comprend et qui choisit d'y conformer son action : elle ne s'oppose pas à la liberté, {coral}elle la suppose{/coral}.
+
+    ? Intérêt propre (*proper Interest*) : chez Locke, non le caprice du moment, mais {coral}le bien réel de l'agent{/coral}, sa conservation et son bonheur, que la raison lui fait connaître.
+
+    **La loi ne prescrit rien au-delà du {amber}bien général{/amber} de ceux qui y sont soumis.** C'est sa mesure, et donc sa limite : une loi qui n'aurait pas cette fin cesserait d'être une loi. D'où le raisonnement par l'absurde : {yellow}s'ils pouvaient être plus heureux sans elle{/yellow}, elle {red}s'évanouirait d'elle-même{/red}, comme une chose inutile.
+
+    **L'image dit ce que Locke entend par contrainte.** {yellow}Les marais et les précipices{/yellow} [*Bogs and Precipices*] : ce qui ne nous garde que de nous perdre {pink}mérite mal le nom de contrainte{/pink} [*Confinement*]. Personne ne dit que le garde-fou d'un pont diminue la liberté du marcheur.
+
+    ! Mazel traduit le contraire : « ce qui nous conduit dans des précipices et dans des abîmes, mérite sans doute d'être rejeté ». Locke dit que la loi n'est pas une contrainte parce qu'elle {green}nous garde{/green} des précipices ; la phrase est corrigée entre crochets.
   passage:
     label: "§57"
     part: "La véritable notion de la loi"
     text: |-
-      En effet, une loi, suivant sa véritable notion, n'est pas tant faite pour limiter, que pour faire agir un agent intelligent et libre conformément à ses propres intérêts : elle ne prescrit rien que par rapport au bien général de ceux qui y sont soumis. Peuvent-ils être plus heureux sans cette loi-là? Dès lors cette sorte de loi s'évanouit d'elle-même, comme une chose inutile; et ce qui nous conduit dans des précipices et dans des abîmes, mérite sans doute d'être rejeté.
-  points: []
+      En effet, une {violet}*loi*{/violet}, suivant sa véritable notion, {red}n'est pas tant faite pour limiter{/red}, que pour {green}*faire agir un agent intelligent et libre*{/green} {coral}conformément à ses propres intérêts{/coral} : elle ne prescrit rien que par rapport {amber}au bien général de ceux qui y sont soumis{/amber}. Peuvent-ils être plus heureux sans cette loi-là ? Dès lors cette sorte de *loi* s'évanouit d'elle-même, comme une chose inutile ; et [ce qui ne nous garde que des {yellow}marais et des précipices{/yellow} mérite mal le nom de contrainte].
+  points:
+  - id: "locke-st57-p1-1"
+    sentence: "« En effet, une *loi*, suivant sa véritable notion, n'est pas tant faite pour ___, que pour *faire agir un agent intelligent et libre* conformément à ses propres intérêts : »"
+    answer: "limiter"
+    alt: []
+  - id: "locke-st57-p1-2"
+    sentence: "« En effet, une *loi*, suivant sa véritable notion, n'est pas tant faite pour limiter, que pour *faire agir un agent ___ et ___* conformément à ses propres intérêts : »"
+    answer: "intelligent ; libre"
+    alt: []
+  - id: "locke-st57-p1-3"
+    sentence: "« En effet, une *loi*, suivant sa véritable notion, n'est pas tant faite pour limiter, que pour *faire agir un agent intelligent et libre* conformément à ___ : »"
+    answer: "ses propres intérêts"
+    alt: []
+  - id: "locke-st57-p1-4"
+    sentence: "« En effet, une *loi*, suivant sa véritable notion, n'est pas tant faite pour limiter, que pour ___ conformément à ses propres intérêts : »"
+    answer: "faire agir un agent intelligent et libre"
+    alt: []
+  - id: "locke-st57-p1-5"
+    sentence: "« En effet, une *loi*, suivant sa véritable notion, ___ conformément à ses propres intérêts : »"
+    answer: "n'est pas tant faite pour limiter, que pour faire agir un agent intelligent et libre"
+    alt: []
+  - id: "locke-st57-p1-6"
+    sentence: "« elle ne prescrit rien que par rapport au ___ de ceux qui y sont soumis. »"
+    answer: "bien général"
+    alt: []
+  - id: "locke-st57-p1-7"
+    sentence: "« Peuvent-ils être plus heureux sans cette loi-là ? Dès lors cette sorte de *loi* ___, comme une chose inutile ; »"
+    answer: "s'évanouit d'elle-même"
+    alt: []
+  - id: "locke-st57-p1-x1"
+    sentence: "Au §57, la loi en sa « véritable notion » n'est pas une **limite** mais une ___ : elle conduit l'agent vers son propre intérêt."
+    answer: "direction"
+    alt: []
+    explanation: "En anglais : « *the direction of a free and intelligent Agent to his proper Interest* »."
+  - id: "locke-st57-p1-x2"
+    sentence: "Seul un agent **intelligent et libre** peut être sous une loi : la loi ne s'oppose pas à la liberté, elle la ___."
+    answer: "suppose"
+    alt: ["présuppose"]
+  - id: "locke-st57-p1-x3"
+    sentence: "Chez Locke, l'**intérêt propre** n'est pas le caprice du moment, mais le __bien réel__ de l'agent, que lui fait connaître la ___."
+    answer: "raison"
+    alt: []
+  - id: "locke-st57-p1-x4"
+    sentence: "Une loi dont les hommes pourraient se passer pour être __plus heureux__ s'évanouirait, comme une chose ___."
+    answer: "inutile"
+    alt: []
+  - id: "locke-st57-p1-x5"
+    sentence: "Image du §57 : ce qui ne nous garde que des __marais et des précipices__ mérite mal le nom de ___."
+    answer: "contrainte"
+    alt: []
+    explanation: "En anglais : « *that ill deserves the Name of Confinement which hedges us in only from Bogs and Precipices* ». Mazel traduit à contresens : « ce qui nous conduit dans des précipices et dans des abîmes, mérite sans doute d'être rejeté »."
+  - id: "locke-st57-p1-e1"
+    sentence: "Le §57 commence par redéfinir la **loi** parce que, si elle n'était qu'une __limite__, elle ne pourrait être la ___ de la liberté."
+    answer: "condition"
+    alt: []
 - id: "locke-st57-p2"
   title: "Conserver et augmenter la liberté"
-  notes: ""
+  notes: |-
+    {coral}**La fin de la loi est de conserver et d'augmenter la liberté ; sans loi, il n'y a donc pas de liberté.**{/coral}
+
+    **La phrase tire la conséquence de la précédente et pose la formule qui a fait la célébrité du paragraphe.** Si la loi dirige l'agent vers son bien, {amber}sa fin{/amber} ne peut être de lui retirer ce qui le fait agent, sa liberté. Locke peut alors renverser l'opinion commune, et il l'annonce : {amber}« Quoi qu'il en soit »{/amber} rend mal *however it may be mistaken*, « quelque méprise qu'on en fasse », qui désigne {red}ceux qui se trompent sur la loi{/red}. La définition de la liberté, à la fin du paragraphe, viendra justifier ce renversement.
+
+    **Deux verbes rejetés, deux verbes retenus.** La loi n'a pas pour fin d'{red}abolir{/red} ni de {pink}diminuer{/pink} la liberté, mais de la {green}conserver{/green} et de l'{green}augmenter{/green} [*to preserve and enlarge Freedom*]. {coral}Conserver{/coral} : elle protège ce qu'on a contre ceux qui voudraient le prendre. {coral}Augmenter{/coral} : elle rend possibles des actions qu'aucun homme n'oserait sans elle, {yellow}posséder une terre, commercer, s'éloigner de chez soi sans armes{/yellow}, parce qu'elle donne à chacun la sûreté de ne pas être envahi.
+
+    **La formule vaut pour tous les {violet}êtres créés capables de lois{/violet}**, donc pour l'état de nature comme pour la société civile. L'homme de l'état de nature est libre parce qu'il est sous la {violet}loi de nature{/violet} (§6) ; le citoyen l'est parce qu'il est sous des lois civiles. {coral}__Partout, la liberté est liberté sous une loi__{/coral}. Restent hors du domaine de la loi ceux qui n'en sont pas capables : {yellow}les bêtes{/yellow}, et l'enfant tant qu'il n'a pas l'usage de la raison.
+
+    **La formule [*where there is no Law, there is no Freedom*] est en italique chez Locke** : il la donne comme la thèse du paragraphe. Elle a contre elle l'expérience apparente, qui fait de l'absence de règle le comble de la liberté, et elle ne sera établie que par la définition qui suit.
+
+    ! « Où il n'y a point de loi » ne veut pas dire « où il n'y a point d'État » : l'état de nature a sa loi, et ses habitants sont libres. Le §57 ne justifie pas l'obéissance à n'importe quel pouvoir.
   passage:
     label: "§57"
     part: "Où il n'y a point de loi"
     text: |-
-      Quoi qu'il en soit, il est certain que la fin d'une loi n'est point d'abolir ou de diminuer la liberté, mais de la conserver et de l'augmenter. Et certes, dans toutes les sortes d'états des êtres créés capables de lois, où il n'y a point de loi, il n'y a point non plus de liberté.
-  points: []
+      Quoi qu'il en soit, il est certain que {violet}*la fin d'une loi*{/violet} {red}n'est point d'abolir ou de diminuer la liberté{/red}, mais {green}*de la conserver et de l'augmenter*{/green}. Et certes, dans toutes les sortes d'états des {amber}êtres créés capables de lois{/amber}, {coral}*où il n'y a point de loi, il n'y a point non plus de liberté*{/coral}.
+  points:
+  - id: "locke-st57-p2-1"
+    sentence: "« Quoi qu'il en soit, il est certain que *la fin d'une loi* n'est point d'abolir ou de ___ la liberté, mais *de la conserver et de l'augmenter*. »"
+    answer: "diminuer"
+    alt: []
+  - id: "locke-st57-p2-2"
+    sentence: "« Quoi qu'il en soit, il est certain que *la fin d'une loi* n'est point d'abolir ou de diminuer la liberté, mais *de la ___ et de l'___*. »"
+    answer: "conserver ; augmenter"
+    alt: []
+  - id: "locke-st57-p2-3"
+    sentence: "« Quoi qu'il en soit, il est certain que *la fin d'une loi* ___, mais *de la conserver et de l'augmenter*. »"
+    answer: "n'est point d'abolir ou de diminuer la liberté"
+    alt: []
+  - id: "locke-st57-p2-4"
+    sentence: "« Et certes, dans toutes les sortes d'états des êtres créés ___, *où il n'y a point de loi, il n'y a point non plus de liberté*. »"
+    answer: "capables de lois"
+    alt: []
+  - id: "locke-st57-p2-5"
+    sentence: "« Et certes, dans toutes les sortes d'états des êtres créés capables de lois, *où il n'y a point de ___, il n'y a point non plus de ___*. »"
+    answer: "loi ; liberté"
+    alt: []
+  - id: "locke-st57-p2-6"
+    sentence: "« Et certes, dans toutes les sortes d'états des êtres créés capables de lois, ___. »"
+    answer: "où il n'y a point de loi, il n'y a point non plus de liberté"
+    alt: []
+  - id: "locke-st57-p2-x1"
+    sentence: "La loi **conserve** la liberté en la protégeant contre ceux qui voudraient la prendre ; elle l'**___** en rendant possibles des actions qu'aucun homme n'oserait sans elle."
+    answer: "augmente"
+    alt: []
+    explanation: "En anglais : « *to preserve and enlarge Freedom* »."
+  - id: "locke-st57-p2-x2"
+    sentence: "« Où il n'y a point de loi, il n'y a point de liberté » vaut aussi pour l'**état de nature**, qui a sa loi : la loi de ___ (§6)."
+    answer: "nature"
+    alt: []
+  - id: "locke-st57-p2-x3"
+    sentence: "Restent hors du domaine de la loi, au §57, les êtres qui n'en sont pas __capables__ : les bêtes, et l'**___** tant qu'il n'a pas l'usage de la raison."
+    answer: "enfant"
+    alt: []
+  - id: "locke-st57-p2-x4"
+    sentence: "« Quoi qu'il en soit » rend mal l'anglais *however it may be mistaken*, qui vise ceux qui ___ sur la fin de la loi."
+    answer: "se trompent"
+    alt: []
+  - id: "locke-st57-p2-e1"
+    sentence: "La formule « où il n'y a point de loi, il n'y a point non plus de liberté » est posée au milieu du §57 et __établie__ par la définition de la ___ qui suit."
+    answer: "liberté"
+    alt: []
 - id: "locke-st57-p3"
-  title: "Être exempt de la volonté arbitraire d'autrui"
-  notes: ""
+  title: "Être exempt de la violence d'autrui"
+  notes: |-
+    {coral}**La liberté est d'être exempt de la violence d'autrui :**{/coral} **elle ne se trouve donc pas sans loi, et** {red}**elle n'est pas la licence de faire ce qui nous plaît**{/red}**.**
+
+    **Voici la preuve de la thèse posée à la phrase précédente.** Le « Car » l'annonce : Locke définit la liberté, et la formule « où il n'y a point de loi, il n'y a point non plus de liberté » en découle. C'est aussi la réponse à {sky}Filmer{/sky}, que le chapitre IV a déjà cité (§22) et que Locke vise ici sans le nommer : {amber}« comme on nous le dit »{/amber} [*as we are told*], note {sky}Laslett{/sky}, renvoie à lui.
+
+    ? Liberté (*Liberty*, *Freedom*) : au §57, {coral}être exempt de gêne et de violence de la part d'autrui{/coral}, et disposer de soi dans les bornes de la loi. Une liberté {violet}relationnelle{/violet} : elle se définit par ce que les autres ne peuvent pas me faire.
+
+    **Le raisonnement tient en deux prémisses.** {amber}__La liberté consiste à n'être pas soumis à la violence des autres.__{/amber} {amber}__Or seule une loi, connue et commune, m'en protège__{/amber} : sans elle, rien n'arrête celui qui est plus fort ou plus résolu que moi. {coral}Donc la liberté ne se trouve pas là où il n'y a pas de loi.{/coral} Locke tient la seconde prémisse pour évidente : c'est celle du chapitre IX, où l'état de nature manque d'une {violet}loi établie et connue{/violet} et d'un juge (§124).
+
+    **La définition de Filmer tombe avec elle.** Si la liberté était {red}de faire ce qui nous plaît{/red} [*A Liberty for every Man to do what he lists*], elle appartiendrait à tous, donc aussi à celui qui veut me nuire, et elle se détruirait elle-même. La question qui suit le montrera.
+
+    ! Mazel brouille le sens : « et où il n'y a point, selon ce que nous avons dit ci-dessus, une liberté, par laquelle chacun peut faire ce qu'il lui plaît » semble reprendre à son compte la définition que Locke rejette. Le segment est corrigé entre crochets : {green}la liberté n'est pas{/green}, comme on nous le dit, une liberté de faire ce qui nous plaît.
   passage:
     label: "§57"
     part: "Ce qu'est la liberté"
     text: |-
-      Car la liberté consiste à être exempt de gêne et de violence, de la part d'autrui : ce qui ne saurait se trouver où il n'y a point de loi, et où il n'y a point, selon ce que nous avons dit ci-dessus, une liberté, par laquelle chacun peut faire ce qu'il lui plaît. Car qui peut être libre, lorsque l'humeur fâcheuse de quelque autre pourra dominer sur lui et le maîtriser? Mais on jouit d'une véritable liberté, quand on peut disposer librement, et comme on veut, de sa personne, de ses actions, de ses possessions, de tout son bien propre, suivant les lois sous lesquelles on vit, et qui font qu'on n'est point sujet à la volonté arbitraire des autres, mais qu'on peut librement suivre la sienne propre.
-  points: []
+      Car la {violet}*liberté*{/violet} consiste à {coral}être exempt de gêne et de violence, de la part d'autrui{/coral} : ce qui {amber}ne saurait se trouver où il n'y a point de loi{/amber}[ ; mais la liberté n'est pas, comme on nous le dit, {red}*une liberté pour chacun de faire ce qui lui plaît*{/red}].
+  points:
+  - id: "locke-st57-p3-1"
+    sentence: "« Car la *liberté* consiste à être exempt de ___, de la part d'autrui : ce qui ne saurait se trouver où il n'y a point de loi »"
+    answer: "gêne et de violence"
+    alt: []
+  - id: "locke-st57-p3-2"
+    sentence: "« Car la *liberté* consiste à être exempt de gêne et de violence, de la part d'___ : ce qui ne saurait se trouver où il n'y a point de loi »"
+    answer: "autrui"
+    alt: []
+  - id: "locke-st57-p3-3"
+    sentence: "« Car la *liberté* consiste à ___ : ce qui ne saurait se trouver où il n'y a point de loi »"
+    answer: "être exempt de gêne et de violence, de la part d'autrui"
+    alt: []
+  - id: "locke-st57-p3-4"
+    sentence: "« Car la *liberté* consiste à être exempt de gêne et de violence, de la part d'autrui : ce qui ___ »"
+    answer: "ne saurait se trouver où il n'y a point de loi"
+    alt: []
+  - id: "locke-st57-p3-x1"
+    sentence: "Au §57, la **liberté** est __relationnelle__ : elle se définit par ce que les ___ ne peuvent pas me faire."
+    answer: "autres"
+    alt: ["autres hommes"]
+  - id: "locke-st57-p3-x2"
+    sentence: "Prémisse implicite du §57 : seule une **loi**, connue et ___, protège chacun contre la violence des autres."
+    answer: "commune"
+    alt: []
+  - id: "locke-st57-p3-x3"
+    sentence: "Au §57, « comme on nous le dit » vise, selon Laslett, la définition de la liberté donnée par ___."
+    answer: "Filmer"
+    alt: []
+  - id: "locke-st57-p3-x4"
+    sentence: "Locke rejette la définition de la liberté comme pouvoir de __faire ce qui nous plaît__ : elle appartiendrait aussi à celui qui veut me ___, et se détruirait."
+    answer: "nuire"
+    alt: []
+    explanation: "En anglais : « *But Freedom is not, as we are told, A Liberty for every Man to do what he lists* »."
+  - id: "locke-st57-p3-x5"
+    sentence: "Mazel semble reprendre à son compte, au §57, la définition de la liberté que Locke ___ : « une liberté, par laquelle chacun peut faire ce qu'il lui plaît »."
+    answer: "rejette"
+    alt: []
+  - id: "locke-st57-p3-e1"
+    sentence: "Le « Car » de la définition de la liberté, au §57, annonce la ___ de la formule « où il n'y a point de loi, il n'y a point non plus de liberté »."
+    answer: "preuve"
+    alt: []
+- id: "locke-st57-p3b"
+  title: "Ne pas être sujet à la volonté arbitraire d'un autre"
+  notes: |-
+    {coral}**Personne n'est libre s'il dépend de l'humeur d'un autre ; la vraie liberté est de disposer de soi et de ses biens dans les bornes de la loi,**{/coral} {green}**sans être sujet à la volonté arbitraire de personne**{/green}**.**
+
+    **Ces deux phrases achèvent la preuve et donnent la définition positive.** La question réfute la liberté de Filmer, l'affirmation dit ce qu'est la liberté véritable. C'est la définition que les chapitres suivants mettront à l'épreuve : l'absolutisme y sera condamné parce qu'il soumet chacun à la volonté arbitraire d'un seul (chap. VII, §90-91), et la tyrannie parce qu'elle gouverne {red}hors des lois{/red} (chap. XVIII, §202).
+
+    **La question rhétorique porte la réfutation.** {yellow}Si chacun pouvait faire ce qui lui plaît, l'humeur fâcheuse d'un autre pourrait dominer sur moi{/yellow} [*when every other Man's Humour might domineer over him*]. La liberté de tous, entendue comme licence, {pink}devient la servitude de chacun{/pink} sous le caprice du plus fort. {coral}La liberté sans loi se contredit.{/coral}
+
+    **La définition positive a trois membres.** {amber}__Disposer comme on veut de sa personne, de ses actions, de ses possessions__{/amber}, ce qui reprend la liberté de l'état de nature (§4) ; {amber}__suivant les lois sous lesquelles on vit__{/amber} [*within the Allowance of those Laws under which he is*], c'est-à-dire dans ce qu'elles permettent ; {amber}__sans être sujet à la volonté arbitraire des autres__{/amber}. Le dernier membre donne la raison des deux autres : {coral}la loi, règle fixe et commune, est ce qui me soustrait à la volonté d'un autre{/coral}, et me laisse {green}suivre la mienne{/green}.
+
+    ? Volonté arbitraire : volonté qui ne suit {red}aucune règle fixe et connue{/red}, et dont dépend celui qui lui est soumis. Ce que Locke oppose à la liberté n'est pas la loi, c'est l'arbitraire.
+
+    **« Tout son bien propre » annonce la théorie de la société politique.** Locke écrit *his whole Property* : la personne, les actions et les possessions forment ensemble ce qui est propre à chacun, ce que les hommes s'unissent pour conserver (chap. IX, §123-124). Le §57 montre ainsi pourquoi une société dont la fin est la conservation de la propriété est aussi celle de la liberté.
+
+    ! Locke ne dit pas que l'on est libre dès que l'on obéit à une loi : il faut que la loi soit celle « sous laquelle on vit », connue, et qu'elle soustraie à l'arbitraire. Une loi qui ne serait que la volonté d'un maître serait de l'arbitraire écrit.
+  passage:
+    label: "§57"
+    part: "Ce qu'est la liberté"
+    text: |-
+      Car qui peut être libre, lorsque {yellow}l'humeur fâcheuse de quelque autre{/yellow} pourra {red}dominer sur lui et le maîtriser{/red} ? Mais on jouit d'une véritable *liberté*, quand on peut {amber}disposer librement, et comme on veut, de sa personne, de ses actions, de ses possessions, de tout son bien propre{/amber}, {coral}suivant les lois sous lesquelles on vit{/coral}, et qui font qu'{green}on n'est point sujet à la volonté arbitraire des autres{/green}, mais qu'on peut librement suivre la sienne propre.
+  points:
+  - id: "locke-st57-p3b-1"
+    sentence: "« Car qui peut être libre, lorsque l'___ de quelque autre pourra dominer sur lui et le maîtriser ? »"
+    answer: "humeur fâcheuse"
+    alt: []
+  - id: "locke-st57-p3b-2"
+    sentence: "« Mais on jouit d'une véritable *liberté*, quand on peut disposer librement, et comme on veut, de sa personne, de ses actions, de ses possessions, de tout son bien propre, ___, et qui font qu'on n'est point sujet à la volonté arbitraire des autres, mais qu'on peut librement suivre la sienne propre. »"
+    answer: "suivant les lois sous lesquelles on vit"
+    alt: []
+  - id: "locke-st57-p3b-3"
+    sentence: "« Mais on jouit d'une véritable *liberté*, quand on peut disposer librement, et comme on veut, de sa personne, de ses actions, de ses possessions, de tout son bien propre, suivant les lois sous lesquelles on vit, et qui font qu'on n'est point sujet à la ___ des autres, mais qu'on peut librement suivre la sienne propre. »"
+    answer: "volonté arbitraire"
+    alt: []
+  - id: "locke-st57-p3b-4"
+    sentence: "« Mais on jouit d'une véritable *liberté*, quand on peut disposer librement, et comme on veut, de sa personne, de ses actions, de ses possessions, de tout son bien propre, suivant les lois sous lesquelles on vit, et qui font qu'on n'est point sujet à la volonté arbitraire des autres, mais qu'on peut ___. »"
+    answer: "librement suivre la sienne propre"
+    alt: []
+  - id: "locke-st57-p3b-5"
+    sentence: "« Mais on jouit d'une véritable *liberté*, quand on peut disposer librement, et comme on veut, de sa personne, de ses actions, de ses possessions, de tout son bien propre, suivant les lois sous lesquelles on vit, et qui font qu'___, mais qu'on peut librement suivre la sienne propre. »"
+    answer: "on n'est point sujet à la volonté arbitraire des autres"
+    alt: []
+  - id: "locke-st57-p3b-x1"
+    sentence: "Entendue comme pouvoir de faire ce qui nous plaît, la liberté de tous devient la **___** de chacun sous le caprice du plus fort."
+    answer: "servitude"
+    alt: []
+  - id: "locke-st57-p3b-x2"
+    sentence: "Ce que le §57 oppose à la liberté n'est pas la **loi**, mais l'___."
+    answer: "arbitraire"
+    alt: []
+  - id: "locke-st57-p3b-x3"
+    sentence: "Une **volonté arbitraire** est une volonté qui ne suit aucune __règle fixe et__ ___."
+    answer: "connue"
+    alt: []
+  - id: "locke-st57-p3b-x4"
+    sentence: "« Tout son bien propre » traduit *his whole ___* : personne, actions et possessions forment ensemble ce qui est propre à chacun."
+    answer: "Property"
+    alt: []
+  - id: "locke-st57-p3b-x5"
+    sentence: "La définition de la liberté du §57 servira à condamner la **tyrannie**, qui gouverne hors des ___ (chap. XVIII, §202)."
+    answer: "lois"
+    alt: []
+  - id: "locke-st57-p3b-e1"
+    sentence: "La fin du §57 donne la définition __positive__ de la liberté que les chapitres suivants opposeront à la **monarchie ___** (chap. VII, §90-91)."
+    answer: "absolue"
+    alt: []
+- id: "locke-st57-o1"
+  title: "Ce que le texte fait penser de la loi et de la liberté"
+  notes: |-
+    **Le §57 donne à la dissertation une thèse nette sur trois couples de notions :** {violet}**loi et liberté**{/violet}**,** {violet}**obéissance et servitude**{/violet}**,** {violet}**contrainte et violence**{/violet}**.**
+
+    **Loi et liberté.** {coral}La liberté n'est pas un donné que la loi entamerait, c'est une {amber}condition{/amber} que la loi institue.{/coral} Elle a donc des degrés et une histoire : l'enfant {amber}naît pour la liberté{/amber} (§55), il y entre quand il est capable de connaître la loi (§59), et la société civile l'augmente en la rendant sûre. Le texte permet de répondre aux sujets du type « La loi est-elle l'ennemie de la liberté ? », « Peut-on être libre sans lois ? », « Obéir, est-ce renoncer à sa liberté ? ».
+
+    **Obéissance et servitude.** {green}__Obéir à une loi n'est pas obéir à un homme__{/green} : la loi est fixe, connue, la même pour tous, alors que la volonté d'un maître est {red}changeante et sans règle{/red}. La {violet}servitude{/violet} ne consiste pas à être soumis, mais à être soumis à l'{red}arbitraire{/red}. C'est le critère qui sépare le gouvernement légitime de la tyrannie.
+
+    **Contrainte et violence.** La loi contraint, mais {coral}elle contraint ce qui serait une violence faite à autrui{/coral}, et elle ne garde l'agent que de ce qui le perdrait (les « précipices »). Toute contrainte n'est donc pas une atteinte à la liberté : seule l'est celle qui ne sert pas le bien de qui la subit, et c'est pourquoi une telle loi « s'évanouit d'elle-même ».
+
+    **Ce que le texte suppose sans le prouver.** Que la loi puisse être connue par la raison, et que la loi civile reste dans les bornes de la loi de nature : si le législateur fait des lois {red}contraires au bien de ceux qui y sont soumis{/red}, elles ne sont plus des lois au sens du §57, et le problème se déplace vers la question de savoir {amber}qui en juge{/amber} (chap. XIX, §240).
+
+    ! Le §57 n'est pas un éloge de l'ordre : il fait de la liberté le critère de la loi. Une loi qui ne conserve ni n'augmente la liberté manque à sa fin.
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "locke-st57-o1-1"
+    sentence: "D'après le §57, la liberté n'est pas un donné que la loi entamerait, mais une __condition__ que la loi ___."
+    answer: "institue"
+    alt: ["crée"]
+  - id: "locke-st57-o1-2"
+    sentence: "*Second Traité*, §59 : l'homme devient libre quand il est supposé capable de ___ les lois et de se contenir dans leurs bornes."
+    answer: "connaître"
+    alt: []
+  - id: "locke-st57-o1-3"
+    sentence: "Chez Locke, la **servitude** n'est pas d'être soumis, mais d'être soumis à l'___."
+    answer: "arbitraire"
+    alt: []
+  - id: "locke-st57-o1-4"
+    sentence: "Obéir à une loi n'est pas obéir à un homme : la loi est __fixe, connue__, et la même pour ___."
+    answer: "tous"
+    alt: []
+  - id: "locke-st57-o1-5"
+    sentence: "Une loi qui ne conserve ni n'augmente la liberté manque à sa ___ : la liberté est le critère de la loi."
+    answer: "fin"
+    alt: []
+- id: "locke-st57-o2"
+  title: "Hobbes, Rousseau, Montesquieu : la liberté sous la loi"
+  notes: |-
+    **Le §57 prend place entre deux conceptions qu'il faut savoir lui opposer, et une postérité qu'il annonce.**
+
+    **Contre {sky}Hobbes{/sky}, la liberté n'est pas le silence de la loi.** Pour Hobbes, la {violet}liberté{/violet} est {teal}« {/teal}l'absence d'opposition{teal} »{/teal}, c'est-à-dire d'{teal}« {/teal}obstacles extérieurs au mouvement{teal} »{/teal}, et elle vaut aussi bien pour {yellow}l'eau retenue par des rives{/yellow} que pour l'homme (*Léviathan*, XXI). Les libertés des sujets {teal}« {/teal}dépendent du {teal}silence de la loi »{/teal} : {red}chaque loi en retranche une part{/red}. Locke répond que l'obstacle qui me garde du précipice n'est pas une contrainte, et que seul un {green}agent intelligent{/green} est sous une loi.
+
+    **Pourtant l'image de Locke a un précédent chez Hobbes.** {sky}Laslett{/sky} rapproche le §57 du chapitre XXX du *Léviathan* : l'utilité des lois n'est pas d'empêcher d'agir, mais de guider, {teal}« {/teal}C'est ainsi qu'il y a {yellow}des haies{/yellow}, {teal}non pour arrêter les voyageurs, mais pour qu'ils restent sur la route »{/teal}. La différence est dans le statut de la liberté : pour Hobbes, la haie reste une borne, utile, à la liberté ; pour Locke, {coral}elle en est une condition{/coral}.
+
+    **Avec {sky}Montesquieu{/sky}, la liberté devient politique.** {teal}« {/teal}La liberté est {teal}le droit de faire tout ce que les lois permettent »{/teal} (*De l'esprit des lois*, XI, 3) : si l'on pouvait faire ce qu'elles défendent, les autres le pourraient aussi, et il n'y aurait plus de liberté. C'est l'argument même du §57 contre Filmer.
+
+    **Vers {sky}Rousseau{/sky}, la liberté par la loi.** Laslett juge Locke {amber}plus proche qu'on ne l'a cru{/amber} de la thèse rousseauiste selon laquelle on peut contraindre les hommes à être libres. {sky}Rousseau{/sky} écrit que quiconque refusera d'obéir à la volonté générale y sera contraint, {teal}« {/teal}ce qui ne signifie autre chose sinon {teal}qu'on le forcera d'être libre »{/teal} (*Du contrat social*, I, 7), et que {teal}« {/teal}l'obéissance à {teal}la loi qu'on s'est prescrite est liberté »{/teal} (I, 8). La différence demeure : chez Rousseau, la loi libère parce que {amber}j'en suis l'auteur{/amber} ; chez Locke, parce qu'elle me {amber}soustrait à l'arbitraire{/amber} des autres, même si je ne l'ai pas faite moi-même.
+
+    | Auteur | La liberté | Ce que fait la loi |
+    | Hobbes | Absence d'obstacles extérieurs | Elle retranche de la liberté |
+    | Locke | Ne dépendre d'aucune volonté arbitraire | Elle conserve et augmente la liberté |
+    | Montesquieu | Droit de faire ce que les lois permettent | Elle fixe le domaine de la liberté |
+    | Rousseau | Obéir à la loi qu'on s'est prescrite | Elle est l'œuvre de la liberté |
+
+    ! Ne pas faire de Locke un rousseauiste : la loi civile n'a pas besoin d'être voulue par chacun pour le rendre libre, mais elle doit rester dans les bornes de la loi de nature et du consentement.
+  tables:
+  - table: auteur-la-liberte-ce-que-fait-la-loi
+    exercises:
+    - {kind: bank, column: Auteur}
+    - {kind: bank, column: Ce que fait la loi}
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "locke-st57-o2-1"
+    sentence: "*Léviathan*, XXI : la liberté est l'absence d'opposition, c'est-à-dire d'« ___ au mouvement »."
+    answer: "obstacles extérieurs"
+    alt: []
+  - id: "locke-st57-o2-2"
+    sentence: "Hobbes, *Léviathan*, XXX : « C'est ainsi qu'il y a des haies, non pour ___, mais pour qu'ils restent sur la route. »"
+    answer: "arrêter les voyageurs"
+    alt: []
+  - id: "locke-st57-o2-3"
+    sentence: "Hobbes, *Léviathan*, XXX : « C'est ainsi qu'il y a des ___, non pour arrêter les voyageurs, mais pour qu'ils restent sur la route. »"
+    answer: "haies"
+    alt: []
+  - id: "locke-st57-o2-4"
+    sentence: "Montesquieu, *De l'esprit des lois*, XI, 3 : « La liberté est le droit de faire ___. »"
+    answer: "tout ce que les lois permettent"
+    alt: []
+  - id: "locke-st57-o2-5"
+    sentence: "La définition de la liberté de Montesquieu se trouve dans *De l'esprit des lois*, livre ___, chapitre ___."
+    answer: "XI ; 3"
+    alt: []
+  - id: "locke-st57-o2-6"
+    sentence: "Rousseau, *Du contrat social*, I, 8 : « l'obéissance à la loi ___ est liberté »."
+    answer: "qu'on s'est prescrite"
+    alt: []
+  - id: "locke-st57-o2-7"
+    sentence: "Rousseau, *Du contrat social*, I, 7 : quiconque refusera d'obéir à la volonté générale y sera contraint, « ce qui ne signifie autre chose sinon qu'___ »."
+    answer: "on le forcera d'être libre"
+    alt: []
+  - id: "locke-st57-o2-8"
+    sentence: "Chez Rousseau, la loi libère parce que j'en suis l'**auteur** ; chez Locke, parce qu'elle me soustrait à l'___ des autres."
+    answer: "arbitraire"
+    alt: []
+  - id: "locke-st57-o2-9"
+    sentence: "Laslett juge Locke plus proche qu'on ne l'a cru de la thèse de ___ selon laquelle on peut contraindre les hommes à être libres."
+    answer: "Rousseau"
+    alt: []
