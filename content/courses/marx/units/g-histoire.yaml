@@ -1,0 +1,79 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Histoire ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-histoire
+title: Histoire (`Geschichte`)
+icon: book
+color: coral
+lessons:
+- id: g-histoire-l1
+  title: Histoire
+  notes: |-
+    Chez Marx, l'{violet}**histoire**{/violet} est [def]. Elle n'est ni {pink}le déroulement d'une idée{/pink}, comme chez {sky}Hegel{/sky}, ni {pink}l'œuvre des grands hommes{/pink}. Elle est faite par tous, dans des conditions que personne n'a choisies.
+
+    __**Elle commence avec la**__ {violet}__**production**__{/violet} __**de la vie.**__ Pour faire l'histoire, il faut pouvoir vivre : manger, se loger, se vêtir. Le premier fait historique est donc la production de quoi satisfaire ces besoins (*L'Idéologie allemande*, partie I). Et comme les besoins satisfaits en créent d'autres, cette production ne se répète pas : elle change. L'animal vit comme vivaient ses ancêtres ; l'homme hérite d'outils, et part de là.
+
+    __**Les hommes la font, mais pas**__ {violet}__**à leur guise**__{/violet}__**.**__ Chaque génération reçoit des machines, des lois, des croyances. Elle s'en sert et les modifie. *Le 18 Brumaire* tient les deux bouts : les hommes font leur propre histoire, mais dans des conditions directement données et héritées du passé (I). {coral}Il n'y a donc ni fatalité ni page blanche.{/coral} Ce que l'on peut faire dépend de ce que d'autres ont fait.
+
+    __**Elle avance par le**__ {violet}__**conflit**__{/violet}__**.**__ Deux moteurs y sont liés. Les techniques se développent jusqu'à ne plus tenir dans les institutions ; les classes que ces institutions servent ou écrasent s'affrontent. Le premier rend un changement possible, le second l'accomplit. C'est pourquoi c'est le mauvais côté qui fait l'histoire, disait déjà *Misère de la philosophie* : ce sont ceux qui souffrent d'un ordre, et non ceux qui le vantent, qui le font bouger.
+
+    __**Elle n'a pas un**__ {pink}__**tracé unique**__{/pink}__**.**__
+
+    | Texte | Ce qu'il dit du cours de l'histoire |
+    | Lettre sur Mikhaïlovski, 1877 | le récit du *Capital* vaut pour l'Europe occidentale, non pour tous |
+    | Lettres à Vera Zassoulitch, 1881 | la commune rurale russe pourrait mener au communisme sans passer par le capitalisme |
+
+    La préface semblait promettre à tous le même chemin. Marx s'en détache à mesure qu'il étudie d'autres sociétés. Une loi historique ne vaut donc que dans des circonstances données.
+
+    {sky}Lukács{/sky} fait du prolétariat le sujet de l'histoire entière. {sky}Benjamin{/sky} se méfie de tout progrès annoncé, qui console des vaincus au lieu de les venger. {sky}Althusser{/sky} décompose le temps : l'économie, la politique et l'art n'avancent pas au même pas.
+
+    | Lettre sur Mikhaïlovski, 1877 | Marx refuse qu'on tire du *Capital* un destin de tous les peuples : il n'y a pas de clef universelle. |
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Contribution*, préface de 1859 | des modes de production asiatique, antique, féodal, bourgeois, comme des étapes |
+    | *Grundrisse* | les formes asiatique, antique et germanique sont des voies parallèles |
+    | *L'Idéologie allemande*, partie I | Il faut vivre avant de faire l'histoire : son premier acte est de produire de quoi vivre. |
+    | *Le 18 Brumaire de Louis Bonaparte*, I | Les hommes agissent, mais sur une scène déjà montée : la liberté historique a des conditions. |
+
+    **Voir aussi** : [[g-mode-de-production|Mode de production]] · [[g-classes|Classes, lutte des classes]] · [[g-colonialisme|Colonialisme]] · [[g-materialisme|Matérialisme]] · [[g-revolution|Révolution]] · [[g-processus-loi-tendance|Processus, loi, tendance]] · [[g-vie-materielle|Vie matérielle]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-histoire-l1-q1
+    sentence: "__Le premier fait historique est la ___ de quoi vivre__ (L'Idéologie allemande, I)."
+    answer: production
+    alt: []
+  - id: g-histoire-l1-q2
+    sentence: "__Les hommes font leur propre histoire__, mais dans des conditions ___ du passé (Le 18 Brumaire, I)."
+    answer: héritées
+    alt: ["reçues", "heritees"]
+  - id: g-histoire-l1-q3
+    sentence: "__Les forces productives rendent un changement possible ; la ___ l'accomplit__."
+    answer: lutte des classes
+    alt: ["lutte"]
+  - id: g-histoire-l1-q4
+    sentence: "__Pour *Misère de la philosophie*, c'est le ___ côté qui fait l'histoire__."
+    answer: mauvais
+    alt: []
+  - id: g-histoire-l1-q5
+    sentence: "__Dans les *Grundrisse*, les formes asiatique, antique et germanique sont des voies__ ___, non des étapes."
+    answer: parallèles
+    alt: ["paralleles"]
+  - id: g-histoire-l1-q6
+    sentence: "__En 1877, Marx limite son récit de la naissance du capitalisme__ à l'Europe ___."
+    answer: occidentale
+    alt: []
+  - id: g-histoire-l1-q7
+    sentence: "__En 1881, Marx pense que la ___ rurale russe peut mener au communisme__."
+    answer: commune
+    alt: []
+  - id: g-histoire-l1-q8
+    sentence: "__**Benjamin** se méfie du ___ annoncé,__ parce qu'il fait oublier les vaincus."
+    answer: progrès
+    alt: ["progres"]

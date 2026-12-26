@@ -1,8 +1,71 @@
-# Entrée du glossaire de Marx (skill glossaire-marx), créée vide pour recevoir les
-# renvois des entrées déjà écrites ; à rédiger.
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Individu, Appropriation, Art ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
 
 id: g-homme-total
-title: Homme total
+title: Homme total (`Totaler Mensch`)
 icon: book
 color: coral
-lessons: []
+lessons:
+- id: g-homme-total-l1
+  title: Homme total
+  notes: |-
+    Chez Marx, l'{violet}**homme total**{/violet} est [def]. Il ne s'agit pas d'{pink}un surhomme qui saurait tout faire{/pink}. Le mot s'oppose à l'homme {red}partiel{/red}, celui dont la société ne développe qu'un côté.
+
+    __**La propriété privée nous a rendus**__ {red}__**étroits**__{/red}__**.**__ Un objet ne nous semble nôtre que si nous le possédons ou le consommons. {teal}« {/teal}À la place de tous les sens physiques et intellectuels est donc apparue la simple aliénation de tous ces sens, {teal}__le sens de l'avoir__ »{/teal} (*Manuscrits de 1844*, troisième manuscrit, propriété privée et communisme). {yellow}Le marchand de minéraux voit le prix de la pierre, et non sa beauté.{/yellow} Celui qui a faim ne le peut pas davantage : il ne connaît de l'aliment que ce qui calme. La richesse et la misère rétrécissent donc toutes deux la perception.
+
+    __**Il a**__ {violet}__**plusieurs**__{/violet} __**façons d'être au monde.**__ {teal}« {/teal}L'homme s'approprie son être universel {teal}__d'une manière universelle__{/teal}, donc en tant qu'homme total{teal} »{/teal} (*ibid*.). Voir, entendre, sentir, penser, vouloir, aimer sont autant de manières d'avoir un rapport à une chose. Aucune ne remplace les autres. Et faire sien n'est plus ici garder pour soi : {yellow}je m'approprie un paysage en apprenant à le regarder.{/yellow}
+
+    __**Ses sens ont été**__ {violet}__**formés**__{/violet} __**par l'histoire.**__ L'œil et l'oreille humains ne sont pas donnés tels quels, parce qu'ils se forment avec les objets que les hommes ont faits : la musique crée l'oreille musicienne. L'homme total n'est donc pas un homme d'avant la chute, que l'on retrouverait. Il est ce que toute l'histoire a rendu possible, et que la propriété privée réserve ou empêche.
+
+    __**Il exige que l'on ne soit plus**__ {red}__**cloué**__{/red} __**à une tâche.**__ *Le Capital* reprend l'idée sans le mot. À l'ouvrier attaché à un geste doit succéder {teal}« __l'individu totalement développé__ »{/teal}, pour qui les fonctions sociales se relaient (I, chap. XIII, 9). La grande industrie le demande déjà, puisqu'elle change sans cesse de techniques ; le capital l'interdit, parce qu'il a besoin d'ouvriers interchangeables et peu payés.
+
+    | Trait | Homme partiel | Homme total |
+    | Rapport aux choses | les avoir | les percevoir, les comprendre, s'en servir, les aimer |
+    | Activité | une fonction, toujours la même | plusieurs, qui se succèdent |
+    | Richesse | ce que l'on possède | ce que l'on est capable de sentir et de faire |
+
+    ! Être total n'est pas exceller en tout. Marx parle de développer les capacités de chacun, non d'égaler celles de tous. Personne ne sera à la fois Raphaël et Newton ; mais celui qui porte en lui un Raphaël devrait pouvoir se développer.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Manuscrits de 1844*, propriété privée et communisme | L'avoir a pris la place des autres sens : libérer l'homme, c'est lui rendre toutes ses manières de sentir. |
+    | *Manuscrits de 1844*, propriété privée et communisme, les sens | Les sens se forment avec les œuvres : l'homme total est un résultat de l'histoire et non une origine perdue. |
+    | *Le Capital*, I, chap. XIII, 9 | L'industrie réclame des hommes aux capacités multiples : l'idée de 1844 devient une exigence de la production. |
+
+    **Voir aussi** : [[g-individu|Individu]] · [[g-appropriation|Appropriation]] · [[g-vie-accomplie|Vie accomplie]] · [[g-division-du-travail|Division du travail]] · [[g-art|Art]] · [[g-etre-generique|Être générique]] · [[g-besoin|Besoin]] · [[g-communisme|Communisme]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-homme-total-l1-q1
+    sentence: "__La propriété privée remplace tous les sens__ par « le sens de l'___ » (Manuscrits de 1844, troisième manuscrit)."
+    answer: avoir
+    alt: []
+  - id: g-homme-total-l1-q2
+    sentence: "« L'homme s'approprie son être universel d'une manière ___, donc en tant qu'homme total » (Manuscrits de 1844, troisième manuscrit)."
+    answer: universelle
+    alt: []
+  - id: g-homme-total-l1-q3
+    sentence: "__Le marchand de minéraux voit le ___ de la pierre, et non sa beauté__."
+    answer: prix
+    alt: []
+  - id: g-homme-total-l1-q4
+    sentence: "__Pourquoi l'**homme total** n'est-il pas une origine perdue ?__ Parce que ses sens ont été formés par l'___."
+    answer: histoire
+    alt: []
+  - id: g-homme-total-l1-q5
+    sentence: "__Dans *Le Capital*, l'homme total devient__ l'individu totalement ___."
+    answer: développé
+    alt: ["developpe"]
+  - id: g-homme-total-l1-q6
+    sentence: "__Le contraire de l'**homme total** est l'homme__ ___, réduit à une fonction."
+    answer: partiel
+    alt: []
+  - id: g-homme-total-l1-q7
+    sentence: "__Être **total** n'est pas exceller en tout__, mais pouvoir ___ ses capacités."
+    answer: développer
+    alt: ["developper"]

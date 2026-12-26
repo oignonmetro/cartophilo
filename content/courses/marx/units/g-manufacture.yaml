@@ -1,0 +1,66 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Manufacture ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-manufacture
+title: Manufacture (`Manufaktur`)
+icon: book
+color: coral
+lessons:
+- id: g-manufacture-l1
+  title: Manufacture
+  notes: |-
+    Chez Marx, la {violet}**manufacture**{/violet} est [def]. Elle tient le milieu entre l'artisan, qui fait seul son ouvrage, et l'usine, où la machine fait l'essentiel. On y travaille encore {violet}à la main{/violet}.
+
+    __**Elle produit plus en**__ {violet}__**divisant**__{/violet} __**le métier.**__ Un artisan perd du temps à changer d'outil et de place. Si chacun répète une seule opération, ce temps disparaît, la main devient plus sûre et l'outil s'adapte au geste. {yellow}Une aiguille passait ainsi entre soixante-douze ou quatre-vingt-douze ouvriers.{/yellow} Le travail rapporte donc davantage sans que la journée s'allonge : la manufacture produit de la [[g-survaleur|survaleur]] relative.
+
+    __**Elle fait de l'ouvrier un**__ {red}__**fragment**__{/red}__**.**__ L'artisan savait tout le métier ; l'ouvrier de manufacture n'en sait plus qu'un geste. Ce savoir n'est pas perdu : il a passé du côté de celui qui organise l'ensemble. La manufacture est l'{teal}« {/teal}annexion à vie du travailleur {teal}__à une opération de détail__ »{/teal} (*Le Capital*, I, chap. XII, 4). Il ne peut donc plus travailler qu'à la place qu'on lui donne, parce que son geste ne vaut rien tout seul.
+
+    | Forme | Qui tient l'outil | Ce qui règle le travail | Ce que l'ouvrier sait |
+    | Artisanat | l'artisan | son métier | l'ouvrage entier |
+    | Manufacture | l'ouvrier spécialisé | l'organisation du patron | un seul geste |
+    | Grande industrie | la machine | le rythme des machines | surveiller et servir |
+
+    __**Elle garde une**__ {violet}__**limite**__{/violet}__**, l'habileté des ouvriers.**__ Comme tout repose encore sur la main, le patron dépend de ceux qui savent s'en servir. {teal}« {/teal}Comme {teal}__l'habileté artisanale demeure le fondement de la manufacture__{/teal} […], le capital est constamment en lutte contre {teal}__l'insubordination des travailleurs__ »{/teal} (*Le Capital*, I, chap. XII, 5). {coral}Cette dépendance explique la suite{/coral} : la machine viendra aussi parce qu'elle permet de se passer d'eux.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Le Capital*, I, chap. XII, 4 | La manufacture ne divise pas que les tâches : elle attache l'ouvrier à vie à un geste et prend son savoir. |
+    | *Le Capital*, I, chap. XII, 5 | Tant que la main fait l'ouvrage, l'ouvrier peut résister : le capital doit donc trouver autre chose que la main. |
+
+    **Voir aussi** : [[g-machinerie|Machinerie, grande industrie]] · [[g-division-du-travail|Division du travail]] · [[g-cooperation|Coopération]] · [[g-subsomption|Subsomption]] · [[g-survaleur|Survaleur]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-manufacture-l1-q1
+    sentence: "__Dans la **manufacture**, chaque ouvrier est voué__ à un seul ___."
+    answer: geste
+    alt: []
+  - id: g-manufacture-l1-q2
+    sentence: "__La **manufacture** tient le milieu__ entre l'artisanat et la grande ___."
+    answer: industrie
+    alt: []
+  - id: g-manufacture-l1-q3
+    sentence: "__La manufacture augmente la survaleur sans allonger la journée__ : elle produit de la survaleur ___."
+    answer: relative
+    alt: []
+  - id: g-manufacture-l1-q4
+    sentence: "__La manufacture attache le travailleur à vie__ « à une opération de ___ » (Le Capital, I, chap. XII, 4)."
+    answer: détail
+    alt: ["detail"]
+  - id: g-manufacture-l1-q5
+    sentence: "__L'ouvrier perd le savoir du métier entier__, qui passe à celui qui ___ le travail."
+    answer: organise
+    alt: []
+  - id: g-manufacture-l1-q6
+    sentence: "__Pourquoi l'ouvrier de **manufacture** peut-il encore résister ?__ Parce que tout repose sur son ___."
+    answer: habileté
+    alt: ["habilete"]
+  - id: g-manufacture-l1-q7
+    sentence: "__À la différence de la grande industrie, la **manufacture**__ travaille encore à la ___."
+    answer: main
+    alt: []

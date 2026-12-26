@@ -1,0 +1,85 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Capital ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-capital
+title: Capital (`Kapital`)
+icon: book
+color: coral
+lessons:
+- id: g-capital-l1
+  title: Capital
+  notes: |-
+    Chez Marx, le {violet}**capital**{/violet} est [def]. Il se présente comme {pink}une somme d'argent, des machines, des terres{/pink}. Mais une machine n'est pas du capital par nature : {yellow}un métier à filer sert à faire du fil, et ne devient du capital que si un salarié le fait tourner pour un autre.{/yellow} Marx va de l'apparence au rapport qu'elle recouvre.
+
+    __**Le capital est d'abord une valeur en**__ {violet}__**mouvement**__{/violet}__**.**__ Le paysan vend son blé pour acheter un habit, et s'arrête là : marchandise, argent, marchandise. Le capitaliste fait l'inverse, il achète pour vendre : argent, marchandise, davantage d'argent. Or le premier mouvement a un terme, l'usage de l'habit ; le second n'en a pas, car une somme d'argent ne diffère d'une autre que par sa grandeur. {coral}On n'a donc jamais de raison de s'arrêter{/coral} : l'argent qui dort cesse d'être du capital. Dans ce mouvement, la valeur change sans cesse d'aspect, argent, machines, marchandises, et paraît grandir d'elle-même, comme {teal}« __un sujet automatique__ »{/teal} (*Le Capital*, I, chap. IV, 1).
+
+    __**Il ne s'accroît qu'en absorbant du**__ {violet}__**travail vivant**__{/violet}__**.**__ L'échange ne crée pas de valeur (voir [[g-survaleur|survaleur]]). Il faut donc suivre le capitaliste dans l'atelier, où l'on découvre ce qui le nourrit : le capital est {teal}« {/teal}du travail mort, qui {teal}__ne s'anime qu'en suçant tel un vampire du travail vivant__ »{/teal} (*Le Capital*, I, chap. VIII, 1). L'image est exacte terme à terme. Les machines et les matières sont du travail passé, donc mort ; elles ne bougent que si un ouvrier s'en sert ; et ce qu'il y dépense de vie passe à celui qui les possède.
+
+    __**Il est donc un**__ {violet}__**rapport**__{/violet} __**entre deux classes, non une chose.**__ Pour que l'argent devienne capital, il faut qu'il rencontre des hommes libres de se vendre et sans autre ressource. Sans eux, les machines rouillent. {yellow}Marx raconte l'histoire de monsieur Peel, qui avait emporté en Australie des vivres, des outils et trois mille ouvriers : comme la terre y était libre, tous le quittèrent, et il resta sans personne pour faire son lit.{/yellow} Il avait tout emporté, sauf les rapports de production (*Le Capital*, I, chap. XXV).
+
+    __**Ses**__ {violet}__**formes**__{/violet} __**multiples cachent une source unique.**__
+
+    | Distinction | Premier terme | Second terme | Ce qu'elle montre |
+    | Constant, variable | machines et matières, qui transmettent leur valeur | salaires, qui paient un travail créateur de valeur | d'où vient la survaleur |
+    | Fixe, circulant | bâtiments et machines, usés peu à peu | matières et salaires, consommés d'un coup | à quelle vitesse la valeur revient |
+    | Industriel, financier | l'usine qui produit | le prêt qui rapporte des intérêts | où se produit et où se partage la survaleur |
+
+    Plus on s'éloigne de l'atelier, plus l'origine se perd. Dans le prêt à intérêt, l'argent semble faire de l'argent tout seul, comme un poirier donne des poires : c'est le comble du [[g-fetichisme|fétichisme]]. Pourtant l'intérêt est payé avec une part de la survaleur, donc avec du travail.
+
+    Les lecteurs se partagent selon la page qu'ils retiennent. {sky}Postone{/sky} part du {teal}« {/teal}sujet automatique{teal} »{/teal} et décrit une domination anonyme, qui pèse sur tous. {sky}Tronti{/sky} part du rapport entre les classes, et voit dans le capital une riposte incessante aux refus des ouvriers.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Le Capital*, I, chap. IV, 1 | Acheter pour vendre n'a pas de terme, puisque l'argent ne diffère de l'argent que par la quantité. |
+    | *Le Capital*, I, chap. VIII, 1 | Les machines sont du travail passé, inerte sans l'ouvrier : le capital vit donc du travail qu'il absorbe. |
+    | *Le Capital*, I, chap. XXV | Des outils sans hommes obligés de se vendre ne font pas un capital : c'est un rapport social et non une chose. |
+
+    **Voir aussi** : [[g-survaleur|Survaleur]] · [[g-accumulation|Accumulation]] · [[g-argent|Argent]] · [[g-fetichisme|Fétichisme de la marchandise]] · [[g-travail|Travail]] · [[g-force-de-travail|Force de travail]] · [[g-bourgeoisie|Bourgeoisie]] · [[g-reproduction|Reproduction]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-capital-l1-q1
+    sentence: "__Le **capital** n'est pas une chose__, mais un ___ entre deux classes."
+    answer: rapport social
+    alt: ["rapport"]
+  - id: g-capital-l1-q2
+    sentence: "__Vendre pour acheter a pour terme l'usage ; acheter pour ___ n'a pas de terme__."
+    answer: vendre
+    alt: []
+  - id: g-capital-l1-q3
+    sentence: "__Pourquoi le mouvement du **capital** est-il sans fin ?__ Parce qu'une somme d'argent ne diffère d'une autre que par sa ___."
+    answer: quantité
+    alt: ["grandeur", "quantite"]
+  - id: g-capital-l1-q4
+    sentence: "__Parce que la valeur paraît grandir d'elle-même, Marx appelle le capital__ un « sujet ___ » (Le Capital, I, chap. IV, 1)."
+    answer: automatique
+    alt: ["automate"]
+  - id: g-capital-l1-q5
+    sentence: "__Le **capital** est__ « du travail mort, qui ne s'anime qu'en suçant tel un ___ du travail vivant » (Le Capital, I, chap. VIII, 1)."
+    answer: vampire
+    alt: []
+  - id: g-capital-l1-q6
+    sentence: "__Pourquoi les machines sont-elles du travail **mort** ?__ Parce qu'elles sont le produit d'un travail ___."
+    answer: passé
+    alt: ["passe"]
+  - id: g-capital-l1-q7
+    sentence: "__Monsieur Peel échoue en Australie__, parce que ses ouvriers y trouvent de la ___ libre et le quittent."
+    answer: terre
+    alt: []
+  - id: g-capital-l1-q8
+    sentence: "__Le capital **variable** est la part versée en ___ :__ elle seule augmente."
+    answer: salaires
+    alt: []
+  - id: g-capital-l1-q9
+    sentence: "__Le capital **constant** (machines, matières)__ ne fait que ___ sa valeur au produit."
+    answer: transmettre
+    alt: ["transférer"]
+  - id: g-capital-l1-q10
+    sentence: "__Dans le prêt à ___, l'argent semble produire de l'argent tout seul__."
+    answer: intérêt
+    alt: ["interet"]

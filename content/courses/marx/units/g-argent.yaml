@@ -1,8 +1,81 @@
-# Entrée du glossaire de Marx (skill glossaire-marx), créée vide pour recevoir les
-# renvois des entrées déjà écrites ; à rédiger.
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Argent ou monnaie ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
 
 id: g-argent
-title: Argent
+title: Argent (`Geld`)
 icon: book
 color: coral
-lessons: []
+lessons:
+- id: g-argent-l1
+  title: Argent
+  notes: |-
+    Chez Marx, l'{violet}**argent**{/violet} est [def]. On y voit d'ordinaire {pink}un outil commode{/pink}, ou à l'inverse {pink}la richesse même{/pink}. Marx refuse les deux : l'argent n'est ni sans effet, ni précieux par lui-même.
+
+    __**Le jeune Marx y voit le modèle de l'**__{red}__**aliénation**__{/red}__**.**__ L'argent est une création des hommes pour échanger. Mais comme rien ne s'obtient sans lui, c'est lui que l'on finit par désirer : {teal}« {/teal}Le besoin d'argent est donc {teal}__le vrai besoin produit par l'économie politique__ »{/teal} (*Manuscrits de 1844*, troisième manuscrit). Le moyen devient le but, et la créature commande. {sky}Moses Hess{/sky} l'avait comparé à Dieu ; Marx reprend l'image et appelle l'argent un {teal}« __médiateur étranger__ »{/teal}, placé là où {teal}« {/teal}l'être humain même devrait être le médiateur pour l'être humain{teal} »{/teal} (*Notes sur James Mill*).
+
+    __**Il efface la**__ {violet}__**qualité**__{/violet} __**des choses et des personnes.**__ Avec de l'argent, on peut avoir n'importe quoi ; il remplace donc ce que l'on est par ce que l'on a. Marx cite {sky}Shakespeare{/sky} et {sky}Goethe{/sky} pour le dire : {yellow}laid, j'achète la plus belle femme ; sans esprit, j'achète des gens d'esprit.{/yellow} Si tout s'échange contre une quantité, tout finit par n'être vu que comme une quantité. {coral}L'argent enrichit celui qui le possède et appauvrit pourtant l'expérience{/coral}, parce que le prix prend la place des différences.
+
+    __***Le Capital* en donne la**__ {violet}__**genèse**__{/violet} __**: l'argent est une marchandise mise à part.**__ Pour dire ce que vaut une toile, il faut la comparer à autre chose, un habit par exemple. Si chacun compare à sa guise, les échanges se compliquent. Les marchands finissent donc par tout rapporter à une même marchandise, durable et facile à diviser, l'or. {amber}L'or n'est pas échangeable parce qu'il serait de l'argent ; il est devenu argent parce que tous s'en sont servis pour évaluer le reste.{/amber} Cette genèse oubliée, il semble valoir par nature. {teal}« {/teal}L'énigme du fétiche monnaie n'est donc que {teal}__celle du fétiche marchandise, devenue visible__ »{/teal} (*Le Capital*, I, chap. II).
+
+    __**Ses fonctions le rendent de plus en plus**__ {violet}__**indépendant**__{/violet}__**.**__
+
+    | Fonction | Ce qu'elle permet | Ce qu'elle change |
+    | Mesurer les valeurs | donner un prix à toute chose | on peut évaluer sans rien échanger |
+    | Faire circuler | vendre à l'un, acheter à l'autre | vendre et acheter se séparent : on peut vendre sans racheter, d'où la possibilité des crises |
+    | Garder la valeur | mettre de côté, puis prêter | l'argent se conserve et se désire pour lui-même |
+
+    La troisième conduit au [[g-capital|capital]]. L'avare retire son argent de la circulation pour le garder. Le capitaliste l'y lance sans cesse, parce qu'il a compris que l'argent ne grandit qu'en passant par le travail. C'est donc dans la production, et non dans la monnaie, que se trouve le secret de sa croissance.
+
+    Reste à savoir si *Le Capital* prolonge les textes de jeunesse. Ceux qui les séparent opposent une critique morale à une théorie ; ceux qui les rapprochent remarquent que la même idée revient, un moyen devenu maître de ceux qui l'ont fait. {sky}Sohn-Rethel{/sky} va plus loin : l'habitude d'égaler par l'argent des choses différentes serait à l'origine de la pensée abstraite des sciences.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Notes sur James Mill* | L'argent devait relier les hommes ; placé entre eux comme un tiers étranger, il les gouverne à leur place. |
+    | *Manuscrits de 1844*, troisième manuscrit | Comme on n'obtient rien sans lui, le besoin d'argent remplace tous les autres et ne connaît pas de mesure. |
+    | *Le Capital*, I, chap. II | L'or n'a pas de pouvoir propre : c'est une marchandise que les autres ont choisie pour se mesurer. |
+
+    **Voir aussi** : [[g-marchandise-valeur|Marchandise, valeur]] · [[g-capital|Capital]] · [[g-fetichisme|Fétichisme de la marchandise]] · [[g-alienation|Aliénation]] · [[g-besoin|Besoin]] · [[g-crise|Crise]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-argent-l1-q1
+    sentence: "__L'**argent** est une ___ que les autres ont prise pour exprimer leur valeur__."
+    answer: marchandise
+    alt: []
+  - id: g-argent-l1-q2
+    sentence: "__Pour le jeune Marx, l'**argent** est le modèle de l'aliénation__, parce que, de moyen, il devient ___."
+    answer: but
+    alt: ["fin"]
+  - id: g-argent-l1-q3
+    sentence: "__Dans les *Notes sur James Mill*, l'argent est un__ « ___ étranger » placé entre les hommes."
+    answer: médiateur
+    alt: ["mediateur"]
+  - id: g-argent-l1-q4
+    sentence: "__L'argent appauvrit l'expérience__, parce que le ___ y prend la place des différences entre les choses."
+    answer: prix
+    alt: []
+  - id: g-argent-l1-q5
+    sentence: "« L'énigme du fétiche monnaie n'est donc que celle du fétiche ___, devenue visible » (Le Capital, I, chap. II)."
+    answer: marchandise
+    alt: []
+  - id: g-argent-l1-q6
+    sentence: "__Pourquoi l'or est-il devenu **argent** ?__ Parce que tous s'en sont servis pour ___ les autres marchandises."
+    answer: évaluer
+    alt: ["mesurer", "evaluer"]
+  - id: g-argent-l1-q7
+    sentence: "__L'argent rend les ___ possibles__, parce qu'il permet de vendre sans racheter aussitôt."
+    answer: crises
+    alt: []
+  - id: g-argent-l1-q8
+    sentence: "__L'___ retire son argent de la circulation ;__ le capitaliste l'y lance sans cesse."
+    answer: avare
+    alt: []
+  - id: g-argent-l1-q9
+    sentence: "__Pour ___, l'habitude d'égaler les choses par l'argent est à l'origine de la pensée abstraite__."
+    answer: Sohn-Rethel
+    alt: ["Alfred Sohn-Rethel"]

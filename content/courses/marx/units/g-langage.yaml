@@ -1,0 +1,65 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Langage ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-langage
+title: Langage (`Sprache`)
+icon: book
+color: coral
+lessons:
+- id: g-langage-l1
+  title: Langage
+  notes: |-
+    Chez Marx, le {violet}**langage**{/violet} est [def]. Il en parle peu, et souvent pour se moquer des philosophes qui prennent {pink}les mots pour des choses{/pink}. Mais ces quelques lignes suffisent à écarter l'idée d'une conscience qui serait d'abord privée.
+
+    __**On ne pense pas**__ {pink}__**d'abord seul**__{/pink}__**.**__ {teal}« {/teal}Le langage est {teal}__la conscience réelle, pratique__{/teal}, existant aussi pour d'autres hommes, existant donc alors seulement pour moi-même aussi{teal} »{/teal} (*L'Idéologie allemande*, partie I). La fin de la phrase est la plus forte. {amber}Ma pensée n'existe pour moi que parce qu'elle a une forme que d'autres peuvent recevoir.{/amber} L'ordre habituel, penser puis exprimer, est donc trompeur : un enfant parle avec les siens avant de se parler à lui-même.
+
+    __**Il naît du**__ {violet}__**besoin**__{/violet} __**des autres.**__ Le langage {teal}« {/teal}n'apparaît qu'avec le besoin, la nécessité du commerce avec d'autres hommes{teal} »{/teal} (*ibid*.). L'animal n'a pas de rapports pour lui-même, l'homme en a. Et comme il n'y a pas de communauté sans une langue commune, la langue est à la fois ce qu'elle produit et ce qui la fait exister. {yellow}Une langue parlée par un seul est aussi absurde qu'une propriété sans personne qui la reconnaisse.{/yellow}
+
+    __**L'esprit porte le**__ {violet}__**poids**__{/violet} __**des mots.**__ La pensée pure est {teal}« {/teal}entachée{teal} »{/teal} d'une matière, des couches d'air agitées, des sons. Il n'y a donc pas d'idée sans un corps, et celle-ci a une histoire. Les philosophes l'oublient, et croient avoir découvert un monde quand ils ont détaché un mot de son usage. Critiquer une idéologie, c'est aussi lire de près son vocabulaire.
+
+    __**Il peut être**__ {red}__**aliéné**__{/red}__**.**__ Dans un monde de marchands, les hommes ne se comprennent plus que par les choses qu'ils échangent. Si je demandais un objet au nom de ma seule condition d'homme, on y verrait une prière ou une folie. {teal}« {/teal}Le seul langage intelligible dans lequel nous nous parlons est {teal}__celui de nos objets dans leur relation l'un avec l'autre__ »{/teal} (*Notes sur James Mill*). *Le Capital* prolonge l'image, avec une langue des marchandises. {coral}Une société libérée serait donc aussi une société où l'on se parlerait sans prix.{/coral}
+
+    Volochinov en tire une philosophie du langage où chaque mot est le lieu d'une lutte : {yellow}{teal}« {/teal}liberté{teal} »{/teal} n'a pas le même sens pour le patron et pour l'ouvrier.{/yellow} Lecercle, plus près de nous, défend l'idée que parler est une pratique sociale, et non l'usage d'un code.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *L'Idéologie allemande*, partie I | Je ne pense pour moi que parce que je parle pour d'autres : la conscience est sociale dès son origine. |
+    | *Notes sur James Mill* | Quand seuls les objets se parlent, demander en homme paraît honteux : la parole humaine est perdue. |
+
+    **Voir aussi** : [[g-conscience|Conscience]] · [[g-ideologie|Idéologie]] · [[g-communaute|Communauté]] · [[g-alienation|Aliénation]] · [[g-etre-generique|Être générique]] · [[g-pratique|Pratique]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-langage-l1-q1
+    sentence: "« Le langage est la conscience réelle, ___, existant aussi pour d'autres hommes » (L'Idéologie allemande, I)."
+    answer: pratique
+    alt: []
+  - id: g-langage-l1-q2
+    sentence: "__Le langage naît du__ ___ des autres hommes (L'Idéologie allemande, I)."
+    answer: besoin
+    alt: []
+  - id: g-langage-l1-q3
+    sentence: "__Pourquoi la conscience n'est-elle pas d'abord privée ?__ Parce qu'elle n'existe que dans une forme que d'___ peuvent recevoir."
+    answer: autres
+    alt: []
+  - id: g-langage-l1-q4
+    sentence: "__La langue est à la fois le produit d'une ___ et ce qui la fait exister__."
+    answer: communauté
+    alt: ["communaute"]
+  - id: g-langage-l1-q5
+    sentence: "__Dans l'échange, nous ne parlons plus entre nous que par nos__ ___ (Notes sur James Mill)."
+    answer: objets
+    alt: []
+  - id: g-langage-l1-q6
+    sentence: "__*Le Capital* parle d'une langue des__ ___."
+    answer: marchandises
+    alt: []
+  - id: g-langage-l1-q7
+    sentence: "__Pour ___, chaque mot est le lieu d'une lutte sociale__."
+    answer: Volochinov
+    alt: ["Valentin Volochinov"]

@@ -1,8 +1,77 @@
-# Entrée du glossaire de Marx (skill glossaire-marx), créée vide pour recevoir les
-# renvois des entrées déjà écrites ; à rédiger.
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Travail, Liberté, Communisme ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
 
 id: g-abolition-du-travail
 title: Abolition du travail (`Aufhebung der Arbeit`)
 icon: book
 color: coral
-lessons: []
+lessons:
+- id: g-abolition-du-travail-l1
+  title: Abolition du travail
+  notes: |-
+    Chez Marx, l'{violet}**abolition du travail**{/violet} est [def]. *Aufhebung* signifie supprimer et aussi dépasser en conservant. Il ne promet donc pas {pink}une vie de repos{/pink}.
+
+    __**Ce qui doit finir est une**__ {violet}__**forme**__{/violet}__**, non tout effort.**__ {teal}« {/teal}Le travail{teal} »{/teal} n'a pas toujours désigné une activité à part, que l'on quitte le soir pour vivre enfin. Un paysan d'autrefois ne distinguait guère. Dans la société moderne, c'est du temps que l'on cède à un autre contre de quoi subsister. En ce sens, les prolétaires, {teal}« {/teal}s'ils veulent s'affirmer en tant que personnes{teal} »{/teal}, doivent {teal}« __abolir le travail__ »{/teal} (*L'Idéologie allemande*, partie I). Les révolutions passées changeaient sa répartition. Celle-ci s'en prend à sa manière d'être, parce que c'est elle qui fait des classes.
+
+    __**Un travail libre reste**__ {violet}__**difficile**__{/violet}__**.**__ {sky}Smith{/sky} voit dans le travail une malédiction, {sky}Fourier{/sky} voudrait en faire un jeu. Marx les renvoie dos à dos (*Grundrisse*). {yellow}Composer de la musique demande l'effort le plus intense, et personne n'y voit une peine.{/yellow} Deux conditions rendent le travail attirant : qu'il soit social, et qu'il fasse appel à l'intelligence, au lieu de n'être qu'une dépense de force. {amber}L'effort n'est donc pas l'ennemi.{/amber}
+
+    __**Une part de nécessité**__ {violet}__**demeure**__{/violet}__**.**__ Il faudra toujours du pain. *Le Capital* distingue donc deux domaines.
+
+    | Domaine | Ce que l'on y fait | Ce que l'on peut y gagner |
+    | Royaume de la nécessité | produire de quoi vivre | le faire en commun, avec le moins de peine, dignement |
+    | Royaume de la liberté | développer ses forces pour elles-mêmes | du temps, donc une journée plus courte |
+
+    {teal}« {/teal}Le royaume de la liberté commence en fait là seulement où l'on cesse de travailler {teal}__par nécessité ou finalité extérieure__ »{/teal} (*Le Capital*, III, chap. XLVIII).
+
+    __**Les textes ne disent pas tout à fait la**__ {pink}__**même chose**__{/pink}__**.**__ En 1846, le travail doit disparaître. En 1875, il doit devenir {teal}« __le premier besoin vital__ »{/teal} (*Critique du programme de Gotha*, I). Entre les deux, *Le Capital* place la liberté hors de la production. Une lecture les accorde : la même activité peut être supprimée comme contrainte et désirée comme expression de soi. {coral}Reste un désaccord sur le lieu de la liberté, dans le travail transformé ou au-delà de lui.{/coral}
+
+    Les marxistes s'y partagent. Le mouvement ouvrier a surtout voulu libérer le travail et l'honorer. Lafargue, gendre de Marx, réclamait un droit à la paresse. {sky}Postone{/sky} tranche en ce sens : ce n'est pas au nom du travail qu'il faut critiquer le capitalisme, c'est le travail, tel que nous le connaissons, qu'il faut critiquer.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *L'Idéologie allemande*, partie I | Mieux partager le travail laisse les classes en place : il faut supprimer l'activité imposée et vendue. |
+    | *Grundrisse*, contre Smith et Fourier | Un travail libre n'est ni une peine ni un jeu : il demande un effort où l'on s'accomplit. |
+    | *Le Capital*, III, chap. XLVIII | Produire de quoi vivre reste nécessaire : la liberté entière commence au-delà, dans le temps gagné. |
+    | *Critique du programme de Gotha*, I | Délivré du salariat, le travail deviendrait un désir : l'activité elle-même est donc sauvée. |
+
+    **Voir aussi** : [[g-travail|Travail]] · [[g-travail-aliene|Travail aliéné]] · [[g-liberte|Liberté]] · [[g-communisme|Communisme]] · [[g-activite-vitale|Activité vitale]] · [[g-vie-accomplie|Vie accomplie]] · [[g-homme-total|Homme total]] · [[g-art|Art]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-abolition-du-travail-l1-q1
+    sentence: "__Les prolétaires doivent__ « ___ le travail » pour s'affirmer comme personnes (L'Idéologie allemande, I)."
+    answer: abolir
+    alt: []
+  - id: g-abolition-du-travail-l1-q2
+    sentence: "__Le mot *Aufhebung* signifie supprimer et aussi__ ___."
+    answer: dépasser
+    alt: ["conserver", "depasser"]
+  - id: g-abolition-du-travail-l1-q3
+    sentence: "__Ce qui doit finir n'est pas l'effort__, mais l'activité ___ et vendue."
+    answer: imposée
+    alt: ["contrainte", "imposee"]
+  - id: g-abolition-du-travail-l1-q4
+    sentence: "__Contre ___, Marx tient qu'un travail libre n'est pas un jeu__."
+    answer: Fourier
+    alt: ["Charles Fourier"]
+  - id: g-abolition-du-travail-l1-q5
+    sentence: "__L'exemple du ___ montre qu'un travail très difficile peut être libre__."
+    answer: compositeur
+    alt: ["musicien"]
+  - id: g-abolition-du-travail-l1-q6
+    sentence: "__En 1875, le travail doit devenir « le premier ___ vital »__ (Critique du programme de Gotha, I)."
+    answer: besoin
+    alt: []
+  - id: g-abolition-du-travail-l1-q7
+    sentence: "__La liberté entière commence au-delà du royaume de la__ ___ (Le Capital, III, chap. XLVIII)."
+    answer: nécessité
+    alt: ["necessite"]
+  - id: g-abolition-du-travail-l1-q8
+    sentence: "__Le gendre de Marx, ___, réclame un droit à la paresse__."
+    answer: Lafargue
+    alt: ["Paul Lafargue"]

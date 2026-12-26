@@ -1,0 +1,84 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Classes et lutte des classes ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-classes
+title: Classes, lutte des classes (`Klassen, Klassenkampf`)
+icon: book
+color: coral
+lessons:
+- id: g-classes-l1
+  title: Classes, lutte des classes
+  notes: |-
+    Chez Marx, les {violet}**classes**{/violet} sont [def]. Elles ne sont pas {pink}des niveaux de revenu{/pink}, rangés du plus pauvre au plus riche. Entre deux niveaux de revenu il y a une différence, entre deux classes un conflit.
+
+    __**Marx n'a pas découvert les classes, mais leur**__ {violet}__**fin**__{/violet}__**.**__ Il l'écrit à Weydemeyer en 1852 : des historiens bourgeois avaient déjà décrit la lutte des classes. Ce qui lui revient est d'avoir montré qu'elles tiennent à des phases de la production, et qu'elles mènent à une société sans classes. {coral}Ce qui a commencé peut donc finir.{/coral}
+
+    __**Leur lutte fait l'**__{violet}__**histoire**__{/violet}__**.**__ {teal}« {/teal}L'histoire de toute société jusqu'à nos jours est {teal}__l'histoire de luttes de classes__ »{/teal} (*Manifeste du Parti communiste*, I). La raison en est simple : une classe qui ne produit pas doit prendre à une autre, et celle-ci résiste, ouvertement ou non. Hommes libres et esclaves, barons et serfs, bourgeois et prolétaires sont les figures d'une même opposition. Le capitalisme la simplifie en {teal}« __deux vastes camps ennemis__ »{/teal} (*ibid*.). C'est une tendance et non un constat, puisque Marx sait bien que les paysans et les boutiquiers existent encore.
+
+    ! Parler de classes pour toutes les époques est-il exact ? *L'Idéologie allemande* réserve le mot à la société bourgeoise. Un noble restait noble même ruiné : il appartenait à un ordre, fixé par la naissance. Un bourgeois ruiné n'est plus un bourgeois. C'est donc seulement dans la société moderne que l'inégalité se montre pour ce qu'elle est, économique.
+
+    __**Une classe existe-t-elle avant de**__ {violet}__**lutter**__{/violet} __**?**__
+
+    | Critère | Où Marx l'emploie | Ce qu'il donne |
+    | La source du revenu | *Le Capital*, III | trois classes : salaire, profit, rente |
+    | Le genre de vie, la culture | *Le 18 Brumaire* | sept classes ou fractions de classe |
+    | La lutte | *L'Idéologie allemande*, *Manifeste* | deux camps, formés par leur opposition |
+
+    La troisième réponse est la plus profonde : {teal}« {/teal}Les individus isolés ne forment une classe que pour autant qu'{teal}__ils doivent mener une lutte commune contre une autre classe__ »{/teal} (*L'Idéologie allemande*, partie I). Le reste du temps, les ouvriers se disputent les places et les patrons les clients. {coral}C'est donc la lutte qui fait la classe, plus que l'inverse.{/coral}
+
+    __**Il faut encore qu'elle en prenne**__ {violet}__**conscience**__{/violet}__**.**__ Des hommes peuvent partager une situation sans le savoir : c'est la classe en soi. Quand ils s'unissent, s'organisent et poursuivent un but commun, elle devient classe pour soi (*Misère de la philosophie*, II, 5). {yellow}Les paysans français de 1850 vivent pareillement, mais chacun chez soi : ils s'additionnent comme des pommes de terre dans un sac, et ne forment pas une classe agissante{/yellow} (*Le 18 Brumaire*, VII).
+
+    Le racisme et le sexisme ne se réduisent pas aux classes, mais ils les traversent. {sky}Federici{/sky} et {sky}Wallerstein{/sky} les rattachent à la manière dont le capital divise les travailleurs. {sky}Althusser{/sky} parle d'une lutte toujours surdéterminée : aucune opposition n'existe à l'état pur.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Manifeste du Parti communiste*, I | Qui vit du travail d'un autre rencontre sa résistance : l'histoire avance par ces conflits. |
+    | *L'Idéologie allemande*, partie I | Hors de la lutte, les membres d'une classe sont rivaux : c'est leur adversaire commun qui les unit. |
+    | *Le 18 Brumaire de Louis Bonaparte*, VII | Vivre de la même façon ne suffit pas à former une classe : il y faut des liens et une action commune. |
+    | *Lettre à Weydemeyer*, 5 mars 1852 | D'autres avaient vu les classes ; Marx établit qu'elles ont une cause historique, donc une fin possible. |
+
+    **Voir aussi** : [[g-bourgeoisie|Bourgeoisie]] · [[g-proletariat|Prolétariat]] · [[g-exploitation|Exploitation]] · [[g-histoire|Histoire]] · [[g-revolution|Révolution]] · [[g-conscience|Conscience]] · [[g-politique|Politique]] · [[g-mode-de-production|Mode de production]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-classes-l1-q1
+    sentence: "« L'histoire de toute société jusqu'à nos jours est l'histoire de ___ » (Manifeste, I)."
+    answer: luttes de classes
+    alt: ["la lutte des classes"]
+  - id: g-classes-l1-q2
+    sentence: "__Les **classes** se définissent par leur place dans la ___,__ non par leur revenu."
+    answer: production
+    alt: []
+  - id: g-classes-l1-q3
+    sentence: "__Marx ne prétend pas avoir découvert les classes__, mais montré qu'elles auront une ___."
+    answer: fin
+    alt: []
+  - id: g-classes-l1-q4
+    sentence: "__Pourquoi l'exploitation engendre-t-elle une lutte ?__ Parce que ceux à qui l'on prend leur travail ___."
+    answer: résistent
+    alt: ["resistent"]
+  - id: g-classes-l1-q5
+    sentence: "__À la différence d'une classe, un ___ est fixé par la naissance :__ un noble ruiné reste noble."
+    answer: ordre
+    alt: []
+  - id: g-classes-l1-q6
+    sentence: "« Les individus isolés ne forment une classe que pour autant qu'ils doivent mener une ___ commune contre une autre classe » (L'Idéologie allemande, I)."
+    answer: lutte
+    alt: []
+  - id: g-classes-l1-q7
+    sentence: "__La classe ___ partage une situation sans le savoir ;__ la classe pour soi s'organise."
+    answer: en soi
+    alt: []
+  - id: g-classes-l1-q8
+    sentence: "__Les paysans de 1850 s'additionnent comme des__ ___ dans un sac, faute de liens entre eux (Le 18 Brumaire, VII)."
+    answer: pommes de terre
+    alt: []
+  - id: g-classes-l1-q9
+    sentence: "__**Althusser** dit la lutte des classes ___,__ parce qu'aucune opposition n'existe à l'état pur."
+    answer: surdéterminée
+    alt: ["surdeterminee"]

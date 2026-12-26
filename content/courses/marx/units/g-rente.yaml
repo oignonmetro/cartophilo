@@ -1,0 +1,75 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Rente ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-rente
+title: Rente (`Rente`)
+icon: book
+color: coral
+lessons:
+- id: g-rente-l1
+  title: Rente
+  notes: |-
+    Chez Marx, la {violet}**rente**{/violet} est [def]. On la prend pour {pink}la valeur de la terre{/pink} ; mais la terre n'a pas de valeur, puisque personne ne l'a produite.
+
+    __**Elle vient du**__ {violet}__**travail**__{/violet}__**, non du**__ {pink}__**sol**__{/pink}__**.**__ Dans le capitalisme, un fermier loue une terre et y fait travailler des ouvriers. Il vend le blé, paie les salaires, garde un profit et verse un loyer au propriétaire. Ce loyer sort donc de la vente, c'est-à-dire du travail des ouvriers. {amber}La terre permet de produire, elle ne crée pas de valeur.{/amber} Les physiocrates, qui la croyaient féconde en richesse, attribuaient à une chose ce qui vient d'un rapport entre trois classes.
+
+    __**Elle**__ {violet}__**diffère**__{/violet} __**selon les terres.**__
+
+    | Rente | Ce qui l'explique | Exemple |
+    | Différentielle I | la fertilité ou la situation | {yellow}une terre grasse, près d'une gare{/yellow} |
+    | Différentielle II | le capital investi dans le sol | {yellow}une terre drainée et engraissée{/yellow} |
+    | Absolue | le seul monopole de la propriété | {yellow}la plus mauvaise terre se loue encore{/yellow} |
+
+    Le prix du blé est fixé par la terre la moins bonne qu'il faut cultiver. Sur les meilleures, le même travail donne plus : il y a un surplus durable, parce qu'on n'imite pas la fertilité comme on copie une machine. Le propriétaire le réclame. {sky}Ricardo{/sky} s'arrêtait là. Mais il faut aussi expliquer que la plus mauvaise terre rapporte ; Marx répond que son propriétaire peut refuser de la prêter pour rien. C'est donc {teal}« {/teal}la propriété foncière elle-même{teal} »{/teal} qui produit cette rente-là (*Le Capital*, III, chap. XLV).
+
+    __**Elle révèle un capitalisme qui**__ {red}__**épuise**__{/red} __**la terre.**__ Celui qui loue pour quelques années cherche à tirer vite tout ce qu'il peut. En lisant le chimiste {sky}Liebig{/sky}, Marx comprend que la fertilité a des limites et que l'engrais ne les supprime pas : {teal}« {/teal}tout progrès de l'agriculture capitaliste est non seulement un progrès dans l'art de piller le travailleur, mais aussi {teal}__dans l'art de piller le sol__ »{/teal} (*Le Capital*, I, chap. XIII, 10). Le capitalisme sape ainsi les deux sources de toute richesse, {teal}« __la terre et le travailleur__ »{/teal} (*ibid*. ; voir [[g-metabolisme|métabolisme]]).
+
+    La notion sert aujourd'hui hors des champs. {sky}Harvey{/sky} l'applique aux villes, dont la beauté et l'histoire font monter les loyers et partir les pauvres ; {sky}Negri{/sky} aux brevets, qui font payer l'accès au vivant ou aux savoirs.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Le Capital*, III, chap. XXXVII-XLV | La terre n'a pas de valeur ; ce que touche son propriétaire est pris sur la survaleur, donc sur le travail d'autrui. |
+    | *Le Capital*, III, chap. XLV | Même la plus mauvaise terre se loue : la fertilité n'explique pas tout, il y faut le monopole de la propriété. |
+    | *Le Capital*, I, chap. XIII, 10 | Tirer du sol le plus possible en peu de temps, c'est le ruiner : le progrès agricole est aussi un pillage. |
+
+    **Voir aussi** : [[g-survaleur|Survaleur]] · [[g-profit|Profit]] · [[g-nature|Nature]] · [[g-metabolisme|Métabolisme]] · [[g-appropriation|Appropriation]] · [[g-classes|Classes, lutte des classes]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-rente-l1-q1
+    sentence: "__La terre n'a pas de valeur__, parce qu'elle n'est pas un produit du ___."
+    answer: travail
+    alt: []
+  - id: g-rente-l1-q2
+    sentence: "__La **rente** est une part de ___ prise par le propriétaire du sol__."
+    answer: survaleur
+    alt: []
+  - id: g-rente-l1-q3
+    sentence: "__La rente ___ s'explique par la fertilité ou la situation des terres__."
+    answer: différentielle
+    alt: ["differentielle"]
+  - id: g-rente-l1-q4
+    sentence: "__La rente ___ s'explique par le seul monopole de la propriété__."
+    answer: absolue
+    alt: []
+  - id: g-rente-l1-q5
+    sentence: "__Pourquoi l'avantage d'une terre fertile dure-t-il plus que celui d'une machine ?__ Parce qu'on ne peut pas l'___."
+    answer: imiter
+    alt: ["copier"]
+  - id: g-rente-l1-q6
+    sentence: "__Le chimiste ___ a appris à Marx que la fertilité du sol a des limites__."
+    answer: Liebig
+    alt: ["Justus von Liebig"]
+  - id: g-rente-l1-q7
+    sentence: "« Un progrès dans l'art de piller le travailleur, mais aussi dans l'art de piller le ___ » (Le Capital, I, chap. XIII, 10)."
+    answer: sol
+    alt: []
+  - id: g-rente-l1-q8
+    sentence: "__**Harvey** applique la notion de rente aux ___,__ dont le charme fait monter les loyers."
+    answer: villes
+    alt: []

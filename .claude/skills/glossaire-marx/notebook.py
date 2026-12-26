@@ -441,6 +441,30 @@ def cmd_deplace(source, cible, these):
     print(f"« {copie['these']} » : de {source} à {cible}.")
 
 
+def cmd_dico(entree, yaml, article, notion=None):
+    """Entrée tirée du Dictionnaire Marx, ou complétée par lui (demande de l'utilisateur, 2026-12-26) :
+    la source est l'article fourni, NotebookLM ne sert qu'au besoin. Le journal garde l'article et
+    les étapes qu'il démontre ; `controle` vérifie toujours les étapes, leurs raisons et les cartes."""
+    titres = [t for t, _ in etapes(rappel(yaml))]
+    source = f"Dictionnaire Marx, article « {article} »"
+    if os.path.exists(chemin(entree, "journal.json")):
+        j = charge(entree)
+    else:
+        j = dict(entree=entree, notion=f"la notion de « {notion or article} »", plan=[], questions=[], derive_de=source,
+                 accord="entrée tirée du Dictionnaire Marx fourni par l'utilisateur (demande du 2026-12-26)")
+        os.makedirs(chemin(entree), exist_ok=True)
+        ajoute(j, "F-manque", "F", "Ce que l'article apporte et que l'entrée laisse de côté (compte rendu).")
+        j["questions"][-1]["reponse"] = source
+    connues = {norm(t) for t in j["plan"]}
+    neuves = [t for t in titres if norm(t) not in connues]
+    j["plan"] += neuves
+    if not j.get("derive_de") or neuves:
+        j.setdefault("dictionnaire", []).append({"article": article, "etapes": neuves})
+    j["plan"] = [t for t in j["plan"] if norm(t) in {norm(x) for x in titres} or norm(t) in connues]
+    garde(entree, j)
+    print(f"{entree} : {len(neuves)} étape(s) tirée(s) de {source}.")
+
+
 def cmd_signale(entree, point):
     """Un point obscur signalé par l'utilisateur : relance auprès de NotebookLM, et critique gardée."""
     j = charge(entree)
@@ -560,6 +584,8 @@ def main(a):
         cmd_relance(a[0], a[1])
     elif c == "derive":
         cmd_derive(a[0], a[1], a[2], a[3:])
+    elif c == "dico":
+        cmd_dico(*a[:4])
     elif c == "deplace":
         cmd_deplace(a[0], a[1], a[2])
     elif c == "signale":

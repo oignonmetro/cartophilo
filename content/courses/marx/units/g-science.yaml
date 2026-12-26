@@ -1,0 +1,66 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Science ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-science
+title: Science (`Wissenschaft`)
+icon: book
+color: coral
+lessons:
+- id: g-science-l1
+  title: Science
+  notes: |-
+    Chez Marx, la {violet}**science**{/violet} est [def]. Il tient à ce que *Le Capital* en soit une. Mais il refuse l'image {pink}du savant neutre, qui regarderait la société de haut{/pink}.
+
+    __**Elle est nécessaire parce que les choses**__ {red}__**trompent**__{/red}__**.**__ Le salaire semble payer tout le travail, le Soleil semble tourner. {teal}« __Toute science serait superflue__{/teal} s'il y avait coïncidence immédiate entre l'essence des choses et leur forme phénoménale{teal} »{/teal} (*Le Capital*, III, chap. XLVIII). Il ne suffit donc pas d'accumuler des observations. Il faut chercher la structure qui explique à la fois ce qui est et pourquoi cela se montre autrement.
+
+    __**Elle énonce des lois**__ {violet}__**datées**__{/violet}__**.**__ Les économistes disent : telle est la loi de l'offre et du travail, comme on dirait la loi de la chute des corps. Marx répond que ces lois sont celles d'un mode de production, qu'elles commencent et finissent avec lui. Elles agissent comme des tendances, que d'autres forces peuvent retenir (voir [[g-processus-loi-tendance|processus, loi, tendance]]).
+
+    __**Elle a un**__ {violet}__**point de vue**__{/violet}__**, et le sait.**__ La critique de l'économie politique {teal}« {/teal}ne représente que {teal}__la classe qui a vocation historique à renverser le mode de production capitaliste__ »{/teal} (*Le Capital*, I, postface). L'aveu semble ruineux : où est alors l'objectivité ? Il faut retourner la question. Les classiques parlaient d'un lieu aussi, et ne le disaient pas ; ils ont donc pris pour naturel ce qui convenait à leur classe. Celui qui n'a pas intérêt à ce que l'ordre dure peut voir qu'il a commencé. {coral}Un point de vue peut faire voir, et non seulement cacher.{/coral}
+
+    __**Appliquée à la production, elle**__ {violet}__**libère**__{/violet} __**ou**__ {red}__**asservit**__{/red}__**.**__ Les sciences de la nature sont passées dans les machines. Elles y dépossèdent l'ouvrier de son savoir, qui se dresse devant lui comme une force étrangère. Elles réduisent aussi le temps nécessaire pour vivre, et rendent donc possible une vie plus libre. Marx veut que l'on se réapproprie cette science, par une école qui unisse le travail et l'étude (voir [[g-intellect-general|intellect général]]).
+
+    {sky}Althusser{/sky} fait de cette scientificité une rupture : l'histoire devient une science quand elle cesse d'être une philosophie de l'homme. L'école de Francfort insiste sur l'autre versant. Une science qui se croit neutre, dit {sky}Habermas{/sky}, sert de caution à ceux qui décident au nom de la technique.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Le Capital*, III, chap. XLVIII | Si l'apparence disait vrai, savoir serait inutile : la science cherche ce que la forme cache. |
+    | *Le Capital*, I, postface | La critique parle du point de vue d'une classe : c'est ce qui lui permet de voir que l'ordre présent finira. |
+    | *Le Capital*, I, chap. XIII, 9 | La science prise dans les machines dépossède l'ouvrier ; apprise par lui, elle le libérerait. |
+
+    **Voir aussi** : [[g-forme|Forme]] · [[g-critique-economie-politique|Critique de l'économie politique]] · [[g-ideologie|Idéologie]] · [[g-intellect-general|Intellect général]] · [[g-machinerie|Machinerie, grande industrie]] · [[g-processus-loi-tendance|Processus, loi, tendance]] · [[g-philosophie|Philosophie]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-science-l1-q1
+    sentence: "« Toute science serait ___ s'il y avait coïncidence immédiate entre l'essence des choses et leur forme phénoménale » (Le Capital, III, chap. XLVIII)."
+    answer: superflue
+    alt: []
+  - id: g-science-l1-q2
+    sentence: "__La science va de l'apparence à la__ ___ des rapports sociaux."
+    answer: structure
+    alt: ["essence"]
+  - id: g-science-l1-q3
+    sentence: "__À la différence des classiques, Marx tient les lois de l'économie pour__ ___."
+    answer: historiques
+    alt: ["datées"]
+  - id: g-science-l1-q4
+    sentence: "__La critique de l'économie politique adopte le point de vue__ du ___."
+    answer: prolétariat
+    alt: ["proletariat"]
+  - id: g-science-l1-q5
+    sentence: "__Pourquoi un point de vue de classe peut-il servir la connaissance ?__ Parce qu'il permet de voir que l'ordre présent a un ___."
+    answer: commencement
+    alt: ["début"]
+  - id: g-science-l1-q6
+    sentence: "__Dans les machines, la science se dresse devant l'ouvrier__ comme une force ___."
+    answer: étrangère
+    alt: ["etrangere"]
+  - id: g-science-l1-q7
+    sentence: "__Pour ___, *Le Capital* marque une rupture entre la science de l'histoire et la philosophie__."
+    answer: Althusser
+    alt: ["Louis Althusser"]

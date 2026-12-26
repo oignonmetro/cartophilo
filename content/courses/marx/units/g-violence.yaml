@@ -1,0 +1,77 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Violence ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-violence
+title: Violence (`Gewalt`)
+icon: book
+color: coral
+lessons:
+- id: g-violence-l1
+  title: Violence
+  notes: |-
+    Chez Marx, la {violet}**violence**{/violet} est [def]. *Gewalt* veut dire à la fois violence et pouvoir. Il ne demande pas {pink}si elle est bonne ou mauvaise en général{/pink} ; il demande laquelle, exercée par qui.
+
+    __**Elle a fait naître le**__ {red}__**capitalisme**__{/red}__**.**__ Les paysans chassés de leurs terres, les vagabonds marqués au fer, les colonies mises au pillage : l'histoire de cette expropriation est écrite en traits de sang et de feu (*Le Capital*, I, chap. XXIV, 1). Pourtant, la violence ne crée pas à partir de rien. Elle {teal}« {/teal}est l'accoucheuse de {teal}__toute vieille société grosse d'une société nouvelle__ »{/teal} (*ibid*., 6). L'accoucheuse n'est pas la mère. La violence hâte donc un passage que l'économie a préparé.
+
+    __**Elle devient**__ {violet}__**muette**__{/violet}__**.**__ Une fois les ouvriers sans terre, il n'est plus besoin du fouet. {teal}« {/teal}La contrainte muette des rapports économiques{teal} »{/teal} suffit (*ibid*., 3). Le salarié vient de lui-même, parce qu'il a faim. La force ouverte ne sert plus que par exception.
+
+    | Société | Comment on oblige à travailler | Ce que l'on voit |
+    | Esclavage | par le fouet | la violence |
+    | Servage | par la loi du seigneur et par la coutume | un devoir |
+    | Salariat | par la faim, au moyen d'un contrat | une liberté |
+
+    {coral}L'absence de coups ne prouve donc pas l'absence de violence.{/coral} Les accidents, les corps usés, les vies abrégées en sont les traces.
+
+    __**Le**__ {violet}__**droit**__{/violet} __**n'en est pas le contraire.**__ L'État est {teal}« {/teal}la violence {teal}__concentrée et organisée__{/teal} de la société{teal} »{/teal} (*ibid*., 6). La loi ne met pas fin au rapport de forces, elle le fixe. On le voit quand elle se tait. Le patron a le droit d'user de la force qu'il a achetée, l'ouvrier a celui de ne pas être usé : {teal}« __Entre des droits égaux, c'est la violence qui tranche__ »{/teal} (*Le Capital*, I, chap. VIII, 1).
+
+    __**La**__ {violet}__**révolution**__{/violet} __**peut l'employer.**__ Les communistes proclament que leurs buts ne peuvent être atteints {teal}« {/teal}que par {teal}__le renversement violent de tout l'ordre social passé__ »{/teal} (*Manifeste du Parti communiste*, IV). L'argument est que la classe dominante ne cédera pas de bon gré. Marx ne fait pas de la violence une valeur : en 1872, à Amsterdam, il admet qu'en Angleterre ou aux États-Unis les ouvriers pourraient réussir par des moyens pacifiques. Elle dépend donc de la résistance rencontrée.
+
+    {sky}Sorel{/sky} fait d'elle une vertu, ce que Marx n'a jamais fait. {sky}Benjamin{/sky} distingue celle qui fonde le droit et celle qui l'abolit. {sky}Fanon{/sky} soutient que le colonisé, nié par la force, ne redevient un homme qu'en se dressant contre elle.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Le Capital*, I, chap. XXIV, 6 | La force aide une société nouvelle à naître et ne la fait pas à elle seule : il faut qu'elle soit déjà préparée. |
+    | *Le Capital*, I, chap. XXIV, 3 | La faim remplace le fouet : la contrainte ne se voit plus quand les conditions de vie en tiennent lieu. |
+    | *Le Capital*, I, chap. VIII, 1 | Deux droits égaux s'opposent sur la journée de travail : c'est la lutte et non la loi qui décide. |
+
+    **Voir aussi** : [[g-accumulation|Accumulation]] · [[g-etat|État]] · [[g-droit|Droit]] · [[g-revolution|Révolution]] · [[g-colonialisme|Colonialisme]] · [[g-exploitation|Exploitation]] · [[g-salaire|Salaire]] · [[g-dictature-du-proletariat|Dictature du prolétariat]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-violence-l1-q1
+    sentence: "__La violence est__ « l'___ de toute vieille société grosse d'une société nouvelle » (Le Capital, I, chap. XXIV, 6)."
+    answer: accoucheuse
+    alt: []
+  - id: g-violence-l1-q2
+    sentence: "__Dans le salariat suffit__ « la contrainte ___ des rapports économiques » (Le Capital, I, chap. XXIV, 3)."
+    answer: muette
+    alt: []
+  - id: g-violence-l1-q3
+    sentence: "« Entre des droits ___, c'est la violence qui tranche » (Le Capital, I, chap. VIII, 1)."
+    answer: égaux
+    alt: ["egaux"]
+  - id: g-violence-l1-q4
+    sentence: "__L'État est__ « la violence ___ et organisée de la société » (Le Capital, I, chap. XXIV, 6)."
+    answer: concentrée
+    alt: ["concentree"]
+  - id: g-violence-l1-q5
+    sentence: "__Pourquoi le salariat se passe-t-il du fouet ?__ Parce que la ___ suffit à amener l'ouvrier."
+    answer: faim
+    alt: []
+  - id: g-violence-l1-q6
+    sentence: "__Le mot *Gewalt* signifie violence et aussi__ ___."
+    answer: pouvoir
+    alt: []
+  - id: g-violence-l1-q7
+    sentence: "__En 1872, Marx admet que les ouvriers pourraient réussir par des moyens ___ en Angleterre__."
+    answer: pacifiques
+    alt: []
+  - id: g-violence-l1-q8
+    sentence: "__Pour ___, le colonisé redevient un homme en se dressant contre la violence coloniale__."
+    answer: Frantz Fanon
+    alt: ["Fanon"]

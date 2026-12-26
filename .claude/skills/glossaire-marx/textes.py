@@ -17,6 +17,7 @@ ligne quand l'utilisateur ajoute un volume, les Éditions sociales au rang 0.
 La recherche ignore accents, casse, forme des apostrophes et des espaces, et les coupures
 de mots en fin de ligne. Une citation coupée par [...] se cherche segment par segment.
 """
+import json
 import glob
 import os
 import re
@@ -73,7 +74,17 @@ def corpus():
                 if not os.path.exists(txt):
                     subprocess.run(["pdftotext", "-enc", "UTF-8", pdf, txt], check=True)
                 brut = open(txt, encoding="utf-8").read()
-                out.append((rang, sigle, brut, norm(brut), lettres(brut)))
+                # Les formes réduites coûtent cher (20 Mo de texte) : gardées à côté du texte, avec
+                # la date de celui-ci et du présent script, pour être refaites s'ils changent.
+                clef = f"{os.path.getmtime(txt)} {os.path.getmtime(__file__)}"
+                try:
+                    red = json.load(open(txt[:-4] + ".json", encoding="utf-8"))
+                except (OSError, ValueError):
+                    red = {}
+                if red.get("clef") != clef:
+                    red = dict(clef=clef, norm=norm(brut), lettres=lettres(brut))
+                    json.dump(red, open(txt[:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False)
+                out.append((rang, sigle, brut, red["norm"], red["lettres"]))
     return sorted(out, key=lambda x: x[0])
 
 

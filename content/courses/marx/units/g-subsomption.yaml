@@ -1,8 +1,74 @@
-# Entrée du glossaire de Marx (skill glossaire-marx), créée vide pour recevoir les
-# renvois des entrées déjà écrites ; à rédiger.
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Subsomption ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
 
 id: g-subsomption
-title: Subsomption formelle et réelle
+title: Subsomption (`Subsumtion`)
 icon: book
 color: coral
-lessons: []
+lessons:
+- id: g-subsomption-l1
+  title: Subsomption
+  notes: |-
+    Chez Marx, la {violet}**subsomption**{/violet} est [def]. En logique, subsumer, c'est ranger un cas particulier sous un concept général : {yellow}ce chat sous l'idée de chat{/yellow}. Marx en fait un rapport social. Le travail est rangé {violet}sous{/violet} le capital, donc commandé par lui.
+
+    __**Elle est d'abord**__ {violet}__**formelle**__{/violet} __**: le maître change, le travail non.**__ Un marchand fournit de la laine à des tisserands et achète leur drap ; puis il les réunit sous un toit et les paie. Ils tissent comme avant. Mais le produit n'est plus à eux, et quelqu'un surveille. Comme la manière de travailler ne change pas, on ne peut leur prendre davantage qu'en les faisant travailler plus longtemps : c'est la survaleur absolue.
+
+    __**Elle devient**__ {violet}__**réelle**__{/violet} __**: le capital refait le travail à sa mesure.**__ La journée a des limites. Le capital réorganise donc le travail lui-même, découpe les tâches, installe des machines. La soumission change alors de nature, puisqu'elle passe dans la technique. L'artisan surveillé savait encore faire son drap sans le marchand ; l'ouvrier d'usine ne peut plus rien faire sans l'usine.
+
+    | Trait | Subsomption formelle | Subsomption réelle |
+    | Manière de travailler | inchangée | réorganisée par le capital |
+    | Survaleur | absolue, par la durée | relative, par la productivité |
+    | Domination | celle d'une personne qui surveille | celle, impersonnelle, des machines |
+    | Figure | l'atelier, le travail à domicile | la grande industrie |
+
+    __**Elle n'est jamais**__ {pink}__**totale**__{/pink}__**.**__ Il serait tentant d'y voir une domination sans dehors. Mais si le capital a besoin de contremaîtres, c'est qu'on lui résiste ; et chaque transformation du travail répond aussi à une lutte. La notion décrit donc les formes changeantes d'un conflit, et non sa disparition.
+
+    Les deux formes sont-elles deux étapes ? Marx le suggère, et {sky}Negri{/sky} prolonge la série : le capital se soumettrait aujourd'hui la vie entière, loisirs et relations compris. Tomba et Mezzadra répondent que les formes coexistent. {yellow}Un livreur payé à la course, propriétaire de son vélo, rappelle le tisserand à domicile, avec une application pour contremaître.{/yellow} Le capital ne supprime pas les anciennes formes, il s'en sert.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Le Chapitre VI*, subsomption formelle | Le capital prend le travail comme il est : pour en tirer plus, il ne peut alors qu'allonger la journée. |
+    | *Le Chapitre VI*, subsomption réelle | En refaisant la technique elle-même, le capital rend l'ouvrier incapable de produire sans lui. |
+    | *Le Capital*, I, chap. XI | Il faut des contremaîtres parce que les ouvriers résistent : la soumission du travail n'est jamais acquise. |
+
+    **Voir aussi** : [[g-survaleur|Survaleur]] · [[g-manufacture|Manufacture]] · [[g-machinerie|Machinerie, grande industrie]] · [[g-capital|Capital]] · [[g-exploitation|Exploitation]] · [[g-travail|Travail]] · [[g-classes|Classes, lutte des classes]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-subsomption-l1-q1
+    sentence: "__La subsomption est dite ___ quand le capital prend le travail tel qu'il le trouve__."
+    answer: formelle
+    alt: []
+  - id: g-subsomption-l1-q2
+    sentence: "__La subsomption est dite ___ quand le capital transforme la manière de travailler__."
+    answer: réelle
+    alt: ["reelle"]
+  - id: g-subsomption-l1-q3
+    sentence: "__À la subsomption **formelle** correspond la survaleur ___,__ obtenue en allongeant la journée."
+    answer: absolue
+    alt: []
+  - id: g-subsomption-l1-q4
+    sentence: "__À la subsomption **réelle** correspond la survaleur ___,__ obtenue par la productivité."
+    answer: relative
+    alt: []
+  - id: g-subsomption-l1-q5
+    sentence: "__Pourquoi le capital passe-t-il à la subsomption **réelle** ?__ Parce que la ___ de travail ne peut pas s'allonger sans fin."
+    answer: journée
+    alt: ["journee"]
+  - id: g-subsomption-l1-q6
+    sentence: "__Dans la subsomption **réelle**, la domination devient ___ :__ elle passe dans les machines."
+    answer: impersonnelle
+    alt: []
+  - id: g-subsomption-l1-q7
+    sentence: "__Pourquoi la **subsomption** n'est-elle jamais totale ?__ S'il faut des contremaîtres, c'est que les ouvriers ___."
+    answer: résistent
+    alt: ["resistent"]
+  - id: g-subsomption-l1-q8
+    sentence: "__Pour ___, le capital se soumet aujourd'hui la vie entière__, et non le seul travail."
+    answer: Negri
+    alt: ["Antonio Negri"]

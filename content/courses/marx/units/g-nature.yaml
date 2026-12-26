@@ -1,0 +1,66 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Nature ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-nature
+title: Nature (`Natur`)
+icon: book
+color: coral
+lessons:
+- id: g-nature-l1
+  title: Nature
+  notes: |-
+    Chez Marx, la {violet}**nature**{/violet} est [def]. Elle n'est ni {pink}un décor de l'histoire{/pink}, ni {pink}une réserve sans fond{/pink}. On a longtemps lu en lui un admirateur sans réserve des usines ; les textes disent autre chose.
+
+    __**L'homme en fait**__ {violet}__**partie**__{/violet}__**.**__ La nature entière est {teal}« __son corps non-organique__ »{/teal} (*Manuscrits de 1844*, premier manuscrit) : il doit rester en échange constant avec elle pour ne pas mourir. Dire que la vie de l'homme est liée à la nature, c'est donc dire que la nature est liée à elle-même. Même l'activité la plus haute reste prise en elle, puisque nous ne produisons que parce que nous avons été produits (voir [[g-corps-non-organique|corps non-organique]]).
+
+    __**Il ne la trouve presque jamais**__ {pink}__**vierge**__{/pink}__**.**__ {sky}Feuerbach{/sky} contemple la campagne romaine et n'y voit que des pâturages ; au temps d'Auguste, c'étaient des vignes et des villas. Le cerisier a été planté chez nous par le commerce (*L'Idéologie allemande*, partie I). {amber}Ce que nous appelons nature est souvent de l'histoire que l'on a oubliée.{/amber} Cela ne fait pas d'elle une invention humaine : il y avait une nature avant nous, et nous travaillons toujours une matière donnée.
+
+    __**La richesse vient d'elle**__ {violet}__**autant**__{/violet} __**que du travail.**__ Le programme de Gotha proclamait que le travail est la source de toute richesse. Marx corrige : {teal}« {/teal}Le travail {teal}__n'est pas la source de toute richesse__{/teal}. La nature est tout autant la source des valeurs d'usage{teal} »{/teal} (*Critique du programme de Gotha*, I). Il faut bien distinguer. Seul le travail crée de la valeur, au sens du marché. Mais ce qui nourrit et abrite vient aussi du sol, de l'eau, du soleil. Le capital ne compte que la première, et peut donc ruiner la seconde sans que ses comptes le montrent.
+
+    __**Le capitalisme rompt l'**__{violet}__**échange**__{/violet} __**avec elle.**__ La ville mange ce que la campagne produit, et ne rend pas au sol ce qu'elle en tire. L'agriculture intensive épuise la terre comme l'usine épuise l'ouvrier. L'histoire de cette pensée est celle d'une lecture, le chimiste {sky}Liebig{/sky}, qui a appris à Marx que la fertilité ne se crée pas à volonté. {coral}Une société libre devrait donc régler cet échange avec raison{/coral} (*Le Capital*, III, chap. XLVIII ; voir [[g-metabolisme|métabolisme]]).
+
+    {sky}Foster{/sky} parle de rupture métabolique : le capital tourne plus vite que les cycles de la terre. {sky}Malm{/sky} montre que le charbon l'a emporté sur les moulins à eau, moins chers, parce qu'il permettait de placer les usines là où étaient les ouvriers. Lui et Moore disent donc capitalocène plutôt qu'anthropocène : le responsable n'est pas l'espèce humaine, mais une manière de produire.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Manuscrits de 1844*, premier manuscrit | L'homme vit de la nature comme de son propre corps : la détruire, c'est se détruire. |
+    | *L'Idéologie allemande*, partie I | Le paysage que l'on croit naturel a été façonné : on ne peut pas opposer la nature et l'histoire. |
+    | *Critique du programme de Gotha*, I | Le travail ne crée pas seul la richesse : l'oublier, c'est ne pas voir ce que l'on prend à la terre. |
+
+    **Voir aussi** : [[g-metabolisme|Métabolisme]] · [[g-corps-non-organique|Corps non-organique]] · [[g-naturalisme|Naturalisme]] · [[g-etre-naturel|Être naturel, être objectif]] · [[g-rente|Rente]] · [[g-travail|Travail]] · [[g-besoin|Besoin]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-nature-l1-q1
+    sentence: "__La nature est__ « le corps ___ » de l'homme (Manuscrits de 1844, premier manuscrit)."
+    answer: non-organique
+    alt: ["non organique"]
+  - id: g-nature-l1-q2
+    sentence: "« Le travail n'est pas la source de toute ___. La nature est tout autant la source des valeurs d'usage » (Critique du programme de Gotha, I)."
+    answer: richesse
+    alt: []
+  - id: g-nature-l1-q3
+    sentence: "__Pourquoi le capital peut-il ruiner la nature sans que ses comptes le montrent ?__ Parce que seul le travail crée de la ___."
+    answer: valeur
+    alt: []
+  - id: g-nature-l1-q4
+    sentence: "__Contre **Feuerbach**, Marx rappelle que le ___ a été planté en Europe par le commerce__."
+    answer: cerisier
+    alt: []
+  - id: g-nature-l1-q5
+    sentence: "__Ce que nous appelons nature est souvent__ de l'___ que l'on a oubliée."
+    answer: histoire
+    alt: []
+  - id: g-nature-l1-q6
+    sentence: "__**Foster** appelle rupture ___ le déséquilibre entre le capital et les cycles de la terre__."
+    answer: métabolique
+    alt: ["metabolique"]
+  - id: g-nature-l1-q7
+    sentence: "__**Malm** et **Moore** préfèrent au mot d'anthropocène__ celui de ___."
+    answer: capitalocène
+    alt: ["capitalocene"]

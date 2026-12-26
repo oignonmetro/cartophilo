@@ -1,0 +1,73 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Reproduction ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-reproduction
+title: Reproduction (`Reproduktion`)
+icon: book
+color: coral
+lessons:
+- id: g-reproduction-l1
+  title: Reproduction
+  notes: |-
+    Chez Marx, la {violet}**reproduction**{/violet} est [def]. Le mot ne désigne donc pas seulement {pink}la procréation{/pink}. Une société qui produit doit aussi remplacer ce qu'elle use, sinon elle s'arrête.
+
+    __**Produire, c'est toujours aussi**__ {violet}__**reproduire**__{/violet}__**.**__ Aucune société ne peut cesser de consommer, donc aucune ne peut cesser de produire. À la fin de l'année, il faut de nouveaux outils, de nouvelles semences, et des hommes capables de travailler encore. Toute production, considérée dans sa durée, est donc une reproduction (*Le Capital*, I, chap. XXI).
+
+    __**Ce qui se reproduit est surtout un**__ {violet}__**rapport social**__{/violet}__**.**__ L'ouvrier sort de l'usine avec un salaire, qu'il dépense pour vivre : il doit revenir. Le patron en sort avec un capital : il peut recommencer. Ainsi le capitalisme ne produit pas seulement des marchandises, il produit des ouvriers et des patrons. Même la consommation de l'ouvrier, chez lui, sert le capital, puisqu'elle entretient la force dont celui-ci a besoin. {yellow}C'est comme l'huile que l'on met dans une machine, à ceci près que l'ouvrier se graisse lui-même, et croit le faire pour lui.{/yellow}
+
+    | Reproduction | Ce qui arrive à la survaleur | Effet |
+    | Simple | dépensée tout entière | le système se maintient à la même taille |
+    | Élargie | réinvestie en partie | il grandit : c'est l'[[g-accumulation|accumulation]] |
+
+    La première est une hypothèse, car aucun capitaliste ne s'en contenterait ; elle montre que le rapport se refait même sans croissance.
+
+    __**Elle suppose un**__ {violet}__**équilibre**__{/violet} __**que le marché n'assure pas.**__ Au livre II du *Capital*, Marx partage l'économie en deux secteurs, l'un qui fait les machines, l'autre les biens de consommation. Chacun est le client de l'autre. Leurs achats doivent donc se correspondre exactement. Or personne ne les règle d'avance : l'équilibre n'est atteint qu'au prix de déséquilibres et de [[g-crise|crises]].
+
+    __**Elle passe aussi par ce qui n'est pas**__ {pink}__**économique**__{/pink}__**.**__ Pour que chacun reprenne sa place, il faut des lois, des écoles, des familles. {sky}Althusser{/sky} l'a développé : l'école apprend des métiers, et apprend aussi à obéir. Les féministes ont relevé un point aveugle. Marx écrit que le capitaliste peut se fier {teal}« {/teal}à l'instinct de conservation et à l'instinct sexuel des travailleurs{teal} »{/teal} (*Le Capital*, I, chap. XXI). {coral}C'est oublier que la vie ne s'entretient pas toute seule{/coral} : il a fallu que des femmes cuisinent, soignent et élèvent, sans salaire. {sky}Federici{/sky}, Vogel et Bhattacharya font de ce travail un pilier du capitalisme.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Le Capital*, I, chap. XXI | Le capitalisme ne produit pas que des biens, il refait chaque jour l'ouvrier et le patron. |
+    | *Le Capital*, II, section III | Les secteurs de l'économie dépendent les uns des autres sans que nul les accorde : la crise reste donc possible. |
+
+    **Voir aussi** : [[g-accumulation|Accumulation]] · [[g-force-de-travail|Force de travail]] · [[g-famille|Famille]] · [[g-crise|Crise]] · [[g-ideologie|Idéologie]] · [[g-vie-materielle|Vie matérielle]] · [[g-survie|Survie]] · [[g-etat|État]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-reproduction-l1-q1
+    sentence: "__Toute production, considérée dans sa ___, est une **reproduction**__."
+    answer: durée
+    alt: ["duree"]
+  - id: g-reproduction-l1-q2
+    sentence: "__Le capitalisme ne produit pas seulement des marchandises__ : il reproduit le ___ entre l'ouvrier et le patron."
+    answer: rapport
+    alt: []
+  - id: g-reproduction-l1-q3
+    sentence: "__Même la ___ de l'ouvrier sert le capital__, puisqu'elle entretient sa force de travail."
+    answer: consommation
+    alt: []
+  - id: g-reproduction-l1-q4
+    sentence: "__La reproduction ___ suppose que toute la survaleur est dépensée__."
+    answer: simple
+    alt: []
+  - id: g-reproduction-l1-q5
+    sentence: "__La reproduction ___ réinvestit une part de la survaleur :__ c'est l'accumulation."
+    answer: élargie
+    alt: ["elargie"]
+  - id: g-reproduction-l1-q6
+    sentence: "__Pourquoi la **reproduction** du capital passe-t-elle par des crises ?__ Parce que nul n'___ d'avance les secteurs de l'économie."
+    answer: accorde
+    alt: ["règle", "équilibre"]
+  - id: g-reproduction-l1-q7
+    sentence: "__Pour ___, l'école reproduit les rapports sociaux__, parce qu'elle apprend aussi à obéir."
+    answer: Althusser
+    alt: ["Louis Althusser"]
+  - id: g-reproduction-l1-q8
+    sentence: "__Les féministes reprochent à Marx d'oublier__ le travail ___ des femmes, qui entretient la force de travail."
+    answer: gratuit
+    alt: ["domestique", "non payé"]

@@ -339,6 +339,22 @@ distinction pour telle division ?), je le tranche moi-même, sans poser de
 question avant l'écriture (consigne du 2026-10-31), et je dis mon choix
 dans le compte rendu final.
 
+### Une entrée tirée d'un dictionnaire (depuis le 2026-12-26)
+
+Les entrées ajoutées le 2026-12-26 viennent du *Dictionnaire Marx* que
+l'utilisateur a fourni en PDF. Pour une telle entrée, la source remplace les
+questions à NotebookLM : on reprend de près la progression de l'article, ses
+distinctions et ses citations, on déplie ce qui reste abstrait (un exemple
+concret par étape difficile), et l'on rend les citations de Marx dans leur
+traduction de référence (`textes.py verifie`). Une œuvre absente des PDF se
+cite d'après le dictionnaire. Le dépôt étant public, on ne recopie pas un
+article en bloc. Le journal se remplit en une fois, le plan étant lu dans le
+rappel, à relancer après tout changement d'intitulé d'étape :
+
+```
+python -I .claude/skills/glossaire-marx/notebook.py dico g-x <fichier yaml> "article" ["notion"]
+```
+
 ## 3. Écrire le rappel
 
 **Les retouches de l'utilisateur ne se perdent pas** (2026-10-25 : en

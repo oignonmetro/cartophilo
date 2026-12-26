@@ -1,0 +1,82 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Survaleur ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-survaleur
+title: Survaleur (`Mehrwert`)
+icon: book
+color: coral
+lessons:
+- id: g-survaleur-l1
+  title: Survaleur
+  notes: |-
+    Chez Marx, la {violet}**survaleur**{/violet} est [def]. On traduit aussi le mot par plus-value ; Lefebvre a préféré *survaleur*, pour la distinguer du terme des comptables et la rapprocher du surtravail dont elle vient. Elle répond à une énigme : comment peut-on tirer plus d'argent que l'on n'en met, si tout s'échange à son prix ?
+
+    __**Elle ne peut pas venir de l'**__{pink}__**échange**__{/pink}__**.**__ Le capitaliste achète pour vendre plus cher. On croit d'abord qu'il gagne en majorant ses prix. Mais il est aussi acheteur, et subit comme acheteur la hausse qu'il impose comme vendeur ; si l'un trompe l'autre, l'un perd ce que l'autre gagne, et la valeur totale n'a pas bougé. Donc l'échange déplace la valeur sans en créer. La survaleur doit naître ailleurs, dans la production (*Le Capital*, I, chap. IV, 2).
+
+    __**Elle vient du**__ {violet}__**surtravail**__{/violet}__**.**__ Parmi les marchandises, une seule crée de la valeur quand on l'utilise, la [[g-force-de-travail|force de travail]]. {yellow}Si l'ouvrier reproduit en six heures la valeur de son salaire et qu'il en travaille douze, les six premières sont du travail nécessaire, les six autres du surtravail.{/yellow} Or ces dernières ne lui rapportent rien, puisque son salaire est déjà couvert. {coral}La survaleur est donc du travail non payé, alors même que la force de travail l'a été à son prix.{/coral}
+
+    __**Son**__ {violet}__**taux**__{/violet} __**mesure l'**__{red}__**exploitation**__{/red}__**, mieux que le profit.**__ Le capitaliste compare son gain à tout ce qu'il a dépensé, machines comprises. Marx le compare au seul salaire, parce que les machines ne font que transmettre au produit la valeur qu'elles ont. {yellow}Pour 410 de machines et 90 de salaires, un gain de 90 fait un profit de 18 %, mais un taux de survaleur de 100 % : l'ouvrier travaille autant pour le patron que pour lui.{/yellow} Le premier calcul cache donc ce que le second montre.
+
+    __**On l'augmente de**__ {violet}__**deux manières**__{/violet}__**.**__ Ou bien on allonge la journée, ou bien on raccourcit la part de la journée où l'ouvrier travaille pour lui. La première voie a des limites, parce que le corps s'épuise, que la loi intervient et que les ouvriers résistent. C'est pourquoi le capital prend la seconde : si les biens que l'ouvrier consomme se produisent plus vite, sa force de travail vaut moins.
+
+    | Survaleur | Moyen | Ce qui change |
+    | Absolue | allonger la journée de travail | la durée, non la façon de travailler |
+    | Relative | rendre le travail plus productif, par la coopération, la division des tâches, les machines | l'organisation et la technique du travail |
+    | Supplémentaire | produire plus vite que ses concurrents pendant un temps | l'avance d'une entreprise, tant qu'on ne l'imite pas |
+
+    La dernière explique le mobile de chacun. Aucun patron ne cherche à faire baisser la valeur de la force de travail en général ; il veut devancer ses rivaux. Comme tous l'imitent, l'avance disparaît et le résultat reste : tout le travail est devenu plus productif.
+
+    {sky}Balibar{/sky} et {sky}Renault{/sky} font remarquer que les deux formes se combinent plus qu'elles ne se suivent. Les machines permettent le travail de nuit, et le travail d'aujourd'hui voit revenir l'allongement des journées et des carrières.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Le Capital*, I, chap. IV, 2 | L'échange déplace la valeur sans l'augmenter : la source du gain est donc à chercher dans la production. |
+    | *Le Capital*, I, chap. V, 2 | Une journée plus longue que le temps payé suffit à expliquer le gain, sans supposer ni vol ni prix faussé. |
+    | *Le Capital*, I, chap. VII, 1 | Le profit dilue le gain dans tout le capital ; rapporté au salaire seul, il dit le degré d'exploitation. |
+    | *Le Capital*, I, chap. X | Quand la journée ne peut plus s'allonger, on réduit la part où l'ouvrier travaille pour lui. |
+
+    **Voir aussi** : [[g-exploitation|Exploitation]] · [[g-force-de-travail|Force de travail]] · [[g-profit|Profit]] · [[g-capital|Capital]] · [[g-salaire|Salaire]] · [[g-machinerie|Machinerie, grande industrie]] · [[g-cooperation|Coopération]] · [[g-marchandise-valeur|Marchandise, valeur]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-survaleur-l1-q1
+    sentence: "__La **survaleur** ne vient pas de l'échange__, qui déplace la valeur sans en ___."
+    answer: créer
+    alt: ["creer"]
+  - id: g-survaleur-l1-q2
+    sentence: "__La **survaleur** vient du ___ :__ le temps travaillé au-delà de ce qui reproduit le salaire."
+    answer: surtravail
+    alt: []
+  - id: g-survaleur-l1-q3
+    sentence: "__Le temps où l'ouvrier reproduit la valeur de son salaire s'appelle__ le travail ___."
+    answer: nécessaire
+    alt: ["necessaire"]
+  - id: g-survaleur-l1-q4
+    sentence: "__Le **taux de survaleur** rapporte la survaleur__ au seul ___, et non à tout le capital."
+    answer: salaire
+    alt: ["capital variable"]
+  - id: g-survaleur-l1-q5
+    sentence: "__Pourquoi laisser les machines hors du **taux de survaleur** ?__ Parce qu'elles ne font que ___ leur valeur au produit."
+    answer: transmettre
+    alt: ["transférer"]
+  - id: g-survaleur-l1-q6
+    sentence: "__Allonger la journée produit de la survaleur__ ___."
+    answer: absolue
+    alt: []
+  - id: g-survaleur-l1-q7
+    sentence: "__Rendre le travail plus productif produit de la survaleur__ ___."
+    answer: relative
+    alt: []
+  - id: g-survaleur-l1-q8
+    sentence: "__Pourquoi la **survaleur relative** suppose-t-elle que les biens courants coûtent moins ?__ Parce que la ___ vaut alors moins."
+    answer: force de travail
+    alt: []
+  - id: g-survaleur-l1-q9
+    sentence: "__La **survaleur supplémentaire** ne dure qu'un temps__, parce que les concurrents finissent par ___."
+    answer: imiter
+    alt: ["copier"]

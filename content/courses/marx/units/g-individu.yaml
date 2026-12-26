@@ -1,0 +1,70 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Individu ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-individu
+title: Individu (`Individuum`)
+icon: book
+color: coral
+lessons:
+- id: g-individu-l1
+  title: Individu
+  notes: |-
+    Chez Marx, l'{violet}**individu**{/violet} est [def]. On le présente souvent comme {pink}un penseur du collectif, prêt à sacrifier les personnes{/pink}. Le *Manifeste* place pourtant le libre développement de chacun avant celui de tous.
+
+    __**Ni la**__ {pink}__**société sans les individus**__{/pink}__**, ni les**__ {pink}__**individus sans la société**__{/pink}__**.**__ {sky}Hegel{/sky} et {sky}Feuerbach{/sky} parlent de l'Esprit ou de l'Homme et oublient les {teal}« __individus réels, leur action et leurs conditions d'existence matérielles__ »{/teal} (*L'Idéologie allemande*, partie I). {sky}Stirner{/sky} et les économistes font l'erreur inverse, et partent d'un individu tout seul (voir [[g-robinsonnade|robinsonnade]]). Pour Marx, la société n'est pas une chose au-dessus des individus, puisqu'elle n'existe que par ce qu'ils font ; mais ils n'existent eux-mêmes que dans des rapports. {yellow}Nul n'est patron, élève ou frère tout seul.{/yellow} {coral}Ce sont donc les relations qui sont premières.{/coral}
+
+    __**Se sentir indépendant est un**__ {violet}__**produit de l'histoire**__{/violet}__**.**__ Plus on remonte dans le temps, plus l'individu apparaît lié à une famille, à une tribu. L'individu qui se croit seul face à la société n'apparaît qu'au XVIIIᵉ siècle. Or c'est aussi l'époque où les hommes dépendent le plus les uns des autres, par le marché. Le paradoxe s'explique : l'homme de la tribu dépend de personnes qu'il connaît, le bourgeois dépend de tous par l'intermédiaire des choses. {amber}Comme il ne voit personne au-dessus de lui, il se croit libre{/amber}, alors que la société s'impose à lui comme une nécessité extérieure (*Grundrisse*, introduction).
+
+    __**La société bourgeoise le**__ {red}__**divise**__{/red}__**.**__ Le serf était serf en tout. L'ouvrier, lui, peut distinguer ce qu'il est de ce qu'il fait pour vivre. {teal}« {/teal}La différence entre {teal}__l'individu personnel et l'individu contingent__{/teal} n'est pas une distinction du concept, mais un fait historique{teal} »{/teal} (*L'Idéologie allemande*, partie I). C'est un progrès, parce que nul n'est plus sa condition par naissance ; c'est aussi une déchirure, parce que sa propre vie de travail lui paraît un hasard qu'il subit. De même, au marché il est une personne libre, à l'atelier il est une fonction. *Le Capital* ne traite donc les individus que comme des personnifications de rapports économiques, non par mépris, mais parce que c'est ainsi que le capital les traite.
+
+    __**L'individu**__ {violet}__**complet**__{/violet} __**est encore à venir.**__ À l'individu partiel, simple support d'une fonction, doit succéder {teal}« __l'individu totalement développé__{/teal} pour qui diverses fonctions sociales sont autant de modes d'activité qui prennent le relais les uns des autres{teal} »{/teal} (*Le Capital*, I, chap. XIII, 9). Marx reproche donc au capitalisme non d'avoir trop cultivé l'individu, mais de ne pas l'avoir fait assez : il l'a libéré des anciens liens pour l'enfermer dans une tâche (voir [[g-homme-total|homme total]]).
+
+    {sky}Elster{/sky} explique les faits sociaux par les effets non voulus des actions individuelles. {sky}Althusser{/sky} tient l'individu pour un effet de la structure. {sky}Balibar{/sky} refuse ce choix et parle de transindividuel, parce que l'individu et la relation se forment ensemble.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Grundrisse*, introduction | L'individu isolé n'est pas au début de l'histoire : il en est un résultat, au moment où chacun dépend le plus des autres. |
+    | *L'Idéologie allemande*, partie I | Distinguer sa personne de sa condition n'a pas toujours été possible : c'est un fait d'histoire et non de nature. |
+    | *Le Capital*, I, chap. XIII, 9 | Le but n'est pas de fondre l'individu dans le collectif, mais de développer en lui toutes ses capacités. |
+
+    **Voir aussi** : [[g-homme-total|Homme total]] · [[g-robinsonnade|Robinsonnade]] · [[g-etre-generique|Être générique]] · [[g-vie-accomplie|Vie accomplie]] · [[g-division-du-travail|Division du travail]] · [[g-liberte|Liberté]] · [[g-communaute|Communauté]] · [[g-communisme|Communisme]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-individu-l1-q1
+    sentence: "__Pour Marx, ni la société ni l'individu ne sont premiers__ : ce sont les ___."
+    answer: relations
+    alt: ["rapports", "rapports sociaux"]
+  - id: g-individu-l1-q2
+    sentence: "__Hegel et Feuerbach oublient, derrière l'Esprit ou l'Homme__, les « individus ___, leur action et leurs conditions d'existence matérielles » (L'Idéologie allemande, I)."
+    answer: réels
+    alt: ["reels"]
+  - id: g-individu-l1-q3
+    sentence: "__L'individu qui se croit isolé n'apparaît qu'au__ ___ siècle."
+    answer: XVIIIᵉ
+    alt: ["XVIIIe", "18e", "dix-huitième"]
+  - id: g-individu-l1-q4
+    sentence: "__Pourquoi le bourgeois se croit-il indépendant ?__ Parce qu'il dépend des autres par l'intermédiaire des ___."
+    answer: choses
+    alt: []
+  - id: g-individu-l1-q5
+    sentence: "« La différence entre l'individu personnel et l'individu ___ n'est pas une distinction du concept, mais un fait historique » (L'Idéologie allemande, I)."
+    answer: contingent
+    alt: []
+  - id: g-individu-l1-q6
+    sentence: "__Pourquoi *Le Capital* ne voit-il dans les individus que des ___ de rapports économiques ?__ Parce que c'est ainsi que le capital les traite."
+    answer: personnifications
+    alt: []
+  - id: g-individu-l1-q7
+    sentence: "__À l'individu partiel doit succéder__ l'individu ___ développé (Le Capital, I, chap. XIII, 9)."
+    answer: totalement
+    alt: []
+  - id: g-individu-l1-q8
+    sentence: "__Pour ___, l'individu et la relation se forment ensemble__ : Marx pense le transindividuel."
+    answer: Balibar
+    alt: ["Étienne Balibar"]

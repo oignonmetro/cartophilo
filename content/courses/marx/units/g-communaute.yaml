@@ -1,8 +1,74 @@
-# Entrée du glossaire de Marx (skill glossaire-marx), créée vide pour recevoir les
-# renvois des entrées déjà écrites ; à rédiger.
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Individu, État, Politique, Langage ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
 
 id: g-communaute
-title: Communauté (`Gemeinwesen`)
+title: Communauté (`Gemeinwesen, Gemeinschaft`)
 icon: book
 color: coral
-lessons: []
+lessons:
+- id: g-communaute-l1
+  title: Communauté
+  notes: |-
+    Chez Marx, la {violet}**communauté**{/violet} est [def]. *Gemeinwesen* veut dire à la fois {teal}« {/teal}être commun{teal} »{/teal} et {teal}« {/teal}chose publique{teal} »{/teal}. Il ne s'agit pas de {pink}se fondre dans un groupe{/pink}, et tout tient à savoir de quelle communauté on parle.
+
+    __**L'homme n'est jamais**__ {pink}__**seul**__{/pink} __**d'abord.**__ Il parle une langue que d'autres ont faite et vit de travaux dont il ignore les auteurs. Même le savant dans son cabinet agit en homme social, puisque ses outils et ses mots lui viennent d'autrui. {teal}« {/teal}Il faut surtout éviter de fixer de nouveau {teal}__la “société” comme une abstraction en face de l'individu__ »{/teal} (*Manuscrits de 1844*, troisième manuscrit). La communauté n'est donc pas à inventer ; elle est à reconnaître et à organiser.
+
+    __**Il y a de**__ {red}__**fausses**__{/red} __**communautés.**__
+
+    | Communauté | Ce qui unit | Ce qui manque |
+    | La tribu, la commune ancienne | la naissance, la terre | l'indépendance de chacun |
+    | L'État | la loi, égale pour tous | la vie réelle, qui reste divisée |
+    | L'argent | les choses échangées | un lien voulu entre les personnes |
+    | La classe dominante | un intérêt commun contre une autre | la liberté de tous |
+
+    L'État est l'exemple qui frappe le plus Marx. Les hommes y vivent leur unité dans un ciel, pendant qu'ils se combattent sur la terre (voir [[g-politique|politique]]). C'est une communauté illusoire, parce que la division des intérêts lui survit et la rend nécessaire.
+
+    __**La vraie**__ {violet}__**libère**__{/violet} __**l'individu.**__ {teal}« {/teal}C'est seulement dans la communauté que {teal}__la liberté personnelle est donc possible__ »{/teal} (*L'Idéologie allemande*, partie I). La raison en est que l'on ne développe ses capacités qu'avec d'autres, et grâce à ce qu'ils font. {yellow}Il faut un orchestre pour jouer une symphonie, et des lecteurs pour écrire.{/yellow} {coral}La communauté n'est donc pas le prix à payer pour être en sécurité, mais le milieu où l'on devient soi.{/coral}
+
+    __**Elle suppose que l'on ne dépende plus de ses propres**__ {red}__**œuvres**__{/red}__**.**__ Dans les communautés passées, on entrait comme membre d'une classe, non comme personne. Les conditions de la vie échappaient à tous. Une communauté réelle met ces conditions sous le contrôle de ceux qui y vivent. Elle est l'œuvre d'individus déjà développés, et non un retour à la tribu : l'histoire a dû d'abord arracher l'homme à ses premiers liens.
+
+    Négliger ce point fait confondre Marx avec les nostalgiques du village. En 1881, il s'intéresse à la commune rurale russe ; mais il la voit reprise avec les acquis de l'industrie, et non conservée comme elle est.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Manuscrits de 1844*, troisième manuscrit | L'individu est lui-même un être social : on ne doit pas placer la société en face de lui comme une chose. |
+    | *Sur la question juive*, I | Unis dans l'État, séparés dans la vie : la communauté politique est un ciel qui laisse la terre comme elle est. |
+    | *L'Idéologie allemande*, partie I | On ne se développe qu'avec d'autres : la communauté réelle est la condition de la liberté et non sa limite. |
+
+    **Voir aussi** : [[g-individu|Individu]] · [[g-etat|État]] · [[g-communisme|Communisme]] · [[g-politique|Politique]] · [[g-langage|Langage]] · [[g-etre-generique|Être générique]] · [[g-liberte|Liberté]] · [[g-argent|Argent]] · [[g-vie-generique|Vie générique]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-communaute-l1-q1
+    sentence: "« C'est seulement dans la ___ que la liberté personnelle est donc possible » (L'Idéologie allemande, I)."
+    answer: communauté
+    alt: ["communaute"]
+  - id: g-communaute-l1-q2
+    sentence: "__Il ne faut pas fixer la société__ « comme une ___ en face de l'individu » (Manuscrits de 1844, troisième manuscrit)."
+    answer: abstraction
+    alt: []
+  - id: g-communaute-l1-q3
+    sentence: "__L'État est une communauté ___, parce que la vie réelle reste divisée__."
+    answer: illusoire
+    alt: []
+  - id: g-communaute-l1-q4
+    sentence: "__Pourquoi la communauté est-elle la condition de la liberté ?__ Parce qu'on ne développe ses ___ qu'avec d'autres."
+    answer: capacités
+    alt: ["capacites"]
+  - id: g-communaute-l1-q5
+    sentence: "__Dans les communautés passées, on entrait comme membre d'une ___, non comme personne__."
+    answer: classe
+    alt: []
+  - id: g-communaute-l1-q6
+    sentence: "__*Gemeinwesen* signifie à la fois être commun et__ ___."
+    answer: chose publique
+    alt: []
+  - id: g-communaute-l1-q7
+    sentence: "__À la tribu, qui unit par la naissance, il manque__ l'___ de chacun."
+    answer: indépendance
+    alt: ["independance"]

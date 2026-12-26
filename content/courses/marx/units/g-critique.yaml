@@ -1,0 +1,77 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Critique ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-critique
+title: Critique (`Kritik`)
+icon: book
+color: coral
+lessons:
+- id: g-critique-l1
+  title: Critique
+  notes: |-
+    Chez Marx, la {violet}**critique**{/violet} est [def]. Presque tous ses titres portent le mot. Elle n'est pas {pink}une condamnation au nom d'un idéal{/pink} que l'on tiendrait en réserve.
+
+    __**Nul ne peut juger son temps du**__ {pink}__**dehors**__{/pink}__**.**__ Nos idées du juste et de l'injuste viennent de la société que nous jugeons. Celui qui oppose au capitalisme une justice éternelle emprunte sans le savoir celle du marché, l'échange égal. {amber}Il faut donc trouver dans la société elle-même de quoi la mettre en cause.{/amber} Marx l'annonce à Ruge en septembre 1843 : ne pas se présenter au monde avec un principe tout fait, mais développer pour lui des principes à partir des siens.
+
+    __**Elle a trois**__ {violet}__**appuis**__{/violet}__**.**__
+
+    | Appui | Ce qu'on fait | Exemple |
+    | Les luttes | leur donner une théorie, montrer jusqu'où elles vont | les grèves pour la journée de travail |
+    | Les contradictions | comparer ce que la société est, ce qu'elle pourrait être, ce qu'elle paraît | la machine qui pourrait libérer et qui enchaîne |
+    | La souffrance | la montrer, avec ses causes | les enquêtes des inspecteurs de fabrique |
+
+    Le deuxième explique pourquoi *Le Capital* ne crie pas au vol. L'ouvrier est payé au prix du marché : rien n'est violé. C'est donc la règle elle-même, et non la fraude, qu'il faut mettre en cause.
+
+    __**Elle ne remplace pas l'**__{violet}__**action**__{/violet}__**.**__ {teal}« {/teal}L'arme de la critique ne peut remplacer {teal}__la critique des armes__ »{/teal} (*Introduction à la critique du droit hégélien*). On ne détruit pas un ordre avec un livre. Pourtant, {teal}« {/teal}la théorie aussi devient {teal}__une puissance matérielle__{/teal} dès qu'elle s'empare des masses{teal} »{/teal} (*ibid*.). Elle y parvient quand elle dit aux gens ce qu'ils vivent. {coral}Critiquer, c'est donc aider une société à prendre conscience du combat qu'elle mène déjà.{/coral}
+
+    __**Elle change d'**__{violet}__**objet**__{/violet}__**, non de but.**__ La religion d'abord, puis la politique, puis l'économie. L'ordre a sa raison. L'illusion du ciel renvoie à un monde malheureux ; ce monde est gouverné par un État ; et l'État s'explique par la manière de produire. Chaque critique conduit à la suivante (voir [[g-critique-economie-politique|critique de l'économie politique]]).
+
+    L'école de Francfort a repris le mot. {sky}Horkheimer{/sky} oppose à la théorie traditionnelle, qui se croit neutre, une théorie critique, qui sait d'où elle parle. {sky}Habermas{/sky} puis {sky}Honneth{/sky} cherchent ses normes dans le langage et dans le besoin d'être reconnu ; mais ils ne demandent plus la fin du capitalisme.
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Lettre à Ruge*, septembre 1843 | La critique ne vient pas du dehors avec un idéal : elle rend une société consciente de ses propres luttes. |
+    | *Introduction à la critique du droit hégélien* | Une idée ne renverse rien seule, mais elle devient une force quand ceux qu'elle concerne la reprennent. |
+    | *Le Capital*, I, chap. V, 2 | Le capital exploite sans tricher : c'est la règle de l'échange qu'il faut critiquer, non un abus. |
+
+    **Voir aussi** : [[g-critique-economie-politique|Critique de l'économie politique]] · [[g-morale|Morale]] · [[g-ideologie|Idéologie]] · [[g-philosophie|Philosophie]] · [[g-utopie|Utopie]] · [[g-religion|Religion]] · [[g-pratique|Pratique]] · [[g-alienation|Aliénation]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-critique-l1-q1
+    sentence: "__La **critique** juge une société de l'___,__ et non au nom d'un idéal éternel."
+    answer: intérieur
+    alt: ["interieur"]
+  - id: g-critique-l1-q2
+    sentence: "__Pourquoi ne peut-on pas opposer au capitalisme une justice éternelle ?__ Parce que nos idées du juste viennent de la ___ que l'on juge."
+    answer: société
+    alt: ["societe"]
+  - id: g-critique-l1-q3
+    sentence: "« L'arme de la critique ne peut remplacer la critique des ___ » (Introduction de 1844)."
+    answer: armes
+    alt: []
+  - id: g-critique-l1-q4
+    sentence: "« La théorie aussi devient une puissance ___ dès qu'elle s'empare des masses » (Introduction de 1844)."
+    answer: matérielle
+    alt: ["materielle"]
+  - id: g-critique-l1-q5
+    sentence: "__La **critique** s'appuie sur les luttes, sur les ___ et sur la souffrance__."
+    answer: contradictions
+    alt: []
+  - id: g-critique-l1-q6
+    sentence: "__Pourquoi *Le Capital* ne dénonce-t-il pas un vol ?__ Parce que l'exploitation respecte la règle de l'___."
+    answer: échange
+    alt: ["echange"]
+  - id: g-critique-l1-q7
+    sentence: "__L'ordre des critiques chez Marx__ : la religion, puis la politique, puis l'___."
+    answer: économie
+    alt: ["économie politique", "economie"]
+  - id: g-critique-l1-q8
+    sentence: "__**Horkheimer** oppose la théorie critique à la théorie__ ___."
+    answer: traditionnelle
+    alt: []

@@ -1,0 +1,78 @@
+# Entrée du glossaire de Marx (skill glossaire-marx), tirée du Dictionnaire Marx
+# (article « Crise ») fourni par l'utilisateur, 2026-12-26 ; citations reprises sur les
+# traductions de référence quand on en a le PDF (textes.py).
+
+id: g-crise
+title: Crise (`Krise`)
+icon: book
+color: coral
+lessons:
+- id: g-crise-l1
+  title: Crise
+  notes: |-
+    Chez Marx, la {violet}**crise**{/violet} est [def]. Les famines d'autrefois venaient {pink}du dehors{/pink}, d'une sécheresse ou d'une guerre, et l'on manquait de blé. Les crises modernes ont une cause interne, et l'on y manque de tout au milieu de l'abondance.
+
+    __**On y est pauvre parce qu'on a**__ {violet}__**trop produit**__{/violet}__**.**__ La crise fait éclater {teal}« {/teal}une épidémie sociale qui, à toute autre époque, eût semblé une absurdité, {teal}__l'épidémie de la surproduction__ »{/teal} (*Manifeste du Parti communiste*, I). Trop, par rapport à quoi ? Pas aux besoins, puisque des gens ont faim. Trop pour vendre avec profit. {coral}Le capitalisme ne produit pas pour satisfaire les besoins, il n'arrête donc pas quand ils sont satisfaits, et s'arrête quand ils ne le sont pas.{/coral}
+
+    __**Ses**__ {violet}__**causes**__{/violet} __**tiennent au système.**__
+
+    | Cause | Mécanisme |
+    | Le désordre de la production | chacun décide seul, et apprend au marché qu'il a trop produit |
+    | La vente et l'achat séparés | l'argent permet de vendre sans racheter, donc la chaîne peut se rompre |
+    | Les bas salaires | les ouvriers produisent plus qu'ils ne peuvent acheter |
+    | La baisse du taux de profit | les machines remplacent le travail, seule source de survaleur ; on cesse d'investir |
+
+    Ces causes ont une racine commune : les forces de produire grandissent sans limite, alors que le profit fixe à leur usage une limite étroite. {teal}« {/teal}Les rapports bourgeois sont devenus {teal}__trop étroits pour contenir les richesses qu'ils créent__ »{/teal} (*ibid*.).
+
+    __**Elle revient par**__ {violet}__**cycles**__{/violet}__**, et remet le système en marche.**__ Prospérité, fièvre, encombrement, arrêt, reprise : la production répète son mouvement comme un astre lancé sur son orbite (*Le Capital*, I, chap. XXIII, 3). La crise ruine des entreprises et détruit des machines ; ce qui survit retrouve donc du profit. Aussi les crises sont-elles des {teal}« __solutions violentes et momentanées des contradictions existantes__ »{/teal} (*Le Capital*, III, chap. XV). Elles guérissent le capitalisme en le blessant, et préparent des crises plus graves.
+
+    __**Conduit-elle à la**__ {violet}__**révolution**__{/violet} __**?**__ Marx l'a espéré en 1850 : une nouvelle révolution ne serait possible qu'à la suite d'une nouvelle crise, l'une étant aussi certaine que l'autre. Mais la crise de 1857 n'a rien renversé. Il faut donc distinguer : la crise montre que le système est fragile, elle ne fait pas agir à elle seule.
+
+    Les marxistes restent partagés. Grossmann et Kurz pensent que le capitalisme rencontre une limite absolue. {sky}Harvey{/sky} le voit déplacer ses crises, en investissant dans de nouvelles villes et de nouveaux pays. Celle de 2008 a relancé la discussion : la finance en est-elle la cause, ou révèle-t-elle un profit déjà malade ?
+
+    __**Passages clefs.**__
+
+    | Passage | Ce qu'il établit |
+    | *Manifeste du Parti communiste*, I | On manque de tout parce qu'on a trop produit : la crise vient du système lui-même et non de la nature. |
+    | *Le Capital*, I, chap. XXIII, 3 | La production passe par la fièvre et l'arrêt comme un astre suit son orbite : la crise n'est pas un accident. |
+    | *Le Capital*, III, chap. XV | En détruisant du capital, la crise rétablit le profit : elle prolonge le système en même temps qu'elle l'accuse. |
+
+    **Voir aussi** : [[g-profit|Profit]] · [[g-reproduction|Reproduction]] · [[g-argent|Argent]] · [[g-revolution|Révolution]] · [[g-processus-loi-tendance|Processus, loi, tendance]] · [[g-accumulation|Accumulation]]
+  tables:
+  - table: passage-ce-qu-il-etablit
+    exercises:
+    - {kind: bank, column: Ce qu'il établit}
+    - {kind: cell, column: Passage}
+  points:
+  - id: g-crise-l1-q1
+    sentence: "__Les **crises** du capitalisme sont des crises de__ ___, et non de pénurie."
+    answer: surproduction
+    alt: []
+  - id: g-crise-l1-q2
+    sentence: "__Trop produire veut dire ici__ : plus qu'on ne peut vendre avec ___."
+    answer: profit
+    alt: []
+  - id: g-crise-l1-q3
+    sentence: "__Pourquoi l'argent rend-il la **crise** possible ?__ Parce qu'il permet de vendre sans ___."
+    answer: racheter
+    alt: ["acheter"]
+  - id: g-crise-l1-q4
+    sentence: "« Les rapports bourgeois sont devenus trop ___ pour contenir les richesses qu'ils créent » (Manifeste, I)."
+    answer: étroits
+    alt: ["etroits"]
+  - id: g-crise-l1-q5
+    sentence: "__Les **crises** reviennent par cycles__, comme un ___ répète son mouvement."
+    answer: astre
+    alt: ["corps céleste"]
+  - id: g-crise-l1-q6
+    sentence: "__Les crises sont des__ « ___ violentes et momentanées des contradictions existantes » (Le Capital, III, chap. XV)."
+    answer: solutions
+    alt: []
+  - id: g-crise-l1-q7
+    sentence: "__Comment la **crise** rétablit-elle le profit ?__ En ___ une partie du capital."
+    answer: détruisant
+    alt: ["detruisant"]
+  - id: g-crise-l1-q8
+    sentence: "__Pour ___, le capitalisme déplace ses crises en investissant dans de nouveaux espaces__."
+    answer: David Harvey
+    alt: ["Harvey"]
