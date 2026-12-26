@@ -1,0 +1,572 @@
+# Cours tiré de l'article « Hegel's Social and Political Philosophy » de Thom Brooks, Stanford
+# Encyclopedia of Philosophy (révision du 31 mars 2025), en entier, et de la section 3.3 de
+# « Georg Wilhelm Friedrich Hegel » de Paul Redding (révision du 19 septembre 2025).
+#
+# Citations des Principes de la philosophie du droit : traduction de Gilles Marmasse (Hegel, une
+# philosophie de la réconciliation), et celle de Jean-François Kervégan pour les §§ 257 à 313,
+# que cite Marx. Critique de 1843 : traduction de Jean-François Kervégan (GEME).
+# Vocabulaire de Kervégan : « effectif », « société civile bourgeoise », « disposition d'esprit ».
+#
+# Paraphrasés avec leur référence, faute de texte français : la peine (§§ 99-101), le vide du
+# devoir (§ 135), le système des besoins (§§ 189-199), la populace (§§ 244-245), la corporation
+# (§§ 250-256), la guerre (§ 324). À citer quand la traduction sera fournie.
+# Ajouté, absent des articles : la critique de Marx.
+
+id: "sep-hegel4"
+title: "Les Principes de la philosophie du droit"
+subtitle: "La liberté réalisée, la propriété, la peine, la moralité, la famille, la société civile, l'État"
+icon: "landmark"
+color: "green"
+group: "Hegel : la dialectique, l'esprit, l'État"
+lessons:
+- id: "sep-hegel4-l1"
+  title: "Le droit est la liberté réalisée"
+  notes: |-
+    **On voit souvent dans le droit une limite à la liberté. Hegel soutient l'inverse dans les** ***Principes de la philosophie du droit*** **(1820) :** {coral}**le droit est la liberté devenue réelle**{/coral}**.**
+
+    **Il faut donc savoir ce qu'est une volonté libre.** Hegel y distingue trois moments (§§5-7) :
+    - **Je peux {pink}me détacher de tout{/pink}**, dire non à chaque désir. C'est la liberté vide, celle du fanatique qui détruit.
+    - **Je peux {pink}choisir ceci ou cela{/pink}.** C'est le {violet}libre arbitre{/violet}. Mais ce que je choisis m'est donné par mes penchants : {amber}je n'ai pas choisi l'objet de mon choix{/amber}.
+    - **Je peux {green}me reconnaître dans ce que je veux{/green}.** Alors seulement je suis {coral}chez moi dans mon choix{/coral}.
+
+    {yellow}Celui qui élève un enfant est lié par mille devoirs. S'il veut cette vie, il n'y est pas moins libre.{/yellow}
+
+    **D'où l'idée d'{violet}effectivité{/violet}.** La Préface dit : {teal}« Ce qui est rationnel est effectif, et ce qui est effectif est rationnel »{/teal}. On y a lu un éloge de l'ordre établi. {sky}Popper{/sky} en a fait la preuve que Hegel servait la Prusse. C'est confondre deux mots :
+
+    | | Ce que c'est | Exemple |
+    | Ce qui existe | tout ce qu'on rencontre | un État corrompu |
+    | Ce qui est effectif | ce qui réalise son concept | un État où l'on est libre |
+
+    **La phrase dit donc deux choses.** Un idéal qui ne peut pas se réaliser {pink}n'est pas rationnel{/pink}. Et {coral}tout ce qui existe n'est pas justifié{/coral}. {green}On peut juger un État au nom de son concept.{/green}
+
+    **Le livre suit la liberté dans trois sphères :**
+
+    | Sphère | Le sujet y est | La liberté y est |
+    | Droit abstrait | une personne | dans une chose possédée |
+    | Moralité | un sujet moral | dans la conscience |
+    | Vie éthique | un membre | dans des institutions |
+
+    {coral}Chacune corrige ce qui manque à la précédente.{/coral}
+
+    ? Effectif (*wirklich*) : se dit non de tout ce qui existe, mais de ce qui, dans l'existence, réalise ce que son concept exige.
+  points:
+  - id: "sep-hegel4-l1-p1"
+    sentence: "Pour Hegel, le droit n'est pas une limite à la liberté : il est la liberté devenue ___."
+    answer: "réelle"
+    alt: ["effective"]
+  - id: "sep-hegel4-l1-p2"
+    sentence: "Pouvoir choisir ceci ou cela, parmi des objets que **nos penchants nous donnent**, c'est le ___."
+    answer: "libre arbitre"
+    alt: []
+  - id: "sep-hegel4-l1-p3"
+    sentence: "La volonté n'est pleinement libre que si elle se ___ dans ce qu'elle veut."
+    answer: "reconnaît"
+    alt: []
+  - id: "sep-hegel4-l1-p4"
+    sentence: "La formule de la **Préface** : « Ce qui est rationnel est ___ »"
+    answer: "effectif"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, Préface."
+  - id: "sep-hegel4-l1-p5"
+    sentence: "Ce qui, dans l'existence, **réalise son concept** est dit par Hegel ___."
+    answer: "effectif"
+    alt: []
+  - id: "sep-hegel4-l1-p6"
+    sentence: "Celui qui a lu dans la formule de la Préface un éloge de l'État prussien est ___."
+    answer: "Popper"
+    alt: ["Karl Popper"]
+  - id: "sep-hegel4-l1-p7"
+    sentence: "La première sphère du droit, où l'homme est une **personne** qui possède, est le droit ___."
+    answer: "abstrait"
+    alt: []
+  - id: "sep-hegel4-l1-p8"
+    sentence: "La deuxième sphère du droit, où la liberté est dans la **conscience**, est la ___."
+    answer: "moralité"
+    alt: []
+  - id: "sep-hegel4-l1-p9"
+    sentence: "La troisième sphère du droit, où la liberté est dans des **institutions**, est la ___."
+    answer: "vie éthique"
+    alt: []
+  - id: "sep-hegel4-l1-p10"
+    sentence: "Les *Principes de la philosophie du droit* ont paru en ___."
+    answer: "1820"
+    alt: []
+- id: "sep-hegel4-l2"
+  title: "La propriété et le contrat"
+  notes: |-
+    **La liberté doit prendre corps. Elle commence par le plus simple :** {coral}**je mets ma volonté dans une chose, et elle devient mienne**{/coral}**.**
+
+    **Pourquoi la {violet}propriété{/violet} est-elle si importante ?** D'ordinaire, on la justifie {pink}par le besoin{/pink} : il faut manger, se loger. Hegel donne une autre raison. Une volonté qui reste en moi, {amber}personne ne la voit{/amber}. {yellow}En clôturant un champ, en marquant un outil, je la rends visible.{/yellow} La propriété est ainsi le {teal}« premier être-là »{/teal} de la liberté, c'est-à-dire {green}sa première existence{/green}, et à ce titre {teal}« une fin essentielle pour soi »{/teal} (*Principes de la philosophie du droit*, §45, remarque).
+
+    **Il en suit une limite.** Une chose peut m'appartenir, car {pink}elle n'a pas de volonté{/pink}. {green}Un homme en a une.{/green} {coral}L'esclavage est donc une injustice absolue{/coral} : il traite comme une chose ce qui est une personne. Pour la même raison, je ne peux pas vendre ma liberté.
+
+    **Mais ma volonté ne suffit pas.** Je dis « ceci est à moi ». Si nul ne l'admet, ce n'est qu'une prétention. {coral}Il n'y a de propriété que reconnue.{/coral} C'est ce que montre le {violet}contrat{/violet} : en échangeant, {amber}chacun tient l'autre pour propriétaire{/amber}. Une volonté commune apparaît.
+
+    **Faut-il que tous possèdent autant ?** Hegel répond que non. Que chacun soit propriétaire relève du {green}droit{/green} ; {pink}combien il possède{/pink} dépend de son travail, de ses talents, du hasard (§49). {coral}Marx verra là toute la faiblesse du droit abstrait :{/coral} il déclare égaux, comme personnes, celui qui a une usine et celui qui n'a que ses bras.
+
+    **Enfin, le contrat reste fragile.** Il unit deux volontés {amber}particulières{/amber}, qui se sont accordées aujourd'hui et peuvent se dédire demain. Rien, en lui, n'empêche l'injustice. C'est par elle qu'il faut continuer.
+
+    ! Hegel ne fonde pas l'État sur un contrat. {pink}Un contrat dépend de notre bon vouloir{/pink} ; {green}on naît dans un État, et l'on n'en sort pas à volonté{/green}.
+  points:
+  - id: "sep-hegel4-l2-p1"
+    sentence: "Être propriétaire, c'est mettre sa ___ dans une chose."
+    answer: "volonté"
+    alt: []
+  - id: "sep-hegel4-l2-p2"
+    sentence: "La propriété est, pour la liberté, son « ___ », c'est-à-dire sa première existence."
+    answer: "premier être-là"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, §45, remarque."
+  - id: "sep-hegel4-l2-p3"
+    sentence: "Hegel justifie la propriété non par le ___, mais par la liberté qu'elle rend visible."
+    answer: "besoin"
+    alt: []
+  - id: "sep-hegel4-l2-p4"
+    sentence: "Une chose peut être possédée parce que, à la différence d'un homme, elle n'a pas de ___."
+    answer: "volonté"
+    alt: []
+  - id: "sep-hegel4-l2-p5"
+    sentence: "Traiter comme une chose ce qui est une personne : telle est l'injustice de l'___."
+    answer: "esclavage"
+    alt: []
+  - id: "sep-hegel4-l2-p6"
+    sentence: "L'acte où chacun **reconnaît** l'autre comme propriétaire est le ___."
+    answer: "contrat"
+    alt: []
+  - id: "sep-hegel4-l2-p7"
+    sentence: "Le droit exige que chacun possède, mais non que tous possèdent ___."
+    answer: "autant"
+    alt: ["autant les uns que les autres", "la même chose"]
+  - id: "sep-hegel4-l2-p8"
+    sentence: "Le contrat est fragile parce qu'il n'unit que des volontés ___."
+    answer: "particulières"
+    alt: []
+  - id: "sep-hegel4-l2-p9"
+    sentence: "Hegel refuse de fonder sur un **contrat** l'autorité de l'___."
+    answer: "État"
+    alt: []
+- id: "sep-hegel4-l3"
+  title: "Le crime et la peine"
+  notes: |-
+    **Le contrat ne tient que si chacun le veut. Certains ne le veulent pas : ils trompent ou ils volent. Comment rétablir le droit ?** {coral}**En annulant le crime par la peine**{/coral}**.**
+
+    **Qu'est-ce qu'un {violet}crime{/violet} ?** Le voleur ne me prend pas seulement un objet. Il agit {amber}comme si je n'avais pas de droits{/amber}. Il nie donc {coral}le droit lui-même{/coral}, et pas seulement mon intérêt.
+
+    **Mais sa négation ne tient pas.** Le criminel est lui aussi une personne. En niant le droit, {pink}il nie ce qui le protège{/pink}. La peine rend visible cette contradiction : elle est {coral}la négation de la négation{/coral} (§97 et §99). {green}Elle rétablit le droit comme valable.{/green}
+
+    **Hegel écarte donc les autres justifications.**
+
+    | Théorie | But de la peine | Ce que Hegel répond |
+    | Dissuasion | faire peur | on traite l'homme comme un chien |
+    | Amendement | corriger | la peine est juste avant d'être utile |
+    | Rétribution | répondre au crime | c'est le principe |
+
+    **La peine est même un droit du criminel (§100).** L'idée surprend. Punir quelqu'un, c'est {green}le tenir pour responsable{/green}, donc pour un être raisonnable. {yellow}On enferme un animal dangereux, on ne le punit pas.{/yellow} {coral}La peine honore en lui la personne.{/coral}
+
+    **Faut-il alors rendre œil pour œil ?** Non. La peine doit égaler le crime {green}en valeur{/green}, {pink}non en espèce{/pink} (§101). Et elle doit être prononcée par {amber}un juge{/amber}. Sans juge, elle n'est qu'une {violet}vengeance{/violet} : la volonté particulière de la victime, qui en appelle une autre, sans fin.
+
+    **Le degré de la peine peut changer.** Une société sûre d'elle punit moins, car {amber}le crime l'ébranle moins{/amber} (§218). Selon {sky}Thom Brooks{/sky}, Hegel ne s'en tient donc pas à la seule rétribution. Il {coral}réunit les trois buts{/coral} : la peine est méritée d'abord, et c'est dans ce cadre qu'elle peut aussi protéger et corriger.
+  points:
+  - id: "sep-hegel4-l3-p1"
+    sentence: "La peine rétablit le droit en ___ le crime."
+    answer: "annulant"
+    alt: ["niant", "supprimant"]
+  - id: "sep-hegel4-l3-p2"
+    sentence: "Le crime ne lèse pas seulement un intérêt : il nie le ___ lui-même."
+    answer: "droit"
+    alt: []
+  - id: "sep-hegel4-l3-p3"
+    sentence: "Le crime nie le droit, et la peine nie le crime : elle est donc la ___."
+    answer: "négation de la négation"
+    alt: []
+  - id: "sep-hegel4-l3-p4"
+    sentence: "La théorie qui justifie la peine par la **peur** qu'elle inspire est celle de la ___."
+    answer: "dissuasion"
+    alt: []
+  - id: "sep-hegel4-l3-p5"
+    sentence: "La théorie pour laquelle la peine **répond** au crime parce qu'il a été commis est celle de la ___."
+    answer: "rétribution"
+    alt: []
+  - id: "sep-hegel4-l3-p6"
+    sentence: "Punir un homme, c'est l'honorer, parce que c'est le tenir pour ___."
+    answer: "responsable"
+    alt: ["raisonnable"]
+  - id: "sep-hegel4-l3-p7"
+    sentence: "La peine doit égaler le crime non en espèce, mais en ___."
+    answer: "valeur"
+    alt: []
+  - id: "sep-hegel4-l3-p8"
+    sentence: "Une peine infligée **sans juge**, par la victime, n'est qu'une ___."
+    answer: "vengeance"
+    alt: []
+  - id: "sep-hegel4-l3-p9"
+    sentence: "Selon Hegel, une société plus **sûre d'elle** punit ___."
+    answer: "moins"
+    alt: []
+- id: "sep-hegel4-l4"
+  title: "La moralité et le vide du devoir"
+  notes: |-
+    **Le crime a montré que la loi extérieure ne suffit pas : il faut que l'homme veuille le bien de l'intérieur. C'est la** {violet}**moralité**{/violet}**.** {coral}**Mais la conscience, laissée à elle-même, ne sait pas ce qu'elle doit faire**{/coral}**.**
+
+    **La moralité apporte un droit nouveau.** On ne m'impute que {amber}ce que j'ai su et voulu{/amber}. J'ai aussi le droit de chercher ma satisfaction dans ce que je fais. Hegel y voit le tournant entre {pink}l'Antiquité{/pink}, où l'individu s'efface devant la cité, et {green}le monde moderne{/green}. {coral}Aucun ordre ne vaut plus pour nous s'il n'est pas compris et accepté.{/coral}
+
+    **{sky}Kant{/sky} a donné à cette idée sa grandeur.** Il faut faire le devoir {amber}par devoir{/amber}, et n'obéir qu'à la loi que la raison se donne. Hegel l'approuve. Mais il demande : {coral}quel devoir ?{/coral}
+
+    **C'est là l'accusation de {violet}formalisme{/violet} (§135).** Kant propose un test : ma maxime peut-elle devenir une loi universelle sans se contredire ? {yellow}Le voleur échoue, dit-on, car si tous volaient, il n'y aurait plus de propriété.{/yellow} Hegel répond qu'il n'y a de contradiction {green}que si l'on admet déjà la propriété{/green}. {pink}Un monde sans propriété ne se contredit pas.{/pink} Le test {coral}suppose donc les devoirs qu'il prétend fournir{/coral}.
+
+    **Les kantiens répondent.** Le test ne crée pas les devoirs, il {amber}les vérifie{/amber}. Et Kant donne aussi une fin : {green}l'humanité en chaque personne{/green}, à ne jamais traiter comme un simple moyen.
+
+    **Le danger est pourtant réel.** Une conscience qui se croit seule juge peut appeler bien {amber}tout ce dont elle est convaincue{/amber}. {yellow}Le fanatique est sincère.{/yellow} Au bout de la moralité, le bien et le mal {coral}deviennent indiscernables{/coral}.
+
+    **Il faut donc sortir de la conscience.** Les devoirs doivent avoir un contenu, et ce contenu se trouve dans les institutions où nous vivons : {green}être parent, exercer un métier, être citoyen{/green}.
+
+    | | Moralité | Vie éthique |
+    | Où est le bien | dans mon intention | dans des institutions |
+    | Ce qu'est le devoir | une forme | un rôle précis |
+    | Danger | décider seul de tout | obéir par simple habitude |
+  points:
+  - id: "sep-hegel4-l4-p1"
+    sentence: "Laissée à elle-même, la conscience ne sait pas quel est le ___ de son devoir."
+    answer: "contenu"
+    alt: []
+  - id: "sep-hegel4-l4-p2"
+    sentence: "La sphère où l'homme n'est responsable que de **ce qu'il a su et voulu** est la ___."
+    answer: "moralité"
+    alt: []
+  - id: "sep-hegel4-l4-p3"
+    sentence: "Reconnaître un droit à la conscience de l'individu est, pour Hegel, le propre du monde ___."
+    answer: "moderne"
+    alt: []
+  - id: "sep-hegel4-l4-p4"
+    sentence: "L'accusation de Hegel contre la morale de Kant, dont la loi serait **vide**, s'appelle l'accusation de ___."
+    answer: "formalisme"
+    alt: []
+  - id: "sep-hegel4-l4-p5"
+    sentence: "Le test de Kant ne condamne le vol, selon Hegel, que si l'on admet déjà la ___."
+    answer: "propriété"
+    alt: []
+  - id: "sep-hegel4-l4-p6"
+    sentence: "Les kantiens répondent que le test ne crée pas les devoirs, mais qu'il les ___."
+    answer: "vérifie"
+    alt: []
+  - id: "sep-hegel4-l4-p7"
+    sentence: "L'homme **sincère** dont Hegel craint qu'il appelle bien tout ce dont il est convaincu est le ___."
+    answer: "fanatique"
+    alt: []
+  - id: "sep-hegel4-l4-p8"
+    sentence: "La *vie éthique* donne au devoir un contenu en le plaçant dans des ___."
+    answer: "institutions"
+    alt: []
+- id: "sep-hegel4-l5"
+  title: "La famille et la société civile"
+  notes: |-
+    **La vie éthique donne un contenu aux devoirs. Elle a trois degrés :** {coral}**la famille unit, la société civile sépare, l'État réunit**{/coral}**.**
+
+    **1. La {violet}famille{/violet} : l'unité par {amber}l'amour{/amber}.** On n'y est pas {pink}un individu à côté d'autres{/pink}, mais {green}un membre{/green}. Le mariage part d'un sentiment et devient {coral}un engagement{/coral} : ce n'est ni une simple passion, ni un simple contrat. La famille élève les enfants {amber}pour qu'ils la quittent{/amber}. En réservant à l'homme la vie publique et à la femme le foyer, Hegel reprend sans examen {pink}un préjugé de son temps{/pink}.
+
+    **2. La {violet}société civile{/violet} : la séparation des intérêts.** L'enfant devenu adulte y entre seul, et {amber}chacun y poursuit son but{/amber}. {coral}C'est une découverte de Hegel{/coral} : entre la famille et l'État, il y a un monde du travail et de l'échange, que les Anciens ne distinguaient pas.
+
+    **Pourquoi ce monde tient-il ?** Par le {violet}système des besoins{/violet} (§§189-208). Personne ne se suffit. {yellow}Le boulanger ne pense qu'à son gain, et il nourrit la ville.{/yellow} Hegel a lu {sky}Adam Smith{/sky} : {green}l'égoïsme de chacun sert les autres{/green}, sans qu'il le veuille. Le travail se divise, les besoins s'affinent, et l'homme s'y forme.
+
+    **Cette unité reste pourtant {pink}aveugle{/pink}.** D'où deux institutions qui la corrigent :
+
+    | Institution | Ce qu'elle apporte |
+    | Tribunaux et police | la sécurité, la surveillance des marchés |
+    | Corporation | l'entraide et l'honneur du métier |
+
+    **La {violet}corporation{/violet} compte beaucoup pour Hegel.** Elle réunit ceux d'un même métier. Elle secourt ses membres, et leur donne {coral}une reconnaissance que la richesse ne donne pas{/coral}. Elle est comme {amber}une seconde famille{/amber} : l'individu y apprend à vouloir autre chose que son intérêt.
+
+    ? Société civile (*bürgerliche Gesellschaft*, « société civile bourgeoise ») : sphère du travail, de l'échange et des intérêts privés, distincte de la famille et de l'État.
+  points:
+  - id: "sep-hegel4-l5-p1"
+    sentence: "Des trois degrés de la vie éthique, la famille unit, la société civile sépare et l'___ réunit."
+    answer: "État"
+    alt: []
+  - id: "sep-hegel4-l5-p2"
+    sentence: "Ce qui fait l'unité de la **famille** est l'___."
+    answer: "amour"
+    alt: []
+  - id: "sep-hegel4-l5-p3"
+    sentence: "Le mariage part d'un sentiment et devient un ___."
+    answer: "engagement"
+    alt: []
+  - id: "sep-hegel4-l5-p4"
+    sentence: "La sphère des **intérêts privés**, entre la famille et l'État, s'appelle la ___."
+    answer: "société civile"
+    alt: ["société civile bourgeoise"]
+  - id: "sep-hegel4-l5-p5"
+    sentence: "La dépendance mutuelle où chacun, en cherchant son gain, sert les autres s'appelle le ___."
+    answer: "système des besoins"
+    alt: []
+  - id: "sep-hegel4-l5-p6"
+    sentence: "L'économiste dont Hegel a tiré l'idée que l'**égoïsme** de chacun sert à tous est ___."
+    answer: "Adam Smith"
+    alt: ["Smith"]
+  - id: "sep-hegel4-l5-p7"
+    sentence: "L'association de métier qui secourt et **reconnaît** ses membres est la ___."
+    answer: "corporation"
+    alt: []
+  - id: "sep-hegel4-l5-p8"
+    sentence: "La corporation est pour ses membres comme une seconde ___."
+    answer: "famille"
+    alt: []
+- id: "sep-hegel4-l6"
+  title: "La pauvreté et la populace"
+  notes: |-
+    **La société civile produit la richesse. Hegel voit aussi ce qu'elle produit en même temps :** {coral}**une misère qu'elle ne sait pas supprimer**{/coral}**.**
+
+    **Le mal ne vient pas {pink}d'un accident{/pink}.** La société civile offre {teal}« le spectacle du dérèglement, de la misère [et] de la corruption »{/teal} (*Principes de la philosophie du droit*, §185). Plus le travail se divise, plus il devient {amber}mécanique, borné et dépendant{/amber}. La richesse se concentre, et {coral}la pauvreté grandit avec elle{/coral} (§§243-244).
+
+    **La pauvreté n'est pas encore le pire.** Hegel nomme {violet}populace{/violet} ({blue}*Pöbel*{/blue}) ceux qui, dans la misère, ont perdu {amber}le sentiment de leur droit et l'honneur de vivre de leur travail{/amber}. {yellow}Dans un État où chacun vaut par son activité, être sans travail, c'est n'être plus reconnu.{/yellow} La populace est donc {pink}moins un état de fortune{/pink} qu'{green}une rupture du lien social{/green}. Hegel remarque qu'il existe aussi {coral}une populace riche{/coral}, qui croit pouvoir tout acheter.
+
+    **Quels remèdes ? Hegel les essaie, et aucun ne suffit (§245) :**
+
+    | Remède | Pourquoi il échoue |
+    | Faire l'aumône | on vit sans travailler, et l'on perd l'honneur |
+    | Donner du travail | on produit trop, alors que c'était le mal |
+    | Coloniser | on déplace le problème outre-mer |
+
+    **D'où un aveu rare.** {coral}Malgré son excès de richesse, la société civile n'est pas assez riche{/coral} pour empêcher la pauvreté et la naissance de la populace. La contradiction est posée, elle n'est pas résolue.
+
+    **Marx commence ici.** Il hérite du constat, et il en change le sens. Ceux que Hegel nomme {pink}populace{/pink}, un reste à contenir, il les nomme {green}prolétariat{/green}, une classe capable d'agir. {coral}Ce qui était un échec de la société civile devient la force qui la renversera.{/coral}
+
+    ! La populace ne se définit pas {pink}par le seul manque d'argent{/pink}, mais {green}par la révolte de celui qui se sait exclu{/green}.
+  points:
+  - id: "sep-hegel4-l6-p1"
+    sentence: "La société civile produit à la fois la richesse et une ___ qu'elle ne sait pas supprimer."
+    answer: "misère"
+    alt: ["pauvreté"]
+  - id: "sep-hegel4-l6-p2"
+    sentence: "Ce qu'offre la **société civile** : « le spectacle ___, de la misère [et] de la corruption »"
+    answer: "du dérèglement"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, §185."
+  - id: "sep-hegel4-l6-p3"
+    sentence: "Ceux que la misère a privés du **sentiment de leur droit** et de l'honneur forment la ___."
+    answer: "populace"
+    alt: []
+  - id: "sep-hegel4-l6-p4"
+    sentence: "Le mot allemand traduit par « populace » est ___."
+    answer: "Pöbel"
+    alt: []
+  - id: "sep-hegel4-l6-p5"
+    sentence: "L'aumône ne guérit pas la pauvreté, car elle fait perdre l'___ de vivre de son travail."
+    answer: "honneur"
+    alt: []
+  - id: "sep-hegel4-l6-p6"
+    sentence: "Donner du **travail** aux pauvres ne guérit pas la pauvreté, car on ___ déjà trop."
+    answer: "produit"
+    alt: []
+  - id: "sep-hegel4-l6-p7"
+    sentence: "Le remède qui déplace le problème **outre-mer** est la ___."
+    answer: "colonisation"
+    alt: []
+  - id: "sep-hegel4-l6-p8"
+    sentence: "Hegel avoue que, malgré son excès de richesse, la société civile n'est __pas assez ___.__"
+    answer: "riche"
+    alt: []
+  - id: "sep-hegel4-l6-p9"
+    sentence: "Ceux que Hegel appelle populace deviennent chez Marx le ___."
+    answer: "prolétariat"
+    alt: []
+- id: "sep-hegel4-l7"
+  title: "L'État et le monarque"
+  notes: |-
+    **La société civile ne guérit pas ses propres maux. Il faut une unité voulue pour elle-même :** {coral}**l'État, où l'individu sait que son bien passe par le bien commun**{/coral}**.**
+
+    **L'État n'est donc pas un {pink}gardien des propriétés{/pink}.** S'il ne servait qu'à cela, y entrer serait facultatif. Il est {teal}« l'effectivité de l'idée éthique »{/teal} (*Principes de la philosophie du droit*, §257) : {green}la forme achevée de la vie en commun{/green}. L'individu y a {teal}« sa liberté substantielle »{/teal}.
+
+    **Popper y a vu {violet}le totalitarisme{/violet}.** Hegel écrit pourtant que l'État moderne laisse les intérêts privés {amber}se développer jusqu'au bout{/amber}, et qu'il les ramène à l'unité (§260). {coral}Un État qui écraserait les personnes serait un mauvais État.{/coral} Il ajoute qu'on ne doit pas juger l'idée de l'État sur les États défectueux, comme {yellow}un homme malade reste un homme{/yellow} (§258, addition).
+
+    **Qu'est-ce que le {violet}patriotisme{/violet} ?** Non {pink}l'envie d'actes héroïques{/pink}, mais {green}une confiance ordinaire{/green} : savoir que {amber}mon intérêt est contenu dans celui de l'État{/amber}. C'est {teal}« un résultat des institutions »{/teal} (§268).
+
+    **Hegel défend une monarchie {violet}constitutionnelle{/violet}, à trois pouvoirs :**
+
+    | Pouvoir | Ce qu'il fait |
+    | Le prince | il décide en dernier |
+    | Le gouvernement | il applique, avec des fonctionnaires instruits |
+    | Les états | ils relient le peuple et l'État |
+
+    **Que fait le monarque ?** Il faut une volonté qui dise « je veux ». Mais dans un État bien réglé, ses ministres ont tout préparé : {teal}« On n'a besoin comme monarque que d'un être humain qui dit oui et met le point sur le i »{/teal} (§280, addition). Il est désigné {amber}par la naissance{/amber}, pour rester hors des partis. Hegel se méfie du {pink}suffrage universel{/pink}, où l'on vote en individu isolé. Il préfère {green}des délégués des métiers et des groupes{/green}.
+  points:
+  - id: "sep-hegel4-l7-p1"
+    sentence: "Dans l'État, l'individu sait que son bien passe par le bien ___."
+    answer: "commun"
+    alt: []
+  - id: "sep-hegel4-l7-p2"
+    sentence: "La définition de l'**État** : il est « l'effectivité de ___ »"
+    answer: "l'idée éthique"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, §257."
+  - id: "sep-hegel4-l7-p3"
+    sentence: "La définition de l'**État** : il est « ___ de l'idée éthique »"
+    answer: "l'effectivité"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, §257."
+  - id: "sep-hegel4-l7-p4"
+    sentence: "La définition de l'**État** : il est « ___ »"
+    answer: "l'effectivité de l'idée éthique"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, §257."
+  - id: "sep-hegel4-l7-p5"
+    sentence: "« l'effectivité de l'idée éthique » (Hegel, *Principes de la philosophie du droit*, ___)"
+    answer: "§257"
+    alt: []
+    citation: true
+  - id: "sep-hegel4-l7-p6"
+    sentence: "Le régime que Popper accuse Hegel d'avoir préparé est le ___."
+    answer: "totalitarisme"
+    alt: []
+  - id: "sep-hegel4-l7-p7"
+    sentence: "La confiance ordinaire qui fait tenir l'intérêt de l'État pour **le sien** s'appelle le ___."
+    answer: "patriotisme"
+    alt: []
+  - id: "sep-hegel4-l7-p8"
+    sentence: "Le patriotisme n'est pas un élan : c'est « un résultat ___ »"
+    answer: "des institutions"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, §268."
+  - id: "sep-hegel4-l7-p9"
+    sentence: "Le régime que défend Hegel est la monarchie ___."
+    answer: "constitutionnelle"
+    alt: []
+  - id: "sep-hegel4-l7-p10"
+    sentence: "Le rôle du **monarque** : « On n'a besoin comme monarque que d'un être humain qui dit oui et met ___ »"
+    answer: "le point sur le i"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, §280, addition."
+  - id: "sep-hegel4-l7-p11"
+    sentence: "Pour qu'il reste hors des partis, le monarque est désigné par la ___."
+    answer: "naissance"
+    alt: []
+  - id: "sep-hegel4-l7-p12"
+    sentence: "Hegel se méfie du suffrage ___, où l'on vote en individu isolé."
+    answer: "universel"
+    alt: []
+- id: "sep-hegel4-l8"
+  title: "Entre les États, la guerre et l'histoire"
+  notes: |-
+    **À l'intérieur, l'État met fin aux conflits. Mais il y a plusieurs États.** {coral}**Entre eux, personne n'est juge : il reste la guerre, puis l'histoire**{/coral}**.**
+
+    **Un État est une {violet}volonté souveraine{/violet}.** Comme une personne, il a besoin d'être {amber}reconnu{/amber} par les autres. Il signe des traités. Mais {pink}aucune puissance ne peut l'obliger à les tenir{/pink}. Le droit international reste donc {coral}un devoir-être{/coral} (§333).
+
+    **{sky}Kant{/sky} espérait mieux.** Dans *Vers la paix perpétuelle*, il propose {green}une fédération d'États libres{/green}. Hegel objecte qu'elle suppose {pink}leur accord{/pink}, et que cet accord peut cesser à tout moment. {yellow}Une alliance se fait d'ailleurs toujours contre quelqu'un.{/yellow}
+
+    **La {violet}guerre{/violet} a-t-elle donc un sens ?** Hegel le pense (§324). En temps de paix, chacun s'enfonce dans ses affaires. La guerre rappelle que {amber}la vie et les biens ne sont pas ce qu'il y a de plus haut{/amber}. Elle montre que {coral}l'État est plus qu'une assurance{/coral}.
+
+    **Ce n'est pas un appel à la guerre.** Il {pink}l'explique{/pink}, il {pink}ne la souhaite pas{/pink}. Elle doit rester {green}limitée{/green} : épargner les civils, et garder ouverte la possibilité de la paix (§338). On peut pourtant juger que {coral}le profit moral qu'il lui prête ne justifie pas ses morts{/coral}.
+
+    **Au-dessus des États, il n'y a que l'histoire.** Hegel reprend un vers de {sky}Schiller{/sky} : {teal}« L'histoire universelle est le tribunal du monde »{/teal} (*Principes de la philosophie du droit*, §340). Aucun État n'est éternel. Chacun est jugé {amber}par ce qu'il a apporté à la liberté{/amber}.
+
+    ! Ce tribunal ne dit pas que {pink}le plus fort a raison{/pink}. Hegel soutient que {green}l'histoire a une raison{/green}, la conscience de la liberté. On peut lui demander {coral}qui parle au nom des vaincus{/coral}.
+  points:
+  - id: "sep-hegel4-l8-p1"
+    sentence: "Entre les États, il n'y a pas de ___ pour trancher leurs conflits."
+    answer: "juge"
+    alt: []
+  - id: "sep-hegel4-l8-p2"
+    sentence: "Le droit international n'est pour Hegel qu'un ___, car rien n'oblige un État à tenir ses traités."
+    answer: "devoir-être"
+    alt: []
+  - id: "sep-hegel4-l8-p3"
+    sentence: "Le philosophe dont Hegel critique le projet de **paix perpétuelle** est ___."
+    answer: "Kant"
+    alt: []
+  - id: "sep-hegel4-l8-p4"
+    sentence: "Pour assurer la paix, Kant propose une ___ d'États libres."
+    answer: "fédération"
+    alt: []
+  - id: "sep-hegel4-l8-p5"
+    sentence: "La guerre rappelle, selon Hegel, que la vie et les ___ ne sont pas ce qu'il y a de plus haut."
+    answer: "biens"
+    alt: []
+  - id: "sep-hegel4-l8-p6"
+    sentence: "La guerre doit rester limitée, et garder ouverte la possibilité de la ___."
+    answer: "paix"
+    alt: []
+  - id: "sep-hegel4-l8-p7"
+    sentence: "Le seul juge des États : « L'histoire universelle est ___ »"
+    answer: "le tribunal du monde"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, §340."
+  - id: "sep-hegel4-l8-p8"
+    sentence: "La formule du tribunal du monde est empruntée au poète ___."
+    answer: "Schiller"
+    alt: []
+- id: "sep-hegel4-l9"
+  title: "La critique de Marx en 1843"
+  notes: |-
+    **Hegel a vu que la société civile et l'État sont séparés dans le monde moderne. Marx lui en donne acte. Mais il soutient que** {coral}**Hegel a mis les choses à l'envers : c'est la société civile qui explique l'État**{/coral}**.**
+
+    **Le texte est un commentaire, paragraphe par paragraphe.** Dans la *Contribution à la critique de la philosophie hégélienne du droit* (manuscrit de 1843), Marx recopie les *Principes* à partir du §261 et les discute. Son premier reproche porte sur la méthode.
+
+    **1. L'{violet}inversion du sujet et du prédicat{/violet}.** Il y a des hommes, qui ont une famille, un métier, un État. L'État est {green}ce qu'ils font{/green}. Hegel écrit comme si {pink}l'Idée d'État{/pink} se divisait elle-même en familles et en métiers. {amber}Il fait du produit le producteur.{/amber} Marx nomme cela {teal}« le mysticisme logique et panthéiste »{/teal}. {yellow}Hegel dit que la souveraineté devient une personne, le monarque ; il fallait dire que des hommes exercent une souveraineté.{/yellow}
+
+    **2. La {violet}démocratie{/violet}.** Le même retournement s'applique au régime. {teal}« De même que ce n'est pas la religion qui crée l'être humain, mais l'être humain qui crée la religion, de même ce n'est pas la constitution qui crée le peuple, mais le peuple qui crée la constitution »{/teal}. {coral}La démocratie est donc la vérité de tous les régimes{/coral}, car elle seule avoue d'où vient le pouvoir. {sky}Feuerbach{/sky} avait fourni le modèle, pour la religion.
+
+    **3. La fausse réconciliation.** Hegel croit que les fonctionnaires et les états unissent la société et l'État. Marx répond que {pink}la bureaucratie poursuit son intérêt{/pink}, et que l'État sert {green}la propriété privée{/green}. La séparation {amber}demeure{/amber}.
+
+    **Hegel n'a donc pas mal vu.** Il {teal}« n'est pas à blâmer pour avoir dépeint l'essence de l'État moderne telle qu'elle est, mais pour avoir fait passer ce qui est pour l'essence de l'État »{/teal}.
+
+    | | Hegel | Marx |
+    | Ce qui est premier | l'État | la société civile |
+    | Le peuple | reçoit une constitution | crée la constitution |
+    | La séparation | surmontée dans l'État | à supprimer dans la société |
+
+    **La suite est tracée.** Si la société civile explique l'État, il faut {coral}étudier ce qui l'explique, elle{/coral} : l'économie politique.
+  points:
+  - id: "sep-hegel4-l9-p1"
+    sentence: "Pour Marx, c'est la ___ qui explique l'État, et non l'inverse."
+    answer: "société civile"
+    alt: ["société civile bourgeoise"]
+  - id: "sep-hegel4-l9-p2"
+    sentence: "Faire de l'Idée d'État le producteur des hommes, qui en sont en fait les auteurs, c'est inverser le sujet et le ___."
+    answer: "prédicat"
+    alt: []
+  - id: "sep-hegel4-l9-p3"
+    sentence: "Ce que Marx reproche à la **méthode** de Hegel : « ___ logique et panthéiste »"
+    answer: "le mysticisme"
+    alt: []
+    citation: true
+    explanation: "Marx, *Contribution à la critique de la philosophie hégélienne du droit*."
+  - id: "sep-hegel4-l9-p4"
+    sentence: "Le peuple et son **régime** : « ce n'est pas la constitution qui crée le peuple, mais ___ »"
+    answer: "le peuple qui crée la constitution"
+    alt: []
+    citation: true
+    explanation: "Marx, *Contribution à la critique de la philosophie hégélienne du droit*."
+  - id: "sep-hegel4-l9-p5"
+    sentence: "Le régime qui est la **vérité** de tous les autres, selon Marx en 1843, est la ___."
+    answer: "démocratie"
+    alt: []
+  - id: "sep-hegel4-l9-p6"
+    sentence: "Le modèle de la critique, l'homme créant sa religion, vient de ___."
+    answer: "Feuerbach"
+    alt: []
+  - id: "sep-hegel4-l9-p7"
+    sentence: "Le tort de **Hegel** : « avoir fait passer ___ pour l'essence de l'État »"
+    answer: "ce qui est"
+    alt: []
+    citation: true
+    explanation: "Marx, *Contribution à la critique de la philosophie hégélienne du droit*."
+  - id: "sep-hegel4-l9-p8"
+    sentence: "Au lieu d'unir la société et l'État, la ___ poursuit, selon Marx, son propre intérêt."
+    answer: "bureaucratie"
+    alt: []
+  - id: "sep-hegel4-l9-p9"
+    sentence: "Marx rédige sa *Contribution à la critique de la philosophie hégélienne du droit* en ___."
+    answer: "1843"
+    alt: []
+  - id: "sep-hegel4-l9-p10"
+    sentence: "Expliquer l'État par la société civile conduit Marx à étudier l'___ politique."
+    answer: "économie"
+    alt: []

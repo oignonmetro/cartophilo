@@ -1,0 +1,407 @@
+# Cours tiré de l'article « Georg Wilhelm Friedrich Hegel » de Paul Redding, Stanford
+# Encyclopedia of Philosophy (révision du 19 septembre 2025), sections 2 (les lectures de
+# Hegel), 3.2 (nature et esprit) et 3.3 (histoire, art, religion, histoire de la philosophie).
+#
+# Citations : Encyclopédie, Principes de la philosophie du droit et La Raison dans l'histoire,
+# traduction de Gilles Marmasse (Hegel, une philosophie de la réconciliation), sauf mention.
+# Préface des Principes : la chouette et le gris sur du gris, d'après Christian Godin.
+#
+# Ajoutés, absents de l'article : les grands hommes et la ruse de la raison.
+# Écarté : la discussion de la logique formelle et de ses héritiers (Frege, Russell).
+
+id: "sep-hegel3"
+title: "La nature, l'esprit et l'histoire"
+subtitle: "L'Idée hors d'elle-même, le corps et l'âme, l'histoire de la liberté, la religion, les lectures de Hegel"
+icon: "globe"
+color: "green"
+group: "Hegel : la dialectique, l'esprit, l'État"
+lessons:
+- id: "sep-hegel3-l1"
+  title: "La nature, l'Idée hors d'elle-même"
+  notes: |-
+    **La raison est dans les choses. Est-elle donc partout visible dans la nature ? Non :** {coral}**la nature est la raison devenue extérieure à elle-même**{/coral}**.**
+
+    **Le système a trois parties.** La {violet}logique{/violet} étudie l'Idée en elle-même. La {violet}philosophie de la nature{/violet} l'étudie {amber}hors d'elle-même{/amber}. La {violet}philosophie de l'esprit{/violet} l'étudie {amber}revenue à elle-même{/amber}. {coral}La nature est donc le moment de la séparation.{/coral}
+
+    **Que veut dire « hors d'elle-même » ?** Dans une pensée, tout se tient. Dans la nature, les choses sont {pink}les unes à côté des autres{/pink}, dans l'espace et le temps. {yellow}Une pierre ne se soucie pas de celle qui la touche.{/yellow} La nature a une raison, mais {green}elle ne la sait pas{/green}, et elle la suit mal. Elle est {teal}« la contradiction non résolue »{/teal} (*Encyclopédie*, II, §248, remarque).
+
+    **Il y a donc du hasard dans la nature, et la philosophie doit l'admettre.** Un certain Krug avait défié les idéalistes de déduire {yellow}la plume avec laquelle il écrivait{/yellow}. Hegel se moque de la demande. On peut comprendre {green}pourquoi il y a des vivants{/green}, non {pink}pourquoi cet insecte a telle tache{/pink}. {coral}Que la nature échappe en partie au concept est sa faiblesse, non celle de la philosophie.{/coral}
+
+    **La nature monte pourtant par degrés.** De la mécanique, où les corps s'attirent du dehors, on passe à la chimie, puis à l'{violet}organisme{/violet}, dont {amber}chaque partie n'existe que par le tout{/amber}. {teal}« L'élément suprême vers lequel la nature se propulse est la vie »{/teal} (même passage).
+
+    **La vie elle-même reste fragile.** Elle est {teal}« abandonnée à la déraison de l'extériorité »{/teal} : un accident suffit à la détruire. Et l'individu meurt, tandis que {amber}l'espèce{/amber} continue. {coral}Aucun vivant n'est à la hauteur de ce qu'il porte.{/coral} C'est à l'esprit qu'il revient de se savoir universel.
+
+    | Partie du système | L'Idée y est |
+    | Logique | en elle-même |
+    | Philosophie de la nature | hors d'elle-même |
+    | Philosophie de l'esprit | revenue à elle-même |
+
+    ! Ce n'est pas {pink}une histoire{/pink} : l'Idée n'a pas existé un jour avant de créer le monde. C'est {green}un ordre de compréhension{/green}.
+  points:
+  - id: "sep-hegel3-l1-p1"
+    sentence: "La nature est, pour Hegel, la raison devenue ___ à elle-même."
+    answer: "extérieure"
+    alt: []
+  - id: "sep-hegel3-l1-p2"
+    sentence: "La partie du système qui étudie l'Idée **en elle-même** est la ___."
+    answer: "logique"
+    alt: []
+  - id: "sep-hegel3-l1-p3"
+    sentence: "La partie du système qui étudie l'Idée **revenue à elle-même** est la philosophie de ___."
+    answer: "l'esprit"
+    alt: ["esprit"]
+  - id: "sep-hegel3-l1-p4"
+    sentence: "Ce qu'est la **nature**, dont l'être ne correspond pas au concept : « la contradiction ___ »"
+    answer: "non résolue"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, II, §248, remarque."
+  - id: "sep-hegel3-l1-p5"
+    sentence: "L'objet que Krug mettait les idéalistes au défi de **déduire** était sa ___."
+    answer: "plume"
+    alt: []
+  - id: "sep-hegel3-l1-p6"
+    sentence: "L'être naturel dont chaque partie n'existe **que par le tout** est l'___."
+    answer: "organisme"
+    alt: []
+  - id: "sep-hegel3-l1-p7"
+    sentence: "Le sommet de la **nature** : « L'élément suprême vers lequel la nature se propulse est ___ »"
+    answer: "la vie"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, II, §248, remarque."
+  - id: "sep-hegel3-l1-p8"
+    sentence: "La faiblesse de la vie **naturelle** : elle est « abandonnée à ___ »"
+    answer: "la déraison de l'extériorité"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, II, §248, remarque."
+  - id: "sep-hegel3-l1-p9"
+    sentence: "Dans la nature, l'individu meurt, tandis que ___ continue."
+    answer: "l'espèce"
+    alt: ["espèce"]
+- id: "sep-hegel3-l2"
+  title: "L'esprit : être chez soi dans l'autre"
+  notes: |-
+    **La vie échoue à se savoir. L'esprit commence là où un être se distingue de la nature et y retrouve pourtant ce qu'il est :** {coral}**l'esprit n'est pas une chose, c'est une activité de libération**{/coral}**.**
+
+    **L'esprit n'est donc pas une âme logée dans un corps.** {sky}Descartes{/sky} en faisait {pink}une substance à côté d'une autre{/pink}, d'où une énigme : comment agissent-elles l'une sur l'autre ? Pour Hegel, la question est mal posée. L'âme est {green}la vie même du corps, prise dans son unité{/green}. Il retrouve ainsi {sky}Aristote{/sky}, dont il admire le traité *De l'âme*.
+
+    **Il se forme par degrés.** {yellow}L'enfant sent avant de penser. Il prend possession de son corps par l'habitude, au point de marcher sans y songer.{/yellow} L'{violet}habitude{/violet} est ainsi {amber}une première liberté{/amber} : ce que je maîtrise ne m'occupe plus.
+
+    **Quelle est alors l'essence de l'esprit ?** La {violet}liberté{/violet}. On l'entend souvent comme {pink}l'absence de tout lien{/pink}. Hegel la définit autrement : {teal}« La liberté consiste à être chez soi-même dans son autre »{/teal} (*Encyclopédie*, I, §24, addition). Elle ne fuit pas ce qui est différent, {green}elle s'y reconnaît{/green}. {yellow}Une langue étrangère m'arrête tant que je l'ignore. Quand je la parle, je suis chez moi en elle.{/yellow}
+
+    **L'esprit parcourt trois niveaux :**
+
+    | Esprit | Ce qu'il est | Exemples |
+    | Subjectif | l'individu | sensation, habitude, volonté |
+    | Objectif | le monde humain | droit, famille, État |
+    | Absolu | l'esprit qui se connaît | art, religion, philosophie |
+
+    **Pourquoi passer du premier au deuxième ?** Parce qu'une liberté gardée en soi {pink}n'est qu'une possibilité{/pink}. Elle doit {green}exister au-dehors{/green}, dans des lois et des œuvres. **Pourquoi passer au troisième ?** Parce que les États sont encore finis : {coral}l'esprit cherche à se savoir lui-même{/coral}.
+
+    ? Esprit objectif : ensemble des institutions, des lois et des mœurs où la liberté humaine a pris une existence extérieure et durable.
+  points:
+  - id: "sep-hegel3-l2-p1"
+    sentence: "L'esprit n'est pas une chose, mais une activité de ___."
+    answer: "libération"
+    alt: []
+  - id: "sep-hegel3-l2-p2"
+    sentence: "En faisant de l'âme la vie du corps et non une substance à part, Hegel s'oppose à ___."
+    answer: "Descartes"
+    alt: []
+  - id: "sep-hegel3-l2-p3"
+    sentence: "L'acquisition grâce à laquelle on maîtrise son corps **sans y penser** est l'___."
+    answer: "habitude"
+    alt: []
+  - id: "sep-hegel3-l2-p4"
+    sentence: "La définition de la **liberté** : elle « consiste à être chez soi-même dans ___ »"
+    answer: "son autre"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, I, §24, addition."
+  - id: "sep-hegel3-l2-p5"
+    sentence: "La définition de la **liberté** : elle « consiste à être ___ dans son autre »"
+    answer: "chez soi-même"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, I, §24, addition."
+  - id: "sep-hegel3-l2-p6"
+    sentence: "La définition de la **liberté** : elle « ___ »"
+    answer: "consiste à être chez soi-même dans son autre"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, I, §24, addition."
+  - id: "sep-hegel3-l2-p7"
+    sentence: "« consiste à être chez soi-même dans son autre » (Hegel, *Encyclopédie des sciences philosophiques*, ___)"
+    answer: "I, §24, addition"
+    alt: ["I §24 addition"]
+    citation: true
+  - id: "sep-hegel3-l2-p8"
+    sentence: "L'esprit tel qu'il existe dans l'**individu** s'appelle l'esprit ___."
+    answer: "subjectif"
+    alt: []
+  - id: "sep-hegel3-l2-p9"
+    sentence: "L'esprit tel qu'il existe dans le **droit**, la famille et l'État s'appelle l'esprit ___."
+    answer: "objectif"
+    alt: []
+  - id: "sep-hegel3-l2-p10"
+    sentence: "L'esprit qui **se connaît lui-même** dans l'art, la religion et la philosophie s'appelle l'esprit ___."
+    answer: "absolu"
+    alt: []
+  - id: "sep-hegel3-l2-p11"
+    sentence: "Une liberté gardée en soi n'est encore qu'une ___."
+    answer: "possibilité"
+    alt: []
+- id: "sep-hegel3-l3"
+  title: "L'histoire, progrès de la conscience de la liberté"
+  notes: |-
+    **Les institutions changent, les peuples se succèdent. Est-ce un désordre ?** {coral}**Hegel y voit un progrès : non pas des techniques ou du bonheur, mais de la conscience que l'homme a d'être libre**{/coral}**.**
+
+    **Il le dit d'une phrase :** {teal}« L'histoire du monde est le progrès dans la conscience de la liberté »{/teal} (*La Raison dans l'histoire*). Le mot important est {amber}« conscience »{/amber}. Les hommes ont toujours été libres {pink}en soi{/pink}. Mais celui qui ne le sait pas ne l'est pas {green}en fait{/green}.
+
+    | Monde | Qui se sait libre |
+    | Oriental | un seul |
+    | Grec et romain | quelques-uns |
+    | Germanique et chrétien | l'homme comme tel |
+
+    **Pourquoi ces trois moments ?** Un despote seul libre n'est lui-même {teal}« qu'un despote, et non pas un homme libre »{/teal} : sa liberté n'est que caprice. Les Grecs, eux, ont été libres, mais {coral}leur liberté reposait sur l'esclavage{/coral}. Le christianisme affirme enfin que tout homme a une valeur infinie. Il a fallu ensuite des siècles pour {amber}faire passer ce principe de la religion dans les lois{/amber}.
+
+    **L'acteur de l'histoire n'est pas l'individu, mais le peuple.** Chaque {violet}esprit d'un peuple{/violet} s'exprime dans sa religion, ses arts, ses lois. Il grandit jusqu'à se comprendre. Puis il décline, car {coral}il a accompli ce qu'il avait à dire{/coral}, et un autre prend la suite.
+
+    **Que font alors les grands hommes ?** {yellow}César poursuit son ambition, et il fonde l'Empire.{/yellow} Il ne veut pas le progrès, il le sert. Hegel nomme cela la {violet}ruse de la raison{/violet} : {pink}les passions agissent{/pink}, et {green}quelque chose d'universel en sort{/green}.
+
+    **Cette histoire a ses torts.** Hegel ne connaissait de l'Orient que des récits partiels, et il exclut l'Afrique de l'histoire. On y lit {amber}les préjugés de son époque{/amber}, non une conséquence de sa philosophie. Reste sa thèse : {coral}la liberté n'est pas donnée, elle s'apprend{/coral}.
+
+    ! La ruse de la raison n'est pas {pink}le plan d'un dieu qui tirerait les ficelles{/pink}. La raison {green}n'existe que dans ce que font les hommes{/green}.
+  points:
+  - id: "sep-hegel3-l3-p1"
+    sentence: "La définition hégélienne de l'**histoire** : elle « est le progrès dans ___ »"
+    answer: "la conscience de la liberté"
+    alt: []
+    citation: true
+    explanation: "Hegel, *La Raison dans l'histoire*, Introduction."
+  - id: "sep-hegel3-l3-p2"
+    sentence: "L'histoire est un progrès non du bonheur, mais de la ___ que l'homme a d'être libre."
+    answer: "conscience"
+    alt: []
+  - id: "sep-hegel3-l3-p3"
+    sentence: "Dans le monde **oriental**, selon Hegel, celui qui se sait libre est ___."
+    answer: "un seul"
+    alt: ["un seul homme", "le despote"]
+  - id: "sep-hegel3-l3-p4"
+    sentence: "Dans le monde **grec et romain**, selon Hegel, ceux qui se savent libres sont ___."
+    answer: "quelques-uns"
+    alt: []
+  - id: "sep-hegel3-l3-p5"
+    sentence: "La limite de la liberté grecque est qu'elle reposait sur ___."
+    answer: "l'esclavage"
+    alt: ["esclavage"]
+  - id: "sep-hegel3-l3-p6"
+    sentence: "Le principe selon lequel **l'homme comme tel** est libre vient, pour Hegel, du ___."
+    answer: "christianisme"
+    alt: []
+  - id: "sep-hegel3-l3-p7"
+    sentence: "Celui qui est **seul** libre n'est lui-même « qu'___, et non pas un homme libre »"
+    answer: "un despote"
+    alt: []
+    citation: true
+    explanation: "Hegel, *La Raison dans l'histoire*, Introduction."
+  - id: "sep-hegel3-l3-p8"
+    sentence: "L'acteur de l'histoire n'est pas l'individu, mais l'esprit d'un ___."
+    answer: "peuple"
+    alt: []
+  - id: "sep-hegel3-l3-p9"
+    sentence: "Le fait que les **passions** des grands hommes servent un progrès qu'ils n'ont pas voulu s'appelle la ___."
+    answer: "ruse de la raison"
+    alt: []
+  - id: "sep-hegel3-l3-p10"
+    sentence: "Un peuple décline quand il a ___ ce qu'il avait à dire."
+    answer: "accompli"
+    alt: []
+- id: "sep-hegel3-l4"
+  title: "L'esprit absolu : l'art, la religion, la philosophie"
+  notes: |-
+    **Dans l'État et dans l'histoire, l'esprit agit. Il lui reste à se connaître. Il le fait de trois manières, et** {coral}**toutes trois disent la même vérité sous des formes différentes**{/coral}**.**
+
+    | | La forme | L'organe |
+    | Art | une œuvre sensible | l'intuition |
+    | Religion | un récit, des images | la représentation |
+    | Philosophie | un concept | la pensée |
+
+    **L'{violet}art{/violet} montre.** {yellow}Les Grecs n'avaient pas une théologie dont les statues seraient l'illustration : ils voyaient leurs dieux dans les statues.{/yellow} Mais une forme sensible {pink}ne peut pas tout dire{/pink} de l'esprit.
+
+    **La {violet}religion{/violet} raconte.** Elle passe {amber}de l'extérieur à l'intérieur{/amber}, de l'œuvre à la foi. Le {sky}christianisme{/sky} est pour Hegel la religion accomplie, car il dit la vérité la plus haute : Dieu {coral}s'est fait homme{/coral}. L'infini n'est donc pas séparé du fini. Il est même mort, et cette mort signifie {teal}« que l'humain, le fini, le fragile, la faiblesse, le négatif est lui-même un moment divin »{/teal} (*Leçons sur la philosophie de la religion*, III).
+
+    **La {violet}philosophie{/violet} comprend.** La religion présente comme {pink}des événements{/pink}, la création, la chute, l'incarnation, ce que la philosophie saisit comme {green}un lien nécessaire{/green}. {coral}Le contenu est le même, la forme change.{/coral}
+
+    **Hegel est-il donc chrétien ?** Ses élèves se sont divisés là-dessus :
+    - **Les vieux-hégéliens, {amber}à droite{/amber}**, retiennent l'accord : la philosophie justifie la religion.
+    - **Les jeunes-hégéliens, {amber}à gauche{/amber}**, retiennent la différence : si le contenu vrai est philosophique, {coral}la religion doit être dépassée{/coral}.
+
+    **{sky}Feuerbach{/sky} tire la conclusion.** Si Dieu n'existe qu'en se faisant homme, ce qu'on adore en lui, ce sont {green}les qualités de l'homme{/green}. {yellow}On dit Dieu bon et sage parce qu'on admire la bonté et la sagesse.{/yellow} Marx partira de là, et demandera {coral}pourquoi les hommes ont besoin de s'inventer un ciel{/coral}.
+
+    ? Représentation : pensée par images et récits, qui prend une vérité pour une suite d'événements.
+  points:
+  - id: "sep-hegel3-l4-p1"
+    sentence: "L'art, la religion et la philosophie disent la même ___ sous des formes différentes."
+    answer: "vérité"
+    alt: []
+  - id: "sep-hegel3-l4-p2"
+    sentence: "L'art présente la vérité dans une œuvre ___."
+    answer: "sensible"
+    alt: []
+  - id: "sep-hegel3-l4-p3"
+    sentence: "La pensée par **images et récits**, propre à la religion, s'appelle chez Hegel la ___."
+    answer: "représentation"
+    alt: []
+  - id: "sep-hegel3-l4-p4"
+    sentence: "La philosophie saisit la vérité sous la forme du ___."
+    answer: "concept"
+    alt: []
+  - id: "sep-hegel3-l4-p5"
+    sentence: "La religion que Hegel tient pour **accomplie**, parce que Dieu s'y fait homme, est le ___."
+    answer: "christianisme"
+    alt: []
+  - id: "sep-hegel3-l4-p6"
+    sentence: "Ce que signifie la **mort de Dieu** sur la croix : « que l'humain, le fini, le fragile, la faiblesse, le négatif est lui-même ___ »"
+    answer: "un moment divin"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Leçons sur la philosophie de la religion*, III."
+  - id: "sep-hegel3-l4-p7"
+    sentence: "Les élèves de Hegel pour qui la religion doit être **dépassée** sont les ___."
+    answer: "jeunes-hégéliens"
+    alt: ["hégéliens de gauche"]
+  - id: "sep-hegel3-l4-p8"
+    sentence: "Celui qui voit en Dieu les qualités de **l'homme**, projetées au ciel, est ___."
+    answer: "Feuerbach"
+    alt: []
+- id: "sep-hegel3-l5"
+  title: "La philosophie, son temps saisi en pensées"
+  notes: |-
+    **La philosophie prétend au vrai. Mais elle est écrite par des hommes, à une date. Hegel ne cache pas la difficulté :** {coral}**chaque philosophie pense son époque, et c'est par là qu'elle est vraie**{/coral}**.**
+
+    **La thèse est dans la Préface des** ***Principes de la philosophie du droit*** **(1820).** {teal}« Chacun est de toute façon un fils de son temps ; ainsi la philosophie est elle aussi son temps appréhendé en pensées »{/teal}. Elle {pink}n'est pas hors de l'histoire{/pink}. Elle {green}dégage ce que l'époque pense sans le savoir{/green}.
+
+    **L'histoire de la philosophie n'est donc pas un cimetière d'erreurs.** Chaque doctrine a saisi {amber}un moment du vrai{/amber}. Son tort est de l'avoir pris pour {amber}le tout{/amber}. La suivante la critique, et la garde.
+
+    {yellow}Prenons {sky}Socrate{/sky}. Les Athéniens vivaient selon la coutume. Il leur demande de justifier ce qu'ils font.{/yellow} Il introduit ainsi {coral}la conscience individuelle comme juge du bien{/coral}. Le procès est tragique, car les deux côtés ont raison : {pink}Athènes défend ses mœurs{/pink}, {green}Socrate un droit nouveau{/green}. Il meurt, et son principe l'emporte.
+
+    **La philosophie arrive donc après.** Elle comprend une époque quand cette époque s'achève. C'est le sens d'une image célèbre, celle de l'oiseau de la sagesse : {teal}« La {violet}chouette de Minerve{/violet} ne prend son vol qu'à la tombée de la nuit »{/teal} (même Préface). Elle peint {teal}« son gris sur du gris »{/teal} : elle {pink}ne rajeunit pas{/pink} le monde, elle {green}le connaît{/green}.
+
+    **Faut-il en conclure que tout est relatif ?** Non. Une pensée est {amber}d'une époque{/amber}, mais ce qu'elle a compris est {amber}repris{/amber} par les suivantes. L'histoire de la pensée est elle-même rationnelle.
+
+    **On mesure alors ce que Marx refuse.** Pour Hegel, la pensée vient {pink}comprendre ce qui est fait{/pink}. Pour Marx, comprendre ne suffit pas : {green}il s'agit de transformer le monde{/green} (*Thèses sur Feuerbach*, XI).
+  points:
+  - id: "sep-hegel3-l5-p1"
+    sentence: "Toute philosophie, selon Hegel, pense son ___, et c'est par là qu'elle est vraie."
+    answer: "époque"
+    alt: ["temps"]
+  - id: "sep-hegel3-l5-p2"
+    sentence: "L'appartenance de chacun à son **époque** : « Chacun est de toute façon ___ »"
+    answer: "un fils de son temps"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, Préface."
+  - id: "sep-hegel3-l5-p3"
+    sentence: "La définition de la **philosophie** : elle « est elle aussi ___ appréhendé en pensées »"
+    answer: "son temps"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, Préface."
+  - id: "sep-hegel3-l5-p4"
+    sentence: "La définition de la **philosophie** : elle « est elle aussi son temps ___ »"
+    answer: "appréhendé en pensées"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, Préface."
+  - id: "sep-hegel3-l5-p5"
+    sentence: "La définition de la **philosophie** : elle « ___ »"
+    answer: "est elle aussi son temps appréhendé en pensées"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, Préface."
+  - id: "sep-hegel3-l5-p6"
+    sentence: "« est elle aussi son temps appréhendé en pensées » (Hegel, *Principes de la philosophie du droit*, ___)"
+    answer: "Préface"
+    alt: []
+    citation: true
+  - id: "sep-hegel3-l5-p7"
+    sentence: "Le tort d'une doctrine n'est pas d'être fausse, mais d'avoir pris un moment du vrai pour le ___."
+    answer: "tout"
+    alt: []
+  - id: "sep-hegel3-l5-p8"
+    sentence: "Celui qui, contre la coutume athénienne, fait de la **conscience individuelle** le juge du bien est ___."
+    answer: "Socrate"
+    alt: []
+  - id: "sep-hegel3-l5-p9"
+    sentence: "La philosophie vient **après coup** : « La chouette de Minerve ne prend son vol qu'___ »"
+    answer: "à la tombée de la nuit"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, Préface."
+  - id: "sep-hegel3-l5-p10"
+    sentence: "L'oiseau par lequel Hegel dit que la philosophie vient **après coup** est la ___."
+    answer: "chouette de Minerve"
+    alt: ["chouette"]
+  - id: "sep-hegel3-l5-p11"
+    sentence: "Ce que peint la philosophie quand elle vient trop tard : « son ___ »"
+    answer: "gris sur du gris"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Principes de la philosophie du droit*, Préface."
+  - id: "sep-hegel3-l5-p12"
+    sentence: "Hegel veut comprendre le monde tel qu'il s'est fait ; Marx demande de le ___."
+    answer: "transformer"
+    alt: []
+- id: "sep-hegel3-l6"
+  title: "Comment lire Hegel aujourd'hui ?"
+  notes: |-
+    **L'esprit, l'Absolu, l'Idée : faut-il y voir des êtres ? Les interprètes se séparent sur ce point.** {coral}**Selon la réponse, Hegel est le dernier des métaphysiciens ou l'héritier de Kant**{/coral}**.**
+
+    **1. La lecture {violet}métaphysique{/violet} traditionnelle.** L'Esprit est {amber}une sorte de Dieu{/amber} qui se développe dans le monde et prend conscience de lui-même en l'homme. {sky}Charles Taylor{/sky} parle d'un {amber}« esprit cosmique »{/amber}. {pink}Peu de philosophes y croiraient encore.{/pink} Il resterait alors les analyses de la société, séparées du système.
+
+    **2. La lecture {violet}post-kantienne{/violet}.** {sky}Robert Pippin{/sky} et {sky}Terry Pinkard{/sky} refusent cette image. Hegel ne revient pas en deçà de {sky}Kant{/sky}, il le {green}prolonge{/green}. Kant cherche les conditions du savoir {pink}dans un sujet hors du temps{/pink}. Hegel les cherche {green}dans des pratiques sociales et historiques{/green}. L'esprit n'est pas un être surnaturel : c'est {coral}l'espace des raisons que nous nous donnons et nous demandons les uns aux autres{/coral}.
+
+    **3. La lecture métaphysique {violet}révisée{/violet}.** {sky}Robert Stern{/sky} et d'autres répondent que Hegel parle bien {amber}du réel{/amber}, et non seulement de nos façons de penser. Mais son réel n'est pas un dieu caché. Ce sont {coral}les formes et les genres présents dans les choses{/coral}, comme chez {sky}Aristote{/sky}.
+
+    | Lecture | L'esprit est | Hegel est proche de |
+    | Traditionnelle | un Dieu qui se développe | Spinoza |
+    | Post-kantienne | un ensemble de pratiques | Kant |
+    | Révisée | la raison présente dans les choses | Aristote |
+
+    **Un même texte se lit donc de trois façons.** {yellow}« L'histoire est le progrès dans la conscience de la liberté » : un Dieu qui se révèle, des hommes qui apprennent à se tenir pour libres, ou une forme de vie qui s'accomplit ?{/yellow}
+
+    **L'enjeu touche Marx.** Quand il reproche à Hegel de faire de l'Idée {amber}un sujet{/amber}, il vise {pink}le Hegel de la première lecture{/pink}. Si la deuxième est la bonne, {coral}l'écart entre eux se réduit{/coral} : l'esprit serait déjà fait des rapports que les hommes nouent.
+
+    ! Aucune des trois n'est établie. Dans une copie, {green}dire quelle lecture on suit{/green} vaut mieux que {pink}parler de l'Esprit comme d'un personnage{/pink}.
+  points:
+  - id: "sep-hegel3-l6-p1"
+    sentence: "Les interprètes de Hegel se séparent sur une question : l'esprit est-il un ___ ?"
+    answer: "être"
+    alt: []
+  - id: "sep-hegel3-l6-p2"
+    sentence: "La lecture qui fait de l'Esprit **une sorte de Dieu** se développant dans le monde est la lecture ___ traditionnelle."
+    answer: "métaphysique"
+    alt: []
+  - id: "sep-hegel3-l6-p3"
+    sentence: "L'interprète qui parle d'un « esprit cosmique » chez Hegel est ___."
+    answer: "Charles Taylor"
+    alt: ["Taylor"]
+  - id: "sep-hegel3-l6-p4"
+    sentence: "La lecture de Robert Pippin et Terry Pinkard, qui fait de Hegel un **continuateur de Kant**, est dite ___."
+    answer: "post-kantienne"
+    alt: []
+  - id: "sep-hegel3-l6-p5"
+    sentence: "Pour cette lecture, les conditions du savoir ne sont pas dans un sujet hors du temps, mais dans des pratiques ___."
+    answer: "sociales"
+    alt: ["sociales et historiques", "historiques"]
+  - id: "sep-hegel3-l6-p6"
+    sentence: "La lecture métaphysique **révisée**, pour qui la raison est faite des formes présentes dans les choses, rapproche Hegel d'___."
+    answer: "Aristote"
+    alt: []
+  - id: "sep-hegel3-l6-p7"
+    sentence: "En reprochant à Hegel de faire de l'Idée un sujet, Marx vise la lecture qui fait de l'esprit un ___."
+    answer: "Dieu"
+    alt: []

@@ -1,0 +1,531 @@
+# Cours tiré de deux articles de la Stanford Encyclopedia of Philosophy :
+# « Hegel's Dialectics » de Julie E. Maybee (révision du 2 octobre 2020), en entier, et
+# « Georg Wilhelm Friedrich Hegel » de Paul Redding (révision du 19 septembre 2025), section 3.2 (la logique).
+#
+# Citations : Phénoménologie de l'esprit, traduction de Jean-Pierre Lefebvre (GF) ;
+# Encyclopédie et ses additions, traduction de Gilles Marmasse (Hegel, une philosophie de la
+# réconciliation), sauf le §81, traduction de Bernard Bourgeois (Vrin), d'après Christian Godin ; Le Capital, postface, traduction de Jean-Pierre Lefebvre (GEME).
+# Vocabulaire : « abolir » et « supprimer » pour aufheben, « entendement », « effectif ».
+#
+# Ajouté, absent des articles : la dernière leçon (ce que Marx garde de la dialectique).
+# Paraphrasé faute de texte français : le début de la Science de la logique (être, néant, devenir).
+# Écarté : le détail des déductions de la Logique (mesure, quantité, syllogismes) et la
+# formalisation par les logiques paraconsistantes, réduite à une thèse.
+
+id: "sep-hegel1"
+title: "La dialectique"
+subtitle: "La raison dans le monde, les trois moments, la négation déterminée, le tout, la contradiction"
+icon: "refresh-cw"
+color: "green"
+group: "Hegel : la dialectique, l'esprit, l'État"
+lessons:
+- id: "sep-hegel1-l1"
+  title: "La raison est dans le monde"
+  notes: |-
+    **Hegel hérite d'une question de Kant : que peut connaître la raison ? Sa réponse va plus loin que celle de Kant :** {coral}**la raison connaît les choses mêmes, parce qu'elle est à l'œuvre en elles**{/coral}**.**
+
+    **Tout part d'un doute de {sky}Hume{/sky}.** L'expérience montre des faits qui se suivent. Elle ne montre jamais {pink}qu'ils devaient se suivre{/pink}. La nécessité ne serait qu'{amber}une habitude de notre esprit{/amber}.
+
+    **{sky}Kant{/sky} sauve la nécessité, mais à un prix.** Elle vient de notre entendement, qui met en ordre ce que les sens reçoivent. Nous connaissons donc les choses {green}telles qu'elles nous apparaissent{/green}, jamais {pink}telles qu'elles sont en elles-mêmes{/pink}. Et quand la raison veut dépasser l'expérience, elle se contredit.
+
+    **Hegel refuse cette séparation.** Dire qu'il y a une {violet}chose en soi{/violet} inconnaissable, c'est {coral}déjà la penser{/coral} : elle n'est que l'idée vide d'un objet dont on a tout retiré. Kant a aussi eu tort de loger les concepts {pink}seulement dans nos têtes{/pink}. Hegel suit ici {sky}Aristote{/sky} contre Platon : la forme d'une chose n'est pas ailleurs, elle est {green}dans la chose{/green}, comme ce qui la fait être ce qu'elle est.
+
+    **Le sens du mot « vérité » s'en trouve changé.** On appelle d'habitude vraie {pink}une idée conforme à son objet{/pink}. Hegel appelle cela l'{amber}exactitude{/amber}. La vérité, au sens fort, est {teal}« l'accord d'un contenu avec soi »{/teal} (*Encyclopédie*, I, §24, addition) : {green}une chose est vraie quand elle est conforme à son propre concept{/green}. {yellow}On parle ainsi d'un « vrai ami » : celui qui est ce qu'un ami doit être.{/yellow}
+
+    **La conséquence est décisive.** Une chose peut exister et être {teal}« non vraie »{/teal} : {yellow}un mauvais État existe, et l'on peut en avoir une idée exacte{/yellow}. Mais il contredit ce qu'un État doit être. C'est pourquoi toute chose finie {coral}change et périt{/coral}. Ce mouvement, il faut maintenant le décrire : c'est la dialectique.
+
+    ? Concept : chez Hegel, non pas une idée dans notre tête, mais ce qu'une chose a à être, la forme qui l'organise de l'intérieur.
+
+    ! Hegel ne dit pas que {pink}le monde est créé par nos pensées{/pink}. Il dit que {green}ce qu'il y a de rationnel dans les choses est aussi ce que la pensée saisit{/green}.
+  points:
+  - id: "sep-hegel1-l1-p1"
+    sentence: "Pour Hegel, la raison connaît les choses mêmes parce qu'elle est __à l'œuvre en ___.__"
+    answer: "elles"
+    alt: []
+  - id: "sep-hegel1-l1-p2"
+    sentence: "Pour Hume, la **nécessité** que nous prêtons aux faits n'est qu'une ___ de notre esprit."
+    answer: "habitude"
+    alt: []
+  - id: "sep-hegel1-l1-p3"
+    sentence: "Le philosophe pour qui nous connaissons les choses __telles qu'elles nous apparaissent__, et jamais en elles-mêmes, est ___."
+    answer: "Kant"
+    alt: []
+  - id: "sep-hegel1-l1-p4"
+    sentence: "L'objet **inconnaissable** dont Hegel dit qu'il n'est qu'une pensée vide s'appelle ___."
+    answer: "la chose en soi"
+    alt: ["chose en soi"]
+  - id: "sep-hegel1-l1-p5"
+    sentence: "En logeant la forme **dans** la chose, et non dans un autre monde, Hegel suit ___ contre Platon."
+    answer: "Aristote"
+    alt: []
+  - id: "sep-hegel1-l1-p6"
+    sentence: "L'accord d'une idée avec son objet n'est pour Hegel que de l'___."
+    answer: "exactitude"
+    alt: []
+  - id: "sep-hegel1-l1-p7"
+    sentence: "Au sens philosophique, la **vérité** « signifie l'accord d'un contenu avec ___ »"
+    answer: "soi"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, I, §24, addition."
+  - id: "sep-hegel1-l1-p8"
+    sentence: "L'exemple de l'accord d'une chose avec son concept que Hegel tire du langage courant est celui du « vrai ___ »."
+    answer: "ami"
+    alt: []
+  - id: "sep-hegel1-l1-p9"
+    sentence: "Une chose peut exister et manquer de vérité : « un mauvais État est un État ___ »"
+    answer: "non vrai"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, I, §24, addition."
+  - id: "sep-hegel1-l1-p10"
+    sentence: "Ce qu'une chose **a à être**, et qui l'organise de l'intérieur, Hegel l'appelle son ___."
+    answer: "concept"
+    alt: []
+- id: "sep-hegel1-l2"
+  title: "Les trois moments de la pensée"
+  notes: |-
+    **Si la raison est dans les choses, il faut une pensée capable de suivre leur mouvement. Hegel y distingue** {coral}**trois moments, qui ne sont pas trois facultés mais les étapes d'une même pensée**{/coral}**.**
+
+    **1. L'{violet}entendement{/violet} fixe.** Il {amber}sépare et définit{/amber} : {yellow}le fini est le fini, l'infini est l'infini{/yellow}. Ce travail est nécessaire, car on ne pense rien sans distinguer. Son tort est de croire {pink}que ses distinctions sont définitives{/pink}. Il pense alors par {teal}« ou bien ou bien »{/teal} (*Encyclopédie*, I, §32, addition) : le monde est fini ou il est infini, il faut choisir.
+
+    **2. Le moment {violet}dialectique{/violet} défait.** Poussée jusqu'au bout, chaque détermination {coral}passe dans son contraire{/coral}. Hegel le définit ainsi : {teal}« Le moment dialectique est la propre auto-suppression de telles déterminations finies, et leur passage dans leurs opposées »{/teal} (*Encyclopédie*, I, §81). Le mot qui compte est {amber}« auto-suppression »{/amber} : ce n'est pas nous qui réfutons l'idée du dehors, elle se défait elle-même.
+
+    {yellow}Prenons l'infini. On l'oppose au fini, et on le place de l'autre côté. Mais ce qui a le fini en face de soi est limité par lui : cet infini-là est donc fini.{/yellow}
+
+    **3. Le moment {violet}spéculatif{/violet} réunit.** Il saisit {coral}l'unité des deux opposés{/coral}. {yellow}Le véritable infini n'est pas à côté du fini, il le contient.{/yellow} C'est le résultat positif de ce qui semblait une ruine.
+
+    | | Ce qu'il fait | Sur l'infini |
+    | Entendement | il sépare | l'infini s'oppose au fini |
+    | Dialectique | il renverse | cet infini est limité, donc fini |
+    | Spéculatif | il réunit | l'infini contient le fini |
+
+    **D'où vient ce mot de dialectique ?** De {sky}Platon{/sky}, chez qui des {pink}personnes{/pink} s'opposent dans un dialogue. Chez Hegel, ce sont les {green}déterminations elles-mêmes{/green} qui s'opposent. Personne n'a besoin de les contredire.
+
+    ? Spéculatif : se dit de la pensée qui saisit ensemble ce que l'entendement oppose ; rien à voir avec une supposition hasardeuse.
+
+    ! Hegel ne méprise pas l'entendement. {pink}Le supprimer rendrait la pensée confuse{/pink} ; {green}il faut le traverser{/green}.
+  points:
+  - id: "sep-hegel1-l2-p1"
+    sentence: "Chez Hegel, l'entendement, la dialectique et le spéculatif sont __trois ___ d'une même pensée__."
+    answer: "moments"
+    alt: []
+  - id: "sep-hegel1-l2-p2"
+    sentence: "Le moment de la pensée qui **sépare** et définit s'appelle ___."
+    answer: "l'entendement"
+    alt: ["entendement"]
+  - id: "sep-hegel1-l2-p3"
+    sentence: "La manière dont pense l'**entendement** : « le strict ___ »"
+    answer: "ou bien ou bien"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, I, §32, addition."
+  - id: "sep-hegel1-l2-p4"
+    sentence: "Le moment où chaque détermination **passe dans son contraire** est le moment ___."
+    answer: "dialectique"
+    alt: []
+  - id: "sep-hegel1-l2-p5"
+    sentence: "Le moment qui saisit **l'unité** des opposés est le moment ___."
+    answer: "spéculatif"
+    alt: []
+  - id: "sep-hegel1-l2-p6"
+    sentence: "La définition du moment **dialectique** : « la propre ___ de telles déterminations finies, et leur passage dans leurs opposées »"
+    answer: "auto-suppression"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, I, §81."
+  - id: "sep-hegel1-l2-p7"
+    sentence: "La définition du moment **dialectique** : « la propre auto-suppression de telles déterminations finies, et leur passage dans ___ »"
+    answer: "leurs opposées"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, I, §81."
+  - id: "sep-hegel1-l2-p8"
+    sentence: "La définition du moment **dialectique** : « ___ »"
+    answer: "la propre auto-suppression de telles déterminations finies, et leur passage dans leurs opposées"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, I, §81."
+  - id: "sep-hegel1-l2-p9"
+    sentence: "« la propre auto-suppression de telles déterminations finies, et leur passage dans leurs opposées » (Hegel, *Encyclopédie des sciences philosophiques*, ___)"
+    answer: "I, §81"
+    alt: ["I §81"]
+    citation: true
+  - id: "sep-hegel1-l2-p10"
+    sentence: "Un infini placé **en face** du fini est en réalité fini, parce que le fini le ___."
+    answer: "limite"
+    alt: []
+  - id: "sep-hegel1-l2-p11"
+    sentence: "Le véritable infini, pour Hegel, ne s'oppose pas au fini : il le ___."
+    answer: "contient"
+    alt: []
+  - id: "sep-hegel1-l2-p12"
+    sentence: "La dialectique oppose des __personnes__ chez ___, et des déterminations chez Hegel."
+    answer: "Platon"
+    alt: []
+- id: "sep-hegel1-l3"
+  title: "La négation déterminée"
+  notes: |-
+    **Le moment dialectique détruit ce qu'on tenait pour vrai. Pourquoi la pensée n'aboutit-elle pas au vide ? Parce que** {coral}**nier quelque chose de précis, c'est obtenir quelque chose de précis**{/coral}**.**
+
+    **Hegel s'oppose ici au {violet}scepticisme{/violet}.** Le sceptique montre que toute thèse se contredit, et il a raison. Mais il en conclut que tout savoir est nul. Il {teal}« ne voit jamais dans le résultat que le pur Rien, et fait abstraction de ce que ce néant est précisément le néant de ce dont il résulte »{/teal} (*Phénoménologie de l'esprit*, Introduction).
+
+    **L'erreur tient à un oubli.** Quand une thèse échoue, elle échoue {amber}d'une certaine manière{/amber}. {yellow}Celui qui a cru que la terre était plate, puis a vu un bateau disparaître par la coque, ne sait pas rien : il sait que la surface est courbe.{/yellow} Le résultat {green}garde la trace de ce qu'il nie{/green}.
+
+    **Hegel appelle cela la {violet}négation déterminée{/violet}.** Dès qu'on la comprend ainsi, {teal}« une forme nouvelle a surgi »{/teal} aussitôt (même passage). Cette forme est plus riche que la première, puisqu'elle contient {amber}la première et sa critique{/amber}. {coral}La négation fait donc avancer.{/coral}
+
+    | | Il nie | Il obtient |
+    | Sceptique | toute thèse | rien |
+    | Hegel | une thèse déterminée | une thèse plus riche |
+
+    **On comprend alors la phrase célèbre de la Préface.** Une pensée du divin tombe dans la fadeur {teal}« lorsqu'il y manque le sérieux, la douleur, la patience et le travail du négatif »{/teal} (*Phénoménologie de l'esprit*, Préface). Le négatif {pink}n'est pas un accident à éviter{/pink} : il {green}travaille{/green}, c'est par lui que la vérité se fait.
+
+    **Et la philosophie sceptique elle-même ?** Elle n'est pas rejetée. Elle devient {coral}un moment de la philosophie{/coral}, celui de la dialectique. Hegel lui reproche seulement de s'arrêter trop tôt.
+
+    ? Négation déterminée : négation d'un contenu précis, dont le résultat est lui-même un contenu nouveau qui conserve ce qu'il a nié.
+  points:
+  - id: "sep-hegel1-l3-p1"
+    sentence: "Pour Hegel, nier quelque chose de précis, ce n'est pas obtenir rien, mais __un ___ nouveau__."
+    answer: "contenu"
+    alt: []
+  - id: "sep-hegel1-l3-p2"
+    sentence: "La doctrine qui voit que tout savoir se contredit et en conclut qu'il est **nul** est ___."
+    answer: "le scepticisme"
+    alt: ["scepticisme"]
+  - id: "sep-hegel1-l3-p3"
+    sentence: "Le tort du **sceptique** : il « ne voit jamais dans le résultat que ___ »"
+    answer: "le pur Rien"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Phénoménologie de l'esprit*, Introduction."
+  - id: "sep-hegel1-l3-p4"
+    sentence: "Ce que le **sceptique** oublie : « ce néant est précisément le néant de ___ »"
+    answer: "ce dont il résulte"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Phénoménologie de l'esprit*, Introduction."
+  - id: "sep-hegel1-l3-p5"
+    sentence: "La négation qui **conserve** ce qu'elle nie s'appelle, chez Hegel, la négation ___."
+    answer: "déterminée"
+    alt: []
+  - id: "sep-hegel1-l3-p6"
+    sentence: "L'effet d'une négation bien comprise : « ___ a surgi »"
+    answer: "une forme nouvelle"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Phénoménologie de l'esprit*, Introduction."
+  - id: "sep-hegel1-l3-p7"
+    sentence: "Ce qui manque à une pensée fade du **divin** : « le sérieux, la douleur, la patience et ___ »"
+    answer: "le travail du négatif"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Phénoménologie de l'esprit*, Préface."
+  - id: "sep-hegel1-l3-p8"
+    sentence: "Ce qui manque à une pensée fade du **divin** : « le sérieux, ___ et le travail du négatif »"
+    answer: "la douleur, la patience"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Phénoménologie de l'esprit*, Préface."
+  - id: "sep-hegel1-l3-p9"
+    sentence: "Ce qui manque à une pensée fade du **divin** : « ___ »"
+    answer: "le sérieux, la douleur, la patience et le travail du négatif"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Phénoménologie de l'esprit*, Préface."
+  - id: "sep-hegel1-l3-p10"
+    sentence: "« le sérieux, la douleur, la patience et le travail du négatif » (Hegel, *Phénoménologie de l'esprit*, ___)"
+    answer: "Préface"
+    alt: []
+    citation: true
+  - id: "sep-hegel1-l3-p11"
+    sentence: "Hegel reproche au sceptique non pas de nier, mais de __s'arrêter trop ___.__"
+    answer: "tôt"
+    alt: []
+- id: "sep-hegel1-l4"
+  title: "Être, néant, devenir"
+  notes: |-
+    **La négation déterminée doit pouvoir s'exercer dès la première pensée. Hegel ouvre donc la** ***Science de la logique*** **par la plus pauvre de toutes :** {coral}**l'être, sans rien de plus**{/coral}**.**
+
+    **Pourquoi commencer là ?** Une philosophie ne doit {amber}rien présupposer{/amber}. Or dire d'une chose qu'elle est rouge ou grande, c'est déjà supposer beaucoup. Dire seulement qu'elle {green}est{/green}, c'est le minimum.
+
+    **1. L'{violet}être{/violet} pur.** Que pense-t-on quand on pense « être », sans dire quoi ? {coral}Aucun contenu.{/coral} La moindre précision en ferait déjà telle ou telle chose.
+
+    **2. Le {violet}néant{/violet}.** Penser sans aucun contenu, c'est penser le néant. L'être {coral}est donc passé dans son contraire{/coral}. L'inverse vaut aussi : le néant, puisqu'on le pense, {amber}est{/amber} à sa façon.
+
+    **3. Le {violet}devenir{/violet}.** Que reste-t-il de stable ? Ni l'être, ni le néant, mais {green}le passage de l'un dans l'autre{/green}. Devenir, c'est {yellow}naître{/yellow}, aller du néant à l'être, ou {yellow}périr{/yellow}, aller de l'être au néant. Voilà la première pensée concrète.
+
+    | Étape | Ce qu'on pense | Ce qui s'y découvre |
+    | Être | la présence pure | elle est vide |
+    | Néant | l'absence pure | elle est pensée, donc elle est |
+    | Devenir | le passage | il contient les deux |
+
+    **Que sont devenus l'être et le néant ?** Ils ne sont plus des pensées indépendantes, mais ils n'ont pas disparu. Hegel a pour cela un verbe, {blue}*aufheben*{/blue}, qui a en allemand deux sens contraires : {pink}supprimer{/pink} et {green}conserver{/green}. S'y ajoute une idée d'élévation. L'être et le néant sont supprimés {amber}comme réalités séparées{/amber}, et conservés {amber}comme moments du devenir{/amber}.
+
+    **La langue courante connaît déjà ce double sens.** {yellow}On conserve un fruit en le retirant à l'air libre : on supprime son état immédiat pour le garder.{/yellow}
+
+    ? *Aufhebung* : opération qui supprime une chose dans son indépendance et la conserve comme partie d'un tout plus riche ; on traduit par « suppression », « abolition », « dépassement » ou « relève ».
+
+    ! {pink}Le devenir n'est pas un mélange d'être et de néant.{/pink} C'est {green}leur passage l'un dans l'autre{/green}, et lui seul est réel.
+  points:
+  - id: "sep-hegel1-l4-p1"
+    sentence: "La *Science de la logique* s'ouvre sur la pensée la plus **pauvre**, celle de l'___."
+    answer: "être"
+    alt: []
+  - id: "sep-hegel1-l4-p2"
+    sentence: "Hegel commence par l'être parce qu'une philosophie ne doit rien ___."
+    answer: "présupposer"
+    alt: ["supposer"]
+  - id: "sep-hegel1-l4-p3"
+    sentence: "Parce qu'il est pensé **sans aucun contenu**, l'être pur se révèle identique au ___."
+    answer: "néant"
+    alt: []
+  - id: "sep-hegel1-l4-p4"
+    sentence: "L'unité de l'être et du néant, leur **passage** l'un dans l'autre, s'appelle le ___."
+    answer: "devenir"
+    alt: []
+  - id: "sep-hegel1-l4-p5"
+    sentence: "Aller **du néant à l'être**, c'est ___."
+    answer: "naître"
+    alt: ["la naissance", "apparaître"]
+  - id: "sep-hegel1-l4-p6"
+    sentence: "Le verbe allemand qui signifie à la fois supprimer et conserver est ___."
+    answer: "aufheben"
+    alt: []
+  - id: "sep-hegel1-l4-p7"
+    sentence: "Le verbe *aufheben* a deux sens **contraires** : supprimer et ___."
+    answer: "conserver"
+    alt: ["garder"]
+  - id: "sep-hegel1-l4-p8"
+    sentence: "L'être et le néant sont conservés dans le devenir, non plus à part, mais comme ses ___."
+    answer: "moments"
+    alt: []
+- id: "sep-hegel1-l5"
+  title: "Le vrai est le tout"
+  notes: |-
+    **Chaque pensée se défait et donne la suivante. Aucune ne peut donc être vraie toute seule :** {coral}**la vérité n'est pas une phrase, c'est l'ensemble du mouvement**{/coral}**.**
+
+    **Hegel le dit dans la Préface de la** ***Phénoménologie de l'esprit*** **:** {teal}« Le vrai est le Tout. Mais le Tout n'est que l'essence s'accomplissant définitivement par son développement »{/teal}. La seconde phrase interdit un contresens. Le tout n'est pas {pink}une somme déjà faite{/pink}, il est {green}un développement{/green}.
+
+    **Il faut donc aller jusqu'au bout pour savoir ce qu'est une chose.** De l'{violet}Absolu{/violet}, c'est-à-dire de ce qui ne dépend de rien d'autre, il faut dire {teal}« qu'il est essentiellement résultat, qu'il n'est qu'à la fin ce qu'il est en vérité »{/teal} (même passage). Hegel vise {sky}Schelling{/sky}, qui pose l'Absolu d'emblée, comme une unité où toute différence s'efface. C'est {teal}« la nuit où, comme on dit, toutes les vaches sont noires »{/teal}.
+
+    **L'image de la plante rend la chose sensible.** {yellow}La fleur fait disparaître le bourgeon, et le fruit la fleur. On dirait qu'ils se réfutent. Ils sont pourtant les moments d'une même vie, et chacun est nécessaire.{/yellow} {coral}Il en va de même des philosophies :{/coral} elles ne s'annulent pas, elles se succèdent comme les moments d'une seule vérité.
+
+    **Cela renverse deux mots courants.** Est {violet}abstrait{/violet} {pink}ce qu'on isole du tout{/pink}, même si on le voit et le touche. Est {violet}concret{/violet} {green}ce qu'on pense avec toutes ses relations{/green}. Le concret n'est donc pas au début, dans la sensation, mais à la fin, dans la pensée complète.
+
+    **La philosophie doit alors être un {violet}système{/violet}.** Un contenu isolé n'est qu'une opinion. Hors du tout, il n'a pas {teal}« sa justification »{/teal}. Ce tout {teal}« se présente de ce fait comme un cercle de cercles »{/teal} (*Encyclopédie*, I, §15) : {amber}chaque partie est complète, et chacune conduit à la suivante{/amber}.
+
+    ? En soi, pour soi : est *en soi* ce qui n'est encore que possible ou caché, comme l'arbre dans le germe ; est *pour soi* ce qui s'est développé et se sait tel.
+  points:
+  - id: "sep-hegel1-l5-p1"
+    sentence: "La formule hégélienne de la **vérité** : « Le vrai est ___ »"
+    answer: "le Tout"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Phénoménologie de l'esprit*, Préface."
+  - id: "sep-hegel1-l5-p2"
+    sentence: "Le tout n'est pas une somme : il « n'est que l'essence s'accomplissant définitivement par ___ »"
+    answer: "son développement"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Phénoménologie de l'esprit*, Préface."
+  - id: "sep-hegel1-l5-p3"
+    sentence: "Ce qu'il faut dire de l'**Absolu** : « il est essentiellement ___, qu'il n'est qu'à la fin ce qu'il est en vérité »"
+    answer: "résultat"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Phénoménologie de l'esprit*, Préface."
+  - id: "sep-hegel1-l5-p4"
+    sentence: "L'image qui raille un Absolu **sans différences** : « la nuit où, comme on dit, toutes ___ »"
+    answer: "les vaches sont noires"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Phénoménologie de l'esprit*, Préface."
+  - id: "sep-hegel1-l5-p5"
+    sentence: "Par l'image de la nuit, Hegel vise l'Absolu de ___."
+    answer: "Schelling"
+    alt: []
+  - id: "sep-hegel1-l5-p6"
+    sentence: "L'image par laquelle Hegel montre que les philosophies se succèdent **sans s'annuler** est celle du bourgeon, de la fleur et du ___."
+    answer: "fruit"
+    alt: []
+  - id: "sep-hegel1-l5-p7"
+    sentence: "Hegel appelle ___ ce qu'on **isole** du tout, même si on le voit et le touche."
+    answer: "abstrait"
+    alt: []
+  - id: "sep-hegel1-l5-p8"
+    sentence: "Hegel appelle ___ ce qu'on pense avec **toutes ses relations**."
+    answer: "concret"
+    alt: []
+  - id: "sep-hegel1-l5-p9"
+    sentence: "La forme du **système** : « un cercle de ___ »"
+    answer: "cercles"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, I, §15."
+  - id: "sep-hegel1-l5-p10"
+    sentence: "Ce qui n'est encore que **possible**, comme l'arbre dans le germe, est chez Hegel ___."
+    answer: "en soi"
+    alt: []
+  - id: "sep-hegel1-l5-p11"
+    sentence: "Ce qui s'est développé **et se sait tel** est chez Hegel ___."
+    answer: "pour soi"
+    alt: []
+- id: "sep-hegel1-l6"
+  title: "La contradiction est-elle dans les choses ?"
+  notes: |-
+    **Un mouvement, un tout, des opposés réunis : on résume souvent cela par « thèse, antithèse, synthèse ». C'est trahir Hegel, pour qui** {coral}**la contradiction appartient aux choses, et non à un schéma qu'on leur applique**{/coral}**.**
+
+    **D'abord, la formule n'est pas de lui.** Elle vient de {sky}Fichte{/sky}, et ce sont des commentateurs qui l'ont attribuée à Hegel. Il connaît les suites de trois termes, mais il se moque de qui en fait une recette : ce n'est plus qu'un {teal}« schéma sans vie »{/teal} (*Phénoménologie de l'esprit*, Préface).
+
+    **Ensuite, elle égare sur le fond.** Elle suggère qu'on va chercher {pink}au-dehors{/pink} une thèse opposée, puis un compromis. Chez Hegel, l'opposé {green}sort de la première détermination elle-même{/green}. On nomme cela la {violet}nécessité immanente{/violet} : {amber}l'enchaînement ne doit rien à celui qui pense{/amber}.
+
+    **Mais peut-on admettre une contradiction réelle ?** Hegel l'affirme sans réserve : {teal}« Il n'y a absolument rien, en quoi la contradiction […] ne puisse et ne doive être montrée »{/teal} (*Encyclopédie*, I, §89, remarque). {yellow}Un corps en mouvement est ici, et déjà n'y est plus. Un vivant a besoin de ce qu'il n'est pas.{/yellow} Se contredire, pour une chose finie, c'est {coral}être poussée à changer{/coral}.
+
+    **{sky}Karl Popper{/sky} y voit une faute mortelle.** D'une contradiction, en logique classique, {amber}on peut déduire n'importe quoi{/amber}. Accepter les contradictions, c'est donc renoncer à critiquer. Hegel se mettrait à l'abri de toute réfutation.
+
+    **Deux réponses sont possibles :**
+    - **Hegel n'accepte pas les contradictions, il les {green}résout{/green}.** Une contradiction oblige à passer à une pensée plus riche. {coral}Il respecte donc le principe à sa façon : on ne peut pas y demeurer.{/coral}
+    - **Certaines contradictions sont vraies.** {sky}Graham Priest{/sky} construit des logiques où une contradiction {amber}n'entraîne pas tout{/amber}. Hegel serait alors un précurseur.
+
+    ! Hegel ne dit pas que {pink}toute phrase contradictoire est vraie{/pink}. {green}« Un cercle carré » n'explique rien{/green} : seule compte la contradiction qui fait bouger une chose.
+  points:
+  - id: "sep-hegel1-l6-p1"
+    sentence: "Pour Hegel, la contradiction n'est pas dans un schéma qu'on applique : elle est __dans les ___ mêmes__."
+    answer: "choses"
+    alt: []
+  - id: "sep-hegel1-l6-p2"
+    sentence: "La formule « thèse, antithèse, synthèse » ne vient pas de Hegel, mais de ___."
+    answer: "Fichte"
+    alt: []
+  - id: "sep-hegel1-l6-p3"
+    sentence: "Ce que devient la suite de trois termes dont on fait une **recette** : un « ___ »"
+    answer: "schéma sans vie"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Phénoménologie de l'esprit*, Préface."
+  - id: "sep-hegel1-l6-p4"
+    sentence: "L'enchaînement qui ne doit rien à celui qui pense, parce que l'opposé sort de la première idée, s'appelle la nécessité ___."
+    answer: "immanente"
+    alt: []
+  - id: "sep-hegel1-l6-p5"
+    sentence: "L'universalité de la **contradiction** : « Il n'y a ___, en quoi la contradiction […] ne puisse et ne doive être montrée »"
+    answer: "absolument rien"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Encyclopédie des sciences philosophiques*, I, §89, remarque."
+  - id: "sep-hegel1-l6-p6"
+    sentence: "L'exemple de contradiction réelle où un corps **est ici et déjà n'y est plus** est le ___."
+    answer: "mouvement"
+    alt: []
+  - id: "sep-hegel1-l6-p7"
+    sentence: "Pour une chose finie, se contredire, c'est être poussée à ___."
+    answer: "changer"
+    alt: []
+  - id: "sep-hegel1-l6-p8"
+    sentence: "Le philosophe qui reproche à Hegel de se mettre **à l'abri de toute réfutation** est ___."
+    answer: "Popper"
+    alt: ["Karl Popper"]
+  - id: "sep-hegel1-l6-p9"
+    sentence: "En logique classique, d'une contradiction on peut déduire ___."
+    answer: "n'importe quoi"
+    alt: ["tout"]
+  - id: "sep-hegel1-l6-p10"
+    sentence: "Une contradiction n'est pas chez Hegel un lieu où demeurer : elle demande à être ___."
+    answer: "résolue"
+    alt: ["surmontée", "dépassée"]
+  - id: "sep-hegel1-l6-p11"
+    sentence: "Le logicien contemporain pour qui certaines **contradictions sont vraies** est ___."
+    answer: "Priest"
+    alt: ["Graham Priest"]
+- id: "sep-hegel1-l7"
+  title: "Ce que Marx garde de la dialectique"
+  notes: |-
+    **La dialectique décrit le mouvement des choses. Marx la reprend, mais il change ce qui se meut :** {coral}**ce n'est plus la pensée qui produit le réel, c'est le réel qui se réfléchit dans la pensée**{/coral}**.**
+
+    **Marx s'en explique dans la postface de la seconde édition du** ***Capital*** **(1873).** Il rappelle d'abord sa dette. À une époque où l'on traite Hegel en {teal}« chien crevé »{/teal}, il se déclare {teal}« ouvertement […] disciple de ce grand penseur »{/teal}. Hegel a été {teal}« le premier »{/teal} à exposer les formes générales du mouvement dialectique.
+
+    **Puis il dit l'opposition.** Chez Hegel, l'Idée est {teal}« le démiurge du réel »{/teal} : {pink}la pensée serait un sujet autonome dont les choses seraient la manifestation{/pink}. Chez Marx, c'est l'inverse : {teal}« l'idéel n'est rien d'autre que le matériel transposé et traduit dans la tête de l'homme »{/teal}.
+
+    **De là l'image du retournement.** Chez Hegel, la dialectique {teal}« est sur la tête. Il faut la retourner pour découvrir le noyau rationnel sous l'enveloppe mystique »{/teal}. Deux choses sont donc à distinguer :
+
+    | | Ce que c'est | Ce qu'en fait Marx |
+    | Enveloppe mystique | l'Idée produit le réel | il la rejette |
+    | Noyau rationnel | toute forme passe par sa négation | il le garde |
+
+    **Pourquoi garder ce noyau ?** Parce qu'il est {amber}critique{/amber}. Comprendre une société comme un moment, c'est comprendre {coral}qu'elle finira{/coral}. La dialectique inclut dans l'intelligence de ce qui existe {teal}« l'intelligence de sa négation, de sa destruction nécessaire »{/teal}. {yellow}Le capitalisme n'est pas l'ordre naturel de l'économie : c'est une forme née un jour, que ses contradictions poussent vers sa fin.{/yellow}
+
+    **Une même méthode peut donc servir deux causes.** Sous sa forme mystifiée, elle semblait {pink}glorifier l'état de choses existant{/pink}. Sous sa forme rationnelle, elle est, dit Marx, {teal}« critique et révolutionnaire »{/teal}.
+
+    ! Retourner la dialectique, ce n'est pas {pink}garder la méthode et changer seulement d'exemples{/pink}. {green}Si la pensée ne produit plus le réel, il faut étudier chaque société pour elle-même{/green}, et non la déduire.
+  points:
+  - id: "sep-hegel1-l7-p1"
+    sentence: "Pour Marx, à l'inverse de Hegel, ce n'est pas la pensée qui produit le réel, mais __le ___ qui se réfléchit dans la pensée__."
+    answer: "réel"
+    alt: []
+  - id: "sep-hegel1-l7-p2"
+    sentence: "Marx s'explique sur la dialectique de Hegel dans la **postface** de la seconde édition du ___."
+    answer: "Capital"
+    alt: []
+  - id: "sep-hegel1-l7-p3"
+    sentence: "Ce que Hegel fait de l'**Idée**, selon Marx : elle est « ___ du réel »"
+    answer: "le démiurge"
+    alt: []
+    citation: true
+    explanation: "Marx, *Le Capital*, I, postface."
+  - id: "sep-hegel1-l7-p4"
+    sentence: "Contre Hegel, Marx soutient que « l'idéel n'est rien d'autre que ___ transposé et traduit dans la tête de l'homme »"
+    answer: "le matériel"
+    alt: []
+    citation: true
+    explanation: "Marx, *Le Capital*, I, postface."
+  - id: "sep-hegel1-l7-p5"
+    sentence: "Contre Hegel, Marx soutient que « l'idéel n'est rien d'autre que le matériel ___ dans la tête de l'homme »"
+    answer: "transposé et traduit"
+    alt: []
+    citation: true
+    explanation: "Marx, *Le Capital*, I, postface."
+  - id: "sep-hegel1-l7-p6"
+    sentence: "Contre Hegel, Marx soutient que « ___ »"
+    answer: "l'idéel n'est rien d'autre que le matériel transposé et traduit dans la tête de l'homme"
+    alt: []
+    citation: true
+    explanation: "Marx, *Le Capital*, I, postface."
+  - id: "sep-hegel1-l7-p7"
+    sentence: "« l'idéel n'est rien d'autre que le matériel transposé et traduit dans la tête de l'homme » (Marx, *Le Capital*, ___)"
+    answer: "I, postface"
+    alt: ["I postface"]
+    citation: true
+  - id: "sep-hegel1-l7-p8"
+    sentence: "Le but du **retournement** : « Il faut la retourner pour découvrir ___ sous l'enveloppe mystique »"
+    answer: "le noyau rationnel"
+    alt: []
+    citation: true
+    explanation: "Marx, *Le Capital*, I, postface."
+  - id: "sep-hegel1-l7-p9"
+    sentence: "Le but du **retournement** : « Il faut la retourner pour découvrir le noyau rationnel sous ___ »"
+    answer: "l'enveloppe mystique"
+    alt: []
+    citation: true
+    explanation: "Marx, *Le Capital*, I, postface."
+  - id: "sep-hegel1-l7-p10"
+    sentence: "Le but du **retournement** : « ___ »"
+    answer: "Il faut la retourner pour découvrir le noyau rationnel sous l'enveloppe mystique"
+    alt: []
+    citation: true
+    explanation: "Marx, *Le Capital*, I, postface."
+  - id: "sep-hegel1-l7-p11"
+    sentence: "La dialectique inclut dans l'intelligence de ce qui existe « l'intelligence de sa négation, de ___ »"
+    answer: "sa destruction nécessaire"
+    alt: []
+    citation: true
+    explanation: "Marx, *Le Capital*, I, postface."
+  - id: "sep-hegel1-l7-p12"
+    sentence: "La dialectique **rationnelle** « est, dans son essence, ___ »"
+    answer: "critique et révolutionnaire"
+    alt: []
+    citation: true
+    explanation: "Marx, *Le Capital*, I, postface."
+  - id: "sep-hegel1-l7-p13"
+    sentence: "Sous sa forme **mystifiée**, la dialectique semblait glorifier l'état de choses ___."
+    answer: "existant"
+    alt: []

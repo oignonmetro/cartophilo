@@ -1,0 +1,499 @@
+# Cours tiré de l'article « Hegel's Aesthetics » de Stephen Houlgate, Stanford Encyclopedia of
+# Philosophy (révision du 3 avril 2024), en entier.
+#
+# Citations de l'Esthétique : traduction de Charles Bénard, revue et complétée par Benoît
+# Timmermans et Paolo Zaccaria (Le Livre de poche).
+# Vocabulaire de cette traduction : « idée », « idéal », « forme symbolique », « intériorité ».
+#
+# Les cours d'esthétique ont été publiés après la mort de Hegel par son élève Hotho, d'après
+# des notes : signalé dans la leçon sur la fin de l'art.
+# Écarté : le détail des genres (satire, ballade), la polémique contre l'ironie romantique.
+
+id: "sep-hegel5"
+title: "L'esthétique"
+subtitle: "Le beau et la liberté, l'idéal, les trois formes de l'art, la fin de l'art, les arts, la tragédie"
+icon: "palette"
+color: "green"
+group: "Hegel : la dialectique, l'esprit, l'État"
+lessons:
+- id: "sep-hegel5-l1"
+  title: "Le beau, apparence sensible de l'idée"
+  notes: |-
+    **L'art est la première forme où l'esprit se connaît. Il faut donc écarter deux idées courantes : l'art n'est ni une copie, ni un simple agrément.** {coral}**Il rend la vérité visible**{/coral}**.**
+
+    **L'art n'imite pas la nature.** À vouloir la copier, il {teal}« ressemble à un ver qui rampe derrière un éléphant »{/teal} (*Esthétique*, Introduction) : {pink}l'effort est inutile et perdu d'avance{/pink}. Et l'art est {green}supérieur à la nature{/green}, puisqu'il vient de l'esprit. {coral}C'est pourquoi Hegel traite du beau dans l'art{/coral}, et non du beau naturel.
+
+    **Alors, pourquoi l'homme fait-il des œuvres ?** Pour {amber}se retrouver dans ce qui est hors de lui{/amber}. {yellow}Un enfant jette des pierres dans le fleuve et admire les cercles : il voit son œuvre.{/yellow} L'art est cette activité portée à son sommet.
+
+    **D'où la définition du {violet}beau{/violet} :** {teal}« Le beau se détermine donc comme l'apparence sensible de l'idée »{/teal} (*Esthétique*, première partie, chap. I). Deux mots comptent :
+    - {amber}**Idée**{/amber} : non une opinion, mais {green}la vérité{/green}, l'esprit et sa liberté.
+    - {amber}**Apparence**{/amber} : non {pink}une illusion{/pink}, mais ce qui {green}paraît{/green}, comme une lumière qui se montre.
+
+    **Hegel corrige ainsi {sky}Kant{/sky}.** Pour Kant, le beau est {pink}un sentiment du sujet{/pink}, le libre jeu de ses facultés. Pour Hegel, il est {green}dans l'objet{/green}, qui a en lui-même de la liberté. {sky}Schiller{/sky} avait ouvert la voie. Il a eu {teal}« le grand mérite d'avoir brisé la subjectivité et l'abstraction kantienne »{/teal} (Introduction) : il a vu dans la beauté {coral}la réconciliation du sensible et de la raison{/coral}.
+
+    | | Où est le beau | Ce qu'il est |
+    | Kant | dans le sujet | le libre jeu des facultés |
+    | Schiller | entre sens et raison | leur réconciliation |
+    | Hegel | dans l'œuvre | la vérité rendue sensible |
+
+    ! L'œuvre n'est pas {pink}une idée abstraite habillée d'images{/pink} : cela, c'est l'allégorie. Dans une œuvre belle, {green}le sens et la forme ne se séparent pas{/green}.
+  points:
+  - id: "sep-hegel5-l1-p1"
+    sentence: "La fonction de l'art, pour Hegel, est de rendre la ___ visible."
+    answer: "vérité"
+    alt: []
+  - id: "sep-hegel5-l1-p2"
+    sentence: "L'art qui imite la **nature** « ressemble à un ver qui rampe derrière ___ »"
+    answer: "un éléphant"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Esthétique*, Introduction."
+  - id: "sep-hegel5-l1-p3"
+    sentence: "L'art est supérieur à la nature parce qu'il vient de l'___."
+    answer: "esprit"
+    alt: []
+  - id: "sep-hegel5-l1-p4"
+    sentence: "L'exemple de l'enfant qui admire son œuvre est celui des cercles qu'il fait dans l'eau en jetant des ___."
+    answer: "pierres"
+    alt: []
+  - id: "sep-hegel5-l1-p5"
+    sentence: "La définition du **beau** : « l'apparence sensible de ___ »"
+    answer: "l'idée"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Esthétique*, première partie, chap. I."
+  - id: "sep-hegel5-l1-p6"
+    sentence: "La définition du **beau** : « ___ de l'idée »"
+    answer: "l'apparence sensible"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Esthétique*, première partie, chap. I."
+  - id: "sep-hegel5-l1-p7"
+    sentence: "La définition du **beau** : « ___ »"
+    answer: "l'apparence sensible de l'idée"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Esthétique*, première partie, chap. I."
+  - id: "sep-hegel5-l1-p8"
+    sentence: "Kant place le beau dans le sujet ; Hegel le place dans l'___."
+    answer: "objet"
+    alt: ["œuvre"]
+  - id: "sep-hegel5-l1-p9"
+    sentence: "Celui qui, avant Hegel, a vu dans la beauté la **réconciliation** du sensible et de la raison est ___."
+    answer: "Schiller"
+    alt: []
+  - id: "sep-hegel5-l1-p10"
+    sentence: "Une idée abstraite simplement habillée d'images n'est pas une œuvre belle, mais une ___."
+    answer: "allégorie"
+    alt: []
+- id: "sep-hegel5-l2"
+  title: "L'idéal"
+  notes: |-
+    **Le beau rend l'idée visible. À quoi reconnaît-on une œuvre qui y parvient ?** {coral}**À ce que tout, dans son apparence, exprime une âme libre**{/coral}**.**
+
+    **Hegel appelle cela l'{violet}idéal{/violet}.** Le mot ne désigne pas {pink}un modèle impossible{/pink}. Il désigne {green}une forme individuelle, vivante, entièrement traversée par l'esprit{/green}. L'art fait de l'œuvre {teal}« un Argus aux mille yeux »{/teal} (*Esthétique*, première partie, chap. III), ce géant de la fable couvert d'yeux : {amber}l'âme s'y voit en tous points{/amber}. {yellow}Dans la nature, l'âme ne se montre que par le regard. Dans une statue réussie, la main ou l'épaule la montrent aussi.{/yellow}
+
+    **L'art doit donc {amber}purifier{/amber}.** Un visage porte des marques de hasard, des rides, des boutons. Le peintre retire {pink}ce qui ne dit rien de la personne{/pink}, et garde {green}ce qui la révèle{/green}. Il est plus vrai que la photographie, au sens fort du mot « vrai ».
+
+    **Le trait de l'idéal est la {violet}sérénité{/violet}.** {yellow}Hegel admire les petits mendiants de Murillo. Accroupis par terre, ils sont « satisfaits et bienheureux comme s'ils étaient les dieux de l'Olympe ».{/yellow} Leur pauvreté est visible, mais {coral}elle ne les atteint pas{/coral}. La liberté se montre dans le lieu le plus humble.
+
+    **Faut-il que rien n'arrive ?** Non. Une âme libre doit aussi {amber}agir{/amber}, donc entrer dans un conflit. Hegel nomme {violet}pathos{/violet} ce qui la pousse : {pink}non une passion aveugle{/pink}, mais {green}une puissance juste qui emplit tout un caractère{/green}. {yellow}Tel est l'amour d'Antigone pour son frère.{/yellow}
+
+    **Le meilleur monde pour l'art est donc héroïque.** Le héros grec {amber}fait lui-même ce qu'il juge bon{/amber}, et il en répond. Dans l'État moderne, {coral}la loi et l'administration agissent à notre place{/coral} : l'individu a moins de quoi être un héros.
+  points:
+  - id: "sep-hegel5-l2-p1"
+    sentence: "Une œuvre atteint l'idéal quand toute son apparence exprime une âme ___."
+    answer: "libre"
+    alt: []
+  - id: "sep-hegel5-l2-p2"
+    sentence: "La forme individuelle **entièrement traversée par l'esprit** s'appelle chez Hegel l'___."
+    answer: "idéal"
+    alt: []
+  - id: "sep-hegel5-l2-p3"
+    sentence: "L'art fait de chaque œuvre « un ___, par lesquels l'âme et la spiritualité intérieures se laissent voir en tous points »"
+    answer: "Argus aux mille yeux"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Esthétique*, première partie, chap. III."
+  - id: "sep-hegel5-l2-p4"
+    sentence: "L'opération par laquelle l'art retire de l'apparence ce qui n'est que **hasard** est une ___."
+    answer: "purification"
+    alt: []
+  - id: "sep-hegel5-l2-p5"
+    sentence: "Le trait de l'idéal, que Hegel admire jusque chez de petits mendiants, est la ___."
+    answer: "sérénité"
+    alt: []
+  - id: "sep-hegel5-l2-p6"
+    sentence: "Le peintre dont Hegel admire les petits **mendiants** est ___."
+    answer: "Murillo"
+    alt: []
+  - id: "sep-hegel5-l2-p7"
+    sentence: "La puissance **juste** qui emplit tout un caractère et le fait agir s'appelle le ___."
+    answer: "pathos"
+    alt: []
+  - id: "sep-hegel5-l2-p8"
+    sentence: "Le monde le plus favorable à l'art est celui des ___, qui font eux-mêmes ce qu'ils jugent bon."
+    answer: "héros"
+    alt: []
+- id: "sep-hegel5-l3"
+  title: "L'art symbolique"
+  notes: |-
+    **L'idée peut s'accorder plus ou moins bien avec sa forme. Il y a donc trois formes d'art, qui se suivent dans l'histoire.** {coral}**Dans la première, l'idée est encore trop vague pour trouver sa forme**{/coral}**.**
+
+    | Forme d'art | Rapport de l'idée et de la forme | Exemple |
+    | Symbolique | l'idée cherche sa forme | la pyramide |
+    | Classique | elle la trouve | la statue grecque |
+    | Romantique | elle la dépasse | la peinture chrétienne |
+
+    **Pourquoi l'art {violet}symbolique{/violet} ne réussit-il pas ?** Ce n'est pas la main qui manque d'habileté. C'est {coral}la pensée qui n'est pas claire{/coral}. {amber}Une idée indéterminée ne peut avoir qu'une forme indéterminée.{/amber}
+
+    **D'où le {violet}symbole{/violet}.** Il montre une chose {pink}pour en dire une autre{/pink}. {yellow}Le lion signifie la force.{/yellow} Mais le lion a d'autres qualités, et la force d'autres images. {green}Le sens et la forme ne se conviennent qu'en partie{/green}, et l'on reste dans le doute.
+
+    **L'Égypte est la terre du symbole.** {yellow}La pyramide est une enveloppe de pierre, et le mort caché dedans est le sens.{/yellow} L'intérieur et l'extérieur {amber}sont l'un à côté de l'autre{/amber}, ils ne sont pas unis. {yellow}Le {violet}sphinx{/violet} montre un buste humain qui sort d'un corps de lion : l'esprit tente de se dégager de l'animal, et n'y parvient pas encore.{/yellow} D'où cette phrase : {teal}« les énigmes de l'art égyptien étaient des énigmes pour les Égyptiens eux-mêmes »{/teal} (*Esthétique*, deuxième partie).
+
+    **Un art plus haut encore est le {violet}sublime{/violet}.** Dans la poésie hébraïque, Dieu est {amber}si élevé que rien ne peut le figurer{/amber}. {yellow}Les cieux racontent sa gloire, mais ils ne sont rien devant lui.{/yellow} {coral}L'idée est enfin claire, mais c'est la forme qui s'efface.{/coral} Kant plaçait le sublime {pink}dans notre âme{/pink} ; Hegel le place {green}dans le rapport de Dieu au monde{/green}.
+
+    ! « Symbolique » n'est pas {pink}un compliment{/pink} : le mot nomme {green}un accord manqué{/green}.
+  points:
+  - id: "sep-hegel5-l3-p1"
+    sentence: "Dans l'art symbolique, l'idée est encore trop ___ pour trouver sa forme."
+    answer: "vague"
+    alt: ["indéterminée", "abstraite"]
+  - id: "sep-hegel5-l3-p2"
+    sentence: "La forme d'art où l'idée **cherche** encore sa forme est l'art ___."
+    answer: "symbolique"
+    alt: []
+  - id: "sep-hegel5-l3-p3"
+    sentence: "Si l'art symbolique échoue, c'est faute de clarté dans la ___, non d'habileté."
+    answer: "pensée"
+    alt: []
+  - id: "sep-hegel5-l3-p4"
+    sentence: "La figure qui montre une chose **pour en dire une autre** est le ___."
+    answer: "symbole"
+    alt: []
+  - id: "sep-hegel5-l3-p5"
+    sentence: "Le monument qui résume l'art symbolique, enveloppe de pierre au sens **caché**, est la ___."
+    answer: "pyramide"
+    alt: []
+  - id: "sep-hegel5-l3-p6"
+    sentence: "La figure égyptienne où l'humain se dégage à demi de l'**animal** est le ___."
+    answer: "sphinx"
+    alt: []
+  - id: "sep-hegel5-l3-p7"
+    sentence: "L'obscurité de l'art **égyptien** : ses énigmes « étaient des énigmes pour ___ »"
+    answer: "les Égyptiens eux-mêmes"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Esthétique*, deuxième partie."
+  - id: "sep-hegel5-l3-p8"
+    sentence: "L'art où Dieu est si élevé que rien ne peut le figurer est l'art du ___."
+    answer: "sublime"
+    alt: []
+  - id: "sep-hegel5-l3-p9"
+    sentence: "Hegel trouve le modèle de l'art sublime dans la poésie ___."
+    answer: "hébraïque"
+    alt: ["juive", "biblique"]
+- id: "sep-hegel5-l4"
+  title: "L'art classique"
+  notes: |-
+    **Il faut une idée claire, et une forme qui lui convienne. Les Grecs ont eu les deux :** {coral}**leurs dieux sont des esprits individuels, et le corps humain est la forme naturelle de l'esprit**{/coral}**.**
+
+    **Pourquoi le corps humain ?** Une pierre ou un animal {pink}ne laissent pas voir une pensée{/pink}. Le corps humain, lui, est {green}fait pour exprimer l'esprit{/green}. Hegel parle de {violet}l'anthropomorphisme{/violet} : représenter le dieu {amber}sous forme humaine{/amber}. {coral}Ce n'est pas une naïveté, c'est une nécessité de l'art.{/coral}
+
+    **La statue du dieu est donc le sommet de la beauté.** {yellow}Zeus ou Athéna se tiennent au repos, calmes, sans besoin.{/yellow} On ne se demande plus {pink}ce que la forme veut dire{/pink} : {green}on voit le dieu lui-même{/green}. La liberté n'est plus derrière la pierre, elle est dans l'attitude. {coral}Jamais l'art n'a mieux répondu à sa définition.{/coral}
+
+    **L'art suffit alors à la religion.** Les Grecs n'avaient {amber}ni livre sacré ni dogme{/amber}. Homère et les sculpteurs leur ont donné leurs dieux. {coral}L'art était la plus haute manière de connaître le divin.{/coral}
+
+    **Cette perfection a pourtant une limite.** Regardons de près :
+    - **Les dieux sont {pink}sans regard{/pink}.** La lumière de l'œil manque à ces figures. {amber}Leur vie intérieure ne nous est pas ouverte.{/amber} Le spectateur ne peut les contempler {teal}« âme dans âme, œil dans œil »{/teal} (*Esthétique*, deuxième partie).
+    - **Ils sont {pink}plusieurs{/pink}**, donc limités les uns par les autres, et soumis au destin.
+    - **Ils n'ont que {pink}la forme{/pink} de l'homme.** Ils ne souffrent pas, ils ne meurent pas.
+
+    **Le défaut n'est pas dans l'exécution.** Il est dans {coral}l'idée grecque du divin{/coral}. {green}L'esprit est plus profond que ce qu'un corps peut montrer.{/green} Quand il le découvrira, l'accord sera rompu.
+
+    ! {pink}Le plus bel art n'est pas l'art le plus vrai.{/pink} {green}La beauté culmine chez les Grecs, la vérité va au-delà.{/green}
+  points:
+  - id: "sep-hegel5-l4-p1"
+    sentence: "L'accord parfait de l'idée et de la forme se trouve dans l'art ___."
+    answer: "classique"
+    alt: []
+  - id: "sep-hegel5-l4-p2"
+    sentence: "La forme naturelle de l'esprit, seule capable de l'exprimer, est le ___."
+    answer: "corps humain"
+    alt: []
+  - id: "sep-hegel5-l4-p3"
+    sentence: "Représenter un dieu **sous forme humaine**, c'est faire preuve d'___."
+    answer: "anthropomorphisme"
+    alt: []
+  - id: "sep-hegel5-l4-p4"
+    sentence: "Le peuple chez qui l'art fut la **plus haute** manière de connaître le divin est le peuple ___."
+    answer: "grec"
+    alt: []
+  - id: "sep-hegel5-l4-p5"
+    sentence: "L'art du corps au repos, où l'art classique atteint son sommet, est la ___."
+    answer: "sculpture"
+    alt: []
+  - id: "sep-hegel5-l4-p6"
+    sentence: "Le signe visible du manque d'**intériorité** des dieux grecs est qu'ils sont sans ___."
+    answer: "regard"
+    alt: []
+  - id: "sep-hegel5-l4-p7"
+    sentence: "Le spectateur d'une statue ne peut contempler le dieu « ___, œil dans œil »"
+    answer: "âme dans âme"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Esthétique*, deuxième partie."
+  - id: "sep-hegel5-l4-p8"
+    sentence: "Pour Hegel, la beauté culmine chez les Grecs, mais la ___ va au-delà."
+    answer: "vérité"
+    alt: []
+- id: "sep-hegel5-l5"
+  title: "L'art romantique"
+  notes: |-
+    **L'esprit découvre qu'il est plus profond que tout corps.** {coral}**L'art qui exprime cette profondeur doit rester sensible, et montrer pourtant que le sensible ne suffit plus**{/coral}**.**
+
+    **« Romantique » ne désigne pas {pink}l'époque de Victor Hugo{/pink}.** Le mot nomme {green}tout l'art né du christianisme{/green}, du Moyen Âge à Hegel. Son contenu est l'{violet}intériorité{/violet} : {amber}l'âme, l'amour, la conscience de soi{/amber}. Le dieu de cet art {teal}« est un dieu qui voit »{/teal} (*Esthétique*, deuxième partie).
+
+    **Cet art passe par trois cercles :**
+
+    | Cercle | Ce qu'il montre | Exemple |
+    | Religieux | l'amour divin | Marie et l'enfant |
+    | Chevaleresque | des vertus personnelles | honneur, amour, fidélité |
+    | Humain | un caractère, quel qu'il soit | Macbeth |
+
+    **1. Le cercle religieux.** Dieu s'est fait homme, il a souffert, il est mort. {pink}On ne peut pas le montrer en athlète serein.{/pink} {coral}L'art doit donc admettre la douleur, et même la laideur{/coral}. {yellow}Mais l'amour de Marie pour son enfant est beau{/yellow} : l'âme y est chez elle {green}dans un autre{/green}.
+
+    **2. Le cercle chevaleresque.** La liberté chrétienne descend dans le monde. Le chevalier se bat {amber}pour son honneur, sa dame, son seigneur{/amber}. {coral}La valeur est dans l'engagement de la personne{/coral}, non dans la cité.
+
+    **3. Le cercle humain.** Enfin l'art montre des individus {amber}qui ne valent que par la force de leur caractère{/amber}. {sky}Shakespeare{/sky} en est le maître. {yellow}Macbeth est criminel, et il est grand : il va jusqu'au bout de ce qu'il est.{/yellow} Le contenu n'a plus besoin d'être {pink}juste{/pink} ; il suffit qu'il soit {green}libre{/green}.
+
+    **On voit où mène ce chemin.** L'art s'occupe de {coral}tout ce qui est humain{/coral}, même du plus ordinaire. Il gagne en liberté, et il perd sa mission : dire le divin.
+  points:
+  - id: "sep-hegel5-l5-p1"
+    sentence: "L'art romantique doit montrer, dans le sensible, que le sensible ne ___ plus."
+    answer: "suffit"
+    alt: []
+  - id: "sep-hegel5-l5-p2"
+    sentence: "Chez Hegel, l'art **romantique** est tout l'art né du ___."
+    answer: "christianisme"
+    alt: []
+  - id: "sep-hegel5-l5-p3"
+    sentence: "Le contenu de l'art romantique est l'___."
+    answer: "intériorité"
+    alt: []
+  - id: "sep-hegel5-l5-p4"
+    sentence: "À la différence d'une statue grecque, le dieu de l'art romantique « est un dieu ___ »"
+    answer: "qui voit"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Esthétique*, deuxième partie."
+  - id: "sep-hegel5-l5-p5"
+    sentence: "L'art chrétien doit admettre la laideur, parce qu'il doit montrer la ___ du Christ."
+    answer: "douleur"
+    alt: ["souffrance", "mort"]
+  - id: "sep-hegel5-l5-p6"
+    sentence: "La figure où l'art religieux trouve sa plus grande beauté est l'amour de ___ pour son enfant."
+    answer: "Marie"
+    alt: []
+  - id: "sep-hegel5-l5-p7"
+    sentence: "L'honneur, l'amour et la **fidélité** sont les vertus de l'art ___."
+    answer: "chevaleresque"
+    alt: []
+  - id: "sep-hegel5-l5-p8"
+    sentence: "Le poète dont les personnages valent par la seule force de leur **caractère** est ___."
+    answer: "Shakespeare"
+    alt: []
+- id: "sep-hegel5-l6"
+  title: "La fin de l'art ?"
+  notes: |-
+    **L'art romantique s'est ouvert à tout. Hegel en tire une thèse qui a fait scandale :** {coral}**l'art n'est plus pour nous la plus haute expression de la vérité**{/coral}**.**
+
+    **Il l'écrit sans détour :** {teal}« l'art est et demeure du point de vue de sa plus haute destination quelque chose de passé »{/teal} (*Esthétique*, Introduction). Trois mots limitent la thèse : {amber}« plus haute destination »{/amber}. Il ne dit pas que {pink}l'art va mourir{/pink}. Il dit qu'il a perdu {green}sa fonction la plus élevée{/green}, qui était de révéler le divin à un peuple.
+
+    **Pourquoi ?** Parce que nous pensons autrement. Notre religion est {amber}intérieure{/amber}, notre vie est réglée {amber}par des lois et des concepts{/amber}. {yellow}Nous admirons les statues grecques et les Vierges des peintres, mais « nous ne plions plus les genoux ».{/yellow} Devant une œuvre, nous éprouvons {coral}du plaisir, puis nous jugeons{/coral}. D'où l'importance nouvelle d'une philosophie de l'art.
+
+    **Que reste-t-il à faire aux artistes ?** Beaucoup. Aucun sujet ne leur est plus imposé, et {green}aucun ne leur est interdit{/green} :
+    - **Peindre {amber}la vie ordinaire{/amber}.** {yellow}Les Hollandais du dix-septième siècle montrent un verre, une étoffe, une servante. Un peuple libre y jouit de ce qu'il a conquis.{/yellow}
+    - **Pratiquer {amber}l'humour{/amber}**, où l'artiste joue avec les choses. Le risque est de ne plus montrer que soi.
+
+    **Mais Hegel fixe une limite.** L'art doit rester beau et {coral}montrer une liberté humaine{/coral}. {pink}Des œuvres abstraites, sans figure ni vie, lui auraient sans doute paru sortir de l'art.{/pink}
+
+    **La thèse a été reprise.** {sky}Arthur Danto{/sky} y voit l'annonce de l'art contemporain : une œuvre n'a plus d'aspect obligé, et {green}il faut penser pour savoir si c'est de l'art{/green}.
+
+    ! Le texte de l'*Esthétique* vient de {green}notes publiées après sa mort par son élève Hotho{/green}. On doit citer ces formules {pink}avec cette réserve{/pink}.
+  points:
+  - id: "sep-hegel5-l6-p1"
+    sentence: "L'art n'est plus pour nous la plus haute expression de la ___."
+    answer: "vérité"
+    alt: []
+  - id: "sep-hegel5-l6-p2"
+    sentence: "La thèse de la **fin de l'art** : du point de vue de sa plus haute destination, l'art est « quelque chose de ___ »"
+    answer: "passé"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Esthétique*, Introduction."
+  - id: "sep-hegel5-l6-p3"
+    sentence: "Dans quel sens l'art est **passé** : il l'est « du point de vue de ___ »"
+    answer: "sa plus haute destination"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Esthétique*, Introduction."
+  - id: "sep-hegel5-l6-p4"
+    sentence: "Notre rapport moderne aux **images sacrées** : nous les admirons, mais « nous ne ___ »"
+    answer: "plions plus les genoux"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Esthétique*, première partie."
+  - id: "sep-hegel5-l6-p5"
+    sentence: "Devant une œuvre, l'homme moderne éprouve du plaisir, puis il ___."
+    answer: "juge"
+    alt: []
+  - id: "sep-hegel5-l6-p6"
+    sentence: "Les peintres dont Hegel loue les scènes de la **vie ordinaire** sont les ___."
+    answer: "Hollandais"
+    alt: []
+  - id: "sep-hegel5-l6-p7"
+    sentence: "L'attitude de l'artiste moderne qui **joue** avec les choses, au risque de ne montrer que soi, est l'___."
+    answer: "humour"
+    alt: []
+  - id: "sep-hegel5-l6-p8"
+    sentence: "Le philosophe contemporain qui voit dans cette thèse l'annonce de l'**art contemporain** est ___."
+    answer: "Danto"
+    alt: ["Arthur Danto"]
+  - id: "sep-hegel5-l6-p9"
+    sentence: "L'*Esthétique* a été publiée après la mort de Hegel par son élève ___."
+    answer: "Hotho"
+    alt: []
+- id: "sep-hegel5-l7"
+  title: "Le système des arts"
+  notes: |-
+    **Les trois formes d'art se réalisent dans des arts différents.** {coral}**On peut les ranger selon un principe : moins la matière pèse, plus l'esprit s'exprime**{/coral}**.**
+
+    | Art | Matière | Forme d'art qu'il accomplit |
+    | Architecture | la pierre lourde | symbolique |
+    | Sculpture | la pierre animée | classique |
+    | Peinture | la couleur sur un plan | romantique |
+    | Musique | le son | romantique |
+    | Poésie | la parole | toutes |
+
+    **L'{violet}architecture{/violet} entoure l'esprit, elle ne le montre pas.** {yellow}Le temple grec est la maison du dieu. La cathédrale gothique, fermée, s'élance vers le haut et recueille l'âme en elle-même.{/yellow}
+
+    **La {violet}sculpture{/violet} donne à l'esprit un corps.** Elle a {amber}trois dimensions{/amber}, mais ni couleur ni regard.
+
+    **La {violet}peinture{/violet} renonce à une dimension.** Est-ce une perte ? Non : {green}ce qu'on voit n'est plus une chose, mais une apparence faite pour l'œil{/green}. La couleur et la lumière peuvent alors dire {coral}un sentiment{/coral}.
+
+    **La {violet}musique{/violet} renonce à l'espace.** Le son {amber}disparaît dès qu'il est né{/amber}. Il ressemble en cela à notre vie intérieure, qui se déroule {coral}dans le temps{/coral}. Elle ne montre rien, {green}elle fait résonner l'âme{/green}. {pink}Mais une musique qui ne serait que virtuosité serait vide.{/pink}
+
+    **La {violet}poésie{/violet} est l'art le plus libre.** Son vrai matériau n'est pas le son, c'est {amber}l'imagination{/amber}. Elle peut donc {coral}tout représenter{/coral}, ce que nul autre art ne peut. {pink}On peut la traduire sans la perdre tout à fait{/pink}, dit Hegel, ce qui se discute. Elle a trois genres :
+
+    | Genre | Ce qu'il présente |
+    | Épique | un monde et ses événements |
+    | Lyrique | un sujet et ses sentiments |
+    | Dramatique | des hommes qui agissent |
+
+    **Le drame réunit les deux autres.** Comme l'épopée, il montre {pink}des événements{/pink} ; comme le chant, {green}il les fait sortir de l'âme des personnages{/green}. {coral}Il est pour Hegel le sommet de l'art.{/coral}
+  points:
+  - id: "sep-hegel5-l7-p1"
+    sentence: "Hegel range les arts selon un principe : moins la ___ pèse, plus l'esprit s'exprime."
+    answer: "matière"
+    alt: []
+  - id: "sep-hegel5-l7-p2"
+    sentence: "L'art qui **entoure** l'esprit sans le montrer est l'___."
+    answer: "architecture"
+    alt: []
+  - id: "sep-hegel5-l7-p3"
+    sentence: "L'édifice qui s'élance vers le haut et **recueille l'âme** en elle-même est la cathédrale ___."
+    answer: "gothique"
+    alt: []
+  - id: "sep-hegel5-l7-p4"
+    sentence: "L'art qui renonce à une **dimension** et ne garde qu'une apparence faite pour l'œil est la ___."
+    answer: "peinture"
+    alt: []
+  - id: "sep-hegel5-l7-p5"
+    sentence: "L'art qui renonce à l'**espace** et dont la matière disparaît dès qu'elle est née est la ___."
+    answer: "musique"
+    alt: []
+  - id: "sep-hegel5-l7-p6"
+    sentence: "L'art le plus **libre**, capable de tout représenter, est la ___."
+    answer: "poésie"
+    alt: []
+  - id: "sep-hegel5-l7-p7"
+    sentence: "Le vrai matériau de la poésie n'est pas le son, mais l'___."
+    answer: "imagination"
+    alt: []
+  - id: "sep-hegel5-l7-p8"
+    sentence: "Le genre poétique qui présente **un monde et ses événements** est le genre ___."
+    answer: "épique"
+    alt: []
+  - id: "sep-hegel5-l7-p9"
+    sentence: "Le genre poétique qui exprime **un sujet et ses sentiments** est le genre ___."
+    answer: "lyrique"
+    alt: []
+  - id: "sep-hegel5-l7-p10"
+    sentence: "Le genre qui réunit les deux autres, sommet de l'art pour Hegel, est le ___."
+    answer: "drame"
+    alt: ["genre dramatique"]
+- id: "sep-hegel5-l8"
+  title: "La tragédie et la comédie"
+  notes: |-
+    **Le drame montre des hommes qui agissent, donc qui se heurtent. Qu'est-ce qui rend un conflit tragique ?** {coral}**Ce n'est pas le bien contre le mal, c'est un droit contre un autre droit**{/coral}**.**
+
+    **L'exemple est l'{violet}*Antigone*{/violet} de Sophocle.** Hegel la tient pour {teal}« un des plus beaux chefs-d'œuvre de tous les temps »{/teal} (*Esthétique*, deuxième partie). Créon interdit d'ensevelir Polynice, qui a attaqué la ville. Il défend {pink}l'État{/pink}. Antigone l'ensevelit, car il est son frère. Elle défend {green}la famille{/green}. {amber}Chacun a raison, et chacun a le tort de ne voir que sa raison.{/amber}
+
+    **Aucun ne peut donc céder sans se renier.** Et chacun, en frappant l'autre, {coral}se frappe lui-même{/coral}. {yellow}Antigone est aussi citoyenne ; Créon est aussi père, et il perd son fils.{/yellow}
+
+    **Le dénouement n'est pas un simple malheur.** Les individus tombent parce qu'ils étaient {violet}unilatéraux{/violet}. Au-dessus de la terreur et de la pitié, la tragédie laisse {teal}« entrevoir la justice éternelle »{/teal} (*Esthétique*, troisième partie), qui {amber}brise les prétentions exclusives{/amber}. {coral}Ce qui est détruit, ce n'est pas la famille ni l'État, c'est leur opposition.{/coral} Hegel corrige ainsi {sky}Aristote{/sky} : la tragédie n'éveille pas seulement des émotions, {green}elle réconcilie{/green}.
+
+    | | Tragédie grecque | Tragédie moderne |
+    | Ce qui se heurte | deux puissances justes | des caractères et des passions |
+    | Le héros | ne fait qu'un avec sa cause | peut douter |
+    | Exemple | Antigone | Hamlet |
+
+    **La {violet}comédie{/violet} est l'autre issue.** Le personnage échoue, et {pink}cela ne le détruit pas{/pink}. Il est assez sûr de lui pour {green}rire de sa propre contradiction{/green}. {sky}Aristophane{/sky} en est le maître. Hegel distingue {amber}le risible{/amber}, dont nous rions à ses dépens, et {amber}le comique{/amber}, où il rit avec nous.
+
+    **La comédie achève l'art.** Le sujet s'y élève {coral}au-dessus de tout contenu{/coral}. Il n'a plus besoin que le divin lui apparaisse au-dehors : {green}il le cherchera dans la religion et la philosophie{/green}.
+  points:
+  - id: "sep-hegel5-l8-p1"
+    sentence: "Un conflit est tragique quand il oppose non le bien au mal, mais un ___ à un autre."
+    answer: "droit"
+    alt: []
+  - id: "sep-hegel5-l8-p2"
+    sentence: "Dans la tragédie de Sophocle, Antigone défend la loi de la ___."
+    answer: "famille"
+    alt: []
+  - id: "sep-hegel5-l8-p3"
+    sentence: "Dans la tragédie de Sophocle, celui qui défend la loi de l'**État** est ___."
+    answer: "Créon"
+    alt: []
+  - id: "sep-hegel5-l8-p4"
+    sentence: "L'éloge d'*Antigone* : « un des plus beaux ___ de tous les temps »"
+    answer: "chefs-d'œuvre"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Esthétique*, deuxième partie."
+  - id: "sep-hegel5-l8-p5"
+    sentence: "Le tort des héros tragiques est de ne voir que leur propre raison : ils sont ___."
+    answer: "unilatéraux"
+    alt: []
+  - id: "sep-hegel5-l8-p6"
+    sentence: "Au-dessus de la terreur et de la pitié, la tragédie laisse « entrevoir ___ »"
+    answer: "la justice éternelle"
+    alt: []
+    citation: true
+    explanation: "Hegel, *Esthétique*, troisième partie."
+  - id: "sep-hegel5-l8-p7"
+    sentence: "Ce que la tragédie détruit n'est ni la famille ni l'État, mais leur ___."
+    answer: "opposition"
+    alt: []
+  - id: "sep-hegel5-l8-p8"
+    sentence: "À la différence du héros grec, le héros de la tragédie moderne, comme Hamlet, peut ___."
+    answer: "douter"
+    alt: ["hésiter"]
+  - id: "sep-hegel5-l8-p9"
+    sentence: "Le personnage **comique** est assez sûr de lui pour rire de sa propre ___."
+    answer: "contradiction"
+    alt: []
+  - id: "sep-hegel5-l8-p10"
+    sentence: "Le maître grec de la **comédie**, selon Hegel, est ___."
+    answer: "Aristophane"
+    alt: []
