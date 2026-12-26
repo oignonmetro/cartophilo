@@ -1,8 +1,9 @@
 # Entrée du glossaire de Plotin (skill glossaire), écrite le 2026-12-24 à la demande
 # de l'utilisateur (l'incorporel en général, et son action sur les corps ; le cas de
 # l'âme est dans Union de l'âme et du corps). Citations vérifiées sur la GF (traité 2
-# [IV, 7], chap. 3, 5 et 8 ; traité 12 [II, 4], chap. 9 ; traité 22 [VI, 4], chap. 7, 8
-# et 12 ; traité 23 [VI, 5], chap. 3 ; traité 26 [III, 6], chap. 6 et 7).
+# [IV, 7], chap. 3, 4, 5 et 8 ; traité 12 [II, 4], chap. 8 et 9 ; traité 22 [VI, 4], chap. 1, 7, 8
+# et 12 ; traité 23 [VI, 5], chap. 3 ; traité 26 [III, 6], chap. 6, 7 et 10). Raisonnements
+# dépliés le 2026-12-26, d'après la GF et quatre relances à NotebookLM.
 
 id: g-asomaton
 title: Incorporel (`asômaton`)
@@ -14,15 +15,51 @@ lessons:
   notes: |-
     Chez Plotin, l'{violet}**incorporel**{/violet} ({blue}*asômaton*{/blue}) est [def]. Il n'est {pink}ni un corps très subtil, comme un souffle, ni une simple idée abstraite{/pink}.
 
-    __**Être incorporel, c'est n'avoir pas de grandeur, donc ne pouvoir être ni divisé, ni logé, ni affecté.**__ Le mot est négatif, mais il désigne une propriété précise : « tout l'incorporel est __dépourvu de quantité__ » ([[traite12|traité 12]], chap. 9). Trois conséquences en découlent. {amber}Diviser, c'est mettre une partie ici et une autre là{/amber} ; mais « comment ce qui ne possède pas de "ici" pourrait-il être divisé ? » ([[traite22|traité 22]], chap. 8). Pour la même raison, il n'est logé nulle part. Enfin, pâtir, c'est être changé par autre chose dans l'une de ses parties, et cela « est le fait de __ce qui possède un corps__ » (*ibid*.) ; ce qui n'a pas de parties n'offre aucune prise. {coral}Divisible et indivisible séparent donc les deux genres{/coral} : « Si donc le divisible est une affection du corps en tant que corps, __l'indivisible est une affection de l'incorporel en tant qu'incorporel__ » (*ibid*.). Est-ce inimaginable ? Nous en avons pourtant un exemple sur la langue : partagez du miel, la masse diminue, mais « la douceur du miel n'est __pas moins douceur en chaque partie__ que dans le tout » ([[traite2|traité 2]], chap. 8). Il y a donc déjà, dans une chose sensible, quelque chose qui ne se découpe pas avec elle.
+    __**Être incorporel, c'est n'avoir pas de grandeur, donc ne pouvoir être ni divisé, ni logé, ni affecté.**__ Le mot est négatif, mais il désigne une propriété précise : « tout l'incorporel est __dépourvu de quantité__ » ([[traite12|traité 12]], chap. 9). Trois conséquences en découlent.
 
-    __**Aucun corps n'existe ni n'agit sans de l'incorporel.**__ Un corps peut-il tenir ensemble par lui-même ? Non, car {amber}tout corps se fractionne et s'écoule{/amber}. Les {sky}stoïciens{/sky} chargent un souffle de lier le tout ; mais le souffle est un corps, et même « __le corps le plus divisible qui soit__ et qui n'a par lui-même aucune unité » ([[traite2|traité 2]], chap. 3) : il aurait lui aussi besoin d'être lié, et ainsi de suite. Ce qui lie les corps n'est donc pas un corps. Il en va de même de ce qui les fait agir. {amber}La matière est la même partout{/amber}, et pourtant les corps produisent des effets différents : le feu chauffe, la neige refroidit. La différence ne vient donc pas de la matière, mais de ce qu'elle reçoit, « __des raisons immatérielles et incorporelles__ » (chap. 8 ; voir [[g-logos|raison]]). {coral}Le corps doit ainsi à l'incorporel son unité et ses pouvoirs{/coral}.
+    *Ni divisé, ni logé.* {amber}Diviser, c'est mettre une partie ici et une autre là{/amber} : il y faut deux lieux, donc une étendue. « Comment ce qui ne possède pas de "ici" pourrait-il être divisé ? » ([[traite22|traité 22]], chap. 8). De même, être logé, c'est remplir une place, et il faut avoir une taille pour en remplir une.
 
-    __**L'incorporel est plus réel que les corps, bien qu'il ne résiste pas.**__ Plotin se fait lui-même l'objection du bon sens : les montagnes, les pierres « __manifestent leur violence par leurs chocs__ » ; comment des êtres « qui n'exercent pas de pression, de violence ou même de résistance », comme l'âme et l'intellect, seraient-ils plus réels qu'elles ? ([[traite26|traité 26]], chap. 6). Il répond en demandant d'où vient un choc. {amber}Une pierre heurte parce qu'elle tombe, et elle tombe parce qu'elle ne peut pas se soutenir{/amber} : les corps sont « d'autant plus __lourds et terreux qu'ils sont déficients__ » (*ibid*.). Et ce qui est le plus corporel a le moins d'unité : coupez de l'eau, elle se rejoint ; coupez une pierre, « les deux parties __restent définitivement séparées__ » (*ibid*.). Or être vraiment, c'est ne manquer de rien et se suffire. {coral}La dureté d'un corps mesure donc sa faiblesse, non sa réalité{/coral}. Ceux qui jugent du réel « en s'appuyant sur __le témoignage des chocs__ » sont « semblables à des rêveurs » (*ibid*.) : le rêveur aussi tient pour évident ce qu'il croit toucher.
+    *Ni affecté.* Ce point est moins évident. Une chose sans parties ne pourrait-elle pas changer tout entière, d'un seul coup ? Voyons ce que c'est qu'être affecté. {yellow}L'eau qu'on chauffe perd le froid et reçoit le chaud, mais elle reste de l'eau{/yellow}. Il faut donc deux choses en elle : {amber}un fond qui demeure, et une qualité que la qualité contraire vient remplacer{/amber}. Supprimez l'un des deux, il n'y a plus d'affection. Si rien ne demeure, la chose n'a pas été affectée : elle a disparu, et une autre a pris sa place. Si rien n'est remplacé, il ne s'est rien passé. Plotin enferme la matière dans cette alternative : ou bien « elle quitte __sa propre réalité__ », ou bien « elle ne la quitte pas et __n'est pas altérée__ » ([[traite26|traité 26]], chap. 10), et il l'étend aussitôt aux formes. Or l'incorporel n'a pas en lui ces deux couches. Une forme est tout entière ce qu'elle est : elle n'a pas de qualité qu'on puisse lui ôter en la laissant elle-même. La matière, à l'inverse, n'est que le fond, sans aucune qualité qui soit à elle. Le corps les a, parce qu'il est un composé. C'est pourquoi subir une affection « est le fait de __ce qui possède un corps__ » ([[traite22|traité 22]], chap. 8).
 
-    __**On peut être incorporel par plénitude, comme l'intelligible, ou par défaut, comme la matière.**__ « Et __la matière aussi est incorporelle__ » ([[traite12|traité 12]], chap. 9). La phrase surprend, car nous confondons matière et corps. Mais {amber}un corps est un composé{/amber}, fait de matière et de forme ; la matière est l'un de ses éléments : « Elle est donc incorporelle, puisque __le corps est postérieur et composé__ » ([[traite26|traité 26]], chap. 7). Elle partage donc avec l'intelligible une propriété, n'avoir pas de grandeur, et même l'impassibilité qui en découle. Mais elle l'est « __dans un autre sens__ que l'intelligible » (chap. 6). L'intelligible n'a pas de grandeur parce qu'il est au-dessus d'elle : il est l'être « à quoi __ne manque rien__ quant à l'existence » (*ibid*.). La matière n'en a pas parce qu'elle n'a rien : elle n'est « ni âme, ni intellect, ni vie, ni forme » (chap. 7 ; voir [[g-hule|matière]]). {coral}Être incorporel n'est donc pas toujours être au-dessus du corps{/coral} : les corps sont entre deux incorporels, l'un qui les fait être, l'autre où l'être s'épuise.
+    *Est-ce inimaginable ?* On ne peut pas en faire une image, puisque toute image a une étendue. Mais nous en avons l'expérience. Que l'on me pique le pied ou la main, c'est le même moi qui le sent. Le pied n'est pas la main ; l'âme, elle, n'est pas une âme de pied à côté d'une âme de main : ce qui se trouve dans l'un et dans l'autre « est __la même chose par le nombre__, comme le montrent les perceptions » ([[traite22|traité 22]], chap. 1). {coral}Voilà quelque chose qui est à plusieurs endroits du corps sans être coupé en autant de morceaux{/coral}.
 
-    __**L'incorporel agit sur les corps sans aller vers eux : ce sont eux qui participent à lui.**__ Comment ce qui n'est nulle part peut-il agir ici ? On imagine qu'il devrait venir, puis toucher. Mais {amber}ce qui n'a pas de lieu n'a pas de chemin à faire{/amber} : si l'âme est présente à un corps sans être venue, « c'est __ce dernier qui est venu vers l'âme__ » ([[traite22|traité 22]], chap. 12). De façon générale, l'intelligible « ne se trouve en aucune chose », et « ce sont __les autres choses qui en participent__ » ([[traite23|traité 23]], chap. 3), chacune autant qu'elle en est capable. Mais s'il agit sur beaucoup de choses à la fois, n'est-il pas partagé entre elles ? {yellow}Une main qui tient un long morceau de bois le tient tout entier, et sa force n'est pas coupée en autant de morceaux qu'on en compterait dans le bois{/yellow}. Supprimez maintenant, par la pensée, « __la masse corporelle de la main__, tout en conservant la même puissance » ([[traite22|traité 22]], chap. 7) : il reste une puissance sans grandeur, tout entière partout où elle agit. {coral}La division et le changement sont donc du côté du corps qui reçoit, non de l'incorporel qui donne{/coral}. Reste un cas particulier, celui de notre âme quand elle remue notre bras : voir [[g-union-ame-corps|union de l'âme et du corps]] (et, sur la présence sans lieu, [[g-parousia|présence]]).
+    __**Aucun corps n'existe ni n'agit sans de l'incorporel.**__ Plotin s'adresse ici aux {sky}stoïciens{/sky}, pour qui seul un corps peut agir. Il leur oppose deux arguments, sur l'unité du corps et sur ses effets.
+
+    *Ce qui tient un corps ensemble.* {amber}Tout corps se fractionne et s'écoule{/amber} : il est fait de parties extérieures les unes aux autres, et rien, dans une partie, ne la retient auprès de sa voisine. Il faut donc un lien. Les stoïciens répondent qu'un souffle parcourt le corps et le tient. Mais ce souffle est un corps, et même « __le corps le plus divisible qui soit__ et qui n'a par lui-même aucune unité » ([[traite2|traité 2]], chap. 3). Il aurait lui aussi besoin d'un lien, et ainsi de suite.
+
+    *La réponse stoïcienne.* Ce n'est pas n'importe quel souffle, diront-ils, mais un souffle disposé d'une certaine manière. Plotin demande alors ce qu'est cette disposition (chap. 4). Si elle n'est rien, il ne reste que du souffle, et le problème est entier. Si elle est quelque chose qui s'ajoute à la matière sans être fait de matière, elle est « __une "raison" et non un corps__ ». Les stoïciens ont donc eux-mêmes besoin d'un incorporel, qu'ils refusent de nommer.
+
+    *Ce qui le fait agir.* Le feu chauffe, la neige refroidit. D'où vient la différence ? {amber}La matière est la même partout{/amber}, les stoïciens l'accordent. Elle vient donc de la qualité que la matière a reçue. Reste à montrer que la qualité n'est pas elle-même un corps. {yellow}Partagez un pot de miel : chaque part est plus petite que le tout, mais « la douceur du miel n'est __pas moins douceur en chaque partie__ que dans le tout »{/yellow} (chap. 8). La quantité diminue, la qualité non : elles sont donc deux choses différentes, et {amber}c'est la quantité qui fait le corps{/amber}. Ce qui rend les corps actifs, ce sont ainsi « __des raisons immatérielles et incorporelles__ » (*ibid*. ; voir [[g-logos|raison]]). {coral}Le corps doit à l'incorporel son unité et ses pouvoirs{/coral}.
+
+    *Ce que le miel ne prouve pas.* On objectera que la douceur est seulement répétée dans chaque goutte. C'est exact, et Plotin le dit de la couleur : le blanc de deux parties est « le même par la forme, mais certainement __pas le même par le nombre__ » ([[traite22|traité 22]], chap. 1). La qualité n'est pas un corps, mais elle appartient à un corps, et se trouve partagée avec lui. L'âme, elle, est une et la même dans le pied et dans la main. {coral}Il y a donc des degrés dans l'incorporel{/coral}, et l'exemple n'en montre que le plus bas (voir [[g-poiotes|qualité]]).
+
+    __**L'incorporel est plus réel que les corps, bien qu'il ne résiste pas.**__ Plotin se fait lui-même l'objection du bon sens : les montagnes, les pierres « __manifestent leur violence par leurs chocs__ » ; comment des êtres « qui n'exercent pas de pression, de violence ou même de résistance », comme l'âme et l'intellect, seraient-ils plus réels qu'elles ? ([[traite26|traité 26]], chap. 6).
+
+    *Ce que veut dire être.* Pour le bon sens, est réel ce qui se fait sentir. Plotin prend une autre mesure. Une chose qui dépend d'une autre pour exister n'a qu'une existence prêtée : ôtez l'autre, elle n'est plus. {amber}Est donc pleinement ce qui « n'a __besoin de rien__ pour être conservé et pour être »{/amber} (*ibid*.). La question n'est plus de savoir ce qui nous heurte, mais ce qui se suffit.
+
+    *La pierre se suffit-elle ?* Son poids semble une force. Mais peser, c'est tomber dès que rien ne nous retient, et {amber}tomber, c'est ne pas pouvoir se tenir soi-même{/amber}. Les corps sont « d'autant plus __lourds et terreux qu'ils sont déficients__, sujets à tomber et incapables de se relever d'eux-mêmes » (*ibid*.). Il en va de même de leur dureté : coupez de l'eau, elle se rejoint ; coupez une pierre, « les deux parties __restent définitivement séparées__ » (*ibid*.). Le corps le plus solide est donc celui qui sait le moins se tenir et se refaire. L'animal, qui a une âme, se relève et cicatrise.
+
+    *Le choc fait pourtant mal.* Oui, mais une force se mesure à ce qu'elle rencontre : un être faible est fort devant un plus faible que lui. Que la pierre blesse mon corps prouve que mon corps est fragile, non que la pierre est pleinement. « C'est __un non-être qui tombe sur un non-être__ » (*ibid*.) : non pas deux néants, mais deux choses dont aucune n'a l'être par elle-même. {coral}Le choc renseigne sur un rapport entre corps, non sur ce qui est vraiment{/coral}. Ceux qui en jugent « en s'appuyant sur __le témoignage des chocs__ » sont « semblables à des rêveurs » (*ibid*.) : dans un rêve aussi, une chose en heurte une autre, et tout paraît évident.
+
+    *Est-ce convaincant ?* Tout dépend de la mesure de départ, que Plotin pose plus qu'il ne la démontre ici. Qui tient à dire que « réel » signifie « qui résiste » ne sera pas réfuté. Mais il devra admettre que ce qui résiste ne tient ni son unité ni sa force de lui-même (étape précédente), et que sa montagne dépend de ce qu'il juge moins réel qu'elle.
+
+    __**On peut être incorporel par plénitude, comme l'intelligible, ou par défaut, comme la matière.**__ « Et __la matière aussi est incorporelle__ » ([[traite12|traité 12]], chap. 9). La phrase surprend, car nous confondons matière et corps.
+
+    *Pourquoi la matière n'est pas un corps.* {yellow}L'argile du potier est un corps : elle a un poids, une couleur, une taille. Mais elle est déjà une matière mise en forme{/yellow}. La matière dont parle Plotin est ce qui reste quand on a retiré toutes les formes. La taille s'en va avec les autres, car {amber}la grandeur est elle-même une forme{/amber} : celle d'un homme n'est pas celle d'un oiseau, et c'est la forme qui en décide ([[traite12|traité 12]], chap. 8). Un corps est donc un composé de matière et de forme, et la matière seule n'en est pas un : « Elle est donc incorporelle, puisque __le corps est postérieur et composé__ » ([[traite26|traité 26]], chap. 7).
+
+    *N'avoir pas de grandeur, en deux sens.* Si la matière et l'intelligible n'ont pas de grandeur, en quoi diffèrent-ils ? La matière est incorporelle « __dans un autre sens__ que l'intelligible » (chap. 6). L'intelligible n'a pas de grandeur parce que c'est lui qui la donne : il est l'être « à quoi __ne manque rien__ quant à l'existence » (*ibid*.). La matière n'en a pas parce qu'elle n'a rien d'elle-même : elle n'est « ni âme, ni intellect, ni vie, ni forme » (chap. 7 ; voir [[g-hule|matière]]). Tous deux sont impassibles, l'un parce que rien ne lui manque qu'il puisse recevoir, l'autre parce que les formes passent en elle sans rien lui laisser.
+
+    {coral}Être incorporel n'est donc pas toujours être au-dessus du corps{/coral}. Les corps sont entre deux incorporels, l'un qui les fait être, l'autre où l'être s'épuise.
+
+    __**L'incorporel agit sur les corps sans aller vers eux : ce sont eux qui participent à lui.**__ Une difficulté demeure. Agir sur un corps, semble-t-il, c'est venir jusqu'à lui et le toucher. Comment ce qui n'est nulle part le ferait-il ?
+
+    *Il n'a pas à venir.* L'objection lui prête la condition d'un corps, qui est ici et doit aller là. Mais {amber}ce qui n'a pas de lieu n'est éloigné de rien{/amber}, et n'a donc pas de chemin à faire. Le lieu serait même un obstacle : ce qui occupe une place est exclu des autres. {yellow}Quelqu'un parle, l'air porte sa phrase ; une oreille qui s'approche l'entend tout entière, et une seconde oreille aussi{/yellow} ([[traite22|traité 22]], chap. 12). Ce n'est pas la phrase qui est allée chercher chaque oreille. De même, si l'âme est présente à un corps sans être venue, « c'est __ce dernier qui est venu vers l'âme__ » (*ibid*.). L'intelligible « ne se trouve en aucune chose », et « ce sont __les autres choses qui en participent__ » ([[traite23|traité 23]], chap. 3), chacune autant qu'elle en est capable.
+
+    *N'est-il pas alors partagé entre elles ?* Deux images répondent ([[traite22|traité 22]], chap. 7). {yellow}Une main tient un long morceau de bois{/yellow} : sa force s'exerce sur tout le bois, sans se couper en autant de parties qu'on en compterait en lui. Une puissance ne se divise donc pas selon ce qu'elle domine. Mais la main est encore quelque part. {yellow}Placez alors une petite lampe au centre d'une sphère transparente : la lumière est dans toute la sphère. Supprimez la lampe en gardant la lumière{/yellow} : on ne pourra plus dire « __ni d'où elle vient ni où elle va__ », et elle sera pourtant partout la même.
+
+    *Une force sans main, une lumière sans lampe, est-ce concevable ?* Pour une main ou une lampe, non : nous n'avons jamais vu cela, et Plotin accorde que la lumière « appartient à un corps » (chap. 8). Les images ne prouvent donc rien, elles défont une habitude, celle de loger toute puissance dans une masse. La preuve est celle de la première étape : pour être partagé, il faut avoir une partie ici et une autre là, ce qui suppose une grandeur. Puisque l'intelligible n'en a pas, une chose qui y participe ne peut pas en prendre un morceau : elle y participe tout entier, à la mesure de ce qu'elle peut recevoir. {coral}La division et le changement sont donc du côté du corps qui reçoit, non de l'incorporel qui donne{/coral}.
+
+    Reste un cas particulier, celui de notre âme quand elle remue notre bras : voir [[g-union-ame-corps|union de l'âme et du corps]] (et, sur la présence sans lieu, [[g-parousia|présence]]).
 
     | | L'intelligible | Le corps | La matière |
     | Grandeur | aucune, il est au-dessus | il en a une | aucune, elle est en deçà |
@@ -35,14 +72,17 @@ lessons:
     __**Passages clefs.**__
 
     | Passage | Ce qu'il établit |
-    | traité 2, chap. 3 | Il faut de l'incorporel pour que les corps tiennent : un souffle, étant lui-même un corps, aurait besoin d'être lié à son tour. |
-    | traité 2, chap. 8 | Être entier en chaque partie n'a rien d'inimaginable : on partage le miel, sa masse diminue, sa douceur reste entière partout. |
-    | traité 12, chap. 9 | Être incorporel, c'est n'avoir pas de grandeur ; cela vaut donc aussi de la matière, et ne suffit pas à élever une chose au-dessus des corps. |
-    | traité 22, chap. 7 | Une puissance peut agir en tout point sans être étalée : la main tient le bois entier, et sa force n'est pas découpée en morceaux. |
-    | traité 22, chap. 8 | Diviser suppose un ici et un là : ce qui n'a pas de lieu ne peut pas être divisé, même quand il est présent à beaucoup de choses. |
-    | traité 23, chap. 3 | L'incorporel agit sans se déplacer : il n'est logé en rien, ce sont les choses qui participent à lui, chacune selon sa capacité. |
-    | traité 26, chap. 6 | Résister et heurter ne sont pas des signes de réalité : les corps se choquent parce qu'ils sont faibles, faute d'âme et d'unité. |
-    | traité 26, chap. 7 | Il y a un incorporel d'en bas : tout corps est composé de matière et de forme, donc la matière, qui le précède, n'est pas un corps. |
+    | traité 2, chap. 3 | Il faut de l'incorporel pour que les corps tiennent : un souffle, étant lui-même un corps, aurait besoin d'être lié à son tour. |
+    | traité 2, chap. 4 | Les stoïciens ont eux-mêmes besoin d'un incorporel : la disposition qui distingue l'âme des autres souffles n'est rien, ou n'est pas un corps. |
+    | traité 2, chap. 8 | La qualité n'est pas un corps : on partage le miel, sa masse diminue, sa douceur reste la même ; les corps n'agissent donc que par de l'incorporel. |
+    | traité 12, chap. 9 | Être incorporel, c'est n'avoir pas de grandeur ; cela vaut donc aussi de la matière, et ne suffit pas à élever une chose au-dessus des corps. |
+    | traité 22, chap. 1 | Être dans plusieurs parties sans être divisé n'est pas inimaginable : la même âme sent dans le pied et dans la main, alors que le blanc s'y répète. |
+    | traité 22, chap. 7 | Une puissance n'est ni découpée par ce qu'elle domine (la main et le bois), ni forcément logée en un point (la lampe et la sphère). |
+    | traité 22, chap. 8 | Diviser suppose un ici et un là : ce qui n'a pas de lieu ne peut pas être divisé, même quand il est présent à beaucoup de choses. |
+    | traité 23, chap. 3 | L'incorporel agit sans se déplacer : il n'est logé en rien, ce sont les choses qui participent à lui, chacune selon sa capacité. |
+    | traité 26, chap. 6 | Résister et heurter ne sont pas des signes de réalité : les corps se choquent parce qu'ils sont faibles, incapables de se soutenir et de se refaire. |
+    | traité 26, chap. 7 | Il y a un incorporel d'en bas : tout corps est composé de matière et de forme, donc la matière, qui le précède, n'est pas un corps. |
+    | traité 26, chap. 10 | Une chose simple ne peut pas être affectée : ou bien elle demeure, et n'a pas changé, ou bien elle n'est plus elle-même. |
 
     **Voir aussi** : [[g-corps|Corps]] · [[g-union-ame-corps|Union de l'âme et du corps]] · [[g-parousia|Présence]] · [[g-hule|Matière]] · [[g-matiere-intelligible|Matière intelligible]] · [[g-ousia|Réalité]] · [[g-methexis|Participation]] · [[g-logos|Raison]]
   tables:
@@ -130,3 +170,43 @@ lessons:
     sentence: "Ce qui n'a pas de grandeur, ni donc de parties ni de lieu, se nomme en grec, translittéré, ___."
     answer: "asômaton"
     alt: ["asomaton"]
+  - id: g-asomaton-l1-q20
+    sentence: "Pour être affecté, il faut un fond qui demeure et une qualité que la qualité ___ vient remplacer."
+    answer: "contraire"
+    alt: []
+  - id: g-asomaton-l1-q21
+    sentence: "L'alternative de Plotin sur la matière : ou bien « elle quitte sa propre ___ », ou bien « elle ne la quitte pas et n'est pas altérée » (traité 26, chap. 10)."
+    answer: "réalité"
+    alt: ["realite"]
+  - id: g-asomaton-l1-q22
+    sentence: "Le blanc de deux parties d'un corps est « le même par la ___, mais certainement pas le même par le nombre » (traité 22, chap. 1)."
+    answer: "forme"
+    alt: []
+  - id: g-asomaton-l1-q23
+    sentence: "Ce qui, de l'âme, se trouve dans le pied et dans la main est « la même chose par le ___ » (traité 22, chap. 1)."
+    answer: "nombre"
+    alt: []
+  - id: g-asomaton-l1-q24
+    sentence: "L'exemple du miel prouve que la qualité est différente de la ___, donc du corps."
+    answer: "quantité"
+    alt: ["quantite"]
+  - id: g-asomaton-l1-q25
+    sentence: "Les stoïciens parlent d'un souffle disposé d'une certaine manière : si cette disposition n'est pas un simple mot, dit Plotin, elle est « une \"___\" et non un corps » (traité 2, chap. 4)."
+    answer: "raison"
+    alt: ["logos"]
+  - id: g-asomaton-l1-q26
+    sentence: "Est pleinement ce qui « n'a ___ de rien pour être conservé et pour être » (traité 26, chap. 6)."
+    answer: "besoin"
+    alt: []
+  - id: g-asomaton-l1-q27
+    sentence: "La violence d'un choc ne prouve pas la réalité de la pierre : « c'est un ___ qui tombe sur un non-être » (traité 26, chap. 6)."
+    answer: "non-être"
+    alt: ["non-etre", "non être"]
+  - id: g-asomaton-l1-q28
+    sentence: "La matière seule n'a pas de taille, car la grandeur vient au corps avec la ___ (traité 12, chap. 8)."
+    answer: "forme"
+    alt: []
+  - id: g-asomaton-l1-q29
+    sentence: "Pour ôter à une puissance jusqu'à son point d'origine, Plotin imagine une sphère transparente dont on supprime la ___ en gardant la lumière (traité 22, chap. 7)."
+    answer: "lampe"
+    alt: ["petite masse lumineuse"]

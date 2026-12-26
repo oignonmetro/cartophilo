@@ -277,15 +277,20 @@ def rappel(yaml):
 
 def etapes(notes):
     out = []
+    ouverte = False  # les sous-paragraphes (« *Ni affecté.* … ») appartiennent à l'étape qui les précède
     # une étape commence à sa ligne d'intitulé, même collée à un tableau qui la précède
     for para in re.split(r"\n\s*\n|\n(?=\s*(?:\{[a-z]+\})?__\*\*)", notes):
         p = para.strip()
         m = re.match(r"(?:\{[a-z]+\})?(__\*\*.*?\*\*__(?:\{/[a-z]+\})?(?:\s*(?:\{[a-z]+\})?__\*\*.*?\*\*__(?:\{/[a-z]+\})?)*)", p)
         if not m:
+            if ouverte and not p.startswith("|"):
+                out[-1] = (out[-1][0], out[-1][1] + "\n\n" + p)
             continue
         titre = re.sub(r"__\*\*|\*\*__", "", m.group(1))
         if norm(titre) in ("passages clefs", "voir aussi"):
+            ouverte = False
             continue
+        ouverte = True
         out.append((titre.strip(), p[m.end():]))
     return out
 
