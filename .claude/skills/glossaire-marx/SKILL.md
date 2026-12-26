@@ -393,6 +393,9 @@ et la remplacer par un renvoi.
 - **Les œuvres se donnent en clair**, titre en italique, puis la section :
   « (*Manuscrits de 1844*, premier manuscrit, Le travail aliéné) ». Il n'y a
   pas de renvoi vers une œuvre (`[[…]]` ne vise que les entrées du glossaire).
+  **La section suffit** (2026-12-26) : pas de numéro de paragraphe pour une
+  citation de Marx (« *Le Capital*, livre I, chapitre 1, section 4 », sans
+  « §114 ») ; les paragraphes ne servent qu'aux unités-textes.
 - **Pas de redite de l'œuvre** : dans un paragraphe où l'œuvre vient d'être
   nommée, le repère suivant donne la section seule, ou « (*ibid*.) ». Les
   tableaux (passages clefs) gardent le titre entier : ce sont des cases à
