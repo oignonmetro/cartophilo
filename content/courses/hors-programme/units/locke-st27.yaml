@@ -1,9 +1,13 @@
 # Unité de texte (voir content/textes.md) : Locke, Second Traité du gouvernement civil,
-# traduction de David Mazel (PDF « Traité du Gouvernement civil » de l'utilisateur) ;
-# chapitres numérotés comme chez Locke (Mazel les numérote autrement). Notes de Mazel
-# ôtées. Italiques de l'original à remettre au remplissage, d'après Laslett, et
-# segments faussés par Mazel à corriger entre crochets. Découpage seul : rappels et
-# cartes à écrire (2026-12-26).
+# chap. V, §27, traduction de David Mazel (PDF « Traité du Gouvernement civil » de
+# l'utilisateur) ; chapitres numérotés comme chez Locke (Mazel les numérote autrement).
+# Italiques de l'original remis d'après Laslett (Two Treatises, Cambridge), anglais de
+# Laslett entre crochets dans les rappels. Trois segments où Mazel fausse ou perd un point
+# dont l'argument dépend corrigés entre crochets : « un droit particulier » (*a Property*),
+# « par sa peine et son industrie » (*mixed his Labour with*), « surtout, s'il » (*at least
+# where*) ; les deux derniers comme dans la leçon sep-locke2-t27. Sans commentaire :
+# analyse propre ; confrontation avec Rousseau d'après le second Discours (GF, Bachofen et
+# Bernardi). Rempli le 2026-12-26.
 
 id: "locke-st27"
 title: "La propriété de sa propre personne (§27)"
@@ -13,21 +17,363 @@ color: "red"
 group: "Locke : les textes politiques"
 depth: "normale"
 lessons:
+- id: "locke-st27-i1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le §27 fonde la** {violet}**propriété**{/violet} **sur le** {violet}**travail**{/violet} **:** {coral}**chacun est propriétaire de sa personne, donc de son travail, donc de ce qu'il a tiré de la nature en y mêlant son travail**{/coral}**.** Il ouvre l'argument du chapitre V du {sky}*Second Traité*{/sky}, « De la propriété des choses », dans la traduction de {sky}David Mazel{/sky}.
+
+    **Le paragraphe répond à la difficulté que Locke vient de se donner.** Il a posé que {teal}« {/teal}Dieu, qui a donné {teal}la terre aux hommes en commun »{/teal}, leur a donné aussi la raison pour en user (§26). Mais un fruit ne nourrit que celui qui le mange : il faut bien que la chose commune devienne à quelqu'un {amber}avant{/amber} de lui servir. {red}Si l'accord de tous les hommes était nécessaire{/red}, chacun {teal}« {/teal}aurait pu {teal}mourir de faim »{/teal} au milieu de l'abondance (§28). Le §27 montre comment on s'approprie sans ce consentement.
+
+    **L'argument va de la personne au travail, du travail à la chose, puis pose la réserve qui le limite.**
+
+    | Lieu | Ce qui s'y joue |
+    | §27, première phrase | La terre est **commune**, mais chacun a une propriété sur sa propre personne, sur laquelle nul autre n'a de droit. |
+    | §27, deuxième phrase | Le **travail** de son corps et l'ouvrage de ses mains sont donc à lui. |
+    | §27, « Tout ce qu'il a tiré » | Ce qu'il tire de l'état de nature en y **mêlant** son travail lui appartient. |
+    | §27, fin | Personne d'autre n'y a droit, puisque son travail est à lui, du moins là où il en reste **assez, et d'aussi bon**, pour les autres. |
+
+    ! La propriété du §27 précède tout gouvernement : elle ne naît pas d'une loi civile, et le gouvernement sera institué pour la conserver (chap. IX, §124).
+  tables:
+  - table: lieu-ce-qui-s-y-joue
+    exercises:
+    - {kind: order, column: Lieu}
+    - {kind: bank, column: Lieu}
+  passage:
+    label: "Introduction"
+  points:
+  - id: "locke-st27-i1-1"
+    sentence: "Le §27 ouvre l'argument du chapitre V du *Second Traité*, « De la ___ des choses »."
+    answer: "propriété"
+    alt: []
+  - id: "locke-st27-i1-2"
+    sentence: "*Second Traité*, §26 : « Dieu, qui a donné la terre aux hommes ___, leur a donné pareillement la raison »."
+    answer: "en commun"
+    alt: []
+  - id: "locke-st27-i1-3"
+    sentence: "*Second Traité*, §28 : si le consentement de tous était nécessaire pour s'approprier, chacun aurait pu ___, nonobstant l'abondance."
+    answer: "mourir de faim"
+    alt: []
+  - id: "locke-st27-i1-e1"
+    sentence: "Le §27 doit montrer comment une chose **commune** devient la propriété d'un seul __sans le__ ___ de tous."
+    answer: "consentement"
+    alt: []
+- id: "locke-st27-i2"
+  title: "La question, la thèse, la problématique"
+  notes: |-
+    **Le texte se demande** {amber}**comment ce qui est à tous peut devenir à un seul**{/amber}**.** La difficulté vient de Locke lui-même : s'il a raison contre {sky}Filmer{/sky}, qui donnait le monde à {yellow}Adam{/yellow} et à ses héritiers, la terre est d'abord commune. Deux réponses s'offraient alors, et Locke les écarte toutes deux : un {red}partage par convention{/red}, qui suppose l'accord de tous et rendrait la vie impossible en attendant ; ou la {red}loi du souverain{/red}, qui ferait de la propriété une concession révocable (la thèse de {sky}Hobbes{/sky}, pour qui il n'y a, sans État, {teal}« {/teal}ni propriété{teal} »{/teal} ni tien ni mien, *Léviathan*, XIII).
+
+    {coral}**La propriété naît du travail, sans consentement ni loi civile, parce que le travail prolonge la personne, qui est à chacun.**{/coral} Ce qui suit en découle : {green}__le gouvernement ne crée pas la propriété, il la trouve__{/green}, et ne peut la prendre sans le consentement de ceux à qui elle est (chap. XI, §138).
+
+    __Mais comment mon travail, qui ne dure qu'un temps, peut-il me donner sur une chose un droit qui exclut tous les autres ?__
+
+    | Difficulté | Où elle se trouve | Réponse du texte |
+    | La terre est commune à tous | §27, première phrase | Ma personne, elle, n'a jamais été commune. |
+    | Ce que je fais n'est pas une chose | §27, deuxième phrase | Le travail est ma personne en acte, donc il est à moi. |
+    | Prendre ce qui est à tous, c'est voler | §27, « Tout ce qu'il a tiré » | La chose travaillée contient quelque chose de moi : la rendre aux autres leur donnerait mon travail. |
+    | L'appropriation peut léser les autres | §27, fin | Elle n'est légitime que là où il reste assez, et d'aussi bon. |
+
+    ! La thèse n'est pas que tout travail donne droit à n'importe quelle quantité : le §31 ajoute une seconde borne, ne rien laisser se gâter.
+  tables:
+  - table: difficulte-ou-elle-se-trouve-reponse-du-texte
+    exercises:
+    - {kind: bank, column: Où elle se trouve}
+    - {kind: bank, column: Difficulté}
+  passage:
+    label: "Introduction"
+  points:
+  - id: "locke-st27-i2-1"
+    sentence: "Hobbes, *Léviathan*, XIII : dans la condition naturelle, il n'y a « ni ___, ni pouvoir, ni distinction du *tien* et du *mien* »."
+    answer: "propriété"
+    alt: []
+  - id: "locke-st27-i2-2"
+    sentence: "Au §27, la propriété naît du **travail**, sans __consentement__ ni ___."
+    answer: "loi civile"
+    alt: []
+  - id: "locke-st27-i2-3"
+    sentence: "Chez Locke, le gouvernement ne crée pas la propriété : il la trouve, et ne peut la prendre sans le ___ des propriétaires (chap. XI, §138)."
+    answer: "consentement"
+    alt: []
+  - id: "locke-st27-i2-e1"
+    sentence: "Contre Filmer, la terre est d'abord ___ : c'est ce qui rend nécessaire la théorie de l'appropriation par le travail."
+    answer: "commune"
+    alt: []
 - id: "locke-st27-p1"
-  title: "Un droit sur sa propre personne"
-  notes: ""
+  title: "La propriété de sa personne et de son travail"
+  notes: |-
+    {coral}**Si la terre est commune, la personne ne l'est pas :**{/coral} **chacun en est propriétaire, et** {green}**le travail de son corps et l'ouvrage de ses mains sont donc à lui**{/green}**.**
+
+    **Ces deux phrases donnent à l'argument son point de départ.** Il faut un premier bien qui n'ait jamais été commun, sans quoi aucune chose ne deviendrait propre sans un partage. Locke le trouve dans la personne, puis l'étend au travail, qui seul peut passer dans les choses (phrase suivante).
+
+    **La concession d'abord.** {amber}« Encore que »{/amber} : Locke accorde que la terre et {yellow}les créatures inférieures{/yellow} appartiennent à tous. Il ne suppose ni partage originel ni maître du monde, et c'est contre {sky}Filmer{/sky} : tout doit se tirer d'un monde sans propriétaires.
+
+    **L'exception ensuite : la personne.** {coral}« Chacun pourtant a une propriété sur sa propre personne »{/coral} [*yet every Man has a Property in his own Person. This no Body has any Right to but himself*]. Ce n'est pas une thèse nouvelle : c'est l'{violet}égalité de juridiction{/violet} du §4, dite en termes de propriété. Si nul n'a par nature d'autorité sur moi, ce que je suis n'est à aucun autre.
+
+    ? Propriété de soi (*Property in his own Person*) : le droit exclusif que chacun a sur sa personne, {coral}contre tous les autres hommes{/coral}. Elle ne vaut pas contre Dieu, dont nous restons l'ouvrage (§6) : elle n'autorise ni à se détruire ni à se vendre.
+
+    **Du corps au travail.** Le {violet}travail{/violet} n'est pas une chose que je posséderais à côté de moi : {coral}c'est ma personne en train d'agir{/coral}. Les deux termes se répondent, {yellow}le travail du corps{/yellow}, l'activité, et {yellow}l'ouvrage des mains{/yellow}, ce qu'elle produit. Le « nous le pouvons dire » [*we may say*] signale le passage : on peut parler de propriété pour le travail comme pour la personne, puisqu'il en est le prolongement.
+
+    ! Mazel écrit « un droit particulier sur sa propre personne », et perd le mot sur lequel tout repose : *Property*. Le segment est corrigé entre crochets : c'est d'une {green}propriété{/green} que la propriété des choses va être tirée.
   passage:
     label: "§27"
     part: "La propriété de soi"
     text: |-
-      Encore que la terre et toutes les créatures inférieures soient communes et appartiennent en général à tous les hommes, chacun pourtant a un droit particulier sur sa propre personne, sur laquelle nul autre ne peut avoir aucune prétention. Le travail de son corps et l'ouvrage de ses mains, nous le pouvons dire, sont son bien propre.
-  points: []
+      Encore que {red}la terre et toutes les créatures inférieures soient communes{/red} et appartiennent en général à tous les hommes, chacun pourtant a [une {violet}*propriété*{/violet}] {coral}sur sa propre *personne*{/coral}, {amber}sur laquelle nul autre ne peut avoir aucune prétention{/amber}. {green}Le *travail* de son corps et l'*ouvrage* de ses mains{/green}, nous le pouvons dire, sont son bien propre.
+  points:
+  - id: "locke-st27-p1-1"
+    sentence: "« Encore que la terre et toutes les créatures inférieures soient ___ et appartiennent en général à tous les hommes, chacun pourtant a [une *propriété*] sur sa propre *personne*, sur laquelle nul autre ne peut avoir aucune prétention. »"
+    answer: "communes"
+    alt: []
+  - id: "locke-st27-p1-2"
+    sentence: "« Encore que la terre et toutes les créatures inférieures soient communes et appartiennent en général à tous les hommes, chacun pourtant a [une *propriété*] sur sa propre *___*, sur laquelle nul autre ne peut avoir aucune prétention. »"
+    answer: "personne"
+    alt: []
+  - id: "locke-st27-p1-3"
+    sentence: "« Encore que la terre et toutes les créatures inférieures soient communes et appartiennent en général à tous les hommes, chacun pourtant a [une *propriété*] sur sa propre *personne*, ___. »"
+    answer: "sur laquelle nul autre ne peut avoir aucune prétention"
+    alt: []
+  - id: "locke-st27-p1-4"
+    sentence: "« Le *___* de son corps et l'*___* de ses mains, nous le pouvons dire, sont son bien propre. »"
+    answer: "travail ; ouvrage"
+    alt: []
+  - id: "locke-st27-p1-5"
+    sentence: "« Le *travail* de son corps et l'*ouvrage* de ses mains, nous le pouvons dire, sont ___. »"
+    answer: "son bien propre"
+    alt: []
+  - id: "locke-st27-p1-x1"
+    sentence: "**Propriété de soi** : chacun a sur sa ___ un droit exclusif, contre tous les autres hommes."
+    answer: "personne"
+    alt: []
+    explanation: "En anglais : « *every Man has a Property in his own Person* »."
+  - id: "locke-st27-p1-x2"
+    sentence: "La propriété de soi ne vaut pas contre ___, dont nous restons l'ouvrage : elle n'autorise ni à se détruire ni à se vendre."
+    answer: "Dieu"
+    alt: []
+  - id: "locke-st27-p1-x3"
+    sentence: "La propriété de sa personne, au §27, est l'**égalité de ___** du §4 dite en termes de propriété : nul n'a par nature d'autorité sur moi."
+    answer: "juridiction"
+    alt: []
+  - id: "locke-st27-p1-x4"
+    sentence: "Le **travail** n'est pas une chose que je posséderais à côté de moi : c'est ma ___ en train d'agir."
+    answer: "personne"
+    alt: []
+  - id: "locke-st27-p1-x5"
+    sentence: "Mazel écrit « un droit particulier sur sa propre personne » et perd le mot sur lequel tout repose : *___*."
+    answer: "Property"
+    alt: []
+  - id: "locke-st27-p1-e1"
+    sentence: "L'argument du §27 part de la **personne** parce qu'il faut un premier bien qui n'ait jamais été ___."
+    answer: "commun"
+    alt: []
 - id: "locke-st27-p2"
-  title: "Le travail joint à la chose"
-  notes: ""
+  title: "Mêler son travail à la chose"
+  notes: |-
+    {coral}**Ce qu'un homme tire de l'état de nature en y mêlant son travail lui appartient à lui seul.**{/coral}
+
+    **La phrase fait passer la propriété de la personne aux choses.** C'est le pas décisif : jusqu'ici, rien de ce qui est commun n'était devenu propre. Le travail, qui est à moi et qui s'applique aux choses, est le seul pont possible entre les deux.
+
+    **Deux conditions en une image.** La chose doit être {amber}tirée de l'état où la nature l'avait mise{/amber} [*Whatsoever then he removes out of the State that Nature hath provided, and left it in*] : la regarder, la désirer, la déclarer sienne ne suffit pas. Et ce retrait se fait par une action qui y {amber}mêle quelque chose de moi{/amber} [*he hath mixed his Labour with, and joyned to it something that is his own, and thereby makes it his Property*]. {yellow}Le gland ramassé sous le chêne, la pomme cueillie{/yellow} sont à qui les a pris (§28).
+
+    **Locke situe le moment de l'appropriation.** Au §28, il demande quand ces fruits commencent à être à celui qui s'en nourrit, {teal}« {/teal}Lorsqu'il {teal}les digère, ou lorsqu'il les mange, ou lorsqu'il les cuit{/teal}, ou lorsqu'il les porte chez lui, {teal}ou lorsqu'il les cueille ? »{/teal}, et répond que seul {teal}« {/teal}le soin et {teal}la peine qu'il prend de les cueillir »{/teal} peut les rendre siens. {coral}La propriété naît avec le premier geste, non avec l'usage.{/coral}
+
+    ? Appropriation par le travail : thèse selon laquelle {coral}une chose commune devient propre à celui qui la tire de l'état de nature en y joignant son travail{/coral}, sans le consentement des autres.
+
+    **L'enjeu dépasse la pomme.** Si la propriété naît avant tout gouvernement, {coral}celui-ci aura pour charge de la garder{/coral}, et ne pourra la prendre à son gré : c'est la clef de tout le *Second Traité*, dont la société politique a pour fin la conservation des propriétés (chap. IX, §124).
+
+    ! Mazel écrit « par sa peine et son industrie », et perd l'image du mélange, celle que {sky}Nozick{/sky} attaquera ; le segment est corrigé entre crochets.
   passage:
     label: "§27"
     part: "L'appropriation par le travail"
     text: |-
-      Tout ce qu'il a tiré de l'état de nature, par sa peine et son industrie, appartient à lui seul : car cette peine et cette industrie étant sa peine et son industrie propre et seule, personne ne saurait avoir droit sur ce qui a été acquis par cette peine et cette industrie, surtout, s'il reste aux autres assez de semblables et d'aussi bonnes choses communes.
-  points: []
+      Tout ce qu'il {amber}a tiré de l'état de nature{/amber}, [{coral}en y mêlant son travail{/coral}], {green}appartient à lui seul{/green} :
+  points:
+  - id: "locke-st27-p2-1"
+    sentence: "« Tout ce qu'il ___ de l'état de nature, [en y mêlant son travail], appartient à lui seul : »"
+    answer: "a tiré"
+    alt: []
+  - id: "locke-st27-p2-2"
+    sentence: "« Tout ce qu'il a tiré de l'état de nature, [en y mêlant son travail], ___ : »"
+    answer: "appartient à lui seul"
+    alt: []
+  - id: "locke-st27-p2-x1"
+    sentence: "Deux conditions de l'appropriation : tirer la chose de l'état où la nature l'avait mise, et y ___ son travail."
+    answer: "mêler"
+    alt: ["joindre"]
+    explanation: "En anglais : « *he hath mixed his Labour with, and joyned to it something that is his own* »."
+  - id: "locke-st27-p2-x2"
+    sentence: "Au §28, les fruits deviennent à celui qui s'en nourrit non quand il les mange ou les digère, mais quand il les ___."
+    answer: "cueille"
+    alt: []
+  - id: "locke-st27-p2-x3"
+    sentence: "*Second Traité*, §28 : rien ne peut rendre siens les fruits « que le soin et ___ qu'il prend de les cueillir et de les amasser »."
+    answer: "la peine"
+    alt: []
+  - id: "locke-st27-p2-x4"
+    sentence: "Exemples du §28 : le ___ ramassé sous un chêne, la pomme cueillie sur l'arbre."
+    answer: "gland"
+    alt: []
+  - id: "locke-st27-p2-x5"
+    sentence: "Si la propriété naît avant tout gouvernement, celui-ci a pour charge de la ___, et ne peut la prendre à son gré."
+    answer: "garder"
+    alt: ["conserver", "protéger"]
+  - id: "locke-st27-p2-x6"
+    sentence: "Mazel écrit « par sa peine et son industrie » et perd l'image du ___, que Nozick attaquera."
+    answer: "mélange"
+    alt: []
+  - id: "locke-st27-p2-e1"
+    sentence: "« Tout ce qu'il a tiré de l'état de nature » est le pas décisif du §27 : le **travail** est le seul ___ entre la personne propre et les choses communes."
+    answer: "pont"
+    alt: []
+- id: "locke-st27-p3"
+  title: "Pourquoi les autres n'y ont plus droit"
+  notes: |-
+    {coral}**Personne d'autre n'a droit à ce qu'un homme a acquis par son travail, puisque ce travail est à lui,**{/coral} {amber}**du moins là où il reste aux autres assez, et d'aussi bonnes choses**{/amber}**.**
+
+    **Voici l'argument proprement dit, et sa limite.** Le « car » justifie l'exclusion des autres, ce qu'il fallait montrer : on avait établi que la chose est à moi, il reste à établir qu'elle n'est plus à eux. La réserve finale borne cette exclusion, et le §31 en ajoutera une seconde, le gâchis.
+
+    **L'argument tient à ce que la chose travaillée porte quelque chose de moi.** {amber}__Mon travail est incontestablement à moi__{/amber} [*For this Labour being the unquestionable Property of the Labourer*] ; {amber}__or il est désormais joint à la chose__{/amber} ; {coral}donc on ne pourrait la rendre à tous sans leur donner du même coup mon travail{/coral}, sur lequel ils n'ont aucun titre. Mazel insiste par une triple reprise, « sa peine et son industrie propre et seule » : le travail est {green}le seul titre{/green}, et il est entièrement à moi.
+
+    **La réserve ferme la phrase et ouvre le débat.** L'appropriation ne lèse personne tant que chacun peut encore en faire autant : {violet}assez{/violet} pour la quantité, {violet}d'aussi bonnes{/violet} pour la qualité [*at least where there is enough, and as good left in common for others*]. {yellow}Celui qui boit à une rivière ne prend rien aux autres{/yellow}, dira le §33. Est-ce une condition sans laquelle le titre tombe, ou le constat qu'au commencement il restait de quoi ? De la réponse dépend ce que vaut la propriété {red}quand la terre manque{/red}.
+
+    ? Réserve (*proviso*) : la clause qui limite l'appropriation par le travail à ce qui laisse aux autres {coral}assez, et d'aussi bon{/coral}.
+
+    ! Mazel écrit « surtout, s'il reste », qui fait de la réserve un argument de plus ; Locke la donne comme une limite : {green}du moins là où{/green}. Le segment est corrigé entre crochets.
+  passage:
+    label: "§27"
+    part: "L'exclusion des autres et sa limite"
+    text: |-
+      car {coral}cette peine et cette industrie étant sa peine et son industrie propre et seule{/coral}, {green}personne ne saurait avoir droit sur ce qui a été acquis par cette peine et cette industrie{/green}, [{amber}du moins là où{/amber}] il reste aux autres {violet}assez de semblables et d'aussi bonnes choses communes{/violet}.
+  points:
+  - id: "locke-st27-p3-1"
+    sentence: "« car cette peine et cette industrie étant sa peine et son industrie ___, personne ne saurait avoir droit sur ce qui a été acquis par cette peine et cette industrie, »"
+    answer: "propre et seule"
+    alt: []
+  - id: "locke-st27-p3-2"
+    sentence: "« car cette peine et cette industrie étant sa peine et son industrie propre et seule, ___ sur ce qui a été acquis par cette peine et cette industrie, »"
+    answer: "personne ne saurait avoir droit"
+    alt: []
+  - id: "locke-st27-p3-3"
+    sentence: "« [du moins là où] il reste aux autres ___ et d'aussi bonnes choses communes. »"
+    answer: "assez de semblables"
+    alt: []
+  - id: "locke-st27-p3-4"
+    sentence: "« [du moins là où] il reste aux autres assez de semblables et ___. »"
+    answer: "d'aussi bonnes choses communes"
+    alt: []
+  - id: "locke-st27-p3-5"
+    sentence: "« [du moins là où] il reste aux autres ___. »"
+    answer: "assez de semblables et d'aussi bonnes choses communes"
+    alt: []
+  - id: "locke-st27-p3-x1"
+    sentence: "On ne pourrait rendre à tous la chose travaillée sans leur donner du même coup mon ___, sur lequel ils n'ont aucun titre."
+    answer: "travail"
+    alt: []
+    explanation: "En anglais : « *For this Labour being the unquestionable Property of the Labourer* »."
+  - id: "locke-st27-p3-x2"
+    sentence: "La **réserve** du §27 limite l'appropriation : il doit rester aux autres ___ pour la quantité, et d'aussi bon pour la qualité."
+    answer: "assez"
+    alt: []
+    explanation: "En anglais : « *at least where there is enough, and as good left in common for others* »."
+  - id: "locke-st27-p3-x3"
+    sentence: "Mazel écrit « surtout, s'il reste », qui fait de la réserve un argument de plus ; Locke écrit « ___ »."
+    answer: "du moins là où"
+    alt: []
+  - id: "locke-st27-p3-x4"
+    sentence: "Exemple du §33 : celui qui boit à une ___ ne prend rien aux autres."
+    answer: "rivière"
+    alt: []
+  - id: "locke-st27-p3-x5"
+    sentence: "Au §31, Locke ajoute à la réserve une seconde borne de l'appropriation : ne rien laisser se ___."
+    answer: "gâter"
+    alt: ["perdre", "pourrir"]
+  - id: "locke-st27-p3-e1"
+    sentence: "La fin du §27 établit que la chose travaillée n'est plus aux __autres__ : il fallait justifier l'___ des autres, non seulement mon droit."
+    answer: "exclusion"
+    alt: []
+- id: "locke-st27-o1"
+  title: "Ce que le texte fait penser de la propriété et du travail"
+  notes: |-
+    **Le §27 donne à la dissertation une thèse sur la** {violet}**propriété**{/violet}**, une sur le** {violet}**travail**{/violet}**, une sur le** {violet}**corps**{/violet}**.**
+
+    **La propriété est naturelle.** {coral}Elle ne naît ni d'un contrat ni d'une loi : elle précède l'État, qui a pour fin de la conserver.{/coral} C'est la base de la conception libérale, pour laquelle l'impôt sans consentement est un vol (chap. XI, §138). Sujets : « La propriété est-elle un droit naturel ? », « L'État peut-il disposer de nos biens ? ».
+
+    **Le travail donne un titre.** Il ne produit pas seulement des choses : il {amber}produit un droit{/amber}, parce qu'il prolonge la personne dans le monde. Locke en tirera plus loin que le travail fait {amber}presque toute la valeur{/amber} des choses (§40). Sujets : « Le travail est-il un droit ? », « Le travail est-il ce qui nous appartient le plus ? ».
+
+    **Le corps est à moi.** La {violet}propriété de soi{/violet} fait de mon corps et de mes forces ce sur quoi nul n'a de droit : c'est le fondement de l'interdit de l'esclavage, mais aussi, plus tard, de l'idée qu'on peut {red}vendre son travail{/red} comme on vend une chose. Sujets : « Mon corps m'appartient-il ? ».
+
+    **Ce que le texte suppose sans le prouver.** Que la chose travaillée garde en elle mon travail, et que celui-ci soit séparable de moi pour passer dans la chose tout en restant mien : c'est l'image du mélange, la plus fragile de l'argument. Et qu'il reste assez pour les autres : {red}quand la terre est toute appropriée{/red}, la réserve fait problème.
+
+    ! Le §27 ne justifie pas, à lui seul, l'inégalité des fortunes : il la borne par la réserve et par le gâchis, et c'est la monnaie, par consentement, qui permettra d'aller au-delà (§47-50).
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "locke-st27-o1-1"
+    sentence: "Chez Locke, la propriété précède l'État, qui a pour fin de la ___."
+    answer: "conserver"
+    alt: ["garder", "protéger"]
+  - id: "locke-st27-o1-2"
+    sentence: "Le travail ne produit pas seulement des choses : il produit un ___, parce qu'il prolonge la personne."
+    answer: "droit"
+    alt: ["titre"]
+  - id: "locke-st27-o1-3"
+    sentence: "Au §40, Locke soutient que le **travail** fait presque toute la ___ des choses."
+    answer: "valeur"
+    alt: []
+  - id: "locke-st27-o1-4"
+    sentence: "Ce qui permet chez Locke de dépasser les bornes de la réserve et du gâchis, par consentement, c'est la ___ (§47-50)."
+    answer: "monnaie"
+    alt: []
+  - id: "locke-st27-o1-5"
+    sentence: "L'image la plus fragile de l'argument du §27 est celle du ___ du travail à la chose."
+    answer: "mélange"
+    alt: []
+- id: "locke-st27-o2"
+  title: "Rousseau et Nozick : l'enclos et le jus de tomate"
+  notes: |-
+    **Deux confrontations : {sky}Rousseau{/sky}, qui reprend la thèse de Locke pour en tirer l'inverse, et {sky}Nozick{/sky}, qui la défend en attaquant son image.**
+
+    **Rousseau accorde le travail, et dénonce la clôture.** Dans le second *Discours*, il reconnaît qu'{teal}« {/teal}il est impossible de concevoir l'idée de la propriété naissante d'ailleurs {teal}que de la main-d'œuvre »{/teal}, car on ne voit pas ce que l'homme peut mettre de plus dans les choses que son travail : {teal}« {/teal}C'est {teal}le seul travail qui{/teal} donnant droit au Cultivateur sur le produit de la terre qu'il a labourée, lui en donne par conséquent sur le fond, au moins jusqu'à la récolte{teal} »{/teal} ; la possession continue {teal}« {/teal}se transforme aisément {teal}en propriété »{/teal}. Mais il ouvre la seconde partie sur un tout autre geste : {teal}« {/teal}Le premier qui, {teal}ayant enclos un terrain{/teal}, s'avisa de dire, {teal}ceci est à moi{/teal}, et trouva des gens assez simples pour le croire, {teal}fut le vrai fondateur de la société civile »{/teal}. Chez Rousseau, la propriété foncière {red}n'est pas un droit naturel{/red} : c'est une usurpation que la société civile a consacrée, et qui est la racine de l'inégalité.
+
+    **Nozick défend la propriété, et attaque le mélange.** Dans *Anarchie, État et utopie* (1974), il demande pourquoi mêler ce que je possède à ce qui n'est à personne ne serait pas plutôt {red}perdre ce que je possède{/red} que gagner ce qui ne l'était pas : qui verse dans la mer {yellow}une boîte de jus de tomate{/yellow} n'acquiert pas la mer, il perd son jus. Il garde pourtant l'idée d'une réserve, sous une forme affaiblie : que nul ne soit placé dans une situation pire du fait de l'appropriation.
+
+    | Auteur | Ce qui fonde la propriété | Ce qu'il en conclut |
+    | Locke | Le travail, prolongement de la personne | Un droit naturel, que l'État doit garder |
+    | Rousseau | Le travail, puis la clôture consacrée par la société | Une usurpation, racine de l'inégalité |
+    | Nozick | Une appropriation qui ne nuit à personne | Un droit que l'État ne peut redistribuer |
+
+    ! Ne pas faire de Rousseau l'adversaire de toute propriété : il admet un droit né du travail ; ce qu'il refuse, c'est que la propriété du sol soit naturelle.
+  tables:
+  - table: auteur-ce-qui-fonde-la-propriete-ce-qu-il-en-conclut
+    exercises:
+    - {kind: bank, column: Auteur}
+    - {kind: bank, column: Ce qu'il en conclut}
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "locke-st27-o2-1"
+    sentence: "Rousseau, second *Discours* : « Le premier qui, ayant enclos un terrain, s'avisa de dire, ___, et trouva des gens assez simples pour le croire, fut le vrai fondateur de la société civile. »"
+    answer: "ceci est à moi"
+    alt: []
+  - id: "locke-st27-o2-2"
+    sentence: "Rousseau, second *Discours* : « Le premier qui, ayant enclos un terrain, s'avisa de dire, ceci est à moi, et trouva des gens assez simples pour le croire, fut ___. »"
+    answer: "le vrai fondateur de la société civile"
+    alt: []
+  - id: "locke-st27-o2-3"
+    sentence: "La phrase de l'enclos ouvre la ___ partie du second *Discours* de Rousseau."
+    answer: "seconde"
+    alt: ["deuxième"]
+  - id: "locke-st27-o2-4"
+    sentence: "Rousseau, second *Discours* : il est impossible de concevoir l'idée de la propriété naissante d'ailleurs « que de la ___ »."
+    answer: "main-d'œuvre"
+    alt: []
+  - id: "locke-st27-o2-5"
+    sentence: "Chez Rousseau, la **possession continue** née du travail « se transforme aisément en ___ »."
+    answer: "propriété"
+    alt: []
+  - id: "locke-st27-o2-6"
+    sentence: "Nozick : qui verse une boîte de **jus de tomate** dans la mer n'acquiert pas la mer, il ___ son jus."
+    answer: "perd"
+    alt: []
+  - id: "locke-st27-o2-7"
+    sentence: "Nozick attaque l'argument du §27 dans *Anarchie, État et ___* (1974)."
+    answer: "utopie"
+    alt: []
