@@ -1,0 +1,494 @@
+# Cours tiré de l'article « John Rawls » de la Stanford Encyclopedia of Philosophy (révision du
+# 3 septembre 2025), sections 4.2, 4.3, 4.7 et 4.9.
+#
+# Citations : Théorie de la justice, trad. Catherine Audard, Seuil (voir sep-rawls1). Une formule de
+# Libéralisme politique est traduite de l'anglais, donné entre crochets. La Justice comme équité est
+# paraphrasée, faute de texte.
+# Ajouts à l'article, tirés du livre : les trois lectures de l'égalité des chances (§12-14), la
+# méritocratie et la fraternité (§17), la règle du maximin (§26).
+
+id: "sep-rawls2"
+title: "Les deux principes de justice"
+subtitle: "La liberté égale, l'égalité des chances, le mérite, le principe de différence et les institutions qui les réalisent"
+icon: "column"
+color: "red"
+group: "Rawls : la justice comme équité"
+lessons:
+- id: "sep-rawls2-l1"
+  title: "Deux principes, dans un ordre strict"
+  notes: |-
+    **Que choisirait-on derrière le voile d'ignorance ? Deux principes :** {coral}**l'égalité pour les libertés, une inégalité sous conditions pour les richesses**{/coral}**.**
+
+    **On part de l'égalité.** Nul ne sait qui il sera, donc nul n'accepte moins que les autres. Mais faut-il en rester là ? {yellow}Imaginons que payer davantage les chirurgiens en forme de meilleurs, et que même les plus pauvres soient mieux soignés.{/yellow} Refuser cette inégalité, ce serait nuire à tout le monde. D'où l'idée générale : les biens doivent être répartis également, {teal}« à moins qu'une répartition inégale de l'une ou de toutes ces valeurs ne soit à l'avantage de chacun »{/teal} (*Théorie de la justice*, §11). {coral}L'égalité n'a pas à se justifier, l'inégalité si.{/coral}
+
+    **Rawls en tire deux principes** (§46) :
+
+    | | Ce qu'il règle | Ce qu'il exige |
+    | Premier principe | les libertés de base | les mêmes pour tous, les plus étendues possible |
+    | Second principe, égalité des chances | l'accès aux fonctions | des positions ouvertes à tous, à chances égales |
+    | Second principe, principe de différence | les richesses et les pouvoirs | des inégalités au plus grand bénéfice des plus désavantagés |
+
+    **Ces principes sont rangés.** Le premier passe avant le second. Dans le second, l'égalité des chances passe avant le principe de différence.
+
+    ? Ordre lexical : ordre où {amber}l'on ne passe au principe suivant qu'une fois le précédent satisfait{/amber}, comme dans un dictionnaire, où la deuxième lettre ne compte que si les premières sont les mêmes.
+
+    **Que change cet ordre ?** Il interdit {pink}les échanges{/pink}. {yellow}Un gouvernement propose : renoncez au droit de vote, et votre salaire doublera.{/yellow} Derrière le voile, on refuse. {teal}« les libertés de base ne peuvent être limitées qu'au nom de la liberté »{/teal} (§46). {yellow}On peut régler le temps de parole dans une assemblée : c'est pour que tous puissent parler.{/yellow}
+
+    **Pourquoi la liberté d'abord ?** Parce que j'ignore quelle foi ou quelle conviction j'aurai. {coral}Je peux vivre avec moins d'argent, je ne peux pas jouer ce qui donne un sens à ma vie.{/coral}
+  points:
+  - id: "sep-rawls2-l1-p1"
+    sentence: "Pour Rawls, ce n'est pas l'égalité qui doit se justifier, c'est l'___."
+    answer: "inégalité"
+    alt: []
+  - id: "sep-rawls2-l1-p2"
+    sentence: "Le **premier** principe de Rawls accorde à tous les mêmes ___ de base."
+    answer: "libertés"
+    alt: []
+  - id: "sep-rawls2-l1-p3"
+    sentence: "Le **second** principe exige des positions ouvertes à tous, selon l'égalité des ___."
+    answer: "chances"
+    alt: []
+  - id: "sep-rawls2-l1-p4"
+    sentence: "Le principe qui n'admet que les inégalités favorables aux plus désavantagés est le principe de ___."
+    answer: "différence"
+    alt: []
+  - id: "sep-rawls2-l1-p5"
+    sentence: "L'ordre où l'on ne passe au principe suivant qu'une fois le précédent satisfait est dit ___."
+    answer: "lexical"
+    alt: []
+  - id: "sep-rawls2-l1-p6"
+    sentence: "Dans le second principe, l'égalité des chances passe ___ le principe de différence."
+    answer: "avant"
+    alt: []
+  - id: "sep-rawls2-l1-p7"
+    sentence: "L'ordre des principes interdit d'échanger des ___ contre de l'argent."
+    answer: "libertés"
+    alt: []
+  - id: "sep-rawls2-l1-p8"
+    sentence: "Limiter le temps de parole est permis, car c'est pour que ___ puissent parler."
+    answer: "tous"
+    alt: []
+  - id: "sep-rawls2-l1-p9"
+    sentence: "La condition d'une répartition **inégale** : « à moins qu'une répartition inégale de l'une ou de toutes ces valeurs ne soit à l'___ »"
+    answer: "avantage de chacun"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §11, trad. Catherine Audard."
+  - id: "sep-rawls2-l1-p10"
+    sentence: "La **priorité** de la liberté : « les libertés de base ne peuvent être limitées qu'au nom de ___ »"
+    answer: "la liberté"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §46, trad. Catherine Audard."
+  - id: "sep-rawls2-l1-p11"
+    sentence: "La fin du **second principe**, sur les inégalités : « au plus grand bénéfice des plus ___ »"
+    answer: "désavantagés"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §46, trad. Catherine Audard."
+- id: "sep-rawls2-l2"
+  title: "Des libertés égales, et qui comptent"
+  notes: |-
+    **Le premier principe donne à tous les mêmes droits. Mais un droit égal peut avoir un poids inégal :** {coral}**le riche et le pauvre votent tous deux, et l'un des deux finance la campagne**{/coral}**.**
+
+    **Quelles libertés sont concernées ?** Non pas la liberté en général, mais une liste (*Théorie de la justice*, §11) :
+    - {amber}les libertés politiques{/amber} : voter, occuper une fonction publique ;
+    - {amber}la liberté de conscience, de pensée, d'expression et de réunion{/amber} ;
+    - {amber}l'intégrité de la personne{/amber} et la protection contre l'arrestation arbitraire ;
+    - {amber}la propriété personnelle{/amber}.
+
+    **Une absence est à remarquer.** {pink}Posséder des usines et passer n'importe quel contrat{/pink} ne sont pas des libertés de base. On peut donc les limiter sans toucher au premier principe. C'est ce qui sépare Rawls des {violet}libertariens{/violet}, pour qui {amber}la propriété est un droit absolu{/amber}.
+
+    **Prenons un cas où l'utilité et la liberté s'opposent.** {yellow}Pendant une guerre, on dispense les étudiants de service militaire, car ils serviront mieux l'économie.{/yellow} Le calcul est peut-être exact. Rawls refuse : porter les armes de force est une atteinte grave à la liberté, et elle doit {green}peser également sur tous{/green}.
+
+    **Les droits ne suffisent pas pour autant.** Il faut distinguer deux choses :
+
+    | | La liberté | La valeur de la liberté |
+    | Ce que c'est | un droit reconnu | le pouvoir de s'en servir |
+    | Pour le riche et le pauvre | la même | inégale |
+
+    Rawls accepte que la {violet}valeur{/violet} des libertés varie un peu avec la fortune. Il fait une exception, pour les {green}libertés politiques{/green}. Pourquoi elles ? Parce que {coral}qui tient la loi tient tout le reste{/coral}. {yellow}Si l'argent fait les élections, les riches écriront les lois qui les enrichissent.{/yellow} À talent et à volonté semblables, chacun doit donc avoir {amber}à peu près la même chance d'influer sur le pouvoir{/amber}. Il faut pour cela financer les campagnes sur fonds publics et plafonner les dons. Le débat public doit être {teal}« délivré de la malédiction de l'argent »{/teal} [*set free from the curse of money*] (*Libéralisme politique*).
+  points:
+  - id: "sep-rawls2-l2-p1"
+    sentence: "Un droit égal peut avoir un poids inégal, si l'un des deux électeurs finance la ___."
+    answer: "campagne"
+    alt: []
+  - id: "sep-rawls2-l2-p2"
+    sentence: "Le premier principe ne protège pas la liberté en général, mais une ___ de libertés de base."
+    answer: "liste"
+    alt: []
+  - id: "sep-rawls2-l2-p3"
+    sentence: "La propriété ___ est une liberté de base, celle des usines ne l'est pas."
+    answer: "personnelle"
+    alt: []
+  - id: "sep-rawls2-l2-p4"
+    sentence: "Pour les ___, la propriété est un droit absolu, ce que Rawls refuse."
+    answer: "libertariens"
+    alt: []
+  - id: "sep-rawls2-l2-p5"
+    sentence: "Dispenser les étudiants de service militaire est injuste, car cette charge doit peser ___ sur tous."
+    answer: "également"
+    alt: []
+  - id: "sep-rawls2-l2-p6"
+    sentence: "Rawls distingue la liberté, qui est un droit, et la ___ de la liberté, qui est le pouvoir de s'en servir."
+    answer: "valeur"
+    alt: []
+  - id: "sep-rawls2-l2-p7"
+    sentence: "Les seules libertés dont Rawls exige que la **valeur** soit à peu près la même pour tous sont les libertés ___."
+    answer: "politiques"
+    alt: []
+  - id: "sep-rawls2-l2-p8"
+    sentence: "Pour que l'argent ne fasse pas les élections, Rawls demande un financement ___ des campagnes."
+    answer: "public"
+    alt: []
+  - id: "sep-rawls2-l2-p9"
+    sentence: "Ce que l'**argent** fait au débat démocratique : « délivré de la ___ de l'argent »"
+    answer: "malédiction"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Libéralisme politique* ; traduit de l'anglais [*set free from the curse of money*]."
+- id: "sep-rawls2-l3"
+  title: "Personne ne mérite ses talents"
+  notes: |-
+    **On trouve injuste d'être pauvre parce que ses parents l'étaient. Pourquoi trouverait-on juste d'être pauvre parce qu'on est né peu doué ?** {coral}**Les deux relèvent du hasard**{/coral}**.**
+
+    **Rawls avance par degrés** (*Théorie de la justice*, §12) :
+
+    | | Ce qu'elle corrige | Ce qu'elle laisse décider |
+    | La liberté naturelle | les privilèges de la loi | la fortune et les talents |
+    | L'égalité libérale | aussi l'origine sociale | les talents |
+    | L'égalité démocratique | aussi l'effet des talents | rien d'arbitraire |
+
+    **Premier degré.** {yellow}Le concours est ouvert à tous.{/yellow} Nul n'est exclu, mais l'un a eu des livres et l'autre non. **Deuxième degré.** On corrige cela par l'école : {violet}la juste égalité des chances{/violet} veut que {amber}ceux qui ont les mêmes dons et la même volonté aient les mêmes perspectives{/amber}, quel que soit leur milieu. Beaucoup s'arrêtent là. **Troisième degré.** Rawls demande : et les dons ?
+
+    **Voici l'argument.** Mes dons viennent d'une {violet}loterie naturelle{/violet}. {teal}« Personne ne mérite ses capacités naturelles supérieures ni un point de départ plus favorable dans la société »{/teal} (§17). On répond d'ordinaire : je mérite du moins {pink}mon effort{/pink}. Mais apprendre à faire effort s'apprend aussi : {teal}« Même la disposition à faire un effort, à essayer d'être méritant, au sens ordinaire, est dépendante de circonstances familiales et sociales heureuses »{/teal} (§12).
+
+    **Faut-il alors punir les plus doués ?** Non. {teal}« La répartition naturelle n'est ni injuste ni juste »{/teal} (§17) : la nature ne commet pas de faute. {coral}Ce qui est juste ou injuste, c'est ce que les institutions en font.{/coral} Une société de castes prend le hasard de la naissance et en fait un destin. Une autre peut le corriger, car {teal}« Le système social n'est pas un ordre intangible »{/teal}.
+
+    **Que reste-t-il du mérite ?** Un sens modeste. {green}Celui qui a rempli sa part du contrat a droit à ce qu'on lui a promis.{/green} {pink}Il ne peut pas dire que ces règles lui étaient dues parce qu'il est doué.{/pink}
+
+    **D'où la critique de la méritocratie.** L'égalité des chances, à elle seule, n'est qu'{teal}« une chance égale de laisser en arrière les plus défavorisés »{/teal} (§17).
+  points:
+  - id: "sep-rawls2-l3-p1"
+    sentence: "Naître pauvre et naître peu doué ont pour Rawls un point commun : les deux relèvent du ___."
+    answer: "hasard"
+    alt: []
+  - id: "sep-rawls2-l3-p2"
+    sentence: "L'égalité ___ corrige l'effet de l'origine sociale, mais laisse décider les talents."
+    answer: "libérale"
+    alt: []
+  - id: "sep-rawls2-l3-p3"
+    sentence: "L'égalité ___ corrige aussi l'effet des talents : c'est la conception de Rawls."
+    answer: "démocratique"
+    alt: []
+  - id: "sep-rawls2-l3-p4"
+    sentence: "La **juste égalité des chances** veut que les mêmes dons et la même ___ donnent les mêmes perspectives."
+    answer: "volonté"
+    alt: ["motivation"]
+  - id: "sep-rawls2-l3-p5"
+    sentence: "Rawls appelle ___ naturelle la distribution des dons à la naissance."
+    answer: "loterie"
+    alt: []
+  - id: "sep-rawls2-l3-p6"
+    sentence: "Chez Rawls, celui qui a rempli sa part a droit à ce qu'on lui a ___, et c'est le seul sens du mérite."
+    answer: "promis"
+    alt: []
+  - id: "sep-rawls2-l3-p7"
+    sentence: "Une société de ___ fait du hasard de la naissance un destin."
+    answer: "castes"
+    alt: []
+  - id: "sep-rawls2-l3-p8"
+    sentence: "La thèse sur le **mérite** : « Personne ne ___ ses capacités naturelles supérieures ni un point de départ plus favorable dans la société »"
+    answer: "mérite"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §17, trad. Catherine Audard."
+  - id: "sep-rawls2-l3-p9"
+    sentence: "La thèse sur le **mérite** : « Personne ne mérite ses capacités naturelles supérieures ni un ___ plus favorable dans la société »"
+    answer: "point de départ"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §17, trad. Catherine Audard."
+  - id: "sep-rawls2-l3-p10"
+    sentence: "La thèse sur le **mérite** : « ___ »"
+    answer: "Personne ne mérite ses capacités naturelles supérieures ni un point de départ plus favorable dans la société"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §17, trad. Catherine Audard."
+  - id: "sep-rawls2-l3-p11"
+    sentence: "L'**effort** n'échappe pas au hasard : « Même la disposition à faire un ___, à essayer d'être méritant, au sens ordinaire, est dépendante de circonstances familiales et sociales heureuses »"
+    answer: "effort"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §12, trad. Catherine Audard."
+  - id: "sep-rawls2-l3-p12"
+    sentence: "L'**effort** n'échappe pas au hasard : « Même la disposition à faire un effort, à essayer d'être méritant, au sens ordinaire, est dépendante de circonstances ___ heureuses »"
+    answer: "familiales et sociales"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §12, trad. Catherine Audard."
+  - id: "sep-rawls2-l3-p13"
+    sentence: "On n'accuse pas la **nature** : « La répartition naturelle n'est ni ___ ni juste »"
+    answer: "injuste"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §17, trad. Catherine Audard."
+  - id: "sep-rawls2-l3-p14"
+    sentence: "On n'accuse pas la **nature** : « ___ »"
+    answer: "La répartition naturelle n'est ni injuste ni juste"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §17, trad. Catherine Audard."
+  - id: "sep-rawls2-l3-p15"
+    sentence: "Contre la fatalité, ce qu'est une **société** : « Le système social n'est pas un ordre ___ »"
+    answer: "intangible"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §17, trad. Catherine Audard."
+  - id: "sep-rawls2-l3-p16"
+    sentence: "Ce que vaut l'**égalité des chances** à elle seule : « une chance égale de ___ les plus défavorisés »"
+    answer: "laisser en arrière"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §17, trad. Catherine Audard."
+- id: "sep-rawls2-l4"
+  title: "Le principe de différence"
+  notes: |-
+    **Combien les uns peuvent-ils gagner de plus que les autres ? Rawls ne donne pas de chiffre, il donne un test :** {coral}**l'inégalité est juste si, sans elle, les plus pauvres seraient plus pauvres encore**{/coral}**.**
+
+    **Comparons quatre sociétés**, selon ce qu'y gagnent trois groupes :
+
+    | | Les moins avantagés | Le milieu | Les plus avantagés |
+    | Société A | 10 | 10 | 10 |
+    | Société B | 12 | 30 | 80 |
+    | Société C | 30 | 90 | 150 |
+    | Société D | 20 | 100 | 500 |
+
+    {pink}L'égalitariste strict{/pink} choisit A. {pink}L'utilitariste{/pink} choisit D, où la somme est la plus haute. Rawls choisit {green}C{/green}, car c'est là que {amber}les moins avantagés ont le plus{/amber}. En passant de C à D, les riches gagnent beaucoup, et les pauvres y perdent : {coral}la richesse des uns serait payée par les autres{/coral}.
+
+    **Pourquoi une inégalité aiderait-elle les pauvres ?** {yellow}Un entrepreneur espère s'enrichir, il innove, il embauche.{/yellow} C'est possible, dit Rawls, et il ne l'affirme pas : c'est à qui défend l'inégalité de le prouver. {teal}« L'inégalité dans les attentes ne peut être permise que si, en la diminuant, on appauvrissait encore plus la classe ouvrière »{/teal} (*Théorie de la justice*, §13).
+
+    ! **Ce n'est pas le « ruissellement ».** Il ne suffit pas que les pauvres reçoivent {pink}quelque chose{/pink} de l'enrichissement des riches. Il faut qu'aucune autre organisation ne leur donne {green}davantage{/green}.
+
+    **Le principe change le sens du talent.** Il revient à {teal}« considérer la répartition des talents naturels comme un atout pour toute la collectivité »{/teal} (§17). {green}Le plus doué garde ses dons et peut en vivre mieux{/green}, à condition que les autres en profitent aussi.
+
+    **Rawls y retrouve un mot oublié.** De la devise républicaine, la philosophie a gardé la liberté et l'égalité, et laissé la {violet}fraternité{/violet} aux sentiments. {yellow}Dans une famille, nul ne veut d'un gain dont les siens seraient exclus.{/yellow} Le principe de différence en fait une règle : {teal}« il faut refuser des avantages plus grands s'ils ne profitent pas aussi à d'autres moins fortunés »{/teal} (§17). {coral}La fraternité devient une exigence des institutions.{/coral}
+  points:
+  - id: "sep-rawls2-l4-p1"
+    sentence: "Selon le principe de différence, une inégalité est juste si elle sert les plus ___."
+    answer: "désavantagés"
+    alt: ["pauvres", "défavorisés"]
+  - id: "sep-rawls2-l4-p2"
+    sentence: "Entre plusieurs sociétés, Rawls choisit celle où les ___ avantagés ont le plus."
+    answer: "moins"
+    alt: []
+  - id: "sep-rawls2-l4-p3"
+    sentence: "L'___ choisit la société où la somme des avantages est la plus haute."
+    answer: "utilitariste"
+    alt: []
+  - id: "sep-rawls2-l4-p4"
+    sentence: "C'est à celui qui défend l'inégalité de ___ qu'elle aide les plus pauvres."
+    answer: "prouver"
+    alt: []
+  - id: "sep-rawls2-l4-p5"
+    sentence: "Le principe de différence n'est pas le « ruissellement » : il exige qu'aucune autre organisation ne donne ___ aux plus pauvres."
+    answer: "davantage"
+    alt: ["plus"]
+  - id: "sep-rawls2-l4-p6"
+    sentence: "Dans la devise républicaine, le principe de différence correspond à la ___."
+    answer: "fraternité"
+    alt: []
+  - id: "sep-rawls2-l4-p7"
+    sentence: "Le **test** de l'inégalité : « L'inégalité dans les attentes ne peut être permise que si, en la ___, on appauvrissait encore plus la classe ouvrière »"
+    answer: "diminuant"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §13, trad. Catherine Audard."
+  - id: "sep-rawls2-l4-p8"
+    sentence: "Le **test** de l'inégalité : « L'inégalité dans les attentes ne peut être permise que si, en la diminuant, on ___ encore plus la classe ouvrière »"
+    answer: "appauvrissait"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §13, trad. Catherine Audard."
+  - id: "sep-rawls2-l4-p9"
+    sentence: "Le **test** de l'inégalité : « ___ »"
+    answer: "L'inégalité dans les attentes ne peut être permise que si, en la diminuant, on appauvrissait encore plus la classe ouvrière"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §13, trad. Catherine Audard."
+  - id: "sep-rawls2-l4-p10"
+    sentence: "Ce que deviennent les **talents** : « considérer la répartition des talents naturels comme un ___ pour toute la collectivité »"
+    answer: "atout"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §17, trad. Catherine Audard."
+  - id: "sep-rawls2-l4-p11"
+    sentence: "Ce que deviennent les **talents** : « considérer la répartition des talents naturels comme un atout pour toute la ___ »"
+    answer: "collectivité"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §17, trad. Catherine Audard."
+  - id: "sep-rawls2-l4-p12"
+    sentence: "Ce que deviennent les **talents** : « ___ »"
+    answer: "considérer la répartition des talents naturels comme un atout pour toute la collectivité"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §17, trad. Catherine Audard."
+  - id: "sep-rawls2-l4-p13"
+    sentence: "Le sens politique de la **fraternité** : « il faut ___ des avantages plus grands s'ils ne profitent pas aussi à d'autres moins fortunés »"
+    answer: "refuser"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §17, trad. Catherine Audard."
+  - id: "sep-rawls2-l4-p14"
+    sentence: "Le sens politique de la **fraternité** : « il faut refuser des avantages plus grands s'ils ne ___ pas aussi à d'autres moins fortunés »"
+    answer: "profitent"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §17, trad. Catherine Audard."
+  - id: "sep-rawls2-l4-p15"
+    sentence: "Le sens politique de la **fraternité** : « ___ »"
+    answer: "il faut refuser des avantages plus grands s'ils ne profitent pas aussi à d'autres moins fortunés"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §17, trad. Catherine Audard."
+- id: "sep-rawls2-l5"
+  title: "Pourquoi ces principes, et non l'utilité ?"
+  notes: |-
+    **Un joueur parierait peut-être sur une société très inégale, en espérant être du bon côté. Derrière le voile, Rawls le juge déraisonnable :** {coral}**on ne parie pas sa vie entière sans connaître ses chances**{/coral}**.**
+
+    ? Règle du maximin : {amber}entre plusieurs choix, prendre celui dont le pire résultat est le moins mauvais{/amber}. Le mot abrège *maximum minimorum*, « le plus grand des minimums ».
+
+    **Une image fait comprendre la règle.** Les deux principes {teal}« sont ceux que choisirait une personne pour planifier une société dans laquelle son ennemi lui assignerait sa place »{/teal} (*Théorie de la justice*, §26). {yellow}Si mon ennemi me place, il me mettra tout en bas.{/yellow} Je veux donc que le bas soit supportable.
+
+    **Cette prudence n'est pas toujours raisonnable.** {yellow}Qui la suivrait chaque jour ne traverserait plus la rue.{/yellow} Elle convient quand trois traits sont réunis (§26) :
+    - {amber}on ignore les probabilités{/amber} ;
+    - {amber}on tient surtout au minimum assuré{/amber}, et peu à ce qui le dépasse ;
+    - {amber}les autres choix peuvent finir de façon inacceptable{/amber}.
+
+    **Or le voile les réunit.** Sous l'utilitarisme, une minorité peut perdre sa liberté de culte si la majorité y gagne. {yellow}Et si j'étais de cette minorité ?{/yellow} {pink}Je ne peux le savoir, et le risque est sans remède.{/pink} {green}Les deux principes m'en protègent dans tous les cas.{/green}
+
+    **Rawls a ensuite précisé son argument.** Le maximin vaut contre l'utilité moyenne, et il protège {green}les libertés{/green}. Il ne suffit pas à établir le {green}principe de différence{/green}. Imaginons en effet un rival plus modéré : les mêmes libertés, un {violet}minimum garanti{/violet} à chacun, et pour le reste la plus grande utilité. Le pire est écarté. Que lui reprocher ?
+
+    **D'exiger trop de ceux qui ont le moins.** Il leur demande de voir les autres s'enrichir {pink}sans rien y gagner{/pink}. Ils se retireront de la vie commune. Le principe de différence, lui, demande aux plus favorisés de {green}ne pas gagner aux dépens des autres{/green}, et c'est bien moins. {coral}L'argument n'est plus la peur du pire, c'est la réciprocité.{/coral}
+  points:
+  - id: "sep-rawls2-l5-p1"
+    sentence: "Derrière le voile, il est déraisonnable de ___ sur une société très inégale en espérant être du bon côté."
+    answer: "parier"
+    alt: ["miser"]
+  - id: "sep-rawls2-l5-p2"
+    sentence: "Choisir l'option dont le **pire résultat** est le moins mauvais, c'est suivre la règle du ___."
+    answer: "maximin"
+    alt: []
+  - id: "sep-rawls2-l5-p3"
+    sentence: "La règle du maximin convient quand on ignore les ___."
+    answer: "probabilités"
+    alt: []
+  - id: "sep-rawls2-l5-p4"
+    sentence: "La règle du maximin convient quand les autres choix peuvent finir de façon ___."
+    answer: "inacceptable"
+    alt: []
+  - id: "sep-rawls2-l5-p5"
+    sentence: "Sous l'utilitarisme, une ___ peut perdre sa liberté de culte si le reste de la société y gagne."
+    answer: "minorité"
+    alt: []
+  - id: "sep-rawls2-l5-p6"
+    sentence: "Dans la version finale de Rawls, le maximin protège les ___, mais n'établit pas le principe de différence."
+    answer: "libertés"
+    alt: []
+  - id: "sep-rawls2-l5-p7"
+    sentence: "Le rival **modéré** du principe de différence assure à chacun un ___ garanti, puis cherche la plus grande utilité."
+    answer: "minimum"
+    alt: []
+  - id: "sep-rawls2-l5-p8"
+    sentence: "L'argument final pour le principe de différence n'est plus la peur du pire, mais la ___."
+    answer: "réciprocité"
+    alt: []
+  - id: "sep-rawls2-l5-p9"
+    sentence: "L'**image** qui fait comprendre la prudence des partenaires : « sont ceux que choisirait une personne pour planifier une société dans laquelle son ___ lui assignerait sa place »"
+    answer: "ennemi"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §26, trad. Catherine Audard."
+  - id: "sep-rawls2-l5-p10"
+    sentence: "L'**image** qui fait comprendre la prudence des partenaires : « sont ceux que choisirait une personne pour planifier une société dans laquelle son ennemi lui assignerait sa ___ »"
+    answer: "place"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §26, trad. Catherine Audard."
+  - id: "sep-rawls2-l5-p11"
+    sentence: "L'**image** qui fait comprendre la prudence des partenaires : « ___ »"
+    answer: "sont ceux que choisirait une personne pour planifier une société dans laquelle son ennemi lui assignerait sa place"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, §26, trad. Catherine Audard."
+- id: "sep-rawls2-l6"
+  title: "Ni l'assistance ni le marché seul"
+  notes: |-
+    **Quel régime réalise ces principes ? On répondrait volontiers : l'État-providence. Rawls le refuse, car** {coral}**il soulage les perdants sans changer le jeu**{/coral}**.**
+
+    **Que reproche-t-il à l'État-providence ?** D'intervenir {pink}trop tard{/pink}. {yellow}On laisse quelques-uns posséder presque tout, puis on verse des allocations aux autres.{/yellow} Le minimum est assuré. Mais les plus riches gardent l'économie, et bientôt l'influence politique. Les plus pauvres deviennent des {pink}assistés{/pink}.
+
+    ? Démocratie de propriétaires : régime qui {amber}disperse dès le départ la propriété et l'instruction entre tous les citoyens{/amber}.
+
+    **La différence est dans le moment.** L'État-providence redistribue {pink}à la fin{/pink}. La démocratie de propriétaires répartit {green}au début{/green}, par les lois sur l'héritage et par l'école. Le but est, plutôt que d'assister, {teal}« de mettre tous les citoyens en position de gérer leurs propres affaires »{/teal} (*Théorie de la justice*, préface de l'édition française).
+
+    | | Son défaut ou son mérite |
+    | Le capitalisme de laisser-faire | n'assure qu'une égalité de façade |
+    | L'État-providence | laisse l'économie à quelques-uns |
+    | Le socialisme d'État | concentre le pouvoir, menace les libertés |
+    | La démocratie de propriétaires | disperse le capital |
+    | Le socialisme libéral | confie les entreprises à ceux qui y travaillent |
+
+    **Rawls admet les deux derniers.** La justice ne tranche pas entre eux : c'est affaire d'histoire et de circonstances. On voit qu'il est {green}plus loin du capitalisme existant{/green} qu'on ne le dit souvent.
+
+    **Comment passe-t-on des principes aux lois ?** Par quatre étapes, où {coral}le voile se lève peu à peu{/coral} (§31) :
+    - {amber}choisir les principes{/amber}, sous un voile complet ;
+    - {amber}écrire une Constitution{/amber}, en connaissant son pays ;
+    - {amber}voter les lois{/amber}, en connaissant son économie ;
+    - {amber}juger les cas{/amber}, en connaissant tout.
+
+    **Une question demeure : que devons-nous à ceux qui ne sont pas nés ?** Les partenaires ignorent aussi leur génération. Ils adoptent donc un {violet}principe de juste épargne{/violet} : {amber}laisser à ses successeurs de quoi maintenir des institutions justes{/amber}. {green}Cela n'oblige pas à une croissance sans fin.{/green}
+  points:
+  - id: "sep-rawls2-l6-p1"
+    sentence: "Rawls reproche à l'État-providence de soulager les perdants sans changer le ___."
+    answer: "jeu"
+    alt: []
+  - id: "sep-rawls2-l6-p2"
+    sentence: "Le régime qui disperse dès le départ la propriété et l'instruction s'appelle la démocratie de ___."
+    answer: "propriétaires"
+    alt: []
+  - id: "sep-rawls2-l6-p3"
+    sentence: "L'État-providence redistribue à la fin, la démocratie de propriétaires répartit au ___."
+    answer: "début"
+    alt: ["départ"]
+  - id: "sep-rawls2-l6-p4"
+    sentence: "Le régime qui confie les entreprises à ceux qui y travaillent est le socialisme ___."
+    answer: "libéral"
+    alt: []
+  - id: "sep-rawls2-l6-p5"
+    sentence: "Le socialisme d'État concentre le pouvoir et menace les ___."
+    answer: "libertés"
+    alt: []
+  - id: "sep-rawls2-l6-p6"
+    sentence: "Des principes aux jugements, le voile d'ignorance se lève en ___ étapes."
+    answer: "quatre"
+    alt: []
+  - id: "sep-rawls2-l6-p7"
+    sentence: "Après le choix des principes vient l'étape de la ___."
+    answer: "Constitution"
+    alt: []
+  - id: "sep-rawls2-l6-p8"
+    sentence: "Les partenaires ignorent aussi leur ___, ce qui les oblige envers ceux qui ne sont pas nés."
+    answer: "génération"
+    alt: []
+  - id: "sep-rawls2-l6-p9"
+    sentence: "Laisser à ses successeurs de quoi maintenir des institutions justes, c'est suivre le principe de juste ___."
+    answer: "épargne"
+    alt: []
+  - id: "sep-rawls2-l6-p10"
+    sentence: "Le but des institutions justes, plutôt que l'**assistance** : « de mettre tous les citoyens en position de ___ leurs propres affaires »"
+    answer: "gérer"
+    alt: []
+    citation: true
+    explanation: "Rawls, *Théorie de la justice*, préface de l'édition française, trad. Catherine Audard."

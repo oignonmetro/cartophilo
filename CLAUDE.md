@@ -140,7 +140,9 @@ l'épreuve :
     `cours-sep` : pas de « (SEP) » dans le titre, concepts clefs en français, le terme
     anglais entre parenthèses, et citations de Locke données dans la traduction de David Mazel, italiques de l'original remis, corrections entre crochets là où elle fausse l'anglais,
     l'anglais entre crochets ; les leçons « Le texte », `…-tN`, donnent en entier
-    des passages du *Second Treatise* dans la leçon de l'édition Laslett)
+    des passages du *Second Treatise* dans la leçon de l'édition Laslett ; puis, après Locke, « Rawls : la justice comme équité »,
+    `sep-rawls1` à `sep-rawls3`, 2026-12-26, tiré de l'article de la SEP avec `cours-sep`, citations de
+    *Théorie de la justice* dans la traduction Audard, situées par leur section)
   - Les sciences humaines
   - L'épistémologie (dont, depuis le 2026-12-18, le groupe « Wittgenstein : le Tractatus »,
     `witt-tractatus1` à `witt-tractatus4`, tiré du Quizlet de l'utilisateur et de l'introduction
