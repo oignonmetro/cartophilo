@@ -4,7 +4,10 @@
 #
 # Bichat, Recherches physiologiques sur la vie et la mort (1800), I, 1. Foucault et
 # Buisson sont cités d'après le cours. Le passage de Bordeu sur l'essaim (Recherches
-# anatomiques sur les glandes, 1751, §125) est paraphrasé : il n'a pas pu être vérifié.
+# anatomiques sur la position des glandes et sur leur action, 1751, §125) est cité d'après
+# l'extrait qu'en donne le Grand dictionnaire universel du XIXe siècle (Larousse), article
+# « Glande » (Wikisource) ; la phrase sur l'abeille qui lâche prise, absente de cet
+# extrait, reste paraphrasée d'après le cours.
 # Complète bichat1 à bichat4, tirés du livre de Huneman.
 
 id: vie-org3
@@ -73,11 +76,17 @@ lessons:
   notes: |-
     **Une pensée du corps a besoin d'une image. Celle du mécanisme était l'{yellow}horloge{/yellow}. Les vitalistes lui en opposent une autre, l'{yellow}essaim d'abeilles{/yellow}, qu'on trouve chez le médecin {sky}Théophile de Bordeu{/sky} en 1751, et bientôt chez Diderot. {amber}Elle fait comprendre ce qu'est un tout dont les parties vivent.{/amber}**
 
-    __**L'image est précise.**__ Il ne s'agit pas d'abeilles en vol, mais d'une {yellow}grappe suspendue à une branche{/yellow}, où elles s'accrochent les unes aux autres. De loin, on croirait un seul animal. La grappe a une forme, elle bouge, elle tient. Pourtant personne ne la dirige.
+    __**L'image est précise.**__ Il ne s'agit pas d'abeilles en vol, mais d'une {yellow}grappe suspendue à une branche{/yellow}, où elles s'accrochent les unes aux autres. De loin, on croirait un seul animal. La grappe a une forme, elle bouge, elle tient. Pourtant personne ne la dirige. Bordeu la choisit pour {teal}« {/teal}faire bien sentir l'action particulière de chaque partie{teal} »{/teal} :
 
-    __**Chaque abeille y joue un double rôle.**__ Elle a son action propre, et elle contribue à la solidité de l'ensemble. {yellow}Si l'une lâche prise, ou si elle serre trop, le trouble se propage à toute la grappe.{/yellow} Bordeu applique la comparaison au corps : les organes agissent chacun à leur façon, et leur accord fait la santé. {coral}La maladie est un défaut de proportion entre des actions qui, prises à part, sont toutes vivantes.{/coral}
+    > {teal}« {/teal}Nous comparons le corps vivant [...] à un {teal}essaim d'abeilles{/teal} qui se ramassent en pelotons, et qui se suspendent à un arbre {teal}en manière de grappe{/teal}.{teal} »{/teal} ({sky}*Recherches anatomiques sur les glandes*{/sky}, §125)
+
+    __**Chaque abeille y joue un double rôle.**__ Elle a son action propre, et elle contribue à la solidité de l'ensemble. {yellow}Si l'une lâche prise, ou si elle serre trop, le trouble se propage à toute la grappe.{/yellow} Bordeu applique la comparaison au corps. Les organes sont liés, mais ils ont chacun {teal}« {/teal}leur district et leur action{teal} »{/teal}, et leur accord fait la santé : {teal}« {/teal}les rapports de ces actions et {teal}l'harmonie qui en résulte{/teal} font {teal}la santé{/teal}{teal} »{/teal}. {coral}La maladie est un défaut de proportion entre des actions qui, prises à part, sont toutes vivantes.{/coral}
 
     __**La partie est donc elle-même un vivant.**__ Une ancienne formule disait de certains organes qu'ils sont {blue}*animal in animali*{/blue}, un animal dans l'animal. C'est l'écart décisif avec l'horloge, dont aucun rouage n'est une petite horloge. Les vitalistes en tirent une thèse forte : {coral}la vie n'est une que parce qu'elle est plusieurs{/coral}. Il serait contradictoire de composer un tout vivant avec des pièces mortes.
+
+    __**Bordeu avance pourtant avec prudence.**__ Un organe ne se déplace pas, il ne vit pas seul : le dire animal à la lettre serait trop. Il garde donc le mot {violet}machine{/violet}, mais il en change le sens, puisque cette machine agit d'elle-même et sert la vie du tout :
+
+    > {teal}« {/teal}chaque partie est, pour ainsi dire, non pas sans doute un animal, mais une espèce de {teal}machine à part{/teal}, qui {teal}concourt à sa façon à la vie générale du corps{/teal}{teal} »{/teal} (§125).
 
     __**{sky}Bichat{/sky} reprend l'idée et la corrige.**__ Pour lui aussi, le corps est fait d'éléments qui ont chacun leur vie propre. Mais ces éléments ne sont pas les organes, qui sont déjà des composés. Ce sont les {violet}tissus{/violet}. La leçon suivante dit ce qui l'a conduit là.
 
@@ -91,10 +100,22 @@ lessons:
     sentence: "Le médecin de Montpellier qui compare en 1751 le corps vivant à un **essaim d'abeilles** est ___."
     answer: "Bordeu"
     alt: ["Théophile de Bordeu"]
+  - id: vie-org3-l2-p10
+    sentence: "Bordeu, §125 : « Nous comparons le corps vivant [...] à un essaim d'abeilles qui se ramassent en pelotons, et qui se suspendent à un arbre en manière de ___. »"
+    answer: "grappe"
+    alt: []
   - id: vie-org3-l2-p3
     sentence: "__Dans l'**essaim** de Bordeu, chaque abeille joue un double rôle__ : elle contribue à la solidité de l'ensemble, et elle garde son ___."
     answer: "action propre"
     alt: ["action particulière"]
+  - id: vie-org3-l2-p11
+    sentence: "Bordeu, §125, sur les organes : « les rapports de ces actions et l'harmonie qui en résulte font ___ »"
+    answer: "la santé"
+    alt: ["santé"]
+  - id: vie-org3-l2-p12
+    sentence: "Bordeu, §125, sur les organes : « les rapports de ces actions et ___ font la santé »"
+    answer: "l'harmonie qui en résulte"
+    alt: []
   - id: vie-org3-l2-p4
     sentence: "__Dans l'image de l'**essaim**, la maladie__ est un défaut de ___ entre des actions toutes vivantes."
     answer: "proportion"
@@ -102,6 +123,18 @@ lessons:
   - id: vie-org3-l2-p5
     sentence: "La formule latine *___* dit qu'un organe est comme un animal dans l'animal."
     answer: "animal in animali"
+    alt: []
+  - id: vie-org3-l2-p13
+    sentence: "Bordeu, §125 : « chaque partie est, pour ainsi dire, non pas sans doute un animal, mais une espèce de ___, qui concourt à sa façon à la vie générale du corps »"
+    answer: "machine à part"
+    alt: []
+  - id: vie-org3-l2-p14
+    sentence: "Bordeu, §125 : « chaque partie est, pour ainsi dire, non pas sans doute un animal, mais une espèce de machine à part, qui concourt à sa façon à ___ »"
+    answer: "la vie générale du corps"
+    alt: ["vie générale du corps"]
+  - id: vie-org3-l2-p15
+    sentence: "Bordeu, §125 : « chaque partie est, pour ainsi dire, non pas sans doute un animal, mais une espèce de machine à part, qui ___ »"
+    answer: "concourt à sa façon à la vie générale du corps"
     alt: []
   - id: vie-org3-l2-p6
     sentence: "__L'horloge n'est pas faite de petites horloges. Pour les vitalistes, au contraire__, chaque **organe** est lui-même un ___."
