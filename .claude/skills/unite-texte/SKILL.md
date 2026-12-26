@@ -374,7 +374,7 @@ garde-fou de compréhension avant de choisir les trous.
 
 id: <id>
 title: "<Titre court du texte> (<année>)"   # date obligatoire chez Marx : la piste Textes se trie par elle ; chez Plotin : « <Titre> (traité X, chap. Y) », sans l'ordre de Porphyre
-subtitle: "<*Œuvre*, livre, chapitre, lignes>"   # la référence, affichée sur chaque exercice
+subtitle: "<*Œuvre*, livre, chapitre, lignes>"   # la référence, affichée sur chaque exercice ; chez Marx, c'est aussi la réponse du repérage des textes : œuvre, puis lieu le plus précis possible
 icon: page
 color: coral                      # la couleur de la piste
 group: "<Groupe>"                 # facultatif hors du Hors-programme : traité, ensemble de passages, auteur ; suivre les voisines de la piste

@@ -439,6 +439,47 @@ describe('le repérage des unités-textes', () => {
   })
 })
 
+describe('des textes au même passage', () => {
+  // Comme chez Marx : plusieurs textes d'une même section, et un « fin » que le passage nu contient.
+  const PLACES = ['A, 1', 'A, 2', 'B', 'B', 'B', 'B', 'B', 'B', 'C', 'C, fin', 'D']
+  const TEXTS: TextEntry[] = PLACES.map((passage, order) => ({ id: `m${order}`, title: `Texte ${order}`, passage, order }))
+  const same = (a: string, b: string) => a === b || a.startsWith(`${b},`) || b.startsWith(`${a},`)
+
+  it('ne proposent jamais deux réponses justes, et s’apprennent tous', () => {
+    let progress: TreatiseProgress = {}
+    const kinds = new Set<string>()
+    for (let round = 0; round < 60; round++) {
+      for (const ghost of treatiseGhosts()) {
+        const exercise = materializeTreatise(ghost, TEXTS, progress, round)
+        kinds.add(exercise.kind)
+        const right = (id: string, stage: TreatiseStage) => {
+          const record = progress[id] ?? {}
+          progress = { ...progress, [id]: { ...record, stages: { ...record.stages, [stage]: { number: { right: 1, wrong: 0 } } } } }
+        }
+        if (exercise.kind === 'treatise-match') {
+          const places = exercise.pairs.map((pair) => TEXTS.find((text) => text.id === pair.id)!.passage)
+          places.forEach((a, i) => places.slice(i + 1).forEach((b) => expect(same(a, b)).toBe(false)))
+          exercise.pairs.forEach((pair) => right(pair.id, 'match'))
+        }
+        if (exercise.kind === 'treatise-choice') {
+          const target = TEXTS.find((text) => text.id === exercise.entryId)!
+          const others = exercise.options.filter((option) => option !== exercise.answer)
+          expect(others.length).toBeGreaterThan(0)
+          for (const option of others) {
+            const passage = exercise.to === 'title' ? TEXTS.find((text) => text.title === option)!.passage : option
+            expect(same(passage, target.passage)).toBe(false)
+          }
+          expect(new Set(exercise.options).size).toBe(exercise.options.length)
+          right(exercise.entryId, 'choice')
+        }
+        if (exercise.kind === 'treatise-type') right(exercise.entryId, 'type')
+      }
+    }
+    expect(kinds.size).toBe(3)
+    expect(TEXTS.filter((text) => stageOf(text, progress[text.id]) !== null)).toEqual([])
+  })
+})
+
 describe('le grand exercice de révision du glossaire', () => {
   const TERMS: TermEntry[] = Array.from({ length: 10 }, (_, index) => ({
     id: `g-notion-${index}`,

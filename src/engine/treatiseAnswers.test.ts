@@ -81,4 +81,31 @@ describe('passage tapé d’un texte', () => {
     expect(isPassageCorrect('Traité 53, chap. 7-8', 'Traité 7, chap. 53-8')).toBe(false)
     expect(isPassageCorrect('Traité 53, chap. 7-8', 'je ne sais pas')).toBe(false)
   })
+
+  it('reconnaît une œuvre et un lieu, quelle que soit leur écriture', () => {
+    const ok: [string, string][] = [
+      ['Le Capital, livre I, chapitre 1, section 4, §114-119', 'capital I, 1, 4, 114 à 119'],
+      ['Le Capital, livre I, chapitre XIII, section 10', 'Capital livre 1 chapitre 13 section 10'],
+      ['Manuscrits de 1844, troisième manuscrit, « Propriété privée et communisme »', 'Manuscrits de 1844, 3e manuscrit, propriété privée et comunisme'],
+      ['Manifeste du Parti communiste, I, « Bourgeois et prolétaires », fin', 'Manifeste, I, bourgeois et prolétaires'],
+      ['Contribution à la critique de la philosophie du droit de Hegel, Introduction, §22 à §29', 'Introduction à la critique de la philosophie du droit, 22-29'],
+      ['Chapitre VI. Résultats du procès de production immédiat, §103', 'Chapitre VI, §103'],
+      ['Chapitre VI. Résultats du procès de production immédiat, §103', 'Résultats du procès de production, 103'],
+      ['Thèse de doctorat, Ire partie, chapitre 4, note 2', 'thèse, première partie, chap. IV, note 2'],
+      ['Grundrisse, cahier III, pages 9 et 10', 'Grundrisse III, 9-10'],
+    ]
+    for (const [expected, typed] of ok) {
+      expect(isPassageCorrect(expected, expected), expected).toBe(true)
+      expect(isPassageCorrect(expected, typed), typed).toBe(true)
+    }
+    const no: [string, string][] = [
+      ['Le Capital, livre I, chapitre 1, section 4, §114-119', 'Capital, I, 1, 4, 120-122'],
+      ['Le Capital, livre I, chapitre 1, section 4, §114-119', 'I, 1, 4, 114-119'],
+      ['Manuscrits de 1844, troisième manuscrit, « Propriété privée et communisme »', 'Manuscrits de 1844, premier manuscrit, propriété privée et communisme'],
+      ['Manuscrits de 1844, troisième manuscrit, « Propriété privée et communisme »', 'Manuscrits de 1844, troisième manuscrit'],
+      ['Manifeste du Parti communiste, II, « Prolétaires et communistes »', 'Manifeste, II, Bourgeois et prolétaires'],
+      ['Manifeste du Parti communiste, préambule et I, « Bourgeois et prolétaires »', 'Manifeste, I, Bourgeois et prolétaires'],
+    ]
+    for (const [expected, typed] of no) expect(isPassageCorrect(expected, typed), typed).toBe(false)
+  })
 })

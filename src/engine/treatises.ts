@@ -48,8 +48,8 @@ import { createRng, sample, seedFrom, shuffle, type Rng } from './rng'
  *
  * Il sert aussi au repérage des unités-textes : un texte s'y dit de deux
  * façons seulement (son titre, qui tient lieu de pivot, et son passage,
- * « Traité 53, chap. 7-8 », en numérotation chronologique, à la place de la
- * numérotation). Voir `TextEntry` et `isText`.
+ * « Traité 53, chap. 7-8 », en numérotation chronologique, ou l'œuvre et le
+ * lieu chez Marx, à la place de la numérotation). Voir `TextEntry` et `isText`.
  *
  * L'ordre chronologique de Plotin est toujours celui qu'on privilégie ; l'ordre
  * de Porphyre (les Ennéades) ne vient qu'après, en dernier type d'exercice.
@@ -335,6 +335,26 @@ function distance(a: DrillEntry, b: DrillEntry): number {
   return Math.abs(a.chrono - b.chrono) + (a.ennead === b.ennead ? 0 : 6) + Math.abs(a.numberInEnnead - b.numberInEnnead)
 }
 
+/**
+ * Deux textes qu'un même exercice ne peut pas départager : ils ont le même
+ * passage (trois textes de la même section des Manuscrits de 1844), ou le
+ * passage de l'un contient celui de l'autre (« …, I » et « …, I, fin »).
+ */
+function clashes(a: DrillEntry, b: DrillEntry): boolean {
+  if (!isText(a) || !isText(b)) return false
+  const within = (inner: string, outer: string) => outer === inner || outer.startsWith(`${inner},`)
+  return within(a.passage, b.passage) || within(b.passage, a.passage)
+}
+
+/** Les entrées, dans l'ordre donné, sans celles qui se confondraient avec une déjà retenue. */
+function withoutClash<T extends DrillEntry>(entries: readonly T[], kept: readonly DrillEntry[] = []): T[] {
+  const result: T[] = []
+  for (const entry of entries) {
+    if (![...kept, ...result].some((other) => clashes(entry, other))) result.push(entry)
+  }
+  return result
+}
+
 const OPTIONS = 4
 const BOARD_SIZE = 4
 const MIN_BOARD = 3
@@ -394,15 +414,20 @@ function formMatch(
     among.filter((entry) => linksOf(entry).includes(link))
   const candidates = LINKS.map((link) => {
     const own = withLink(link, targets)
+    // Ce que la manche peut vraiment poser : deux textes au même passage n'y tiennent pas ensemble.
+    const apart = withoutClash(own)
     const fill =
-      own.length < MIN_BOARD
-        ? shuffle(
-            withLink(link, entries).filter((entry) => !own.includes(entry) && isValidated(entry, progress[entry.id])),
-            rng,
+      apart.length < MIN_BOARD
+        ? withoutClash(
+            shuffle(
+              withLink(link, entries).filter((entry) => !own.includes(entry) && isValidated(entry, progress[entry.id])),
+              rng,
+            ),
+            own,
           )
         : []
-    return { link, pool: [...own, ...fill.slice(0, MIN_BOARD - own.length)] }
-  }).filter(({ pool }) => pool.length >= MIN_BOARD && pool.some((entry) => targets.includes(entry)))
+    return { link, pool: [...own, ...fill.slice(0, MIN_BOARD - apart.length)] }
+  }).filter(({ pool }) => withoutClash(pool).length >= MIN_BOARD && pool.some((entry) => targets.includes(entry)))
   if (candidates.length === 0) return null
 
   // Le lien qui reste le plus à réussir sur ces traités passe le plus souvent.
@@ -413,9 +438,9 @@ function formMatch(
   )
   // Les traités qui ont le plus à y gagner d'abord, au hasard à besoin égal ;
   // s'il en manque à cette étape, des traités plus avancés complètent la manche.
-  const group = shuffle(pool, rng)
-    .sort((a, b) => weightOf(b, stage, link, progress) - weightOf(a, stage, link, progress))
-    .slice(0, BOARD_SIZE)
+  const group = withoutClash(
+    shuffle(pool, rng).sort((a, b) => weightOf(b, stage, link, progress) - weightOf(a, stage, link, progress)),
+  ).slice(0, BOARD_SIZE)
 
   // La thèse ou l'exemple se lit toujours à gauche du titre du traité qui la porte ; la numérotation, d'un côté ou de l'autre.
   const flipped = link !== 'title-number' ? true : rng() < 0.5
@@ -475,12 +500,12 @@ function formChoice(
   const rank = link !== 'title-number' ? pickRank(target, progress[target.id], stage, link, rng) : undefined
 
   // Leurres : des traités qui ont la même colonne, plutôt voisins (les thèses et les exemples, plutôt que des voisins, parmi ceux qui existent).
-  const pool = entries.filter((entry) => entry.id !== target.id && hasColumn(entry, to))
+  const pool = entries.filter((entry) => entry.id !== target.id && hasColumn(entry, to) && !clashes(entry, target))
   const near =
     to === 'thesis' || to === 'example' || isTerm(target)
       ? shuffle(pool, rng)
       : pool.sort((x, y) => distance(target, x) - distance(target, y)).slice(0, 8)
-  const others = sample(near, Math.min(OPTIONS - 1, near.length), rng)
+  const others = withoutClash(shuffle(near, rng)).slice(0, OPTIONS - 1)
   const answer = valueIn(target, to, rank)
   const anyRank = (entry: DrillEntry) =>
     Math.floor(rng() * ((to === 'example' ? (entry as TreatiseEntry).examples?.length : thesesOf(entry)?.length) ?? 1))

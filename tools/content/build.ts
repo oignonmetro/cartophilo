@@ -50,6 +50,7 @@ import {
   definitionText,
   expandDefinitions,
   termsOf,
+  textPassage,
   textsOf,
   type DefinitionSource,
 } from '../../src/content/definitions.ts'
@@ -463,7 +464,15 @@ function withDefinitions(course: Course, dir: string): Course {
       tracks: course.tracks.map((track) => {
         const units = track.units.map(expandUnit)
         if (track.id === 'textes') {
-          const texts = textsOf(units.filter((unit) => unit.status !== 'archived'))
+          const live = units.filter((unit) => unit.status !== 'archived')
+          const texts = textsOf(live)
+          // Une piste qui a son repérage doit y faire entrer chaque texte : un
+          // titre ou un sous-titre où le passage ne se lit pas l'en exclurait en silence.
+          if (texts.length > 0) {
+            for (const unit of live) {
+              if (!textPassage(unit)) warn(`unité "${unit.id}"`, 'passage illisible (titre ou sous-titre) : absente du repérage des textes')
+            }
+          }
           return { ...track, units, ...(texts.length ? { texts } : {}) }
         }
         if (!ALPHABETICAL_TRACKS.has(track.id)) return { ...track, units }

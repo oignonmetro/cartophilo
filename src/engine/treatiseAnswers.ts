@@ -24,10 +24,79 @@ export function parseNumbering(text: string): { chrono: number; ennead: number; 
  * même ordre. « 53, 7-8 », « traité 53 chapitres 7 à 8 » valent la réponse.
  */
 export function isPassageCorrect(expected: string, typed: string): boolean {
+  if (!/^Traité \d/.test(expected)) return isPlaceCorrect(expected, typed)
   const numbers = (text: string) => text.match(/\d+/g)?.map(Number) ?? []
   const a = numbers(expected)
   const b = numbers(typed)
   return a.length > 0 && a.length === b.length && a.every((value, index) => value === b[index])
+}
+
+const ORDINALS: Record<string, number> = {
+  premier: 1, premiere: 1, deuxieme: 2, second: 2, seconde: 2, troisieme: 3, quatrieme: 4, cinquieme: 5,
+  sixieme: 6, septieme: 7, huitieme: 8, neuvieme: 9, dixieme: 10,
+}
+const ROMAN_DIGITS: Record<string, number> = { i: 1, v: 5, x: 10 }
+
+/** Le nombre que dit un mot : « 22 », « XIII », « Ire », « 3e », « troisième » ; `null` pour tout autre mot (« vie » en est un). */
+function numberIn(word: string): number | null {
+  if (word in ORDINALS) return ORDINALS[word]!
+  const match = /^(\d+|[ivx]+)(?:er|ere|re|e|eme|ieme)?$/.exec(word)
+  if (!match || word === 'vie') return null
+  if (/^\d/.test(match[1]!)) return Number(match[1])
+  const digits = [...match[1]!].map((letter) => ROMAN_DIGITS[letter]!)
+  return digits.reduce((sum, digit, index) => sum + (digit < (digits[index + 1] ?? 0) ? -digit : digit), 0)
+}
+
+/** Les mots qui nomment un genre de repère, ou qui lient : ils n'ont pas à être tapés. */
+const LINK_WORDS = new Set(
+  'le la les l un une de du des d a au aux et en sur fin debut livre livres chapitre chapitres chap section sections partie parties cahier cahiers page pages p paragraphe paragraphes note notes manuscrit manuscrits'.split(' '),
+)
+
+/** Les nombres d'un lieu, dans l'ordre ; une année (« Manuscrits de 1844 ») n'en est pas un. */
+function placeNumbers(text: string): number[] {
+  return normalize(text)
+    .split(' ')
+    .flatMap((word) => numberIn(word) ?? [])
+    .filter((value) => value < 1000)
+}
+
+/**
+ * Le passage d'un texte hors de Plotin : une œuvre, puis un lieu (« Le Capital,
+ * livre I, chapitre 1, section 4, §114-119 »). Il est juste quand l'œuvre est
+ * reconnaissable (son premier mot, « Manifeste », ou la moitié de ses mots), que
+ * les nombres sont ceux du lieu, dans l'ordre, quelle que soit leur écriture
+ * (« I », « 1 », « premier »), et que les intitulés de section sont là, à un
+ * petit mot ou une faute de frappe près.
+ */
+function isPlaceCorrect(expected: string, typed: string): boolean {
+  const cut = expected.indexOf(',')
+  const work = cut < 0 ? expected : expected.slice(0, cut)
+  const place = cut < 0 ? '' : expected.slice(cut + 1)
+  const given = normalize(typed).split(' ')
+  const has = (word: string) => given.some((other) => editDistance(word, other) <= (word.length > 5 ? 1 : 0))
+
+  const small = (word: string) => word.length < 3 || /^\d+$/.test(word) || ['les', 'des', 'aux'].includes(word)
+  const workWords = normalize(work).split(' ').filter((word) => !small(word))
+  if (!has(workWords[0]!) && workWords.filter(has).length * 2 < workWords.length) return false
+
+  // Le numéro que porte le nom de l'œuvre (« Chapitre VI ») se tape ou non.
+  const numbers = placeNumbers(typed).join(' ')
+  const wanted = placeNumbers(place)
+  if (numbers !== wanted.join(' ') && numbers !== [...placeNumbers(work), ...wanted].join(' ')) return false
+
+  const quoted = [...place.matchAll(/«([^»]*)»/g)].map((match) => match[1]!)
+  const bare = place.replace(/«[^»]*»/g, ' ')
+  const content = (text: string) =>
+    normalize(text)
+      .split(' ')
+      .filter((word) => word && !LINK_WORDS.has(word) && numberIn(word) === null)
+  return (
+    content(bare).every(has) &&
+    quoted.every((heading) => {
+      const words = content(heading)
+      return words.filter(has).length * 2 > words.length
+    })
+  )
 }
 
 export function isNumberingCorrect(expected: string, typed: string): boolean {

@@ -94,7 +94,13 @@ l'épreuve :
     associer chaque titre d'unité-texte à son passage (« Traité 53, chap.
     7-8 »), sur le modèle du repérage des traités : association, QCM, écrit.
     Les entrées (`texts` de la piste) se lisent dans le titre des unités
-    (« … (traité N, chap. X) », `textsOf`) : garder cette forme. **L'ordre
+    (« … (traité N, chap. X) », `textsOf`) : garder cette forme. Depuis le
+    2026-12-26, l'onglet Textes de **Marx** a le même exercice : le passage s'y
+    lit dans le `subtitle` de l'unité au titre daté (œuvre, puis lieu ; ce qui
+    suit « : » et un rang « 2 / 5 » sont laissés, `textPassage`), et deux textes
+    au même passage ne se rencontrent jamais dans un exercice (`clashes`).
+    Rien à déclarer en ajoutant une unité ; `content:check` signale celle dont
+    le passage ne se lit pas. **L'ordre
     chronologique est toujours privilégié** (ordre d'arrivée des traités,
     passages des textes, onglet des traités ouvert sur lui) ; l'ordre de
     Porphyre (les Ennéades) ne vient qu'en dernier type d'exercice.

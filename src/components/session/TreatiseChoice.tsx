@@ -3,15 +3,15 @@ import { motion } from 'framer-motion'
 import type { TreatiseChoiceExercise, TreatiseColumn } from '@/engine/exercises'
 import { Button } from '@/components/Button'
 import { useCourse } from '@/content/CourseProvider'
-import { termLanguage } from '@/content/definitions'
+import { passagePrompt, termLanguage } from '@/content/definitions'
 import { useIsDesktop } from '@/lib/useIsDesktop'
 import { OptionList } from './OptionList'
 import { useSessionHaptics } from './useSessionHaptics'
 import { useSessionSounds } from './useSessionSounds'
 
 /** La consigne d'un QCM, d'après ce qu'on donne (`from`) et ce qu'on cherche (`to`). */
-function questionOf(from: TreatiseColumn, to: TreatiseColumn, terms: boolean, language: string, texts = false): string {
-  if (texts) return to === 'number' ? 'Dans quel traité, quel chapitre, se trouve ce texte ?' : 'Quel texte se trouve à ce passage ?'
+function questionOf(from: TreatiseColumn, to: TreatiseColumn, terms: boolean, language: string, passage: string | null): string {
+  if (passage) return to === 'number' ? passage : 'Quel texte se trouve à ce passage ?'
   if (terms) {
     if (to === 'number') return `Quel est le terme ${language} de cette notion ?`
     if (to === 'thesis') return 'Quelle est la définition de cette notion ?'
@@ -38,7 +38,8 @@ export function TreatiseChoice({
 }) {
   const { prompt, answer, options, from, to } = exercise
   const terms = exercise.domain === 'terms'
-  const language = termLanguage(useCourse().course.id)
+  const courseId = useCourse().course.id
+  const language = termLanguage(courseId)
   // En italique : le titre d'un traité, le terme grec d'une notion.
   const texts = exercise.domain === 'texts'
   const italic: TreatiseColumn | null = texts ? null : terms ? 'number' : 'title'
@@ -69,7 +70,7 @@ export function TreatiseChoice({
   return (
     <div className="flex flex-1 flex-col gap-6">
       <p className="text-center text-sm font-bold uppercase tracking-wide text-ink-faint">
-        {questionOf(from, to, terms, language, texts)}
+        {questionOf(from, to, terms, language, texts ? passagePrompt(courseId).question : null)}
       </p>
 
       <div className="card-3d px-4 py-4 text-center">
@@ -84,7 +85,7 @@ export function TreatiseChoice({
         options={options}
         picked={picked}
         isCorrect={(option) => option === answer}
-        size={to === 'thesis' || to === 'example' ? 'long' : 'normal'}
+        size={to === 'thesis' || to === 'example' || options.some((option) => option.length > 60) ? 'long' : 'normal'}
         renderOption={to === italic ? (option) => <em>{option}</em> : undefined}
         onPick={(option) => {
           setPicked(option)

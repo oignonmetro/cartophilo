@@ -392,9 +392,10 @@ export type TermEntry = z.infer<typeof termEntrySchema>
 
 /**
  * Une unité-texte réduite à ce qui s'apprend pour se repérer : son titre et son
- * passage (« Traité 53, chap. 7-8 », en numérotation chronologique). Lue dans
- * le titre de l'unité (« … (traité 53, chap. 7-8) »), compilée, jamais écrite
- * à la main ; elle nourrit le grand exercice de repérage des textes
+ * passage (« Traité 53, chap. 7-8 », en numérotation chronologique ; chez
+ * Marx, l'œuvre et le lieu, « Le Capital, livre I, chapitre 1, section 4,
+ * §114-119 »). Lue dans le titre ou le sous-titre de l'unité (voir
+ * `textPassage`), compilée, jamais écrite à la main ; elle nourrit le grand exercice de repérage des textes
  * (voir `engine/treatises.ts`).
  */
 export const textEntrySchema = z.object({
@@ -402,9 +403,9 @@ export const textEntrySchema = z.object({
   id: slug,
   /** Le titre de l'unité, sans la mention du passage : « Le « nous » et le vivant ». */
   title: z.string().min(1),
-  /** « Traité 53, chap. 7-8 » : le rang chronologique du traité, puis le ou les chapitres. */
+  /** « Traité 53, chap. 7-8 », ou l'œuvre et le lieu ; deux textes peuvent avoir le même. */
   passage: z.string().min(1),
-  /** Rang dans l'ordre de Plotin : traité chronologique, puis chapitre. */
+  /** Rang dans l'ordre chronologique : traité puis chapitre, ou date de l'œuvre puis ordre de la piste. */
   order: z.number().int().min(0),
 })
 

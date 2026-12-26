@@ -51,4 +51,17 @@ describe('les unités-textes', () => {
       { id: 't53c7', title: 'Le « nous » et le vivant', passage: 'Traité 53, chap. 7-8', order: 2 },
     ])
   })
+
+  it('lit le passage d’un texte daté dans son sous-titre, dans l’ordre de la piste', () => {
+    const dated = (id: string, title: string, subtitle?: string) => ({ ...unit(id, title), subtitle })
+    const units = [
+      dated('m1844b', 'L’ouvrier, esclave de son objet (1844)', '*Manuscrits de 1844*, premier manuscrit, « Le travail aliéné », 2 / 5'),
+      dated('g1857', 'Le travail comme non-capital (1857)', '*Grundrisse*, cahier III, pages 9 et 10 : le travail face au capital'),
+      dated('sans', 'Sans référence (1867)'),
+    ]
+    expect(textsOf(units)).toEqual([
+      { id: 'm1844b', title: 'L’ouvrier, esclave de son objet', passage: 'Manuscrits de 1844, premier manuscrit, «\u00a0Le travail aliéné\u00a0»', order: 0 },
+      { id: 'g1857', title: 'Le travail comme non-capital', passage: 'Grundrisse, cahier III, pages 9 et 10', order: 1 },
+    ])
+  })
 })
