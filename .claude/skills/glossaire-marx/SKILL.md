@@ -588,12 +588,20 @@ ses sous-entrées** (leçon de l'entrée Vie, 2026-10-21) :
   « Passage | Ce qu'il établit », une ligne par lieu décisif. Le régler
   dans `tables:` (banque sur « Ce qu'il établit », case seule sur
   « Passage ») : sans réglage, une colonne de repères rangée par numéro
-  serait prise pour un plan à remettre dans l'ordre. **Sa forme** : une
-  ligne par lieu décisif, une case courte et distincte (« *Manuscrits de 1844*, premier
-  manuscrit | … »), au plus huit lignes. La forme à
-  phrases entières et chapitres regroupés, essayée sur Bien-être et
-  Végétatif, a été abandonnée par l'utilisateur (2026-10-26) : il est revenu
-  à la case courte. Écrire « et », jamais « & », que l'éditeur visuel
+  serait prise pour un plan à remettre dans l'ordre. **Sa forme** (demande de
+  l'utilisateur, 2026-12-26, qui remplace la « case courte » du 2026-10-26) :
+  une ligne par lieu décisif, huit au plus, dans l'ordre chronologique, et
+  dans la case **une phrase entière** (90 à 160 caractères) qui dit la thèse
+  du passage et **la question de l'entrée qu'elle règle** : la difficulté
+  levée, le contresens écarté, la conséquence sur la notion. Ainsi
+  une phrase comme « L'Un n'est pas quelque chose, et ce n'est pas un défaut : s'il
+  avait une forme à lui, il ne pourrait pas donner à toutes les choses la leur », dans
+  l'entrée Quelque chose de Plotin. Le test : lue seule, sans le rappel, la case
+  laisse-t-elle voir le rapport avec l'entrée ? (« la matière est seulement
+  « autre » », dans Quelque chose, ne le laissait pas voir.) Pas de
+  question suivie de sa réponse, pas de formule-étiquette, pas de repère
+  dans la case, des cases bien distinctes entre elles.
+  Écrire « et », jamais « & », que l'éditeur visuel
   enregistre en « &amp; ».
 - **Voir aussi**, en toute dernière ligne de chaque entrée :
   `**Voir aussi** : [[g-degres-de-vie|Degrés de vie]] · [[g-ame|Âme]] · …`,
