@@ -149,7 +149,12 @@ l'épreuve :
     de Chiara Pastorini ; citations du *Tractatus*, Préface et lettre à Ficker comprises, dans
     la traduction de référence, celle de Chauviré et Plaud, GF, 2021, depuis le 2026-12-19 ;
     puis « Wittgenstein : l'atomisme logique », `sep-atom1` et `sep-atom2`, 2026-12-26, tiré de l'article de la SEP
-    avec `cours-sep`, redites voulues avec le précédent, *Recherches* citées en Dastur *et al.* ; puis « Popper : conjectures et
+    avec `cours-sep`, redites voulues avec le précédent, *Recherches* citées en Dastur *et al.* ; puis, même jour,
+    les unités-textes « Wittgenstein : textes du Tractatus », `tlp-objets`, `tlp-langage`, `tlp-image`,
+    `tlp-philosophie`, `tlp-montrer`, `tlp-sujet`, `tlp-lois`, `tlp-valeur`, `tlp-mort`, `tlp-silence`, courtes, dans
+    l'ordre du texte, chacune dépliant l'argument que la numérotation tait (tableaux « Étape | L'argument… » aux
+    prémisses implicites ; `tlp-objets-i2` expose la numérotation), les trois groupes réunis sous le grand groupe
+    « Wittgenstein » ; puis « Popper : conjectures et
     réfutations », `sep-popper1` à `sep-popper3`, 2026-12-26, tiré de l'article de la SEP avec
     `cours-sep`, Popper paraphrasé avec ses références faute de traduction fournie ; et, de même,
     « Kuhn : la structure des révolutions scientifiques », `sep-kuhn1` à `sep-kuhn3`, citations dans la

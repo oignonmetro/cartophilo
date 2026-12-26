@@ -1,0 +1,377 @@
+# Unité de texte (voir content/textes.md) : Wittgenstein, *Tractatus logico-philosophicus*,
+# 4.002-4.0031, traduction Christiane Chauviré et Sabine Plaud, GF, 2021 (appels de note retirés).
+#
+
+id: "tlp-langage"
+title: "Le langage déguise la pensée (4.002-4.0031)"
+subtitle: "*Tractatus logico-philosophicus*, 4.002-4.0031"
+icon: "page"
+color: "blue"
+group: "Wittgenstein : textes du Tractatus"
+depth: "normale"
+lessons:
+- id: "tlp-langage-i1"
+  title: "Le texte, sa place et son plan"
+  notes: |-
+    **Le texte soutient que** {coral}**les problèmes de la philosophie naissent de notre langage**{/coral}**, dont la forme visible** {amber}**cache la forme logique**{/amber}**.**
+
+    **Il ouvre la section 4 par une difficulté.** {teal}« La pensée est la{/teal} {teal}proposition pourvue de sens »{/teal} (4), et la totalité des propositions est le langage (4.001) : il devrait suffire de regarder nos phrases pour connaître la pensée. Le texte explique {amber}__pourquoi cela ne suffit pas__{/amber}. Il rend ainsi nécessaire tout ce qui suit : si la forme d'une proposition se voyait, on n'aurait pas besoin d'une théorie de l'image (4.01), ni d'une activité de clarification (4.112).
+
+    **Les zéros du numéro (4.002) signalent des remarques préalables.** Placées avant 4.01, elles dépendent directement de la proposition 4. Entre elles, l'enchaînement est de cause à effet : 4.002 décrit {yellow}un fait du langage{/yellow}, 4.003 {coral}en tire une explication des erreurs{/coral}, 4.0031 nomme la tâche qui en résulte.
+
+    | Lieu | Ce qui s'y joue |
+    | 4.002, premiers alinéas | Nous savons parler **sans savoir comment** nos mots signifient. |
+    | 4.002, suite | C'est que le langage est un **vêtement** : sa forme sert à autre chose qu'à montrer celle de la pensée. |
+    | 4.003 | Trompés par cette forme, les philosophes ont posé des questions qui ne sont pas fausses mais **dénuées de sens**. |
+    | 4.0031 | Toute philosophie est donc **critique du langage** : elle cherche la forme réelle sous la forme apparente. |
+
+    ! Le texte n'accuse pas le langage d'être {red}défectueux{/red} : c'est {green}nous{/green} qui le lisons mal.
+  tables:
+  - table: "lieu-ce-qui-s-y-joue"
+    exercises:
+    - {kind: order, column: 1}
+    - {kind: bank, column: 1}
+  passage:
+    label: "Introduction"
+  points:
+  - id: "tlp-langage-i1-1"
+    sentence: "Pour 4.002 à 4.0031, les problèmes de la **philosophie** naissent d'une mauvaise compréhension de la ___ de notre langage."
+    answer: "logique"
+    alt: []
+  - id: "tlp-langage-i1-2"
+    sentence: "« La ___ est __la proposition pourvue de sens__ » (4) : le **langage** devrait donc la laisser voir."
+    answer: "pensée"
+    alt: []
+  - id: "tlp-langage-i1-3"
+    sentence: "En montrant que la forme des phrases est trompeuse, 4.002 rend nécessaire l'activité de ___ dont parlera 4.112."
+    answer: "clarification"
+    alt: []
+  - id: "tlp-langage-i1-4"
+    sentence: "**4.002** décrit un fait du langage ; **4.003** en tire une explication des ___ des philosophes."
+    answer: "erreurs"
+    alt: ["confusions"]
+- id: "tlp-langage-p1"
+  title: "Parler sans savoir comment"
+  notes: |-
+    **Nous savons tout dire,** {coral}**sans savoir comment nos mots le disent**{/coral}**.**
+
+    **Ce constat est la première pièce d'une explication.** Pour montrer que les philosophes se trompent sur le langage, il faut que {amber}__l'on puisse le parler parfaitement et s'y tromper__{/amber}. Sans cette séparation, leurs erreurs seraient incroyables, puisqu'ils parlent comme tout le monde. 4.003 s'appuiera sur elle.
+
+    **La première phrase accorde beaucoup avant de retirer.** La capacité est complète : {teal}« tout{/teal} {teal}sens »{/teal} peut être exprimé, et le langage ordinaire n'a pas besoin d'être remplacé. Ce qui manque est d'un autre ordre : une {teal}« idée »{/teal} de {teal}« ce que chaque{/teal} {teal}mot signifie »{/teal} et de {teal}« la façon dont{/teal} {teal}il signifie »{/teal}. Le second point est le plus important. {yellow}Je sais dire « Personne n'est venu »{/yellow} ; si l'on me demande comment « personne » signifie, {red}j'hésite{/red}, et je risque de répondre qu'il désigne quelqu'un, comme « Pierre ».
+
+    **La comparaison avec les sons rend la chose croyable.** On prononce un {blue}*r*{/blue} sans pouvoir dire où se place la langue. {coral}Savoir faire n'est pas savoir comment on fait{/coral} : l'un se vérifie par la réussite, l'autre par une description.
+
+    **« Une partie de l'organisme humain » tire la leçon de la comparaison.** Le langage s'est formé avec nous, comme la digestion ou la marche, et fonctionne {amber}sans que nous le surveillions{/amber}. De là {teal}« pas moins compliqué{/teal} {teal}que lui »{/teal} : on ne s'étonne pas qu'il faille {green}une science{/green} pour comprendre un corps qui se porte très bien sans elle. Il en faudra autant pour comprendre la logique d'un langage que chacun emploie sans peine.
+
+    ! Le texte ne propose pas {red}une biologie du langage{/red} : l'organisme sert de comparaison pour la complexité.
+  passage:
+    label: "4.002"
+    part: "Une capacité qui s'ignore"
+    text: |-
+      **4.002** L'homme possède la capacité de construire des langages par le moyen desquels tout sens peut être exprimé, sans qu'il ait une idée de ce que chaque mot signifie, ni de la façon dont il signifie.
+
+      De même que l'on parle sans savoir comment sont produits les sons individuels.
+
+      Le langage ordinaire est une partie de l'organisme humain et n'est pas moins compliqué que lui.
+  points:
+  - id: "tlp-langage-p1-1"
+    fragment: "1/3"
+    sentence: "« L'homme possède la **capacité** de construire des langages par le moyen desquels ___ peut être exprimé, sans qu'il ait une idée de ce que chaque mot signifie, ni de la façon dont il signifie. »"
+    answer: "tout sens"
+    alt: []
+  - id: "tlp-langage-p1-2"
+    fragment: "1/3"
+    sentence: "« L'homme possède la capacité de **construire des langages** par le moyen desquels tout sens peut être exprimé, ___, ni de la façon dont il signifie. »"
+    answer: "sans qu'il ait une idée de ce que chaque mot signifie"
+    alt: []
+  - id: "tlp-langage-p1-3"
+    fragment: "3/3"
+    sentence: "« Le **langage ordinaire** est ___ et n'est pas moins compliqué que lui. »"
+    answer: "une partie de l'organisme humain"
+    alt: []
+  - id: "tlp-langage-p1-e1"
+    sentence: "4.002 sépare deux choses, parler et savoir comment on parle, pour que l'on comprenne comment les ___ ont pu se tromper sur le **langage**."
+    answer: "philosophes"
+    alt: []
+  - id: "tlp-langage-p1-5"
+    sentence: "Parler sans savoir comment les mots signifient, c'est comme parler sans savoir comment sont produits les ___."
+    answer: "sons"
+    alt: []
+  - id: "tlp-langage-p1-6"
+    sentence: "**Savoir faire** se vérifie par la réussite ; **savoir comment on fait**, par une ___."
+    answer: "description"
+    alt: []
+  - id: "tlp-langage-p1-7"
+    sentence: "Comparer le langage à l'**organisme**, c'est dire qu'il fonctionne bien sans être ___."
+    answer: "compris"
+    alt: ["connu"]
+  - id: "tlp-langage-p1-8"
+    sentence: "Le langage ordinaire n'est pas incomplet : par lui, tout ___ peut être exprimé."
+    answer: "sens"
+    alt: []
+- id: "tlp-langage-p2"
+  title: "Une forme faite pour autre chose"
+  notes: |-
+    **La forme d'une phrase ne laisse pas voir la forme de la pensée,** {coral}**parce qu'elle n'a pas été faite pour cela**{/coral}**.**
+
+    **Le texte passe du constat à sa cause.** Que nous ignorions la logique de notre langage pouvait tenir à notre paresse. La cause est {amber}__dans le langage lui-même__{/amber} : une phrase ordinaire porte bien une forme logique, et la dissimule. Il s'ensuivra que {coral}l'erreur philosophique n'est pas un accident{/coral}, et que la clarté demande un travail (4.0031).
+
+    | Étape | L'argument du vêtement |
+    | 1, dit | La forme extérieure de la phrase est un **vêtement**. |
+    | 2, dit | Un vêtement est fait à de **tout autres fins** que de montrer la forme du corps. |
+    | 3, implicite | On ne peut inférer d'une forme que ce **en vue de quoi** elle a été faite. |
+    | 4, conclusion | De la phrase, on ne peut donc **déduire** la forme de la pensée. |
+
+    **Ces « autres fins » sont celles de l'échange** : aller vite, abréger, compter sur la situation. {yellow}« Il pleut » et « Il court »{/yellow} se ressemblent, ce qui est commode ; mais la seconde phrase parle de quelqu'un, la première de personne.
+
+    **Deux adverbes empêchent d'exagérer la thèse.** {teal}« Humainement »{/teal} impossible, donc non impossible en soi : la logique est bien dans la phrase. {teal}« Immédiatement »{/teal} : une analyse peut la dégager. Le déguisement {green}se retire{/green}.
+
+    **« Les ajustements tacites » nomment ce que le vêtement suppose.** Comprendre une phrase, c'est la compléter par {amber}ce qu'elle ne dit pas{/amber}. {yellow}« Tout le monde est là »{/yellow} s'entend : tous ceux que l'on attendait. Nous le faisons sans y penser ; l'écrire en entier serait {teal}« extraordinairement{/teal} {teal}compliqué »{/teal}.
+
+    ! Déguiser n'est pas {red}mentir{/red} : personne n'est trompé tant qu'il s'agit {green}de parler{/green}, on ne l'est qu'en voulant {pink}lire la logique dans la grammaire{/pink}.
+  tables:
+  - table: "etape-l-argument-du-vetement"
+    exercises:
+    - {kind: bank, column: 2}
+  passage:
+    label: "4.002"
+    part: "Le vêtement de la pensée"
+    text: |-
+      **4.002** […] Il est humainement impossible de déchiffrer immédiatement la logique du langage à partir de ce dernier.
+
+      Le langage déguise la pensée. Et cela de telle sorte que l'on ne peut, d'après la forme extérieure du vêtement, déduire la forme de la pensée qu'il habille ;
+
+      car la forme extérieure du vêtement est construite à de tout autres fins que celle de faire connaître la forme du corps.
+
+      Les ajustements tacites nécessaires à la compréhension du langage ordinaire sont extraordinairement compliqués.
+  points:
+  - id: "tlp-langage-p2-1"
+    fragment: "1/4"
+    sentence: "« Il est ___ de déchiffrer ___ la logique du langage à partir de ce dernier. »"
+    answer: "humainement impossible ; immédiatement"
+    alt: []
+  - id: "tlp-langage-p2-2"
+    fragment: "2/4"
+    sentence: "« **Le langage** ___. Et cela de telle sorte que l'on ne peut, d'après la forme extérieure du vêtement, déduire la forme de la pensée qu'il habille ; »"
+    answer: "déguise la pensée"
+    alt: []
+  - id: "tlp-langage-p2-3"
+    fragment: "3/4"
+    sentence: "« car la forme extérieure du vêtement est construite ___ que celle de faire connaître la forme du corps. »"
+    answer: "à de tout autres fins"
+    alt: []
+  - id: "tlp-langage-p2-4"
+    fragment: "3/4"
+    sentence: "« car la forme extérieure du **vêtement** est construite ___. »"
+    answer: "à de tout autres fins que celle de faire connaître la forme du corps"
+    alt: []
+  - id: "tlp-langage-p2-5"
+    fragment: "4/4"
+    sentence: "« Les ___ nécessaires à la compréhension du langage ordinaire sont extraordinairement compliqués. »"
+    answer: "ajustements tacites"
+    alt: []
+  - id: "tlp-langage-p2-e1"
+    sentence: "Avec l'image du **vêtement**, 4.002 passe d'un constat (nous ignorons la logique de notre langage) à sa ___."
+    answer: "cause"
+    alt: []
+  - id: "tlp-langage-p2-7"
+    sentence: "La phrase est le **vêtement** de la pensée : sa forme extérieure est faite pour l'___, __non pour montrer la logique__."
+    answer: "échange"
+    alt: ["communication"]
+  - id: "tlp-langage-p2-8"
+    sentence: "« ___ impossible » : l'adverbe laisse entendre que la **logique du langage** peut être dégagée par une analyse."
+    answer: "Humainement"
+    alt: ["immédiatement"]
+  - id: "tlp-langage-p2-9"
+    sentence: "« Il pleut » et « Il court » ont la même **forme extérieure**, mais non la même forme ___."
+    answer: "logique"
+    alt: []
+  - id: "tlp-langage-p2-10"
+    sentence: "Les « **ajustements** ___ » sont ce que nous ajoutons à une phrase, __sans y penser, pour la comprendre__."
+    answer: "tacites"
+    alt: []
+- id: "tlp-langage-p3"
+  title: "Ni vraies ni fausses"
+  notes: |-
+    **La plupart des thèses philosophiques** {red}**ne sont pas fausses**{/red} **:** {coral}**elles sont dénuées de sens, et leurs problèmes n'en sont pas**{/coral}**.**
+
+    **La remarque récolte ce que 4.002 a semé.** Puisque la grammaire cache la logique, on peut former des phrases correctes qui ne disent rien. Le but est de changer la manière de traiter la philosophie passée : {amber}__au lieu de choisir entre les réponses, examiner les questions__{/amber}. 6.53 en fera une méthode.
+
+    ? Dénué de sens : qui {amber}ne présente aucune situation possible{/amber}. Une phrase fausse, elle, en présente une, qui n'a pas lieu.
+
+    **« Pas fausses » est plus sévère que « fausses ».** On corrige une erreur en la remplaçant par une vérité ; la négation d'une phrase fausse est vraie. {coral}La négation d'un non-sens est un autre non-sens.{/coral} D'où le {teal}« donc »{/teal} : à de telles questions, on ne peut {teal}« en aucune{/teal} {teal}façon répondre »{/teal}, pas même par « non ».
+
+    **L'exemple est choisi pour sa ressemblance avec une vraie question.** {teal}« Le Bien est plus ou{/teal} {teal}moins identique que le Beau »{/teal} imite {yellow}« Le fer est plus ou moins lourd que l'or »{/yellow}. Mais « lourd » admet des degrés et se dit d'une chose ; « identique » relie deux termes et n'a pas de degrés. La grammaire en fait dans les deux cas un adjectif : {red}le vêtement est le même{/red}.
+
+    **« La plupart », répété, fait deux réserves.** Toute philosophie n'est pas condamnée, et la cause donnée n'est pas la seule. **{teal}« Nous »{/teal} ne comprenons pas** : l'auteur ne se place pas au-dessus de la faute.
+
+    **La fin explique la profondeur de ces problèmes.** Ils paraissent les plus profonds parce qu'ils résistent toujours ; ils résistent parce qu'{coral}il n'y a rien à trouver{/coral}. Ce sont des obstacles que nous avons nous-mêmes posés.
+
+    ! « Dénué de sens » n'est pas une {red}insulte{/red} : c'est un diagnostic logique, qu'il faut établir pour chaque phrase.
+  passage:
+    label: "4.003"
+    part: "Les faux problèmes"
+    text: |-
+      **4.003** La plupart des propositions et des questions qui ont été écrites en matière de philosophie ne sont pas fausses, mais dénuées de sens.
+
+      Nous ne pouvons donc en aucune façon répondre à de telles questions, mais seulement établir leur caractère de non-sens.
+
+      La plupart des propositions et des questions des philosophes reposent sur le fait que nous ne comprenons pas la logique de notre langage.
+
+      (Elles sont du même type que la question de savoir si le Bien est plus ou moins identique que le Beau.)
+
+      Et il n'est pas étonnant que les problèmes les plus profonds *ne* soient à proprement parler *pas* des problèmes.
+  points:
+  - id: "tlp-langage-p3-1"
+    fragment: "1/5"
+    sentence: "« La plupart des **propositions et des questions** qui ont été écrites en matière de philosophie ne sont pas fausses, mais ___. »"
+    answer: "dénuées de sens"
+    alt: []
+  - id: "tlp-langage-p3-2"
+    fragment: "1/5"
+    sentence: "« La plupart des propositions et des questions qui ont été écrites **en matière de philosophie** ___. »"
+    answer: "ne sont pas fausses, mais dénuées de sens"
+    alt: []
+  - id: "tlp-langage-p3-3"
+    fragment: "2/5"
+    sentence: "« Nous ne pouvons donc en aucune façon répondre à de telles questions, mais seulement ___. »"
+    answer: "établir leur caractère de non-sens"
+    alt: []
+  - id: "tlp-langage-p3-4"
+    fragment: "3/5"
+    sentence: "« La plupart des propositions et des questions des philosophes reposent sur le fait que ___. »"
+    answer: "nous ne comprenons pas la logique de notre langage"
+    alt: []
+  - id: "tlp-langage-p3-5"
+    fragment: "5/5"
+    sentence: "« Et il n'est pas étonnant que ___ *ne* soient à proprement parler *pas* des problèmes. »"
+    answer: "les problèmes les plus profonds"
+    alt: []
+  - id: "tlp-langage-p3-e1"
+    sentence: "4.003 invite, devant une controverse **philosophique**, à examiner les ___ au lieu de choisir entre les réponses."
+    answer: "questions"
+    alt: []
+  - id: "tlp-langage-p3-7"
+    sentence: "Une phrase **fausse** présente une situation qui n'a pas lieu ; une phrase **dénuée de sens** n'en présente ___."
+    answer: "aucune"
+    alt: []
+  - id: "tlp-langage-p3-8"
+    sentence: "La négation d'une phrase fausse est vraie ; celle d'une phrase **dénuée de sens** est elle aussi un ___."
+    answer: "non-sens"
+    alt: []
+  - id: "tlp-langage-p3-9"
+    sentence: "« Le Bien est-il plus ou moins ___ que le Beau ? » traite une **relation** comme __une qualité qui aurait des degrés__."
+    answer: "identique"
+    alt: []
+  - id: "tlp-langage-p3-10"
+    sentence: "Les problèmes les plus **profonds** résistent toujours parce qu'ils ne sont pas ___."
+    answer: "des problèmes"
+    alt: ["de vrais problèmes"]
+- id: "tlp-langage-p4"
+  title: "Forme apparente et forme réelle"
+  notes: |-
+    **La philosophie est** {coral}**une critique du langage**{/coral}**, possible depuis qu'on sait distinguer** {amber}**la forme apparente d'une phrase et sa forme réelle**{/amber}**.**
+
+    **La formule transforme le diagnostic en tâche.** Les philosophes se trompent faute de comprendre la logique du langage (4.003) : la philosophie devra la faire comprendre. Mais une critique n'est praticable que {amber}__si l'on peut opposer à l'apparence autre chose que l'apparence__{/amber}. La dernière phrase apporte cette garantie, et 4.01 cherchera ce qu'est la forme réelle de toute proposition : celle d'une image.
+
+    ? Critique : non le blâme, mais {coral}l'examen qui sépare le légitime de l'illégitime{/coral}, ici ce qui a un sens et ce qui n'en a pas.
+
+    **Deux noms fixent le sens du mot.** {sky}Mauthner{/sky} avait écrit des *Contributions à une critique du langage*, où il jugeait celui-ci {red}incapable de faire connaître le monde{/red}. Le *Tractatus* reprend le titre et refuse le {pink}scepticisme{/pink} : le langage est en ordre, il faut apprendre à le lire. {sky}Russell{/sky} en donne le moyen.
+
+    **Son exemple le plus connu est « L'actuel roi de France est chauve ».** La phrase semble attribuer une qualité à quelqu'un, et l'on se demande qui, puisque la France n'a pas de roi. Analysée, elle dit trois choses.
+
+    | Forme apparente | Forme réelle |
+    | « Le roi de France » **désigne** un individu. | Il existe un roi de France ; il n'y en a qu'un ; il est chauve. |
+    | Sans roi, la phrase ne parle de **rien**. | Sans roi, la phrase est simplement **fausse**. |
+
+    L'expression « le roi de France » {coral}n'était donc pas un nom{/coral} : elle disparaît à l'analyse, et l'énigme avec elle.
+
+    **« Pas nécessairement » limite la découverte.** Il arrive que l'apparence soit juste ; {green}on ne peut le savoir qu'en analysant{/green}.
+
+    ! « Critique du langage » ne veut pas dire {red}remplacer le langage ordinaire{/red} par un langage meilleur.
+  tables:
+  - table: "forme-apparente-forme-reelle"
+    exercises:
+    - {kind: bank, column: 2}
+  passage:
+    label: "4.0031"
+    part: "La tâche de la philosophie"
+    text: |-
+      **4.0031** Toute philosophie est « critique du langage ».
+
+      (Mais certes pas au sens de Mauthner.)
+
+      Le mérite de Russell est d'avoir montré que la forme logique apparente de la proposition n'est pas nécessairement sa forme logique réelle.
+  points:
+  - id: "tlp-langage-p4-1"
+    fragment: "1/3"
+    sentence: "« Toute **philosophie** est « ___ ». »"
+    answer: "critique du langage"
+    alt: []
+  - id: "tlp-langage-p4-2"
+    fragment: "3/3"
+    sentence: "« Le mérite de **Russell** est d'avoir montré que la ___ de la proposition n'est pas nécessairement ___. »"
+    answer: "forme logique apparente ; sa forme logique réelle"
+    alt: []
+  - id: "tlp-langage-p4-e1"
+    sentence: "4.0031 passe du diagnostic à la ___ de la **philosophie** : rendre visible la logique du langage."
+    answer: "tâche"
+    alt: []
+  - id: "tlp-langage-p4-4"
+    sentence: "Une ___ n'est pas un blâme : c'est l'examen qui __sépare ce qui a un sens de ce qui n'en a pas__."
+    answer: "critique"
+    alt: []
+  - id: "tlp-langage-p4-5"
+    sentence: "___ entendait la « **critique du langage** » en sceptique, jugeant le langage incapable de faire connaître le monde."
+    answer: "Mauthner"
+    alt: []
+  - id: "tlp-langage-p4-6"
+    sentence: "Le *Tractatus* loue ___ d'avoir distingué **forme apparente** et **forme réelle** de la proposition."
+    answer: "Russell"
+    alt: []
+  - id: "tlp-langage-p4-7"
+    sentence: "Analysée par Russell, « L'actuel **roi de France** est chauve » n'est pas dépourvue de sens, elle est ___."
+    answer: "fausse"
+    alt: []
+- id: "tlp-langage-o1"
+  title: "Le langage est-il un obstacle à la pensée ?"
+  notes: |-
+    **Le texte évite deux réponses faciles : le langage n'est ni** {red}**un voile qu'il faudrait arracher**{/red}**, ni** {red}**un miroir où il suffirait de regarder**{/red}**.**
+
+    | Auteur | Ce que le langage fait à la pensée | Remède |
+    | Bergson | Il la **fige** dans des mots communs, découpés pour l'action. | Revenir à l'**intuition**, en deçà des mots. |
+    | Mauthner | Il **fabrique des idoles** que nous prenons pour des choses. | Aucun : le langage ne connaît pas le monde. |
+    | Wittgenstein | Il l'**habille** : elle y est entière, mais ne s'y voit pas. | L'**analyse logique**, dans le langage même. |
+
+    **La différence avec** {sky}**Bergson**{/sky} **est instructive.** Tous deux pensent que le langage est fait pour d'autres fins que la vérité. Mais pour Bergson il {pink}laisse perdre{/pink} quelque chose que l'on peut ressaisir autrement ; pour le *Tractatus*, {coral}une pensée sans proposition n'est rien{/coral}, et il n'y a pas de dehors où l'attendre.
+
+    **Le** {sky}**Cercle de Vienne**{/sky} **fera de 4.003 une arme contre la métaphysique.** Le *Tractatus* ne vise pas à purifier le langage : {teal}« Toutes les propositions de notre langage ordinaire sont{/teal} {teal}de fait, telles qu'elles sont, parfaitement en ordre »{/teal} (5.5563).
+
+    **Les** {sky}*Recherches philosophiques*{/sky} **abandonneront l'image du vêtement.** Elle supposait {pink}une forme unique et cachée{/pink} sous toutes nos phrases. {teal}« Une image nous{/teal} {teal}tenait captifs »{/teal} (§ 115) : Wittgenstein y reconnaîtra {coral}sa propre illusion{/coral}. Les confusions demeurent, mais elles viennent de ce que nous oublions {green}comment nous nous servons des mots{/green}.
+  tables:
+  - table: "auteur-ce-que-le-langage-fait-a-la-pensee-remede"
+    exercises:
+    - {kind: bank, column: 2}
+  passage:
+    label: "Prolongement"
+  points:
+  - id: "tlp-langage-o1-1"
+    sentence: "Pour **Bergson**, le langage fige la pensée, et l'on peut la ressaisir par l'___."
+    answer: "intuition"
+    alt: []
+  - id: "tlp-langage-o1-2"
+    sentence: "Contre l'idée d'une pensée en deçà des mots, le *Tractatus* soutient que la **pensée** est la ___ pourvue de sens."
+    answer: "proposition"
+    alt: []
+  - id: "tlp-langage-o1-3"
+    sentence: "**5.5563** dit les propositions du langage ordinaire « parfaitement ___ », __il ne s'agit donc pas de le purifier__."
+    answer: "en ordre"
+    alt: []
+  - id: "tlp-langage-o1-4"
+    sentence: "*Recherches philosophiques*, § 115 : « Une ___ nous tenait **captifs**. »"
+    answer: "image"
+    alt: []
+  - id: "tlp-langage-o1-5"
+    sentence: "Les *Recherches* renoncent à une **forme logique** ___ sous toutes nos phrases, pour regarder leur emploi."
+    answer: "cachée"
+    alt: ["unique"]
