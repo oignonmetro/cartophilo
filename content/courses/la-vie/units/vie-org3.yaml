@@ -1,0 +1,247 @@
+# Cours tiré d'un cours d'agrégation sur la vie (séances du 28 septembre, seconde
+# partie, et des 5 et 12 octobre, première partie, rédigée), qui suit Foucault,
+# Naissance de la clinique, et Charles Wolfe pour le vitalisme de Montpellier.
+#
+# Bichat, Recherches physiologiques sur la vie et la mort (1800), I, 1. Foucault et
+# Buisson sont cités d'après le cours. Le passage de Bordeu sur l'essaim (Recherches
+# anatomiques sur les glandes, 1751, §125) est paraphrasé : il n'a pas pu être vérifié.
+# Complète bichat1 à bichat4, tirés du livre de Huneman.
+
+id: vie-org3
+title: "Le vitalisme : de l'essaim à la mort multiple"
+subtitle: "Montpellier et l'essaim d'abeilles ; la clinique ; Bichat et les morts successives"
+icon: compass
+color: teal
+group: "Penser la vie, de Descartes à Kant"
+lessons:
+- id: vie-org3-l1
+  title: "Ni machine, ni âme"
+  notes: |-
+    **À {sky}Montpellier{/sky}, dans la seconde moitié du XVIIIe siècle, des médecins refusent à la fois Descartes et Stahl. On les appellera {violet}vitalistes{/violet}. Leur place dans l'histoire est là : ils veulent garder {amber}la différence du vivant{/amber} sans la confier {red}à une âme{/red}. La vie devient enfin une notion à part, distincte du corps-machine et de l'esprit.**
+
+    __**Contre Descartes : un corps n'est pas un assemblage de pièces.**__ Si une horloge s'arrête, l'horloger change le rouage défectueux sans se soucier du reste. Mais un organe malade retentit sur tous les autres. Le médecin doit donc soigner le malade entier. C'est ce qui oppose Montpellier à l'{violet}école de Paris{/violet}, dite {violet}organiciste{/violet}, pour qui la maladie est le dérèglement d'un organe. Les vitalistes sont {violet}holistes{/violet} : {coral}la maladie est un état de tout le corps{/coral}.
+
+    __**Contre Stahl : l'unité du corps ne vient pas d'en haut.**__ Une âme qui commande supposerait un chef et des exécutants. Or rien ne commande dans le corps. Son unité est une {amber}harmonie des organes entre eux{/amber}. Elle est {violet}immanente{/violet} : elle n'est rien d'autre que leurs relations.
+
+    __**Le modèle n'est plus l'engrenage, mais le {violet}cercle{/violet}.**__ Dans l'horloge, le ressort pousse un rouage, qui pousse le suivant : la cause est au début, l'effet au bout. Dans le corps, {yellow}le sang part du cœur et y revient{/yellow}. Chaque organe agit sur les autres et subit leur action, sans qu'on puisse dire où tout commence. Cette {violet}causalité circulaire{/violet} échappe à la machine, et la santé n'est que sa stabilité.
+
+    | | Mécanisme | Animisme | Vitalisme |
+    | Principe de l'unité | l'assemblage | une âme qui gouverne | l'harmonie des organes |
+    | Cause | linéaire | venue d'en haut | circulaire |
+    | Nom | Descartes | Stahl | Bordeu |
+
+    ! Le vitalisme se définit bien par ses deux refus, beaucoup moins bien par ce qu'il affirme. La vie y reste le nom de ce que la machine n'explique pas. {sky}Kant{/sky} partira de cette difficulté.
+  points:
+  - id: vie-org3-l1-p1
+    sentence: "__Le **vitalisme** se définit d'abord par deux refus__ : celui du mécanisme de Descartes, et celui de l'___ de Stahl."
+    answer: "animisme"
+    alt: []
+  - id: vie-org3-l1-p2
+    sentence: "L'école de médecine qui donne naissance au **vitalisme**, au XVIIIe siècle, est celle de ___."
+    answer: "Montpellier"
+    alt: []
+  - id: vie-org3-l1-p3
+    sentence: "Pour l'école de Paris, la maladie est le dérèglement d'un organe : on la dit **___**."
+    answer: "organiciste"
+    alt: []
+  - id: vie-org3-l1-p4
+    sentence: "Pour les vitalistes, la maladie est un état de tout le corps : leur médecine est **___**."
+    answer: "holiste"
+    alt: []
+  - id: vie-org3-l1-p5
+    sentence: "__Pour les vitalistes, l'unité du corps ne vient pas d'une âme__ : elle est l'___ des organes entre eux."
+    answer: "harmonie"
+    alt: []
+  - id: vie-org3-l1-p6
+    sentence: "L'unité du corps n'est rien d'autre que la relation de ses organes : elle lui est **___**, et ne vient pas d'en haut."
+    answer: "immanente"
+    alt: []
+  - id: vie-org3-l1-p7
+    sentence: "Le sang part du cœur et y revient, chaque organe agit sur les autres et subit leur action : la **causalité** du vivant est ___."
+    answer: "circulaire"
+    alt: []
+  - id: vie-org3-l1-p8
+    sentence: "__Dans une **machine**, au contraire du vivant__, la causalité est ___ : elle va d'une pièce à la suivante."
+    answer: "linéaire"
+    alt: []
+  - id: vie-org3-l1-p9
+    sentence: "__Le vitalisme a une faiblesse durable__ : il dit bien ce que la **vie** n'est pas, il peine à dire ce qu'elle ___."
+    answer: "est"
+    alt: []
+- id: vie-org3-l2
+  title: "Un essaim d'abeilles"
+  notes: |-
+    **Une pensée du corps a besoin d'une image. Celle du mécanisme était l'{yellow}horloge{/yellow}. Les vitalistes lui en opposent une autre, l'{yellow}essaim d'abeilles{/yellow}, qu'on trouve chez le médecin {sky}Théophile de Bordeu{/sky} en 1751, et bientôt chez Diderot. {amber}Elle fait comprendre ce qu'est un tout dont les parties vivent.{/amber}**
+
+    __**L'image est précise.**__ Il ne s'agit pas d'abeilles en vol, mais d'une {yellow}grappe suspendue à une branche{/yellow}, où elles s'accrochent les unes aux autres. De loin, on croirait un seul animal. La grappe a une forme, elle bouge, elle tient. Pourtant personne ne la dirige.
+
+    __**Chaque abeille y joue un double rôle.**__ Elle a son action propre, et elle contribue à la solidité de l'ensemble. {yellow}Si l'une lâche prise, ou si elle serre trop, le trouble se propage à toute la grappe.{/yellow} Bordeu applique la comparaison au corps : les organes agissent chacun à leur façon, et leur accord fait la santé. {coral}La maladie est un défaut de proportion entre des actions qui, prises à part, sont toutes vivantes.{/coral}
+
+    __**La partie est donc elle-même un vivant.**__ Une ancienne formule disait de certains organes qu'ils sont {blue}*animal in animali*{/blue}, un animal dans l'animal. C'est l'écart décisif avec l'horloge, dont aucun rouage n'est une petite horloge. Les vitalistes en tirent une thèse forte : {coral}la vie n'est une que parce qu'elle est plusieurs{/coral}. Il serait contradictoire de composer un tout vivant avec des pièces mortes.
+
+    __**{sky}Bichat{/sky} reprend l'idée et la corrige.**__ Pour lui aussi, le corps est fait d'éléments qui ont chacun leur vie propre. Mais ces éléments ne sont pas les organes, qui sont déjà des composés. Ce sont les {violet}tissus{/violet}. La leçon suivante dit ce qui l'a conduit là.
+
+    ! L'image a une limite. {red}Mille abeilles accrochées ne font pas une abeille supérieure{/red}, qui sentirait pour toutes. La difficulté reviendra avec Maupertuis et Diderot, quand on demandera à l'essaim d'expliquer la conscience.
+  points:
+  - id: vie-org3-l2-p1
+    sentence: "__À l'horloge des mécanistes, les **vitalistes** opposent__ l'image de l'___."
+    answer: "essaim d'abeilles"
+    alt: ["essaim"]
+  - id: vie-org3-l2-p2
+    sentence: "Le médecin de Montpellier qui compare en 1751 le corps vivant à un **essaim d'abeilles** est ___."
+    answer: "Bordeu"
+    alt: ["Théophile de Bordeu"]
+  - id: vie-org3-l2-p3
+    sentence: "__Dans l'**essaim** de Bordeu, chaque abeille joue un double rôle__ : elle contribue à la solidité de l'ensemble, et elle garde son ___."
+    answer: "action propre"
+    alt: ["action particulière"]
+  - id: vie-org3-l2-p4
+    sentence: "__Dans l'image de l'**essaim**, la maladie__ est un défaut de ___ entre des actions toutes vivantes."
+    answer: "proportion"
+    alt: []
+  - id: vie-org3-l2-p5
+    sentence: "La formule latine *___* dit qu'un organe est comme un animal dans l'animal."
+    answer: "animal in animali"
+    alt: []
+  - id: vie-org3-l2-p6
+    sentence: "__L'horloge n'est pas faite de petites horloges. Pour les vitalistes, au contraire__, chaque **organe** est lui-même un ___."
+    answer: "vivant"
+    alt: []
+  - id: vie-org3-l2-p7
+    sentence: "__La thèse vitaliste sur l'unité du corps__ est que la **vie** n'est une que parce qu'elle est ___."
+    answer: "plusieurs"
+    alt: ["multiple", "plurielle"]
+  - id: vie-org3-l2-p8
+    sentence: "__Bichat corrige Bordeu__ : les éléments vivants du corps ne sont pas les organes, mais les **___**."
+    answer: "tissus"
+    alt: []
+  - id: vie-org3-l2-p9
+    sentence: "__L'image de l'**essaim** a une limite__ : mille abeilles accrochées ne forment pas une ___."
+    answer: "abeille supérieure"
+    alt: []
+- id: vie-org3-l3
+  title: "Des symptômes aux tissus"
+  notes: |-
+    **La définition de la vie par {sky}Bichat{/sky} vient d'un médecin qui a disséqué. Pour la comprendre, il faut suivre avec {sky}Foucault{/sky} ({sky}*Naissance de la clinique*{/sky}) {amber}trois façons de voir une maladie{/amber}, qui se succèdent en moins d'un siècle.**
+
+    __**La {violet}médecine classificatrice{/violet} cherche une essence.**__ Elle range les maladies en genres et en espèces, comme des plantes. {yellow}L'apoplexie et la paralysie sont parentes, parce qu'elles ôtent toutes deux le mouvement.{/yellow} Le temps n'y compte pas : qu'un mal frappe d'un coup ou s'installe en dix ans, son essence est la même.
+
+    __**La {violet}médecine clinique{/violet} remplace l'essence par une histoire.**__ Sous l'influence de l'empirisme, on renonce à une nature cachée. La maladie n'est rien de plus que la {amber}succession régulière de ses symptômes{/amber}, à observer au lit du malade. Bien connu, un symptôme devient un {violet}signe{/violet}, qui annonce la suite. Tout se lit à la surface du corps, et Foucault résume : {coral}voir, c'est savoir{/coral}.
+
+    __**L'{violet}anatomie pathologique{/violet} ouvre les cadavres.**__ Elle existait déjà avec {sky}Morgagni{/sky} (1761), qui cherchait dans quel {amber}organe{/amber} siège la maladie. Mais elle ignorait les cliniciens, et ceux-ci la négligeaient. Bichat réunit les deux. Il découvre que la maladie ne suit pas les organes : elle se propage par les {violet}tissus{/violet}, qui les enveloppent et les traversent. Il en compte vingt et un. {yellow}Une même inflammation atteint des membranes semblables dans des organes éloignés, et laisse intact le tissu voisin.{/yellow}
+
+    | Médecine | Ce qu'elle cherche | Où elle regarde |
+    | Classificatrice | une essence | un tableau |
+    | Clinique | une succession de symptômes | la surface du malade |
+    | Anatomie de Bichat | une lésion des tissus | des surfaces cachées dans le cadavre |
+
+    __**Voir reste donc savoir, mais il faut inciser.**__ Bichat demeure clinicien, puisqu'il étudie des surfaces. Seulement, ce sont des surfaces que le vivant ne montre pas. {coral}La vérité de la maladie est passée du côté des morts.{/coral}
+
+    ! Un tissu n'est pas une partie d'organe. C'est plutôt l'organe qui est un repli de plusieurs tissus.
+  points:
+  - id: vie-org3-l3-p1
+    sentence: "La médecine qui range les maladies en genres et en espèces, comme des plantes, est la médecine **___**."
+    answer: "classificatrice"
+    alt: ["classificatoire"]
+  - id: vie-org3-l3-p2
+    sentence: "__La **médecine classificatrice** cherche l'essence de la maladie__, et néglige pour cela le ___."
+    answer: "temps"
+    alt: []
+  - id: vie-org3-l3-p3
+    sentence: "Pour la **médecine clinique**, la maladie n'est rien de plus que la succession régulière de ses ___."
+    answer: "symptômes"
+    alt: []
+  - id: vie-org3-l3-p4
+    sentence: "__Pour la médecine clinique, un **symptôme** bien connu__ devient un ___, qui annonce la suite de la maladie."
+    answer: "signe"
+    alt: []
+  - id: vie-org3-l3-p5
+    sentence: "Foucault résume le principe de la **clinique** par la formule : voir, c'est ___."
+    answer: "savoir"
+    alt: []
+  - id: vie-org3-l3-p6
+    sentence: "L'histoire de ces regards médicaux, de la classification à l'anatomie, est faite par Foucault dans ___."
+    answer: "Naissance de la clinique"
+    alt: []
+  - id: vie-org3-l3-p7
+    sentence: "Avant Bichat, l'anatomiste italien ___ cherchait dans quel **organe** siège la maladie."
+    answer: "Morgagni"
+    alt: []
+  - id: vie-org3-l3-p8
+    sentence: "__Bichat découvre que la **maladie**__ ne se propage pas d'organe en organe, mais par les ___."
+    answer: "tissus"
+    alt: []
+  - id: vie-org3-l3-p9
+    sentence: "__L'**anatomie** de Bichat reste une clinique__, parce qu'elle étudie encore des ___, cachées cette fois dans le cadavre."
+    answer: "surfaces"
+    alt: []
+  - id: vie-org3-l3-p10
+    sentence: "__Chez Bichat, l'**organe** n'est plus l'élément du corps__ : il est un ___ de tissus."
+    answer: "repli"
+    alt: []
+- id: vie-org3-l4
+  title: "La mort est faite de morts"
+  notes: |-
+    **{sky}Bichat{/sky} ouvre ses {sky}*Recherches physiologiques sur la vie et la mort*{/sky} (1800) par une définition célèbre : {teal}« {/teal}la vie est {teal}l'ensemble des fonctions qui résistent à la mort{/teal}{teal} »{/teal} (I, 1). On lui a aussitôt reproché {red}de tourner en rond{/red}. Le travail de l'anatomiste permet de répondre.**
+
+    __**L'objection paraît imparable.**__ {sky}Buisson{/sky}, un contemporain, la formule ainsi : mourir signifie, dans toutes les langues, cesser de vivre. Dire que la vie résiste à la mort reviendrait donc à dire qu'elle résiste à sa propre absence. Il faudrait savoir déjà ce qu'est la vie pour comprendre la définition.
+
+    __**Mais Bichat a dû étudier la mort pour elle-même.**__ On objectait aux anatomistes qu'un cadavre mêle les traces de la maladie et celles de la décomposition. {yellow}Ce cerveau ramolli l'est-il par la maladie, ou parce que le sang ne circule plus ?{/yellow} Pour les démêler, il faut connaître la marche de la mort seule. Bichat ouvre donc des corps sains, ou des corps morts depuis peu, et compare.
+
+    __**Il découvre que la mort n'est pas un instant.**__ Elle avance par étapes. Dans la vieillesse, les sens s'éteignent d'abord, puis le cerveau s'engourdit, les muscles se raidissent, et le cœur s'arrête en dernier. Dans la mort brutale, elle passe par trois relais, le {amber}cœur{/amber}, les {amber}poumons{/amber} et le {amber}cerveau{/amber}, dont l'arrêt entraîne celui des autres. Pour Foucault, la mort est {teal}« {/teal}{teal}multiple et dispersée dans le temps{/teal}{teal} »{/teal}. {coral}Une mort, ce sont des morts.{/coral}
+
+    __**La définition cesse alors d'être circulaire.**__ Elle le serait si la mort n'était que {red}l'absence de vie{/red}. Or elle est un {green}processus réel{/green}, qui a son ordre et ses trajets, et qui pourrait commencer à tout moment. La vie est ce qui lui fait obstacle. Les deux idées vitalistes s'éclairent ainsi l'une l'autre : {coral}parce que la vie est un essaim de vies, la mort est une suite de morts{/coral}.
+
+    ! De Stahl à Bichat, la forme de la définition demeure, la vie résiste. Mais ce qui résiste n'est plus une {red}âme{/red}, c'est un {green}ensemble de fonctions{/green}.
+  points:
+  - id: vie-org3-l4-p1
+    sentence: "Bichat : « la vie est l'ensemble des ___ »."
+    answer: "fonctions qui résistent à la mort"
+    alt: []
+    citation: true
+  - id: vie-org3-l4-p2
+    sentence: "Bichat : « la vie est ___ qui résistent à la mort »."
+    answer: "l'ensemble des fonctions"
+    alt: []
+    citation: true
+  - id: vie-org3-l4-p3
+    sentence: "« La vie est l'ensemble des fonctions qui résistent à la mort » : cette définition ouvre, en 1800, les ___ de Bichat."
+    answer: "Recherches physiologiques sur la vie et la mort"
+    alt: ["Recherches physiologiques"]
+    citation: true
+  - id: vie-org3-l4-p4
+    sentence: "__Buisson reproche à la définition de Bichat__ d'être ___, puisque **mourir** veut dire cesser de vivre."
+    answer: "circulaire"
+    alt: []
+  - id: vie-org3-l4-p5
+    sentence: "__On objectait aux anatomistes que le **cadavre**__ mêle les traces de la maladie et celles de la ___."
+    answer: "décomposition"
+    alt: ["mort"]
+  - id: vie-org3-l4-p6
+    sentence: "__Pour distinguer les effets de la mort de ceux de la maladie__, Bichat dissèque des corps ___, ou morts depuis peu."
+    answer: "sains"
+    alt: []
+  - id: vie-org3-l4-p7
+    sentence: "__Bichat découvre que la **mort** n'est pas un instant__, mais une suite de ___."
+    answer: "morts successives"
+    alt: ["morts"]
+  - id: vie-org3-l4-p8
+    sentence: "Dans la mort brutale, la mort générale passe selon Bichat par trois relais : le cœur, les poumons et le ___."
+    answer: "cerveau"
+    alt: []
+  - id: vie-org3-l4-p9
+    sentence: "Selon Foucault, la **mort** est chez Bichat « ___ et dispersée dans le temps »."
+    answer: "multiple"
+    alt: []
+  - id: vie-org3-l4-p10
+    sentence: "La mort a son ordre et ses trajets. __La définition de Bichat n'est donc pas **circulaire**__, car la mort y est un ___ réel, et non la simple absence de vie."
+    answer: "processus"
+    alt: []
+  - id: vie-org3-l4-p11
+    sentence: "__Chez Bichat, la **mort** est une suite de morts__ parce que la vie est elle-même un ___."
+    answer: "essaim de vies"
+    alt: ["essaim"]
+  - id: vie-org3-l4-p12
+    sentence: "__De Stahl à Bichat, la vie reste ce qui résiste__, mais ce qui résiste n'est plus une ___."
+    answer: "âme"
+    alt: []
