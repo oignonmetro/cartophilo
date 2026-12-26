@@ -154,7 +154,8 @@ l'épreuve :
   été fusionnée le 2026-11-06), un groupe par article, « … (SEP) »
   (`sep-vie…`, `sep-mort…`, `sep-camus…`, `sep-bio…`, `sep-psy…`,
   `sep-arbio…`), écrits avec la skill `cours-sep` (`.claude/skills/cours-sep/`),
-  selon `content/philosophie.md`. La piste **Manuel** suit le manuel collectif
+  selon `content/philosophie.md`. S'y ajoute, sans « (SEP) » dans le titre, « Bergson : la durée et la vie »
+  (`sep-berg1` à `sep-berg3`, 2026-12-26), citations de Bergson reprises de son texte. La piste **Manuel** suit le manuel collectif
   sur la vie, un groupe par chapitre (titré par le sujet du chapitre, jamais
   par le nom de son auteur), à partir des scans océrisés qu'en donne
   l'utilisateur, selon le § « Un cours sur un auteur, tiré d'un commentaire »
